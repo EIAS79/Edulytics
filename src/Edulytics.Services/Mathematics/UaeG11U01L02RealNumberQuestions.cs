@@ -6,7 +6,7 @@ namespace Edulytics.Services.Mathematics;
 
 // Bounded extension of the existing exact question engine. Learner responses
 // are verified against mathematical constraints, not stored answer strings.
-internal static class UaeG11U01L02RealNumberQuestions
+internal static partial class UaeG11U01L02RealNumberQuestions
 {
     internal const string Sets = "uae.g11.unified.u01.l02.number_sets";
     internal const string Inverses = "uae.g11.unified.u01.l02.rational_inverses";
@@ -14,7 +14,7 @@ internal static class UaeG11U01L02RealNumberQuestions
     internal const string Properties = "uae.g11.unified.u01.l02.property_identification";
     internal sealed record Item(string Family,string Prompt,string Solution,
         AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
-    internal static bool Supports(string? family) => family is Sets or Inverses or RadicalInverses or Properties;
+    internal static bool Supports(string? family) => family is Sets or Inverses or RadicalInverses or Properties || IsDistribution(family);
     static readonly int[] NonSquares = [2,3,5,6,7,10,11,13,14,15,17,19,21,22,23];
     static bool Read(string family,IReadOnlyDictionary<string,int>? p,out int m,out int a,out int b,out int c)
     {
@@ -24,7 +24,7 @@ internal static class UaeG11U01L02RealNumberQuestions
         if(a is <2 or >20||b is <2 or >20||c is <2 or >20||a==b)return false;
         return family switch {
             Sets=>m is >=0 and <=10,
-            Inverses=>m is >=0 and <=5,
+            Inverses=>m is >=0 and <=6,
             RadicalInverses=>m is >=0 and <=1,
             Properties=>m is >=0 and <=9,
             _=>false
@@ -67,7 +67,7 @@ internal static class UaeG11U01L02RealNumberQuestions
         return n is >=-100000000 and <=100000000;
     }
     static (int N,int D) InverseInput(int m,int a,int b)=>m switch {
-        0=>(a,1),1=>(-a,1),2=>(a,b),3=>(-a,b),4=>(10*a+3,10),_=>(0,1)
+        0=>(a,1),1=>(-a,1),2=>(a,b),3=>(-a,b),4=>(10*a+3,10),6=>(-10*a-3,10),_=>(0,1)
     };
     static string SetPrompt(int m,int a,int b)=>m switch {
         0=>$"{a}",1=>"0",2=>$"−{a}",3=>$"{a*b}/{b}",4=>$"{a*b+1}/{b}",
@@ -88,14 +88,15 @@ internal static class UaeG11U01L02RealNumberQuestions
     };
     internal static Item Build(string family,Random r)
     {
+        if(IsDistribution(family)) return BuildDistribution(family,r);
         if(!Supports(family))throw new InvalidOperationException("Unknown G11 real-number family");
         int a=r.Next(2,21),b=r.Next(2,21),c=r.Next(2,21);
         if(a==b)b=b==20?19:b+1;
-        int m=r.Next(family==Sets?11:family==Inverses?6:family==RadicalInverses?2:10);
+        int m=r.Next(family==Sets?11:family==Inverses?7:family==RadicalInverses?2:10);
         var p=new Dictionary<string,int>{{"mode",m},{"a",a},{"b",b},{"c",c}};
         string prompt=family switch {
             Sets=>$"صنّف {SetPrompt(m,a,b)} ضمن جميع المجموعات المناسبة. اكتب الرموز مفصولة بفواصل: N (طبيعية تبدأ من 1)، W (كلية)، Z (صحيحة)، Q (نسبية)، I (غير نسبية)، R (حقيقية).",
-            Inverses=>$"أوجد المعكوس الجمعي والضربي للعدد {(m==4?FormattableString.Invariant($"{a}.3"):Frac(InverseInput(m,a,b).N,InverseInput(m,a,b).D))}. اكتب الإجابتين بالترتيب مفصولتين بفاصلة منقوطة؛ اكتب لا يوجد إن لم يوجد المعكوس.",
+            Inverses=>$"أوجد المعكوس الجمعي والضربي للعدد {(m==4?FormattableString.Invariant($"{a}.3"):m==6?FormattableString.Invariant($"−{a}.3"):Frac(InverseInput(m,a,b).N,InverseInput(m,a,b).D))}. اكتب الإجابتين بالترتيب مفصولتين بفاصلة منقوطة؛ اكتب لا يوجد إن لم يوجد المعكوس.",
             RadicalInverses=>$"أوجد المعكوس الجمعي والضربي للعدد {(m==0?"":"−")}√{Radicand(a)}. اكتب الإجابتين بالترتيب مفصولتين بفاصلة منقوطة؛ استعمل الجذر √ أو sqrt().",
             _=>$"حدد الخاصية في العلاقة: {Relation(m,a,b,c)}. اكتب التجميع، التبديل، التوزيع، المعكوس الجمعي، المعكوس الضربي، المحايد أو الانغلاق."
         };
@@ -103,6 +104,7 @@ internal static class UaeG11U01L02RealNumberQuestions
     }
     internal static string Solve(string family,IReadOnlyDictionary<string,int> p)
     {
+        if(IsDistribution(family)) return SolveDistribution(family,p);
         if(!Read(family,p,out int m,out int a,out int b,out int c))throw new InvalidOperationException("Invalid real number parameters");
         if(family==Sets)return m switch {
             0 or 3 or 8=>"N,W,Z,Q,R",1=>"W,Z,Q,R",2 or 9=>"Z,Q,R",10=>"I,R",_=>"Q,R"};
@@ -136,6 +138,7 @@ internal static class UaeG11U01L02RealNumberQuestions
     }
     internal static bool Verify(string family,IReadOnlyDictionary<string,int> p,string? response)
     {
+        if(IsDistribution(family)) return VerifyDistribution(family,p,response);
         if(!Read(family,p,out int m,out int a,out int b,out int c)||string.IsNullOrWhiteSpace(response)||response.Length>128)return false;
         string answer=Normalize(response);
         if(family==Sets)
