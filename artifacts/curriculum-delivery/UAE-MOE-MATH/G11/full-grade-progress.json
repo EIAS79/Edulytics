@@ -33,7 +33,11 @@
       "titleAr": "خواص الأعداد الحقيقية",
       "status": "A_C_IN_PROGRESS",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
-      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-stage-a-c-checkpoint.json"
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-stage-a-c-checkpoint.json",
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "stageB": "NATIVE_ARABIC_CANONICAL_AND_RICHV2_AUTHORED_EQUIVALENCE_REVIEW_PENDING",
+      "stageC": "PARTIAL_FOUR_EXACT_FAMILIES_IMPLEMENTED_REGISTERED_LESSON_MAPPING_PENDING"
     },
     {
       "ordinal": 3,
@@ -1087,5 +1091,17 @@
     "embedded": true,
     "runtimeTests": "WRITTEN_NOT_RUN",
     "published": false
+  },
+  "lesson002Draft": {
+    "numberedActions": 104,
+    "instructionalActions": 45,
+    "visualFunctions": 11,
+    "workedExamples": 10,
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l02-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "registeredPendingFamilies": 4,
+    "coverageAssertion": "Candidate ID completeness only; no semantic parity or runtime claim.",
+    "testsRun": "WRITTEN_NOT_RUN",
+    "authoringHead": "594bd10fc705e720b00a5166a80c72ee3f8d8b3d"
   }
 }

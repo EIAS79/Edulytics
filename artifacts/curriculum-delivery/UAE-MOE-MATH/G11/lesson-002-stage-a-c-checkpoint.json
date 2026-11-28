@@ -4,8 +4,8 @@
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
   "status": "A_C_IN_PROGRESS",
   "stageA": "SOURCE_PAGES_DIRECTLY_REVIEWED_AND_SOURCE_ACTIONS_INVENTORIED",
-  "stageB": "PENDING",
-  "stageC": "PENDING",
+  "stageB": "NATIVE_ARABIC_CANONICAL_AND_RICHV2_AUTHORED_EQUIVALENCE_REVIEW_PENDING",
+  "stageC": "PARTIAL_FOUR_EXACT_FAMILIES_IMPLEMENTED_REGISTERED_LESSON_MAPPING_PENDING",
   "sourceElementDenominatorVerified": true,
   "sourceParityPercent": null,
   "firstIncompleteLessonOrdinal": 2,
@@ -18,7 +18,24 @@
     "instructionalActions": 45,
     "visualFunctions": 11
   },
-  "testsRun": "NOT_RUN",
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "productionRouting": false
+  "productionRouting": false,
+  "candidateCoverage": {
+    "numberedActions": 104,
+    "instructionalActions": 45,
+    "visualFunctions": 11,
+    "workedExamples": 10,
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l02-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "registeredPendingFamilies": 4,
+    "coverageAssertion": "Candidate ID completeness only; no semantic parity or runtime claim."
+  },
+  "authoringHead": "594bd10fc705e720b00a5166a80c72ee3f8d8b3d",
+  "remainingGaps": [
+    "Complete individual source-to-candidate mathematical equivalence and scope review (including cumulative review).",
+    "Extend and map exact contracts for signed/fractional multi-variable distribution, simplification and remaining source-specific tasks; review decimal/radical sign variants.",
+    "Finish per-source digital/manual classification, lesson routing, independent verifier evidence and teacher rubrics; add remaining targeted fixtures without execution.",
+    "Confirm complete native lesson visibility/visual obligations and closure evidence before READY_FOR_STAGE_D; runtime/build/CI evidence reserved for Stage D."
+  ]
 }
