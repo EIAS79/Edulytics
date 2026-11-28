@@ -9,12 +9,12 @@ public sealed class UaeG11UnifiedRealOrderingTests
     const string Code="PED:UAE-MOE-MATH:L11:UNIFIED:01:02";
     static Dictionary<string,int> P(int m)=>new(){{"mode",m},{"a",2},{"b",3},{"c",4},{"d",5},{"e",6},{"g",8}};
     [Theory]
-    [InlineData(0,"2.5","2")]
-    [InlineData(1,"sqrt(7)","sqrt(4)")]
+    [InlineData(0,"2.47","2.5")]
+    [InlineData(1,"sqrt(61010/10000)","sqrt(25/4)")]
     [InlineData(2,"16/5","13/4")]
     [InlineData(3,"√10","sqrt(9)")]
-    [InlineData(4,"5/2","7/3")]
-    [InlineData(5,"sqrt(7)","sqrt(9)")]
+    [InlineData(4,"3.005","3")]
+    [InlineData(5,"sqrt(901/100)","sqrt(9)")]
     public void StrictWitness(int mode,string good,string bad)
     {
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"interval_witness",P(mode),good));

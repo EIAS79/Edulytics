@@ -15,6 +15,7 @@ public sealed class UaeG11UnifiedRealDistributionTests
     [InlineData(3,"27/10x+2/5y","27/10x-2/5y")]
     [InlineData(4,"3/10x-18/5y","3/10x+18/5y")]
     [InlineData(5,"-36x-8y-40z","-36x-8y+40z")]
+    [InlineData(6,"78/5x-77/5y","78/5x+77/5y")]
     public void LinearGoldens(int mode,string good,string bad)
     {
         string f=Prefix+"signed_fractional_distribution";

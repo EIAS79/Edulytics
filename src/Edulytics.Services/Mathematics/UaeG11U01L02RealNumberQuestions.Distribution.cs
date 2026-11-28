@@ -21,13 +21,13 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             &&p.TryGetValue("c",out c)&&p.TryGetValue("d",out d)&&p.TryGetValue("e",out e)&&p.TryGetValue("g",out g)
             &&a is >=2 and <=9 && b is >=2 and <=9 && c is >=2 and <=9
             &&d is >=2 and <=9 && e is >=2 and <=9 && g is >=2 and <=9
-            &&(f==Linear?m is >=0 and <=5:f==Context?m is >=0 and <=7:m==0);
+            &&(f==Linear?m is >=0 and <=6:f==Context?m is >=0 and <=7:m==0);
     }
 
     static Item BuildDistribution(string family,Random r)
     {
         int a=r.Next(2,10),b=r.Next(2,10),c=r.Next(2,10),d=r.Next(2,10),e=r.Next(2,10),g=r.Next(2,10);
-        int m=r.Next(family==Linear?6:family==Context?8:1);
+        int m=r.Next(family==Linear?7:family==Context?8:1);
         var p=new Dictionary<string,int>{{"mode",m},{"a",a},{"b",b},{"c",c},{"d",d},{"e",e},{"g",g}};
         string prompt=family==Linear ? m switch {
             0=>$"بسّط {a}x−{b}y+{c}x−{d}y.",
@@ -35,14 +35,15 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             2=>$"بسّط −{a}({b}x−{c}y)−{d}(−{e}x+{g}y).",
             3=>$"بسّط (1/{a})({b}x+{c}y)+(1/{d})({e}x−{g}y).",
             4=>$"بسّط (1/{a})({b}x−{c}y)−(1/{d})({e}x+{g}y).",
-            _=>$"بسّط −{a}({b}x+{c}y)−{d}({e}x+{g}z)."
+            5=>$"بسّط −{a}({b}x+{c}y)−{d}({e}x+{g}z).",
+            _=>$"بسّط ({b}/{a})({c}x−{e}y)+({g}/{d})({e}x−{c}y)."
         } + " اكتب التعبير المبسط، مستعملًا x وy وz وكسورًا دقيقة مثل 1/2x؛ احذف الحدود الصفرية."
         :family==Multiple?$"إذا كان u={a}x+{b}y، اكتب {c}({a*d}x+{b*d}y) بدلالة u فقط."
         :m switch {
             0=>$"أجر إنجاز كل عمل {a} دراهم. أنجز طالب {b} و{c} و{d} أعمال في ثلاثة أيام. احسب مجموع الدخل بالتوزيع.",
             1=>$"ورشة تستخدم {a} دفعات وزن كل منها {b} وربع kg، و{c} دفعات وزن كل منها {d} ونصف kg. احسب الكتلة الكلية.",
             2=>$"حديقة عرضها {a} m وطولها مقسم إلى {b} m و{c} m. احسب المساحة.",
-            3=>$"مركز فيه {100*e} مشترك. أربع فئات منفصلة نسبها {a}% و{b}% و{c}% و{d}%. احسب العدد الكلي في الفئات.",
+            3=>$"مركز فيه {100*e} مشترك. نسب ثماني فئات منفصلة هي {a}%، 1%، {b}%، 0.5%، {c}%، 0.25%، {d}%، 0.1%. احسب عدد المشتركين في أعلى أربع فئات.",
             4=>$"وجبة دافئة سعرها {a} دراهم. اشتراها الطالب في يوم واحد من الأسبوع الأول ويومين من الثاني. احسب التكلفة.",
             5=>$"ميزانية وجبات 10 أيام هي {3*a+g*b} درهمًا. اشترى 3 وجبات دافئة بسعر {a}، والباردة بسعر {b}. كم وجبة باردة يستطيع شراءها من الباقي بحد أقصى 7 أيام؟",
             6=>$"ميزانية وجبات 10 أيام هي {3*a+g*b} درهمًا. اشترى 3 وجبات دافئة بسعر {a}، والباردة بسعر {b}. في كم يوم يلزم إحضار الوجبة من المنزل إذا اشترى أكبر عدد ممكن من الباردة؟",
@@ -77,7 +78,8 @@ internal static partial class UaeG11U01L02RealNumberQuestions
                 2=>(-a*b+d*e,a*c-d*g,0,1),
                 3=>(b*d+e*a,c*d-g*a,0,a*d),
                 4=>(b*d-e*a,-c*d-g*a,0,a*d),
-                _=>(-a*b-d*e,-a*c,-d*g,1)
+                5=>(-a*b-d*e,-a*c,-d*g,1),
+                _=>(b*c*d+g*e*a,-b*e*d-g*c*a,0,a*d)
             };
             return LinearText(x,y,z,den);
         }
@@ -137,14 +139,15 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             for(int j=0;j<3;j++)
             {
                 long x=j==0?1:0,y=j==1?1:0,z=j==2?1:0;
-                long den=m is 3 or 4?a*d:1;
+                long den=m is 3 or 4 or 6?a*d:1;
                 long v=m switch {
                     0=>a*x-b*y+c*x-d*y,
                     1=>a*(b*x+c*y)+d*(e*x-g*y),
                     2=>-a*(b*x-c*y)-d*(-e*x+g*y),
                     3=>d*(b*x+c*y)+a*(e*x-g*y),
                     4=>d*(b*x-c*y)-a*(e*x+g*y),
-                    _=>-a*(b*x+c*y)-d*(e*x+g*z)
+                    5=>-a*(b*x+c*y)-d*(e*x+g*z),
+                    _=>b*d*(c*x-e*y)+g*a*(e*x-c*y)
                 };
                 if(!EqualCoefficient(t,"xyz"[j],v,den))return false;
             }

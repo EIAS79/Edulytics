@@ -23,8 +23,8 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             ||!p.TryGetValue("a",out a)||!p.TryGetValue("b",out b)||!p.TryGetValue("c",out c))return false;
         if(a is <2 or >20||b is <2 or >20||c is <2 or >20||a==b)return false;
         return family switch {
-            Sets=>m is >=0 and <=10,
-            Inverses=>m is >=0 and <=6,
+            Sets=>m is >=0 and <=12,
+            Inverses=>m is >=0 and <=7,
             RadicalInverses=>m is >=0 and <=1,
             Properties=>m is >=0 and <=9,
             _=>false
@@ -67,12 +67,12 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         return n is >=-100000000 and <=100000000;
     }
     static (int N,int D) InverseInput(int m,int a,int b)=>m switch {
-        0=>(a,1),1=>(-a,1),2=>(a,b),3=>(-a,b),4=>(10*a+3,10),6=>(-10*a-3,10),_=>(0,1)
+        0=>(a,1),1=>(-a,1),2=>(a,b),3=>(-a,b),4=>(10*a+3,10),6=>(-10*a-3,10),7=>(a*b+1,b),_=>(0,1)
     };
     static string SetPrompt(int m,int a,int b)=>m switch {
         0=>$"{a}",1=>"0",2=>$"−{a}",3=>$"{a*b}/{b}",4=>$"{a*b+1}/{b}",
         5=>$"−{a*b+1}/{b}",6=>$"{a}.3",7=>$"{a}.333… (يتكرر الرقم 3)",
-        8=>$"√{a*a}",9=>$"−√{a*a}",_=>$"√{Radicand(a)}"
+        8=>$"√{a*a}",9=>$"−√{a*a}",10=>$"√{Radicand(a)}",11=>$"−{a}.3",_=>"π"
     };
     static string Relation(int m,int a,int b,int c)=>m switch {
         0=>$"({a}×{b})×{c} = {a}×({b}×{c})",
@@ -93,11 +93,11 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         if(!Supports(family))throw new InvalidOperationException("Unknown G11 real-number family");
         int a=r.Next(2,21),b=r.Next(2,21),c=r.Next(2,21);
         if(a==b)b=b==20?19:b+1;
-        int m=r.Next(family==Sets?11:family==Inverses?7:family==RadicalInverses?2:10);
+        int m=r.Next(family==Sets?13:family==Inverses?8:family==RadicalInverses?2:10);
         var p=new Dictionary<string,int>{{"mode",m},{"a",a},{"b",b},{"c",c}};
         string prompt=family switch {
             Sets=>$"صنّف {SetPrompt(m,a,b)} ضمن جميع المجموعات المناسبة. اكتب الرموز مفصولة بفواصل: N (طبيعية تبدأ من 1)، W (كلية)، Z (صحيحة)، Q (نسبية)، I (غير نسبية)، R (حقيقية).",
-            Inverses=>$"أوجد المعكوس الجمعي والضربي للعدد {(m==4?FormattableString.Invariant($"{a}.3"):m==6?FormattableString.Invariant($"−{a}.3"):Frac(InverseInput(m,a,b).N,InverseInput(m,a,b).D))}. اكتب الإجابتين بالترتيب مفصولتين بفاصلة منقوطة؛ اكتب لا يوجد إن لم يوجد المعكوس.",
+            Inverses=>$"أوجد المعكوس الجمعي والضربي للعدد {(m==4?FormattableString.Invariant($"{a}.3"):m==6?FormattableString.Invariant($"−{a}.3"):m==7?FormattableString.Invariant($"{a} و1/{b}"):Frac(InverseInput(m,a,b).N,InverseInput(m,a,b).D))}. اكتب الإجابتين بالترتيب مفصولتين بفاصلة منقوطة؛ اكتب لا يوجد إن لم يوجد المعكوس.",
             RadicalInverses=>$"أوجد المعكوس الجمعي والضربي للعدد {(m==0?"":"−")}√{Radicand(a)}. اكتب الإجابتين بالترتيب مفصولتين بفاصلة منقوطة؛ استعمل الجذر √ أو sqrt().",
             _=>$"حدد الخاصية في العلاقة: {Relation(m,a,b,c)}. اكتب التجميع، التبديل، التوزيع، المعكوس الجمعي، المعكوس الضربي، المحايد أو الانغلاق."
         };
@@ -109,7 +109,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         if(IsDistribution(family)) return SolveDistribution(family,p);
         if(!Read(family,p,out int m,out int a,out int b,out int c))throw new InvalidOperationException("Invalid real number parameters");
         if(family==Sets)return m switch {
-            0 or 3 or 8=>"N,W,Z,Q,R",1=>"W,Z,Q,R",2 or 9=>"Z,Q,R",10=>"I,R",_=>"Q,R"};
+            0 or 3 or 8=>"N,W,Z,Q,R",1=>"W,Z,Q,R",2 or 9=>"Z,Q,R",10 or 12=>"I,R",_=>"Q,R"};
         if(family==Inverses)
         {
             var (n,d)=InverseInput(m,a,b);
@@ -147,11 +147,11 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         if(family==Sets)
         {
             // Derive memberships by arithmetic, not by using Solve's category table.
-            bool irrational=m==10;long n=0,d=1;
+            bool irrational=m is 10 or 12;long n=0,d=1;
             if(!irrational)
             {
                 (n,d)=m switch {0=>(a,1),1=>(0,1),2=>(-a,1),3=>(a*b,b),4=>(a*b+1,b),
-                    5=>(-a*b-1,b),6=>(10*a+3,10),7=>(3*a+1,3),8=>(a,1),_=>(-a,1)};
+                    5=>(-a*b-1,b),6=>(10*a+3,10),7=>(3*a+1,3),8=>(a,1),9=>(-a,1),_=>(-10*a-3,10)};
             }
             var expected=new HashSet<string>(StringComparer.Ordinal){"R"};
             if(irrational)expected.Add("I");

@@ -20,6 +20,8 @@ public sealed class UaeG11UnifiedRealNumberTests
     [InlineData(8,"N,W,Z,Q,R","I,R")]
     [InlineData(9,"Z,Q,R","N,W,Z,Q,R")]
     [InlineData(10,"I,R","Q,R")]
+    [InlineData(11,"Q,R","Z,Q,R")]
+    [InlineData(12,"I,R","Q,R")]
     public void CompleteMembership(int m,string good,string bad)
     {
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"number_sets",P(m),good));
@@ -33,6 +35,8 @@ public sealed class UaeG11UnifiedRealNumberTests
     [InlineData(3,"4/5;-5/4","4/5;5/4")]
     [InlineData(4,"-4.3;10/43","-4.3;0.23")]
     [InlineData(5,"0;لا يوجد","0;1/0")]
+    [InlineData(6,"4.3;-10/43","4.3;10/43")]
+    [InlineData(7,"-21/5;5/21","-21/5;21/5")]
     public void ExactRationalInverses(int m,string good,string bad)
     {
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"rational_inverses",P(m),good));

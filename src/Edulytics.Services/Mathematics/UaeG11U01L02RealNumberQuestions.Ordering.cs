@@ -56,8 +56,8 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         }
         else if(family==Witness)
         {
-            string interval=m/2 switch {
-                0=>$"{a}.0 و{a}.9",1=>"π و13/4",_=>$"{a}.333… (يتكرر 3) و{a}.9"
+            string interval=(m/2) switch {
+                0=>$"{a}.45 و{a}.5",1=>"π و13/4",_=>$"{a}.999… (يتكرر 9) و{a+1}.01"
             };
             prompt=$"أعط عددًا {(m%2==0?"نسبيًا (كسر أو عشري منته)":"غير نسبي في صورة جذر تربيعي لعدد نسبي موجب، مثل sqrt(2/3) أو √7") } يقع حصرًا بين {interval}.";
         }
@@ -66,7 +66,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             string scenario=m switch {
                 0=>$"أجر كل تصميم {a} دراهم؛ أنجزت طالبة {b} و{c} و{d} تصاميم في ثلاثة أيام.",
                 1=>$"مستطيل عرضه {a} وطوله مقسم إلى {b} و{c}.",
-                2=>$"عدد المشتركين {100*e}، ونسب أربع فئات منفصلة {a}% و{b}% و{c}% و{d}%.",
+                2=>$"عدد المشتركين {100*e}، ونسب ثماني فئات منفصلة {a}%، 1%، {b}%، 0.5%، {c}%، 0.25%، {d}%، 0.1%. المطلوب أعلى أربع فئات.",
                 3=>$"سعر الوجبة {a} دراهم؛ اشترى طالب وجبة في الأسبوع الأول ووجبتين في الثاني.",
                 _=>$"سعر الدفتر {a} ونصف درهم، وطلبت ثلاث مجموعات {b} و{c} و{d} دفاتر."
             };
@@ -83,7 +83,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             var perm=Permutation(m);return string.Join(",",Enumerable.Range(0,8).Select(rank=>((char)('A'+Array.IndexOf(perm,rank))).ToString()));
         }
         if(f==Witness)return m switch {
-            0 or 4=>Frac(2*a+1,2),1 or 5=>$"sqrt({a*a+a+1})",2=>"16/5",_=>"√10"
+            0=>Frac(100*a+47,100),1=>$"sqrt({(100*a+47)*(100*a+47)+1}/10000)",2=>"16/5",3=>"√10",4=>Frac(1000*(a+1)+5,1000),_=>$"sqrt({100*(a+1)*(a+1)+1}/100)"
         };
         var k=Factor(m,a,e);var terms=Terms(m,a,b,c,d,e,g);
         string factor=Frac(k.N,k.D);
@@ -133,7 +133,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
     static bool WitnessBounds(int m,int a,BigInteger n,BigInteger d,bool squared)
     {
         if(n<=0||d<=0)return false;
-        (long ln,long ld,long un,long ud)=m/2 switch {0=>(a,1,10*a+9,10),1=>(0,1,13,4),_=>(3*a+1,3,10*a+9,10)};
+        (long ln,long ld,long un,long ud)=(m/2) switch {0=>(100*a+45,100,10*a+5,10),1=>(0,1,13,4),_=>(a+1,1,100*(a+1)+1,100)};
         BigInteger lowN=ln,lowD=ld;
         if(m/2==1){lowN=BigInteger.Parse("31415926535897932384626433833",CultureInfo.InvariantCulture);lowD=BigInteger.Pow(10,28);}
         BigInteger hiN=un,hiD=ud;
