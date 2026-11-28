@@ -6,7 +6,7 @@
   "academicLanguage": "ar",
   "direction": "rtl",
   "title": "خواص الأعداد الحقيقية",
-  "status": "STAGE_B_AUTHORING_CANDIDATE_NOT_CLOSED",
+  "status": "ORIGINAL_ARABIC_STAGE_B_AUTHORED_PENDING_D",
   "objectives": [
     "تصنيف الأعداد الحقيقية ضمن جميع مجموعاتها",
     "استعمال خواص الأعداد الحقيقية لإيجاد قيم التعابير وتبسيطها"
@@ -70,7 +70,12 @@
       "prompt": "صنّف 37 ضمن جميع المجموعات المناسبة.",
       "answer": "N,W,Z,Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "37 صحيح موجب.",
+        "ينتمي إلى N ثم W ثم Z.",
+        "كل صحيح نسبي وحقيقي: N,W,Z,Q,R."
+      ]
     },
     {
       "id": "2",
@@ -78,7 +83,12 @@
       "prompt": "صنّف 11/6.",
       "answer": "Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "11/6 حاصل قسمة صحيحين ومقامه غير صفري.",
+        "11 ليس من مضاعفات 6، فلا ينتمي إلى Z أو W أو N.",
+        "إذن Q,R."
+      ]
     },
     {
       "id": "3",
@@ -86,7 +96,12 @@
       "prompt": "صنّف √13.",
       "answer": "I,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "3²<13<4².",
+        "13 ليس مربعًا كاملًا، فجذره غير نسبي.",
+        "ينتمي إلى I,R فقط."
+      ]
     },
     {
       "id": "4",
@@ -94,7 +109,12 @@
       "prompt": "صنّف −19.",
       "answer": "Z,Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−19 عدد صحيح سالب.",
+        "يكتب −19/1، فهو نسبي.",
+        "Z,Q,R؛ ليس كليًا أو طبيعيًا."
+      ]
     },
     {
       "id": "5",
@@ -102,7 +122,12 @@
       "prompt": "ما الخاصية في (3×7)×2=3×(7×2)؟",
       "answer": "التجميع في الضرب",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "العوامل هي 3 و7 و2 في الطرفين.",
+        "تغير موضع الأقواس فقط.",
+        "التجميع في الضرب."
+      ]
     },
     {
       "id": "6",
@@ -110,7 +135,12 @@
       "prompt": "ما الخاصية في 5(12−3)=60−15؟",
       "answer": "التوزيع على الطرح",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "القوس يحوي طرحًا.",
+        "5×12−5×3=60−15.",
+        "هذه خاصية التوزيع على الطرح."
+      ]
     },
     {
       "id": "7",
@@ -118,7 +148,12 @@
       "prompt": "ما الخاصية في 17+29=29+17؟",
       "answer": "التبديل في الجمع",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الحدان 17 و29 لم يتغيرا.",
+        "تبدل ترتيبهما.",
+        "التبديل في الجمع."
+      ]
     },
     {
       "id": "8",
@@ -126,7 +161,12 @@
       "prompt": "ما الخاصية في (7+4)×3=21+12؟",
       "answer": "التوزيع من اليمين",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عامل 3 على يمين القوس.",
+        "نضرب كل حد في 3: 7×3+4×3.",
+        "التوزيع من اليمين."
+      ]
     },
     {
       "id": "9",
@@ -134,7 +174,12 @@
       "prompt": "أوجد المعكوس الجمعي والضربي للعدد −11.",
       "answer": "11؛ −1/11",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المعكوس الجمعي يغير الإشارة: 11.",
+        "المعكوس الضربي لـ−11/1 هو −1/11.",
+        "−11+11=0؛ (−11)(−1/11)=1."
+      ]
     },
     {
       "id": "10",
@@ -142,7 +187,12 @@
       "prompt": "أوجد المعكوسين للعدد 7/12.",
       "answer": "−7/12؛ 12/7",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−7/12 يلغي 7/12 عند الجمع.",
+        "اقلب الكسر: 12/7.",
+        "تحقق: الجمع 0، والضرب 84/84=1."
+      ]
     },
     {
       "id": "11",
@@ -150,7 +200,12 @@
       "prompt": "أوجد المعكوسين للعدد 2.4.",
       "answer": "−2.4؛ 5/12",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "2.4=12/5.",
+        "المعكوس الجمعي −12/5=−2.4؛ المقلوب 5/12.",
+        "(12/5)(5/12)=1."
+      ]
     },
     {
       "id": "12",
@@ -158,7 +213,12 @@
       "prompt": "أوجد المعكوسين للعدد √7.",
       "answer": "−√7؛ √7/7",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المعكوس الجمعي −√7.",
+        "المقلوب 1/√7؛ اضرب البسط والمقام في √7.",
+        "√7/7؛ حاصل الضرب 7/7=1."
+      ]
     },
     {
       "id": "13a",
@@ -166,7 +226,12 @@
       "prompt": "تتقاضى طالبة 18 درهمًا لكل تصميم رقمي. أعداد التصاميم خلال سبعة أيام: 2،3،1،4،2،3،1. اكتب تعبير الدخل.",
       "answer": "18(2+3+1+4+2+3+1)",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "معدل الأجر ثابت 18 درهمًا للتصميم.",
+        "المجموع الأسبوعي 2+3+1+4+2+3+1.",
+        "اضرب المجموع في المعدل: 18(2+3+1+4+2+3+1)."
+      ]
     },
     {
       "id": "13b",
@@ -174,15 +239,25 @@
       "prompt": "احسب الدخل بالتوزيع.",
       "answer": "18×16=288 درهمًا؛ ومجموع الأجور اليومية 36+54+18+72+36+54+18=288",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع 18 على الأعداد السبعة.",
+        "36+54+18+72+36+54+18.",
+        "المجموع 288؛ أو 18×16."
+      ]
     },
     {
       "id": "13c",
       "sourceElementId": "G11-002-T2-Q13c",
-      "prompt": "هل يكفي دخل 288 درهمًا لشراء جهاز ثمنه 320؟ علل.",
-      "answer": "لا؛ ينقصها 32 درهمًا.",
+      "prompt": "تدخر الطالبة جميع أرباحها لشراء جهاز ثمنه 320 درهمًا. متى تتوقع أن تجمع ثمنه إذا تكرر جدول الأسبوع؟ هل التقدير معقول؟ علّل.",
+      "answer": "في اليوم الأول من الأسبوع الثاني إذا تكررت الوتيرة: 288+36=324 درهمًا؛ والتقدير مشروط باستمرار العمل والادخار.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "بعد الأسبوع لديها 288 وينقصها 32.",
+        "لو تكرر أول يوم، يضيف تصميمان 36 درهمًا.",
+        "324≥320؛ يوم أول من الأسبوع الثاني بشرط ثبات الوتيرة والادخار."
+      ]
     },
     {
       "id": "14",
@@ -190,7 +265,12 @@
       "prompt": "بسّط 3(2x+5y)+4(3x−2y).",
       "answer": "18x+7y",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "3(2x+5y)=6x+15y.",
+        "4(3x−2y)=12x−8y.",
+        "(6+12)x+(15−8)y=18x+7y."
+      ]
     },
     {
       "id": "15",
@@ -198,7 +278,12 @@
       "prompt": "بسّط 5(4a+3b)−2(6a+7b).",
       "answer": "8a+b",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "5(4a+3b)=20a+15b.",
+        "−2(6a+7b)=−12a−14b.",
+        "8a+b."
+      ]
     },
     {
       "id": "16",
@@ -206,7 +291,12 @@
       "prompt": "بسّط −3(5c−2d)−4(−c+3d).",
       "answer": "−11c−6d",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−3(5c−2d)=−15c+6d.",
+        "−4(−c+3d)=4c−12d.",
+        "−11c−6d."
+      ]
     },
     {
       "id": "17",
@@ -214,7 +304,12 @@
       "prompt": "بسّط −4(2x−3y)−5(−x−2y).",
       "answer": "−3x+22y",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−4(2x−3y)=−8x+12y.",
+        "−5(−x−2y)=5x+10y.",
+        "−3x+22y."
+      ]
     },
     {
       "id": "18",
@@ -222,7 +317,12 @@
       "prompt": "صنّف −7/5.",
       "answer": "Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−7/5 كسر مقامه غير صفري.",
+        "7 لا يقبل القسمة على 5 دون باق.",
+        "Q,R فقط."
+      ]
     },
     {
       "id": "19",
@@ -230,7 +330,12 @@
       "prompt": "صنّف −6.25.",
       "answer": "Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−6.25=−625/100=−25/4.",
+        "ليست قيمة صحيحة.",
+        "Q,R."
+      ]
     },
     {
       "id": "20",
@@ -238,7 +343,12 @@
       "prompt": "صنّف √49.",
       "answer": "N,W,Z,Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "√49=7.",
+        "7 صحيح موجب ينتمي إلى N,W,Z.",
+        "وبالتالي Q,R."
+      ]
     },
     {
       "id": "21",
@@ -246,7 +356,12 @@
       "prompt": "صنّف 0.232323… حيث يتكرر 23.",
       "answer": "Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ليكن u=0.232323…؛ 100u=23.232323…",
+        "99u=23؛ u=23/99.",
+        "Q,R."
+      ]
     },
     {
       "id": "22",
@@ -254,7 +369,12 @@
       "prompt": "صنّف 24/8.",
       "answer": "N,W,Z,Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "24/8=3.",
+        "3 صحيح موجب: N,W,Z.",
+        "Q,R أيضًا."
+      ]
     },
     {
       "id": "23",
@@ -262,7 +382,12 @@
       "prompt": "صنّف −√169.",
       "answer": "Z,Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−√169=−13.",
+        "عدد صحيح سالب يكتب −13/1.",
+        "Z,Q,R."
+      ]
     },
     {
       "id": "24",
@@ -270,7 +395,12 @@
       "prompt": "صنّف 35/5.",
       "answer": "N,W,Z,Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "35/5=7.",
+        "7 طبيعي وكلي وصحيح.",
+        "N,W,Z,Q,R."
+      ]
     },
     {
       "id": "25",
@@ -278,7 +408,12 @@
       "prompt": "صنّف √19.",
       "answer": "I,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "4²<19<5².",
+        "√19 غير نسبي لأن 19 غير مربع كامل.",
+        "I,R."
+      ]
     },
     {
       "id": "26",
@@ -286,7 +421,12 @@
       "prompt": "ما الخاصية في −9t+9t=0؟",
       "answer": "المعكوس الجمعي",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−9t و9t حدان متعاكسان.",
+        "مجموع المعاملين −9+9=0.",
+        "المعكوس الجمعي."
+      ]
     },
     {
       "id": "27",
@@ -294,7 +434,12 @@
       "prompt": "ما الخاصية في 4√3+9√3=(4+9)√3؟",
       "answer": "التوزيع العكسي",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الجذر √3 عامل مشترك.",
+        "أخرج العامل: (4+9)√3.",
+        "خاصية التوزيع العكسي."
+      ]
     },
     {
       "id": "28",
@@ -302,7 +447,12 @@
       "prompt": "ما الخاصية في (13+4)+8=13+(4+8)؟",
       "answer": "التجميع في الجمع",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الأعداد 13 و4 و8 في نفس الترتيب.",
+        "انتقلت الأقواس من الأولين إلى الأخيرين.",
+        "التجميع في الجمع."
+      ]
     },
     {
       "id": "29",
@@ -310,7 +460,12 @@
       "prompt": "ما الخاصية في (7/9)(9/7)=1؟",
       "answer": "المعكوس الضربي",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الكسر الثاني مقلوب الأول.",
+        "7×9/(9×7)=1.",
+        "المعكوس الضربي."
+      ]
     },
     {
       "id": "30",
@@ -318,7 +473,12 @@
       "prompt": "أوجد المعكوسين للعدد −14.",
       "answer": "14؛ −1/14",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المعكوس الجمعي للعدد −14 هو 14.",
+        "اكتب −14/1 ثم اقلبه: −1/14.",
+        "تحقق من الجمع 0 والضرب 1."
+      ]
     },
     {
       "id": "31",
@@ -326,7 +486,12 @@
       "prompt": "أوجد المعكوسين للعدد 4.8.",
       "answer": "−4.8؛ 5/24",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "4.8=24/5.",
+        "المعكوس الجمعي −4.8 والمقلوب 5/24.",
+        "(24/5)(5/24)=1."
+      ]
     },
     {
       "id": "32",
@@ -334,7 +499,12 @@
       "prompt": "أوجد المعكوسين للعدد −0.4.",
       "answer": "0.4؛ −5/2",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−0.4=−2/5.",
+        "المعكوس الجمعي 0.4 والمقلوب −5/2.",
+        "(−2/5)(−5/2)=1."
+      ]
     },
     {
       "id": "33",
@@ -342,7 +512,12 @@
       "prompt": "أوجد المعكوسين للعدد 11/15.",
       "answer": "−11/15؛ 15/11",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "معكوس 11/15 جمعيًا −11/15.",
+        "معكوسه ضربيا 15/11.",
+        "165/165=1."
+      ]
     },
     {
       "id": "34",
@@ -350,7 +525,12 @@
       "prompt": "أوجد المعكوسين للعدد −5/12.",
       "answer": "5/12؛ −12/5",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "معكوس −5/12 جمعيًا 5/12.",
+        "معكوسه ضربيا −12/5.",
+        "60/60=1."
+      ]
     },
     {
       "id": "35",
@@ -358,7 +538,12 @@
       "prompt": "أوجد المعكوسين للعدد √10.",
       "answer": "−√10؛ √10/10",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المعكوس الجمعي −√10.",
+        "المعكوس الضربي 1/√10=√10/10.",
+        "√10×√10/10=1."
+      ]
     },
     {
       "id": "36a",
@@ -366,7 +551,12 @@
       "prompt": "تحتاج ورشة إلى أربع دفعات، كل منها 1¾ kg من مسحوق، وثلاث دفعات كل منها 2¼ kg من مسحوق آخر. احسب الكتلة الكلية.",
       "answer": "4(7/4)+3(9/4)=55/4=13¾ kg",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "1¾=7/4 و2¼=9/4.",
+        "4×7/4+3×9/4=7+27/4.",
+        "55/4=13¾ kg."
+      ]
     },
     {
       "id": "36b",
@@ -374,7 +564,12 @@
       "prompt": "أوجد الكتلة ذهنيًا وبيّن خواص الحساب.",
       "answer": "4(1+3/4)=4+3=7؛ 3(2+1/4)=6+3/4؛ بالتوزيع والتجميع يصبح المجموع 13¾.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع 4(1+3/4)=4+3.",
+        "وزّع 3(2+1/4)=6+3/4.",
+        "بالتجميع والتبديل: 4+3+6+3/4=13¾."
+      ]
     },
     {
       "id": "37",
@@ -382,7 +577,12 @@
       "prompt": "بسّط 6b−4c+7b+2c.",
       "answer": "13b−2c",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اجمع حدود b: 6b+7b.",
+        "اجمع حدود c: −4c+2c.",
+        "13b−2c."
+      ]
     },
     {
       "id": "38",
@@ -390,7 +590,12 @@
       "prompt": "بسّط −3a+8d−4a−2d.",
       "answer": "−7a+6d",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−3a−4a=−7a.",
+        "8d−2d=6d.",
+        "−7a+6d."
+      ]
     },
     {
       "id": "39",
@@ -398,7 +603,12 @@
       "prompt": "بسّط 2(5x−3y)+7(2x+y).",
       "answer": "24x+y",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "2(5x−3y)=10x−6y.",
+        "7(2x+y)=14x+7y.",
+        "24x+y."
+      ]
     },
     {
       "id": "40",
@@ -406,7 +616,12 @@
       "prompt": "بسّط 4(7a−2b)−3(6a+5b).",
       "answer": "10a−23b",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "4(7a−2b)=28a−8b.",
+        "−3(6a+5b)=−18a−15b.",
+        "10a−23b."
+      ]
     },
     {
       "id": "41",
@@ -414,7 +629,12 @@
       "prompt": "بسّط −4(−2g+3k)−5(−g+2k).",
       "answer": "13g−22k",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−4(−2g+3k)=8g−12k.",
+        "−5(−g+2k)=5g−10k.",
+        "13g−22k."
+      ]
     },
     {
       "id": "42",
@@ -422,7 +642,12 @@
       "prompt": "بسّط −3(8x+5z)−2(3x−4z).",
       "answer": "−30x−7z",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−3(8x+5z)=−24x−15z.",
+        "−2(3x−4z)=−6x+8z.",
+        "−30x−7z."
+      ]
     },
     {
       "id": "43a",
@@ -430,7 +655,12 @@
       "prompt": "حديقة مستطيلة عرضها 12 m وطولها مقسّم إلى 18 m و7 m. اكتب مساحتها بصورتين مكافئتين.",
       "answer": "12(18+7)=12×18+12×7",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "العرض المشترك 12 m.",
+        "المساحة الكلية 12(18+7).",
+        "التوزيع يعطي 12×18+12×7؛ التعبيران متكافئان."
+      ]
     },
     {
       "id": "43b",
@@ -438,15 +668,25 @@
       "prompt": "احسب مساحة الحديقة.",
       "answer": "300 m²",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الطول الكلي 25 m.",
+        "12×25=300.",
+        "أو 216+84=300 m²."
+      ]
     },
     {
       "id": "44a",
       "sourceElementId": "G11-002-T2-Q44a",
-      "prompt": "مركز يضم 2500 مشترك: القراءة 18%، الرسم 14%، البرمجة 9%، الموسيقى 7% (فئات منفصلة). اكتب تعبيرين لعدد مشتركي الفئات الأربع.",
+      "prompt": "مركز يضم 2500 مشترك. النسب المقربة لثماني فئات منفصلة: القراءة 18%، الشطرنج 3%، الرسم 14%، المسرح 4%، البرمجة 9%، الخط 2%، الموسيقى 7%، التصوير 5%. اكتب تعبيرين للعدد في أعلى أربع فئات.",
       "answer": "2500(0.18+0.14+0.09+0.07)=2500×0.18+2500×0.14+2500×0.09+2500×0.07",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "رتّب النسب: 18،14،9،7 أعلى أربع قيم.",
+        "حوّلها إلى 0.18،0.14،0.09،0.07.",
+        "اضرب مجموعها في 2500 أو وزّع 2500 على الأربع."
+      ]
     },
     {
       "id": "44b",
@@ -454,7 +694,12 @@
       "prompt": "احسب عدد المشتركين المقدّر إذا كانت النسب مقربة.",
       "answer": "1200 تقريبًا؛ لأن النسب المئوية قد تكون مقربة.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "0.18+0.14+0.09+0.07=0.48.",
+        "2500×0.48=1200.",
+        "العدد تقديري لأن نسب المدخلات مقربة."
+      ]
     },
     {
       "id": "45a",
@@ -462,7 +707,12 @@
       "prompt": "ميزانية وجبات 50 درهمًا لعشرة أيام. وجبة دافئة 7 دراهم وباردة 4. اشترى الطالب الدافئة في يومين من الأسبوع الأول وثلاثة من الثاني. ما التكلفة؟",
       "answer": "7(2+3)=35 درهمًا",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عدد الوجبات الدافئة 2+3=5.",
+        "وزّع 7(2+3)=14+21.",
+        "35 درهمًا."
+      ]
     },
     {
       "id": "45b",
@@ -470,7 +720,12 @@
       "prompt": "كم وجبة باردة يستطيع شراءها من الباقي بحد أقصى خمسة أيام متبقية؟",
       "answer": "الباقي 15؛ min(5,⌊15/4⌋)=3",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المبلغ الباقي 50−35=15.",
+        "15÷4=3 والباقي 3 دراهم.",
+        "3 وجبات باردة؛ 3≤5 أيام متبقية."
+      ]
     },
     {
       "id": "45c",
@@ -478,23 +733,38 @@
       "prompt": "في كم يوم من العشرة يحتاج إلى إحضار وجبة من المنزل؟",
       "answer": "10−5−3=2",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اشترى 5 دافئة و3 باردة.",
+        "إجمالي أيام الشراء 8.",
+        "10−8=2 يومان."
+      ]
     },
     {
       "id": "46",
       "sourceElementId": "G11-002-T2-Q46",
-      "prompt": "بسّط (2/3)(6x+9y)+(1/2)(4x−6y).",
-      "answer": "6x+3y",
+      "prompt": "بسّط (2/3)(5x+8y)+(1/2)(4x−3y).",
+      "answer": "(16/3)x+(23/6)y",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "التوزيع: (10/3)x+(16/3)y+2x−(3/2)y.",
+        "معامل x: 10/3+2=16/3.",
+        "معامل y: 16/3−3/2=23/6."
+      ]
     },
     {
       "id": "47",
       "sourceElementId": "G11-002-T2-Q47",
-      "prompt": "بسّط (3/4)(8c−12d)−(1/3)(9c+6d).",
-      "answer": "3c−11d",
+      "prompt": "بسّط (2/5)(7c−9d)+(3/4)(5c−6d).",
+      "answer": "(131/20)c−(81/10)d",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "التوزيع: (14/5)c−(18/5)d+(15/4)c−(18/4)d.",
+        "معامل c: 56/20+75/20=131/20.",
+        "معامل d: −36/10−45/10=−81/10."
+      ]
     },
     {
       "id": "48",
@@ -502,7 +772,12 @@
       "prompt": "بسّط −2(7a+4b)−3(5a−6b).",
       "answer": "−29a+10b",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−2(7a+4b)=−14a−8b.",
+        "−3(5a−6b)=−15a+18b.",
+        "−29a+10b."
+      ]
     },
     {
       "id": "49",
@@ -510,7 +785,12 @@
       "prompt": "بسّط 4(2x−y+3z)−3(x+2y−z).",
       "answer": "5x−10y+15z",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "4(2x−y+3z)=8x−4y+12z.",
+        "−3(x+2y−z)=−3x−6y+3z.",
+        "5x−10y+15z."
+      ]
     },
     {
       "id": "50a",
@@ -518,7 +798,12 @@
       "prompt": "خياط يصنع قطعتين طول كل منهما 2½ m وثلاث قطع طول كل منها 1¾ m. احسب كمية القماش.",
       "answer": "2×5/2+3×7/4=41/4=10¼ m",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "2½=5/2 و1¾=7/4.",
+        "2×5/2+3×7/4=5+21/4.",
+        "41/4=10¼ m."
+      ]
     },
     {
       "id": "50b",
@@ -526,15 +811,25 @@
       "prompt": "بيّن طريقة حساب ذهني باستعمال الخواص.",
       "answer": "2(2+1/2)=5؛ 3(1+3/4)=3+9/4=5¼؛ المجموع 10¼ بالتوزيع والتجميع.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "2(2+1/2)=4+1=5.",
+        "3(1+3/4)=3+9/4=5¼.",
+        "بالتجميع نجمع 5+5¼=10¼."
+      ]
     },
     {
       "id": "51a",
       "sourceElementId": "G11-002-T2-Q51a",
-      "prompt": "صنّف الأعداد −√5، 4، −12/3، 2.75، π، 0، 5/8، √81 ضمن جميع مجموعاتها.",
+      "prompt": "أنشئ جدولًا للأعداد −√5، 4، −12/3، 2.75، π، 0، 5/8، √81، وضع علامة لكل مجموعة ينتمي إليها العدد: N,W,Z,Q,I,R.",
       "answer": "−√5:I,R؛ 4:N,W,Z,Q,R؛ −4:Z,Q,R؛ 2.75:Q,R؛ π:I,R؛ 0:W,Z,Q,R؛ 5/8:Q,R؛ 9:N,W,Z,Q,R",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "بسّط −12/3=−4 و√81=9.",
+        "حدّد الطبيعي والكلي والصحيح ثم النسبي؛ −√5 وπ غير نسبيين.",
+        "املأ جدول الانتماء؛ كل عدد يحمل R، ولا عدد يحمل Q وI معًا."
+      ]
     },
     {
       "id": "51b",
@@ -542,7 +837,12 @@
       "prompt": "رتب الأعداد السابقة بعد التحويل العشري عند الحاجة.",
       "answer": "−4 < −√5≈−2.236 < 0 < 0.625 < 2.75 < π≈3.142 < 4 < 9",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−√5≈−2.236؛ 5/8=0.625؛ π≈3.142.",
+        "قارن الصحيح أولًا ثم القيم العشرية.",
+        "−4<−√5<0<5/8<2.75<π<4<9."
+      ]
     },
     {
       "id": "51c",
@@ -550,7 +850,12 @@
       "prompt": "مثّل الأعداد الثمانية على خط أعداد من −5 إلى 10، مع تمييز التقريب.",
       "answer": "نقاط −4، −2.236 تقريبًا، 0، 0.625، 2.75، 3.142 تقريبًا، 4، 9 وفق ترتيبها.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ارسم محورًا من −5 إلى 10 بفواصل متساوية.",
+        "ضع −4 و0 و4 و9 في مواضعها؛ 5/8 و2.75 بين الصحيحين.",
+        "ضع −√5 عند −2.236 تقريبًا وπ عند 3.142 تقريبًا، مع الرمزين الدقيقين."
+      ]
     },
     {
       "id": "51d",
@@ -558,7 +863,12 @@
       "prompt": "لماذا تساعد الصورة العشرية في ترتيب تلك القيم؟",
       "answer": "توحّد مقياس المقارنة مع الانتباه إلى الدقة الكافية وعدم اعتبار التقريب مساواة دقيقة.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أصل −√5 و5/8 وπ مختلف.",
+        "الصورة العشرية توفر مقياس مقارنة مشتركًا.",
+        "نحتاج دقة كافية؛ التقريب ليس مساواة تامة."
+      ]
     },
     {
       "id": "52a",
@@ -566,7 +876,12 @@
       "prompt": "متجر يبيع كل دفتر بـ8.75 درهم. طلبت ثلاث مجموعات 4 و2 و6 دفاتر. اكتب التعبير بطريقتين.",
       "answer": "8.75(4+2+6)=8.75×4+8.75×2+8.75×6",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "السعر المشترك 8.75 درهمًا للدفتر.",
+        "عدد الدفاتر 4+2+6.",
+        "8.75(4+2+6)=8.75×4+8.75×2+8.75×6."
+      ]
     },
     {
       "id": "52b",
@@ -574,7 +889,12 @@
       "prompt": "احسب إجمالي البيع.",
       "answer": "105 دراهم",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عدد الدفاتر 12.",
+        "8.75×12=105.",
+        "أو 35+17.5+52.5=105."
+      ]
     },
     {
       "id": "53",
@@ -582,7 +902,12 @@
       "prompt": "أي عدد يختلف عن البقية: √18، √25، √22، √30؟ علل.",
       "answer": "√25=5 نسبي وطبيعي؛ البقية جذور صحيحة غير مربعة كاملة وهي غير نسبية.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "√25=5، عدد نسبي.",
+        "18 و22 و30 ليست مربعات كاملة.",
+        "√25 وحده نسبي؛ البقية غير نسبية."
+      ]
     },
     {
       "id": "54",
@@ -590,15 +915,25 @@
       "prompt": "إذا كان u=8p+12q فاكتب 6(16p+24q) بدلالة u.",
       "answer": "12u لأن 16p+24q=2u",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "16p+24q=2(8p+12q).",
+        "حسب التعريف 8p+12q=u.",
+        "6×2u=12u."
+      ]
     },
     {
       "id": "55",
       "sourceElementId": "G11-002-T2-Q55",
-      "prompt": "طالب كتب −5(2x+3y)=−10x+15y. صحح الحل وفسّر.",
-      "answer": "−10x−15y؛ يجب ضرب الحدين في −5.",
+      "prompt": "يقارن طالبان التعبير 4(3x−2y)−3(y+2x). الأول كتب 12x−8y−3y+6x=18x−11y. الثاني كتب 12x−8y−3x−6x=3x−8y. هل أحدهما صحيح؟ فسّر وصحّح.",
+      "answer": "كلاهما خاطئ؛ الصحيح 12x−8y−3y−6x=6x−11y.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الطالب الأول أخطأ في إشارة −3×2x.",
+        "الثاني بدّل y إلى x في −3y.",
+        "التوزيع الصحيح 12x−8y−3y−6x=6x−11y."
+      ]
     },
     {
       "id": "56",
@@ -606,7 +941,12 @@
       "prompt": "العبارة: كل عدد غير نسبي ينتج من جذر تربيعي لعدد صحيح غير سالب. هل هي دائمًا أم أحيانًا أم أبدًا؟ علل.",
       "answer": "أحيانًا؛ √2 مثال، وπ لا يساوي جذر عدد صحيح لأن π² بين 9 و10.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "√2 غير نسبي وهو جذر عدد صحيح.",
+        "π غير نسبي لكن π² بين 9 و10، فليس جذر عدد صحيح.",
+        "العبارة صحيحة أحيانًا فقط."
+      ]
     },
     {
       "id": "57",
@@ -614,23 +954,38 @@
       "prompt": "هل الأعداد غير النسبية منغلقة تحت الضرب؟ قدم مثالًا مضادًا.",
       "answer": "لا؛ √3×√3=3 نسبي.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "√3 عدد غير نسبي.",
+        "√3×√3=3.",
+        "3 نسبي، ومثال مضاد واحد ينفي الانغلاق."
+      ]
     },
     {
       "id": "58a",
       "sourceElementId": "G11-002-T2-Q58a",
-      "prompt": "أعط عددًا نسبيًا بين 1.7 و1.8.",
-      "answer": "1.75",
+      "prompt": "أعط عددًا نسبيًا بين 3.45 و3.5.",
+      "answer": "3.47",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "3.45=345/100 و3.5=350/100.",
+        "اختر 347/100.",
+        "345<347<350؛ إذن 3.47 نسبي داخل الفترة."
+      ]
     },
     {
       "id": "58b",
       "sourceElementId": "G11-002-T2-Q58b",
-      "prompt": "أعط عددًا غير نسبي بين 1.7 و1.8.",
-      "answer": "√3≈1.732",
+      "prompt": "أعط عددًا غير نسبي بين 3.45 و3.5.",
+      "answer": "√12≈3.4641",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "3.45²=11.9025 و3.5²=12.25.",
+        "11.9025<12<12.25.",
+        "√12 غير نسبي و3.45<√12<3.5."
+      ]
     },
     {
       "id": "59a",
@@ -638,7 +993,12 @@
       "prompt": "أعط عددًا نسبيًا بين π و13/4.",
       "answer": "3.2",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "π≈3.14159 و13/4=3.25.",
+        "اختر 16/5=3.2.",
+        "π<3.2<3.25."
+      ]
     },
     {
       "id": "59b",
@@ -646,23 +1006,38 @@
       "prompt": "أعط عددًا غير نسبي بين π و13/4.",
       "answer": "√10≈3.162",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "π²≈9.8696 و(13/4)²=10.5625.",
+        "9.8696<10<10.5625.",
+        "√10 غير نسبي ويقع داخل الفترة."
+      ]
     },
     {
       "id": "60a",
       "sourceElementId": "G11-002-T2-Q60a",
-      "prompt": "أعط عددًا نسبيًا بين 0.777… (7 دوري) و0.82.",
-      "answer": "0.8",
+      "prompt": "أعط عددًا نسبيًا بين 2.999… (يتكرر 9) و3.02.",
+      "answer": "3.01؛ لأن 2.999…=3.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "إذا u=2.999… فإن 10u−u=27؛ u=3.",
+        "اختر 3.01=301/100.",
+        "3<3.01<3.02."
+      ]
     },
     {
       "id": "60b",
       "sourceElementId": "G11-002-T2-Q60b",
-      "prompt": "أعط عددًا غير نسبي بينهما.",
-      "answer": "√(2/3)≈0.8165",
+      "prompt": "أعط عددًا غير نسبي بين 2.999… و3.02.",
+      "answer": "√(901/100)≈3.001666؛ يقع بين 3 و3.02.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "2.999…=3.",
+        "3²=9<9.01<3.02²=9.1204.",
+        "√(901/100) غير نسبي لأن 901 ليس مربعًا كاملًا؛ يقع بين الطرفين."
+      ]
     },
     {
       "id": "61",
@@ -670,7 +1045,12 @@
       "prompt": "فسر بمثال لماذا لا يصح التبديل في الطرح أو القسمة.",
       "answer": "9−3=6 بينما 3−9=−6؛ 12/4=3 بينما 4/12=1/3.",
       "assessmentScope": "CORE_LESSON",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "جرّب الطرح: 9−3=6 و3−9=−6.",
+        "جرّب القسمة: 12/4=3 و4/12=1/3.",
+        "تغيير الترتيب غيّر النتيجة في الحالتين؛ لا تنطبق خاصية التبديل عمومًا."
+      ]
     },
     {
       "id": "62",
@@ -678,7 +1058,12 @@
       "prompt": "اشترى متجر 8 kg من نوعين من المكسرات بسعري 12 و20 درهمًا للكيلوغرام، ودفع 128 درهمًا. كوّن نظامًا وحدد الكتلتين.",
       "answer": "x+y=8؛ 12x+20y=128؛ y=4 وx=4. التحقق: 4×12+4×20=128.",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ليكن x كتلة النوع الأول وy الثاني؛ x+y=8.",
+        "12x+20y=128؛ اطرح 12(x+y)=96 فتحصل على 8y=32.",
+        "y=4 وx=4؛ المجموع 8 والتكلفة 128."
+      ]
     },
     {
       "id": "63",
@@ -686,7 +1071,12 @@
       "prompt": "المتتالية 3،6،10،15،21،… تزيد بفروق متتابعة. أوجد الحد التاسع.",
       "answer": "الفروق 3،4،5،6،7،8،9،10؛ الحد التاسع 55.",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الفروق هي 3،4،5،6،…",
+        "بعد 21 أضف 7 ثم 8 ثم 9 ثم 10.",
+        "28،36،45،55؛ الحد التاسع 55."
+      ]
     },
     {
       "id": "64",
@@ -694,7 +1084,12 @@
       "prompt": "في متوازي أضلاع ABCD، D=(0,0)، C=(b,0)، B=(a,c)، حيث b>0 وc>0. أوجد A.",
       "answer": "(a−b,c) لأن A=B−C+D.",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المتجه من D إلى C هو (b,0).",
+        "يساويه المتجه من A إلى B.",
+        "A=B−(b,0)=(a−b,c)."
+      ]
     },
     {
       "id": "65",
@@ -702,7 +1097,12 @@
       "prompt": "حدد مجال العلاقة {(-4,2),(1,3),(5,2),(1,8)}.",
       "answer": "{−4,1,5}",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المجال مجموعة الإحداثيات الأولى.",
+        "القيم الأولى −4،1،5،1.",
+        "احذف التكرار: {−4,1,5}."
+      ]
     },
     {
       "id": "66",
@@ -710,7 +1110,12 @@
       "prompt": "احسب 6(5−2)².",
       "answer": "54",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "5−2=3.",
+        "3²=9.",
+        "6×9=54."
+      ]
     },
     {
       "id": "67",
@@ -718,71 +1123,116 @@
       "prompt": "إذا a=4,b=−2,c=5,d=1 فاحسب a+2(b+c)−d.",
       "answer": "9",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "b+c=−2+5=3.",
+        "a+2(b+c)−d=4+2×3−1.",
+        "4+6−1=9."
+      ]
     },
     {
       "id": "68",
       "sourceElementId": "G11-002-T2-Q68",
-      "prompt": "دائرة قطرها 2t+6 حيث t>−3. اكتب المساحة المبسطة.",
-      "answer": "π(t+3)²",
+      "prompt": "دائرة قطرها t+5 حيث t>−5. اكتب تعبير مساحتها بدلالة t.",
+      "answer": "π(t+5)²/4",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "القطر d=t+5؛ نصف القطر (t+5)/2.",
+        "A=πr².",
+        "A=π(t+5)²/4؛ t>−5."
+      ]
     },
     {
       "id": "69",
       "sourceElementId": "G11-002-T2-Q69",
-      "prompt": "سلم طوله 13 m يصل إلى ارتفاع 12 m. أوجد بعد قاعدته عن الجدار.",
-      "answer": "√(169−144)=5 m",
+      "prompt": "سلم طوله 11 m يصل إلى ارتفاع 10.2 m. أوجد بعد قاعدته عن الجدار إلى أقرب جزء من مئة متر.",
+      "answer": "√16.96≈4.12 m",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "السلم وتر، والبعد المجهول ضلع قائم.",
+        "x²=11²−10.2²=121−104.04=16.96.",
+        "x=√16.96≈4.12 m."
+      ]
     },
     {
       "id": "70",
       "sourceElementId": "G11-002-T2-Q70",
-      "prompt": "حلّل بإخراج العامل المشترك 12x²+18x−6.",
+      "prompt": "حلّل 12x²+18x−6 إلى عوامل على الأعداد الصحيحة.",
       "answer": "6(2x²+3x−1)",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "العامل العددي المشترك الأكبر 6.",
+        "12x²+18x−6=6(2x²+3x−1).",
+        "المميز 17 ليس مربعًا كاملًا؛ لا تحليل إضافي على الأعداد الصحيحة."
+      ]
     },
     {
       "id": "71",
       "sourceElementId": "G11-002-T2-Q71",
-      "prompt": "حلّل بإخراج العامل المشترك 15x²−10x+25.",
+      "prompt": "حلّل 15x²−10x+25 إلى عوامل على الأعداد الصحيحة.",
       "answer": "5(3x²−2x+5)",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "العامل المشترك 5.",
+        "15x²−10x+25=5(3x²−2x+5).",
+        "المميز 4−60=−56؛ لا عاملين خطيين حقيقيين."
+      ]
     },
     {
       "id": "72",
       "sourceElementId": "G11-002-T2-Q72",
-      "prompt": "حلّل بإخراج العامل المشترك 18x²+27x+9.",
-      "answer": "9(2x²+3x+1)",
+      "prompt": "حلّل 18x²+27x+9 إلى عوامل على الأعداد الصحيحة.",
+      "answer": "9(2x+1)(x+1)",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أخرج 9: 9(2x²+3x+1).",
+        "حلّل الثلاثية (2x+1)(x+1).",
+        "9(2x+1)(x+1)."
+      ]
     },
     {
       "id": "73",
       "sourceElementId": "G11-002-T2-Q73",
-      "prompt": "حلّل بإخراج العامل المشترك 14x²−21x.",
+      "prompt": "حلّل 14x²−21x إلى عوامل على الأعداد الصحيحة.",
       "answer": "7x(2x−3)",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "العامل المشترك الأكبر 7x.",
+        "14x²/(7x)=2x و−21x/(7x)=−3.",
+        "7x(2x−3)."
+      ]
     },
     {
       "id": "74",
       "sourceElementId": "G11-002-T2-Q74",
-      "prompt": "حلّل بإخراج العامل المشترك 8x²−20x−12.",
-      "answer": "4(2x²−5x−3)",
+      "prompt": "حلّل 8x²−20x−12 إلى عوامل على الأعداد الصحيحة.",
+      "answer": "4(2x+1)(x−3)",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أخرج 4: 4(2x²−5x−3).",
+        "قسّم الحد الأوسط −6x+x، ثم اجمع بالعوامل.",
+        "4(2x+1)(x−3)."
+      ]
     },
     {
       "id": "75",
       "sourceElementId": "G11-002-T2-Q75",
-      "prompt": "حلّل بإخراج العامل المشترك 20x²−30x−50.",
-      "answer": "10(2x²−3x−5)",
+      "prompt": "حلّل 20x²−30x−50 إلى عوامل على الأعداد الصحيحة.",
+      "answer": "10(2x−5)(x+1)",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أخرج 10: 10(2x²−3x−5).",
+        "قسّم الحد الأوسط 2x−5x.",
+        "10(2x−5)(x+1)."
+      ]
     },
     {
       "id": "76",
@@ -790,7 +1240,12 @@
       "prompt": "أوجد حاصل ضرب (x+4)(x−2).",
       "answer": "x²+2x−8",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع x(x−2)+4(x−2).",
+        "x²−2x+4x−8.",
+        "x²+2x−8."
+      ]
     },
     {
       "id": "77",
@@ -798,7 +1253,12 @@
       "prompt": "أوجد حاصل ضرب (y+5)(y−3).",
       "answer": "y²+2y−15",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع y(y−3)+5(y−3).",
+        "y²−3y+5y−15.",
+        "y²+2y−15."
+      ]
     },
     {
       "id": "78",
@@ -806,7 +1266,12 @@
       "prompt": "أوجد حاصل ضرب (a−6)(a+2).",
       "answer": "a²−4a−12",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع a(a+2)−6(a+2).",
+        "a²+2a−6a−12.",
+        "a²−4a−12."
+      ]
     },
     {
       "id": "79",
@@ -814,7 +1279,12 @@
       "prompt": "أوجد حاصل ضرب (b−4)(b−2).",
       "answer": "b²−6b+8",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع b(b−2)−4(b−2).",
+        "b²−2b−4b+8.",
+        "b²−6b+8."
+      ]
     },
     {
       "id": "80",
@@ -822,7 +1292,12 @@
       "prompt": "أوجد حاصل ضرب (n+3)(n+9).",
       "answer": "n²+12n+27",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع n(n+9)+3(n+9).",
+        "n²+9n+3n+27.",
+        "n²+12n+27."
+      ]
     },
     {
       "id": "81",
@@ -830,7 +1305,12 @@
       "prompt": "أوجد حاصل ضرب (p−8)(p+2).",
       "answer": "p²−6p−16",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع p(p+2)−8(p+2).",
+        "p²+2p−8p−16.",
+        "p²−6p−16."
+      ]
     },
     {
       "id": "82",
@@ -838,15 +1318,25 @@
       "prompt": "إذا b=3/4 فاحسب 8b−3.",
       "answer": "3",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عوّض b=3/4.",
+        "8×3/4=6.",
+        "6−3=3."
+      ]
     },
     {
       "id": "83",
       "sourceElementId": "G11-002-T2-Q83",
-      "prompt": "إذا b=5/6 فاحسب (3/5)b+2.",
-      "answer": "5/2",
+      "prompt": "إذا b=5/6 فاحسب (3/7)b+2.",
+      "answer": "33/14",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عوّض b=5/6.",
+        "(3/7)(5/6)=15/42=5/14.",
+        "5/14+2=33/14."
+      ]
     },
     {
       "id": "84",
@@ -854,7 +1344,12 @@
       "prompt": "إذا c=−1.2 فاحسب 2.5c−4.",
       "answer": "−7",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عوّض c=−1.2.",
+        "2.5(−1.2)=−3.",
+        "−3−4=−7."
+      ]
     },
     {
       "id": "85",
@@ -862,7 +1357,12 @@
       "prompt": "إذا a=5 فاحسب −6(a−2).",
       "answer": "−18",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عوّض a=5.",
+        "5−2=3.",
+        "−6×3=−18."
+      ]
     },
     {
       "id": "86",
@@ -870,7 +1370,12 @@
       "prompt": "إذا a=2,b=1/2,c=−1.25 فاحسب a+b+c.",
       "answer": "1.25",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "a+b+c=2+0.5−1.25.",
+        "2+0.5=2.5.",
+        "2.5−1.25=1.25."
+      ]
     },
     {
       "id": "87",
@@ -878,7 +1383,12 @@
       "prompt": "إذا a=3,b=2,c=−1.5 فاحسب ab/c.",
       "answer": "−4",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ab=3×2=6.",
+        "c=−1.5≠0.",
+        "6/(−1.5)=−4."
+      ]
     },
     {
       "id": "88",
@@ -886,15 +1396,25 @@
       "prompt": "إذا a=4,c=−0.5 فاحسب a²−c.",
       "answer": "16.5",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "a²=4²=16.",
+        "طرح c=−0.5 يعني إضافة 0.5.",
+        "16.5."
+      ]
     },
     {
       "id": "89",
       "sourceElementId": "G11-002-T2-Q89",
-      "prompt": "إذا a=3,b=1,c=−2 فاحسب (a+b)/c.",
-      "answer": "−2",
+      "prompt": "إذا a=4,b=3/5,c=−2 فاحسب ab/c.",
+      "answer": "−6/5",
       "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
-      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+      "integrationStatus": "AUTHORED_NATIVE_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ab=4×3/5=12/5.",
+        "c=−2≠0.",
+        "(12/5)/(−2)=−6/5."
+      ]
     }
   ],
   "instructionalMappings": [
@@ -1084,67 +1604,67 @@
       "sourceElementId": "G11-002-T2-VIS-NUMBER_SETS",
       "title": "مخطط احتواء",
       "description": "R يضم Q وI منفصلتين؛ داخل Q تقع Z ثم W ثم N. أمثلة 37،0،−19،11/6،√13.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-PROPERTY_TABLE",
       "title": "جدول خواص",
       "description": "صفوف التبديل والتجميع والمحايد والمعكوس والانغلاق والتوزيع؛ عمودا الجمع والضرب، مع شرط a≠0 للضربي.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-PRICES",
       "title": "جدول أسعار",
       "description": "مستلزمات: 120،80،40؛ رسم 5%: 6،4،2؛ مجموع 240 ورسم 12.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-WORK_TABLE",
       "title": "جدول أعمال",
       "description": "الأيام 1–7؛ التصاميم 2،3،1،4،2،3،1؛ أجر 18 لكل تصميم.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-RECTANGLE",
       "title": "مستطيل مقسم",
       "description": "عرض 12؛ طول 18+7؛ مساحتان 216 و84؛ مجموع 300.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-PERCENT_TABLE",
       "title": "جدول نسب",
-      "description": "القراءة 18%، الرسم 14%، البرمجة 9%، الموسيقى 7%، إجمالي 2500.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "description": "إجمالي 2500؛ حدد أعلى أربع نسب من الثماني.",
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-NUMBER_LINE",
       "title": "خط أعداد",
       "description": "المجال [−5,10]؛ نقاط −4،−√5،0،5/8،2.75،π،4،9؛ لا تستبدل القيم الدقيقة بالتقريب.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-ODD_ONE_OUT",
       "title": "بطاقات جذور",
       "description": "√18،√25،√22،√30؛ بطاقة √25 هي الوحيدة النسبية.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-ERROR_COMPARISON",
       "title": "مقارنة حلين",
-      "description": "−5(2x+3y)؛ خطأ −10x+15y؛ صحيح −10x−15y.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "description": "قارن حلين خاطئين وحدد الخطأ في كل واحد.",
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-PARALLELOGRAM",
       "title": "مخطط إحداثيات",
       "description": "D=(0,0)، C=(b,0)، B=(a,c)، A=(a−b,c)؛ b>0,c>0.",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     },
     {
       "sourceElementId": "G11-002-T2-VIS-CIRCLE",
       "title": "دائرة بقطر جبري",
-      "description": "قطر 2t+6، نصف قطر t+3، t>−3؛ المساحة π(t+3)².",
-      "status": "DESIGN_SPEC_NOT_RENDERED"
+      "description": "القطر t+5 ونصف القطر (t+5)/2؛ t>−5.",
+      "status": "NATIVE_AUTHORED_NOT_RUNTIME_RENDERED"
     }
   ],
   "commonMistakes": [
@@ -1176,11 +1696,10 @@
     "verification": "4+4=8؛ 4×12+4×20=128."
   },
   "remainingWork": [
-    "Complete individual source-to-candidate mathematical equivalence and scope review (including cumulative review).",
-    "Extend and map exact contracts for signed/fractional multi-variable distribution, simplification and remaining source-specific tasks; review decimal/radical sign variants.",
-    "Finish per-source digital/manual classification, lesson routing, independent verifier evidence and teacher rubrics; add remaining targeted fixtures without execution.",
-    "Confirm complete native lesson visibility/visual obligations and closure evidence before READY_FOR_STAGE_D; runtime/build/CI evidence reserved for Stage D."
+    "Finalize Stage C source-to-family and teacher rubric evidence; write targeted identity/visual fixtures. Runtime/build/CI reserved for Stage D."
   ],
   "testsRun": "WRITTEN_NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "stageD": "NOT_STARTED",
+  "nativeWorkedExampleCount": 114,
+  "nativeVisualCount": 13
 }
