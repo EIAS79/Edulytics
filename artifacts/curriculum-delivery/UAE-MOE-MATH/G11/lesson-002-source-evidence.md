@@ -1,21 +1,13 @@
-# G11-002 — خواص الأعداد الحقيقية — Stage A
+# G11-002 — خواص الأعداد الحقيقية — A/B/C authoring evidence
 
-Read T2 `02.pdf` physical pp.24–30 (printed 223–229) and G1 `العام01.pdf` physical pp.33–39 (printed 11–17) directly from attachments. Corresponding objectives, properties, examples and exercises observed. The source ledger enumerates 89 numbered questions / 104 numbered or subpart obligations, 45 instructional actions, 11 visual functions. The source defines N starting at 1 and W including zero. The primary lesson objectives are classifying real numbers and using their properties to evaluate/simplify expressions. Cumulative transfer/review tasks are separately tagged.
+Direct visual inspection of T2 `02.pdf` physical pp.24–30 (printed 223–229) and G1 `العام01.pdf` physical pp.33–39 (printed 11–17); rechecked file digests 9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb and 57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac. Equivalent source sequences confirmed; source N begins at 1. No textbook artwork or prose embedded.
 
-Q62 source anomaly: stated 7 kg, prices 2.9 and 22 AED/kg, total 176 AED; the maximum nonnegative cost for 7 kg is 154 AED. The original source is inconsistent, so author a mathematically coherent original model and document equivalence of the modeling skill, without copying the inconsistent data. No external sources or retired content used.
+- 89 numbered questions / 104 actions; 45 instructional actions; 11 visual functions, each linked to original native material.
+- 114 worked examples (104 source-action counterparts plus 10 teaching examples); 13 original visual entries. Native Arabic canonical body digest: 10b1398c3829eceb560a348cfeb1dd2f530b7e8b97a4ec519444c4ef274b813e.
+- 12 new bounded families and four inspected existing families; exact symbolic coefficients, rational inverses, strict interval witnesses, complete classification table, real number ordering, structural distribution. No new standalone engine.
+- Source routes: 59 digital-only, 9 digital+teacher review, 8 teacher-only, 28 cumulative review, total 104. Cumulative review is native, not counted as current mastery. Arabic teacher rubrics authored.
+- Q62 impossible source cost: maximum 7×22=154 <176; original coherent alternative 8 kg, prices 12/20 AED/kg, total 128 AED => 4 kg each. Q89 product in numerator corrected after direct source check. Other source-function improvements: Q13c temporal inference, Q44 top four from eight categories, Q46/47 noninteger coefficients, Q48 three variables, Q50 denominator 3/4, Q55 comparison of two erroneous solutions, Q60 repeating 9 equivalence, Q70–75 complete factorization.
+- Static authoring verification: 104 distinct item IDs matched to source ledger and native RichV2; all 45 instructional and 11 visual source IDs linked. Body digest recomputed; written xUnit positive/negative, boundary, fixed-seed, Arabic/Western digits, exact identity/pathway and visual alignment fixtures. No runtime, build, CI, or Stage D was manually executed.
+- Remaining runtime verification reserved for Stage D. No production routing/deployment, Desktop Commander, or old lesson restoration.
 
-## Stage B/C continuation — candidate, not closed
-
-Native Arabic canonical and RichV2 entries authored. Original candidate set contains 104 item/subpart IDs, 45 instructional mappings, 11 visual specifications; ID completeness checked against Stage A ledger. RichV2 contains 10 worked examples and 11 visual entries; rendering has not been executed. Q62 replacement: 8 kg at 12 and 20 AED/kg with total 128 AED gives 4 kg of each (4×12+4×20=128).
-
-Four exact families added to the existing engine and registries: number_sets, rational_inverses, radical_inverses, property_identification. Targeted xUnit fixtures written but not run. Complete lesson routing and remaining coverage pending. Cumulative review remains separate from core objectives. No claim of semantic parity or production readiness.
-
-Authoring head: 594bd10fc705e720b00a5166a80c72ee3f8d8b3d.
-
-Remaining work:
-- Complete individual source-to-candidate mathematical equivalence and scope review (including cumulative review).
-- Extend and map exact contracts for signed/fractional multi-variable distribution, simplification and remaining source-specific tasks; review decimal/radical sign variants.
-- Finish per-source digital/manual classification, lesson routing, independent verifier evidence and teacher rubrics; add remaining targeted fixtures without execution.
-- Confirm complete native lesson visibility/visual obligations and closure evidence before READY_FOR_STAGE_D; runtime/build/CI evidence reserved for Stage D.
-
-No Desktop Commander, manual Stage D run, or production deployment. Lesson remains A_C_IN_PROGRESS; grade closure remains 1/130.
+Authoring parent: cdcdbca5c451979067f7963812f728fb893a8d51.
