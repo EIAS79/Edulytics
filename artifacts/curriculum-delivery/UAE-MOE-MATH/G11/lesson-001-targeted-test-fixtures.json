@@ -91,6 +91,90 @@
       },
       "expected": "9",
       "wrong": "0"
+    },
+    {
+      "id": "S1",
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 0,
+        "a": 3,
+        "b": 4,
+        "c": 1
+      },
+      "expected": "3x^2+12x",
+      "wrong": "3x^2+4x"
+    },
+    {
+      "id": "S2",
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 1
+      },
+      "expected": "12س³",
+      "wrong": "6س³"
+    },
+    {
+      "id": "S3",
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 2,
+        "a": 5,
+        "b": 7,
+        "c": 1
+      },
+      "expected": "-7x+500",
+      "wrong": "7x+500"
+    },
+    {
+      "id": "S4",
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 3,
+        "a": 2,
+        "b": 3,
+        "c": 4
+      },
+      "expected": "6√6",
+      "wrong": "15"
+    },
+    {
+      "id": "S5",
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 3,
+        "a": 1,
+        "b": 2,
+        "c": 3
+      },
+      "expected": "6",
+      "wrong": "5"
+    },
+    {
+      "id": "S6",
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 4,
+        "a": 1,
+        "b": 1,
+        "c": 1
+      },
+      "expected": "(ad+bc)/(2bd)",
+      "wrong": "(ad+bc)/(bd)"
+    },
+    {
+      "id": "S7",
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 4,
+        "a": 2,
+        "b": 3,
+        "c": 1
+      },
+      "expected": "(٦cb+٤da)/(٤db)",
+      "wrong": "(3ad+2bc)/(2bd)"
     }
   ],
   "invalidParameters": [
@@ -108,6 +192,24 @@
       "parameters": {
         "n": 2,
         "d": 0
+      }
+    },
+    {
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 5,
+        "a": 1,
+        "b": 1,
+        "c": 1
+      }
+    },
+    {
+      "family": "uae.g11.unified.u01.l01.source_symbolic",
+      "parameters": {
+        "mode": 3,
+        "a": 0,
+        "b": 2,
+        "c": 3
       }
     }
   ]

@@ -5,13 +5,13 @@
   "indexCode": "G11-001",
   "academicLanguage": "ar",
   "direction": "rtl",
-  "status": "DRAFT_NOT_ROUTED",
+  "status": "ORIGINAL_ARABIC_STAGE_B_AUTHORED_PENDING_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "unitOrdinal": 1,
   "title": "التعابير والصيغ",
   "objectives": [
     "إيجاد قيم التعابير الجبرية بتطبيق ترتيب العمليات",
-    "استخدام الصيغ الرياضية في مسائل واقعية مع تحديد المتغيرات والوحدات"
+    "استخدام الصيغ في كتابة التعابير الجبرية وحساب القيم في مسائل واقعية مع تحديد المتغيرات والوحدات"
   ],
   "vocabulary": [
     [
@@ -101,7 +101,7 @@
         "(18 − 3)/25 = 15/25",
         "15/25 = 0.6"
       ],
-      "answer": "60%"
+      "answer": "3/5 = 0.6 = 60%"
     },
     {
       "id": "E08",
@@ -235,7 +235,7 @@
     {
       "id": "E20",
       "skill": "multi_input_formula",
-      "prompt": "نموذج مؤشر أداء I=100[(g/a)+(p/2a)−(e/a)] عندما a=20 وg=8 وp=6 وe=2. احسبه.",
+      "prompt": "نموذج مؤشر أداء I=100[(g/a)+(p/(2a))−(e/a)] عندما a=20 وg=8 وp=6 وe=2. احسبه.",
       "steps": [
         "g/a=0.4؛ p/(2a)=0.15؛ e/a=0.1",
         "100(0.4+0.15−0.1)=45"
@@ -618,6 +618,42 @@
       ],
       "answer": "8 و2",
       "check": "وجود القوس يغيّر ترتيب الحساب."
+    },
+    {
+      "id": "E54",
+      "skill": "general_heron_exact",
+      "prompt": "مثلث مختلف الأضلاع أطوال أضلاعه 5 و6 و7 سم. أوجد مساحته الدقيقة بصيغة هيرون.",
+      "steps": [
+        "الأضلاع تحقق متباينة المثلث: 5+6>7.",
+        "نصف المحيط s=(5+6+7)/2=9 سم.",
+        "A=√[9(9−5)(9−6)(9−7)]=√216=6√6."
+      ],
+      "answer": "6√6 cm²",
+      "check": "مربع المساحة يساوي 216 cm⁴؛ المساحة موجبة."
+    },
+    {
+      "id": "E55",
+      "skill": "multi_ratio_model",
+      "prompt": "في مؤشر أداء افتراضي I=[(C/A−0.25)/0.25+(Y/A−2)/5+(T/A)/0.1+(0.1−E/A)/0.05]×100/6، احسب I إلى أقرب عُشر من جدول بيانات A=20، C=8، Y=50، T=4، E=3.",
+      "steps": [
+        "A=20≠0. احسب C/A=0.4، Y/A=2.5، T/A=0.2، E/A=0.15.",
+        "الحدود الأربعة: 0.6، 0.1، 2، −1.",
+        "مجموعها 1.7؛ I=170/6=28.333… ثم نقرّب."
+      ],
+      "answer": "28.3",
+      "check": "28.25<170/6<28.35؛ التقريب في الخطوة الأخيرة."
+    },
+    {
+      "id": "E56",
+      "skill": "division_by_monomial_then_add",
+      "prompt": "إذا كان m=18 وq=−3، احسب m/(2q)+5.",
+      "steps": [
+        "المقام 2q=−6≠0.",
+        "18/(−6)=−3.",
+        "−3+5=2."
+      ],
+      "answer": "2",
+      "check": "(2−5)(−6)=18؛ لا نحسب الجمع قبل القسمة."
     }
   ],
   "visuals": [
@@ -714,7 +750,7 @@
     {
       "kind": "DimensionedGeometry",
       "title": "المثلث في صيغة هيرون",
-      "description": "مثلث متساوي الساقين طولا ساقيه 5 وطول قاعدته 6",
+      "description": "مثلث مختلف الأضلاع 5 و6 و7 سم، مطابق للمثال E54",
       "richVisualIndex": 5,
       "original": true
     },
@@ -752,6 +788,20 @@
       "description": "بيانات أصلية لحساب نسبة النجاح من عدة مجموعات",
       "richVisualIndex": 10,
       "original": true
+    },
+    {
+      "kind": "DimensionedGeometry",
+      "title": "قطر المخروط ونصف قطره",
+      "description": "E38: قطر 8x، نصف قطر 4x، ارتفاع 3x",
+      "richVisualIndex": 11,
+      "original": true
+    },
+    {
+      "kind": "ComparisonTable",
+      "title": "مقارنة حلين لكسر جبري",
+      "description": "E43: الفرق بين −18/4 و6/4 الناتج عن خطأ الإشارة",
+      "richVisualIndex": 12,
+      "original": true
     }
   ],
   "commonMistakes": [
@@ -784,9 +834,7 @@
   },
   "quickSummary": "عوّض، ثم طبّق ترتيب العمليات واحترم القيود والوحدات. الصيغة تعطي علاقة عامة، والتعويض يعطي قيمة لحالة محددة.",
   "limitations": [
-    "No current active G11 route after retirement PR #656",
-    "Original first-party draft, not a loaded runtime content pack",
-    "Not every numbered exercise subpart or original visual has yet been independently mapped"
+    "Stage D runtime tests not run; new unified course remains candidate, not deployed."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01",

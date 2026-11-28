@@ -17,12 +17,14 @@ public sealed class UaeG11UnifiedExpressionSymbolicTests
     [InlineData(3,2,3,4,"6√6","-6√6")]
     [InlineData(3,2,3,4,"٦sqrt(٦)","15")]
     [InlineData(3,1,2,3,"6","5")]
+    [InlineData(4,1,1,1,"(ad+bc)/(2bd)","(ad+bc)/(bd)")]
+    [InlineData(4,2,3,1,"(٦cb+٤da)/(٤db)","(3ad+2bc)/(2bd)")]
     public void IndependentGoldens(int m,int a,int b,int c,string good,string bad)
     {
         var p=P(m,a,b,c);
         Assert.True(ExactSkillContractQuestionEngine.Verify(Family,p,good));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Family,p,bad));
-        Assert.False(ExactSkillContractQuestionEngine.Verify(Family,P(4,a,b,c),good));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Family,P(5,a,b,c),good));
     }
 
     [Fact]
@@ -40,6 +42,6 @@ public sealed class UaeG11UnifiedExpressionSymbolicTests
             Assert.True(ExactSkillContractQuestionEngine.Verify(Family,item.Parameters,item.CorrectAnswer));
             Assert.False(ExactSkillContractQuestionEngine.Verify(Family,item.Parameters,"999999"));
         }
-        Assert.Equal(Enumerable.Range(0,4),modes.OrderBy(x=>x));
+        Assert.Equal(Enumerable.Range(0,5),modes.OrderBy(x=>x));
     }
 }

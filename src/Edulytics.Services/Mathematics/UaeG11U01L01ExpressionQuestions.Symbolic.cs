@@ -14,18 +14,19 @@ internal static partial class UaeG11U01L01ExpressionQuestions
         m=a=b=c=0;
         return p is not null && p.Count==4 && p.TryGetValue("mode",out m)
             && p.TryGetValue("a",out a) && p.TryGetValue("b",out b)
-            && p.TryGetValue("c",out c) && m is >=0 and <=3
+            && p.TryGetValue("c",out c) && m is >=0 and <=4
             && a is >=1 and <=8 && b is >=1 and <=10 && c is >=1 and <=8;
     }
 
     private static Item BuildSymbolic(Random random)
     {
-        int m=random.Next(4),a=random.Next(1,9),b=random.Next(1,11),c=random.Next(1,9);
+        int m=random.Next(5),a=random.Next(1,9),b=random.Next(1,11),c=random.Next(1,9);
         string prompt=m switch
         {
             0=>$"مثلث قاعدته (س+{b}) وارتفاعه {2*a}س. اكتب كثير الحدود المبسط لمساحته بدلالة س، بترتيب الدرجات تنازليًا.",
             1=>$"مخروط قطر قاعدته {2*a}س وارتفاعه {3*b}س. اكتب كثير الحدود المبسط الذي يساوي حجم المخروط مقسومًا على π بدلالة س.",
             2=>$"جسم على ارتفاع {100*a} متر يهبط بمعدل {b} متر/ثانية. اكتب كثير الحدود المبسط لارتفاعه بعد س ثانية.",
+            4=>$"اكتب متوسط الكسرين {a}a/b و{b}c/d في صورة كسر جبري واحد بدلالة a,b,c,d، حيث b,d غير صفريين. اكتب البسط والمقام بين قوسين، واستعمل حروف a,b,c,d دون علامة ضرب.",
             _=>$"مثلث أطوال أضلاعه {a+b} و{b+c} و{c+a} سم. احسب المساحة الدقيقة بصيغة هيرون. اكتب عددًا صحيحًا أو جذرًا مثل 6√6 (يمكن كتابة 6sqrt(6))."
         };
         return new Item(SourceSymbolic,prompt,
@@ -37,6 +38,7 @@ internal static partial class UaeG11U01L01ExpressionQuestions
     {
         if(!ReadSymbolic(p,out int m,out int a,out int b,out int c))
             throw new InvalidOperationException("Invalid bounded symbolic parameters.");
+        if(m==4)return $"({(a==1?"":a.ToString(CultureInfo.InvariantCulture))}ad+{(b==1?"":b.ToString(CultureInfo.InvariantCulture))}bc)/(2bd)";
         if(m!=3)
         {
             int[] terms=m switch {0=>[0,a*b,a,0,0],1=>[0,0,0,a*a*b,0],_=>[100*a,-b,0,0,0]};
@@ -53,6 +55,21 @@ internal static partial class UaeG11U01L01ExpressionQuestions
     {
         if(!ReadSymbolic(p,out int m,out int a,out int b,out int c)
             || string.IsNullOrWhiteSpace(response)||response.Length>128)return false;
+        if(m==4)
+        {
+            // Accept the two numerator terms in either order and a common
+            // positive scale, by exact cross multiplication of coefficients.
+            string s=string.Concat(Normalize(response).Where(ch=>!char.IsWhiteSpace(ch))).ToLowerInvariant();
+            var match=Regex.Match(s,@"^\((?<k1>[0-9]{0,4})(?<v1>ad|da|bc|cb)\+(?<k2>[0-9]{0,4})(?<v2>ad|da|bc|cb)\)/\((?<q>[0-9]{0,4})(?:bd|db)\)$",RegexOptions.CultureInvariant);
+            if(!match.Success)return false;
+            static long Coeff(string value)=>value.Length==0?1:long.Parse(value,CultureInfo.InvariantCulture);
+            bool firstAD=match.Groups["v1"].Value is "ad" or "da";
+            bool secondAD=match.Groups["v2"].Value is "ad" or "da";
+            if(firstAD==secondAD)return false;
+            long first=Coeff(match.Groups["k1"].Value),second=Coeff(match.Groups["k2"].Value),q=Coeff(match.Groups["q"].Value);
+            long ad=firstAD?first:second,bc=firstAD?second:first;
+            return q>0&&2*ad==q*a&&2*bc==q*b;
+        }
         if(m==3)
         {
             // Compare positive squared area via the independent side-length identity.
