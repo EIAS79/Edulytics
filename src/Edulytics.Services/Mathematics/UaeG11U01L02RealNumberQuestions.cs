@@ -14,7 +14,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
     internal const string Properties = "uae.g11.unified.u01.l02.property_identification";
     internal sealed record Item(string Family,string Prompt,string Solution,
         AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
-    internal static bool Supports(string? family) => family is Sets or Inverses or RadicalInverses or Properties || IsDistribution(family);
+    internal static bool Supports(string? family) => family is Sets or Inverses or RadicalInverses or Properties || IsDistribution(family) || IsOrdering(family);
     static readonly int[] NonSquares = [2,3,5,6,7,10,11,13,14,15,17,19,21,22,23];
     static bool Read(string family,IReadOnlyDictionary<string,int>? p,out int m,out int a,out int b,out int c)
     {
@@ -88,6 +88,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
     };
     internal static Item Build(string family,Random r)
     {
+        if(IsOrdering(family)) return BuildOrdering(family,r);
         if(IsDistribution(family)) return BuildDistribution(family,r);
         if(!Supports(family))throw new InvalidOperationException("Unknown G11 real-number family");
         int a=r.Next(2,21),b=r.Next(2,21),c=r.Next(2,21);
@@ -104,6 +105,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
     }
     internal static string Solve(string family,IReadOnlyDictionary<string,int> p)
     {
+        if(IsOrdering(family)) return SolveOrdering(family,p);
         if(IsDistribution(family)) return SolveDistribution(family,p);
         if(!Read(family,p,out int m,out int a,out int b,out int c))throw new InvalidOperationException("Invalid real number parameters");
         if(family==Sets)return m switch {
@@ -138,6 +140,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
     }
     internal static bool Verify(string family,IReadOnlyDictionary<string,int> p,string? response)
     {
+        if(IsOrdering(family)) return VerifyOrdering(family,p,response);
         if(IsDistribution(family)) return VerifyDistribution(family,p,response);
         if(!Read(family,p,out int m,out int a,out int b,out int c)||string.IsNullOrWhiteSpace(response)||response.Length>128)return false;
         string answer=Normalize(response);
@@ -161,7 +164,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             string[] accepted=m switch {
                 0=>["التجميع","خاصيةالتجميع","التجميعفيالضرب"],
                 1=>["التبديل","خاصيةالتبديل","التبديلفيالجمع"],
-                2 or 3 or 6=>["التوزيع","خاصيةالتوزيع","التوزيععلىالطرح","التوزيعالعكسي"],
+                2=>["التوزيع","خاصيةالتوزيع","التوزيععلىالطرح"],3=>["التوزيع","خاصيةالتوزيع","التوزيعمناليمين"],6=>["التوزيع","خاصيةالتوزيع","التوزيعالعكسي"],
                 4=>["المعكوسالجمعي","معكوسالجمع"],5=>["المعكوسالضربي","معكوسالضرب"],
                 7=>["التجميع","خاصيةالتجميع","التجميعفيالجمع"],
                 8=>["المحايد","المحايدالضربي"],_=>["الانغلاق","خاصيةالانغلاق","الانغلاقفيالجمع"]};
