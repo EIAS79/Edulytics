@@ -21,13 +21,13 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             &&p.TryGetValue("c",out c)&&p.TryGetValue("d",out d)&&p.TryGetValue("e",out e)&&p.TryGetValue("g",out g)
             &&a is >=2 and <=9 && b is >=2 and <=9 && c is >=2 and <=9
             &&d is >=2 and <=9 && e is >=2 and <=9 && g is >=2 and <=9
-            &&(f==Linear?m is >=0 and <=6:f==Context?m is >=0 and <=7:m==0);
+            &&(f==Linear?m is >=0 and <=11:f==Context?m is >=0 and <=8:m==0);
     }
 
     static Item BuildDistribution(string family,Random r)
     {
         int a=r.Next(2,10),b=r.Next(2,10),c=r.Next(2,10),d=r.Next(2,10),e=r.Next(2,10),g=r.Next(2,10);
-        int m=r.Next(family==Linear?7:family==Context?8:1);
+        int m=r.Next(family==Linear?12:family==Context?9:1);
         var p=new Dictionary<string,int>{{"mode",m},{"a",a},{"b",b},{"c",c},{"d",d},{"e",e},{"g",g}};
         string prompt=family==Linear ? m switch {
             0=>$"بسّط {a}x−{b}y+{c}x−{d}y.",
@@ -36,18 +36,24 @@ internal static partial class UaeG11U01L02RealNumberQuestions
             3=>$"بسّط (1/{a})({b}x+{c}y)+(1/{d})({e}x−{g}y).",
             4=>$"بسّط (1/{a})({b}x−{c}y)−(1/{d})({e}x+{g}y).",
             5=>$"بسّط −{a}({b}x+{c}y)−{d}({e}x+{g}z).",
-            _=>$"بسّط ({b}/{a})({c}x−{e}y)+({g}/{d})({e}x−{c}y)."
+            6=>$"بسّط ({b}/{a})({c}x−{e}y)+({g}/{d})({e}x−{c}y).",
+            7=>$"بسّط −{a}({b}x+{c}y)−{d}({e}x−{g}z).",
+            8=>$"بسّط −{a}x+{b}y−{c}x−{d}y.",
+            9=>$"بسّط {a}({b}x+{c}y)−{d}({e}x+{g}y).",
+            10=>$"بسّط −{a}(−{b}x+{c}y)−{d}(−{e}x+{g}y).",
+            _=>$"بسّط −{a}({b}x+{c}y)−{d}({e}x−{g}y)."
         } + " اكتب التعبير المبسط، مستعملًا x وy وz وكسورًا دقيقة مثل 1/2x؛ احذف الحدود الصفرية."
         :family==Multiple?$"إذا كان u={a}x+{b}y، اكتب {c}({a*d}x+{b*d}y) بدلالة u فقط."
         :m switch {
-            0=>$"أجر إنجاز كل عمل {a} دراهم. أنجز طالب {b} و{c} و{d} أعمال في ثلاثة أيام. احسب مجموع الدخل بالتوزيع.",
+            0=>$"أجر إنجاز كل عمل {a} دراهم. أنجز طالب في سبعة أيام بالترتيب {b}، {c}، {d}، {e}، {g}، {c}، {b} أعمال. احسب مجموع الدخل بالتوزيع.",
             1=>$"ورشة تستخدم {a} دفعات وزن كل منها {b} وربع kg، و{c} دفعات وزن كل منها {d} ونصف kg. احسب الكتلة الكلية.",
             2=>$"حديقة عرضها {a} m وطولها مقسم إلى {b} m و{c} m. احسب المساحة.",
             3=>$"مركز فيه {100*e} مشترك. نسب ثماني فئات منفصلة هي {a}%، 1%، {b}%، 0.5%، {c}%، 0.25%، {d}%، 0.1%. احسب عدد المشتركين في أعلى أربع فئات.",
             4=>$"وجبة دافئة سعرها {a} دراهم. اشتراها الطالب في يوم واحد من الأسبوع الأول ويومين من الثاني. احسب التكلفة.",
             5=>$"ميزانية وجبات 10 أيام هي {3*a+g*b} درهمًا. اشترى 3 وجبات دافئة بسعر {a}، والباردة بسعر {b}. كم وجبة باردة يستطيع شراءها من الباقي بحد أقصى 7 أيام؟",
             6=>$"ميزانية وجبات 10 أيام هي {3*a+g*b} درهمًا. اشترى 3 وجبات دافئة بسعر {a}، والباردة بسعر {b}. في كم يوم يلزم إحضار الوجبة من المنزل إذا اشترى أكبر عدد ممكن من الباردة؟",
-            _=>$"سعر الدفتر {a} ونصف درهم. اشترت ثلاث مجموعات {b} و{c} و{d} دفاتر. احسب التكلفة."
+            7=>$"سعر الدفتر {a} ونصف درهم. اشترت ثلاث مجموعات {b} و{c} و{d} دفاتر. احسب التكلفة.",
+            _=>$"خياط يصنع {a} قطع طول كل منها {b} وثلاثة أرباع متر، و{c} قطع طول كل منها {d} وثلث متر. احسب إجمالي الطول."
         } + " اكتب الناتج العددي الدقيق دون الوحدة.";
         return new(family,prompt,"وزّع العوامل على كل حد، ثم اجمع الحدود المتشابهة فقط. راعِ الإشارة والوحدات والحد الأقصى للأيام.",
             AssessmentItemType.ShortAnswer,p);
@@ -79,19 +85,25 @@ internal static partial class UaeG11U01L02RealNumberQuestions
                 3=>(b*d+e*a,c*d-g*a,0,a*d),
                 4=>(b*d-e*a,-c*d-g*a,0,a*d),
                 5=>(-a*b-d*e,-a*c,-d*g,1),
-                _=>(b*c*d+g*e*a,-b*e*d-g*c*a,0,a*d)
+                6=>(b*c*d+g*e*a,-b*e*d-g*c*a,0,a*d),
+                7=>(-a*b-d*e,-a*c,d*g,1),
+                8=>(-a-c,b-d,0,1),
+                9=>(a*b-d*e,a*c-d*g,0,1),
+                10=>(a*b+d*e,-a*c-d*g,0,1),
+                _=>(-a*b-d*e,-a*c+d*g,0,1)
             };
             return LinearText(x,y,z,den);
         }
         return m switch {
-            0=>Frac(a*(b+c+d),1),
+            0=>Frac(a*(2*b+2*c+d+e+g),1),
             1=>Frac(a*(4*b+1)+c*(4*d+2),4),
             2=>Frac(a*(b+c),1),
             3=>Frac(e*(a+b+c+d),1),
             4=>Frac(3*a,1),
             5=>Frac(Math.Min(7,g),1),
             6=>Frac(7-Math.Min(7,g),1),
-            _=>Frac((2*a+1)*(b+c+d),2)
+            7=>Frac((2*a+1)*(b+c+d),2),
+            _=>Frac(3*a*(4*b+3)+4*c*(3*d+1),12)
         };
     }
 
@@ -147,7 +159,12 @@ internal static partial class UaeG11U01L02RealNumberQuestions
                     3=>d*(b*x+c*y)+a*(e*x-g*y),
                     4=>d*(b*x-c*y)-a*(e*x+g*y),
                     5=>-a*(b*x+c*y)-d*(e*x+g*z),
-                    _=>b*d*(c*x-e*y)+g*a*(e*x-c*y)
+                    6=>b*d*(c*x-e*y)+g*a*(e*x-c*y),
+                    7=>-a*(b*x+c*y)-d*(e*x-g*z),
+                    8=>-a*x+b*y-c*x-d*y,
+                    9=>a*(b*x+c*y)-d*(e*x+g*y),
+                    10=>-a*(-b*x+c*y)-d*(-e*x+g*y),
+                    _=>-a*(b*x+c*y)-d*(e*x-g*y)
                 };
                 if(!EqualCoefficient(t,"xyz"[j],v,den))return false;
             }
@@ -156,14 +173,15 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         if(!Rational(raw,out long n,out long q))return false;
         // Exact context checks use expanded subtotals or direct budget limits.
         return m switch {
-            0=>n==q*(a*b+a*c+a*d),
+            0=>n==q*(a*b+a*c+a*d+a*e+a*g+a*c+a*b),
             1=>4*n==q*(4*a*b+a+4*c*d+2*c),
             2=>n==q*(a*b+a*c),
             3=>n==q*(e*a+e*b+e*c+e*d),
             4=>n==q*(a+2*a),
             5=>q!=0&&n%q==0&&n/q>=0&&n/q<=7&&b*(n/q)<=g*b&&(n/q==7||b*(n/q+1)>g*b),
             6=>q!=0&&n%q==0&&n/q>=0&&n/q<=7&&b*(7-n/q)<=g*b&&(n/q==0||b*(8-n/q)>g*b),
-            _=>2*n==q*((2*a+1)*b+(2*a+1)*c+(2*a+1)*d)
+            7=>2*n==q*((2*a+1)*b+(2*a+1)*c+(2*a+1)*d),
+            _=>12*n==q*(12*a*b+9*a+12*c*d+4*c)
         };
     }
 }

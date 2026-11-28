@@ -21,7 +21,7 @@ public sealed class UaeG11UnifiedRealOrderingTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"interval_witness",P(mode),bad));
     }
     [Theory]
-    [InlineData(0,"2*(3+4+5);2*3+2*4+2*5")]
+    [InlineData(0,"2*(3+4+5+6+8+4+3);2*3+2*4+2*5+2*6+2*8+2*4+2*3")]
     [InlineData(1,"2*(3+4);3*2+4*2")]
     [InlineData(2,"600*(0.02+0.03+0.04+0.05);600*2/100+600*3/100+600*4/100+600*5/100")]
     [InlineData(3,"2*(1+2);2*1+2*2")]
@@ -38,7 +38,18 @@ public sealed class UaeG11UnifiedRealOrderingTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"order_real_numbers",P(0),"A,B,C,D,F,E,G,H"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"order_real_numbers",P(0),"A,B,C,D,E,F,G,G"));
     }
+    [Fact]
+    public void FullTableAndOddRoot()
+    {
+        const string answer="A:Z,Q,R;B:I,R;C:W,Z,Q,R;D:Q,R;E:Q,R;F:I,R;G:N,W,Z,Q,R;H:N,W,Z,Q,R";
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"classify_real_number_table",P(0),answer));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"classify_real_number_table",P(0),answer.Replace("C:W","C:N,W")));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"odd_root_classification",P(2),"C"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"odd_root_classification",P(2),"D"));
+    }
     [Theory]
+    [InlineData("classify_real_number_table")]
+    [InlineData("odd_root_classification")]
     [InlineData("order_real_numbers")]
     [InlineData("interval_witness")]
     [InlineData("distributive_expression_forms")]
