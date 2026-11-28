@@ -731,6 +731,119 @@
                     <text x="250" y="150" text-anchor="middle" fill="#1e3a8a" font-size="16">@Label(0)</text>
                     <text x="260" y="78" fill="#14532d" font-size="16">@Label(1)</text>
                 }
+                else if (shape == "equation-trapezoid")
+                {
+                    <polygon points="80,210 420,210 345,48 155,48" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                    <line x1="315" y1="48" x2="315" y2="210" stroke="#334155" stroke-width="2" stroke-dasharray="5 4"/>
+                    <path d="M315 196 H329 V210" fill="none" stroke="#334155" stroke-width="2"/>
+                    <text x="250" y="34" text-anchor="middle" fill="currentColor" font-size="17">@Label(0)</text>
+                    <text x="250" y="234" text-anchor="middle" fill="currentColor" font-size="17">@Label(1)</text>
+                    <text x="326" y="134" fill="#1e3a8a" font-size="18">@Label(2)</text>
+                }
+                else if (shape == "equation-cylinder")
+                {
+                    <rect x="152" y="45" width="196" height="166" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                    <ellipse cx="250" cy="211" rx="98" ry="25" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                    <ellipse cx="250" cy="45" rx="98" ry="25" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+                    <circle cx="250" cy="45" r="3" fill="#0f766e"/>
+                    <line x1="250" y1="45" x2="348" y2="45" stroke="#0f766e" stroke-width="3"/>
+                    <line x1="371" y1="45" x2="371" y2="211" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M364 45 H378 M364 211 H378" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    <text x="294" y="36" text-anchor="middle" fill="#14532d" font-size="17">@Label(0)</text>
+                    <text x="380" y="132" fill="currentColor" font-size="17">@Label(1)</text>
+                }
+                else if (shape == "equation-abs-line")
+                {
+                    <line x1="34" y1="120" x2="466" y2="120" stroke="currentColor" stroke-width="2"/>
+                    <path d="M34 120 L43 115 V125 Z M466 120 L457 115 V125 Z" fill="currentColor"/>
+                    @for (int tick=-4; tick<=4; tick++)
+                    {
+                        var tx=250+tick*48;
+                        <line x1="@tx" x2="@tx" y1="112" y2="128" stroke="currentColor" stroke-width="1.5"/>
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"{tx}\" y=\"149\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\">{tick}</text>"))
+                    }
+                    <path d="M58 84 V72 H250 V84 M250 84 V72 H442 V84" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+                    <text x="154" y="61" fill="currentColor" text-anchor="middle" font-size="16">4</text>
+                    <text x="346" y="61" fill="currentColor" text-anchor="middle" font-size="16">4</text>
+                }
+                else if (shape == "equation-abs-graph")
+                {
+                    @for(int t=-4;t<=4;t++)
+                    {
+                        var xx=250+t*37;
+                        <line x1="@xx" x2="@xx" y1="25" y2="210" stroke="#94a3b8" stroke-opacity=".45"/>
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"{xx}\" y=\"229\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\">{t}</text>"))
+                    }
+                    @for(int t=0;t<=5;t++)
+                    {
+                        var yy=210-t*37;
+                        <line x1="102" x2="398" y1="@yy" y2="@yy" stroke="#94a3b8" stroke-opacity=".45"/>
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"93\" y=\"{yy+4}\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">{t}</text>"))
+                    }
+                    <line x1="250" y1="220" x2="250" y2="15" stroke="currentColor" stroke-width="2"/>
+                    <line x1="85" y1="210" x2="415" y2="210" stroke="currentColor" stroke-width="2"/>
+                    <path d="M102 62 L250 210 L398 62" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+                    @for(int t=-4;t<=4;t++)
+                    {
+                        <circle cx="@(250+t*37)" cy="@(210-Math.Abs(t)*37)" r="4" fill="#0f766e"/>
+                    }
+                    <text x="423" y="210" fill="currentColor" font-size="15">x</text>
+                    <text x="259" y="19" fill="currentColor" font-size="15">y</text>
+                    <text x="350" y="35" fill="currentColor" font-size="16">y=|x|</text>
+                }
+                else if (shape == "equation-inequality")
+                {
+                    <polygon points="130,30 286,30 166,230 130,230" fill="#bfdbfe" fill-opacity=".72"/>
+                    @for(int t=-6;t<=6;t++)
+                    {
+                        var xx=250+t*20;
+                        <line x1="@xx" x2="@xx" y1="30" y2="230" stroke="#94a3b8" stroke-opacity=".6"/>
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"{xx}\" y=\"246\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">{t}</text>"))
+                    }
+                    @for(int t=-5;t<=5;t++)
+                    {
+                        var yy=130-t*20;
+                        <line x1="130" x2="370" y1="@yy" y2="@yy" stroke="#94a3b8" stroke-opacity=".6"/>
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"121\" y=\"{yy+4}\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">{t}</text>"))
+                    }
+                    <path d="M130 130 H370 M250 30 V230" stroke="currentColor" stroke-width="1.7" fill="none"/>
+                    <line x1="166" y1="230" x2="286" y2="30" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6 4"/>
+                    <circle cx="250" cy="90" r="3" fill="#1d4ed8"/>
+                    <circle cx="290" cy="90" r="0" fill="#1d4ed8"/>
+                    <text x="380" y="130" fill="currentColor" font-size="14">x</text>
+                    <text x="257" y="24" fill="currentColor" font-size="14">y</text>
+                }
+                else if (shape == "equation-transform")
+                {
+                    @for(int t=-5;t<=5;t++)
+                    {
+                        var xx=250+t*22;
+                        var yy=130-t*22;
+                        <line x1="@xx" x2="@xx" y1="20" y2="240" stroke="#94a3b8" stroke-opacity=".55"/>
+                        <line x1="140" x2="360" y1="@yy" y2="@yy" stroke="#94a3b8" stroke-opacity=".55"/>
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"{xx}\" y=\"254\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">{t}</text><text x=\"130\" y=\"{yy+4}\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">{t}</text>"))
+                    }
+                    <path d="M140 130 H360 M250 20 V240" stroke="currentColor" stroke-width="2" fill="none"/>
+                    <polygon points="162,42 250,86 206,130" fill="#dbeafe" fill-opacity=".7" stroke="#1d4ed8" stroke-width="2.5"/>
+                    <polygon points="338,86 250,130 294,174" fill="#dcfce7" fill-opacity=".7" stroke="#15803d" stroke-width="2.5"/>
+                    <text x="151" y="33" fill="currentColor" font-size="14">@Label(0)</text>
+                    <text x="257" y="78" fill="currentColor" font-size="14">@Label(1)</text>
+                    <text x="194" y="148" fill="currentColor" font-size="14">@Label(2)</text>
+                    <text x="343" y="78" fill="currentColor" font-size="14">@Label(3)</text>
+                    <text x="256" y="148" fill="currentColor" font-size="14">@Label(4)</text>
+                    <text x="300" y="189" fill="currentColor" font-size="14">@Label(5)</text>
+                }
+                else if (shape == "equation-shadows")
+                {
+                    <polygon points="55,207 55,117 115,207" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+                    <path d="M55 195 H67 V207" fill="none" stroke="#15803d" stroke-width="2"/>
+                    <polygon points="266,207 266,39 378,207" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                    <path d="M266 195 H278 V207" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+                    <text x="47" y="163" text-anchor="end" fill="currentColor" font-size="15">@Label(0)</text>
+                    <text x="85" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(1)</text>
+                    <text x="257" y="123" text-anchor="end" fill="currentColor" font-size="15">@Label(2)</text>
+                    <text x="322" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(3)</text>
+                }
                 else if (shape == "bisectors")
                 {
                     <polygon points="100,215 400,215 250,30" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
