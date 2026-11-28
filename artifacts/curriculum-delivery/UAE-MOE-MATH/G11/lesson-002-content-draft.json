@@ -1,0 +1,1186 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-002",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "title": "خواص الأعداد الحقيقية",
+  "status": "STAGE_B_AUTHORING_CANDIDATE_NOT_CLOSED",
+  "objectives": [
+    "تصنيف الأعداد الحقيقية ضمن جميع مجموعاتها",
+    "استعمال خواص الأعداد الحقيقية لإيجاد قيم التعابير وتبسيطها"
+  ],
+  "sections": [
+    {
+      "id": "S1",
+      "title": "مجموعات الأعداد الحقيقية",
+      "text": "الأعداد الطبيعية N={1,2,3,…} وفق اصطلاح هذا الدرس. الأعداد الكلية W={0,1,2,…}. الصحيحة Z تشمل السوالب والصفر والموجبات. النسبية Q كل عدد يكتب a/b حيث a,b صحيحان وb≠0؛ تمثيلها العشري منته أو دوري. غير النسبية I أعداد حقيقية لا تكتب بتلك الصورة وتمثيلها العشري غير منته وغير دوري. R=Q∪I، وQ∩I=∅. لدينا N⊂W⊂Z⊂Q⊂R. قد ينتمي العدد إلى مجموعات عدة.",
+      "examples": [
+        "−16 ينتمي إلى Z,Q,R؛ √29 ينتمي إلى I,R؛ −8/9 ينتمي إلى Q,R؛ −√64=−8 ينتمي إلى Z,Q,R؛ √16=4 ينتمي إلى N,W,Z,Q,R؛ 0 ليس ضمن N هنا."
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "خواص الجمع والضرب",
+      "text": "التبديل: a+b=b+a، ab=ba. التجميع: (a+b)+c=a+(b+c)، (ab)c=a(bc). المحايد: a+0=a، a×1=a. المعكوس: a+(−a)=0، a×(1/a)=1 بشرط a≠0. الانغلاق: مجموع وحاصل ضرب عددين حقيقيين عدد حقيقي. التوزيع: a(b±c)=ab±ac وكذلك (b±c)a=ba±ca. لا يفترض التبديل في الطرح أو القسمة.",
+      "examples": [
+        "(2×11)×5=2×(11×5): تجميع لا تبديل؛ 6(4+z)=24+6z: توزيع؛ (3+8)×4=12+32: توزيع من اليمين."
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "المعكوسان",
+      "text": "المعكوس الجمعي هو ما ينتج الصفر عند جمعه بالعدد، والضربي ما ينتج الواحد عند ضربه به. للصفر معكوس جمعي هو الصفر ولا معكوس ضربي. لتحويل العشري والعدد المختلط إلى كسر ثم أخذ المقلوب، حافظ على إشارة المقلوب.",
+      "examples": [
+        "−7/10: المعكوس الجمعي 7/10 والضربي −10/7؛ 1.6=8/5: المعكوسان −8/5 و5/8؛ 3½=7/2: المعكوسان −7/2 و2/7؛ √11: معكوسه الضربي √11/11."
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "التوزيع في الحياة اليومية",
+      "text": "إذا كانت أسعار البنود p_i ونسبة الضريبة r نفسها، فإن r(p1+p2+…)=rp1+rp2+… . يمكن حساب الضريبة على مجموع الأسعار أو جمع ضريبة كل بند. نؤخر التقريب إلى نهاية المسألة عندما لا تفرض قواعد المحاسبة تقريب كل بند. ينطبق الأسلوب نفسه على الأجر الثابت لكل ساعة.",
+      "examples": [
+        "ثلاثة مستلزمات أسعارها 120 و80 و40 درهمًا، نسبة رسم افتراضي 5%: 0.05×120+0.05×80+0.05×40=6+4+2=12؛ 0.05(120+80+40)=12؛ الإجمالي 252 درهمًا.",
+        "أجر 20 درهمًا للساعة وعدد الساعات 1.5،2،2.5: 20(1.5+2+2.5)=120؛ وبالتوزيع 30+40+50=120."
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "تبسيط التعابير",
+      "text": "وزّع كل عامل على كل حد، ثم اجمع معاملات الحدود المتشابهة فقط. الطرح أمام الأقواس يغير إشارة كل حد. لا تجمع حدودًا تختلف متغيراتها أو أسسها.",
+      "examples": [
+        "4(2x−3y)+2(3x+5y)=8x−12y+6x+10y=14x−2y.",
+        "3(4x+2y)−2(5x−3y)=12x+6y−10x+6y=2x+12y."
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "المقارنة والتبرير",
+      "text": "لتحديد ترتيب أعداد من صور مختلفة، استعمل كسورًا مشتركة أو تقريبًا عشريًا بدقة كافية. مثال مضاد واحد يكفي لنفي دعوى عامة. يمكن بناء عدد غير نسبي داخل فترة باختيار جذر مناسب والتحقق من وقوعه بين طرفيها.",
+      "examples": [
+        "−√7≈−2.646 أقل من −2.5؛ √5×√5=5 يثبت عدم انغلاق غير النسبية تحت الضرب."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "sourceElementId": "G11-002-T2-Q1",
+      "prompt": "صنّف 37 ضمن جميع المجموعات المناسبة.",
+      "answer": "N,W,Z,Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "2",
+      "sourceElementId": "G11-002-T2-Q2",
+      "prompt": "صنّف 11/6.",
+      "answer": "Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "3",
+      "sourceElementId": "G11-002-T2-Q3",
+      "prompt": "صنّف √13.",
+      "answer": "I,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "4",
+      "sourceElementId": "G11-002-T2-Q4",
+      "prompt": "صنّف −19.",
+      "answer": "Z,Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "5",
+      "sourceElementId": "G11-002-T2-Q5",
+      "prompt": "ما الخاصية في (3×7)×2=3×(7×2)؟",
+      "answer": "التجميع في الضرب",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "6",
+      "sourceElementId": "G11-002-T2-Q6",
+      "prompt": "ما الخاصية في 5(12−3)=60−15؟",
+      "answer": "التوزيع على الطرح",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "7",
+      "sourceElementId": "G11-002-T2-Q7",
+      "prompt": "ما الخاصية في 17+29=29+17؟",
+      "answer": "التبديل في الجمع",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "8",
+      "sourceElementId": "G11-002-T2-Q8",
+      "prompt": "ما الخاصية في (7+4)×3=21+12؟",
+      "answer": "التوزيع من اليمين",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "9",
+      "sourceElementId": "G11-002-T2-Q9",
+      "prompt": "أوجد المعكوس الجمعي والضربي للعدد −11.",
+      "answer": "11؛ −1/11",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "10",
+      "sourceElementId": "G11-002-T2-Q10",
+      "prompt": "أوجد المعكوسين للعدد 7/12.",
+      "answer": "−7/12؛ 12/7",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "11",
+      "sourceElementId": "G11-002-T2-Q11",
+      "prompt": "أوجد المعكوسين للعدد 2.4.",
+      "answer": "−2.4؛ 5/12",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "12",
+      "sourceElementId": "G11-002-T2-Q12",
+      "prompt": "أوجد المعكوسين للعدد √7.",
+      "answer": "−√7؛ √7/7",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "13a",
+      "sourceElementId": "G11-002-T2-Q13a",
+      "prompt": "تتقاضى طالبة 18 درهمًا لكل تصميم رقمي. أعداد التصاميم خلال سبعة أيام: 2،3،1،4،2،3،1. اكتب تعبير الدخل.",
+      "answer": "18(2+3+1+4+2+3+1)",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "13b",
+      "sourceElementId": "G11-002-T2-Q13b",
+      "prompt": "احسب الدخل بالتوزيع.",
+      "answer": "18×16=288 درهمًا؛ ومجموع الأجور اليومية 36+54+18+72+36+54+18=288",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "13c",
+      "sourceElementId": "G11-002-T2-Q13c",
+      "prompt": "هل يكفي دخل 288 درهمًا لشراء جهاز ثمنه 320؟ علل.",
+      "answer": "لا؛ ينقصها 32 درهمًا.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "14",
+      "sourceElementId": "G11-002-T2-Q14",
+      "prompt": "بسّط 3(2x+5y)+4(3x−2y).",
+      "answer": "18x+7y",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "15",
+      "sourceElementId": "G11-002-T2-Q15",
+      "prompt": "بسّط 5(4a+3b)−2(6a+7b).",
+      "answer": "8a+b",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "16",
+      "sourceElementId": "G11-002-T2-Q16",
+      "prompt": "بسّط −3(5c−2d)−4(−c+3d).",
+      "answer": "−11c−6d",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "17",
+      "sourceElementId": "G11-002-T2-Q17",
+      "prompt": "بسّط −4(2x−3y)−5(−x−2y).",
+      "answer": "−3x+22y",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "18",
+      "sourceElementId": "G11-002-T2-Q18",
+      "prompt": "صنّف −7/5.",
+      "answer": "Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "19",
+      "sourceElementId": "G11-002-T2-Q19",
+      "prompt": "صنّف −6.25.",
+      "answer": "Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "20",
+      "sourceElementId": "G11-002-T2-Q20",
+      "prompt": "صنّف √49.",
+      "answer": "N,W,Z,Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "21",
+      "sourceElementId": "G11-002-T2-Q21",
+      "prompt": "صنّف 0.232323… حيث يتكرر 23.",
+      "answer": "Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "22",
+      "sourceElementId": "G11-002-T2-Q22",
+      "prompt": "صنّف 24/8.",
+      "answer": "N,W,Z,Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "23",
+      "sourceElementId": "G11-002-T2-Q23",
+      "prompt": "صنّف −√169.",
+      "answer": "Z,Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "24",
+      "sourceElementId": "G11-002-T2-Q24",
+      "prompt": "صنّف 35/5.",
+      "answer": "N,W,Z,Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "25",
+      "sourceElementId": "G11-002-T2-Q25",
+      "prompt": "صنّف √19.",
+      "answer": "I,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "26",
+      "sourceElementId": "G11-002-T2-Q26",
+      "prompt": "ما الخاصية في −9t+9t=0؟",
+      "answer": "المعكوس الجمعي",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "27",
+      "sourceElementId": "G11-002-T2-Q27",
+      "prompt": "ما الخاصية في 4√3+9√3=(4+9)√3؟",
+      "answer": "التوزيع العكسي",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "28",
+      "sourceElementId": "G11-002-T2-Q28",
+      "prompt": "ما الخاصية في (13+4)+8=13+(4+8)؟",
+      "answer": "التجميع في الجمع",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "29",
+      "sourceElementId": "G11-002-T2-Q29",
+      "prompt": "ما الخاصية في (7/9)(9/7)=1؟",
+      "answer": "المعكوس الضربي",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "30",
+      "sourceElementId": "G11-002-T2-Q30",
+      "prompt": "أوجد المعكوسين للعدد −14.",
+      "answer": "14؛ −1/14",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "31",
+      "sourceElementId": "G11-002-T2-Q31",
+      "prompt": "أوجد المعكوسين للعدد 4.8.",
+      "answer": "−4.8؛ 5/24",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "32",
+      "sourceElementId": "G11-002-T2-Q32",
+      "prompt": "أوجد المعكوسين للعدد −0.4.",
+      "answer": "0.4؛ −5/2",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "33",
+      "sourceElementId": "G11-002-T2-Q33",
+      "prompt": "أوجد المعكوسين للعدد 11/15.",
+      "answer": "−11/15؛ 15/11",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "34",
+      "sourceElementId": "G11-002-T2-Q34",
+      "prompt": "أوجد المعكوسين للعدد −5/12.",
+      "answer": "5/12؛ −12/5",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "35",
+      "sourceElementId": "G11-002-T2-Q35",
+      "prompt": "أوجد المعكوسين للعدد √10.",
+      "answer": "−√10؛ √10/10",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "36a",
+      "sourceElementId": "G11-002-T2-Q36a",
+      "prompt": "تحتاج ورشة إلى أربع دفعات، كل منها 1¾ kg من مسحوق، وثلاث دفعات كل منها 2¼ kg من مسحوق آخر. احسب الكتلة الكلية.",
+      "answer": "4(7/4)+3(9/4)=55/4=13¾ kg",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "36b",
+      "sourceElementId": "G11-002-T2-Q36b",
+      "prompt": "أوجد الكتلة ذهنيًا وبيّن خواص الحساب.",
+      "answer": "4(1+3/4)=4+3=7؛ 3(2+1/4)=6+3/4؛ بالتوزيع والتجميع يصبح المجموع 13¾.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "37",
+      "sourceElementId": "G11-002-T2-Q37",
+      "prompt": "بسّط 6b−4c+7b+2c.",
+      "answer": "13b−2c",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "38",
+      "sourceElementId": "G11-002-T2-Q38",
+      "prompt": "بسّط −3a+8d−4a−2d.",
+      "answer": "−7a+6d",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "39",
+      "sourceElementId": "G11-002-T2-Q39",
+      "prompt": "بسّط 2(5x−3y)+7(2x+y).",
+      "answer": "24x+y",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "40",
+      "sourceElementId": "G11-002-T2-Q40",
+      "prompt": "بسّط 4(7a−2b)−3(6a+5b).",
+      "answer": "10a−23b",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "41",
+      "sourceElementId": "G11-002-T2-Q41",
+      "prompt": "بسّط −4(−2g+3k)−5(−g+2k).",
+      "answer": "13g−22k",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "42",
+      "sourceElementId": "G11-002-T2-Q42",
+      "prompt": "بسّط −3(8x+5z)−2(3x−4z).",
+      "answer": "−30x−7z",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "43a",
+      "sourceElementId": "G11-002-T2-Q43a",
+      "prompt": "حديقة مستطيلة عرضها 12 m وطولها مقسّم إلى 18 m و7 m. اكتب مساحتها بصورتين مكافئتين.",
+      "answer": "12(18+7)=12×18+12×7",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "43b",
+      "sourceElementId": "G11-002-T2-Q43b",
+      "prompt": "احسب مساحة الحديقة.",
+      "answer": "300 m²",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "44a",
+      "sourceElementId": "G11-002-T2-Q44a",
+      "prompt": "مركز يضم 2500 مشترك: القراءة 18%، الرسم 14%، البرمجة 9%، الموسيقى 7% (فئات منفصلة). اكتب تعبيرين لعدد مشتركي الفئات الأربع.",
+      "answer": "2500(0.18+0.14+0.09+0.07)=2500×0.18+2500×0.14+2500×0.09+2500×0.07",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "44b",
+      "sourceElementId": "G11-002-T2-Q44b",
+      "prompt": "احسب عدد المشتركين المقدّر إذا كانت النسب مقربة.",
+      "answer": "1200 تقريبًا؛ لأن النسب المئوية قد تكون مقربة.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "45a",
+      "sourceElementId": "G11-002-T2-Q45a",
+      "prompt": "ميزانية وجبات 60 درهمًا لعشرة أيام. وجبة دافئة 7 دراهم وباردة 4. اشترى الطالب الدافئة في خمسة أيام. ما التكلفة؟",
+      "answer": "7(2+3)=35 درهمًا",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "45b",
+      "sourceElementId": "G11-002-T2-Q45b",
+      "prompt": "كم وجبة باردة يستطيع شراءها من الباقي بحد أقصى خمسة أيام متبقية؟",
+      "answer": "الباقي 25؛ min(5,⌊25/4⌋)=5",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "45c",
+      "sourceElementId": "G11-002-T2-Q45c",
+      "prompt": "في كم يوم من العشرة يحتاج إلى إحضار وجبة من المنزل؟",
+      "answer": "10−5−5=0",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "46",
+      "sourceElementId": "G11-002-T2-Q46",
+      "prompt": "بسّط (2/3)(6x+9y)+(1/2)(4x−6y).",
+      "answer": "6x+3y",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "47",
+      "sourceElementId": "G11-002-T2-Q47",
+      "prompt": "بسّط (3/4)(8c−12d)−(1/3)(9c+6d).",
+      "answer": "3c−11d",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "48",
+      "sourceElementId": "G11-002-T2-Q48",
+      "prompt": "بسّط −2(7a+4b)−3(5a−6b).",
+      "answer": "−29a+10b",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "49",
+      "sourceElementId": "G11-002-T2-Q49",
+      "prompt": "بسّط 4(2x−y+3z)−3(x+2y−z).",
+      "answer": "5x−10y+15z",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "50a",
+      "sourceElementId": "G11-002-T2-Q50a",
+      "prompt": "خياط يصنع قطعتين طول كل منهما 2½ m وثلاث قطع طول كل منها 1¾ m. احسب كمية القماش.",
+      "answer": "2×5/2+3×7/4=41/4=10¼ m",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "50b",
+      "sourceElementId": "G11-002-T2-Q50b",
+      "prompt": "بيّن طريقة حساب ذهني باستعمال الخواص.",
+      "answer": "2(2+1/2)=5؛ 3(1+3/4)=3+9/4=5¼؛ المجموع 10¼ بالتوزيع والتجميع.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "51a",
+      "sourceElementId": "G11-002-T2-Q51a",
+      "prompt": "صنّف الأعداد −√5، 4، −12/3، 2.75، π، 0، 5/8، √81 ضمن جميع مجموعاتها.",
+      "answer": "−√5:I,R؛ 4:N,W,Z,Q,R؛ −4:Z,Q,R؛ 2.75:Q,R؛ π:I,R؛ 0:W,Z,Q,R؛ 5/8:Q,R؛ 9:N,W,Z,Q,R",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "51b",
+      "sourceElementId": "G11-002-T2-Q51b",
+      "prompt": "رتب الأعداد السابقة بعد التحويل العشري عند الحاجة.",
+      "answer": "−4 < −√5≈−2.236 < 0 < 0.625 < 2.75 < π≈3.142 < 4 < 9",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "51c",
+      "sourceElementId": "G11-002-T2-Q51c",
+      "prompt": "مثّل الأعداد الثمانية على خط أعداد من −5 إلى 10، مع تمييز التقريب.",
+      "answer": "نقاط −4، −2.236 تقريبًا، 0، 0.625، 2.75، 3.142 تقريبًا، 4، 9 وفق ترتيبها.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "51d",
+      "sourceElementId": "G11-002-T2-Q51d",
+      "prompt": "لماذا تساعد الصورة العشرية في ترتيب تلك القيم؟",
+      "answer": "توحّد مقياس المقارنة مع الانتباه إلى الدقة الكافية وعدم اعتبار التقريب مساواة دقيقة.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "52a",
+      "sourceElementId": "G11-002-T2-Q52a",
+      "prompt": "متجر يبيع كل دفتر بـ8.75 درهم. طلبت ثلاث مجموعات 4 و2 و6 دفاتر. اكتب التعبير بطريقتين.",
+      "answer": "8.75(4+2+6)=8.75×4+8.75×2+8.75×6",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "52b",
+      "sourceElementId": "G11-002-T2-Q52b",
+      "prompt": "احسب إجمالي البيع.",
+      "answer": "105 دراهم",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "53",
+      "sourceElementId": "G11-002-T2-Q53",
+      "prompt": "أي عدد يختلف عن البقية: √18، √25، √22، √30؟ علل.",
+      "answer": "√25=5 نسبي وطبيعي؛ البقية جذور صحيحة غير مربعة كاملة وهي غير نسبية.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "54",
+      "sourceElementId": "G11-002-T2-Q54",
+      "prompt": "إذا كان u=8p+12q فاكتب 6(16p+24q) بدلالة u.",
+      "answer": "12u لأن 16p+24q=2u",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "55",
+      "sourceElementId": "G11-002-T2-Q55",
+      "prompt": "طالب كتب −5(2x+3y)=−10x+15y. صحح الحل وفسّر.",
+      "answer": "−10x−15y؛ يجب ضرب الحدين في −5.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "56",
+      "sourceElementId": "G11-002-T2-Q56",
+      "prompt": "العبارة: كل عدد غير نسبي ينتج من جذر تربيعي لعدد صحيح غير سالب. هل هي دائمًا أم أحيانًا أم أبدًا؟ علل.",
+      "answer": "أحيانًا؛ √2 مثال، وπ لا يساوي جذر عدد صحيح لأن π² بين 9 و10.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "57",
+      "sourceElementId": "G11-002-T2-Q57",
+      "prompt": "هل الأعداد غير النسبية منغلقة تحت الضرب؟ قدم مثالًا مضادًا.",
+      "answer": "لا؛ √3×√3=3 نسبي.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "58a",
+      "sourceElementId": "G11-002-T2-Q58a",
+      "prompt": "أعط عددًا نسبيًا بين 1.7 و1.8.",
+      "answer": "1.75",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "58b",
+      "sourceElementId": "G11-002-T2-Q58b",
+      "prompt": "أعط عددًا غير نسبي بين 1.7 و1.8.",
+      "answer": "√3≈1.732",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "59a",
+      "sourceElementId": "G11-002-T2-Q59a",
+      "prompt": "أعط عددًا نسبيًا بين π و13/4.",
+      "answer": "3.2",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "59b",
+      "sourceElementId": "G11-002-T2-Q59b",
+      "prompt": "أعط عددًا غير نسبي بين π و13/4.",
+      "answer": "√10≈3.162",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "60a",
+      "sourceElementId": "G11-002-T2-Q60a",
+      "prompt": "أعط عددًا نسبيًا بين 0.777… (7 دوري) و0.82.",
+      "answer": "0.8",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "60b",
+      "sourceElementId": "G11-002-T2-Q60b",
+      "prompt": "أعط عددًا غير نسبي بينهما.",
+      "answer": "√(2/3)≈0.8165",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "61",
+      "sourceElementId": "G11-002-T2-Q61",
+      "prompt": "فسر بمثال لماذا لا يصح التبديل في الطرح أو القسمة.",
+      "answer": "9−3=6 بينما 3−9=−6؛ 12/4=3 بينما 4/12=1/3.",
+      "assessmentScope": "CORE_LESSON",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "62",
+      "sourceElementId": "G11-002-T2-Q62",
+      "prompt": "اشترى متجر 8 kg من نوعين من المكسرات بسعري 12 و20 درهمًا للكيلوغرام، ودفع 128 درهمًا. كوّن نظامًا وحدد الكتلتين.",
+      "answer": "x+y=8؛ 12x+20y=128؛ y=4 وx=4. التحقق: 4×12+4×20=128.",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "63",
+      "sourceElementId": "G11-002-T2-Q63",
+      "prompt": "المتتالية 3،6،10،15،21،… تزيد بفروق متتابعة. أوجد الحد التاسع.",
+      "answer": "الفروق 3،4،5،6،7،8،9،10؛ الحد التاسع 55.",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "64",
+      "sourceElementId": "G11-002-T2-Q64",
+      "prompt": "في متوازي أضلاع ABCD، D=(0,0)، C=(b,0)، B=(a,c)، حيث b>0 وc>0. أوجد A.",
+      "answer": "(a−b,c) لأن A=B−C+D.",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "65",
+      "sourceElementId": "G11-002-T2-Q65",
+      "prompt": "حدد مجال العلاقة {(-4,2),(1,3),(5,2),(1,8)}.",
+      "answer": "{−4,1,5}",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "66",
+      "sourceElementId": "G11-002-T2-Q66",
+      "prompt": "احسب 6(5−2)².",
+      "answer": "54",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "67",
+      "sourceElementId": "G11-002-T2-Q67",
+      "prompt": "إذا a=4,b=−2,c=5,d=1 فاحسب a+2(b+c)−d.",
+      "answer": "9",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "68",
+      "sourceElementId": "G11-002-T2-Q68",
+      "prompt": "دائرة قطرها 2t+6 حيث t>−3. اكتب المساحة المبسطة.",
+      "answer": "π(t+3)²",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "69",
+      "sourceElementId": "G11-002-T2-Q69",
+      "prompt": "سلم طوله 13 m يصل إلى ارتفاع 12 m. أوجد بعد قاعدته عن الجدار.",
+      "answer": "√(169−144)=5 m",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "70",
+      "sourceElementId": "G11-002-T2-Q70",
+      "prompt": "حلّل بإخراج العامل المشترك 12x²+18x−6.",
+      "answer": "6(2x²+3x−1)",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "71",
+      "sourceElementId": "G11-002-T2-Q71",
+      "prompt": "حلّل بإخراج العامل المشترك 15x²−10x+25.",
+      "answer": "5(3x²−2x+5)",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "72",
+      "sourceElementId": "G11-002-T2-Q72",
+      "prompt": "حلّل بإخراج العامل المشترك 18x²+27x+9.",
+      "answer": "9(2x²+3x+1)",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "73",
+      "sourceElementId": "G11-002-T2-Q73",
+      "prompt": "حلّل بإخراج العامل المشترك 14x²−21x.",
+      "answer": "7x(2x−3)",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "74",
+      "sourceElementId": "G11-002-T2-Q74",
+      "prompt": "حلّل بإخراج العامل المشترك 8x²−20x−12.",
+      "answer": "4(2x²−5x−3)",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "75",
+      "sourceElementId": "G11-002-T2-Q75",
+      "prompt": "حلّل بإخراج العامل المشترك 20x²−30x−50.",
+      "answer": "10(2x²−3x−5)",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "76",
+      "sourceElementId": "G11-002-T2-Q76",
+      "prompt": "أوجد حاصل ضرب (x+4)(x−2).",
+      "answer": "x²+2x−8",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "77",
+      "sourceElementId": "G11-002-T2-Q77",
+      "prompt": "أوجد حاصل ضرب (y+5)(y−3).",
+      "answer": "y²+2y−15",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "78",
+      "sourceElementId": "G11-002-T2-Q78",
+      "prompt": "أوجد حاصل ضرب (a−6)(a+2).",
+      "answer": "a²−4a−12",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "79",
+      "sourceElementId": "G11-002-T2-Q79",
+      "prompt": "أوجد حاصل ضرب (b−4)(b−2).",
+      "answer": "b²−6b+8",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "80",
+      "sourceElementId": "G11-002-T2-Q80",
+      "prompt": "أوجد حاصل ضرب (n+3)(n+9).",
+      "answer": "n²+12n+27",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "81",
+      "sourceElementId": "G11-002-T2-Q81",
+      "prompt": "أوجد حاصل ضرب (p−8)(p+2).",
+      "answer": "p²−6p−16",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "82",
+      "sourceElementId": "G11-002-T2-Q82",
+      "prompt": "إذا b=3/4 فاحسب 8b−3.",
+      "answer": "3",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "83",
+      "sourceElementId": "G11-002-T2-Q83",
+      "prompt": "إذا b=5/6 فاحسب (3/5)b+2.",
+      "answer": "5/2",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "84",
+      "sourceElementId": "G11-002-T2-Q84",
+      "prompt": "إذا c=−1.2 فاحسب 2.5c−4.",
+      "answer": "−7",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "85",
+      "sourceElementId": "G11-002-T2-Q85",
+      "prompt": "إذا a=5 فاحسب −6(a−2).",
+      "answer": "−18",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "86",
+      "sourceElementId": "G11-002-T2-Q86",
+      "prompt": "إذا a=2,b=1/2,c=−1.25 فاحسب a+b+c.",
+      "answer": "1.25",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "87",
+      "sourceElementId": "G11-002-T2-Q87",
+      "prompt": "إذا a=3,b=2,c=−1.5 فاحسب ab/c.",
+      "answer": "−4",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "88",
+      "sourceElementId": "G11-002-T2-Q88",
+      "prompt": "إذا a=4,c=−0.5 فاحسب a²−c.",
+      "answer": "16.5",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "89",
+      "sourceElementId": "G11-002-T2-Q89",
+      "prompt": "إذا a=3,b=1,c=−2 فاحسب (a+b)/c.",
+      "answer": "−2",
+      "assessmentScope": "CUMULATIVE_REVIEW_NOT_LESSON_MASTERY",
+      "integrationStatus": "AUTHORING_CANDIDATE_NOT_RUNTIME_VERIFIED"
+    }
+  ],
+  "instructionalMappings": [
+    {
+      "sourceElementId": "G11-002-T2-OBJ1",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VOC1",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VOC2",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VOC3",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VOC4",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VOC5",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VOC6",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-DEF1",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-DEF2",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-DEF3",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX1A",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX1B",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX1C",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE1A",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE1B",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE1C",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE1D",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-TIP1",
+      "section": "S1"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PRE",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-OBJ2",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP1A",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP1B",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP2A",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP2B",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP3A",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP3B",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP4A",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP4B",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP5A",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP5B",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-PROP6",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX2",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE2",
+      "section": "S2"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX3A",
+      "section": "S3"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX3B",
+      "section": "S3"
+    },
+    {
+      "sourceElementId": "G11-002-T2-TIP2",
+      "section": "S3"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE3A",
+      "section": "S3"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE3B",
+      "section": "S3"
+    },
+    {
+      "sourceElementId": "G11-002-T2-WHY",
+      "section": "S4"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX4A",
+      "section": "S4"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX4B",
+      "section": "S4"
+    },
+    {
+      "sourceElementId": "G11-002-T2-CONTEXT",
+      "section": "S4"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE4",
+      "section": "S4"
+    },
+    {
+      "sourceElementId": "G11-002-T2-EX5",
+      "section": "S5"
+    },
+    {
+      "sourceElementId": "G11-002-T2-GUIDE5",
+      "section": "S5"
+    }
+  ],
+  "visualSpecs": [
+    {
+      "sourceElementId": "G11-002-T2-VIS-NUMBER_SETS",
+      "title": "مخطط احتواء",
+      "description": "R يضم Q وI منفصلتين؛ داخل Q تقع Z ثم W ثم N. أمثلة 37،0،−19،11/6،√13.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-PROPERTY_TABLE",
+      "title": "جدول خواص",
+      "description": "صفوف التبديل والتجميع والمحايد والمعكوس والانغلاق والتوزيع؛ عمودا الجمع والضرب، مع شرط a≠0 للضربي.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-PRICES",
+      "title": "جدول أسعار",
+      "description": "مستلزمات: 120،80،40؛ رسم 5%: 6،4،2؛ مجموع 240 ورسم 12.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-WORK_TABLE",
+      "title": "جدول أعمال",
+      "description": "الأيام 1–7؛ التصاميم 2،3،1،4،2،3،1؛ أجر 18 لكل تصميم.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-RECTANGLE",
+      "title": "مستطيل مقسم",
+      "description": "عرض 12؛ طول 18+7؛ مساحتان 216 و84؛ مجموع 300.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-PERCENT_TABLE",
+      "title": "جدول نسب",
+      "description": "القراءة 18%، الرسم 14%، البرمجة 9%، الموسيقى 7%، إجمالي 2500.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-NUMBER_LINE",
+      "title": "خط أعداد",
+      "description": "المجال [−5,10]؛ نقاط −4،−√5،0،5/8،2.75،π،4،9؛ لا تستبدل القيم الدقيقة بالتقريب.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-ODD_ONE_OUT",
+      "title": "بطاقات جذور",
+      "description": "√18،√25،√22،√30؛ بطاقة √25 هي الوحيدة النسبية.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-ERROR_COMPARISON",
+      "title": "مقارنة حلين",
+      "description": "−5(2x+3y)؛ خطأ −10x+15y؛ صحيح −10x−15y.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-PARALLELOGRAM",
+      "title": "مخطط إحداثيات",
+      "description": "D=(0,0)، C=(b,0)، B=(a,c)، A=(a−b,c)؛ b>0,c>0.",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    },
+    {
+      "sourceElementId": "G11-002-T2-VIS-CIRCLE",
+      "title": "دائرة بقطر جبري",
+      "description": "قطر 2t+6، نصف قطر t+3، t>−3؛ المساحة π(t+3)².",
+      "status": "DESIGN_SPEC_NOT_RENDERED"
+    }
+  ],
+  "commonMistakes": [
+    [
+      "اعتبار الصفر طبيعيًا في هذا المرجع",
+      "الصفر كلي وصحيح ونسبي وحقيقي، لكنه ليس طبيعيًا وفق الاصطلاح المعتمد هنا."
+    ],
+    [
+      "اعتبار كل جذر غير نسبي",
+      "√49=7 عدد طبيعي."
+    ],
+    [
+      "إيجاد مقلوب الصفر",
+      "لا يوجد؛ لأن 0×b=0 لكل b."
+    ],
+    [
+      "توزيع الإشارة على الحد الأول فقط",
+      "−2(x+3)=−2x−6."
+    ],
+    [
+      "جمع حدود غير متشابهة",
+      "3x+2y لا يختزل إلى 5xy."
+    ]
+  ],
+  "sourceAnomaly": {
+    "sourceElementId": "G11-002-T2-Q62",
+    "reason": "7 kg بسعرين 2.9 و22 درهمًا/kg لا يمكن أن تبلغ تكلفتها 176 درهمًا؛ الحد الأعلى 154.",
+    "replacement": "8 kg بسعرين 12 و20 ومجموع 128؛ 4 kg من كل نوع.",
+    "verification": "4+4=8؛ 4×12+4×20=128."
+  },
+  "remainingWork": [
+    "Review original item equivalence and mathematical answers individually.",
+    "Render and integrate visuals; native RichV2 and content-pack integration.",
+    "Inspect and bind exact question families; author contracts, independent verification fixtures and teacher rubric.",
+    "Update authoritative ledger and checkpoint only upon satisfying closure gate."
+  ],
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED"
+}
