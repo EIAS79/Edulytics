@@ -5852,7 +5852,8 @@
         "uae.g4.u03.l06.grouped_product",
         "uae.g6.u06.l08.classify_property",
         "uae.g6.u06.l08.rewrite_associative",
-        "uae.g6.u06.l08.triangle_area_reordered"
+        "uae.g6.u06.l08.triangle_area_reordered",
+        "uae.g11.unified.u01.l02.property_identification"
       ]
     },
     {
@@ -11393,6 +11394,33 @@
       "v2Status": "StageCAuthoredPendingD",
       "v2Capabilities": [],
       "v2QuestionFamilies": []
+    },
+    {
+      "id": "number.real.classify",
+      "domain": "number",
+      "canonicalName": "تصنيف الأعداد الحقيقية",
+      "v2Status": "StageCAuthoredPendingD",
+      "v2Capabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "v2QuestionFamilies": [
+        "uae.g11.unified.u01.l02.number_sets"
+      ]
+    },
+    {
+      "id": "number.real.inverses",
+      "domain": "number",
+      "canonicalName": "المعكوس الجمعي والضربي للأعداد الحقيقية",
+      "v2Status": "StageCAuthoredPendingD",
+      "v2Capabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "v2QuestionFamilies": [
+        "uae.g11.unified.u01.l02.rational_inverses",
+        "uae.g11.unified.u01.l02.radical_inverses"
+      ]
     }
   ]
 }

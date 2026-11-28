@@ -235,6 +235,11 @@ public static class LessonPracticeInteractionRegistry
             familyId=="uae.g10.general.u04.l05.integer_roots_formula"))
             return LessonPracticeInteractionKind.StructuredEntry;
 
+        // Real-number inverse pairs require a two-part structured response.
+        if (familyId.StartsWith("uae.g11.unified.u01.l02.", StringComparison.Ordinal) &&
+            answerType == "contract_defined")
+            return LessonPracticeInteractionKind.StructuredEntry;
+
         // Whole polynomial is a symbolic structured response, not a numeric coefficient.
         if(answerType=="contract_defined" &&
            (familyId=="uae.g11.unified.u01.l01.source_symbolic" ||

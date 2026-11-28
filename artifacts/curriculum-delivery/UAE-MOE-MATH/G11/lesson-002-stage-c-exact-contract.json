@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-002",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
+  "status": "STAGE_C_PARTIAL_NOT_CLOSED",
+  "productionRouting": false,
+  "engine": "ExactSkillContractQuestionEngine",
+  "newEngineCreated": false,
+  "extension": "src/Edulytics.Services/Mathematics/UaeG11U01L02RealNumberQuestions.cs",
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u01.l02.number_sets",
+      "skillId": "number.real.classify",
+      "answerType": "enum_text",
+      "renderer": "StructuredEntry",
+      "generator": "Build",
+      "grader": "Verify",
+      "independentVerifier": "Derive integral membership from exact fraction and irrational construction",
+      "ranges": "mode-specific; a,b,c integers 2..20, a≠b",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l02.rational_inverses",
+      "skillId": "number.real.inverses",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "generator": "Build",
+      "grader": "Verify",
+      "independentVerifier": "Exact sum/product constraints or squared radical identities",
+      "ranges": "mode-specific; a,b,c integers 2..20, a≠b",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l02.radical_inverses",
+      "skillId": "number.real.inverses",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "generator": "Build",
+      "grader": "Verify",
+      "independentVerifier": "Exact sum/product constraints or squared radical identities",
+      "ranges": "mode-specific; a,b,c integers 2..20, a≠b",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l02.property_identification",
+      "skillId": "algebra.equivalent_properties",
+      "answerType": "enum_text",
+      "renderer": "StructuredEntry",
+      "generator": "Build",
+      "grader": "Verify",
+      "independentVerifier": "Bounded relation-specific accepted mathematical names",
+      "ranges": "mode-specific; a,b,c integers 2..20, a≠b",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "reuseCandidates": [
+    {
+      "family": "uae.g6.u06.l08.classify_property",
+      "status": "IMPLEMENTATION_INSPECTED; some property modes exact; not yet lesson-mapped"
+    },
+    {
+      "family": "uae.g6.u06.l10.mixed_decimal_distribute",
+      "status": "IMPLEMENTATION_INSPECTED; single mixed term only; insufficient for all two-group contexts"
+    },
+    {
+      "family": "uae.g6.u06.l12.distribute_two_variables",
+      "status": "IMPLEMENTATION_INSPECTED; positive integer only; extension required for signed/fractional pairs"
+    }
+  ],
+  "pending": [
+    "Exact multi-variable signed and rational distribution and collection",
+    "Context-specific digital numeric and symbolic variants including budget and mixed quantities",
+    "Ordering and rational/irrational witnesses within intervals",
+    "Teacher rubric and exact source action coverage links",
+    "Cumulative review placement and targeted identity/visual alignment fixtures",
+    "Final lesson-skill mapping and close-out"
+  ],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRealNumberTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED"
+}
