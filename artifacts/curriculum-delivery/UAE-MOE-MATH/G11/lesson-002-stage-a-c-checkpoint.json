@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "indexCode": "G11-002",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
-  "status": "A_C_IN_PROGRESS",
-  "stageA": "SOURCE_PAGES_DIRECTLY_REVIEWED_AND_SOURCE_ACTIONS_INVENTORIED",
-  "stageB": "NATIVE_ARABIC_CANONICAL_AND_RICHV2_AUTHORED_EQUIVALENCE_REVIEW_PENDING",
-  "stageC": "PARTIAL_FOUR_EXACT_FAMILIES_IMPLEMENTED_REGISTERED_LESSON_MAPPING_PENDING",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CONTENT_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "TWELVE_NEW_BOUNDED_FAMILIES_AND_FOUR_EXISTING_MATCHED_FAMILIES_REGISTERED; WRITTEN_NOT_RUN",
   "sourceElementDenominatorVerified": true,
   "sourceParityPercent": null,
-  "firstIncompleteLessonOrdinal": 2,
-  "nextEligibleLessonOrdinal": 2,
+  "firstIncompleteLessonOrdinal": 3,
+  "nextEligibleLessonOrdinal": 3,
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceElementLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-source-elements.json",
   "sourceCounts": {
@@ -21,21 +21,39 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
-  "candidateCoverage": {
+  "authoringHead": "594bd10fc705e720b00a5166a80c72ee3f8d8b3d",
+  "remainingGaps": [],
+  "authoredCoverage": {
     "numberedActions": 104,
     "instructionalActions": 45,
     "visualFunctions": 11,
-    "workedExamples": 10,
+    "originalWorkedExamples": 114,
+    "nativeVisualEntries": 13,
+    "digitalNumberedActions": 68,
+    "teacherReviewLedNumberedActions": 8,
+    "hybridNumberedActions": 9,
+    "prerequisiteReviewItems": 28,
+    "scope": "Static authoring review; measured runtime metrics reserved for D"
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-teacher-rubric.json",
+  "stageDOutstanding": [
+    "Build, targeted/runtime/visual/Arabic-only routing tests and independent measured coverage confirmation; not run during A–B–C."
+  ],
+  "authoringEvidence": {
+    "parentCommit": "09964c40668a725225090d32a08cf65a5e8dbec7",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l02-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "registeredPendingFamilies": 4,
-    "coverageAssertion": "Candidate ID completeness only; no semantic parity or runtime claim."
+    "canonicalBodySha256": "10b1398c3829eceb560a348cfeb1dd2f530b7e8b97a4ec519444c4ef274b813e",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-targeted-test-fixtures.json"
   },
-  "authoringHead": "594bd10fc705e720b00a5166a80c72ee3f8d8b3d",
-  "remainingGaps": [
-    "Complete individual source-to-candidate mathematical equivalence and scope review (including cumulative review).",
-    "Extend and map exact contracts for signed/fractional multi-variable distribution, simplification and remaining source-specific tasks; review decimal/radical sign variants.",
-    "Finish per-source digital/manual classification, lesson routing, independent verifier evidence and teacher rubrics; add remaining targeted fixtures without execution.",
-    "Confirm complete native lesson visibility/visual obligations and closure evidence before READY_FOR_STAGE_D; runtime/build/CI evidence reserved for Stage D."
-  ]
+  "continuationLog": {
+    "DesktopCalls": 0,
+    "GitHubCalls": null,
+    "StartedUtc": null,
+    "ClosedUtc": null,
+    "DurationSeconds": null,
+    "note": "Exact cumulative call/time metrics not reconstructed; commit timestamp provides closure time."
+  }
 }
