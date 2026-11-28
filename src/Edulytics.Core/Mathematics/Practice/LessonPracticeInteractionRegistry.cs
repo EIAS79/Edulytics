@@ -237,7 +237,8 @@ public static class LessonPracticeInteractionRegistry
 
         // Whole polynomial is a symbolic structured response, not a numeric coefficient.
         if(answerType=="contract_defined" &&
-           (familyId=="uae.g10.general.u01.l01.full_polynomial_add_subtract_expression" ||
+           (familyId=="uae.g11.unified.u01.l01.source_symbolic" ||
+            familyId=="uae.g10.general.u01.l01.full_polynomial_add_subtract_expression" ||
             familyId=="uae.g10.general.u01.l02.full_monomial_polynomial_product" ||
             familyId=="uae.g10.general.u01.l03.full_polynomial_product" ||
             familyId=="uae.g10.general.u01.l04.full_special_product" ||

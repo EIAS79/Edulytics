@@ -16,7 +16,7 @@ internal static partial class UaeG11U01L01ExpressionQuestions
     internal sealed record Item(string Family, string Prompt, string Solution,
         AssessmentItemType ItemType, IReadOnlyDictionary<string, int> Parameters);
 
-    internal static bool Supports(string? family) => family is Signed or Decimal or Rational or SourceExpression or SourceFormula or RoundedFormula;
+    internal static bool Supports(string? family) => family is Signed or Decimal or Rational or SourceExpression or SourceFormula or RoundedFormula or SourceSymbolic;
 
     private static bool TryParameters(string family, IReadOnlyDictionary<string, int>? p,
         out int a, out int b, out int c)
@@ -44,6 +44,7 @@ internal static partial class UaeG11U01L01ExpressionQuestions
     {
         if (!Supports(family)) throw new InvalidOperationException("Unsupported G11 expression family.");
         ArgumentNullException.ThrowIfNull(random);
+        if (family == SourceSymbolic) return BuildSymbolic(random);
         if (IsSourceVariant(family)) return BuildSourceVariant(family, random);
         int a, b, c;
         if (family == Decimal)
@@ -69,6 +70,7 @@ internal static partial class UaeG11U01L01ExpressionQuestions
 
     internal static string Solve(string family, IReadOnlyDictionary<string, int> p)
     {
+        if (family == SourceSymbolic) return SolveSymbolic(p);
         if (IsSourceVariant(family)) return SolveSourceVariant(family, p);
         if (!TryParameters(family, p, out int a, out int b, out int c))
             throw new InvalidOperationException("Invalid bounded G11 substitution parameters.");
@@ -128,6 +130,7 @@ internal static partial class UaeG11U01L01ExpressionQuestions
 
     internal static bool Verify(string family, IReadOnlyDictionary<string, int> p, string? response)
     {
+        if (family == SourceSymbolic) return VerifySymbolic(p, response);
         if (IsSourceVariant(family)) return VerifySourceVariant(family, p, response);
         if (!TryParameters(family, p, out int a, out int b, out int c) ||
             string.IsNullOrWhiteSpace(response) || response.Length > 40 ||
