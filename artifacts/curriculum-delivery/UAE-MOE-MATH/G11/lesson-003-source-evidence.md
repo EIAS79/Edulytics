@@ -1,0 +1,3 @@
+# G11-003 — حل المعادلات
+
+Directly visually reviewed T2 physical pp.31–38 / printed 230–237 and G1 physical pp.40–47 / printed 18–25, plus next pages confirming separate mid-unit test. Both source SHA256 match prior source lock. Numbered inventory: 82 items / 88 actions; 41 instructional and 13 visual candidates, denominator still open for atomic review. Original candidate prompts and answer keys authored, no native integration/closure claim. T2 football vs G1 baseball context at Q29 is a source-context variant of the same affine sum/difference modeling skill. Q63 requires both square-root branches and domain restrictions. No Desktop Commander or Stage D.
