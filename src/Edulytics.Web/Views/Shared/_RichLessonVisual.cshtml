@@ -747,7 +747,7 @@
             <div style="display:flex;flex-wrap:wrap;gap:12px" dir="rtl">
                 @foreach(var label in labels)
                 {
-                    <span><span style="display:inline-block;width:12px;height:4px;background:@palette[Array.IndexOf(labels,label)%palette.Length]"></span> @label</span>
+                    <span><span style="display:inline-block;width:12px;height:4px;background:@(palette[Array.IndexOf(labels,label)%palette.Length])"></span> @label</span>
                 }
             </div>
         </div>

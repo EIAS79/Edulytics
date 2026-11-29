@@ -404,6 +404,54 @@ internal static class UaeG11Unit2FunctionQuestions
         if(p.M==2)return xs.Length==1&&Eq(xs[0],a*Math.Abs(k*k));
         return xs.Length==3&&Eq(xs[0],p.M==1?a*b:a)&&PolynomialEquals(xs,1,2,z=>k*z+t);
     }
+    private static bool VerifySymbolicInput(P p,string[] xs)
+    {
+        int n=p.M==0?0:p.M==1?1:p.M==2?2:p.M==3?3:p.M==4?5:2;
+        long coefficient=p.O%2==0?p.A:-p.A;
+        bool shifted=p.G%2==1;
+        int expectedCount=p.M==5?(shifted?6:3):n==0?1:shifted?n+2:2;
+        if(xs.Length!=expectedCount)return false;
+        for(int a=-3;a<=3;a++)
+        for(int h=0;h<=2;h++)
+        {
+            long x=shifted?a+h:a;
+            long actual=p.M==5?coefficient*x*x+p.B*x+p.C:n==0?coefficient+p.C:coefficient*Pow(x,n)+p.C;
+            long[] monomials=p.M==5?(shifted?new long[]{a*a,a*h,h*h,a,h,1}:new long[]{a*a,a,1}):
+                n==0?new long[]{1}:shifted?Enumerable.Range(0,n+1).Select(i=>Pow(a,n-i)*Pow(h,i)).Append(1L).ToArray():new long[]{Pow(a,n),1};
+            System.Numerics.BigInteger sum=0,den=1;
+            for(int i=0;i<xs.Length;i++)
+            {
+                if(!Rational(xs[i],out long k,out long d))return false;
+                sum=sum*d+(System.Numerics.BigInteger)k*monomials[i]*den;den*=d;
+            }
+            if(sum!=actual*den)return false;
+        }
+        return true;
+    }
+    private static bool VerifyDifferenceForm(string f,P p,string[] xs)
+    {
+        if(f==SymbolicDiff)return VerifySymbolicInput(p,xs);
+        if(f==RadicalDiff)
+        {
+            // At a=9-b and h=7, the two radicals are exactly 3 and 4.
+            // Rationalization and the specified original shift determine A,B.
+            return xs.Length==2&&Eq(xs[1],p.B)&&Eq(xs[0],p.M==0?p.A*(4-3):p.A);
+        }
+        if(p.M>=6)
+        {
+            if(p.M==6)return xs.Length==2&&Eq(xs[1],p.B)&&Eq(xs[0],-p.A);
+            return xs.Length==3&&Eq(xs[1],p.B)&&Eq(xs[2],p.C)&&Eq(xs[0],-p.A);
+        }
+        if(xs.Length!=2||!Eq(xs[1],p.B))return false;
+        if(p.M<=1)
+        {
+            int x=p.B+2,h=1;
+            long den0=p.M==0?x+p.B:p.B-x,den1=p.M==0?x+h+p.B:p.B-x-h;
+            // Direct original rational subtraction after common denominator.
+            return Eq(xs[0],p.A*(den0-den1),h);
+        }
+        return Eq(xs[0],p.A);
+    }
     private static bool VerifyDomain(P p,string s)
     {
         long a=p.A,b=p.B,c=p.C;
@@ -497,12 +545,7 @@ internal static class UaeG11Unit2FunctionQuestions
         if(f==GeometryModel){var z=GeometryData(v);return parts.Length==2&&Eq(parts[0],z.N,z.D)&&UaeG11U01L06CompoundInequalities.EquivalentInterval(z.Domain,parts[1]);}
         if(f==RationalSub)return VerifyRationalSub(v,parts);
         if(f==RadicalSub)return VerifyRadicalSub(v,parts);
-        if(f is RationalDiff or RadicalDiff or SymbolicDiff)
-        {
-            var z=ExtraSymbolic(f,v);
-            return z.Domain is null?parts.Length==1&&Vector(parts[0],z.Coeff):
-                parts.Length==2&&Vector(parts[0],z.Coeff)&&UaeG11U01L06CompoundInequalities.EquivalentInterval(z.Domain,parts[1]);
-        }
+        if(f is RationalDiff or RadicalDiff or SymbolicDiff)return parts.Length==1&&VerifyDifferenceForm(f,v,parts[0].Split(','));
         return TruthValue(v)?s is "صحيح" or "صح":s is "خطأ" or "خطا";
     }
 }
