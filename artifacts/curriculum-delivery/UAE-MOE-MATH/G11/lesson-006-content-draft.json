@@ -1,0 +1,3739 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-006",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:06",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "حل المتباينات المركبة ومتباينات القيمة المطلقة",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "A_C_IN_PROGRESS",
+  "sourceBodyPages": [
+    {
+      "book": "T2",
+      "physicalPages": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "book": "G1",
+      "physicalPages": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    }
+  ],
+  "sourceReviewNotes": "Original equivalents authored after paired Arabic source-page review. Numbered questions 1–74 represented; atomic-action denominator and graphical equivalence not yet certified.",
+  "objectives": [
+    "حل المتباينات المركبة باستعمال التقاطع والاتحاد",
+    "تمثيل مجموعة الحل على خط الأعداد",
+    "حل متباينات القيمة المطلقة وتطبيقها على مجالات السماحية"
+  ],
+  "sections": [
+    {
+      "title": "المتباينات المركبة",
+      "explanation": "و تعني تقاطع مجموعتي الحل. أو تعني اتحادهما. حل كل شرط ثم استعمل العملية المناسبة. عند إجراء العملية نفسها على أطراف متباينة متسلسلة، اعكس اتجاه المقارنات إن ضربت أو قسمت في عدد سالب."
+    },
+    {
+      "title": "القيمة المطلقة",
+      "explanation": "لـ r>0، |u|<r تكافئ −r<u<r، و|u|>r تكافئ u<−r أو u>r. عند ≤ و≥ تكون الحدود مشمولة. افحص r=0 وr<0 مباشرة من عدم سلبية القيمة المطلقة."
+    },
+    {
+      "title": "السماحية",
+      "explanation": "|x−c|≤r تصف المجال [c−r,c+r] عندما r≥0. المركز متوسط الحدين ونصف المسافة بينهما هو الهامش."
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "sourceElementId": "G11-006-T2-Q1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "−5<x+7<9",
+      "answer": "(−12,2)",
+      "steps": [
+        "اطرح 7 من الأطراف الثلاثة."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "2",
+      "sourceElementId": "G11-006-T2-Q2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "−8≤3x−2≤16",
+      "answer": "[−2,6]",
+      "steps": [
+        "أضف 2 ثم اقسم على 3."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "3",
+      "sourceElementId": "G11-006-T2-Q3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x+5>1 أو 3x<−18",
+      "answer": "(−∞,−6)∪(−4,∞)",
+      "steps": [
+        "x>−4 أو x<−6؛ اجمع الحلين."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "4",
+      "sourceElementId": "G11-006-T2-Q4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x−6≥−1 أو −3x+2≥17",
+      "answer": "(−∞,−5]∪[5,∞)",
+      "steps": [
+        "x≥5 أو x≤−5؛ اعكس العلاقة عند القسمة على −3."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "5",
+      "sourceElementId": "G11-006-T2-Q5",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|≥9",
+      "answer": "(−∞,−9]∪[9,∞)",
+      "steps": [
+        "المسافة عن الصفر لا تقل عن 9."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "6",
+      "sourceElementId": "G11-006-T2-Q6",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|≥−2",
+      "answer": "ℝ",
+      "steps": [
+        "القيمة المطلقة غير سالبة دائمًا."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "7",
+      "sourceElementId": "G11-006-T2-Q7",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|<5",
+      "answer": "(−5,5)",
+      "steps": [
+        "−5<x<5."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "8",
+      "sourceElementId": "G11-006-T2-Q8",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|≤−3",
+      "answer": "∅",
+      "steps": [
+        "لا يمكن أن تكون القيمة المطلقة سالبة."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "9",
+      "sourceElementId": "G11-006-T2-Q9",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|2x+7|>11",
+      "answer": "(−∞,−9)∪(2,∞)",
+      "steps": [
+        "2x+7<−11 أو 2x+7>11."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "10",
+      "sourceElementId": "G11-006-T2-Q10",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|5x−4|≤9",
+      "answer": "[−1,13/5]",
+      "steps": [
+        "−9≤5x−4≤9 ثم أضف 4 واقسم على 5."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "11a",
+      "sourceElementId": "G11-006-T2-Q11a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "سعر لتر الطلاء 18 درهمًا. احسب مدى تكلفة 2–3 لترات شاملًا الحدين.",
+      "answer": "[36,54]",
+      "steps": [
+        "اضرب طرفي 2≤q≤3 في 18."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "11b",
+      "sourceElementId": "G11-006-T2-Q11b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "سعر لتر الطلاء 22 درهمًا. احسب مدى تكلفة 2–3 لترات شاملًا الحدين.",
+      "answer": "[44,66]",
+      "steps": [
+        "اضرب طرفي 2≤q≤3 في 22."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "11c",
+      "sourceElementId": "G11-006-T2-Q11c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "سعر لتر الطلاء 25 درهمًا. احسب مدى تكلفة 2–3 لترات شاملًا الحدين.",
+      "answer": "[50,75]",
+      "steps": [
+        "اضرب طرفي 2≤q≤3 في 25."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "11d",
+      "sourceElementId": "G11-006-T2-Q11d",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "سعر لتر الطلاء 27 درهمًا. احسب مدى تكلفة 2–3 لترات شاملًا الحدين.",
+      "answer": "[54,81]",
+      "steps": [
+        "اضرب طرفي 2≤q≤3 في 27."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "12",
+      "sourceElementId": "G11-006-T2-Q12",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "9<3x−6<21",
+      "answer": "(5,9)",
+      "steps": [
+        "أضف 6 ثم اقسم على 3."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "13",
+      "sourceElementId": "G11-006-T2-Q13",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "−10≤5x−5≤0",
+      "answer": "[−1,1]",
+      "steps": [
+        "أضف 5 ثم اقسم على 5."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "14",
+      "sourceElementId": "G11-006-T2-Q14",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "3x+4<−5 أو 2x−3>7",
+      "answer": "(−∞,−3)∪(5,∞)",
+      "steps": [
+        "حل كل فرع واجمع."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "15",
+      "sourceElementId": "G11-006-T2-Q15",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "5x−2<−22 أو −3x+1<−17",
+      "answer": "(−∞,−4)∪(6,∞)",
+      "steps": [
+        "x<−4 أو x>6."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "16",
+      "sourceElementId": "G11-006-T2-Q16",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|7x|<21",
+      "answer": "(−3,3)",
+      "steps": [
+        "−21<7x<21."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "17",
+      "sourceElementId": "G11-006-T2-Q17",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|−5x|>25",
+      "answer": "(−∞,−5)∪(5,∞)",
+      "steps": [
+        "|−5x|=5|x|؛ |x|>5."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "18",
+      "sourceElementId": "G11-006-T2-Q18",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|2x−5|>13",
+      "answer": "(−∞,−4)∪(9,∞)",
+      "steps": [
+        "2x−5<−13 أو 2x−5>13."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "19",
+      "sourceElementId": "G11-006-T2-Q19",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|6x+5|≤7",
+      "answer": "[−2,1/3]",
+      "steps": [
+        "−7≤6x+5≤7."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "20",
+      "sourceElementId": "G11-006-T2-Q20",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|−8x−4|<12",
+      "answer": "(−2,1)",
+      "steps": [
+        "|8x+4|<12؛ −12<8x+4<12."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "21",
+      "sourceElementId": "G11-006-T2-Q21",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|−4x−3|≥15",
+      "answer": "(−∞,−9/2]∪[3,∞)",
+      "steps": [
+        "|4x+3|≥15؛ 4x+3≤−15 أو ≥15."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "22a",
+      "sourceElementId": "G11-006-T2-Q22a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "تقدير ارتفاع h بالسنتيمتر من طول f: 2.4f+50، وخطأ لا يزيد على 4. اكتب متباينة القيمة المطلقة.",
+      "answer": "|h−(2.4f+50)|≤4",
+      "steps": [
+        "الفرق بين القيمة الفعلية والتقدير لا يتجاوز 4."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "22b",
+      "sourceElementId": "G11-006-T2-Q22b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "إذا كان f=45، أوجد مجال h.",
+      "answer": "[154,162]",
+      "steps": [
+        "2.4×45+50=158؛ اطرح وأضف 4."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "23",
+      "sourceElementId": "G11-006-T2-Q23",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل داخل الحدين -6 و8، والنهايتان مغلقتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x−1|≤7",
+      "steps": [
+        "المركز (-6+8)/2=1، ونصف المسافة 7."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "24",
+      "sourceElementId": "G11-006-T2-Q24",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل خارج الحدين -7 و3، والنهايتان مغلقتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x+2|≥5",
+      "steps": [
+        "المركز (-7+3)/2=-2، ونصف المسافة 5."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "25",
+      "sourceElementId": "G11-006-T2-Q25",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل داخل الحدين -11 و-3، والنهايتان مغلقتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x+7|≤4",
+      "steps": [
+        "المركز (-11+-3)/2=-7، ونصف المسافة 4."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "26",
+      "sourceElementId": "G11-006-T2-Q26",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل خارج الحدين -2 و5، والنهايتان مفتوحتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x−1.5|>3.5",
+      "steps": [
+        "المركز (-2+5)/2=1.5، ونصف المسافة 3.5."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "27",
+      "sourceElementId": "G11-006-T2-Q27",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل خارج الحدين -10 و14، والنهايتان مغلقتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x−2|≥12",
+      "steps": [
+        "المركز (-10+14)/2=2، ونصف المسافة 12."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "28",
+      "sourceElementId": "G11-006-T2-Q28",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل داخل الحدين -5 و7، والنهايتان مفتوحتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x−1|<6",
+      "steps": [
+        "المركز (-5+7)/2=1، ونصف المسافة 6."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "29",
+      "sourceElementId": "G11-006-T2-Q29",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل خارج الحدين -7 و-1، والنهايتان مفتوحتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x+4|>3",
+      "steps": [
+        "المركز (-7+-1)/2=-4، ونصف المسافة 3."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "30",
+      "sourceElementId": "G11-006-T2-Q30",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 58,
+          "printedPage": 257,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 67,
+          "printedPage": 45,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "خط أعداد: تظليل داخل الحدين 3 و11، والنهايتان مغلقتان. اكتب متباينة قيمة مطلقة.",
+      "answer": "|x−7|≤4",
+      "steps": [
+        "المركز (3+11)/2=7، ونصف المسافة 4."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "31",
+      "sourceElementId": "G11-006-T2-Q31",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "مدى وزن الذكور 128–145 كغ ومدى وزن الإناث 120–136 كغ. عبّر عن مدى الإناث بمتباينة.",
+      "answer": "120≤w≤136",
+      "steps": [
+        "الحدان الأدنى والأعلى مشمولان."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "32",
+      "sourceElementId": "G11-006-T2-Q32",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "في مثلث، زاويتان داخليتان غير مجاورتين للزاوية الخارجية θ هما α وβ. قارن θ بكل منهما.",
+      "answer": "θ>α و θ>β",
+      "steps": [
+        "θ=α+β، وكل زاوية داخلية موجبة."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "33",
+      "sourceElementId": "G11-006-T2-Q33",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "32>5x+7>12",
+      "answer": "(1,5)",
+      "steps": [
+        "رتّب الحدود 12<5x+7<32 ثم اطرح 7 واقسم على 5."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "34",
+      "sourceElementId": "G11-006-T2-Q34",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x−9>−11−4 أو x+3>30",
+      "answer": "(−6,∞)",
+      "steps": [
+        "x>−6 أو x>27؛ الشعاع الثاني جزء من الأول."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "35",
+      "sourceElementId": "G11-006-T2-Q35",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|−7x|>84",
+      "answer": "(−∞,−12)∪(12,∞)",
+      "steps": [
+        "7|x|>84."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "36",
+      "sourceElementId": "G11-006-T2-Q36",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "−|−4x|>9",
+      "answer": "∅",
+      "steps": [
+        "الطرف الأيسر غير موجب."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "37",
+      "sourceElementId": "G11-006-T2-Q37",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "4|3x−6|−8>16",
+      "answer": "(−∞,0)∪(4,∞)",
+      "steps": [
+        "|3x−6|>6؛ 3x−6<−6 أو >6."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "38",
+      "sourceElementId": "G11-006-T2-Q38",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "5|2x+3|−5<25",
+      "answer": "(−9/2,3/2)",
+      "steps": [
+        "|2x+3|<6؛ −6<2x+3<6."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "39",
+      "sourceElementId": "G11-006-T2-Q39",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|4x−3|/5>3",
+      "answer": "(−∞,−3)∪(9/2,∞)",
+      "steps": [
+        "|4x−3|>15؛ 4x−3<−15 أو >15."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "40",
+      "sourceElementId": "G11-006-T2-Q40",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|3x+5|/4≥2",
+      "answer": "(−∞,−13/3]∪[1,∞)",
+      "steps": [
+        "|3x+5|≥8؛ 3x+5≤−8 أو ≥8."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "41",
+      "sourceElementId": "G11-006-T2-Q41",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "المسافة عن −6 لا تقل عن 3.",
+      "answer": "|x+6|≥3",
+      "steps": [
+        "المسافة |x−c|، وc=−6."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "42",
+      "sourceElementId": "G11-006-T2-Q42",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "المسافة عن 2 لا تزيد على 5/6.",
+      "answer": "|x−2|≤5/6",
+      "steps": [
+        "الحد الأقصى مشمول."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "43",
+      "sourceElementId": "G11-006-T2-Q43",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "المسافة عن 3 بين 4 و9 شاملًا.",
+      "answer": "4≤|x−3|≤9؛ [−6,−1]∪[7,12]",
+      "steps": [
+        "تقاطع شرط البعد الأدنى مع شرط البعد الأعلى."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44a1",
+      "sourceElementId": "G11-006-T2-Q44a1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "قياس اسمي 30.50 بهامش 0.08. اكتب متباينة.",
+      "answer": "|x−30.50|≤0.08",
+      "steps": [
+        "المسافة عن المركز لا تتجاوز الهامش."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44b1",
+      "sourceElementId": "G11-006-T2-Q44b1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "أوجد مدى القياس بهامش 0.08.",
+      "answer": "[30.42,30.58]",
+      "steps": [
+        "اطرح الهامش من المركز وأضفه إليه."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44c1",
+      "sourceElementId": "G11-006-T2-Q44c1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "مثّل مدى القياس بهامش 0.08 على خط الأعداد.",
+      "answer": "[30.42,30.58]",
+      "steps": [
+        "نقطتان مغلقتان وتظليل بينهما."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44a2",
+      "sourceElementId": "G11-006-T2-Q44a2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "قياس اسمي 30.50 بهامش 0.2. اكتب متباينة.",
+      "answer": "|x−30.50|≤0.2",
+      "steps": [
+        "المسافة عن المركز لا تتجاوز الهامش."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44b2",
+      "sourceElementId": "G11-006-T2-Q44b2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "أوجد مدى القياس بهامش 0.2.",
+      "answer": "[30.3,30.7]",
+      "steps": [
+        "اطرح الهامش من المركز وأضفه إليه."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44c2",
+      "sourceElementId": "G11-006-T2-Q44c2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "مثّل مدى القياس بهامش 0.2 على خط الأعداد.",
+      "answer": "[30.3,30.7]",
+      "steps": [
+        "نقطتان مغلقتان وتظليل بينهما."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44a3",
+      "sourceElementId": "G11-006-T2-Q44a3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "قياس اسمي 30.50 بهامش 0.45. اكتب متباينة.",
+      "answer": "|x−30.50|≤0.45",
+      "steps": [
+        "المسافة عن المركز لا تتجاوز الهامش."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44b3",
+      "sourceElementId": "G11-006-T2-Q44b3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "أوجد مدى القياس بهامش 0.45.",
+      "answer": "[30.05,30.95]",
+      "steps": [
+        "اطرح الهامش من المركز وأضفه إليه."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44c3",
+      "sourceElementId": "G11-006-T2-Q44c3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "مثّل مدى القياس بهامش 0.45 على خط الأعداد.",
+      "answer": "[30.05,30.95]",
+      "steps": [
+        "نقطتان مغلقتان وتظليل بينهما."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "44d",
+      "sourceElementId": "G11-006-T2-Q44d",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "رتب مجالات القياس ذات المركز 30.50 والهوامش 0.08 و0.20 و0.45 بالاحتواء.",
+      "answer": "مجال 0.08 ⊂ مجال 0.20 ⊂ مجال 0.45",
+      "steps": [
+        "المركز واحد؛ زيادة الهامش توسع المجال."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "45",
+      "sourceElementId": "G11-006-T2-Q45",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x+9>2x+4>x−3",
+      "answer": "(−7,5)",
+      "steps": [
+        "x<5 وx>−7؛ خذ التقاطع."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "46",
+      "sourceElementId": "G11-006-T2-Q46",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x+8<2x+3<1",
+      "answer": "∅",
+      "steps": [
+        "x>5 وx<−1؛ لا تقاطع."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "47",
+      "sourceElementId": "G11-006-T2-Q47",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "2x+5<3(x−2)≤2(x+4)",
+      "answer": "(11,14]",
+      "steps": [
+        "x>11 وx≤14."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "48",
+      "sourceElementId": "G11-006-T2-Q48",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x−12≤2(x−5)<x+4",
+      "answer": "[−2,14)",
+      "steps": [
+        "x≥−2 وx<14."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "49",
+      "sourceElementId": "G11-006-T2-Q49",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "5x+6≥x+10 أو x−12≥2x−3",
+      "answer": "(−∞,−9]∪[1,∞)",
+      "steps": [
+        "x≥1 أو x≤−9."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "50",
+      "sourceElementId": "G11-006-T2-Q50",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "4x+8>2x+2 و x+4<20−3x",
+      "answer": "(−3,4)",
+      "steps": [
+        "x>−3 وx<4."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "51",
+      "sourceElementId": "G11-006-T2-Q51",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 59,
+          "printedPage": 258,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 68,
+          "printedPage": 46,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "معايرة افتراضية: انحراف قراءة x عن 90 أكبر من 35. اكتب المتباينة وحلها.",
+      "answer": "|x−90|>35؛ (−∞,55)∪(125,∞)",
+      "steps": [
+        "x−90<−35 أو x−90>35."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "52a1",
+      "sourceElementId": "G11-006-T2-Q52a1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "جدول حقائب افتراضي: حتى 25 كغ مجانًا، حتى 35 كغ 20 درهمًا، حتى 50 كغ 45 درهمًا، وأكثر من ذلك غير مقبول. عبّر عن فئة مجانًا.",
+      "answer": "0≤w≤25",
+      "steps": [
+        "استعمل الحد الأدنى والأعلى دون ازدواج الفئات."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "52a2",
+      "sourceElementId": "G11-006-T2-Q52a2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "جدول حقائب افتراضي: حتى 25 كغ مجانًا، حتى 35 كغ 20 درهمًا، حتى 50 كغ 45 درهمًا، وأكثر من ذلك غير مقبول. عبّر عن فئة 20 درهمًا.",
+      "answer": "25<w≤35",
+      "steps": [
+        "استعمل الحد الأدنى والأعلى دون ازدواج الفئات."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "52a3",
+      "sourceElementId": "G11-006-T2-Q52a3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "جدول حقائب افتراضي: حتى 25 كغ مجانًا، حتى 35 كغ 20 درهمًا، حتى 50 كغ 45 درهمًا، وأكثر من ذلك غير مقبول. عبّر عن فئة 45 درهمًا.",
+      "answer": "35<w≤50",
+      "steps": [
+        "استعمل الحد الأدنى والأعلى دون ازدواج الفئات."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "52a4",
+      "sourceElementId": "G11-006-T2-Q52a4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "جدول حقائب افتراضي: حتى 25 كغ مجانًا، حتى 35 كغ 20 درهمًا، حتى 50 كغ 45 درهمًا، وأكثر من ذلك غير مقبول. عبّر عن فئة غير مقبول.",
+      "answer": "w>50",
+      "steps": [
+        "استعمل الحد الأدنى والأعلى دون ازدواج الفئات."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "52b",
+      "sourceElementId": "G11-006-T2-Q52b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "في جدول الحقائب السابق، ما رسم حقيبة وزنها 32 كغ؟",
+      "answer": "20 درهمًا",
+      "steps": [
+        "25<32≤35."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "53",
+      "sourceElementId": "G11-006-T2-Q53",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "قارن الحلين: 3|−4x−2|−5≥19. أحدهما يستعمل اتحادًا خارجيًا والآخر تقاطعًا داخليًا.",
+      "answer": "(−∞,−5/2]∪[3/2,∞)؛ الاتحاد الخارجي صحيح",
+      "steps": [
+        "|−4x−2|≥8؛ −4x−2≤−8 أو ≥8."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "54",
+      "sourceElementId": "G11-006-T2-Q54",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x−3|−|x+3|>x+2",
+      "answer": "(−∞,−2/3)",
+      "steps": [
+        "قسّم عند −3 و3: يسار −3 الفرق 6، بينهما −2x، يمين 3 الفرق −6. تقاطع كل حل مع مجاله ثم اجمع."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "55",
+      "sourceElementId": "G11-006-T2-Q55",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "هل كل تقاطع لمتباينتين محدود؟ برر.",
+      "answer": "لا؛ x>2 وx≥4 يعطي x≥4.",
+      "steps": [
+        "التقاطع شعاع غير محدود."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "56",
+      "sourceElementId": "G11-006-T2-Q56",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "هل كل اتحاد لمتباينتين يستبعد منطقة؟",
+      "answer": "لا؛ x≤3 أو x≥−2 يعطي ℝ.",
+      "steps": [
+        "كل عدد حقيقي يحقق شرطًا على الأقل."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "57",
+      "sourceElementId": "G11-006-T2-Q57",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "هل يجب تحقق الشرطين في متباينة مرتبطة بـ و؟",
+      "answer": "نعم",
+      "steps": [
+        "و تعني التقاطع."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "58",
+      "sourceElementId": "G11-006-T2-Q58",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "فسر معنى |x−c|<r إذا r>0.",
+      "answer": "c−r<x<c+r",
+      "steps": [
+        "المسافة عن c أصغر من r من الجهتين."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "59",
+      "sourceElementId": "G11-006-T2-Q59",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "قارن المجال [−2,6] مع خارجه شاملًا الحدين.",
+      "answer": "|x−2|≤4 مقابل |x−2|≥4؛ التقاطع {−2,6} والاتحاد ℝ",
+      "steps": [
+        "المركز 2 ونصف المسافة 4."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "60",
+      "sourceElementId": "G11-006-T2-Q60",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "حوّل a≤x≤b، حيث a≤b، إلى متباينة قيمة مطلقة.",
+      "answer": "|x−(a+b)/2|≤(b−a)/2",
+      "steps": [
+        "المركز متوسط الحدين والهامش نصف الفرق."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "61",
+      "sourceElementId": "G11-006-T2-Q61",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "حدد المجموعة الخالية: A: x>0 وx>−2؛ B: x<−1 وx>4؛ C: x<5 وx≥2؛ D: x<6 وx≥−3.",
+      "answer": "B",
+      "steps": [
+        "لا يوجد عدد أصغر من −1 وأكبر من 4."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "62",
+      "sourceElementId": "G11-006-T2-Q62",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 60,
+          "printedPage": 259,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 69,
+          "printedPage": 47,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "اشرح الفرق بين و وأو.",
+      "answer": "و: تقاطع؛ أو: اتحاد",
+      "steps": [
+        "و تستلزم تحقق الشرطين، أو تستلزم تحقق واحد على الأقل."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "63",
+      "sourceElementId": "G11-006-T2-Q63",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "قارن ميلي 6y=2x+5 و9y=3x−4.",
+      "answer": "متوازيان",
+      "steps": [
+        "الميلان 1/3 والمقطعان مختلفان."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "64",
+      "sourceElementId": "G11-006-T2-Q64",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "بسّط (2x⁴/y)³ حيث y≠0.",
+      "answer": "8x¹²/y³",
+      "steps": [
+        "وزّع الأس 3 على عوامل البسط والمقام."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "65",
+      "sourceElementId": "G11-006-T2-Q65",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "صندوق 18×12×9 سم ومكعبات حرفها 3 سم. كم مكعبًا؟",
+      "answer": "72",
+      "steps": [
+        "6×4×3=72."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "66",
+      "sourceElementId": "G11-006-T2-Q66",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|3x+3|+2≥14",
+      "answer": "(−∞,−5]∪[3,∞)",
+      "steps": [
+        "|3x+3|≥12؛ 3x+3≤−12 أو ≥12."
+      ],
+      "elementCategory": "lesson_assessment",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "67a",
+      "sourceElementId": "G11-006-T2-Q67a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "مجموع افتراضي E بين 2400 و3200، ومكوّن g يولد 8 وحدات لكل وحدة g، ومساهمته أقل من 25%. اكتب القيد.",
+      "answer": "8g<0.25E",
+      "steps": [
+        "اضرب الكمية في 8 وقارن بربع المجموع."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "67b",
+      "sourceElementId": "G11-006-T2-Q67b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "استعمل أكبر قيمة ممكنة لـ E لإيجاد حد g الأعلى وأكبر عدد صحيح.",
+      "answer": "g<100؛ 99",
+      "steps": [
+        "8g<800."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "68a",
+      "sourceElementId": "G11-006-T2-Q68a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "ميزانية 800، تذكرة 240، فندق 70 لليلة لأربع ليال، ووجبات f يوميًا لأربعة أيام.",
+      "answer": "240+4×70+4f≤800",
+      "steps": [
+        "اجمع التكاليف الثابتة والمتغيرة."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "68b",
+      "sourceElementId": "G11-006-T2-Q68b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "أوجد مجال f في المسألة السابقة.",
+      "answer": "0≤f≤70",
+      "steps": [
+        "4f≤280 مع عدم سلبية التكلفة."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "69",
+      "sourceElementId": "G11-006-T2-Q69",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "3|x−4|=18",
+      "answer": "x=−2 أو 10",
+      "steps": [
+        "|x−4|=6."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "70",
+      "sourceElementId": "G11-006-T2-Q70",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|2x+7|=15",
+      "answer": "x=−11 أو 4",
+      "steps": [
+        "2x+7=±15."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "71",
+      "sourceElementId": "G11-006-T2-Q71",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|5x−3|=−7",
+      "answer": "∅",
+      "steps": [
+        "القيمة المطلقة لا تساوي سالبًا."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "72",
+      "sourceElementId": "G11-006-T2-Q72",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "إذا a=b فإن a+c=b+c. سمّ الخاصية.",
+      "answer": "خاصية الجمع للمساواة",
+      "steps": [
+        "إضافة العدد نفسه للطرفين."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "73",
+      "sourceElementId": "G11-006-T2-Q73",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "إذا a=b وb=c فإن a=c. سمّ الخاصية.",
+      "answer": "خاصية التعدي",
+      "steps": [
+        "المساواة علاقة متعدية."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "74",
+      "sourceElementId": "G11-006-T2-Q74",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 61,
+          "printedPage": 260,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 70,
+          "printedPage": 48,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "(a+b)+c=a+(b+c). سمّ الخاصية.",
+      "answer": "خاصية التجميع",
+      "steps": [
+        "تغير التجميع دون ترتيب الحدود."
+      ],
+      "elementCategory": "prerequisite_review",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    }
+  ],
+  "guidedExamples": [
+    {
+      "id": "EX1",
+      "sourceElementId": "G11-006-T2-EX1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 54,
+          "printedPage": 253,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 63,
+          "printedPage": 41,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "5<2x−3≤17",
+      "answer": "(4,10]",
+      "steps": [
+        "أضف 3 ثم اقسم على 2؛ أو حل الفرعين وخذ التقاطع."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G1A",
+      "sourceElementId": "G11-006-T2-G1A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 55,
+          "printedPage": 254,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 64,
+          "printedPage": 42,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "−10≤3x+2≤20",
+      "answer": "[−4,6]",
+      "steps": [
+        "اطرح 2 ثم اقسم على 3."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G1B",
+      "sourceElementId": "G11-006-T2-G1B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 55,
+          "printedPage": 254,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 64,
+          "printedPage": 42,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "−3≥2x+1>−11",
+      "answer": "(−6,−2]",
+      "steps": [
+        "رتّب −11<2x+1≤−3، ثم اطرح 1 واقسم على 2."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "EX2",
+      "sourceElementId": "G11-006-T2-EX2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 55,
+          "printedPage": 254,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 64,
+          "printedPage": 42,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x+5<−2 أو 4x≥14",
+      "answer": "(−∞,−7)∪[7/2,∞)",
+      "steps": [
+        "حل الفرعين واجمع."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G2A",
+      "sourceElementId": "G11-006-T2-G2A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 55,
+          "printedPage": 254,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 64,
+          "printedPage": 42,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "4x≥16 أو −2x≥10",
+      "answer": "(−∞,−5]∪[4,∞)",
+      "steps": [
+        "اقلب العلاقة عند القسمة على −2."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G2B",
+      "sourceElementId": "G11-006-T2-G2B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 55,
+          "printedPage": 254,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 64,
+          "printedPage": 42,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "x−4>−9 أو 3x+2<−16",
+      "answer": "(−∞,−6)∪(−5,∞)",
+      "steps": [
+        "حل كل فرع."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "EX3A",
+      "sourceElementId": "G11-006-T2-EX3A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 56,
+          "printedPage": 255,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 65,
+          "printedPage": 43,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|<4",
+      "answer": "(−4,4)",
+      "steps": [
+        "المسافة أقل من 4."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "EX3B",
+      "sourceElementId": "G11-006-T2-EX3B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 56,
+          "printedPage": 255,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 65,
+          "printedPage": 43,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|>6",
+      "answer": "(−∞,−6)∪(6,∞)",
+      "steps": [
+        "المسافة أكبر من 6."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G3A",
+      "sourceElementId": "G11-006-T2-G3A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 56,
+          "printedPage": 255,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 65,
+          "printedPage": 43,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|<7",
+      "answer": "(−7,7)",
+      "steps": [
+        "حل داخلي."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G3B",
+      "sourceElementId": "G11-006-T2-G3B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 56,
+          "printedPage": 255,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 65,
+          "printedPage": 43,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|<−4",
+      "answer": "∅",
+      "steps": [
+        "القيمة المطلقة غير سالبة."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G3C",
+      "sourceElementId": "G11-006-T2-G3C",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 56,
+          "printedPage": 255,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 65,
+          "printedPage": 43,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|>4",
+      "answer": "(−∞,−4)∪(4,∞)",
+      "steps": [
+        "حل خارجي."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G3D",
+      "sourceElementId": "G11-006-T2-G3D",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 56,
+          "printedPage": 255,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 65,
+          "printedPage": 43,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|x|>−3",
+      "answer": "ℝ",
+      "steps": [
+        "كل قيمة مطلقة أكبر من −3."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "EX4",
+      "sourceElementId": "G11-006-T2-EX4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 57,
+          "printedPage": 256,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 66,
+          "printedPage": 44,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|5x−4|≥11",
+      "answer": "(−∞,−7/5]∪[3,∞)",
+      "steps": [
+        "5x−4≤−11 أو ≥11."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G4A",
+      "sourceElementId": "G11-006-T2-G4A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 57,
+          "printedPage": 256,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 66,
+          "printedPage": 44,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|3x−8|>10",
+      "answer": "(−∞,−2/3)∪(6,∞)",
+      "steps": [
+        "3x−8<−10 أو >10."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G4B",
+      "sourceElementId": "G11-006-T2-G4B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 57,
+          "printedPage": 256,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 66,
+          "printedPage": 44,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "|4x+3|≤15",
+      "answer": "[−9/2,3]",
+      "steps": [
+        "−15≤4x+3≤15."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "EX5A",
+      "sourceElementId": "G11-006-T2-EX5A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 57,
+          "printedPage": 256,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 66,
+          "printedPage": 44,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "إيجار 750 درهمًا بهامش 180. اكتب المتباينة.",
+      "answer": "|x−750|≤180",
+      "steps": [
+        "المركز 750 والهامش 180."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "EX5B",
+      "sourceElementId": "G11-006-T2-EX5B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 57,
+          "printedPage": 256,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 66,
+          "printedPage": 44,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "حل متباينة الإيجار السابقة.",
+      "answer": "[570,930]",
+      "steps": [
+        "750±180."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    },
+    {
+      "id": "G5",
+      "sourceElementId": "G11-006-T2-G5",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 57,
+          "printedPage": 256,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 66,
+          "printedPage": 44,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "prompt": "رسوم 4200 درهم بهامش 1300.",
+      "answer": "[2900,5500]",
+      "steps": [
+        "|x−4200|≤1300."
+      ],
+      "elementCategory": "guided_example",
+      "integrationStatus": "DRAFT_PENDING_ATOMIC_LEDGER_AND_NATIVE_ENGINE_BINDING"
+    }
+  ],
+  "coolDown": {
+    "prompt": "|2x−3|≥7",
+    "answer": "(−∞,−2]∪[5,∞)",
+    "steps": [
+      "2x−3≤−7 أو 2x−3≥7",
+      "x≤−2 أو x≥5"
+    ]
+  },
+  "testsRun": false,
+  "stageD": "NOT_RUN",
+  "sourceElementDenominatorVerified": false,
+  "remainingWork": [
+    "Validate each source atomic action and graphical equivalent; author actual native interval renderer, exact compound/absolute inequality families, source-specific teacher rubrics and written tests; bind canonical/RichV2 packs before closure."
+  ]
+}
