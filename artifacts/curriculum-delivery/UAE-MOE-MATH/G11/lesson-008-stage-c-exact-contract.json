@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-008",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:02",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l02.linear_classify",
+    "uae.g11.unified.u02.l02.standard_form",
+    "uae.g11.unified.u02.l02.intercepts",
+    "uae.g11.unified.u02.l02.linear_context",
+    "uae.g11.unified.u02.l02.linear_properties",
+    "uae.g11.unified.u02.l02.linear_zero",
+    "uae.g11.unified.u02.l01.exact_evaluation"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic functions",
+    "unrelated prerequisite review used as current mastery",
+    "nonlinear implicit-domain questions from 007 when not matching linear source task"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "unit2-function-graph-v1",
+    "StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l02.linear_classify",
+      "skillId": "supporting.functions.core",
+      "answerType": "enum_text",
+      "ranges": "0–5: linear, quadratic, reciprocal, radical, variable product, constant",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact rational original model or determinate classification, verify bounds; teacher reviews explanation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.standard_form",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–3: integer, rational, nonprimitive integer, decimal; canonical sign and gcd",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check proportionality against original equation and primitive integer coefficient condition.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.intercepts",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–3: integer/fraction, origin, horizontal and vertical line; axis set labels",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Substitute each proposed coordinate into original equation; handle missing axis intersection.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–8: value, ratio, inverse input, comparison, commission model/check, fixed fees, net proceeds",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact rational original model or determinate classification, verify bounds; teacher reviews explanation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_properties",
+      "skillId": "supporting.functions.core",
+      "answerType": "enum_text",
+      "ranges": "0–2: nonconstant/constant/vertical, one-to-one and onto classification",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact rational original model or determinate classification, verify bounds; teacher reviews explanation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_zero",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–2: exact zero, zero versus y-intercept/claim, break-even",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact rational zero by original affine coefficient equality.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "Reuse exact numerical substitution from 007; linear mode matches source objective.",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Existing exact rational substitution.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-008-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l02-ar.rich-lesson-v2.json",
+    "required": [
+      "linear vs nonlinear examples",
+      "discrete context and line model",
+      "intercept diagrams including coincident and missing intercepts",
+      "comparison of constant and nonconstant lines",
+      "zero and break-even graphs"
+    ],
+    "freeDrawing": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLinearFunctionTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-008-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

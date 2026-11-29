@@ -8,6 +8,12 @@ namespace Edulytics.Services.Mathematics;
 internal static class UaeG11Unit2FunctionQuestions
 {
     const string Prefix="uae.g11.unified.u02.l01.";
+    const string LinearClass="uae.g11.unified.u02.l02.linear_classify";
+    const string StandardForm="uae.g11.unified.u02.l02.standard_form";
+    const string Intercepts="uae.g11.unified.u02.l02.intercepts";
+    const string LinearContext="uae.g11.unified.u02.l02.linear_context";
+    const string LinearProperties="uae.g11.unified.u02.l02.linear_properties";
+    const string LinearZero="uae.g11.unified.u02.l02.linear_zero";
     const string Relation=Prefix+"finite_relation";
     const string Equation=Prefix+"equation_classification";
     const string Evaluation=Prefix+"exact_evaluation";
@@ -29,7 +35,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string GeometryModel=Prefix+"geometry_function_model";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G,int O);
-    private static int Modes(string f)=>f switch {Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -310,13 +316,97 @@ internal static class UaeG11Unit2FunctionQuestions
             _=>("لدائرة محيطها C، اكتب معامل k في A(C)=kC²/π ثم ; ثم المجال الفيزيائي للمحيط.",1,4,"(0,∞)")
         };
     }
+
+    private static (string Text,bool Linear) LinearClassData(P p)=>p.M switch
+    {
+        0=>($"f(x)={p.A}x/{p.B}+{p.C}",true),
+        1=>($"f(x)={p.A}x²−{p.B}",false),
+        2=>($"f(x)={p.A}/(x+{p.B})",false),
+        3=>($"f(x)=√(x+{p.A})",false),
+        4=>($"g(x,y)={p.A}xy+{p.B}",false),
+        _=>($"f(x)={p.C}",true)
+    };
+    private static (string Text,long A,long B,long C) LinearStandard(P p)
+    {
+        long a=p.A,b=p.O%2==0?-p.B:p.B,c=p.C*(p.O>=2?-1:1);
+        return p.M switch
+        {
+            0=>($"{b}y={-a}x+({c})",a,b,c),
+            1=>($"x/{p.A}+y/{p.B}={c}/{p.D}",p.B*p.D,p.A*p.D,c*p.A*p.B),
+            2=>($"{a*p.D}x+({b*p.D})y+({-c*p.D})=0",a*p.D,b*p.D,c*p.D),
+            _=>($"({Num(a,10)})x+({Num(b,10)})y={Num(c,10)}",a,b,c)
+        };
+    }
+    private static long Common(long a,long b){a=Math.Abs(a);b=Math.Abs(b);while(b!=0){long r=a%b;a=b;b=r;}return a;}
+    private static long[] StandardTriple(P p)
+    {
+        var z=LinearStandard(p);long g=Common(Common(z.A,z.B),z.C),s=z.A<0?-1:1;
+        return new[]{s*z.A/g,s*z.B/g,s*z.C/g};
+    }
+    private static (long A,long B,long C) LinearInterceptData(P p)=>p.M switch
+    {
+        0=>(p.A,-p.B,p.C*p.A),
+        1=>(p.A,p.B,0),
+        2=>(0,p.B,p.C),
+        _=>(p.A,0,p.C)
+    };
+    private static string InterceptAnswer(P p)
+    {
+        var(a,b,c)=LinearInterceptData(p);
+        return $"{(a==0?"لايوجد":Num(c,a))};{(b==0?"لايوجد":Num(c,b))}";
+    }
+    private static (string Prompt,long[] Values,long Den) LinearContextData(P p)
+    {
+        int a=p.A,b=p.B,c=p.C,d=p.D,e=p.E,g=p.G;
+        return p.M switch
+        {
+            0=>($"نموذج f(t)=({a}/10)t+{b}. أوجد f({c}) بدقة.",new long[]{a*c+10*b},10),
+            1=>($"الطول الابتدائي {b} cm، ويزداد وفق L(t)={a}t+{b}. كم مثلًا يبلغ L({c}) من L(0)؟",new long[]{a*c+b},b),
+            2=>($"f(t)=({a}/10)t+{b}. متى يصبح f(t)={Num(a*c+10*b,10)}؟",new long[]{c},1),
+            3=>($"القطار A يقطع {a}t مترًا والقطار B يقطع {a+b}t مترًا في t ثانية. اكتب 1 إذا A أسرع أو 2 إذا B أسرع أو 0 إذا متساويان.",new long[]{2},1),
+            4=>($"عمولة {a} درهم لكل اشتراك x و{b}/2 درهم لكل اشتراك y، وهدف {c*d} درهم. اكتب A,B,C الصحيحة الأولية في Ax+By=C.",new long[]{2*a,b,2*c*d},1),
+            5=>($"عمولة {a} درهم لكل اشتراك x و{b}/2 درهم لكل y. احسب العمولة عند x={c} وy={d}.",new long[]{2*a*c+b*d},2),
+            6=>($"رسما دخول ووقوف {a} و{b}، والطعام x، وسعر اللعبة {c}. في C=A+Bx+Dy أدخل A,B,D.",new long[]{a+b,1,c},1),
+            7=>($"رسما دخول ووقوف {a} و{b}، وطعام {c} درهم، و{d} ألعاب سعر كل منها {e}. احسب التكلفة.",new long[]{a+b+c+d*e},1),
+            _=>($"بدأ مشروع بإنفاق {a} درهم ويبيع الوحدة بـ{b} دراهم. في R(x)=Mx+K أدخل M,K لصافي العائد.",new long[]{b,-a},1)
+        };
+    }
+    private static long[] ContextValues(P p)
+    {
+        var v=LinearContextData(p).Values;
+        if(p.M!=4)return v;
+        long g=Common(Common(v[0],v[1]),v[2]);return v.Select(x=>x/g).ToArray();
+    }
+    private static (string Prompt,string Answer) PropertyData(P p)=>p.M switch
+    {
+        0=>($"f(x)={p.A}x−{p.B} على ℝ ومجموعة مستهدفة ℝ. هل هي واحد لواحد وشاملة؟ اكتب نعم أو لا.", "نعم"),
+        1=>($"f(x)={p.C} على ℝ. هل هي واحد لواحد وشاملة ℝ؟ اكتب نعم أو لا.", "لا"),
+        _=>($"هل x={p.A} يمثل y دالة في x؟ اكتب نعم أو لا.", "لا")
+    };
+    private static (string Prompt,long N,long D) ZeroData(P p)
+    {
+        int a=p.A,b=p.B,c=p.C;
+        return p.M switch
+        {
+            0=>($"أوجد صفر f(x)={a}x−{b}.",b,a),
+            1=>($"في f(x)=−{a}x+{b}، أوجد الصفر (المدخل لا المقطع الرأسي).",b,a),
+            _=>($"صافي العائد R(x)={a}x−{a*c}. ما عدد الوحدات عند التعادل؟",c,1)
+        };
+    }
+
     internal static Item Build(string f,Random random)
     {
         if(!Supports(f))throw new InvalidOperationException("Unsupported unit 02 family");
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(f==Relation){var(points,b)=RelationData(v);int scale=v.M>=6?10:1;prompt=$"العلاقة {string.Join("، ",points.Select(z=>$"({Num(z.X,scale)},{Num(z.Y,scale)})"))} والمجموعة المستهدفة {{{string.Join(",",b.Select(z=>Num(z,scale)))}}}. أدخل المجال والمدى ثم F,I,S مفصولة بفواصل منقوطة: المجال;المدى;F;I;S. اكتب عناصر كل مجموعة مفصولة بفواصل، و1 أو 0 للدالة والواحد لواحد والشمول (0 للتصنيفين إذا لم تكن دالة).";}
+        if(f==LinearClass)prompt=$"هل {LinearClassData(v).Text} دالة خطية أو صيغة خطية؟ اكتب نعم أو لا، وبرر مع المعلم.";
+        else if(f==StandardForm)prompt=$"حوّل {LinearStandard(v).Text} إلى Ax+By=C؛ أدخل A,B,C أعدادًا صحيحة أولية وA≥0.";
+        else if(f==Intercepts){var z=LinearInterceptData(v);prompt=$"للمستقيم {z.A}x+({z.B})y={z.C}، اكتب قيمة المقطع x ثم y مفصولتين بفاصلة منقوطة. اكتب لا يوجد للمقطع غير الموجود. إذا انطبقا فاذكر نقطة ثانية للمعلم.";}
+        else if(f==LinearContext)prompt=LinearContextData(v).Prompt;
+        else if(f==LinearProperties)prompt=PropertyData(v).Prompt;
+        else if(f==LinearZero)prompt=ZeroData(v).Prompt;
+        else if(f==Relation){var(points,b)=RelationData(v);int scale=v.M>=6?10:1;prompt=$"العلاقة {string.Join("، ",points.Select(z=>$"({Num(z.X,scale)},{Num(z.Y,scale)})"))} والمجموعة المستهدفة {{{string.Join(",",b.Select(z=>Num(z,scale)))}}}. أدخل المجال والمدى ثم F,I,S مفصولة بفواصل منقوطة: المجال;المدى;F;I;S. اكتب عناصر كل مجموعة مفصولة بفواصل، و1 أو 0 للدالة والواحد لواحد والشمول (0 للتصنيفين إذا لم تكن دالة).";}
         else if(f==Equation){var z=EquationData(v);prompt=$"للعلاقة {z.Text} والمجموعة المستهدفة ℝ، أدخل المجال والمدى بترميز الفترات ثم F,I,S؛ افصل الحقول بفواصل منقوطة. استخدم 1 أو 0 للدالة والواحد لواحد والشمول. إن لم تكن دالة اكتب 0 للتصنيفين. استعمل [a,a] للنقطة المفردة وℝ لكل الحقيقية.";}
         else if(f==Evaluation){var z=EvalData(v);prompt=$"إذا f(x)={z.Rule}، أوجد f({z.Input}) بدقة.";}
         else if(f==Substitute){var z=SubData(v);prompt=$"إذا f(x)={z.Rule}، أوجد f({z.Input}) في الصورة Az²+Bz+C؛ أدخل A,B,C بالترتيب.";}
@@ -336,6 +426,12 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(f==LinearClass)return LinearClassData(v).Linear?"نعم":"لا";
+        if(f==StandardForm)return Vec(StandardTriple(v));
+        if(f==Intercepts)return InterceptAnswer(v);
+        if(f==LinearContext){var z=LinearContextData(v);return z.Values.Length==1?Num(z.Values[0],z.Den):Vec(ContextValues(v));}
+        if(f==LinearProperties)return PropertyData(v).Answer;
+        if(f==LinearZero){var z=ZeroData(v);return Num(z.N,z.D);}
         if(f==Relation){var z=RelationResult(v);int scale=v.M>=6?10:1;return $"{string.Join(",",z.D.Select(q=>Num(q,scale)))};{string.Join(",",z.R.Select(q=>Num(q,scale)))};{z.F};{z.I};{z.S}";}
         if(f==Equation){var z=EquationData(v);return $"{z.D};{z.R};{z.F};{z.I};{z.S}";}
         if(f==Evaluation){var z=EvalData(v);return Num(z.N,z.D);}
@@ -481,6 +577,22 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(f==LinearClass)return s==(LinearClassData(v).Linear?"نعم":"لا");
+        if(f==StandardForm)
+        {
+            var z=LinearStandard(v);var q=s.Split(',');
+            if(q.Length!=3||q.Any(x=>!long.TryParse(x,out _)))return false;
+            long a=long.Parse(q[0]),b=long.Parse(q[1]),c=long.Parse(q[2]);
+            return a>0&&Math.Abs(a)<=1000000&&Math.Abs(b)<=1000000&&Math.Abs(c)<=1000000&&Common(Common(a,b),c)==1&&a*z.B==b*z.A&&a*z.C==c*z.A;
+        }
+        if(f==Intercepts)
+        {
+            var(a,b,c)=LinearInterceptData(v);if(parts.Length!=2)return false;
+            return (a==0?parts[0]=="لايوجد":Eq(parts[0],c,a))&&(b==0?parts[1]=="لايوجد":Eq(parts[1],c,b));
+        }
+        if(f==LinearContext){var z=LinearContextData(v);return z.Values.Length==1?Eq(s,z.Values[0],z.Den):Vector(s,ContextValues(v));}
+        if(f==LinearProperties)return s==PropertyData(v).Answer;
+        if(f==LinearZero){var z=ZeroData(v);return Eq(s,z.N,z.D);}
         if(f==Relation)
         {
             var(points,b)=RelationData(v);

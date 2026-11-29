@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-008",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:02",
+  "fixtureBase": {
+    "a": 2,
+    "b": 3,
+    "c": 4,
+    "d": 5,
+    "e": 6,
+    "g": 8,
+    "op": 0
+  },
+  "goldens": [
+    {
+      "family": "uae.g11.unified.u02.l02.linear_classify",
+      "mode": 0,
+      "answer": "نعم"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_classify",
+      "mode": 1,
+      "answer": "لا"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_classify",
+      "mode": 2,
+      "answer": "لا"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_classify",
+      "mode": 3,
+      "answer": "لا"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_classify",
+      "mode": 4,
+      "answer": "لا"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_classify",
+      "mode": 5,
+      "answer": "نعم"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.standard_form",
+      "mode": 0,
+      "answer": "2,-3,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.standard_form",
+      "mode": 1,
+      "answer": "15,10,24"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.standard_form",
+      "mode": 2,
+      "answer": "2,-3,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.standard_form",
+      "mode": 3,
+      "answer": "2,-3,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.intercepts",
+      "mode": 0,
+      "answer": "4;-8/3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.intercepts",
+      "mode": 1,
+      "answer": "0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.intercepts",
+      "mode": 2,
+      "answer": "لا يوجد;4/3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.intercepts",
+      "mode": 3,
+      "answer": "2;لا يوجد"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 0,
+      "answer": "19/5"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 1,
+      "answer": "11/3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 2,
+      "answer": "4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 3,
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 4,
+      "answer": "4,3,40"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 5,
+      "answer": "31/2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 6,
+      "answer": "5,1,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 7,
+      "answer": "39"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "mode": 8,
+      "answer": "3,-2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_properties",
+      "mode": 0,
+      "answer": "نعم"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_properties",
+      "mode": 1,
+      "answer": "لا"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_properties",
+      "mode": 2,
+      "answer": "لا"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_zero",
+      "mode": 0,
+      "answer": "3/2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_zero",
+      "mode": 1,
+      "answer": "3/2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_zero",
+      "mode": 2,
+      "answer": "4"
+    }
+  ],
+  "staticAuthoringChecks": {
+    "normalizedTriplesAndPlotChecks": 36,
+    "canonicalBodySha256": "c580231cbcf086a4fa00bf2e788d65053374648f3b9bf60f08741307114de9d4"
+  },
+  "fixedSeed": [
+    20261129,
+    20261130,
+    20261201,
+    20261202
+  ],
+  "negativeCases": [
+    "nonprimitive/sign-invalid standard coefficients",
+    "wrong intercept order",
+    "axis missing versus zero",
+    "wrong zero sign",
+    "Arabic/Western digits",
+    "wrong lesson/pathway/language"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN"
+}
