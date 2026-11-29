@@ -72,8 +72,20 @@
       "indexCode": "G11-005",
       "unitOrdinal": 1,
       "titleAr": "حل المتباينات",
-      "status": "A_C_PENDING",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:05"
+      "status": "A_C_IN_PROGRESS",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:05",
+      "sourceDenominatorVerified": false,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-content-draft.json",
+      "nativeRichV2Candidate": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json",
+      "stageA": "PAIRED_14_SOURCE_PAGES_REVIEWED; FINAL_ELEMENT_LEDGER_PENDING",
+      "stageB": "ORIGINAL_ARABIC_DRAFT_AND_RICHV2_CANDIDATE_AUTHORED; CANONICAL_PACK_LINK_PENDING",
+      "stageC": "29_FIXTURE_SPECIFICATIONS_WRITTEN; EXACT_FAMILY_ARABIC_SOURCE_MATCH_AND_ROUTING_PENDING",
+      "remainingWork": [
+        "Finish atomic source ledger, original visual requirements and canonical content pack linking.",
+        "Reuse existing exact interval verification where mathematically suitable; generic existing both-sides family emits English prompts, so verify/extend Arabic source-specific routing instead of linking blindly.",
+        "Finish skill contracts, teacher-review boundary and written tests; close 005 before 006."
+      ]
     },
     {
       "ordinal": 6,
@@ -1159,5 +1171,18 @@
     "scope": "Static authoring review; measured runtime metrics reserved for D",
     "registeredPendingFamilies": 6,
     "reuseRegistered": 7
+  },
+  "lesson005Draft": {
+    "contentDraftCommit": "156fa795d1406b6f317411364b6e40646220d90a",
+    "richCandidateCommit": "785a595e2f3ea43051ba43e2eeb0f42b3d6fc17d",
+    "numberedItems": 66,
+    "numberedSubActions": 73,
+    "guidedExamples": 13,
+    "nativeCandidateExamples": 87,
+    "nativeCandidateVisuals": 10,
+    "fixtureSpecifications": 29,
+    "desktopCalls": 0,
+    "testsRun": "WRITTEN_NOT_RUN",
+    "status": "A_C_IN_PROGRESS"
   }
 }
