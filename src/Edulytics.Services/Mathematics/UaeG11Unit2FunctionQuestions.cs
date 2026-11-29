@@ -26,9 +26,10 @@ internal static class UaeG11Unit2FunctionQuestions
     const string SymbolicDiff=Prefix+"symbolic_input_expansion";
     const string GraphTruth=Prefix+"graph_classification";
     const string ContextDomain=Prefix+"context_domain";
+    const string GeometryModel=Prefix+"geometry_function_model";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G,int O);
-    private static int Modes(string f)=>f switch {Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>8,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -101,7 +102,7 @@ internal static class UaeG11Unit2FunctionQuestions
             2=>($"−{a}x³+{b}",Num(n,q),-a*n*n*n+b*q*q*q,q*q*q),
             3=>($"({a}x+{b})/(x−{c})²",Num(c+d),(long)a*(c+d)+b,d*d),
             4=>($"({a}x+{b})/((x+{c})(x+{d}))",Num(e),a*e+b,(e+c)*(e+d)),
-            5=>($"{a}+√(x²−{b*b})",Num(b),a,1),
+            5=>o%2==0?($"{a}+√(x²−{b*b})",Num(b),a,1):($"{a}+√(x²−{9*b*b})",Num(-5*b),a+4*b,1),
             6=>($"{a}√({b*b}x²)",Num(n,q),a*b*Math.Abs(n),q),
             7=>($"{a}−{b}/({c}x+{d})",Num(e),a*(c*e+d)-b,c*e+d),
             _=>($"{a}x³/((x+{c})(x−{d}))",Num(d+e),(long)a*(d+e)*(d+e)*(d+e),(d+e+c)*e)
@@ -206,7 +207,8 @@ internal static class UaeG11Unit2FunctionQuestions
         4=>$"عدد الكتب المستعارة في كل يوم خلال {p.A} أيام بيانات منفصلة. صح أم خطأ؟",
         5=>"المسافة بدلالة الزمن في نموذج حركة متصلة لا تقبل سوى قيم الزمن الصحيحة. صح أم خطأ؟",
         6=>"رقم طالب فريد ودرجته في اختبار واحد محدد: الدرجة دالة في الرقم. صح أم خطأ؟",
-        _=>"السنة وحدها تحدد يوم الأسبوع تحديدًا وحيدًا. صح أم خطأ؟"
+        7=>"السنة وحدها تحدد يوم الأسبوع تحديدًا وحيدًا. صح أم خطأ؟",
+        _=>"كل دالة شاملة لمجموعتها المستهدفة تكون واحدًا لواحد. صح أم خطأ؟"
     };
     private static bool TruthValue(P p)=>p.M is 0 or 3 or 4 or 6;
     // Structured exact symbolic outputs preserve the complete algebraic form:
@@ -298,6 +300,16 @@ internal static class UaeG11Unit2FunctionQuestions
         2=>($"نموذج مسافة يتألف من مراحل أزمنتها {p.A} و{p.B} و{p.C} ساعات. أوجد مجال الزمن الكلي شاملًا الحدين.",$"[0,{p.A+p.B+p.C}]"),
         _=>($"نموذج معرفة f(t) على السنوات من {2000+p.A} إلى {2000+p.A+p.B} باستعمال زمن مستمر. أوجد المجال شاملًا الحدين.",$"[{2000+p.A},{2000+p.A+p.B}]")
     };
+    private static (string Prompt,long N,long D,string Domain) GeometryData(P p)
+    {
+        int l=p.A*p.B,h=l+p.C*p.B;
+        return p.M switch
+        {
+            0=>($"لمظروف مستطيل نسبة L/h={p.B} وطول L بين {l} و{h} شاملًا. اكتب معامل k في A(L)=kL² ثم ; ثم مجال L.",1,p.B,$"[{l},{h}]"),
+            1=>($"لمظروف مستطيل نسبة L/h={p.B} وطول L بين {l} و{h} شاملًا. اكتب معامل k في A(h)=kh² ثم ; ثم مجال h.",p.B,1,$"[{p.A},{p.A+p.C}]"),
+            _=>("لدائرة محيطها C، اكتب معامل k في A(C)=kC²/π ثم ; ثم المجال الفيزيائي للمحيط.",1,4,"(0,∞)")
+        };
+    }
     internal static Item Build(string f,Random random)
     {
         if(!Supports(f))throw new InvalidOperationException("Unsupported unit 02 family");
@@ -316,6 +328,7 @@ internal static class UaeG11Unit2FunctionQuestions
         else if(f==Context)prompt=ContextData(v).Prompt;
         else if(f==GraphTruth)prompt=GraphData(v).Prompt;
         else if(f==ContextDomain)prompt=ContextDomainData(v).Prompt+" اكتب المجال بالفترات.";
+        else if(f==GeometryModel)prompt=GeometryData(v).Prompt;
         else if(f is RationalSub or RadicalSub or RationalDiff or RadicalDiff or SymbolicDiff)prompt=ExtraSymbolic(f,v).Prompt;
         else prompt=TruthPrompt(v);
         return new(f,prompt,"حدد المدخلات والمخرجات والقيود الأصلية؛ تحقق من التعويض أو شمول الحدود. برّر الرسم والإنشاءات المفتوحة مع المعلم.",AssessmentItemType.ShortAnswer,p);
@@ -335,6 +348,7 @@ internal static class UaeG11Unit2FunctionQuestions
         if(f==Context){var z=ContextData(v);return Num(z.N,z.D);}
         if(f==GraphTruth)return GraphData(v).Answer;
         if(f==ContextDomain)return ContextDomainData(v).Set;
+        if(f==GeometryModel){var z=GeometryData(v);return Num(z.N,z.D)+";"+z.Domain;}
         if(f is RationalSub or RadicalSub or RationalDiff or RadicalDiff or SymbolicDiff)
         {var z=ExtraSymbolic(f,v);return Vec(z.Coeff)+(z.Domain is null?"":";"+z.Domain);}
         return TruthValue(v)?"صحيح":"خطأ";
@@ -480,6 +494,7 @@ internal static class UaeG11Unit2FunctionQuestions
         if(f==Context){var z=ContextData(v);return Eq(s,z.N,z.D);}
         if(f==GraphTruth)return s==GraphData(v).Answer;
         if(f==ContextDomain)return UaeG11U01L06CompoundInequalities.EquivalentInterval(ContextDomainData(v).Set,s);
+        if(f==GeometryModel){var z=GeometryData(v);return parts.Length==2&&Eq(parts[0],z.N,z.D)&&UaeG11U01L06CompoundInequalities.EquivalentInterval(z.Domain,parts[1]);}
         if(f==RationalSub)return VerifyRationalSub(v,parts);
         if(f==RadicalSub)return VerifyRadicalSub(v,parts);
         if(f is RationalDiff or RadicalDiff or SymbolicDiff)
