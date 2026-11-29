@@ -26,7 +26,8 @@
   ],
   "sourceReviewNotes": [
     "All 25 physical source pages visually inspected from attachments. T2/G1 share the core relation/function lesson and lab; pressure table depth grids differ, matched by mathematical function. M3 adds set/interval notation, implied/relevant domains, rational/radical substitutions, piecewise models, difference quotients and distinct review tasks. Source T2/G1 repeats printed number 40; first occurrence recorded as Q39, second as Q40 for ordered identity. Original content and data, no reproduction of source images; fictional contextual models where appropriate.",
-    "Draft coverage is not yet a certified atomic source denominator. All 64 core and 110 advanced numbered items are represented, plus lab and guided examples. Multi-action source items still require detailed ledger, actual native visuals, exact family eligibility, teacher rubric, and written fixtures."
+    "Draft coverage is not yet a certified atomic source denominator. All 64 core and 110 advanced numbered items are represented, plus lab and guided examples. Multi-action source items still require detailed ledger, actual native visuals, exact family eligibility, teacher rubric, and written fixtures.",
+    "Unit 02 objectives and source-start pages prepared in one batch. Fixed a within-task inconsistency in original envelope variants 75a–c by retaining a common ratio 1.6; clarified local extrema terminology and pressure data learner prompt. Checked all 15 explicitly parameterized polynomial numeric draft examples against exact rational substitution. Draft remains in progress; no runtime or atomic parity asserted."
   ],
   "objectives": [
     "تحليل العلاقات والدوال وتحديد المجال والمدى والواحد لواحد والشمول",
@@ -1237,7 +1238,7 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "البيانات المنفصلة والمجال والمدى والتمثيل البياني",
-      "prompt": "بيانات ضغط تجريبية عند أعماق محددة؛ مصدر العام يستخدم تدريج عمق مختلفًا عن التطبيقي: (0,1)، (10,2.1)، (20,3.2)، (30,4.3)، (40,5.4)، (50,6.5). اكتب المجال والمدى، ومثّل البيانات، واذكر هل العلاقة منفصلة وهل هي دالة.",
+      "prompt": "بيانات ضغط تجريبية عند أعماق محددة بالمتر: (0,1)، (10,2.1)، (20,3.2)، (30,4.3)، (40,5.4)، (50,6.5). أوجد المجال والمدى ومثّل البيانات بوصفها قياسات منفصلة.",
       "answer": "D={0، 10، 20، 30، 40، 50}؛ R={1، 2.1، 3.2، 4.3، 5.4، 6.5}؛ منفصلة؛ دالة.",
       "steps": [
         "استعمل العمود الأول للمدخلات والثاني للمخرجات.",
@@ -1797,9 +1798,9 @@
       "prompt": "ارسم f(x)=x²، g(x)=3ˣ، h(x)=x³−3x، j(x)=x³. المجموعة المستهدفة ℝ. أنشئ جدول أعداد تقاطعات الخط الأفقي الممكنة وصنّف الدوال.",
       "answer": "f: 0 أو1 أو2، لا واحد لواحد ولا شاملة؛ g: 0 أو1، واحد لواحد غير شاملة؛ h: 1 أو2 أو3، شاملة غير واحد لواحد؛ j: 1 دائمًا، واحد لواحد وشاملة.",
       "steps": [
-        "افحص الخطوط الأفقية عند قيم مختلفة.",
-        "لـ h نقطتا تطرف عند x=−1 و1 وقيمتان 2 و−2؛ بعض الخطوط تقطعها ثلاث مرات.",
-        "الشمول يتطلب أن كل قيمة من ℝ تتحقق؛ الواحد لواحد يتطلب ألا يتكرر مخرج."
+        "قارن عدد تقاطعات الخطوط الأفقية لكل دالة على ℝ.",
+        "للدالة h=x³−3x نقطتا تطرف محلي عند x=−1 وx=1 وقيمتان 2 و−2؛ بعض الخطوط تقطعها ثلاث مرات.",
+        "الشمول يتطلب تحقق كل قيمة من المجموعة المستهدفة، والواحد لواحد يتطلب عدم تكرار المخرج."
       ],
       "assessmentRoute": "PENDING_EXACT_FAMILY_AND_NATIVE_VISUAL_BINDING",
       "integrationStatus": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED",
@@ -5403,7 +5404,8 @@
       "prompt": "R(t)={0.4t+7 إذا 0≤t≤5؛ 0.05t²−0.5t+10 إذا 5<t≤10} بالمليون؛ t عدد السنوات بعد 2014. أوجد R(4)،R(8).",
       "answer": "8.6،9.2 مليون",
       "steps": [
-        "اختر الفرع الخطي عند 4 والتربيعي عند 8."
+        "R(4)=0.4×4+7=8.6 مليون من الفرع الأول.",
+        "R(8)=0.05×64−0.5×8+10=9.2 مليون من الفرع الثاني."
       ],
       "assessmentRoute": "PENDING_EXACT_FAMILY_AND_NATIVE_VISUAL_BINDING",
       "integrationStatus": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
@@ -6669,10 +6671,11 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "بناء دالة هندسية وتحليلها",
-      "prompt": "نسبة L/h=2؛ 12≤L≤28. اكتب A بدلالة h ومجاله.",
-      "answer": "A(h)=2h²؛ [6,14]",
+      "prompt": "المظروف في 75a نفسه: L/h=1.6 و12≤L≤28 cm. اكتب المساحة بدلالة الارتفاع h ومجاله.",
+      "answer": "A(h)=1.6h²؛ [7.5,17.5]",
       "steps": [
-        "L=2h؛ اقسم قيدي L على 2."
+        "L=1.6h؛ A=Lh=1.6h².",
+        "اقسم الحدين 12 و28 على 1.6."
       ],
       "assessmentRoute": "PENDING_EXACT_FAMILY_AND_NATIVE_VISUAL_BINDING",
       "integrationStatus": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED",
@@ -6695,10 +6698,11 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "بناء دالة هندسية وتحليلها",
-      "prompt": "إذا L/h=2.4 و12≤L≤28، فما المساحة القصوى؟",
-      "answer": "980/3 cm²",
+      "prompt": "للمظروف نفسه L/h=1.6 و12≤L≤28 cm، ما المساحة القصوى؟",
+      "answer": "490 cm²",
       "steps": [
-        "A=L²/2.4؛ تزداد مع L الموجب، عند 28 تكون 784/2.4=980/3."
+        "A(L)=L²/1.6 تزداد مع L الموجب.",
+        "A(28)=784/1.6=490 cm²."
       ],
       "assessmentRoute": "PENDING_EXACT_FAMILY_AND_NATIVE_VISUAL_BINDING",
       "integrationStatus": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED",
@@ -9464,7 +9468,6 @@
   "stageD": "NOT_STARTED",
   "sourceElementDenominatorVerified": false,
   "remainingWork": [
-    "Correct and verify every draft solution against original-equivalent prompt; finish atomic ledger and actual native representations, especially continuous/region/piecewise graphs and advanced symbolic domains.",
-    "Reuse eligible existing Arabic families after exact prompt/answer/scope check, extend only missing advanced contracts; write independent verifiers and tests, attach canonical pack and RichV2, then close 007 before 008."
+    "Complete actual native visual forms (including graphs, mappings and contexts), exact skill contracts and written tests, and source atomic ledger; preserve current draft's already authored material."
   ]
 }
