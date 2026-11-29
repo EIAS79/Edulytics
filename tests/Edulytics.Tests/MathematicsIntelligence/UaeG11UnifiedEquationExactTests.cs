@@ -46,6 +46,7 @@ public sealed class UaeG11UnifiedEquationExactTests
     [InlineData("equation_context_pair")]
     [InlineData("related_expression_value")]
     [InlineData("equation_solution_kind")]
+    [InlineData("absolute_distance_table")]
     public void FixedSeedsAndRegistration(string name)
     {
         var f=Prefix+name;var engine=new ExactSkillContractQuestionEngine();
@@ -58,6 +59,13 @@ public sealed class UaeG11UnifiedEquationExactTests
             Assert.Contains(item.Prompt,ch=>ch is >= '\u0600' and <= '\u06ff');
             Assert.False(item.Parameters.ContainsKey("answer"));
         }
+    }
+    [Fact]
+    public void AbsoluteDistanceTableOrderAndSigns()
+    {
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"absolute_distance_table",P(0),"٤،٣،٢،١،٠،١،٢،٣،٤"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"absolute_distance_table",P(0),"-4,3,2,1,0,1,2,3,4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"absolute_distance_table",P(0),"4,3,2,1,0,1,2,3"));
     }
     [Fact]
     public void BoundariesAndArabicDigits()

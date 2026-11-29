@@ -16,9 +16,10 @@ internal static partial class UaeG11U01L03EquationQuestions
     internal const string Pair=Prefix+"equation_context_pair";
     internal const string Related=Prefix+"related_expression_value";
     internal const string Count=Prefix+"equation_solution_kind";
+    internal const string AbsoluteTable=Prefix+"absolute_distance_table";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G);
-    internal static bool Supports(string? f)=>f is Equation or Property or Context or Pair or Related or Count || IsSymbolic(f);
+    internal static bool Supports(string? f)=>f is Equation or Property or Context or Pair or Related or Count or AbsoluteTable || IsSymbolic(f);
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
         v=default;
@@ -36,6 +37,7 @@ internal static partial class UaeG11U01L03EquationQuestions
             Pair=>m is 0 or 1,
             Related=>m is >=0 and <=2,
             Count=>m is 0 or 1,
+            AbsoluteTable=>m==0,
             _=>SymbolicMode(f,m)
         };
     }
@@ -101,7 +103,7 @@ internal static partial class UaeG11U01L03EquationQuestions
     {
         if(IsSymbolic(f))return BuildSymbolic(f,r);
         if(!Supports(f))throw new InvalidOperationException("Unknown source equation family");
-        int modes=f switch {Equation=>26,Property=>9,Context=>7,Related=>3,_=>2};
+        int modes=f switch {Equation=>26,Property=>9,Context=>7,Related=>3,AbsoluteTable=>1,_=>2};
         Dictionary<string,int> p;P v;
         do {p=new(){{"mode",r.Next(modes)},{"a",r.Next(2,10)},{"b",r.Next(2,10)},{"c",r.Next(2,10)},{"d",r.Next(2,10)},{"e",r.Next(2,10)},{"g",r.Next(2,10)}};}while(!Read(f,p,out v));
         var (m,a,b,c,d,e,g)=v;
@@ -111,6 +113,7 @@ internal static partial class UaeG11U01L03EquationQuestions
             Context=>ContextPrompt(v)+" اكتب الناتج العددي فقط.",
             Pair=>m==0?$"سدد لاعبان {2*(a+b)+c} تسديدة؛ سدد الثاني أكثر من الأول بمقدار {c}. أوجد عدد تسديدات الأول ثم الثاني، وافصل بفاصلة منقوطة.":$"التقى فريقا بناء جسر بعد {a} أشهر، طول الجسر {a*100*(b+c+d)} m، ومعدل الأول {100*b} m شهريًا. أوجد المسافتين بالكيلومترات بالترتيب، وافصل بفاصلة منقوطة.",
             Related=>m switch {0=>$"إذا كان x/{a}+{b}={c}، أوجد x/{a}−{d}.",1=>$"إذا كان {a}x−{b}={c}، أوجد {a}x+{d} دون إيجاد x.",_=>$"إذا كان {a}x+{b}={c}/{d}، أوجد {a}x−{e} دون إيجاد x."},
+            AbsoluteTable=>$"أكمل صف المسافات عن الصفر للأعداد الصحيحة مرتبة من −{a%4+2} إلى {a%4+2}. اكتب المسافات بالترتيب مفصولة بفواصل.",
             _=>$"حدد مجموعة حلول {a}(x+{b})={a}x+{a*b+m}. اكتب لا حل أو جميع الأعداد الحقيقية."
         };
         return new(f,prompt,"أجرِ عمليات متكافئة على الطرفين، وراعِ القيود، ثم تحقق من العلاقة الأصلية أو معطيات المسألة.",AssessmentItemType.ShortAnswer,p);
@@ -148,6 +151,7 @@ internal static partial class UaeG11U01L03EquationQuestions
         }
         if(f==Property)return m switch {0=>"الانعكاس",1=>"التعدي",2=>"التعويض",3=>"الطرح",4=>"الضرب",5=>"التماثل",6=>"الجمع",7=>"القسمة",_=>"التعدي"};
         if(f==Related)return m==2?Frac(c-(b+e)*d,d):Frac(m==0?c-b-d:c+b+d,1);
+        if(f==AbsoluteTable){int n=a%4+2;return string.Join(",",Enumerable.Range(-n,2*n+1).Select(x=>Math.Abs(x)));}
         if(f==Count)return m==0?"جميع الأعداد الحقيقية":"لا حل";
         if(f==Pair)return m==0?Frac(a+b,1)+";"+Frac(a+b+c,1):Frac(a*b,10)+";"+Frac(a*(c+d),10);
         return m switch {0=>Frac(c+d,1),1=>Frac(b+c,1),2=>Frac(c+d,1),3=>Frac(c+d/b,1),4=>Frac(100*(a+b),1),5=>Frac(10*(c+d),1),_=>Frac(c-b-d,1)};
@@ -164,6 +168,18 @@ internal static partial class UaeG11U01L03EquationQuestions
         {
             string label=m switch {0=>"الانعكاس",1=>"التعدي",2=>"التعويض",3=>"الطرح",4=>"الضرب",5=>"التماثل",6=>"الجمع",7=>"القسمة",_=>"التعدي"};
             return s==label||s=="خاصية"+label||s=="خاصية"+label+"للمساواة";
+        }
+        if(f==AbsoluteTable)
+        {
+            int length=a%4+2;var parts=s.Split(',');
+            if(parts.Length!=2*length+1)return false;
+            for(int i=0;i<parts.Length;i++)
+            {
+                if(!Rational(parts[i],out long nn,out long dd))return false;
+                int x=i-length;
+                if(nn!=(x<0?-x:x)*dd)return false;
+            }
+            return true;
         }
         if(f==Count)return m==0?s is "جميعالأعدادالحقيقية" or "عددلانهائيمنالحلول" or "R" or "ℝ":s is "لاحل" or "المجموعةالخالية" or "∅";
         if(f==Pair)
