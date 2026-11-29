@@ -1015,6 +1015,7 @@ public sealed partial class ExactSkillContractQuestionEngine
           UaeG6U6L01ExpressionStructureQuestions.Supports(family.Trim()) ||
           UaeG6U6L02PowersQuestions.Supports(family.Trim()) ||
           UaeG6U6L03NumericalExpressionsQuestions.Supports(family.Trim()) ||
+          UaeG11U01L03EquationQuestions.Supports(family.Trim()) ||
           UaeG11U01L02RealNumberQuestions.Supports(family.Trim()) ||
           UaeG11U01L01ExpressionQuestions.Supports(family.Trim()) ||
           UaeG6U6L04VariableExpressionsQuestions.Supports(family.Trim()) ||
@@ -1331,6 +1332,19 @@ public sealed partial class ExactSkillContractQuestionEngine
                     requestedVariant,
                     allowedQuestionFamilies.Count == 1 && questionCount >= 10,
                     preferredVariant.HasValue);
+                // G11-003 shares the exact linear solver and verifier; only its
+                // scoped learner-facing wording is localized here.
+                if (string.Equals(scopeKey,"PED:UAE-MOE-MATH:L11:UNIFIED:01:03",StringComparison.Ordinal) ||
+                    string.Equals(fingerprintNamespace,"PED:UAE-MOE-MATH:L11:UNIFIED:01:03",StringComparison.Ordinal))
+                {
+                    var q=problem.Parameters;
+                    if(problem.Family=="algebra.linear.ax_plus_b_equals_c")
+                        problem=problem with { Prompt=$"حل ({q["coefficient"]})x+({q["offset"]})={q["right"]}. اكتب قيمة x وتحقق في المعادلة الأصلية.",
+                            Solution="اطرح الثابت من الطرفين واقسم على المعامل غير الصفري، ثم عوّض للتحقق." };
+                    else if(problem.Family=="algebra.linear.variables_both_sides")
+                        problem=problem with { Prompt=$"حل ({q["leftCoefficient"]})x+({q["leftOffset"]})=({q["rightCoefficient"]})x+({q["rightOffset"]}). اكتب قيمة x.",
+                            Solution="اجمع حدود المجهول والثوابت في طرفين منفصلين، ثم اقسم على المعامل غير الصفري." };
+                }
                 // Grade 9 General U01L01 reuses the shared verifier, but its
                 // learner-facing prompt must remain Arabic for this lesson only.
                 // Keep x in the expression because the exact symbolic verifier uses x.
@@ -2266,6 +2280,8 @@ public sealed partial class ExactSkillContractQuestionEngine
             return UaeG6U6L02PowersQuestions.Verify(family,parameters,answer);
         if (UaeG6U6L03NumericalExpressionsQuestions.Supports(family))
             return UaeG6U6L03NumericalExpressionsQuestions.Verify(family,parameters,answer);
+        if (UaeG11U01L03EquationQuestions.Supports(family))
+            return UaeG11U01L03EquationQuestions.Verify(family, parameters, answer);
         if (UaeG11U01L02RealNumberQuestions.Supports(family))
             return UaeG11U01L02RealNumberQuestions.Verify(family, parameters, answer);
         if (UaeG11U01L01ExpressionQuestions.Supports(family))
@@ -6027,6 +6043,11 @@ public sealed partial class ExactSkillContractQuestionEngine
         {
             var q=UaeG6U6L03NumericalExpressionsQuestions.Build(family,random);
             return new ExactProblem(q.Family,q.Prompt,q.Solution,q.ItemType,q.Parameters);
+        }
+        if (UaeG11U01L03EquationQuestions.Supports(family))
+        {
+            var q = UaeG11U01L03EquationQuestions.Build(family, random);
+            return new ExactProblem(q.Family, q.Prompt, q.Solution, q.ItemType, q.Parameters);
         }
         if (UaeG11U01L02RealNumberQuestions.Supports(family))
         {
@@ -11237,6 +11258,8 @@ public sealed partial class ExactSkillContractQuestionEngine
             return UaeG6U6L02PowersQuestions.Solve(problem.Family,p);
         if (UaeG6U6L03NumericalExpressionsQuestions.Supports(problem.Family))
             return UaeG6U6L03NumericalExpressionsQuestions.Solve(problem.Family,p);
+        if (UaeG11U01L03EquationQuestions.Supports(problem.Family))
+            return UaeG11U01L03EquationQuestions.Solve(problem.Family, p);
         if (UaeG11U01L02RealNumberQuestions.Supports(problem.Family))
             return UaeG11U01L02RealNumberQuestions.Solve(problem.Family, p);
         if (UaeG11U01L01ExpressionQuestions.Supports(problem.Family))

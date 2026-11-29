@@ -240,6 +240,11 @@ public static class LessonPracticeInteractionRegistry
             answerType == "contract_defined")
             return LessonPracticeInteractionKind.StructuredEntry;
 
+        // G11-003 response pairs and formulas use a bounded structured contract.
+        if (familyId.StartsWith("uae.g11.unified.u01.l03.", StringComparison.Ordinal) &&
+            answerType == "contract_defined")
+            return LessonPracticeInteractionKind.StructuredEntry;
+
         // Whole polynomial is a symbolic structured response, not a numeric coefficient.
         if(answerType=="contract_defined" &&
            (familyId=="uae.g11.unified.u01.l01.source_symbolic" ||

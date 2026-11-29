@@ -31,7 +31,7 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         };
     }
     static int Radicand(int a)=>NonSquares[(a-2)%NonSquares.Length];
-    static string Frac(long n,long d)
+    internal static string Frac(long n,long d)
     {
         if(d<0){n=-n;d=-d;}
         long g=Gcd(n,d);n/=g;d/=g;
@@ -44,11 +44,11 @@ internal static partial class UaeG11U01L02RealNumberQuestions
         while(b!=0){long r=a%b;a=b;b=r;}
         return a;
     }
-    static string Normalize(string s)=>new(s.Where(ch=>!char.IsWhiteSpace(ch)).Select(ch=>ch switch {
+    internal static string Normalize(string s)=>new(s.Where(ch=>!char.IsWhiteSpace(ch)).Select(ch=>ch switch {
         >= '٠' and <= '٩'=>(char)('0'+ch-'٠'),
         >= '۰' and <= '۹'=>(char)('0'+ch-'۰'),
         '−' or '–'=>'-', '٫'=>'.', '⁄'=>'/', '؛'=>';', '،'=>',', _=>ch}).ToArray());
-    static bool Rational(string s,out long n,out long d)
+    internal static bool Rational(string s,out long n,out long d)
     {
         n=0;d=1;s=Normalize(s);
         if(s.Contains('/'))
