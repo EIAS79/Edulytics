@@ -1,0 +1,4851 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-013",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:07",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "الدوال الأصلية والتحويلات",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "A_C_IN_PROGRESS",
+  "sourceBodyPages": [
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "physical": "123–130",
+      "printed": "101–108",
+      "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+      "edition": "2018",
+      "term": "T1",
+      "pathway": "General",
+      "sourceLanguage": "ar"
+    },
+    {
+      "book": "T2",
+      "file": "02.pdf",
+      "physical": "114–121",
+      "printed": "313–320",
+      "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+      "edition": "cover 2023–2024; internal 2022–2023",
+      "term": "T2",
+      "pathway": "Applied",
+      "sourceLanguage": "ar"
+    },
+    {
+      "book": "M3",
+      "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+      "physical": "135–145",
+      "printed": "739–749",
+      "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+      "edition": "2019–2020",
+      "term": "T3",
+      "pathway": "Advanced",
+      "sourceLanguage": "ar"
+    }
+  ],
+  "objectives": [
+    "تصنيف الدوال الأصلية وتحليل خصائصها وتمثيلها بيانيًا",
+    "وصف وتمثيل الإزاحات والانعكاسات والتمددات الأفقية والرأسية والتحويلات المركبة",
+    "استنتاج قاعدة الدالة من الرسم، وتمثيل الدوال متعددة التعريف والتحويلات بالقيمة المطلقة"
+  ],
+  "sections": [
+    {
+      "id": "parent",
+      "title": "الدوال الأصلية",
+      "text": "عائلة الدوال تشترك في نمط أساسي. الدالة الثابتة y=c رسمها أفقي ومداها {c}؛ المحايدة y=x مجالها ومداها ℝ، وتمر بالأصل. التربيعية x² مداها [0,∞)، والقيمة المطلقة |x| لها المدى نفسه لكن رسمها يتكون من شعاعين. التكعيبية x³ متزايدة على ℝ، والجذر التربيعي √x مجاله ومداه [0,∞)، والمقلوب 1/x مجاله ومداه ℝ\\{0}.",
+      "example": "صنّف y=−4: ثابتة؛ y=x³: تكعيبية؛ y=|x−2|: من عائلة القيمة المطلقة."
+    },
+    {
+      "id": "properties",
+      "title": "خصائص الدوال الأصلية",
+      "text": "صف المجال والمدى والتقاطعات والتناظر والاتصال والسلوك الطرفي وفترات الزيادة والنقصان. المقلوب له فرعان وخطا تقارب x=0 وy=0، وهو فردي؛ لا يصلح اختبار الاتصال عند مدخل ليس في المجال. الدالة التربيعية زوجية، متناقصة على (−∞,0] ومتزايدة على [0,∞).",
+      "example": "للدالة y=√x تقاطع وحيد (0,0)، وهي متزايدة ومتصلة على مجالها، وتزداد بلا حد عندما x→∞."
+    },
+    {
+      "id": "floor",
+      "title": "دالة أكبر عدد صحيح",
+      "text": "⌊x⌋ هو أكبر عدد صحيح لا يتجاوز x. على كل فترة [n,n+1) القيمة n، والنهاية اليسرى مغلقة واليمنى مفتوحة. يختلف التقريب للأسفل عن حذف الكسر عند الأعداد السالبة.",
+      "example": "⌊−2.3⌋=−3، ⌊2.3⌋=2؛ عند x=2 تكون القيمة 2 لا 1."
+    },
+    {
+      "id": "translation",
+      "title": "الإزاحة الأفقية والرأسية",
+      "text": "في g(x)=f(x−h)+k تنقل النقطة (u,v) إلى (u+h,v+k). إشارة h داخل القوس تعطي اتجاهًا معاكسًا للعلامة المكتوبة بعد x.",
+      "example": "إذا f(x)=x²، فإن g(x)=(x+3)²−2 تنقل الرأس إلى (−3,−2)؛ المدى [−2,∞)."
+    },
+    {
+      "id": "reflection",
+      "title": "الانعكاس",
+      "text": "−f(x) يعكس حول محور x؛ f(−x) يعكس حول محور y. قد يبقى الرسم دون تغيير إن كان متناظرًا حول محور الانعكاس.",
+      "example": "g(x)=−√(−x) ناتجة عن انعكاسين لدالة الجذر؛ المجال (−∞,0] والمدى (−∞,0]."
+    },
+    {
+      "id": "dilation",
+      "title": "التمدد والتقلص",
+      "text": "في a f(bx)، تتغير الإحداثيات من (u,v) إلى (u/b,av) حيث a,b غير صفريين. عندما |a|>1 يتمدد رأسيًا؛ عندما 0<|a|<1 يتقلص رأسيًا. عامل التمدد الأفقي 1/|b|، لا |b|.",
+      "example": "g(x)=3f(2x)، النقطة (4,−2) تنتقل إلى (2,−6)."
+    },
+    {
+      "id": "combined",
+      "title": "تركيب التحويلات",
+      "text": "في g(x)=a f(b(x−h))+k تنقل كل نقطة (u,v) إلى (h+u/b,k+av). طبّق التحويلات وفق هذه العلاقة، خصوصًا عند الجمع بين انعكاس وإزاحة.",
+      "example": "f(x)=x²، g(x)=−2(x−4)²+5 رأسها (4,5)، تفتح لأسفل ومدى قيمها (−∞,5]."
+    },
+    {
+      "id": "recover",
+      "title": "استنتاج معادلة من الرسم",
+      "text": "حدد عائلة الدالة، ثم اقرأ الرأس أو نقطة البداية أو خطوط التقارب واختر نقطة إضافية لتحديد معامل القياس. للدالة التربيعية ذات الرأس (h,k) نستخدم y=a(x−h)²+k.",
+      "example": "رأس قطع مكافئ (2,−1) ونقطة (4,7) يعطيان 7=4a−1، لذا a=2 والمعادلة y=2(x−2)²−1."
+    },
+    {
+      "id": "piecewise",
+      "title": "تمثيل الدوال متعددة التعريف",
+      "text": "ارسم كل قاعدة على مجال فرعها فقط. عند الحدود تحقق من المتباينة لتحديد الدائرة المفتوحة أو المغلقة، ولا تصل الفروع عند وجود انقطاع.",
+      "example": "g(x)=x+1 إذا x<0، وx²−1 إذا x≥0: عند (0,1) دائرة مفتوحة وعند (0,−1) نقطة مغلقة."
+    },
+    {
+      "id": "absolute",
+      "title": "التحويلات المرتبطة بالقيمة المطلقة",
+      "text": "في |f(x)| ترتد أجزاء الرسم تحت محور x إلى الأعلى؛ الأجزاء غير السالبة لا تتغير. في f(|x|) نحتفظ بالنصف الأيمن للرسم ونعكسه إلى اليسار، مع احترام المجال.",
+      "example": "f(x)=x²−4: |f(x)| يقلب القوس الواقع بين −2 و2 إلى أعلى؛ f(|x|)=x²−4 دون تغيير لأن f زوجية."
+    },
+    {
+      "id": "context",
+      "title": "النمذجة والتحويلات",
+      "text": "اختر مجالًا واقعيًا ووحدات مناسبة، وقارن معلمات نموذجين بدل قراءة الفروق بصريًا وحدها. يمكن إكمال المربع لتحويل معادلة تربيعية إلى صورة الرأس.",
+      "example": "ارتفاع جسم h(t)=−2t²+12t+4=−2(t−3)²+22؛ زمن الذروة 3 ثوان والارتفاع 22 مترًا. المجال الواقعي يبدأ عند t=0 وينتهي عند ملامسة الأرض."
+    },
+    {
+      "id": "reasoning",
+      "title": "التبرير والتحويلات المتكافئة",
+      "text": "قد تعطي تحويلات مختلفة الرسم ذاته بسبب التناظر أو بسبب شكل الدالة. إثبات التكافؤ يتطلب مساواة القيم والمجال لا تشابه شكلين ضمن نافذة محدودة.",
+      "example": "إذا f(x)=x² فإن f(2x)=4f(x)؛ أما f(x)=x+1 فلا تحقق ذلك عمومًا لأن f(2x)=2x+1 و4f(x)=4x+4."
+    },
+    {
+      "id": "lab",
+      "title": "حل متباينة غير خطية بالرسم",
+      "text": "قارن منحنيي الطرفين؛ مناطق الحل هي قيم x التي تحقق الترتيب المطلوب. استبعد نقاط التساوي في المتباينة الصارمة، وضمّها في غير الصارمة إذا كانت معرفة.",
+      "example": "لحل |x−1|+2<6 نجد |x−1|<4، وبالتالي −3<x<5. يوضّح الرسم أن منحنى القيمة المطلقة يقع تحت المستقيم y=6 داخل هذه الفترة."
+    }
+  ],
+  "items": [
+    {
+      "sourceElementId": "G11-013-G1-Q1",
+      "sourceItem": "Q1",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q2",
+      "sourceItem": "Q2",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q3",
+      "sourceItem": "Q3",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q4",
+      "sourceItem": "Q4",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q5",
+      "sourceItem": "Q5",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q6",
+      "sourceItem": "Q6",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q7",
+      "sourceItem": "Q7",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q8",
+      "sourceItem": "Q8",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q9",
+      "sourceItem": "Q9",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q10",
+      "sourceItem": "Q10",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q11",
+      "sourceItem": "Q11",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q12",
+      "sourceItem": "Q12",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q13",
+      "sourceItem": "Q13",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 127,
+          "printedPage": 105,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q14",
+      "sourceItem": "Q14",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q15",
+      "sourceItem": "Q15",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q16",
+      "sourceItem": "Q16",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q17",
+      "sourceItem": "Q17",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q18",
+      "sourceItem": "Q18",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q19",
+      "sourceItem": "Q19",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q20",
+      "sourceItem": "Q20",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q21",
+      "sourceItem": "Q21",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q22",
+      "sourceItem": "Q22",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q23",
+      "sourceItem": "Q23",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q24",
+      "sourceItem": "Q24",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q25",
+      "sourceItem": "Q25",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q26",
+      "sourceItem": "Q26",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q27",
+      "sourceItem": "Q27",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q28",
+      "sourceItem": "Q28",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q29",
+      "sourceItem": "Q29",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q30",
+      "sourceItem": "Q30",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q31",
+      "sourceItem": "Q31",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q32",
+      "sourceItem": "Q32",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q33",
+      "sourceItem": "Q33",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q34",
+      "sourceItem": "Q34",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q35",
+      "sourceItem": "Q35",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q36",
+      "sourceItem": "Q36",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q37",
+      "sourceItem": "Q37",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q38",
+      "sourceItem": "Q38",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q39",
+      "sourceItem": "Q39",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 128,
+          "printedPage": 106,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q40",
+      "sourceItem": "Q40",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q41",
+      "sourceItem": "Q41",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q42",
+      "sourceItem": "Q42",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q43",
+      "sourceItem": "Q43",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q44",
+      "sourceItem": "Q44",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q45",
+      "sourceItem": "Q45",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q46",
+      "sourceItem": "Q46",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q47",
+      "sourceItem": "Q47",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 129,
+          "printedPage": 107,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q48",
+      "sourceItem": "Q48",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q49",
+      "sourceItem": "Q49",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q50",
+      "sourceItem": "Q50",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q51",
+      "sourceItem": "Q51",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q52",
+      "sourceItem": "Q52",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q53",
+      "sourceItem": "Q53",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q54",
+      "sourceItem": "Q54",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q55",
+      "sourceItem": "Q55",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q56",
+      "sourceItem": "Q56",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q57",
+      "sourceItem": "Q57",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q58",
+      "sourceItem": "Q58",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q59",
+      "sourceItem": "Q59",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q60",
+      "sourceItem": "Q60",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q61",
+      "sourceItem": "Q61",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q62",
+      "sourceItem": "Q62",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q63",
+      "sourceItem": "Q63",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-G1-Q64",
+      "sourceItem": "Q64",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 130,
+          "printedPage": 108,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q1",
+      "sourceItem": "Q1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q2",
+      "sourceItem": "Q2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q3",
+      "sourceItem": "Q3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q4",
+      "sourceItem": "Q4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q5",
+      "sourceItem": "Q5",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q6",
+      "sourceItem": "Q6",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q7",
+      "sourceItem": "Q7",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q8",
+      "sourceItem": "Q8",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q9",
+      "sourceItem": "Q9",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q10",
+      "sourceItem": "Q10",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q11",
+      "sourceItem": "Q11",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q12",
+      "sourceItem": "Q12",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q13",
+      "sourceItem": "Q13",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 118,
+          "printedPage": 317,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "parent",
+      "provisionalSection": "parent",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q14",
+      "sourceItem": "Q14",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q15",
+      "sourceItem": "Q15",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q16",
+      "sourceItem": "Q16",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q17",
+      "sourceItem": "Q17",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q18",
+      "sourceItem": "Q18",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q19",
+      "sourceItem": "Q19",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q20",
+      "sourceItem": "Q20",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q21",
+      "sourceItem": "Q21",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q22",
+      "sourceItem": "Q22",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q23",
+      "sourceItem": "Q23",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q24",
+      "sourceItem": "Q24",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q25",
+      "sourceItem": "Q25",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reflection",
+      "provisionalSection": "reflection",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q26",
+      "sourceItem": "Q26",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q27",
+      "sourceItem": "Q27",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q28",
+      "sourceItem": "Q28",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q29",
+      "sourceItem": "Q29",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q30",
+      "sourceItem": "Q30",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q31",
+      "sourceItem": "Q31",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "dilation",
+      "provisionalSection": "dilation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q32",
+      "sourceItem": "Q32",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q33",
+      "sourceItem": "Q33",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q34",
+      "sourceItem": "Q34",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q35",
+      "sourceItem": "Q35",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q36",
+      "sourceItem": "Q36",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q37",
+      "sourceItem": "Q37",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q38",
+      "sourceItem": "Q38",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q39",
+      "sourceItem": "Q39",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 119,
+          "printedPage": 318,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q40",
+      "sourceItem": "Q40",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q41",
+      "sourceItem": "Q41",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q42",
+      "sourceItem": "Q42",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q43",
+      "sourceItem": "Q43",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q44",
+      "sourceItem": "Q44",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q45",
+      "sourceItem": "Q45",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q46",
+      "sourceItem": "Q46",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q47",
+      "sourceItem": "Q47",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 120,
+          "printedPage": 319,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q48",
+      "sourceItem": "Q48",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q49",
+      "sourceItem": "Q49",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q50",
+      "sourceItem": "Q50",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q51",
+      "sourceItem": "Q51",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_standardized_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q52",
+      "sourceItem": "Q52",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q53",
+      "sourceItem": "Q53",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q54",
+      "sourceItem": "Q54",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q55",
+      "sourceItem": "Q55",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q56",
+      "sourceItem": "Q56",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q57",
+      "sourceItem": "Q57",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q58",
+      "sourceItem": "Q58",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q59",
+      "sourceItem": "Q59",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q60",
+      "sourceItem": "Q60",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q61",
+      "sourceItem": "Q61",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q62",
+      "sourceItem": "Q62",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q63",
+      "sourceItem": "Q63",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-T2-Q64",
+      "sourceItem": "Q64",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 121,
+          "printedPage": 320,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q1",
+      "sourceItem": "Q1",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "properties",
+      "provisionalSection": "properties",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q2",
+      "sourceItem": "Q2",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "properties",
+      "provisionalSection": "properties",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q3",
+      "sourceItem": "Q3",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "properties",
+      "provisionalSection": "properties",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q4",
+      "sourceItem": "Q4",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "properties",
+      "provisionalSection": "properties",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q5",
+      "sourceItem": "Q5",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "properties",
+      "provisionalSection": "properties",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q6",
+      "sourceItem": "Q6",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "properties",
+      "provisionalSection": "properties",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q7",
+      "sourceItem": "Q7",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q8",
+      "sourceItem": "Q8",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q9",
+      "sourceItem": "Q9",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q10",
+      "sourceItem": "Q10",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q11",
+      "sourceItem": "Q11",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q12",
+      "sourceItem": "Q12",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q13",
+      "sourceItem": "Q13",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q14",
+      "sourceItem": "Q14",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "translation",
+      "provisionalSection": "translation",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q15",
+      "sourceItem": "Q15",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q16",
+      "sourceItem": "Q16",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q17",
+      "sourceItem": "Q17",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q18",
+      "sourceItem": "Q18",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q19",
+      "sourceItem": "Q19",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q20",
+      "sourceItem": "Q20",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q21",
+      "sourceItem": "Q21",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q22",
+      "sourceItem": "Q22",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q23",
+      "sourceItem": "Q23",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q24",
+      "sourceItem": "Q24",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q25",
+      "sourceItem": "Q25",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q26",
+      "sourceItem": "Q26",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q27",
+      "sourceItem": "Q27",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q28",
+      "sourceItem": "Q28",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q29",
+      "sourceItem": "Q29",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q30",
+      "sourceItem": "Q30",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q31",
+      "sourceItem": "Q31",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q32",
+      "sourceItem": "Q32",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "piecewise",
+      "provisionalSection": "piecewise",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q33",
+      "sourceItem": "Q33",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "piecewise",
+      "provisionalSection": "piecewise",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q34",
+      "sourceItem": "Q34",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "piecewise",
+      "provisionalSection": "piecewise",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q35",
+      "sourceItem": "Q35",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "piecewise",
+      "provisionalSection": "piecewise",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q36",
+      "sourceItem": "Q36",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "piecewise",
+      "provisionalSection": "piecewise",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q37",
+      "sourceItem": "Q37",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 142,
+          "printedPage": 746,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "piecewise",
+      "provisionalSection": "piecewise",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q38",
+      "sourceItem": "Q38",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q39",
+      "sourceItem": "Q39",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q40",
+      "sourceItem": "Q40",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q41",
+      "sourceItem": "Q41",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "absolute",
+      "provisionalSection": "absolute",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q42",
+      "sourceItem": "Q42",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "absolute",
+      "provisionalSection": "absolute",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q43",
+      "sourceItem": "Q43",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "absolute",
+      "provisionalSection": "absolute",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q44",
+      "sourceItem": "Q44",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "absolute",
+      "provisionalSection": "absolute",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q45",
+      "sourceItem": "Q45",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "absolute",
+      "provisionalSection": "absolute",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q46",
+      "sourceItem": "Q46",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "absolute",
+      "provisionalSection": "absolute",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q47",
+      "sourceItem": "Q47",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q48",
+      "sourceItem": "Q48",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q49",
+      "sourceItem": "Q49",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q50",
+      "sourceItem": "Q50",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q51",
+      "sourceItem": "Q51",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q52",
+      "sourceItem": "Q52",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q53",
+      "sourceItem": "Q53",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q54",
+      "sourceItem": "Q54",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 143,
+          "printedPage": 747,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q55",
+      "sourceItem": "Q55",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q56",
+      "sourceItem": "Q56",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q57",
+      "sourceItem": "Q57",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q58",
+      "sourceItem": "Q58",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q59",
+      "sourceItem": "Q59",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "context",
+      "provisionalSection": "context",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q60",
+      "sourceItem": "Q60",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q61",
+      "sourceItem": "Q61",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q62",
+      "sourceItem": "Q62",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q63",
+      "sourceItem": "Q63",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "recover",
+      "provisionalSection": "recover",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q64",
+      "sourceItem": "Q64",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q65",
+      "sourceItem": "Q65",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q66",
+      "sourceItem": "Q66",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q67",
+      "sourceItem": "Q67",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q68",
+      "sourceItem": "Q68",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q69",
+      "sourceItem": "Q69",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q70",
+      "sourceItem": "Q70",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q71",
+      "sourceItem": "Q71",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "combined",
+      "provisionalSection": "combined",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q72",
+      "sourceItem": "Q72",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q73",
+      "sourceItem": "Q73",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q74",
+      "sourceItem": "Q74",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q75",
+      "sourceItem": "Q75",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q76",
+      "sourceItem": "Q76",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q77",
+      "sourceItem": "Q77",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q78",
+      "sourceItem": "Q78",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q79",
+      "sourceItem": "Q79",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q80",
+      "sourceItem": "Q80",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q81",
+      "sourceItem": "Q81",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 144,
+          "printedPage": 748,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "reasoning",
+      "provisionalSection": "reasoning",
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q82",
+      "sourceItem": "Q82",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q83",
+      "sourceItem": "Q83",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q84",
+      "sourceItem": "Q84",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q85",
+      "sourceItem": "Q85",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q86",
+      "sourceItem": "Q86",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q87",
+      "sourceItem": "Q87",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q88",
+      "sourceItem": "Q88",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q89",
+      "sourceItem": "Q89",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q90",
+      "sourceItem": "Q90",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q91",
+      "sourceItem": "Q91",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q92",
+      "sourceItem": "Q92",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "prerequisite_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q93",
+      "sourceItem": "Q93",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "standardized_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q94",
+      "sourceItem": "Q94",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "standardized_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q95",
+      "sourceItem": "Q95",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "standardized_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    },
+    {
+      "sourceElementId": "G11-013-M3-Q96",
+      "sourceItem": "Q96",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 145,
+          "printedPage": 749,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "source_review_candidate",
+      "topic": "standardized_mixed_review",
+      "provisionalSection": null,
+      "coverageStatus": "SOURCE_ITEM_LOCATED_ACTION_LEVEL_EQUIVALENCE_PENDING"
+    }
+  ],
+  "sourceReviewNotes": [
+    "تمت معاينة صفحات المصدر الثلاثة كاملة بصريًا على مستوى الصفحات ومجموعات التمارين. السجل المبدئي يثبت موقع الأرقام والموضوع العام ولا يدّعي جردًا ذريًا لكل فعل أو بديلًا فرديًا لكل تمرين.",
+    "G1 وT2 يشتركان في بنية الدرس، لكن توجد اختلافات في سياق السؤال 9 وترتيب الرسمين 41–42؛ أبقينا معرفات منفصلة.",
+    "M3 PDF 146 (printed 750): مختبر تابع للدرس 11-5، موضوعه المقارنة البيانية للمتباينات غير الخطية؛ ليس درسًا مستقلاً في الفهرس. فحص مفصل لعناصر النشاط والتمارين 1–8 مطلوب قبل حسم تغطيتها.",
+    "تدريبات المراجعة والاختبار المعياري لا تعتبر تلقائيًا أهداف إتقان للدرس؛ يلزم تصنيف كل بند قبل اعتماد المقام."
+  ],
+  "sourceElementDenominatorVerified": false,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingWork": [
+    "جرد كل بند فرعي وفعل وتعليمات ورسم مع ربط بديل أصلي فردي",
+    "حسم تصنيف المراجعة والمختبر الملحق",
+    "إكمال RichV2 والمحتوى الأصلي والرسوم الدقيقة وعقود المهارات وربط المحرك والاختبارات المكتوبة",
+    "فحص خفيف وإغلاق Evidence/Checkpoint/Commit قبل G11-014"
+  ]
+}
