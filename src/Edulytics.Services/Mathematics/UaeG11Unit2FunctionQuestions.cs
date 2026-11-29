@@ -28,7 +28,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string ContextDomain=Prefix+"context_domain";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G,int O);
-    private static int Modes(string f)=>f switch {Relation=>8,Equation=>16,Evaluation=>9,Substitute=>3,Domain=>11,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>10,Truth=>8,RationalSub=>5,RadicalSub=>4,RationalDiff=>6,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>8,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -87,7 +87,8 @@ internal static class UaeG11Unit2FunctionQuestions
             12=>($"x=|y|",positive,all,0,0,0),
             13=>($"y²={a}(x+{b})",$"[-{b},∞)",all,0,0,0),
             14=>($"y=x³−{3*a*a}x",all,all,1,0,1),
-            _=>($"x/y=y−{2*a}، y≠0",$"[-{a*a},∞)","(-∞,0)∪(0,∞)",0,0,0)
+            15=>($"x/y=y−{2*a}، y≠0",$"[-{a*a},∞)","(-∞,0)∪(0,∞)",0,0,0),
+            _=>($"y=x^{m-15}",all,(m-15)%2==0?positive:all,1,(m-15)%2, (m-15)%2)
         };
     }
     private static (string Rule,string Input,long N,long D) EvalData(P p)
@@ -126,7 +127,8 @@ internal static class UaeG11Unit2FunctionQuestions
             7=>($"{a}/x+{b}/(x+{c})",$"(-∞,-{c})∪(-{c},0)∪(0,∞)"),
             8=>($"√(x²+{a})","ℝ"),
             9=>($"1/((x+{a})(x+{s})(x−{c}))",$"(-∞,-{s})∪(-{s},-{a})∪(-{a},{c})∪({c},∞)"),
-            _=>($"{b}/(x+{a})+{d}/(x−{c})",$"(-∞,-{a})∪(-{a},{c})∪({c},∞)")
+            10=>($"{b}/(x+{a})+{d}/(x−{c})",$"(-∞,-{a})∪(-{a},{c})∪({c},∞)"),
+            _=>($"{b}/(x²−{a*a})",$"(-∞,-{a})∪(-{a},{a})∪({a},∞)")
         };
     }
     private static (string Rule,int X,long N,long D) PieceData(P p)
@@ -182,7 +184,9 @@ internal static class UaeG11Unit2FunctionQuestions
             6=>($"نموذج قياس f(t)={a}t²+{b}t+{c}. قيمة الرصد عند t={d} هي {a*d*d+b*d+c+e}. أوجد الخطأ المطلق.",e,1),
             7=>($"مظروف طوله L بين {a} و{a+b} cm ونسبة L/h={c}. أوجد المساحة القصوى بدقة.",(a+b)*(a+b),c),
             8=>($"لدائرة محيطها {Num(a,b)}، أوجد معامل 1/π في مساحتها.",a*a,4*b*b),
-            _=>RecursiveData(p)
+            9=>RecursiveData(p),
+            10=>($"نموذج f(t)={a}t+{b}. الرصد عند t={c} هو {a*c+b+d+(o%2==1?g:0)}، وعند t={c+e} هو {a*(c+e)+b+d+(o%2==0?g:0)}. في أي الرصدين يكون النموذج أدق؟ أدخل 1 للأول و2 للثاني.",o%2==0?1:2,1),
+            _=>($"دائرة محيطها {Num(a,b)}. اكتب معامل 1/π في مساحتها بدقة.",a*a,4*b*b)
         };
     }
     private static (string Prompt,long N,long D) RecursiveData(P p)
@@ -246,6 +250,11 @@ internal static class UaeG11Unit2FunctionQuestions
         {
             if(p.M==0)return ($"f(x)={a}/(x+{b}). بسّط حاصل الفرق في الصورة A/((a+B)(a+h+B))؛ أدخل A,B، مع h≠0 وa,a+h≠−{b}.",new long[]{-a,b},null);
             if(p.M==1)return ($"f(x)={a}/({b}−x). بسّط حاصل الفرق في الصورة A/((B−a)(B−a−h))؛ أدخل A,B، مع h≠0 وa,a+h≠{b}.",new long[]{a,b},null);
+            if(p.M>=6)
+            {
+                if(p.M==6)return ($"f(x)=−{a}x/{b}+{c}. بسّط حاصل الفرق في الصورة A/B؛ أدخل A,B مع B={b} دون اختزال.",new long[]{-a,b},null);
+                return ($"f(x)=−{a}x/{b}+{c}؛ أوجد f({(p.M==7?"a":"a+h")}) في الصورة A({(p.M==7?"a":"a+h")})/B+C؛ أدخل A,B,C دون اختزال المعامل الكسري.",new long[]{-a,b,c},null);
+            }
             bool plus=p.M<=3;bool shifted=p.M%2==1;
             return ($"f(x)={a}/({(plus?$"x+{b}":$"{b}−x")}). أوجد f({(shifted?"a+h":"a")}) في الصورة A/({(plus?(shifted?"a+h+B":"a+B"):(shifted?"B−a−h":"B−a"))})؛ أدخل A,B.",new long[]{a,b},null);
         }
@@ -388,7 +397,7 @@ internal static class UaeG11Unit2FunctionQuestions
         {
             0=>[(0,1),(a,1)],1=>[(-a,1),(-a-b,1)],2=>[(a,1)],
             3 or 4 or 5=>[(-a,1),(a,1)],6=>[(-a,1)],7=>[(0,1),(-c,1)],
-            9=>[(-a,1),(-a-b,1),(c,1)],10=>[(-a,1),(c,1)],_=>[]
+            9=>[(-a,1),(-a-b,1),(c,1)],10=>[(-a,1),(c,1)],11=>[(-a,1),(a,1)],_=>[]
         };
         return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(roots,(n,d)=>p.M switch
         {
@@ -402,6 +411,7 @@ internal static class UaeG11Unit2FunctionQuestions
             7=>!n.IsZero&&n!=-c*d,
             9=>n!=-a*d&&n!=(-a-b)*d&&n!=c*d,
             10=>n!=-a*d&&n!=c*d,
+            11=>n*n!=a*a*d*d,
             _=>true
         },s);
     }
