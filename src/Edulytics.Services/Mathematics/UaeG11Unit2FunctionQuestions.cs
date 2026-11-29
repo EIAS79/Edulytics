@@ -290,7 +290,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string GASymmetryPoints="uae.g11.unified.u02.l06.symmetry_points";
     const string GAParityReasoning="uae.g11.unified.u02.l06.parity_reasoning";
     const string GAParityComposition="uae.g11.unified.u02.l06.parity_composition";
-    private static int Modes(string f)=>f switch {GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {TrParent=>8,TrPoint=>3,TrRecover=>3,TrAbsolute=>3,TrContext=>1,TrFloor=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -927,13 +927,145 @@ internal static class UaeG11Unit2FunctionQuestions
         return p.M is 2 or 3?s=="زوجية":s=="فردية";
     }
 
+
+    // G11-013: exact companions to graphical transformation activities.
+    // Free plotting and explanations remain teacher-reviewed.
+    const string TrParent="uae.g11.unified.u02.l07.parent_classify";
+    const string TrPoint="uae.g11.unified.u02.l07.point_transform";
+    const string TrRecover="uae.g11.unified.u02.l07.recover_parameters";
+    const string TrAbsolute="uae.g11.unified.u02.l07.absolute_transform";
+    const string TrContext="uae.g11.unified.u02.l07.quadratic_context";
+    const string TrFloor="uae.g11.unified.u02.l07.transformed_floor";
+    private static bool IsTransform(string f)=>f is TrParent or TrPoint or TrRecover or TrAbsolute or TrContext or TrFloor;
+    private static string TrParentRule(P p)=>p.M switch
+    {
+        0=>$"{-p.A}",1=>$"{p.A}x+({-p.C})",2=>$"{p.A}(x+{p.C})²-{p.D}",
+        3=>$"{-p.A}(x-{p.C})³+{p.D}",4=>$"{p.A}√(x+{p.C})-{p.D}",
+        5=>$"{p.A}/(x-{p.C})+{p.D}",6=>$"{-p.A}|x+{p.C}|+{p.D}",
+        _=>$"{p.A}⌊x-{p.C}⌋+{p.D}"
+    };
+    private static string TrParentAnswer(P p)=>p.M switch
+    {0=>"ثابتة",1=>"خطية",2=>"تربيعية",3=>"تكعيبية",4=>"جذرية",5=>"مقلوب",6=>"قيمةمطلقة",_=>"أكبرعددصحيح"};
+    private static (long A,long BN,long BD,long H,long K,long X,long Y) TrPointData(P p)
+    {
+        long a=p.O%2==0?p.A:-p.A,bn=p.M==2?1:p.M==0?1:p.B,bd=p.M==2?p.B:1;
+        if(p.O>=2)bn=-bn;
+        return(a,bn,bd,p.C,-p.D,p.E,-p.G);
+    }
+    private static long TrBasis(int mode,long x)=>mode switch{0=>x*x,1=>Math.Abs(x),_=>x*x*x};
+    private static (long A,long H,long K,long X,long Y) TrRecoveryData(P p)
+    {
+        long a=p.O%2==0?p.A:-p.A,h=-p.C,k=p.D,x=h+p.B;
+        return(a,h,k,x,a*TrBasis(p.M,x-h)+k);
+    }
+    private static long TrOriginal(P p,long x)=>p.O%2==0?x*x-p.B*p.B:p.B*x-p.C;
+    private static long TrInput(P p)=>p.O>=2?p.E:-p.E;
+    private static long TrAbsoluteFirst(P p)=>Math.Abs(TrOriginal(p,TrInput(p)));
+    private static long TrAbsoluteSecond(P p)=>TrOriginal(p,Math.Abs(TrInput(p)));
+    private static long TrFloorNumerator(P p)=>p.O%2==0?-p.E:p.E;
+    private static string TrFloorExpression(P p)=>$"{(p.O>=2?-p.A:p.A)}⌊({(p.M==0?"1":p.M==1?Num(p.B):Num(1,p.B))})(x-{p.C})⌋+({-p.D})";
+    private static (long N,long D) TrFloorInput(P p)
+    {
+        long n=TrFloorNumerator(p);
+        return (n,p.G);
+    }
+    private static (long N,long D) TrFloorArgument(P p)
+    {
+        var(n,d)=TrFloorInput(p);return ((n-p.C*d)*(p.M==1?p.B:1),d*(p.M==2?p.B:1));
+    }
+    private static string TrPrompt(string f,P p)
+    {
+        if(f==TrParent)return $"صنف الدالة f(x)={TrParentRule(p)} بحسب عائلتها الأصلية: ثابتة، خطية، تربيعية، تكعيبية، جذرية، مقلوب، قيمة مطلقة، أكبر عدد صحيح.";
+        if(f==TrPoint)
+        {
+            var z=TrPointData(p);
+            return $"النقطة ({z.X},{z.Y}) تقع على y=f(x). أين تنتقل على g(x)={z.A}f(({Num(z.BN,z.BD)})(x-{z.H}))+({z.K})؟ أدخل إحداثيي النقطة الجديدة x,y بالترتيب.";
+        }
+        if(f==TrRecover)
+        {
+            var z=TrRecoveryData(p);string shape=p.M==0?"(x−h)²":p.M==1?"|x−h|":"(x−h)³";
+            string anchor=p.M==2?"مركز التناظر":"الرأس";
+            return $"منحنى من الشكل y=a{shape}+k، {anchor} ({z.H},{z.K})، ويمر بالنقطة ({z.X},{z.Y}). أوجد a,h,k بالترتيب.";
+        }
+        if(f==TrAbsolute)
+        {
+            string original=p.O%2==0?$"x²−{p.B*p.B}":$"{p.B}x−{p.C}";
+            string ask=p.M==0?"g(x)=|f(x)|":p.M==1?"g(x)=f(|x|)":"g(x)=|f(x)| وh(x)=f(|x|)";
+            return $"إذا f(x)={original}، و{ask}، أوجد {(p.M==2?"g وh بالترتيب":"g")} عند x={TrInput(p)}.";
+        }
+        if(f==TrContext)return $"ارتفاع جسم بالمتر بعد t ثانية يُعطى بالنموذج H(t)=−{p.A}t²+{2*p.A*p.C}t+{p.D} حتى ملامسة الأرض. أوجد زمن الذروة وارتفاعها، بالترتيب.";
+        var q=TrFloorInput(p);
+        return $"إذا f(x)={TrFloorExpression(p)}، أوجد f({Num(q.N,q.D)}) بالضبط؛ الأقواس ⌊ ⌋ تعني أكبر عدد صحيح.";
+    }
+    private static string TrSolve(string f,P p)
+    {
+        if(f==TrParent)return TrParentAnswer(p);
+        if(f==TrPoint){var z=TrPointData(p);return Num(z.H*z.BN+z.X*z.BD,z.BN)+","+Num(z.K+z.A*z.Y);}
+        if(f==TrRecover){var z=TrRecoveryData(p);return Vec(z.A,z.H,z.K);}
+        if(f==TrAbsolute)return p.M==0?Num(TrAbsoluteFirst(p)):p.M==1?Num(TrAbsoluteSecond(p)):Vec(TrAbsoluteFirst(p),TrAbsoluteSecond(p));
+        if(f==TrContext)return Vec(p.C,p.A*p.C*p.C+p.D);
+        var q=TrFloorArgument(p);return Num((p.O>=2?-p.A:p.A)*FloorExact(q.N,q.D)-p.D);
+    }
+    private static bool TrExact(string raw,long n,long d=1)
+    {
+        return d!=0&&Rational(raw,out long a,out long b)&&b!=0&&
+            (System.Numerics.BigInteger)a*d==(System.Numerics.BigInteger)n*b;
+    }
+    private static bool TrVerify(string f,P p,string raw)
+    {
+        var parts=raw.Split(',');
+        if(f==TrParent)return raw==TrParentAnswer(p);
+        if(f==TrPoint)
+        {
+            var z=TrPointData(p);
+            if(parts.Length!=2||!Rational(parts[0],out long nx,out long dx)||dx==0)return false;
+            // Substitute the proposed new x back into the original input map.
+            return (System.Numerics.BigInteger)z.BN*(nx-(System.Numerics.BigInteger)z.H*dx)==
+                (System.Numerics.BigInteger)z.X*z.BD*dx&&TrExact(parts[1],z.A*z.Y+z.K);
+        }
+        if(f==TrRecover)
+        {
+            var z=TrRecoveryData(p);
+            if(parts.Length!=3||!Rational(parts[0],out long a,out long d)||d==0||a==0||
+                !TrExact(parts[1],z.H)||!TrExact(parts[2],z.K))return false;
+            return (System.Numerics.BigInteger)a*TrBasis(p.M,z.X-z.H)==(System.Numerics.BigInteger)(z.Y-z.K)*d;
+        }
+        if(f==TrAbsolute)
+        {
+            long x=TrInput(p),v=TrOriginal(p,x),w=TrOriginal(p,x<0?-x:x);
+            bool First(string value)=>TrExact(value,v<0?-v:v);
+            return p.M==0?parts.Length==1&&First(parts[0]):p.M==1?parts.Length==1&&TrExact(parts[0],w):
+                parts.Length==2&&First(parts[0])&&TrExact(parts[1],w);
+        }
+        if(f==TrContext)
+        {
+            if(parts.Length!=2||!Rational(parts[0],out long t,out long td)||td==0||
+                !Rational(parts[1],out long h,out long hd)||hd==0)return false;
+            // The unique stationary point satisfies the derivative equation.
+            if((System.Numerics.BigInteger)2*p.A*t!=(System.Numerics.BigInteger)2*p.A*p.C*td)return false;
+            var tt=(System.Numerics.BigInteger)td*td;
+            var numerator=-(System.Numerics.BigInteger)p.A*t*t+(System.Numerics.BigInteger)2*p.A*p.C*t*td+p.D*tt;
+            return (System.Numerics.BigInteger)h*tt==numerator*hd;
+        }
+        // Verify the claimed floor via its defining inequalities, not by using FloorExact.
+        if(!Rational(raw,out long y,out long yd)||yd==0)return false;
+        long a0=p.O>=2?-p.A:p.A;
+        var kn=(System.Numerics.BigInteger)y+p.D*(System.Numerics.BigInteger)yd;
+        var kd=(System.Numerics.BigInteger)a0*yd;
+        if(kd<0){kd=-kd;kn=-kn;}
+        if(kn%kd!=0)return false;
+        var k=kn/kd;var q=TrFloorArgument(p);
+        return k*q.D<=q.N&&q.N<(k+1)*q.D;
+    }
+
     internal static Item Build(string f,Random random)
     {
         if(!Supports(f))throw new InvalidOperationException("Unsupported unit 02 family");
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(IsGraphAnalysis(f))prompt=GAPrompt(f,v);
+        if(IsTransform(f))prompt=TrPrompt(f,v);
+        else if(IsGraphAnalysis(f))prompt=GAPrompt(f,v);
         else if(IsSpecial(f))prompt=SpecialPrompt(f,v);
         else if(f is LinePoint or LineTwo or LineRelated)prompt=WriteLineData(f,v).Prompt;
         else if(f==LineContext)prompt=WritingContext(v).Prompt;
@@ -972,6 +1104,7 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(IsTransform(f))return TrSolve(f,v);
         if(IsGraphAnalysis(f))return GASolve(f,v);
         if(IsSpecial(f))return SpecialSolve(f,v);
         if(f is LinePoint or LineTwo or LineRelated){var z=WriteLineData(f,v);return Num(z.MN,z.MD)+","+Num(z.Y1*z.MD-z.MN*z.X1,z.MD*z.Scale);}
@@ -1136,6 +1269,7 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(IsTransform(f))return TrVerify(f,v,s);
         if(IsGraphAnalysis(f))return GAVerify(f,v,s);
         if(IsSpecial(f))return SpecialVerify(f,v,s);
         if(f is LinePoint or LineTwo or LineRelated)return VerifyWrittenLine(f,v,s);
