@@ -1058,6 +1058,31 @@
                     <text x="257" y="123" text-anchor="end" fill="currentColor" font-size="15">@Label(2)</text>
                     <text x="322" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(3)</text>
                 }
+                else if (shape == "unit2-pendulum")
+                {
+                    <path d="M150 40 H350 M250 40 L310 195" stroke="currentColor" stroke-width="2.5" fill="none"/>
+                    <line x1="250" y1="40" x2="250" y2="205" stroke="#64748b" stroke-dasharray="5 4"/>
+                    <circle cx="310" cy="195" r="15" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+                    <path d="M250 85 Q260 84 268 81" fill="none" stroke="#2563eb" stroke-width="2"/>
+                    <text x="287" y="115" font-size="17" fill="currentColor">@Label(0)</text>
+                }
+                else if (shape == "unit2-envelope")
+                {
+                    <rect x="95" y="60" width="310" height="145" stroke="#2563eb" stroke-width="2" fill="#dbeafe"/>
+                    <path d="M95 60 L250 150 L405 60 M95 205 L208 125 M405 205 L292 125" stroke="#2563eb" stroke-width="2" fill="none"/>
+                    <path d="M95 230 H405 M95 224 V236 M405 224 V236 M70 60 V205 M64 60 H76 M64 205 H76" stroke="currentColor" fill="none"/>
+                    <text x="250" y="247" fill="currentColor" text-anchor="middle" font-size="17">@Label(0)</text>
+                    <text x="57" y="135" fill="currentColor" text-anchor="end" font-size="17">@Label(1)</text>
+                }
+                else if (shape == "unit2-circle-area")
+                {
+                    <circle cx="250" cy="135" r="90" stroke="#2563eb" stroke-width="3" fill="#dbeafe"/>
+                    <line x1="250" y1="135" x2="340" y2="135" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="250" cy="135" r="3" fill="currentColor"/>
+                    <text x="223" y="110" fill="currentColor" font-size="18">@Label(0)</text>
+                    <text x="350" y="135" fill="#2563eb" font-size="18">@Label(1)</text>
+                    <text x="295" y="126" fill="currentColor" font-size="18">@Label(2)</text>
+                }
                 else if (shape == "compound-exterior-angle")
                 {
                     <path d="M70 208 L224 42 L360 208 L470 208 M70 208 H360" fill="none" stroke="currentColor" stroke-width="2.6"/>
