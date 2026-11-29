@@ -14,6 +14,13 @@ internal static class UaeG11Unit2FunctionQuestions
     const string LinearContext="uae.g11.unified.u02.l02.linear_context";
     const string LinearProperties="uae.g11.unified.u02.l02.linear_properties";
     const string LinearZero="uae.g11.unified.u02.l02.linear_zero";
+    const string SlopePoints="uae.g11.unified.u02.l03.slope_points";
+    const string RateTable="uae.g11.unified.u02.l03.rate_table";
+    const string RateCompare="uae.g11.unified.u02.l03.rate_compare";
+    const string SlopeEquation="uae.g11.unified.u02.l03.slope_equation";
+    const string MissingCoordinate="uae.g11.unified.u02.l03.missing_coordinate";
+    const string QuadraticRate="uae.g11.unified.u02.l03.quadratic_rate";
+    const string RateGeometry="uae.g11.unified.u02.l03.rate_geometry";
     const string Relation=Prefix+"finite_relation";
     const string Equation=Prefix+"equation_classification";
     const string Evaluation=Prefix+"exact_evaluation";
@@ -35,7 +42,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string GeometryModel=Prefix+"geometry_function_model";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G,int O);
-    private static int Modes(string f)=>f switch {LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -394,13 +401,65 @@ internal static class UaeG11Unit2FunctionQuestions
         };
     }
 
+
+    private static (int X1,int Y1,int X2,int Y2,int Scale) SlopePointData(P p)
+    {
+        int s=p.M is 1 or 5?10:1,x=-p.A,y=p.B;
+        return p.M switch {2=>(x,y,x+p.C,y,s),3=>(x,y,x,y+p.D,s),4=>(x,y,x+p.C,y-p.D,s),_=>(x,y,x+p.C,y+p.D,s)};
+    }
+    private static (int[] X,int[] Y,int Scale,int I,int J) RateTableData(P p)
+    {
+        int[] x=Enumerable.Range(0,5).Select(i=>i*p.A).ToArray();
+        int scale=p.M==1?10:1;
+        int[] y=Enumerable.Range(0,5).Select(i=>p.M==0?p.B+i*p.C:p.M==1?100+p.B-i*p.C:p.B+p.C*(3-Math.Min(i,3))).ToArray();
+        return(x,y,scale,p.O%2==0?0:1,p.O>=2?4:3);
+    }
+    private static (string Prompt,long[] N,long D) RateCompareData(P p)
+    {
+        if(p.M==2)
+        {
+            int[] d={p.B,-(p.B+p.C),p.C};int[] y={p.A,p.A+d[0],p.A+d[0]+d[1],p.A+d[0]+d[1]+d[2]};
+            return ($"قراءات بفاصل {p.A} ساعات: {string.Join("، ",y)}. أي فترة (1 أو2 أو3) لها أكبر مقدار لمعدل التغير؟",new long[]{2},1);
+        }
+        int a=p.A,b=p.B,c=p.C,d1=p.M==0?-p.D:p.D;
+        return ($"من السنة 1 إلى {a+1} تغيرت الكمية الأولى من {b} إلى {b+d1}، والثانية من {c} إلى {c+p.E}. اكتب المعدلين مفصولين بفاصلة، بوحدة/سنة.",new long[]{d1,p.E},a);
+    }
+    private static (string Text,long A,long B) SlopeEquationData(P p)
+    {
+        if(p.M==3)return ($"x={p.A}",1,0);
+        var z=LinearStandard(p);return (z.Text,z.A,z.B);
+    }
+    private static (string Prompt,int X1,int Y1,int X2,int Y2,int N,int D,int Answer) MissingData(P p)
+    {
+        int x=-p.A,y=p.B,n=p.O%2==0?p.C:-p.C,d=p.D;
+        int x2=x+d,y2=y+n;
+        if(p.M==0)return ($"الميل {Num(n,d)} بين ({x},{y}) و({x2},r). أوجد r.",x,y,x2,y2,n,d,y2);
+        if(p.M==1)return ($"الميل {Num(n,d)} بين ({x},{y}) و(r,{y2}). أوجد r.",x,y,x2,y2,n,d,x2);
+        return ($"يمر مستقيم بالنقطتين ({x},{y}) و({x2},{y2}). أوجد y عندما x={x+2*d}.",x,y,x+2*d,y+2*n,n,d,y+2*n);
+    }
+    private static long Quad(P p,int x)=>(long)p.A*x*x+p.B*x+p.C;
+    private static long[] QuadraticRates(P p)
+    {
+        int start=-p.D,count=p.M==0?1:3;return Enumerable.Range(start,count).Select(x=>Quad(p,x+1)-Quad(p,x)).ToArray();
+    }
+    private static (string Prompt,long N,long D) RateGeometryData(P p)=>p.M==0?
+        ($"لهرم مربع ارتفاع {p.B*p.C} cm وطول ضلع القاعدة {2*p.C} cm. أوجد مقدار ميل الوجه في مقطع رأسي.",p.B*p.C,p.C):
+        ($"قياس كائن من {p.B} إلى {p.B+p.A*p.C} خلال {p.A} سنوات؛ قدّر القياس بعد {p.D} سنوات إضافية إذا بقي المعدل ثابتًا.",p.B+(p.A+p.D)*p.C,1);
+
     internal static Item Build(string f,Random random)
     {
         if(!Supports(f))throw new InvalidOperationException("Unsupported unit 02 family");
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(f==LinearClass)prompt=$"هل {LinearClassData(v).Text} دالة خطية أو صيغة خطية؟ اكتب نعم أو لا، وبرر مع المعلم.";
+        if(f==SlopePoints){var z=SlopePointData(v);prompt=$"أوجد ميل المستقيم بين ({Num(z.X1,z.Scale)},{Num(z.Y1,z.Scale)}) و({Num(z.X2,z.Scale)},{Num(z.Y2,z.Scale)}). اكتب كسرًا دقيقًا أو غير معرف.";}
+        else if(f==RateTable){var z=RateTableData(v);prompt=$"جدول (الزمن،القياس): {string.Join("، ",z.X.Zip(z.Y,(x,y)=>$"({x},{Num(y,z.Scale)})"))}. أوجد معدل التغير بين الزمنين {z.X[z.I]} و{z.X[z.J]}.";}
+        else if(f==RateCompare)prompt=RateCompareData(v).Prompt;
+        else if(f==SlopeEquation)prompt=$"أوجد ميل المستقيم {SlopeEquationData(v).Text}. اكتب كسرًا دقيقًا أو غير معرف.";
+        else if(f==MissingCoordinate)prompt=MissingData(v).Prompt;
+        else if(f==QuadraticRate)prompt=$"f(x)={v.A}x²+{v.B}x+{v.C}. أوجد {(v.M==0?"الميل بين":"ميول القواطع بين المدخلات المتتالية بدءًا من")} x={-v.D} {(v.M==0?$"وx={1-v.D}.":$"حتى x={3-v.D}، واكتب الميول الثلاثة مفصولة بفواصل.")}";
+        else if(f==RateGeometry)prompt=RateGeometryData(v).Prompt;
+        else if(f==LinearClass)prompt=$"هل {LinearClassData(v).Text} دالة خطية أو صيغة خطية؟ اكتب نعم أو لا، وبرر مع المعلم.";
         else if(f==StandardForm)prompt=$"حوّل {LinearStandard(v).Text} إلى Ax+By=C؛ أدخل A,B,C أعدادًا صحيحة أولية وA≥0.";
         else if(f==Intercepts){var z=LinearInterceptData(v);prompt=$"للمستقيم {z.A}x+({z.B})y={z.C}، اكتب قيمة المقطع x ثم y مفصولتين بفاصلة منقوطة. اكتب لا يوجد للمقطع غير الموجود. إذا انطبقا فاذكر نقطة ثانية للمعلم.";}
         else if(f==LinearContext)prompt=LinearContextData(v).Prompt;
@@ -426,6 +485,13 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(f==SlopePoints){var z=SlopePointData(v);return z.X2==z.X1?"غير معرف":Num(z.Y2-z.Y1,z.X2-z.X1);}
+        if(f==RateTable){var z=RateTableData(v);return Num(z.Y[z.J]-z.Y[z.I],z.Scale*(z.X[z.J]-z.X[z.I]));}
+        if(f==RateCompare){var z=RateCompareData(v);return string.Join(",",z.N.Select(n=>Num(n,z.D)));}
+        if(f==SlopeEquation){var z=SlopeEquationData(v);return z.B==0?"غير معرف":Num(-z.A,z.B);}
+        if(f==MissingCoordinate)return Num(MissingData(v).Answer);
+        if(f==QuadraticRate)return Vec(QuadraticRates(v));
+        if(f==RateGeometry){var z=RateGeometryData(v);return Num(z.N,z.D);}
         if(f==LinearClass)return LinearClassData(v).Linear?"نعم":"لا";
         if(f==StandardForm)return Vec(StandardTriple(v));
         if(f==Intercepts)return InterceptAnswer(v);
@@ -577,6 +643,14 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(f==SlopePoints){var z=SlopePointData(v);return z.X2==z.X1?s=="غيرمعرف":Eq(s,z.Y2-z.Y1,z.X2-z.X1);}
+        if(f==RateTable){var z=RateTableData(v);return Eq(s,z.Y[z.J]-z.Y[z.I],z.Scale*(z.X[z.J]-z.X[z.I]));}
+        if(f==RateCompare){var z=RateCompareData(v);var q=s.Split(',');return q.Length==z.N.Length&&q.Select((x,i)=>Eq(x,z.N[i],z.D)).All(x=>x);}
+        if(f==SlopeEquation){var z=SlopeEquationData(v);return z.B==0?s=="غيرمعرف":Eq(s,-z.A,z.B);}
+        if(f==MissingCoordinate){var z=MissingData(v);if(!Rational(s,out long n,out long d))return false;
+            return v.M==1?(z.Y2-z.Y1)*z.D*d==z.N*(n-z.X1*d):(n-z.Y1*d)*z.D==z.N*(z.X2-z.X1)*d;}
+        if(f==QuadraticRate){var q=s.Split(',');int count=v.M==0?1:3;return q.Length==count&&Enumerable.Range(0,count).All(i=>Eq(q[i],Quad(v,-v.D+i+1)-Quad(v,-v.D+i)));}
+        if(f==RateGeometry){var z=RateGeometryData(v);return Eq(s,z.N,z.D);}
         if(f==LinearClass)return s==(LinearClassData(v).Linear?"نعم":"لا");
         if(f==StandardForm)
         {
