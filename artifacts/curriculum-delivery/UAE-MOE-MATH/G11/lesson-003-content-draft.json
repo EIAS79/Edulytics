@@ -981,15 +981,15 @@
     {
       "id": "61d",
       "expectedMathematics": "تخمين العلاقة بين العدد ومسافته وتأثير الإشارة",
-      "prompt": "فسّر لماذا |−x|=|x|.",
-      "answer": "المسافتان عن الصفر متساويتان؛ الإشارة تحدد الاتجاه لا المسافة.",
+      "prompt": "صف العلاقة بين العدد الصحيح ومسافته من الصفر، وفسّر أثر إشارته.",
+      "answer": "إذا x≥0 فمسافته x، وإذا x<0 فمسافته −x؛ لذلك |−x|=|x|، والمسافة لا تكون سالبة.",
       "sourceElementId": "G11-003-T2-Q61d",
       "scope": "CORE",
       "integrationStatus": "NATIVE_AUTHORED_STATIC_REVIEW_PENDING",
       "steps": [
-        "العدد −x صورة x بالانعكاس حول الصفر.",
-        "المسافتان من الصفر متساويتان.",
-        "إذن |−x|=|x| رغم اختلاف الإشارة لغير الصفر."
+        "إذا x≥0، فالمسافة عن الصفر x، ومنها 0 للصفر.",
+        "إذا x<0، فالمسافة −x موجبة.",
+        "العددان المتعاكسان لهما المسافة نفسها رغم اختلاف اتجاههما."
       ]
     },
     {
@@ -1065,13 +1065,13 @@
     {
       "id": "67",
       "expectedMathematics": "تمييز متباينة خطية من تمثيل بياني متقطع ومظلل",
-      "prompt": "خط حدّي متقطع يمر بـ(0,2) و(3,7)، والتظليل فوقه. اكتب المتباينة.",
+      "prompt": "خط حدّي متقطع يمر بـ(0,2) و(−3,−3)، والتظليل فوقه. اكتب المتباينة.",
       "answer": "y>(5/3)x+2",
       "sourceElementId": "G11-003-T2-Q67",
       "scope": "TRANSFER_OR_CUMULATIVE",
       "integrationStatus": "NATIVE_AUTHORED_STATIC_REVIEW_PENDING",
       "steps": [
-        "الميل (7−2)/(3−0)=5/3.",
+        "الميل (2−(−3))/(0−(−3))=5/3.",
         "معادلة الحد y=(5/3)x+2.",
         "التظليل فوقه والحد متقطع؛ y>(5/3)x+2."
       ]
@@ -1293,12 +1293,152 @@
     "Q65 is an open construction task, not a single-answer calculation."
   ],
   "remainingWork": [
-    "Complete actual rendering for seven new geometry shapes; native visuals are data/spec only until renderer branches are committed.",
-    "Review instructional action correspondence and final denominator.",
-    "Complete C exact skill families, renderer, independent verifier, teacher rubrics and fixtures."
+    "Finalize source-item ledger and digital/manual routes, teacher rubrics and written scope fixtures. Runtime/build/CI reserved for Stage D."
   ],
   "testsRun": "NOT_RUN",
   "stageD": "NOT_STARTED",
-  "nativeWorkedExampleCount": 98,
-  "nativeVisualCount": 13
+  "nativeWorkedExampleCount": 108,
+  "nativeVisualCount": 13,
+  "guidedExamples": [
+    {
+      "sourceId": "G11-003-T2-GUIDE1A",
+      "nativeExampleIndex": 98,
+      "title": "مكعب عدد زائد مضاعفه",
+      "question": "اكتب مكعب x مضافًا إليه ستة أمثال x.",
+      "method": "تمييز القوة من حاصل الضرب.",
+      "steps": [
+        "مكعب العدد هو x³.",
+        "ستة أمثاله 6x.",
+        "اجمع: x³+6x."
+      ],
+      "answer": "x³+6x",
+      "check": "عند x=2 ينتج 8+12=20."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE1B",
+      "nativeExampleIndex": 99,
+      "title": "مضاعف فرق كامل",
+      "question": "اكتب خمسة أمثال الفرق بين x و9.",
+      "method": "الأقواس تحدد نطاق الضرب.",
+      "steps": [
+        "الفرق x−9.",
+        "اضرب الفرق كله في 5.",
+        "5(x−9)=5x−45."
+      ],
+      "answer": "5(x−9)",
+      "check": "عند x=10 يعطي التعبير 5."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE2A",
+      "nativeExampleIndex": 100,
+      "title": "ترجمة طرح إلى كلمات",
+      "question": "عبّر لفظيًا عن y−7=−4.",
+      "method": "اقرأ ترتيب الحدود ثم المساواة.",
+      "steps": [
+        "y يمثل عددًا.",
+        "اطرح 7 من العدد.",
+        "الناتج يساوي سالب 4."
+      ],
+      "answer": "عدد مطروحًا منه 7 يساوي −4.",
+      "check": "تحقق أن الطرح من العدد لا العكس."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE2B",
+      "nativeExampleIndex": 101,
+      "title": "ترجمة معادلة ذات قوة",
+      "question": "عبّر لفظيًا عن 3c=c²−5.",
+      "method": "اقرأ الطرفين بدقة.",
+      "steps": [
+        "3c ثلاثة أمثال عدد.",
+        "c² مربع العدد نفسه.",
+        "ثلاثة أمثال عدد تساوي مربع ذلك العدد مطروحًا منه 5."
+      ],
+      "answer": "العبارة السابقة",
+      "check": "لم نخلط بين 3c وc³."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE3",
+      "nativeExampleIndex": 102,
+      "title": "خاصية ضرب طرفي المساواة",
+      "question": "إذا −4u=7u+3 فإن 4u=−7u−3. سم الخاصية.",
+      "method": "حدّد العملية المشتركة.",
+      "steps": [
+        "ضرب الطرف الأيسر في −1 يعطي 4u.",
+        "ضرب الطرف الأيمن في −1 يعطي −7u−3.",
+        "خاصية الضرب في العدد نفسه للطرفين."
+      ],
+      "answer": "خاصية الضرب للمساواة",
+      "check": "كل حد داخل الطرف الأيمن يغيّر إشارته."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE4A",
+      "nativeExampleIndex": 103,
+      "title": "معادلة بخطوة وعشريين",
+      "question": "حل x−5.27=8.15.",
+      "method": "اعكس الطرح بالجمع.",
+      "steps": [
+        "أضف 5.27 إلى الطرفين.",
+        "x=8.15+5.27=13.42.",
+        "13.42−5.27=8.15."
+      ],
+      "answer": "x=13.42",
+      "check": "المساواة صحيحة عند التعويض."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE4B",
+      "nativeExampleIndex": 104,
+      "title": "معامل كسري",
+      "question": "حل (3/7)y=−9.",
+      "method": "اضرب طرفي المساواة في مقلوب المعامل.",
+      "steps": [
+        "المقلوب 7/3.",
+        "y=−9×7/3=−21.",
+        "(3/7)(−21)=−9."
+      ],
+      "answer": "y=−21",
+      "check": "المقام غير صفري."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE5A",
+      "nativeExampleIndex": 105,
+      "title": "توزيع مع حد خارج الأقواس",
+      "question": "حل −6x+2(5x−3)=10.",
+      "method": "وزع ثم اجمع.",
+      "steps": [
+        "−6x+10x−6=10.",
+        "4x=16؛ x=4.",
+        "−24+2(20−3)=−24+34=10."
+      ],
+      "answer": "x=4",
+      "check": "عُوّض في المعادلة الأصلية."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE5B",
+      "nativeExampleIndex": 106,
+      "title": "طرح قوسين",
+      "question": "حل 3(2x−4)−2(5x+1)=−30.",
+      "method": "وزع الإشارات.",
+      "steps": [
+        "6x−12−10x−2=−30.",
+        "−4x=−16؛ x=4.",
+        "3(8−4)−2(20+1)=12−42=−30."
+      ],
+      "answer": "x=4",
+      "check": "النتيجة تحقق الأصل."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE7",
+      "nativeExampleIndex": 107,
+      "title": "قيمة تعبير من مساواة كسرية",
+      "question": "إذا 4y+3=7/5 فأوجد 4y−2 دون حل y.",
+      "method": "اطرح الفرق بين التعبيرين.",
+      "steps": [
+        "4y−2=(4y+3)−5.",
+        "اطرح 5 من طرفي المعادلة.",
+        "4y−2=7/5−25/5=−18/5."
+      ],
+      "answer": "−18/5",
+      "check": "القيمة محددة دون حساب y."
+    }
+  ]
 }
