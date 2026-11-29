@@ -238,6 +238,13 @@ internal static class UaeG11U01L06CompoundInequalities
         }
         return true;
     }
+    // Shared exact set-equivalence entry point for domains/ranges of later lessons.
+    internal static bool EquivalentInterval(string expected,string proposed)
+    {
+        if(!ParseSet(Normalize(expected),out var reference))return false;
+        var roots=reference.SelectMany(i=>new[]{i.L,i.H}.Where(x=>x.HasValue).Select(x=>x!.Value)).ToArray();
+        return VerifySet(new Shape("",roots,x=>reference.Any(i=>i.Contains(x))),Normalize(proposed));
+    }
     private static string CenterText(Q c)=>c.N.IsZero?"x":c.N.Sign<0?$"x+{c.Abs()}":$"x−{c}";
     private static string ModelAnswer(string f,P p)
     {

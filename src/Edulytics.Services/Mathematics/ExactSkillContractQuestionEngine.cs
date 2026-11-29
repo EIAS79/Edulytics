@@ -1015,6 +1015,7 @@ public sealed partial class ExactSkillContractQuestionEngine
           UaeG6U6L01ExpressionStructureQuestions.Supports(family.Trim()) ||
           UaeG6U6L02PowersQuestions.Supports(family.Trim()) ||
           UaeG6U6L03NumericalExpressionsQuestions.Supports(family.Trim()) ||
+          UaeG11Unit2FunctionQuestions.Supports(family.Trim()) ||
           UaeG11U01L06CompoundInequalities.Supports(family.Trim()) ||
           UaeG11U01L05Inequalities.Supports(family.Trim()) ||
           UaeG11U01L04AbsoluteEquations.Supports(family.Trim()) ||
@@ -2295,6 +2296,8 @@ public sealed partial class ExactSkillContractQuestionEngine
             return UaeG6U6L02PowersQuestions.Verify(family,parameters,answer);
         if (UaeG6U6L03NumericalExpressionsQuestions.Supports(family))
             return UaeG6U6L03NumericalExpressionsQuestions.Verify(family,parameters,answer);
+        if (UaeG11Unit2FunctionQuestions.Supports(family))
+            return UaeG11Unit2FunctionQuestions.Verify(family, parameters, answer);
         if (UaeG11U01L06CompoundInequalities.Supports(family))
             return UaeG11U01L06CompoundInequalities.Verify(family, parameters, answer);
         if (UaeG11U01L05Inequalities.Supports(family))
@@ -6064,6 +6067,11 @@ public sealed partial class ExactSkillContractQuestionEngine
         {
             var q=UaeG6U6L03NumericalExpressionsQuestions.Build(family,random);
             return new ExactProblem(q.Family,q.Prompt,q.Solution,q.ItemType,q.Parameters);
+        }
+        if (UaeG11Unit2FunctionQuestions.Supports(family))
+        {
+            var q = UaeG11Unit2FunctionQuestions.Build(family, random);
+            return new ExactProblem(q.Family, q.Prompt, q.Solution, q.ItemType, q.Parameters);
         }
         if (UaeG11U01L06CompoundInequalities.Supports(family))
         {
@@ -11294,6 +11302,8 @@ public sealed partial class ExactSkillContractQuestionEngine
             return UaeG6U6L02PowersQuestions.Solve(problem.Family,p);
         if (UaeG6U6L03NumericalExpressionsQuestions.Supports(problem.Family))
             return UaeG6U6L03NumericalExpressionsQuestions.Solve(problem.Family,p);
+        if (UaeG11Unit2FunctionQuestions.Supports(problem.Family))
+            return UaeG11Unit2FunctionQuestions.Solve(problem.Family, p);
         if (UaeG11U01L06CompoundInequalities.Supports(problem.Family))
             return UaeG11U01L06CompoundInequalities.Solve(problem.Family, p);
         if (UaeG11U01L05Inequalities.Supports(problem.Family))
