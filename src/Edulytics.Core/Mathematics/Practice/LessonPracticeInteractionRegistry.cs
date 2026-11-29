@@ -245,6 +245,10 @@ public static class LessonPracticeInteractionRegistry
             answerType == "contract_defined")
             return LessonPracticeInteractionKind.StructuredEntry;
 
+        if (familyId.StartsWith("uae.g11.unified.u01.l04.", StringComparison.Ordinal) &&
+            answerType == "contract_defined")
+            return LessonPracticeInteractionKind.StructuredEntry;
+
         // Whole polynomial is a symbolic structured response, not a numeric coefficient.
         if(answerType=="contract_defined" &&
            (familyId=="uae.g11.unified.u01.l01.source_symbolic" ||

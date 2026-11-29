@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:04",
+  "status": "STAGE_C_AUTHORED_EVIDENCE_CLOSE_PENDING",
+  "allowedQuestionFamilies": [
+    "uae.g9.general.u02.l05.two_solutions",
+    "uae.g9.general.u02.l05.one_solution",
+    "uae.g9.general.u02.l05.no_solution",
+    "uae.g9.general.u02.l05.evaluate_absolute",
+    "uae.g9.general.u02.l05.midpoint",
+    "uae.g9.general.u02.l05.composite_evaluation",
+    "uae.g9.general.u02.l05.outer_coefficient_no_solution",
+    "uae.g11.unified.u01.l04.affine_absolute_roots",
+    "uae.g11.unified.u01.l04.signed_rational_absolute_value",
+    "uae.g11.unified.u01.l04.tolerance_bounds",
+    "uae.g11.unified.u01.l04.tolerance_equation",
+    "uae.g11.unified.u01.l04.absolute_truth_classification",
+    "uae.g11.unified.u01.l04.translated_inequality_table"
+  ],
+  "forbiddenQuestionFamilies": [
+    "generic numeric-only grader for complete root sets",
+    "families without source skill evidence",
+    "English or wrong-pathway fallback",
+    "reciprocal absolute-value form outside this lesson scope"
+  ],
+  "reuseRegistered": [
+    "uae.g9.general.u02.l05.two_solutions",
+    "uae.g9.general.u02.l05.one_solution",
+    "uae.g9.general.u02.l05.no_solution",
+    "uae.g9.general.u02.l05.evaluate_absolute",
+    "uae.g9.general.u02.l05.midpoint",
+    "uae.g9.general.u02.l05.composite_evaluation",
+    "uae.g9.general.u02.l05.outer_coefficient_no_solution"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u01.l04.affine_absolute_roots",
+      "skillId": "algebra.linear.solve",
+      "answerType": "contract_defined",
+      "modes": "0–18",
+      "ranges": "2..9 for a,b,c,d,e,g; nonzero piecewise slopes; complete finite exact rational set",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original absolute substitution plus independent count of valid linearized candidates",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l04.signed_rational_absolute_value",
+      "skillId": "algebra.variables.evaluate_expressions",
+      "answerType": "exact_rational",
+      "modes": "0–17",
+      "ranges": "2..9; signed integer, decimal, fraction and mixed-number evaluation",
+      "renderer": "FractionEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact scaled-integer substitution in original expression",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l04.tolerance_bounds",
+      "skillId": "algebra.linear.solve",
+      "answerType": "contract_defined",
+      "modes": "0–4",
+      "ranges": "integer/tenths/hundredths centre and radius; ordered pair or lower-reading guarantee",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact endpoint identities or lower-reading guarantee",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l04.tolerance_equation",
+      "skillId": "algebra.linear.solve",
+      "answerType": "contract_defined",
+      "modes": "0,1,3,4",
+      "ranges": "integer/tenths/hundredths centre-radius; structural |x-c|=r",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Parse constrained centre-radius form and check both terms",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l04.absolute_truth_classification",
+      "skillId": "algebra.equivalent_properties",
+      "answerType": "enum_text",
+      "modes": "0–2",
+      "ranges": "bounded statements; explanation teacher-graded",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Mathematical truth classification; counterexample/nonnegativity/interval argument",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l04.translated_inequality_table",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "modes": "0–1",
+      "ranges": "five distinct positions; 12 comparisons",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Evaluate both sides of each shifted numerical comparison independently",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-004-teacher-rubric.json",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAbsoluteEquationTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "pending": [
+    "Finalize per-element family routes, evidence and checkpoint."
+  ]
+}

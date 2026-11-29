@@ -1015,6 +1015,7 @@ public sealed partial class ExactSkillContractQuestionEngine
           UaeG6U6L01ExpressionStructureQuestions.Supports(family.Trim()) ||
           UaeG6U6L02PowersQuestions.Supports(family.Trim()) ||
           UaeG6U6L03NumericalExpressionsQuestions.Supports(family.Trim()) ||
+          UaeG11U01L04AbsoluteEquations.Supports(family.Trim()) ||
           UaeG11U01L03EquationQuestions.Supports(family.Trim()) ||
           UaeG11U01L02RealNumberQuestions.Supports(family.Trim()) ||
           UaeG11U01L01ExpressionQuestions.Supports(family.Trim()) ||
@@ -1332,6 +1333,18 @@ public sealed partial class ExactSkillContractQuestionEngine
                     requestedVariant,
                     allowedQuestionFamilies.Count == 1 && questionCount >= 10,
                     preferredVariant.HasValue);
+                // G11-004 reuses the established G9 integer root-set verifier.
+                // Exclude the reciprocal-form variant outside the current source lesson.
+                if ((string.Equals(scopeKey,"PED:UAE-MOE-MATH:L11:UNIFIED:01:04",StringComparison.Ordinal) ||
+                     string.Equals(fingerprintNamespace,"PED:UAE-MOE-MATH:L11:UNIFIED:01:04",StringComparison.Ordinal)) &&
+                    problem.Family=="uae.g9.general.u02.l05.two_solutions")
+                {
+                    var q=problem.Parameters;int center=q["m"],a=q["a"],r=q["r"];
+                    string shift=center<0?"+ "+(-center):"− "+center;
+                    string inside=a==1?$"x {shift}":$"{a}(x {shift})";
+                    problem=problem with { Prompt=$"حل |{inside}|={a*r}. اكتب الحلين مفصولين بفاصلة.",
+                        Solution="اعزل القيمة المطلقة، ثم حل حالتي الإشارة وتحقق من القيمتين في الأصل." };
+                }
                 // G11-003 shares the exact linear solver and verifier; only its
                 // scoped learner-facing wording is localized here.
                 if (string.Equals(scopeKey,"PED:UAE-MOE-MATH:L11:UNIFIED:01:03",StringComparison.Ordinal) ||
@@ -2280,6 +2293,8 @@ public sealed partial class ExactSkillContractQuestionEngine
             return UaeG6U6L02PowersQuestions.Verify(family,parameters,answer);
         if (UaeG6U6L03NumericalExpressionsQuestions.Supports(family))
             return UaeG6U6L03NumericalExpressionsQuestions.Verify(family,parameters,answer);
+        if (UaeG11U01L04AbsoluteEquations.Supports(family))
+            return UaeG11U01L04AbsoluteEquations.Verify(family, parameters, answer);
         if (UaeG11U01L03EquationQuestions.Supports(family))
             return UaeG11U01L03EquationQuestions.Verify(family, parameters, answer);
         if (UaeG11U01L02RealNumberQuestions.Supports(family))
@@ -6043,6 +6058,11 @@ public sealed partial class ExactSkillContractQuestionEngine
         {
             var q=UaeG6U6L03NumericalExpressionsQuestions.Build(family,random);
             return new ExactProblem(q.Family,q.Prompt,q.Solution,q.ItemType,q.Parameters);
+        }
+        if (UaeG11U01L04AbsoluteEquations.Supports(family))
+        {
+            var q = UaeG11U01L04AbsoluteEquations.Build(family, random);
+            return new ExactProblem(q.Family, q.Prompt, q.Solution, q.ItemType, q.Parameters);
         }
         if (UaeG11U01L03EquationQuestions.Supports(family))
         {
@@ -11258,6 +11278,8 @@ public sealed partial class ExactSkillContractQuestionEngine
             return UaeG6U6L02PowersQuestions.Solve(problem.Family,p);
         if (UaeG6U6L03NumericalExpressionsQuestions.Supports(problem.Family))
             return UaeG6U6L03NumericalExpressionsQuestions.Solve(problem.Family,p);
+        if (UaeG11U01L04AbsoluteEquations.Supports(problem.Family))
+            return UaeG11U01L04AbsoluteEquations.Solve(problem.Family, p);
         if (UaeG11U01L03EquationQuestions.Supports(problem.Family))
             return UaeG11U01L03EquationQuestions.Solve(problem.Family, p);
         if (UaeG11U01L02RealNumberQuestions.Supports(problem.Family))
