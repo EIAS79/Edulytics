@@ -6,11 +6,43 @@ Read attached PDF pages directly, newest applicable source first then older sour
 
 Owner clarified on 2026-11-28 that deletion of the previous catalog was deliberate and must not be treated as an obstacle. New code space UNIFIED is separate from previous catalogue; native runtime selection still must be wired for the new course, not a legacy recovery task.
 
-## Owner clarification — 2026-11-29
+## تعليمات التنفيذ الملزمة — 2026-11-30
 
-- Use attached books first; access the owner's device only for unavailable source pages/files. Do not use TinyFish. Prepare the sources for several consecutive lessons together without closing later lessons ahead of the active one.
-- Inspect the active new V2 lesson and its exact original pages. Preserve correct existing content; repair only demonstrable gaps or errors. Create a lesson only when absent. Independently author the equivalent teacher-only Cool-down when inaccessible.
-- Batch reads and writes, reuse existing evidence and components, and aim for one closure commit per lesson. Apply Reuse → Extend → New Engine. Three minutes per lesson is an efficiency target, not a basis for waiving mathematical/source gates.
-- Carry A–B–C through continuously in index order. Write targeted test specifications and perform necessary static checks; no full synchronization, repeated checks, build, test execution or CI during A–B–C. Record tests honestly as written/not run. Runtime tests remain Stage D.
-- Log actual UTC start/closure timestamps and elapsed duration when available, never fabricate historical timings. Close and register each lesson before advancing. Continue through unit boundaries without waiting for another instruction. Report aggregate progress at unit boundaries; current requested milestone is G11-050.
-- Keep GitHub writes on the active V2 feature branch; no legacy restoration, deployment or production database modifications.
+هذه تعليمات كفاءة التنفيذ للخطة V2 المعتمدة، وليست خطة بديلة. لا تضيف شروط قبول ولا تلغي أي شرط إغلاق أصلي.
+
+### آلية التنفيذ والتسلسل
+
+1. استأنف من أول درس غير مغلق بعد آخر Checkpoint مثبت في GitHub، وفق الفهرس العربي الموحد 130 درسًا/19 وحدة.
+2. افتح الدرس الموجود في النظام وصفحاته في الكتب الأصلية المرفقة؛ قارن العنوان والمحتوى والأهداف والمهارات والمفاهيم والأمثلة والأنشطة والرسوم والأسئلة.
+3. أصلح الناقص والخاطئ فقط واحتفظ بالصحيح. صحح اسم الدرس عند الحاجة. لا تنشئ الدرس من الصفر إلا إذا كان غير موجود فعليًا في البرنامج ضمن نطاق V2 الجديد؛ لا تستعد الدروس القديمة المحذوفة.
+4. نفذ A وB وC بصورة متصلة مع الفحوص الخفيفة وكتابة الاختبارات دون تشغيلها، وفق الخطة.
+5. أغلق الدرس بأدلته وCheckpoint وCommit مثبت على GitHub ثم انتقل مباشرة إلى التالي. ممنوع الانتقال العشوائي أو تقديم درس لاحق على الحالي.
+6. لا تعد فتح الدروس المغلقة أو إعادة فحصها دون سبب تقني واضح. استمر حتى آخر درس G11-130.
+
+الدرس الموجود بالكامل من حيث الاسم قد لا يحقق الهدف التعليمي أو المهارة، فيصحح الناقص والخاطئ. الدرس الموجود جزئيًا قد يختلف اسمه أو يغطي بعض الأهداف والمهارات فقط، فيصحح اسمه ويستكمل مع حفظ الصحيح. الدرس المكتمل أكاديميًا يحتفظ بمحتواه. لا يعني اختلاف الاسم غياب الدرس ولا تطابق الاسم اكتماله.
+
+قراءة محلية من الكتب المرفقة ← مقارنة ← تصحيح واستكمال ← كتابة الاختبارات والفحص الخفيف ← Evidence/Checkpoint/Commit على GitHub ← إغلاق الدرس ← الدرس التالي.
+
+### المصادر والأدوات وكفاءة التنفيذ
+
+- جهز مصادر الوحدة كاملة مسبقًا، واقرأ المكونات والملفات المشتركة مرة واحدة ما دامت لم تتغير. اجمع القراءات المتاحة بالتوازي وأعد استخدام الأدلة التي سبق التحقق منها.
+- استخدم الكتب المرفقة أولًا، والجهاز عبر Desktop Commander عند الحاجة إلى مصدر غير متاح في المرفقات. لا تستخدم TinyFish.
+- نفذ التعديلات مباشرة على فرع GitHub النشط، وقلل استدعاءات الكتابة المتتابعة واجمع تعديلات كل درس قدر الإمكان في Commit إغلاق واحد واضح. لا تكرر تنزيل المصادر أو جردها أو فحص المكونات الموجودة دون داعٍ.
+- Reuse: استخدم المحرك الموجود إذا دعم المهارة ونوع الإجابة والتصحيح. Extend: أضف عائلة تدريب أو قاعدة للمحرك الموجود عند نقص محدد. New Engine: محرك جديد فقط لآلية تعليمية مختلفة فعليًا لا تدعمها توسعة مناسبة.
+- استخدم المكونات والرسوم المشتركة عندما تحقق الوظيفة التعليمية نفسها وتغطي عناصر المصدر. لا تخفف التغطية أو صحة الرياضيات لزيادة السرعة.
+- عند تعذر الوصول إلى Cool-down الأصلي المخصص للمعلم، ألف Cool-down أصليًا من محتوى الدرس والهدف والمهارة دون ادعاء الاطلاع على الأصل، ولا تتوقف لهذا السبب.
+
+### الفحوص والاختبارات
+
+- نفذ الفحوص الخفيفة المحددة في A–B–C: الصحة الرياضية والمنطقية، JSON schema والروابط والمفاتيح وبنية البيانات.
+- اكتب الاختبارات المطلوبة وسجل WRITTEN_NOT_RUN. لا تشغل حزم الاختبارات أو Full Build أو CI أو Playwright أو Stage D في هذه المرحلة. لا تدع اجتياز اختبارات لم تشغل.
+- لا مزامنة كاملة ولا فحوص متكررة دون سبب تقني واضح. أصلح الخطأ الحقيقي المكتشف الذي يمنع تشغيل الدرس.
+
+### الاستمرارية والتقارير
+
+- لا تتوقف بعد كل درس لإصدار تقرير أو انتظار أمر جديد؛ أغلق A–B–C وانتقل مباشرة إلى التالي. لا يوجد شرط جلسة واحدة = درس واحد.
+- نفذ الوحدة كاملة بالتسلسل، وأصدر تقريرًا مختصرًا مجمعًا عند حدود الوحدة، ثم استمر إلى الوحدة التالية دون انتظار موافقة. استمر في الجلسة نفسها ما دام التنفيذ ممكنًا، حتى نهاية الصف.
+- سجل StartedUtc وClosedUtc وDurationSeconds وDesktopCalls وGitHubCalls وModifiedPaths وTestsWritten وTestsRun بدقة. لا تخترع توقيتًا تاريخيًا. قس الأداء الحقيقي بعدد الدروس المغلقة والزمن والاستدعاءات.
+- لا توقف اختياريًا، ولا خطوات أو متطلبات إضافية، ولا تخفيض لشروط الإغلاق. لا تبدأ Stage D أو النشر أو تعديل قاعدة الإنتاج ضمن A–B–C.
+
+**التحضير على مستوى الوحدة، والتصحيح والإغلاق على مستوى الدرس، والتقرير على مستوى الوحدة، والاستمرار على مستوى الصف بالكامل.**
