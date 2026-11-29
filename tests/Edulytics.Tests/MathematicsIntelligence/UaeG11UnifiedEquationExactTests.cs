@@ -28,6 +28,11 @@ public sealed class UaeG11UnifiedEquationExactTests
     [InlineData(17,"-8")]
     [InlineData(19,"15/7")]
     [InlineData(20,"8/25")]
+    [InlineData(21,"-6")]
+    [InlineData(22,"40/77")]
+    [InlineData(23,"40/13")]
+    [InlineData(24,"-1/2")]
+    [InlineData(25,"2")]
     public void IndependentGoldens(int mode,string good)
     {
         var p=P(mode);
@@ -60,6 +65,8 @@ public sealed class UaeG11UnifiedEquationExactTests
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"solve_exact_equation",P(3),"−٣/٢"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"solve_exact_equation",P(19),"0"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"solve_exact_equation",P(18),"0")); // zero net coefficient not generated
+        var f=P(18); f["c"]=3; // 2/3−3/6=1/6; rhs=1/5+1/8=13/40
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"solve_exact_equation",f,"39/20"));
         var q=P(0);q["a"]=0;
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"solve_exact_equation",q,"3"));
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"equation_solution_kind",P(0),"جميع الأعداد الحقيقية"));

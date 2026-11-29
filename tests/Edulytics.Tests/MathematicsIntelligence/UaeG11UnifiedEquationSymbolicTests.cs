@@ -46,6 +46,9 @@ public sealed class UaeG11UnifiedEquationSymbolicTests
     public void BranchesAndDomainPreservation()
     {
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"distance_formula_branches",P(0),"y2±sqrt(d²-(x2-x1)^2)"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"distance_formula_branches",P(2),"x2±sqrt(d²-(y2-y1)^2)"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"distance_formula_branches",P(2),"y2±sqrt(d²-(x2-x1)^2)"));
+        var variant=P(1);variant["e"]=7;Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"literal_formula_isolation",variant,"pv/(2rt)"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"distance_formula_branches",P(0),"y2+sqrt(d²-(x2-x1)^2)"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"distance_formula_branches",P(0),"y2±sqrt(d²+(x2-x1)^2)"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"literal_formula_isolation",P(1),"pv/(rt)*v/v"));

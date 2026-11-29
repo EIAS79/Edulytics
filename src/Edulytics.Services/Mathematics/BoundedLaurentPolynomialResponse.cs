@@ -93,7 +93,7 @@ internal static class BoundedLaurentPolynomialResponse
         }
         internal Polynomial Power(int n)
         {
-            if(n is <0 or >4||(n==0&&Terms.Count==0))throw new FormatException("Invalid bounded power");
+            if(n is <1 or >4)throw new FormatException("Invalid bounded power");
             var result=Constant(Size,Q.Make(1,1));
             for(int i=0;i<n;i++)result=result.Mul(this);
             return result;

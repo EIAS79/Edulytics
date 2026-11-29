@@ -28,12 +28,13 @@ internal static partial class UaeG11U01L03EquationQuestions
         if(new[]{a,b,c,d,e,g}.Any(n=>n<2||n>9))return false;
         v=new(m,a,b,c,d,e,g);
         return f switch {
-            Equation=>m is >=0 and <=20 && (m!=6||a*b!=d*e) && (m!=11||a!=d)
-                &&(m!=13||b*d!=e*a)&&(m!=18||a*e!=c*b)&&(m!=19||b*c!=d),
-            Property=>m is >=0 and <=7,
+            Equation=>m is >=0 and <=25 && (m!=6||a*b!=d*e) && (m!=11||a!=d)
+                &&(m!=13||b*d!=e*a)&&(m!=18||a*e!=c*b)&&(m!=19||b*c!=d)
+                &&(m!=23||a*c*g!=e*d*b)&&(m!=24||a!=c),
+            Property=>m is >=0 and <=8,
             Context=>m is >=0 and <=6,
             Pair=>m is 0 or 1,
-            Related=>m is 0 or 1,
+            Related=>m is >=0 and <=2,
             Count=>m is 0 or 1,
             _=>SymbolicMode(f,m)
         };
@@ -60,7 +61,12 @@ internal static partial class UaeG11U01L03EquationQuestions
             17=>$"({a}/{b})x+{c}=−({d}/{e})x−{g}",
             18=>$"({a}/{b})x−1/{d}=({c}/{e})x+1/{g}",
             19=>$"1/x+1/{b}={c}/{d}، حيث x≠0",
-            _=>$"x−{DecimalHundredths(a)}={DecimalTenths(b)}"
+            20=>$"x−{DecimalHundredths(a)}={DecimalTenths(b)}",
+            21=>$"−({a}/{b})x={c}",
+            22=>$"({a}/{b})({c}x−{d})+({e}/{g})({d}x+{c})={b}",
+            23=>$"({a}/{b})({c}x+{d})−({e}/{g})({d}x−{c})={b}",
+            24=>$"−{a}(x−{b})+{c}x={d}",
+            _=>$"x/{a}+{b}={c}"
         };
     }
     private static string PropertyPrompt(P v)
@@ -74,7 +80,8 @@ internal static partial class UaeG11U01L03EquationQuestions
             4=>$"إذا كان −y={a}، فإن −(−y)=−{a}",
             5=>$"إذا كان {a}x+{b}={c}، فإن {c}={a}x+{b}",
             6=>$"إذا كان x−{a}={b}، فإن x−{a}+{a}={b}+{a}",
-            _=>$"إذا كان {a}x={b}، فإن ({a}x)/{a}={b}/{a}"
+            7=>$"إذا كان {a}x={b}، فإن ({a}x)/{a}={b}/{a}",
+            _=>$"إذا كان u={a}v و{a}v={c}، فإن u={c}"
         };
     }
     private static string ContextPrompt(P v)
@@ -94,7 +101,7 @@ internal static partial class UaeG11U01L03EquationQuestions
     {
         if(IsSymbolic(f))return BuildSymbolic(f,r);
         if(!Supports(f))throw new InvalidOperationException("Unknown source equation family");
-        int modes=f switch {Equation=>21,Property=>8,Context=>7,_=>2};
+        int modes=f switch {Equation=>26,Property=>9,Context=>7,Related=>3,_=>2};
         Dictionary<string,int> p;P v;
         do {p=new(){{"mode",r.Next(modes)},{"a",r.Next(2,10)},{"b",r.Next(2,10)},{"c",r.Next(2,10)},{"d",r.Next(2,10)},{"e",r.Next(2,10)},{"g",r.Next(2,10)}};}while(!Read(f,p,out v));
         var (m,a,b,c,d,e,g)=v;
@@ -103,7 +110,7 @@ internal static partial class UaeG11U01L03EquationQuestions
             Property=>"سم خاصية المساواة في العلاقة: "+PropertyPrompt(v)+". اكتب الانعكاس، التماثل، التعدي، التعويض، الجمع، الطرح، الضرب أو القسمة.",
             Context=>ContextPrompt(v)+" اكتب الناتج العددي فقط.",
             Pair=>m==0?$"سدد لاعبان {2*(a+b)+c} تسديدة؛ سدد الثاني أكثر من الأول بمقدار {c}. أوجد عدد تسديدات الأول ثم الثاني، وافصل بفاصلة منقوطة.":$"التقى فريقا بناء جسر بعد {a} أشهر، طول الجسر {a*100*(b+c+d)} m، ومعدل الأول {100*b} m شهريًا. أوجد المسافتين بالكيلومترات بالترتيب، وافصل بفاصلة منقوطة.",
-            Related=>m==0?$"إذا كان x/{a}+{b}={c}، أوجد x/{a}−{d}." :$"إذا كان {a}x−{b}={c}، أوجد {a}x+{d} دون إيجاد x.",
+            Related=>m switch {0=>$"إذا كان x/{a}+{b}={c}، أوجد x/{a}−{d}.",1=>$"إذا كان {a}x−{b}={c}، أوجد {a}x+{d} دون إيجاد x.",_=>$"إذا كان {a}x+{b}={c}/{d}، أوجد {a}x−{e} دون إيجاد x."},
             _=>$"حدد مجموعة حلول {a}(x+{b})={a}x+{a*b+m}. اكتب لا حل أو جميع الأعداد الحقيقية."
         };
         return new(f,prompt,"أجرِ عمليات متكافئة على الطرفين، وراعِ القيود، ثم تحقق من العلاقة الأصلية أو معطيات المسألة.",AssessmentItemType.ShortAnswer,p);
@@ -123,7 +130,10 @@ internal static partial class UaeG11U01L03EquationQuestions
             14=>(-c,-b-d),15=>(a*b+d*e,-a*c+d*g-e),
             16=>(a+d,-b-c),17=>(a*e+d*b,(c+g)*b*e),
             18=>((a*e-c*b)*d*g,-b*e*(g+d)),
-            _=>(100,-a-10*b)
+            20=>(100,-a-10*b),21=>(-a,-b*c),
+            22=>(a*c*g+e*d*b,-a*d*g+e*c*b-b*b*g),
+            23=>(a*c*g-e*d*b,a*d*g+e*c*b-b*b*g),
+            24=>(c-a,a*b-d),_=>(1,a*(b-c))
         };
     }
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
@@ -136,8 +146,8 @@ internal static partial class UaeG11U01L03EquationQuestions
             if(m==19)return Frac(b*d,b*c-d);
             var (coef,offset)=Coeff(v);return Frac(-offset,coef);
         }
-        if(f==Property)return m switch {0=>"الانعكاس",1=>"التعدي",2=>"التعويض",3=>"الطرح",4=>"الضرب",5=>"التماثل",6=>"الجمع",_=>"القسمة"};
-        if(f==Related)return Frac(m==0?c-b-d:c+b+d,1);
+        if(f==Property)return m switch {0=>"الانعكاس",1=>"التعدي",2=>"التعويض",3=>"الطرح",4=>"الضرب",5=>"التماثل",6=>"الجمع",7=>"القسمة",_=>"التعدي"};
+        if(f==Related)return m==2?Frac(c-(b+e)*d,d):Frac(m==0?c-b-d:c+b+d,1);
         if(f==Count)return m==0?"جميع الأعداد الحقيقية":"لا حل";
         if(f==Pair)return m==0?Frac(a+b,1)+";"+Frac(a+b+c,1):Frac(a*b,10)+";"+Frac(a*(c+d),10);
         return m switch {0=>Frac(c+d,1),1=>Frac(b+c,1),2=>Frac(c+d,1),3=>Frac(c+d/b,1),4=>Frac(100*(a+b),1),5=>Frac(10*(c+d),1),_=>Frac(c-b-d,1)};
@@ -152,7 +162,7 @@ internal static partial class UaeG11U01L03EquationQuestions
         string s=Normalize(raw);
         if(f==Property)
         {
-            string label=m switch {0=>"الانعكاس",1=>"التعدي",2=>"التعويض",3=>"الطرح",4=>"الضرب",5=>"التماثل",6=>"الجمع",_=>"القسمة"};
+            string label=m switch {0=>"الانعكاس",1=>"التعدي",2=>"التعويض",3=>"الطرح",4=>"الضرب",5=>"التماثل",6=>"الجمع",7=>"القسمة",_=>"التعدي"};
             return s==label||s=="خاصية"+label||s=="خاصية"+label+"للمساواة";
         }
         if(f==Count)return m==0?s is "جميعالأعدادالحقيقية" or "عددلانهائيمنالحلول" or "R" or "ℝ":s is "لاحل" or "المجموعةالخالية" or "∅";
@@ -165,7 +175,7 @@ internal static partial class UaeG11U01L03EquationQuestions
             return 1000*n1==q1*a*100*b&&1000*((BigInteger)n1*q2+(BigInteger)n2*q1)==(BigInteger)a*100*(b+c+d)*q1*q2;
         }
         if(!Rational(s,out long n,out long q))return false;
-        if(f==Related)return m==0?n+q*d==q*(c-b):n-q*d==q*(c+b);
+        if(f==Related)return m==2?(n+(b+e)*q)*d==c*q:m==0?n+q*d==q*(c-b):n-q*d==q*(c+b);
         if(f==Context)return m switch {
             0=>2*a*q+b*n==(2*a+b*(c+d))*q,
             1=>(a+3)*n==(a+3)*(b+c)*q,
@@ -194,7 +204,10 @@ internal static partial class UaeG11U01L03EquationQuestions
             17=>a*e*n+c*b*e*q==-d*b*n-g*b*e*q,
             18=>a*e*d*g*n-b*e*g*q==c*b*d*g*n+b*e*d*q,
             19=>n!=0&&b*d*q+d*n==b*c*n,
-            _=>100*n-a*q==10*b*q
+            20=>100*n-a*q==10*b*q,21=>-a*n==b*c*q,
+            22=>a*g*(c*n-d*q)+e*b*(d*n+c*q)==b*b*g*q,
+            23=>a*g*(c*n+d*q)-e*b*(d*n-c*q)==b*b*g*q,
+            24=>-a*(n-b*q)+c*n==d*q,_=>n+a*b*q==a*c*q
         };
     }
 }
