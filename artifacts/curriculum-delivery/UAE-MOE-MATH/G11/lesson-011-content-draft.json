@@ -6,7 +6,7 @@
   "title": "الدوال الخاصة",
   "academicLanguage": "ar",
   "direction": "rtl",
-  "status": "A_C_IN_PROGRESS",
+  "status": "ORIGINAL_ARABIC_STAGE_B_AUTHORED_PENDING_D",
   "objectives": [
     "كتابة وتمثيل الدوال متعددة التعريف بيانيًا",
     "كتابة وتمثيل الدوال الدرجية ودوال القيمة المطلقة"
@@ -2547,7 +2547,7 @@
         "الأوسط [-1,6]. إذا استعملنا x>2 فإن x=3 يعطي 5 و−3."
       ],
       "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
-      "variantMode": 3,
+      "variantMode": 4,
       "nativeVisuals": [
         51
       ],
@@ -2598,7 +2598,7 @@
         "اتحادها كما في الإجابة."
       ],
       "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
-      "variantMode": 3,
+      "variantMode": 5,
       "nativeVisuals": [
         52
       ],
@@ -3470,7 +3470,7 @@
     },
     {
       "id": "G1-Q56",
-      "sourceElementId": "G11-011-T2-G1-Q56",
+      "sourceElementId": "G11-011-G1-Q56",
       "sourceLocations": [
         {
           "book": "G1",
@@ -4314,9 +4314,10 @@
       "printed": "93–99"
     }
   ],
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "sourceReviewNotes": [
-    "All 14 body pages visually reviewed; T2 113/G1 122 start the next lesson's exploration 5-6/2-6 and are excluded here. G1-only rectangle similarity Q56 retained; G1 Q57–59 correspond to T2 Q56–58. Both source Q37 have overlapping middle and last intervals (3<x≤5); original valid counterpart explicitly explains the overlap with a counterexample; not silently copied. Intro tax table replaced with explicitly fictional tier model. Source graph functions reconstructed with original mathematics. Source atomic ledger, exact families and canonical pack binding pending."
+    "All 14 body pages visually reviewed; T2 113/G1 122 start the next lesson's exploration 5-6/2-6 and are excluded here. G1-only rectangle similarity Q56 retained; G1 Q57–59 correspond to T2 Q56–58. Both source Q37 have overlapping middle and last intervals (3<x≤5); original valid counterpart explicitly explains the overlap with a counterexample; not silently copied. Intro tax table replaced with explicitly fictional tier model. Source graph functions reconstructed with original mathematics. Source atomic ledger, exact families and canonical pack binding pending.",
+    "Shared unit-02 engine extended with exact interval, floor, absolute, piecewise and step contracts. Q37 and Q38 mixed-branch modes bound explicitly. Static graph/ledger anchors checked; Stage D runtime not executed."
   ],
   "instructionVisuals": {
     "tax": 0,
@@ -4325,6 +4326,7 @@
   },
   "nativeWorkedExampleCount": 77,
   "nativeVisualCount": 63,
-  "testsRun": "NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "canonicalBodySha256": "425afe4090d728f87ee28c53fe9a3ea49746ee37cb50cdd72075159744223331"
 }

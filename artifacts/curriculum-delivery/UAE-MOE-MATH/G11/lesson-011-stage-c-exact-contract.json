@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-011",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:05",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l05.piecewise_domain_range",
+    "uae.g11.unified.u02.l05.piecewise_rule",
+    "uae.g11.unified.u02.l05.floor_profile",
+    "uae.g11.unified.u02.l05.absolute_profile",
+    "uae.g11.unified.u02.l05.absolute_rule",
+    "uae.g11.unified.u02.l05.absolute_floor",
+    "uae.g11.unified.u02.l05.step_context",
+    "uae.g11.unified.u02.l05.absolute_relation"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic family",
+    "unrelated prerequisite review used as current mastery",
+    "families absent from source"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "UaeG11U01L06CompoundInequalities.EquivalentInterval",
+    "unit2-function-graph-v1",
+    "StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–5: continuous affine branches, gaps, endpoint inclusivity, constants, floor/absolute mixed branches",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Construct exact images of branch domains and compare submitted sets with shared independent exact interval membership oracle.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.piecewise_rule",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–3: three graphical branches including horizontal, rational slope, gaps, open and closed endpoints",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check each proposed affine branch at two distinct original graph points and compare its exact domain.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.floor_profile",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–3: integer and fractional argument, negative input, vertical scaling and translation, discrete range progression",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact signed floor quotient; verify submitted evaluation, progression stride and residue.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.absolute_profile",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–3: transformed V or inverted V, signed and rational argument, vertex, left/right slopes and range",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact vertex and slopes derived from original expression and compare range membership.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.absolute_rule",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–1: graph vertex, second point, signed outer coefficient",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check vertex coordinates and original second point by exact cross multiplication.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.absolute_floor",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–1: absolute value of floor with fractional or integer argument",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact floor and magnitude, minimum and discrete stride.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.step_context",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–5: started-hour fees, completed boxes, minimum shows, rental tiers, donation cap, absolute speed difference",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check original boundary membership, exact floor/ceiling, cap min or difference; domain equivalence for speed.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.absolute_relation",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–1: rotated V and double absolute relation",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check admissible x from nonnegative right side, full real y range and nonfunction status.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l05-ar.rich-lesson-v2.json",
+    "required": [
+      "الفروع غير المتصلة والحدود المفتوحة والمغلقة",
+      "دالة درجية عند مدخل سالب",
+      "المدى المتقطع",
+      "الرأس والميل",
+      "رسوم حسب الشرائح",
+      "العلاقات ذات فرعين",
+      "مقارنة الميول وجداول القيم"
+    ],
+    "freeDrawing": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedSpecialFunctionsTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

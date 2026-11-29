@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 10,
-  "firstIncompleteLessonOrdinal": 11,
-  "readyForStageD": 10,
-  "activeLesson": "G11-011",
+  "lastClosedLessonOrdinal": 11,
+  "firstIncompleteLessonOrdinal": 12,
+  "readyForStageD": 11,
+  "activeLesson": "G11-012",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -157,14 +157,15 @@
       "indexCode": "G11-011",
       "unitOrdinal": 2,
       "titleAr": "الدوال الخاصة",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:05",
-      "sourceDenominatorVerified": false,
-      "stageA": "PAIRED_SOURCE_BODY_REVIEWED; ATOMIC_LEDGER_PENDING",
-      "stageB": "ARABIC_RICHV2_AUTHORED; CANONICAL_BINDING_PENDING",
-      "stageC": "SHARED_ENGINE_EXTENSIONS_PENDING",
+      "sourceDenominatorVerified": true,
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "EIGHT_SOURCE_SCOPED_SPECIAL_FUNCTION_FAMILIES_ADDED_TO_SHARED_UNIT02_ENGINE; WRITTEN_NOT_RUN",
       "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-content-draft.json",
-      "testsRun": "NOT_RUN"
+      "testsRun": "WRITTEN_NOT_RUN",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-stage-a-c-checkpoint.json"
     },
     {
       "ordinal": 12,
@@ -1263,12 +1264,16 @@
     "testsRun": "WRITTEN_NOT_RUN"
   },
   "lesson011Draft": {
-    "status": "A_C_IN_PROGRESS",
-    "numberedItems": 58,
+    "status": "READY_FOR_STAGE_D",
+    "numberedItems": 59,
     "numberedSubItems": 66,
     "guidedExamples": 10,
     "nativeWorkedExamples": 77,
     "nativeVisuals": 63,
-    "desktopCalls": 0
+    "desktopCalls": 0,
+    "numberedActions": 184,
+    "sharedUnit02FamiliesAuthored": 8,
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-stage-a-c-checkpoint.json",
+    "testsRun": "WRITTEN_NOT_RUN"
   }
 }

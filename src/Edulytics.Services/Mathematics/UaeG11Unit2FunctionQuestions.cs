@@ -111,7 +111,175 @@ internal static class UaeG11Unit2FunctionQuestions
         return ((System.Numerics.BigInteger)mn*z.X*bd+(System.Numerics.BigInteger)bn*md)*yd==(System.Numerics.BigInteger)yn*md*bd;
     }
 
-    private static int Modes(string f)=>f switch {LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+
+    const string SpecialPiece="uae.g11.unified.u02.l05.piecewise_domain_range";
+    const string SpecialRule="uae.g11.unified.u02.l05.piecewise_rule";
+    const string SpecialFloor="uae.g11.unified.u02.l05.floor_profile";
+    const string SpecialAbs="uae.g11.unified.u02.l05.absolute_profile";
+    const string SpecialAbsRule="uae.g11.unified.u02.l05.absolute_rule";
+    const string SpecialAbsFloor="uae.g11.unified.u02.l05.absolute_floor";
+    const string SpecialStep="uae.g11.unified.u02.l05.step_context";
+    const string SpecialRelation="uae.g11.unified.u02.l05.absolute_relation";
+    private sealed record SBranch(long M,long B,long Den,long? L,long? H,bool LC,bool HC);
+    private static string SInterval(string? l,string? h,bool lc,bool hc)=>
+        (l is not null&&lc?"[":"(")+(l??"-∞")+","+(h??"∞")+(h is not null&&hc?"]":")");
+    private static string SDomain(SBranch z)=>SInterval(z.L?.ToString(System.Globalization.CultureInfo.InvariantCulture),z.H?.ToString(System.Globalization.CultureInfo.InvariantCulture),z.LC,z.HC);
+    private static string SRange(SBranch z)
+    {
+        if(z.M==0){string y=Num(z.B,z.Den);return "["+y+","+y+"]";}
+        string? l=z.L is long a?Num(z.M*a+z.B,z.Den):null,h=z.H is long b?Num(z.M*b+z.B,z.Den):null;
+        return z.M>0?SInterval(l,h,z.LC,z.HC):SInterval(h,l,z.HC,z.LC);
+    }
+    private static string SRule(SBranch z)=>$"({z.M}x+({z.B}))/{z.Den} إذا x∈{SDomain(z)}";
+    private static SBranch[] SpecialBranches(P p)
+    {
+        var(m,a,b,c,d,e,g,o)=p;
+        return m switch
+        {
+            0=>[new(0,-b,1,null,-a,false,true),new(d,0,1,-a,c,false,false),new(-e,g,1,c,null,true,false)],
+            1=>[new(-b,0,1,null,-a,false,true),new(1,d,1,0,c,false,true),new(0,e,1,c,null,false,false)],
+            2=>[new(b,0,1,null,-a,false,true),new(0,d,1,-a,c,false,true),new(-e,g,1,c+2,null,false,false)],
+            _=>[new(0,-b,1,null,-a-2,false,false),new(d,-e,1,-a,c,true,true),new(2,-g,1,c+2,null,false,false)]
+        };
+    }
+    private static SBranch[] RuleBranches(P p)
+    {
+        var(m,a,b,c,d,e,g,o)=p;long l=-a,h=c;
+        return m switch
+        {
+            0=>[new(b,d,1,null,l,false,false),new(-1,e,1,l,h,true,true),new(0,g,1,h,null,false,false)],
+            1=>[new(-1,-b,2,null,l,false,true),new(0,d,1,l,h,false,false),new(e,g,1,h,null,true,false)],
+            2=>[new(b,d,1,null,l,false,false),new(-1,e,1,l,h,true,false),new(-1,g,1,h,null,true,false)],
+            _=>[new(0,-g,1,null,l-2,false,true),new(1,d,4,l,h,true,true),new(o%2==0?b:0,e,1,h+2,null,false,false)]
+        };
+    }
+    private static (long X1,long X2) SampleXs(SBranch z)
+    {
+        if(z.L is null)return (z.H!.Value-2,z.H.Value-1);
+        if(z.H is null)return (z.L.Value+1,z.L.Value+2);
+        return (z.L.Value+1,z.H.Value-1);
+    }
+    private static string RuleGraphDescription(SBranch z)
+    {
+        var(x1,x2)=SampleXs(z);
+        return $"فرع يمر بالنقطتين ({x1},{Num(z.M*x1+z.B,z.Den)}) و({x2},{Num(z.M*x2+z.B,z.Den)})، يبدأ {(z.L is long l?$"عند x={l} بنهاية {(z.LC?"مغلقة":"مفتوحة")}":"بشعاع نحو اليسار")} وينتهي {(z.H is long h?$"عند x={h} بنهاية {(z.HC?"مغلقة":"مفتوحة")}":"بشعاع نحو اليمين")}";
+    }
+    private static (string Prompt,string Domain,string Range) SpecialPieceData(P p)
+    {
+        if(p.M==4)
+        {
+            int a=p.A,c=a+1,b=p.B;
+            return ($"f(x)=⌊x⌋ إذا x<−{a}؛ x+{b} إذا −{a}≤x≤{c}؛ −|x| إذا x>{c}.",
+                "ℝ",SInterval(null,(-c).ToString(),false,true)+"∪"+SInterval((b-a).ToString(),(b+c).ToString(),true,true));
+        }
+        if(p.M==5)
+        {
+            int a=p.A,c=p.C;
+            return ($"f(x)=−|x| إذا x<−{a}؛ |x| إذا −{a}≤x≤{c}؛ |−x| إذا x>{c}.","ℝ",$"(-∞,-{a})∪[0,∞)");
+        }
+        var bs=SpecialBranches(p);
+        return ("f(x): "+string.Join("؛ ",bs.Select(SRule)),string.Join("∪",bs.Select(SDomain)),string.Join("∪",bs.Select(SRange)));
+    }
+    private static long FloorExact(long n,long d)=>n>=0?n/d:-((-n+d-1)/d);
+    private static long CeilExact(long n,long d)=>-FloorExact(-n,d);
+    private static (string Prompt,long Value,long Stride,long Residue) SpecialFloorData(P p,bool nested)
+    {
+        var(m,a,b,c,d,e,g,o)=p;
+        long k=nested?1:m==0?(o%2==0?a:-a):m==3?a:1;
+        long bn=m==3?1:m==2?b:1,bd=m==3||nested&&m==0?2:1;
+        if(nested&&m==1)bn=b;
+        long c0=nested?0:m==1?-c:m>=2?c:0,d0=nested?0:m==0?-e:m==2?-d:0;
+        long xn=o%2==0?-d:d,xd=e;
+        long v=k*FloorExact(bn*xn+c0*bd*xd,bd*xd)+d0;
+        if(nested)v=Math.Abs(v);
+        long step=Math.Abs(k),r=(d0%step+step)%step;
+        string expr=$"{k}⌊({Num(bn,bd)})x+({c0})⌋+({d0})";if(nested)expr="|"+expr+"|";
+        string text=nested?$"f(x)={expr}. أدخل f({Num(xn,xd)})، ثم أصغر عنصر في المدى، ثم الفرق بين عنصرين متتاليين في المدى، مفصولة بفواصل.":"";
+        if(!nested)text=$"f(x)={expr}. أدخل f({Num(xn,xd)})، ثم s,r بحيث المدى {{sn+r | n∈ℤ}} وs>0 و0≤r<s، مفصولة بفواصل.";
+        return(text,v,nested?0:step,nested?1:r);
+    }
+    private static (string Prompt,long HN,long HD,long K,long SN,long SD,string Range) SpecialAbsData(P p)
+    {
+        var(m,a,b,c,d,e,g,o)=p;
+        long aa=m==2||m==3?-a:a,bn=m==3?1:(o%2==0?b:-b),bd=m==3?2:1,cc=m==0?0:c,dd=o>=2?-d:d;
+        long hn=-cc*bd,hd=bn;if(hd<0){hn=-hn;hd=-hd;}
+        long sn=aa*Math.Abs(bn),sd=bd;
+        return ($"f(x)={aa}|({Num(bn,bd)})x+({cc})|+({dd})",hn,hd,dd,sn,sd,aa>0?$"[{dd},∞)":$"(-∞,{dd}]");
+    }
+    private static (long H,long K,long A,long Den,long X,long YN) SpecialAbsRuleData(P p)
+    {
+        long h=p.M==0?0:-p.C,k=p.M==0?p.D:-p.D,a=p.O%2==0?p.A:-p.A,d=p.M==0?2:1,x=h+p.B;
+        return (h,k,a,d,x,k*d+a*p.B);
+    }
+    private static (string Prompt,string Answer) SpecialStepData(P p)
+    {
+        var(m,a,b,c,d,e,g,o)=p;long n=2*c+(o%2),q=2;
+        if(m==0)return ($"رسوم أول ساعة أو جزء منها {10*a} AED، وكل ساعة إضافية أو جزء منها {5*b} AED. احسب التكلفة عند {Num(n,q)} ساعة.",Num(10*a+5*b*(CeilExact(n,q)-1)));
+        if(m==1)return ($"الدفع {a} AED لكل صندوق مكتمل فقط. إذا أحضر شخص {Num(n,q)} صندوقًا أو جزءًا، فما الدفع؟",Num(a*FloorExact(n,q)));
+        if(m==2){long capacity=50*a,tickets=capacity*c+(o%2==0?0:b);return ($"مسرح يسع {capacity} في العرض. ما الحد الأدنى من العروض لـ{tickets} تذكرة؟",Num(CeilExact(tickets,capacity)));}
+        if(m==3){long t=o switch {0=>1,1=>2,2=>4,_=>6};long price=t<=1?a:t<=2?a+b:t<=4?a+b+c:a+b+c+d;return ($"أجرة افتراضية: 0<t≤0.5 ساعة {a} AED؛ 0.5<t≤1 {a+b}؛ 1<t≤2 {a+b+c}؛ 2<t≤24 {a+b+c+d}. احسب الأجرة عند t={Num(t,2)} ساعة.",Num(price));}
+        if(m==4){long cap=10*a,x=o%2==0?cap-b:cap+b;return ($"تبرع x≥0، وتطابق جهة التبرع حتى سقف {cap} AED. اكتب معاملات الفرعين y=m₁x+b₁ عندما x≤السقف وy=m₂x+b₂ عندما x>السقف، ثم الإجمالي عند x={x}. أدخل m₁,b₁,m₂,b₂,y.",Vec(2,0,1,cap,x+Math.Min(x,cap)));}
+        long center=10*a+5,xv=center+(o%2==0?-b:b);
+        return ($"عداد يقرأ {center} km/h، والسرعة الفعلية a≥0. اكتب مركز دالة الفرق |a−c|، ثم الفرق عند a={xv}، ثم المجال بالفترات. افصل الحقول بفواصل منقوطة.",$"{center};{Math.Abs(xv-center)};[0,∞)");
+    }
+    private static (string Prompt,string Domain) SpecialRelationData(P p)
+    {
+        if(p.M==0)return ("x=|y|","[0,∞)");
+        return ($"|y|={p.A}|x+{p.B}|−{p.A*p.C}",$"(-∞,-{p.B+p.C}]∪[{p.C-p.B},∞)");
+    }
+    private static bool SEqual(string s,long n,long d=1)=>Rational(s,out long a,out long b)&&b!=0&&(System.Numerics.BigInteger)a*d==(System.Numerics.BigInteger)n*b;
+    private static bool SSet(string expected,string proposed)=>UaeG11U01L06CompoundInequalities.EquivalentInterval(expected,proposed);
+    private static string SpecialPrompt(string f,P p)
+    {
+        if(f==SpecialPiece)return SpecialPieceData(p).Prompt+" اكتب المجال ثم المدى بترميز الفترات، مفصولين بفاصلة منقوطة؛ استعمل [a,a] للقيمة المفردة وℝ لكل الحقيقيات.";
+        if(f==SpecialRule)return string.Join("؛ ",RuleBranches(p).Select(RuleGraphDescription))+". اكتب m,b ثم مجال كل فرع وفق الصيغة m1,b1;D1;m2,b2;D2;m3,b3;D3.";
+        if(f==SpecialFloor||f==SpecialAbsFloor)return SpecialFloorData(p,f==SpecialAbsFloor).Prompt;
+        if(f==SpecialAbs)return SpecialAbsData(p).Prompt+". اكتب إحداثيي الرأس h,k ثم الميل الأيسر والأيمن ثم المدى؛ بالصيغة h,k;left,right;R.";
+        if(f==SpecialAbsRule){var z=SpecialAbsRuleData(p);return $"رسم قيمة مطلقة رأسه ({z.H},{z.K}) ويمر بالنقطة ({z.X},{Num(z.YN,z.Den)}). اكتب A,h,k في A|x−h|+k مفصولة بفواصل.";}
+        if(f==SpecialStep)return SpecialStepData(p).Prompt;
+        var r=SpecialRelationData(p);return $"للعلاقة {r.Prompt} أوجد المجال والمدى وهل y دالة في x؟ اكتب D;R;F حيث F=1 للدالة و0 لغير الدالة.";
+    }
+    private static string SpecialSolve(string f,P p)
+    {
+        if(f==SpecialPiece){var z=SpecialPieceData(p);return z.Domain+";"+z.Range;}
+        if(f==SpecialRule)return string.Join(";",RuleBranches(p).Select(z=>Num(z.M,z.Den)+","+Num(z.B,z.Den)+";"+SDomain(z)));
+        if(f==SpecialFloor||f==SpecialAbsFloor){var z=SpecialFloorData(p,f==SpecialAbsFloor);return Vec(z.Value,z.Stride,z.Residue);}
+        if(f==SpecialAbs){var z=SpecialAbsData(p);return Num(z.HN,z.HD)+","+Num(z.K)+";"+Num(-z.SN,z.SD)+","+Num(z.SN,z.SD)+";"+z.Range;}
+        if(f==SpecialAbsRule){var z=SpecialAbsRuleData(p);return Num(z.A,z.Den)+","+Num(z.H)+","+Num(z.K);}
+        if(f==SpecialStep)return SpecialStepData(p).Answer;
+        var r=SpecialRelationData(p);return r.Domain+";ℝ;0";
+    }
+    private static bool SpecialVerify(string f,P p,string s)
+    {
+        var parts=s.Split(';');
+        if(f==SpecialPiece){var z=SpecialPieceData(p);return parts.Length==2&&SSet(z.Domain,parts[0])&&SSet(z.Range,parts[1]);}
+        if(f==SpecialRule)
+        {
+            if(parts.Length!=6)return false;var bs=RuleBranches(p);
+            for(int i=0;i<3;i++)
+            {
+                var z=bs[i];var pair=parts[2*i].Split(',');
+                if(pair.Length!=2||!Rational(pair[0],out long mn,out long md)||!Rational(pair[1],out long bn,out long bd)||md==0||bd==0||!SSet(SDomain(z),parts[2*i+1]))return false;
+                var(x1,x2)=SampleXs(z);
+                bool On(long x)=>((System.Numerics.BigInteger)mn*x*bd+(System.Numerics.BigInteger)bn*md)*z.Den==(System.Numerics.BigInteger)(z.M*x+z.B)*md*bd;
+                if(!On(x1)||!On(x2))return false;
+            }
+            return true;
+        }
+        if(f==SpecialFloor||f==SpecialAbsFloor){var z=SpecialFloorData(p,f==SpecialAbsFloor);var q=s.Split(',');return q.Length==3&&SEqual(q[0],z.Value)&&SEqual(q[1],z.Stride)&&SEqual(q[2],z.Residue);}
+        if(f==SpecialAbs){var z=SpecialAbsData(p);if(parts.Length!=3)return false;var v=parts[0].Split(',');var q=parts[1].Split(',');return v.Length==2&&q.Length==2&&SEqual(v[0],z.HN,z.HD)&&SEqual(v[1],z.K)&&SEqual(q[0],-z.SN,z.SD)&&SEqual(q[1],z.SN,z.SD)&&SSet(z.Range,parts[2]);}
+        if(f==SpecialAbsRule){var z=SpecialAbsRuleData(p);var q=s.Split(',');return q.Length==3&&SEqual(q[1],z.H)&&SEqual(q[2],z.K)&&Rational(q[0],out long n,out long d)&&d!=0&&(System.Numerics.BigInteger)n*(z.X-z.H)*z.Den==(System.Numerics.BigInteger)(z.YN-z.K*z.Den)*d;}
+        if(f==SpecialStep)
+        {
+            if(p.M==4){long cap=10*p.A,x=p.O%2==0?cap-p.B:cap+p.B;var q=s.Split(',');return q.Length==5&&SEqual(q[0],2)&&SEqual(q[1],0)&&SEqual(q[2],1)&&SEqual(q[3],cap)&&SEqual(q[4],x+Math.Min(x,cap));}
+            if(p.M==5){long center=10*p.A+5;return parts.Length==3&&SEqual(parts[0],center)&&SEqual(parts[1],p.B)&&SSet("[0,∞)",parts[2]);}
+            var z=SpecialStepData(p);return Rational(z.Answer,out long en,out long ed)&&SEqual(s,en,ed);
+        }
+        var r=SpecialRelationData(p);return parts.Length==3&&SSet(r.Domain,parts[0])&&SSet("ℝ",parts[1])&&SEqual(parts[2],0);
+    }
+    private static bool IsSpecial(string f)=>f is SpecialPiece or SpecialRule or SpecialFloor or SpecialAbs or SpecialAbsRule or SpecialAbsFloor or SpecialStep or SpecialRelation;
+
+    private static int Modes(string f)=>f switch {SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -521,7 +689,8 @@ internal static class UaeG11Unit2FunctionQuestions
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(f is LinePoint or LineTwo or LineRelated)prompt=WriteLineData(f,v).Prompt;
+        if(IsSpecial(f))prompt=SpecialPrompt(f,v);
+        else if(f is LinePoint or LineTwo or LineRelated)prompt=WriteLineData(f,v).Prompt;
         else if(f==LineContext)prompt=WritingContext(v).Prompt;
         else if(f==LineCrossing)prompt=CrossingData(v).Prompt;
         else if(f==DirectVariation)prompt=VariationData(v).Prompt;
@@ -558,6 +727,7 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(IsSpecial(f))return SpecialSolve(f,v);
         if(f is LinePoint or LineTwo or LineRelated){var z=WriteLineData(f,v);return Num(z.MN,z.MD)+","+Num(z.Y1*z.MD-z.MN*z.X1,z.MD*z.Scale);}
         if(f==LineContext){var z=WritingContext(v);return Num(z.M,z.D)+","+Num(z.B,z.D)+","+Num(z.M*z.X+z.B,z.D);}
         if(f==LineCrossing){var z=CrossingData(v);return Num(z.B2-z.B1,z.M1-z.M2);}
@@ -720,6 +890,7 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(IsSpecial(f))return SpecialVerify(f,v,s);
         if(f is LinePoint or LineTwo or LineRelated)return VerifyWrittenLine(f,v,s);
         if(f==LineContext)return VerifyWritingContext(v,s);
         if(f==LineCrossing){var z=CrossingData(v);return Rational(s,out long n,out long d)&&d!=0&&(System.Numerics.BigInteger)(z.M1-z.M2)*n==(System.Numerics.BigInteger)(z.B2-z.B1)*d;}
