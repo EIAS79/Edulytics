@@ -42,7 +42,76 @@ internal static class UaeG11Unit2FunctionQuestions
     const string GeometryModel=Prefix+"geometry_function_model";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G,int O);
-    private static int Modes(string f)=>f switch {SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+
+    const string LinePoint="uae.g11.unified.u02.l04.line_point";
+    const string LineTwo="uae.g11.unified.u02.l04.line_two_points";
+    const string LineRelated="uae.g11.unified.u02.l04.line_related";
+    const string LineContext="uae.g11.unified.u02.l04.line_context";
+    const string LineCrossing="uae.g11.unified.u02.l04.line_crossing";
+    const string DirectVariation="uae.g11.unified.u02.l04.direct_variation";
+    private sealed record WriteLine(string Prompt,long X1,long Y1,long X2,long Y2,long Scale,long MN,long MD);
+    private static WriteLine WriteLineData(string f,P p)
+    {
+        var(m,a,b,c,d,e,g,o)=p;
+        if(f==LinePoint)
+        {
+            long n=o%2==0?a:-a,q=m==2||o>=2?b:1,scale=m==0&&o>=2?10:1,x=m==0?0:c*scale,y=-d;
+            return new($"مستقيم ميله {Num(n,q)} ويمر بالنقطة ({Num(x,scale)},{Num(y,scale)}). اكتب m,b في y=mx+b مفصولين بفاصلة.",x,y,x+q*scale,y+n*scale,scale,n,q);
+        }
+        if(f==LineTwo)
+        {
+            long scale=m==1?10:1,x=-a,y=b,dx=c,dy=o%2==0?d:-d;
+            return new($"اكتب معادلة المستقيم المار بالنقطتين ({Num(x,scale)},{Num(y,scale)}) و({Num(x+dx,scale)},{Num(y+dy,scale)}). أدخل m,b في y=mx+b مفصولين بفاصلة.",x,y,x+dx,y+dy,scale,dy,dx);
+        }
+        long refn=o%2==0?a:-a,refd=b,n2=m==0?refn:-refd,d2=m==0?refd:refn;
+        if(d2<0){d2=-d2;n2=-n2;}
+        long px=c,py=-d;
+        string baseB=m==0?Num(py*refd-refn*px+refd,refd):Num(e);
+        return new($"اكتب معادلة المستقيم المار بالنقطة ({px},{py}) و{(m==0?"الموازي":"المتعامد")} للمستقيم y=({Num(refn,refd)})x+({baseB}). أدخل m,b مفصولين بفاصلة.",px,py,px+d2,py+n2,1,n2,d2);
+    }
+    private sealed record LinearModel(string Prompt,long M,long B,long D,long X);
+    private static LinearModel WritingContext(P p)
+    {
+        var(m,a,b,c,d,e,g,o)=p;
+        return m switch
+        {
+            0=>new($"راتب أساسي {10*a} AED و{b} AED لكل وحدة. اكتب نموذج الأجر y=mx+b واحسبه عند x={c}. أدخل m,b,y بالترتيب.",b,10*a,1,c),
+            1=>new($"راتب أساسي {a} AED و{Num(b,10)} AED لكل طلب. اكتب m,b,y عند {10*c} طلبًا بالترتيب.",b,10*a,10,10*c),
+            2=>new($"مبيعات عند البداية {1000*a} AED وبعد {c} سنوات {1000*a+100*b*c} AED. اكتب m,b,y عند x={d} سنوات بافتراض ثبات المعدل.",100*b,1000*a,1,d),
+            3=>new($"تعداد افتراضي يبدأ من {100*a} وينخفض {b} لكل فترة. اكتب m,b,y بعد {c} فترات.",-b,100*a,1,c),
+            4=>new($"عدد الكلمات الباقية W={a}({b+c}−x). أدخل الميل والمقطع W عند x=0 ثم W({c}).",-a,a*(b+c),1,c),
+            5=>new($"راتب عند {a} طلبات يساوي {10*c+b*a} AED، وعند {a+d} طلبات يساوي {10*c+b*(a+d)} AED. اكتب m,b,y عند x={a+e}.",b,10*c,1,a+e),
+            _=>new($"خدمة تبدأ بتكلفة {a*10} AED وتكلف {b} لكل ساعة. اكتب الميل والمقطع والكلفة عند {g} ساعات.",b,10*a,1,g)
+        };
+    }
+    private static (string Prompt,long M1,long B1,long M2,long B2) CrossingData(P p)
+    {
+        if(p.M==1)return ($"متى تتساوى القيمتان {p.A}x و{p.A+p.B}x؟ اكتب قيمة x.",p.A,0,p.A+p.B,0);
+        int a=p.A,b=p.B,c=p.C,d=p.D;
+        return ($"متجر أول رسومه {10*a} AED و{b+c} AED/km؛ الثاني رسومه {10*a+c*d} AED و{b} AED/km. عند أي مسافة تتساوى التكلفتان؟",b+c,10*a,b,10*a+c*d);
+    }
+    private static (string Prompt,long KNum,long KDen,long KnownX,long KnownYNum,long TargetX) VariationData(P p)
+    {
+        long n=p.O%2==0?p.A:-p.A,d=p.B,x=p.C;
+        return ($"يتغير y طرديًا مع x. إذا y={Num(n*p.D,d)} عندما x={p.D}، أوجد {(p.M==0?"ثابت التغير k":"قيمة y عند x="+x)}.",n,d,p.D,n*p.D,x);
+    }
+    private static bool VerifyWrittenLine(string f,P p,string raw)
+    {
+        var z=WriteLineData(f,p);var s=raw.Split(',');
+        if(s.Length!=2||!Rational(s[0],out long mn,out long md)||!Rational(s[1],out long bn,out long bd)||md==0||bd==0)return false;
+        bool On(long x,long y)=>(System.Numerics.BigInteger)mn*x*bd+(System.Numerics.BigInteger)bn*md*z.Scale==(System.Numerics.BigInteger)y*md*bd;
+        return On(z.X1,z.Y1)&&On(z.X2,z.Y2);
+    }
+    private static bool VerifyWritingContext(P p,string s)
+    {
+        var z=WritingContext(p);var a=s.Split(',');
+        if(a.Length!=3||!Rational(a[0],out long mn,out long md)||!Rational(a[1],out long bn,out long bd)||!Rational(a[2],out long yn,out long yd)||md==0||bd==0||yd==0)return false;
+        if(!Eq(a[1],z.B,z.D))return false;
+        if(((System.Numerics.BigInteger)mn*bd+(System.Numerics.BigInteger)bn*md)*z.D!=(System.Numerics.BigInteger)(z.M+z.B)*md*bd)return false;
+        return ((System.Numerics.BigInteger)mn*z.X*bd+(System.Numerics.BigInteger)bn*md)*yd==(System.Numerics.BigInteger)yn*md*bd;
+    }
+
+    private static int Modes(string f)=>f switch {LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -452,7 +521,11 @@ internal static class UaeG11Unit2FunctionQuestions
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(f==SlopePoints){var z=SlopePointData(v);prompt=$"أوجد ميل المستقيم بين ({Num(z.X1,z.Scale)},{Num(z.Y1,z.Scale)}) و({Num(z.X2,z.Scale)},{Num(z.Y2,z.Scale)}). اكتب كسرًا دقيقًا أو غير معرف.";}
+        if(f is LinePoint or LineTwo or LineRelated)prompt=WriteLineData(f,v).Prompt;
+        else if(f==LineContext)prompt=WritingContext(v).Prompt;
+        else if(f==LineCrossing)prompt=CrossingData(v).Prompt;
+        else if(f==DirectVariation)prompt=VariationData(v).Prompt;
+        else if(f==SlopePoints){var z=SlopePointData(v);prompt=$"أوجد ميل المستقيم بين ({Num(z.X1,z.Scale)},{Num(z.Y1,z.Scale)}) و({Num(z.X2,z.Scale)},{Num(z.Y2,z.Scale)}). اكتب كسرًا دقيقًا أو غير معرف.";}
         else if(f==RateTable){var z=RateTableData(v);prompt=$"جدول (الزمن،القياس): {string.Join("، ",z.X.Zip(z.Y,(x,y)=>$"({x},{Num(y,z.Scale)})"))}. أوجد معدل التغير بين الزمنين {z.X[z.I]} و{z.X[z.J]}.";}
         else if(f==RateCompare)prompt=RateCompareData(v).Prompt;
         else if(f==SlopeEquation)prompt=$"أوجد ميل المستقيم {SlopeEquationData(v).Text}. اكتب كسرًا دقيقًا أو غير معرف.";
@@ -485,6 +558,10 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(f is LinePoint or LineTwo or LineRelated){var z=WriteLineData(f,v);return Num(z.MN,z.MD)+","+Num(z.Y1*z.MD-z.MN*z.X1,z.MD*z.Scale);}
+        if(f==LineContext){var z=WritingContext(v);return Num(z.M,z.D)+","+Num(z.B,z.D)+","+Num(z.M*z.X+z.B,z.D);}
+        if(f==LineCrossing){var z=CrossingData(v);return Num(z.B2-z.B1,z.M1-z.M2);}
+        if(f==DirectVariation){var z=VariationData(v);return v.M==0?Num(z.KNum,z.KDen):Num(z.KNum*z.TargetX,z.KDen);}
         if(f==SlopePoints){var z=SlopePointData(v);return z.X2==z.X1?"غير معرف":Num(z.Y2-z.Y1,z.X2-z.X1);}
         if(f==RateTable){var z=RateTableData(v);return Num(z.Y[z.J]-z.Y[z.I],z.Scale*(z.X[z.J]-z.X[z.I]));}
         if(f==RateCompare){var z=RateCompareData(v);return string.Join(",",z.N.Select(n=>Num(n,z.D)));}
@@ -643,6 +720,10 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(f is LinePoint or LineTwo or LineRelated)return VerifyWrittenLine(f,v,s);
+        if(f==LineContext)return VerifyWritingContext(v,s);
+        if(f==LineCrossing){var z=CrossingData(v);return Rational(s,out long n,out long d)&&d!=0&&(System.Numerics.BigInteger)(z.M1-z.M2)*n==(System.Numerics.BigInteger)(z.B2-z.B1)*d;}
+        if(f==DirectVariation){var z=VariationData(v);if(!Rational(s,out long n,out long d)||d==0)return false;return (System.Numerics.BigInteger)n*z.KDen*z.KnownX==(System.Numerics.BigInteger)d*z.KnownYNum*(v.M==0?1:z.TargetX);}
         if(f==SlopePoints){var z=SlopePointData(v);return z.X2==z.X1?s=="غيرمعرف":Eq(s,z.Y2-z.Y1,z.X2-z.X1);}
         if(f==RateTable){var z=RateTableData(v);return Eq(s,z.Y[z.J]-z.Y[z.I],z.Scale*(z.X[z.J]-z.X[z.I]));}
         if(f==RateCompare){var z=RateCompareData(v);var q=s.Split(',');return q.Length==z.N.Length&&q.Select((x,i)=>Eq(x,z.N[i],z.D)).All(x=>x);}

@@ -6,7 +6,7 @@
   "title": "كتابة المعادلات الخطية",
   "academicLanguage": "ar",
   "direction": "rtl",
-  "status": "A_C_IN_PROGRESS",
+  "status": "ORIGINAL_ARABIC_STAGE_B_AUTHORED_PENDING_D",
   "objectives": [
     "كتابة معادلة مستقيم بميل ونقطة أو نقطتين",
     "كتابة معادلة مستقيم موازٍ أو متعامد مع مستقيم معلوم"
@@ -313,8 +313,8 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "معادلة مستقيم من نقطتين",
-      "prompt": "اكتب معادلة المستقيم في الرسم المرتبط (-8,10) و(-5,-2).",
-      "answer": "y=-4x-22",
+      "prompt": "اختر المعادلة الصحيحة للرسم: A: y=−4x−22؛ B: y=4x+42؛ C: y=−4x+22؛ D: y=−3x−14.",
+      "answer": "A: y=−4x−22",
       "steps": [
         "m=(-2−(10))/(-5−(-8))=-4.",
         "b=y₁−mx₁=-22؛ y=-4x-22.",
@@ -2785,8 +2785,8 @@
       ],
       "elementCategory": "standardized_transfer",
       "expectedMathematics": "مراجعة تراكمية أو انتقالية",
-      "prompt": "نرد عادل؛ احتمال عدد أصغر من 3؟",
-      "answer": "1/3",
+      "prompt": "نرد عادل ستة أوجه. احتمال ظهور عدد أصغر من 3؟ A: 1/6؛ B: 1/3؛ C: 1/2؛ D: 2/3.",
+      "answer": "B: 1/3",
       "steps": [
         "2/6."
       ],
@@ -2827,8 +2827,8 @@
       ],
       "elementCategory": "standardized_transfer",
       "expectedMathematics": "معادلة مستقيم من نقطتين",
-      "prompt": "اكتب معادلة المستقيم المار بالنقطتين (-0.5,0.5) و(0.5,-2.5).",
-      "answer": "y=-3x-1",
+      "prompt": "اختر معادلة المستقيم المار بالنقطتين (−0.5,0.5)، (0.5,−2.5): A: y=−3x−1؛ B: y=−3x+1؛ C: y=3x−1؛ D: y=−2x−1.",
+      "answer": "A: y=−3x−1",
       "steps": [
         "m=(-2.5−(0.5))/(0.5−(-0.5))=-3.",
         "b=y₁−mx₁=-1؛ y=-3x-1.",
@@ -4131,8 +4131,8 @@
       ],
       "elementCategory": "unit_review",
       "expectedMathematics": "مراجعة تراكمية أو انتقالية",
-      "prompt": "تكلفة تأجير C=0.4x+50؛ أوجدها عند 200 km.",
-      "answer": "130 AED",
+      "prompt": "تكلفة تأجير C=0.4x+50. عند 200 km، اختر التكلفة: A: 80؛ B: 100؛ C: 130؛ D: 200 AED.",
+      "answer": "C: 130 AED",
       "steps": [
         "80+50."
       ],
@@ -4929,8 +4929,8 @@
       ],
       "elementCategory": "unit_review",
       "expectedMathematics": "مراجعة تراكمية أو انتقالية",
-      "prompt": "أجر أسبوعي 35 AED و0.3 لكل صحيفة. الأجر عند 200 صحيفة؟",
-      "answer": "95 AED",
+      "prompt": "أجر أسبوعي 35 AED و0.3 لكل صحيفة. عند 200 صحيفة، اختر الأجر: A: 60؛ B: 75؛ C: 95؛ D: 105 AED.",
+      "answer": "C: 95 AED",
       "steps": [
         "35+0.3×200."
       ],
@@ -5676,9 +5676,10 @@
       "printed": "83–92"
     }
   ],
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "sourceReviewNotes": [
-    "All 19 paired source pages reviewed visually. Q16 differs in scale and decimal commission between books; both variants authored. Direct variation lab and adjacent mid-unit review separated. Original data, graphs and examples. Static line membership checked for 43 items; exact family integration and atomic ledger still pending."
+    "All 19 paired source pages reviewed visually. Q16 differs in scale and decimal commission between books; both variants authored. Direct variation lab and adjacent mid-unit review separated. Original data, graphs and examples. Static line membership checked for 43 items; exact family integration and atomic ledger still pending.",
+    "Restored assessment choice formats where present; added original derivation graph. Shared unit engine extended with six families and source-specific written tests; no runtime claim."
   ],
   "instructionVisuals": {
     "concept": 0,
@@ -5686,10 +5687,12 @@
     "perpendicular": 2,
     "intro": 3,
     "direct": 21,
-    "gold": 22
+    "gold": 22,
+    "derivation": 29
   },
   "nativeWorkedExampleCount": 95,
-  "nativeVisualCount": 29,
-  "testsRun": "NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "nativeVisualCount": 30,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "canonicalBodySha256": "5d31ca9d2f946556db66ab45570aca4db6b215db8fb086d11172848da4a04c86"
 }
