@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 6,
-  "firstIncompleteLessonOrdinal": 7,
-  "readyForStageD": 6,
-  "activeLesson": "G11-007",
+  "lastClosedLessonOrdinal": 7,
+  "firstIncompleteLessonOrdinal": 8,
+  "readyForStageD": 7,
+  "activeLesson": "G11-008",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -100,14 +100,14 @@
       "indexCode": "G11-007",
       "unitOrdinal": 2,
       "titleAr": "العلاقات والدوال",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:01",
-      "sourceDenominatorVerified": false,
-      "testsRun": "NOT_RUN",
-      "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-content-draft.json",
-      "stageA": "THREE_BOOKS_25_PAGES_REVIEWED; ATOMIC_LEDGER_PENDING",
-      "stageB": "ORIGINAL_ARABIC_NATIVE_RICHV2_CANDIDATE_AUTHORED; CANONICAL_BINDING_PENDING",
-      "stageC": "SHARED_UNIT02_EXACT_FUNCTION_FAMILIES_AUTHORED; ADDITIONAL_SOURCE_FORMS_AND_TESTS_PENDING"
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-stage-a-c-checkpoint.json",
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "NINETEEN_SOURCE_SCOPED_FUNCTION_FAMILIES_REGISTERED_IN_SHARED_UNIT02_EXACT_ENGINE; WRITTEN_NOT_RUN"
     },
     {
       "ordinal": 8,
@@ -1200,7 +1200,7 @@
     "testsRun": "WRITTEN_NOT_RUN"
   },
   "lesson007Draft": {
-    "status": "A_C_IN_PROGRESS",
+    "status": "READY_FOR_STAGE_D",
     "sourceBooks": 3,
     "sourcePages": 25,
     "coreNumberedItems": 64,
@@ -1209,16 +1209,18 @@
     "advancedSubitems": 168,
     "guidedExamples": 49,
     "desktopCalls": 0,
-    "testsRun": "NOT_RUN",
+    "testsRun": "WRITTEN_NOT_RUN",
     "staticPolynomialChecks": 15,
     "unit2Preparation": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/unit-02-source-preparation.json",
-    "sharedUnit02FamiliesAuthored": 18,
-    "lessonPracticeRouting": false,
+    "sharedUnit02FamiliesAuthored": 19,
+    "lessonPracticeRouting": true,
     "sharedUnit02VisualRenderersAuthored": [
       "unit2-function-graph-v1",
       "unit2-mapping-v1"
     ],
     "nativeWorkedExamples": 168,
-    "nativeVisualGroups": 89
+    "nativeVisualGroups": 95,
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-stage-a-c-checkpoint.json",
+    "numberedActions": 371
   }
 }
