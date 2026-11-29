@@ -19035,8 +19035,9 @@
       "officialOutcomeMapped": false,
       "mappingConfidence": "SourceScopedStaticReview",
       "evidence": [
-        "G11-003 direct T2 PDF pp.31–38 and G1 PDF pp.40–47; original Arabic native content authored; item-level review pending.",
-        "Nine source-scoped exact question families and two existing exact affine families with scoped Arabic prompt localization; teacher rubrics and evidence pending."
+        "Direct T2 PDF pp.31–38 and G1 PDF pp.40–47 verified; corresponding source obligations matched to original Arabic RichV2 and canonical content. 88 numbered actions, 42 instructional and 13 visual source functions.",
+        "Ten new bounded exact families and two existing exact affine families with scoped Arabic learner-facing prompts; digital/manual/transfer/cumulative routes tracked separately.",
+        "Static Stage A–B–C authoring review complete; tests WRITTEN_NOT_RUN; production routing false."
       ],
       "practiceReadiness": "STAGE_C_AUTHORED_PENDING_STAGE_D",
       "practiceMechanic": "LINEAR_EQUATIONS_EQUALITY_PROPERTIES_AND_LITERAL_FORMULAS",
@@ -19055,14 +19056,20 @@
         "uae.g11.unified.u01.l03.absolute_distance_table"
       ],
       "officialOutcomeCodes": [],
-      "prerequisites": [],
+      "prerequisites": [
+        "algebra.distributive_property",
+        "algebra.equivalent_expressions",
+        "algebra.variables.evaluate_expressions",
+        "number.real.inverses",
+        "number.integers.absolute_distance"
+      ],
       "teacherReviewRequiredFor": [
-        "verbal equation translation",
-        "context modeling steps",
-        "free graphs and number line",
-        "explanation of solution constraints and error analysis",
-        "open construction of identities and contradictions",
-        "cumulative review"
+        "equation-to-verbal open language",
+        "define variables and model context",
+        "written equivalent-operation solution and substitution check",
+        "free number line and graph construction",
+        "estimate, justify, critique errors, prove patterns",
+        "construct identity/contradiction and explain both-branch domain conditions"
       ]
     }
   ]

@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 2,
-  "firstIncompleteLessonOrdinal": 3,
-  "readyForStageD": 2,
-  "activeLesson": "G11-003",
+  "lastClosedLessonOrdinal": 3,
+  "firstIncompleteLessonOrdinal": 4,
+  "readyForStageD": 3,
+  "activeLesson": "G11-004",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -44,12 +44,14 @@
       "indexCode": "G11-003",
       "unitOrdinal": 1,
       "titleAr": "حل المعادلات",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:03",
       "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-003-stage-a-c-checkpoint.json",
       "stageA": "SOURCE_PAGES_REVIEWED_NUMBERED_INVENTORY_AUTHORED_INSTRUCTIONAL_VISUAL_REVIEW_PENDING",
-      "stageB": "ORIGINAL_ITEM_CANDIDATES_AUTHORED_NOT_NATIVE_INTEGRATED",
-      "stageC": "PENDING"
+      "stageB": "ORIGINAL_ARABIC_NATIVE_CONTENT_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "TEN_NEW_BOUNDED_FAMILIES_AND_TWO_EXISTING_EXACT_AFFINE_FAMILIES_REGISTERED; WRITTEN_NOT_RUN",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "sourceDenominatorVerified": true
     },
     {
       "ordinal": 4,
@@ -1113,5 +1115,24 @@
     "reuseRegistered": 4,
     "testsRun": "WRITTEN_NOT_RUN",
     "authoringHead": "09964c40668a725225090d32a08cf65a5e8dbec7"
+  },
+  "lesson003Draft": {
+    "numberedActions": 88,
+    "instructionalActions": 42,
+    "visualFunctions": 13,
+    "originalWorkedExamples": 108,
+    "nativeVisualEntries": 13,
+    "digitalNumberedActions": 59,
+    "teacherReviewLedNumberedActions": 13,
+    "hybridNumberedActions": 29,
+    "standardizedTransferItems": 4,
+    "prerequisiteReviewItems": 12,
+    "scope": "Static authoring review; measured runtime metrics reserved for D",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l03-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "registeredPendingFamilies": 10,
+    "reuseRegistered": 2,
+    "testsRun": "WRITTEN_NOT_RUN",
+    "authoringHead": "f99361caabf85fb9724596faa799434171061813"
   }
 }
