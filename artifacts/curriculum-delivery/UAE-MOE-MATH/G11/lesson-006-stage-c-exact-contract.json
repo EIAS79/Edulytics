@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-006",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:06",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u01.l06.compound_interval",
+    "uae.g11.unified.u01.l06.absolute_interval",
+    "uae.g11.unified.u01.l06.graph_absolute_model",
+    "uae.g11.unified.u01.l06.distance_model",
+    "uae.g11.unified.u01.l06.distance_band_model",
+    "uae.g11.unified.u01.l06.tolerance_interval",
+    "uae.g11.unified.u01.l06.tolerance_model",
+    "uae.g11.unified.u01.l06.formula_tolerance_model",
+    "uae.g11.unified.u01.l06.context_range",
+    "uae.g11.unified.u01.l06.baggage_interval",
+    "uae.g11.unified.u01.l06.baggage_fee",
+    "uae.g11.unified.u01.l06.angle_order",
+    "uae.g11.unified.u01.l06.absolute_difference",
+    "uae.g11.unified.u01.l06.compound_truth"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic inequalities or numeric-only interval substitutes",
+    "foreign lesson identity or English fallback",
+    "unrelated prerequisite review counted as lesson mastery"
+  ],
+  "reuseEngine": [
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational",
+    "RichLessonVisualKind.InequalityNumberLine",
+    "LessonPracticeInteractionRegistry.StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u01.l06.compound_interval",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–10; signed affine chains, AND/OR, distributed and variable sides, inclusive/strict",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Compare the original two affine constraints on every proposed and original endpoint and each intervening cell.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.absolute_interval",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–9; all four signs; positive, zero and negative thresholds, outer negative sign, scaling and fractions",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify original absolute expression in exact rational arithmetic on every cell and endpoint.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.graph_absolute_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0–1; internal or external symmetrical interval, half-integer center and radius",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check center/radius, sign, inclusion against stated endpoint data; free graph reading/drawing also teacher reviewed.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.distance_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0–2; signed center; integer or fractional radius; at least, at most, greater than",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact center, radius, and relation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.distance_band_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "Two ordered positive radii and signed-distance model",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check both radii, center and inclusion; free interpretation teacher reviewed.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.tolerance_interval",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–2; monetary, estimated length, fractional measurement",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact original distance predicate, with both boundary inclusions.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.tolerance_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0–2; monetary, estimated length, fractional measurement",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check center and positive radius and ≤.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.formula_tolerance_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "Affine formula, exact decimal coefficient, integer offset and radius",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check all requested original formula coefficients and absolute deviation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.context_range",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–1; price times bounded quantity and selected data interval",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check actual range membership including endpoints.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.baggage_interval",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–3; free/first excess/second excess/rejected; nonnegative domain",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check original disjoint pricing-category predicates, including exact threshold ownership.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.baggage_fee",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "First excess band, bounded integer luggage mass",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Compare fee in original category.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.angle_order",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "Positive nonadjacent interior angles of valid triangle",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check both exterior-angle relations; reasoning teacher reviewed.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.absolute_difference",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "Two absolute expressions, right-hand affine expression",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check piecewise original predicate at all absolute breakpoints, affine roots and candidate boundaries.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l06.compound_truth",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "enum_text",
+      "ranges": "0–4; counterexamples, intersection, union, containment, empty set",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check determinate truth or selection; proof/justification teacher reviewed.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-006-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l06-ar.rich-lesson-v2.json",
+    "required": [
+      "finite and unbounded intervals, unions, isolated points, empty and all-real sets",
+      "exact rational endpoint labels and open/closed marks",
+      "intersection/union branch number lines, graph-to-model examples",
+      "tolerance table and nested domains, exterior angle diagram, original box geometry, multiple-choice graph alternatives"
+    ],
+    "freeDrawing": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCompoundInequalityTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

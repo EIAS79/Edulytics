@@ -453,6 +453,95 @@
             }
         </div>
     }
+    else if (Model.Kind == RichLessonVisualKind.InequalityNumberLine &&
+             Model.PrimaryLabel == "compound-intervals-v1")
+    {
+        // Four cells per interval: low, high, include-low, include-high.
+        // Empty cells denote empty set; -inf/inf are unbounded. Exact fractions
+        // remain labels; only SVG positions are approximate.
+        bool ParseBoundary(string s, out double value)
+        {
+            value=0;
+            var parts=s.Split('/');
+            if(parts.Length==1)return double.TryParse(s,System.Globalization.NumberStyles.Float,System.Globalization.CultureInfo.InvariantCulture,out value)&&double.IsFinite(value)&&Math.Abs(value)<=1000000;
+            if(parts.Length!=2||!long.TryParse(parts[0],System.Globalization.NumberStyles.AllowLeadingSign,System.Globalization.CultureInfo.InvariantCulture,out long n)||
+                !long.TryParse(parts[1],System.Globalization.NumberStyles.None,System.Globalization.CultureInfo.InvariantCulture,out long d)||d<=0)return false;
+            value=(double)n/d;return double.IsFinite(value)&&Math.Abs(value)<=1000000;
+        }
+        var sharedFinite=new List<double>();
+        if(Model.SecondaryLabel=="shared-scale")
+        {
+            foreach(var r in Model.Rows)
+            {
+                for(int i=0;i+3<r.Cells.Count;i+=4)
+                {
+                    if(ParseBoundary(r.Cells[i],out var l))sharedFinite.Add(l);
+                    if(ParseBoundary(r.Cells[i+1],out var h))sharedFinite.Add(h);
+                }
+            }
+        }
+        <div class="rich-lesson-inequality" dir="ltr" style="display:grid;gap:12px">
+            @foreach(var row in Model.Rows)
+            {
+                var pieces=new List<(double? L,double? H,bool LC,bool HC,string LT,string HT)>();
+                if(row.Cells.Count%4!=0||row.Cells.Count>32)continue;
+                bool valid=true;
+                for(int i=0;i<row.Cells.Count;i+=4)
+                {
+                    string l=row.Cells[i],h=row.Cells[i+1],lc=row.Cells[i+2],hc=row.Cells[i+3];
+                    double? low=null,high=null;
+                    if(l!="-inf"){if(!ParseBoundary(l,out var n)){valid=false;break;}low=n;}
+                    if(h!="inf"){if(!ParseBoundary(h,out var n)){valid=false;break;}high=n;}
+                    if(lc is not ("0" or "1")||hc is not ("0" or "1")||
+                       (low is null&&lc=="1")||(high is null&&hc=="1")||
+                       (low.HasValue&&high.HasValue&&(low.Value>high.Value||
+                       (low.Value==high.Value&&(lc!="1"||hc!="1"))))){valid=false;break;}
+                    pieces.Add((low,high,lc=="1",hc=="1",l,h));
+                }
+                if(!valid)continue;
+                var finite=sharedFinite.Count>0?sharedFinite.ToArray():pieces.SelectMany(z=>new[]{z.L,z.H}).Where(z=>z.HasValue).Select(z=>z!.Value).ToArray();
+                double lo=finite.Length==0?-4:finite.Min(),hi=finite.Length==0?4:finite.Max();
+                double margin=Math.Max((hi-lo)*.2,lo==hi?1:.0001);
+                lo-=margin;hi+=margin;
+                double X(double n)=>42+(n-lo)*536/(hi-lo);
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 110" role="img"
+                     aria-label="@(row.Label): @(string.Join(";",row.Cells))"
+                     style="width:100%;height:auto;max-width:680px;display:block">
+                    <title>@row.Label</title><desc>@Model.Description</desc>
+                    <line x1="25" y1="53" x2="595" y2="53" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M25 53 L33 49 M25 53 L33 57 M595 53 L587 49 M595 53 L587 57" fill="none" stroke="currentColor"/>
+                    @if(pieces.Count==0)
+                    {
+                        <text x="310" y="40" text-anchor="middle" fill="currentColor" font-size="16">∅</text>
+                    }
+                    @foreach(var z in pieces)
+                    {
+                        double left=z.L.HasValue?X(z.L.Value):28,right=z.H.HasValue?X(z.H.Value):592;
+                        <line x1="@left" y1="53" x2="@right" y2="53" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+                        @if(z.L is null)
+                        {
+                            <path d="M25 53 L40 45 L40 61 Z" fill="#2563eb"/>
+                        }
+                        else
+                        {
+                            <circle cx="@left" cy="53" r="6.5" stroke="#2563eb" stroke-width="2.5" fill="@(z.LC?"#2563eb":"white")"/>
+                            <text x="@left" y="79" text-anchor="middle" fill="currentColor" font-size="12">@z.LT</text>
+                        }
+                        @if(z.H is null)
+                        {
+                            <path d="M595 53 L580 45 L580 61 Z" fill="#2563eb"/>
+                        }
+                        else if(z.L!=z.H)
+                        {
+                            <circle cx="@right" cy="53" r="6.5" stroke="#2563eb" stroke-width="2.5" fill="@(z.HC?"#2563eb":"white")"/>
+                            <text x="@right" y="94" text-anchor="middle" fill="currentColor" font-size="12">@z.HT</text>
+                        }
+                    }
+                    <text x="310" y="19" text-anchor="middle" fill="currentColor" font-size="14">@row.Label</text>
+                </svg>
+            }
+        </div>
+    }
     else if (Model.Kind == RichLessonVisualKind.InequalityNumberLine)
     {
         // Source-aligned open/closed inequality endpoints, independent of RTL direction.
@@ -860,6 +949,18 @@
                     <text x="85" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(1)</text>
                     <text x="257" y="123" text-anchor="end" fill="currentColor" font-size="15">@Label(2)</text>
                     <text x="322" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(3)</text>
+                }
+                else if (shape == "compound-exterior-angle")
+                {
+                    <path d="M70 208 L224 42 L360 208 L470 208 M70 208 H360" fill="none" stroke="currentColor" stroke-width="2.6"/>
+                    <path d="M103 173 A48 48 0 0 1 118 208 M204 64 Q224 86 244 66 M394 208 A34 34 0 0 0 338 181" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+                    <text x="58" y="229" fill="currentColor" font-size="16">@Label(0)</text>
+                    <text x="220" y="29" fill="currentColor" font-size="16">@Label(1)</text>
+                    <text x="354" y="229" fill="currentColor" font-size="16">@Label(2)</text>
+                    <text x="469" y="229" fill="currentColor" font-size="16">@Label(3)</text>
+                    <text x="124" y="193" fill="#2563eb" font-size="16">@Label(4)</text>
+                    <text x="218" y="100" fill="#2563eb" font-size="16">@Label(5)</text>
+                    <text x="389" y="181" fill="#2563eb" font-size="16">@Label(6)</text>
                 }
                 else if (shape == "inequality-expanded-rectangle")
                 {
