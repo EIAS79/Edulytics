@@ -83,6 +83,38 @@
             }
         </div>
     }
+    else if (Model.Kind == RichLessonVisualKind.ComparisonTable && Model.PrimaryLabel == "unit2-mapping-v1")
+    {
+        var pairs=Model.Rows.Where(r=>r.Cells.Count>=2).Select(r=>(L:r.Cells[0],R:r.Cells[1])).ToList();
+        var left=pairs.Select(p=>p.L).Distinct().ToList();
+        var right=Model.SecondaryItems.Concat(pairs.Select(p=>p.R)).Distinct().ToList();
+        if(left.Count>0&&right.Count>0&&left.Count<=12&&right.Count<=12)
+        {
+            double LY(int i)=>80+240d*(i+1)/(left.Count+1);
+            double RY(int i)=>80+240d*(i+1)/(right.Count+1);
+            var marker="mapping-"+((uint)Model.Title.GetHashCode()).ToString("x8");
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 385" role="img" aria-label="@Model.Description" style="width:100%;max-width:620px">
+                <title>@Model.Title</title><desc>@Model.Description</desc>
+                <defs><marker id="@marker" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#2563eb"/></marker></defs>
+                <rect x="54" y="60" width="112" height="285" rx="48" stroke="currentColor" fill="none"/>
+                <rect x="334" y="60" width="112" height="285" rx="48" stroke="currentColor" fill="none"/>
+                <text x="110" y="42" text-anchor="middle" fill="currentColor" font-size="15">المجال</text>
+                <text x="390" y="42" text-anchor="middle" fill="currentColor" font-size="15">المجموعة المستهدفة</text>
+                @foreach(var pair in pairs)
+                {
+                    <line x1="137" y1="@LY(left.IndexOf(pair.L))" x2="363" y2="@RY(right.IndexOf(pair.R))" stroke="#2563eb" stroke-width="1.8" marker-end="@($"url(#{marker})")"/>
+                }
+                @for(int j=0;j<left.Count;j++)
+                {
+                    <text x="110" y="@(LY(j)+5)" fill="currentColor" text-anchor="middle" font-size="15">@left[j]</text>
+                }
+                @for(int j=0;j<right.Count;j++)
+                {
+                    <text x="390" y="@(RY(j)+5)" fill="currentColor" text-anchor="middle" font-size="15">@right[j]</text>
+                }
+            </svg>
+        }
+    }
     else if (Model.Kind is RichLessonVisualKind.RatioTable or RichLessonVisualKind.PlaceValueChart or RichLessonVisualKind.ComparisonTable)
     {
         <div class="rich-lesson-table-wrap">
@@ -642,6 +674,82 @@
                     <li>@item</li>
                 }
             </ul>
+        </div>
+    }
+    else if (Model.Kind == RichLessonVisualKind.CoordinatePlane && Model.PrimaryLabel == "unit2-function-graph-v1")
+    {
+        bool Number(string s,out double n)=>double.TryParse(s,System.Globalization.NumberStyles.Float,System.Globalization.CultureInfo.InvariantCulture,out n)&&double.IsFinite(n)&&Math.Abs(n)<=1000000;
+        var bounds=Model.SecondaryLabel.Split(';');double xmin=-5,xmax=5,ymin=-5,ymax=5;
+        if(bounds.Length==4&&Number(bounds[0],out var xl)&&Number(bounds[1],out var xh)&&Number(bounds[2],out var yl)&&Number(bounds[3],out var yh)&&xh>xl&&yh>yl)
+        {xmin=xl;xmax=xh;ymin=yl;ymax=yh;}
+        double X(double x)=>62+520*(x-xmin)/(xmax-xmin);
+        double Y(double y)=>344-286*(y-ymin)/(ymax-ymin);
+        var clip="unit2-graph-"+((uint)Model.Title.GetHashCode()).ToString("x8");
+        var palette=new[]{"#2563eb","#b91c1c","#047857","#7c3aed","#a16207","#0369a1"};
+        var labels=Model.Rows.Select(r=>r.Label).Distinct().ToArray();
+        <div dir="ltr" style="max-width:760px">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" role="img" aria-label="@Model.Description" style="width:100%;height:auto">
+                <title>@Model.Title</title><desc>@Model.Description</desc>
+                <defs><clipPath id="@clip"><rect x="62" y="58" width="520" height="286"/></clipPath></defs>
+                @for(int t=0;t<=5;t++)
+                {
+                    double xx=xmin+t*(xmax-xmin)/5,yy=ymin+t*(ymax-ymin)/5;
+                    <line x1="@X(xx)" x2="@X(xx)" y1="58" y2="344" stroke="currentColor" stroke-opacity=".15"/>
+                    <line x1="62" x2="582" y1="@Y(yy)" y2="@Y(yy)" stroke="currentColor" stroke-opacity=".15"/>
+                    <text x="@X(xx)" y="362" text-anchor="middle" fill="currentColor" font-size="12">@xx.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)</text>
+                    <text x="54" y="@(Y(yy)+4)" text-anchor="end" fill="currentColor" font-size="12">@yy.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)</text>
+                }
+                <rect x="62" y="58" width="520" height="286" stroke="currentColor" fill="none"/>
+                <g clip-path="@($"url(#{clip})")">
+                    @if(xmin<=0&&xmax>=0)
+                    {
+                        <line x1="@X(0)" x2="@X(0)" y1="58" y2="344" stroke="currentColor" stroke-width="1.7"/>
+                    }
+                    @if(ymin<=0&&ymax>=0)
+                    {
+                        <line x1="62" x2="582" y1="@Y(0)" y2="@Y(0)" stroke="currentColor" stroke-width="1.7"/>
+                    }
+                    @foreach(var row in Model.Rows)
+                    {
+                        if(row.Cells.Count<3||row.Cells.Count%2!=1||row.Cells.Count>1001)continue;
+                        string kind=row.Cells[0];
+                        if(kind is not ("curve" or "points" or "open" or "closed" or "region" or "dashed"))continue;
+                        var pts=new List<(double X,double Y)>();
+                        bool valid=true;
+                        for(int j=1;j+1<row.Cells.Count;j+=2)
+                        {
+                            if(!Number(row.Cells[j],out var xx)||!Number(row.Cells[j+1],out var yy)){valid=false;break;}
+                            pts.Add((X(xx),Y(yy)));
+                        }
+                        if(!valid)continue;
+                        var color=palette[Array.IndexOf(labels,row.Label)%palette.Length];
+                        var coords=string.Join(" ",pts.Select(q=>FormattableString.Invariant($"{q.X},{q.Y}")));
+                        if(kind=="region"&&pts.Count>=3)
+                        {
+                            <polygon points="@coords" fill="@color" fill-opacity=".19"/>
+                        }
+                        else if(kind is "curve" or "dashed")
+                        {
+                            <polyline points="@coords" stroke="@color" stroke-width="2.4" fill="none" stroke-dasharray="@(kind=="dashed"?"6 4":"none")"/>
+                        }
+                        else
+                        {
+                            foreach(var q in pts)
+                            {
+                                <circle cx="@q.X" cy="@q.Y" r="5" stroke="@color" stroke-width="2" fill="@(kind=="open"?"white":color)"/>
+                            }
+                        }
+                    }
+                </g>
+                <text x="322" y="390" font-size="14" text-anchor="middle" fill="currentColor">@(Model.Items.ElementAtOrDefault(0)??"x")</text>
+                <text x="65" y="39" font-size="14" fill="currentColor">@(Model.Items.ElementAtOrDefault(1)??"y")</text>
+            </svg>
+            <div style="display:flex;flex-wrap:wrap;gap:12px" dir="rtl">
+                @foreach(var label in labels)
+                {
+                    <span><span style="display:inline-block;width:12px;height:4px;background:@palette[Array.IndexOf(labels,label)%palette.Length]"></span> @label</span>
+                }
+            </div>
         </div>
     }
     else if (Model.Kind == RichLessonVisualKind.CoordinatePlane)
