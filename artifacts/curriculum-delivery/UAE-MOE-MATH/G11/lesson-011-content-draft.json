@@ -1,0 +1,4330 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-011",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:05",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "الدوال الخاصة",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "A_C_IN_PROGRESS",
+  "objectives": [
+    "كتابة وتمثيل الدوال متعددة التعريف بيانيًا",
+    "كتابة وتمثيل الدوال الدرجية ودوال القيمة المطلقة"
+  ],
+  "sections": [
+    {
+      "title": "الدالة متعددة التعريف",
+      "text": "تتكون من صيغ مختلفة، كل صيغة محددة على جزء من المجال. ترسم كل قاعدة على جزئها فقط. النقطة المغلقة تعني أن الحد داخل المجال، والمفتوحة تعني أنه خارجه. قد توجد فجوات وقفزات؛ يجب ألا يعطي أي مدخل مخرجين مختلفين.",
+      "example": "f(x)=x−1 إذا x<0، وx+2 إذا x≥0؛ عند الصفر f(0)=2 فقط."
+    },
+    {
+      "title": "المجال والمدى من الفروع",
+      "text": "المجال اتحاد مجالات الفروع، والمدى اتحاد قيم المخرجات التي تحققها الفروع. لنقل مجال فرع y=mx+b إلى المدى، احسب قيم الحدين وانقل الشمول؛ إذا m سالب فاعكس الترتيب، وإذا m=0 فالمدى نقطة واحدة حتى لو كان الفرع غير محدود.",
+      "example": "y=−2x+3 عند 0<x≤2 يعطي [−1,3)."
+    },
+    {
+      "title": "كتابة القاعدة من الرسم",
+      "text": "اقرأ كل قطعة أو شعاع منفصلًا، وحدد ميله ومقطعه من نقطتين، ثم اكتب شرط x بحسب مواضع النهايات المفتوحة والمغلقة. إذا كان الفرع أفقيًا فقاعدته ثابتة. لا تستنتج وجود قيم بين فروع منفصلة.",
+      "example": "قطعة تمر بـ(1,3) و(3,5) والنهايتان مغلقتان: f(x)=x+2، 1≤x≤3."
+    },
+    {
+      "title": "الدالة الدرجية وأكبر عدد صحيح",
+      "text": "الدالة الدرجية ثابتة على كل فترة من مجموعة فترات. الرمز ⌊x⌋ يعني أكبر عدد صحيح أقل من x أو يساويه، وليس أقرب عدد صحيح. لكل n∈ℤ، ⌊x⌋=n عندما n≤x<n+1. المجال الحقيقي والمدى ℤ؛ التحجيم الرأسي والإزاحة قد يغيران مجموعة المخرجات الصحيحة.",
+      "example": "⌊3.25⌋=3؛ ⌊−4.6⌋=−5."
+    },
+    {
+      "title": "الدالة الأصلية للقيمة المطلقة",
+      "text": "f(x)=|x| تساوي −x عندما x<0 وx عندما x≥0. رسمها V رأسه (0,0)، مجالها ℝ، ومداها [0,∞)، وليس لها قيم سالبة. في a|bx+c|+d، b≠0 وa≠0، الرأس (−c/b,d). إذا a موجب تفتح لأعلى، وإذا سالب تفتح لأسفل، ومقدار الميل على جانبي الرأس |ab|.",
+      "example": "f(x)=−2|x−3|+5 رأسها (3,5)، مداها (−∞,5]."
+    },
+    {
+      "title": "اختيار نموذج واقعي",
+      "text": "عند الرسوم على أي جزء من وحدة زمنية نستعمل التقريب إلى الأعلى، وعند الدفع عن الصناديق المكتملة فقط نستعمل التقريب إلى الأسفل. وتستخدم قاعدة متعددة التعريف عند تغير المعدل أو بلوغ سقف. حدّد المقصود بالحدود ووحدة المتغير قبل بناء الرسم.",
+      "example": "رسم تكلفة أول ساعة 40 ثم 25 لكل ساعة إضافية أو جزء منها: T(x)=40+25(⌈x⌉−1) عندما x>0."
+    },
+    {
+      "title": "العلاقات والتداخل في التعريف",
+      "text": "لا تمثل علاقة |y|=g(x) دالة في x إذا كان g(x)>0 عند بعض المدخلات، لأن y يأخذ قيمتين متقابلتين. إذا كانت شروط الفروع متداخلة فتحقق من اتفاق المخرجات؛ التعارض يجعل العلاقة ليست دالة.",
+      "example": "x=|y| مجالها x≥0 ومدى y جميع الحقيقيات، لكنها ليست دالة y في x."
+    }
+  ],
+  "items": [
+    {
+      "id": "Q1",
+      "sourceElementId": "G11-011-T2-Q1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={-2 إذا x≤-3؛ x إذا -3<x<3؛ −x+7 إذا x≥3}، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=(−∞,4]",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع ℝ؛ اتحاد مداها (−∞,4].",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 0,
+      "nativeVisuals": [
+        14
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 0,
+            "b": -2,
+            "l": null,
+            "h": -3,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 1,
+            "b": 0,
+            "l": -3,
+            "h": 3,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": -1,
+            "b": 7,
+            "l": 3,
+            "h": null,
+            "lc": true,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "(−∞,4]"
+      },
+      "nativeExampleIndex": 10
+    },
+    {
+      "id": "Q2",
+      "sourceElementId": "G11-011-T2-Q2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={9 إذا x≤-2؛ 2x إذا -2<x<3؛ −x-5 إذا x≥3}، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=(−∞,-8]∪(-4,6)∪{9}",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع ℝ؛ اتحاد مداها (−∞,-8]∪(-4,6)∪{9}.",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 0,
+      "nativeVisuals": [
+        15
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 0,
+            "b": 9,
+            "l": null,
+            "h": -2,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 2,
+            "b": 0,
+            "l": -2,
+            "h": 3,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": -1,
+            "b": -5,
+            "l": 3,
+            "h": null,
+            "lc": true,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "(−∞,-8]∪(-4,6)∪{9}"
+      },
+      "nativeExampleIndex": 11
+    },
+    {
+      "id": "Q3",
+      "sourceElementId": "G11-011-T2-Q3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={5 إذا x≤-4؛ −x+4 إذا -4<x<-1؛ 0.5x+0.5 إذا x≥-1}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "5 إذا x≤-4؛ −x+4 إذا -4<x<-1؛ 0.5x+0.5 إذا x≥-1"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 0,
+      "nativeVisuals": [
+        16
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 0,
+            "b": 5,
+            "l": null,
+            "h": -4,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": -1,
+            "b": 4,
+            "l": -4,
+            "h": -1,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 0.5,
+            "b": 0.5,
+            "l": -1,
+            "h": null,
+            "lc": true,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 12
+    },
+    {
+      "id": "Q4",
+      "sourceElementId": "G11-011-T2-Q4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={x+3 إذا x<-1؛ -2 إذا -1≤x≤3؛ -2x+11 إذا x>3}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "x+3 إذا x<-1؛ -2 إذا -1≤x≤3؛ -2x+11 إذا x>3"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 1,
+      "nativeVisuals": [
+        17
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 1,
+            "b": 3,
+            "l": null,
+            "h": -1,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 0,
+            "b": -2,
+            "l": -1,
+            "h": 3,
+            "lc": true,
+            "hc": true
+          },
+          {
+            "m": -2,
+            "b": 11,
+            "l": 3,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "(−∞,5)"
+      },
+      "nativeExampleIndex": 13
+    },
+    {
+      "id": "Q5",
+      "sourceElementId": "G11-011-T2-Q5",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "أقل عدد عروض مسرحية",
+      "prompt": "مسرح يتسع لـ200 شخص في العرض. ارسم دالة عدد العروض الأدنى اللازمة لعدد تذاكر x بين 1 و1000.",
+      "answer": "n(x)=⌈x/200⌉؛ x عدد صحيح موجب",
+      "steps": [
+        "1–200 تذكرة تتطلب عرضًا؛ 201–400 عرضين.",
+        "التمثيل الدقيق نقاط صحيحة على درجات؛ التذاكر لا تقبل الكسور."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 2,
+      "nativeVisuals": [
+        18
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "بناء النموذج",
+        "الحدود الصحيحة",
+        "التمثيل"
+      ],
+      "mathematics": null,
+      "nativeExampleIndex": 14
+    },
+    {
+      "id": "Q6",
+      "sourceElementId": "G11-011-T2-Q6",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=-3⌊x⌋ وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R={3n | n∈ℤ}",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيم الناتجة تأخذ شكل -3n+0 حيث n صحيح.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.floor_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        19
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": -3,
+        "b": 1,
+        "c": 0,
+        "d": 0,
+        "nested": false,
+        "range": "{3n | n∈ℤ}"
+      },
+      "nativeExampleIndex": 15
+    },
+    {
+      "id": "Q7",
+      "sourceElementId": "G11-011-T2-Q7",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=⌊x-4⌋ وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=ℤ",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيم الناتجة تأخذ شكل 1n+0 حيث n صحيح.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.floor_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        20
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": 1,
+        "b": 1,
+        "c": -4,
+        "d": 0,
+        "nested": false,
+        "range": "ℤ"
+      },
+      "nativeExampleIndex": 16
+    },
+    {
+      "id": "Q8",
+      "sourceElementId": "G11-011-T2-Q8",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|-4x|، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[0,∞)؛ الرأس (0,0)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=0.",
+        "الميلان على جانبي الرأس -4 و4.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        21
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": -4,
+        "c": 0,
+        "d": 0,
+        "h": 0,
+        "k": 0,
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 17
+    },
+    {
+      "id": "Q9",
+      "sourceElementId": "G11-011-T2-Q9",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=3|x|، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[0,∞)؛ الرأس (0,0)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=0.",
+        "الميلان على جانبي الرأس -3 و3.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        22
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 3,
+        "b": 1,
+        "c": 0,
+        "d": 0,
+        "h": 0,
+        "k": 0,
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 18
+    },
+    {
+      "id": "Q10",
+      "sourceElementId": "G11-011-T2-Q10",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|x+5|، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[0,∞)؛ الرأس (-5,0)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=-5، y=0.",
+        "الميلان على جانبي الرأس -1 و1.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        23
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 1,
+        "c": 5,
+        "d": 0,
+        "h": -5,
+        "k": 0,
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 19
+    },
+    {
+      "id": "Q11",
+      "sourceElementId": "G11-011-T2-Q11",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|-3x|+5، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[5,∞)؛ الرأس (0,5)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=5.",
+        "الميلان على جانبي الرأس -3 و3.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        24
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": -3,
+        "c": 0,
+        "d": 5,
+        "h": 0,
+        "k": 5,
+        "range": "[5,∞)"
+      },
+      "nativeExampleIndex": 20
+    },
+    {
+      "id": "Q12",
+      "sourceElementId": "G11-011-T2-Q12",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={-2x إذا x≤-5؛ x إذا 0<x≤4؛ 9 إذا x>4}، وحدد المجال والمدى.",
+      "answer": "D=(−∞,-5]∪(0,∞)؛ R=(0,4]∪{9}∪[10,∞)",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع (−∞,-5]∪(0,∞)؛ اتحاد مداها (0,4]∪{9}∪[10,∞).",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 1,
+      "nativeVisuals": [
+        25
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": -2,
+            "b": 0,
+            "l": null,
+            "h": -5,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 1,
+            "b": 0,
+            "l": 0,
+            "h": 4,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 0,
+            "b": 9,
+            "l": 4,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "(−∞,-5]∪(0,∞)",
+        "range": "(0,4]∪{9}∪[10,∞)"
+      },
+      "nativeExampleIndex": 21
+    },
+    {
+      "id": "Q13",
+      "sourceElementId": "G11-011-T2-Q13",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={2x إذا x≤-5؛ 4 إذا -5<x≤3؛ -2x+1 إذا x>5}، وحدد المجال والمدى.",
+      "answer": "D=(−∞,3]∪(5,∞)؛ R=(−∞,-9)∪{4}",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع (−∞,3]∪(5,∞)؛ اتحاد مداها (−∞,-9)∪{4}.",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 2,
+      "nativeVisuals": [
+        26
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 2,
+            "b": 0,
+            "l": null,
+            "h": -5,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 0,
+            "b": 4,
+            "l": -5,
+            "h": 3,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": -2,
+            "b": 1,
+            "l": 5,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "(−∞,3]∪(5,∞)",
+        "range": "(−∞,-9)∪{4}"
+      },
+      "nativeExampleIndex": 22
+    },
+    {
+      "id": "Q14",
+      "sourceElementId": "G11-011-T2-Q14",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={2x+2 إذا x<-5؛ x إذا -5≤x≤3؛ -2 إذا x>3}، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=(−∞,-8)∪[-5,3]",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع ℝ؛ اتحاد مداها (−∞,-8)∪[-5,3].",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 0,
+      "nativeVisuals": [
+        27
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 2,
+            "b": 2,
+            "l": null,
+            "h": -5,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 1,
+            "b": 0,
+            "l": -5,
+            "h": 3,
+            "lc": true,
+            "hc": true
+          },
+          {
+            "m": 0,
+            "b": -2,
+            "l": 3,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "(−∞,-8)∪[-5,3]"
+      },
+      "nativeExampleIndex": 23
+    },
+    {
+      "id": "Q15",
+      "sourceElementId": "G11-011-T2-Q15",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={-3 إذا x<-5؛ x-2 إذا -1≤x≤4؛ 2x-16 إذا x>7}، وحدد المجال والمدى.",
+      "answer": "D=(−∞,-5)∪[-1,4]∪(7,∞)؛ R=[-3,∞)",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع (−∞,-5)∪[-1,4]∪(7,∞)؛ اتحاد مداها [-3,∞).",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 3,
+      "nativeVisuals": [
+        28
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 0,
+            "b": -3,
+            "l": null,
+            "h": -5,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 1,
+            "b": -2,
+            "l": -1,
+            "h": 4,
+            "lc": true,
+            "hc": true
+          },
+          {
+            "m": 2,
+            "b": -16,
+            "l": 7,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "(−∞,-5)∪[-1,4]∪(7,∞)",
+        "range": "[-3,∞)"
+      },
+      "nativeExampleIndex": 24
+    },
+    {
+      "id": "Q16",
+      "sourceElementId": "G11-011-T2-Q16",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={−x-3 إذا x≤-2؛ x+1 إذا -2<x≤2؛ -5 إذا x>5}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "−x-3 إذا x≤-2؛ x+1 إذا -2<x≤2؛ -5 إذا x>5"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 3,
+      "nativeVisuals": [
+        29
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": -1,
+            "b": -3,
+            "l": null,
+            "h": -2,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 1,
+            "b": 1,
+            "l": -2,
+            "h": 2,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 0,
+            "b": -5,
+            "l": 5,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "(−∞,2]∪(5,∞)",
+        "range": "{-5}∪[-1,∞)"
+      },
+      "nativeExampleIndex": 25
+    },
+    {
+      "id": "Q17",
+      "sourceElementId": "G11-011-T2-Q17",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={-7 إذا x≤-6؛ 0.25x+2 إذا -4≤x≤4؛ 5 إذا x>6}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "-7 إذا x≤-6؛ 0.25x+2 إذا -4≤x≤4؛ 5 إذا x>6"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 3,
+      "nativeVisuals": [
+        30
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 0,
+            "b": -7,
+            "l": null,
+            "h": -6,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 0.25,
+            "b": 2,
+            "l": -4,
+            "h": 4,
+            "lc": true,
+            "hc": true
+          },
+          {
+            "m": 0,
+            "b": 5,
+            "l": 6,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "(−∞,-6]∪[-4,4]∪(6,∞)",
+        "range": "{-7}∪[1,3]∪{5}"
+      },
+      "nativeExampleIndex": 26
+    },
+    {
+      "id": "Q18",
+      "sourceElementId": "G11-011-T2-Q18",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={-8 إذا x<-5؛ x+4 إذا 0≤x≤3؛ x-2 إذا x>6}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "-8 إذا x<-5؛ x+4 إذا 0≤x≤3؛ x-2 إذا x>6"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 3,
+      "nativeVisuals": [
+        31
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 0,
+            "b": -8,
+            "l": null,
+            "h": -5,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 1,
+            "b": 4,
+            "l": 0,
+            "h": 3,
+            "lc": true,
+            "hc": true
+          },
+          {
+            "m": 1,
+            "b": -2,
+            "l": 6,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "(−∞,-5)∪[0,3]∪(6,∞)",
+        "range": "{-8}∪[4,∞)"
+      },
+      "nativeExampleIndex": 27
+    },
+    {
+      "id": "Q19",
+      "sourceElementId": "G11-011-T2-Q19",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={9 إذا x≤-1؛ 2x إذا 4≤x≤6؛ x-7 إذا x>7}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "9 إذا x≤-1؛ 2x إذا 4≤x≤6؛ x-7 إذا x>7"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 3,
+      "nativeVisuals": [
+        32
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 0,
+            "b": 9,
+            "l": null,
+            "h": -1,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 2,
+            "b": 0,
+            "l": 4,
+            "h": 6,
+            "lc": true,
+            "hc": true
+          },
+          {
+            "m": 1,
+            "b": -7,
+            "l": 7,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "(−∞,-1]∪[4,6]∪(7,∞)",
+        "range": "(0,∞)"
+      },
+      "nativeExampleIndex": 28
+    },
+    {
+      "id": "Q20",
+      "sourceElementId": "G11-011-T2-Q20",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=⌊x⌋-5 وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=ℤ",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيم الناتجة تأخذ شكل 1n-5 حيث n صحيح.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.floor_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        33
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": 1,
+        "b": 1,
+        "c": 0,
+        "d": -5,
+        "nested": false,
+        "range": "ℤ"
+      },
+      "nativeExampleIndex": 29
+    },
+    {
+      "id": "Q21",
+      "sourceElementId": "G11-011-T2-Q21",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=⌊4x⌋-7 وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=ℤ",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيم الناتجة تأخذ شكل 1n-7 حيث n صحيح.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.floor_profile",
+      "variantMode": 2,
+      "nativeVisuals": [
+        34
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": 1,
+        "b": 4,
+        "c": 0,
+        "d": -7,
+        "nested": false,
+        "range": "ℤ"
+      },
+      "nativeExampleIndex": 30
+    },
+    {
+      "id": "Q22",
+      "sourceElementId": "G11-011-T2-Q22",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=⌊3x+1⌋ وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=ℤ",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيم الناتجة تأخذ شكل 1n+0 حيث n صحيح.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.floor_profile",
+      "variantMode": 2,
+      "nativeVisuals": [
+        35
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": 1,
+        "b": 3,
+        "c": 1,
+        "d": 0,
+        "nested": false,
+        "range": "ℤ"
+      },
+      "nativeExampleIndex": 31
+    },
+    {
+      "id": "Q23",
+      "sourceElementId": "G11-011-T2-Q23",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=3⌊0.5x+3⌋ وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R={3n | n∈ℤ}",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيم الناتجة تأخذ شكل 3n+0 حيث n صحيح.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.floor_profile",
+      "variantMode": 3,
+      "nativeVisuals": [
+        36
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": 3,
+        "b": 0.5,
+        "c": 3,
+        "d": 0,
+        "nested": false,
+        "range": "{3n | n∈ℤ}"
+      },
+      "nativeExampleIndex": 32
+    },
+    {
+      "id": "Q24",
+      "sourceElementId": "G11-011-T2-Q24",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|x-6|، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[0,∞)؛ الرأس (6,0)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=6، y=0.",
+        "الميلان على جانبي الرأس -1 و1.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        37
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 1,
+        "c": -6,
+        "d": 0,
+        "h": 6,
+        "k": 0,
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 33
+    },
+    {
+      "id": "Q25",
+      "sourceElementId": "G11-011-T2-Q25",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|x+3|، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[0,∞)؛ الرأس (-3,0)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=-3، y=0.",
+        "الميلان على جانبي الرأس -1 و1.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        38
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 1,
+        "c": 3,
+        "d": 0,
+        "h": -3,
+        "k": 0,
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 34
+    },
+    {
+      "id": "Q26",
+      "sourceElementId": "G11-011-T2-Q26",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|3x|-7، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[-7,∞)؛ الرأس (0,-7)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=-7.",
+        "الميلان على جانبي الرأس -3 و3.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        39
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 3,
+        "c": 0,
+        "d": -7,
+        "h": 0,
+        "k": -7,
+        "range": "[-7,∞)"
+      },
+      "nativeExampleIndex": 35
+    },
+    {
+      "id": "Q27",
+      "sourceElementId": "G11-011-T2-Q27",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|-2x|+4، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[4,∞)؛ الرأس (0,4)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=4.",
+        "الميلان على جانبي الرأس -2 و2.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        40
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": -2,
+        "c": 0,
+        "d": 4,
+        "h": 0,
+        "k": 4,
+        "range": "[4,∞)"
+      },
+      "nativeExampleIndex": 36
+    },
+    {
+      "id": "Q28",
+      "sourceElementId": "G11-011-T2-Q28",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=3|x-3|+5، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[5,∞)؛ الرأس (3,5)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=3، y=5.",
+        "الميلان على جانبي الرأس -3 و3.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        41
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 3,
+        "b": 1,
+        "c": -3,
+        "d": 5,
+        "h": 3,
+        "k": 5,
+        "range": "[5,∞)"
+      },
+      "nativeExampleIndex": 37
+    },
+    {
+      "id": "Q29",
+      "sourceElementId": "G11-011-T2-Q29",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=-2|0.5x+1|-3، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=(−∞,-3]؛ الرأس (-2,-3)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=-2، y=-3.",
+        "الميلان على جانبي الرأس 1 و-1.",
+        "يفتح الرسم لأسفل؛ المدى ينتهي عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 3,
+      "nativeVisuals": [
+        42
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": -2,
+        "b": 0.5,
+        "c": 1,
+        "d": -3,
+        "h": -2,
+        "k": -3,
+        "range": "(−∞,-3]"
+      },
+      "nativeExampleIndex": 38
+    },
+    {
+      "id": "Q30a",
+      "sourceElementId": "G11-011-T2-Q30a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نوع دالة ذات سقف مساهمة",
+      "prompt": "يتبرع شخص بمبلغ x، وتطابق جهة تبرعه حتى 120 AED. ما نوع دالة إجمالي التبرعات؟",
+      "answer": "دالة متعددة التعريف خطية على فرعين",
+      "steps": [
+        "معدل التغير 2 قبل السقف و1 بعده."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 4,
+      "nativeVisuals": [],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 39
+    },
+    {
+      "id": "Q30b",
+      "sourceElementId": "G11-011-T2-Q30b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "بناء ورسم نموذج المساهمة",
+      "prompt": "اكتب الدالة وارسمها للنموذج السابق.",
+      "answer": "F(x)=2x إذا 0≤x≤120؛ x+120 إذا x>120",
+      "steps": [
+        "المساهمة min(x,120).",
+        "الفرعان يتفقان عند 120."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 4,
+      "nativeVisuals": [
+        43
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "كتابة الفرعين",
+        "الرسم"
+      ],
+      "mathematics": null,
+      "nativeExampleIndex": 40
+    },
+    {
+      "id": "Q31a",
+      "sourceElementId": "G11-011-T2-Q31a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "دالة فرق سرعة مطلق",
+      "prompt": "عداد يقرأ 65 km/h؛ اكتب دالة الفرق عن السرعة الفعلية a.",
+      "answer": "D(a)=|a−65|",
+      "steps": [
+        "الفرق المطلوب غير سالب."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 5,
+      "nativeVisuals": [],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 41
+    },
+    {
+      "id": "Q31b",
+      "sourceElementId": "G11-011-T2-Q31b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المجال المناسب للسرعة",
+      "prompt": "حدد المجال الفيزيائي المناسب لدالة الفرق.",
+      "answer": "a≥0",
+      "steps": [
+        "السرعة مقدار غير سالب؛ لا نفترض حدًا أعلى غير معطى."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 5,
+      "nativeVisuals": [],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 42
+    },
+    {
+      "id": "Q31c",
+      "sourceElementId": "G11-011-T2-Q31c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 110,
+          "printedPage": 309,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 119,
+          "printedPage": 97,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمثيل فرق السرعة",
+      "prompt": "مثّل D(a)=|a−65| على المجال المناسب.",
+      "answer": "رأس (65,0)؛ فرع هابط ثم صاعد؛ a≥0",
+      "steps": [
+        "ارسم من a=0 إلى 65 ثم إلى اليمين."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 5,
+      "nativeVisuals": [
+        44
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 43
+    },
+    {
+      "id": "Q32a",
+      "sourceElementId": "G11-011-T2-Q32a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف نموذج أجرة متدرجة",
+      "prompt": "إذا كان السعر ثابتًا لكل شريحة زمنية في جدول الأجرة المرتبط، فما نوع الدالة؟",
+      "answer": "دالة درجية",
+      "steps": [
+        "السعر لا يتغير داخل الشريحة."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 3,
+      "nativeVisuals": [
+        45
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 44
+    },
+    {
+      "id": "Q32b",
+      "sourceElementId": "G11-011-T2-Q32b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة ورسم دالة أجرة",
+      "prompt": "بفرض أن الرسوم تخص كل مدة حتى الحد الأعلى، اكتب الدالة ومثلها من الجدول المرتبط.",
+      "answer": "7 إذا 0<x≤0.5؛ 11 إذا 0.5<x≤1؛ 18 إذا 1<x≤2؛ 26 إذا 2<x≤24",
+      "steps": [
+        "لا تستنبط رسومًا خارج اليوم من الجدول.",
+        "كل طرف أيمن مشمول."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 3,
+      "nativeVisuals": [
+        45,
+        46
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تفسير الجدول",
+        "كتابة الفروع",
+        "الرسم"
+      ],
+      "mathematics": null,
+      "nativeExampleIndex": 45
+    },
+    {
+      "id": "Q33",
+      "sourceElementId": "G11-011-T2-Q33",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج دالة قيمة مطلقة من الرسم",
+      "prompt": "اكتب معادلة دالة القيمة المطلقة من الرسم المرتبط، باستعمال الرأس والميل.",
+      "answer": "f(x)=0.5|x|+1",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=1.",
+        "الميلان على جانبي الرأس -0.5 و0.5.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_rule",
+      "variantMode": 0,
+      "nativeVisuals": [
+        47
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة الرأس",
+        "قراءة نقطة وميل",
+        "كتابة المعادلة"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 0.5,
+        "c": 0,
+        "d": 1,
+        "h": 0,
+        "k": 1,
+        "range": "[1,∞)"
+      },
+      "nativeExampleIndex": 46
+    },
+    {
+      "id": "Q34",
+      "sourceElementId": "G11-011-T2-Q34",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج دالة قيمة مطلقة من الرسم",
+      "prompt": "اكتب معادلة دالة القيمة المطلقة من الرسم المرتبط، باستعمال الرأس والميل.",
+      "answer": "f(x)=|x+3|-3",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=-3، y=-3.",
+        "الميلان على جانبي الرأس -1 و1.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_rule",
+      "variantMode": 1,
+      "nativeVisuals": [
+        48
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة الرأس",
+        "قراءة نقطة وميل",
+        "كتابة المعادلة"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 1,
+        "c": 3,
+        "d": -3,
+        "h": -3,
+        "k": -3,
+        "range": "[-3,∞)"
+      },
+      "nativeExampleIndex": 47
+    },
+    {
+      "id": "Q35",
+      "sourceElementId": "G11-011-T2-Q35",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=|⌊0.5x⌋| وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R={0,1,2,…}",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيمة المطلقة لقيم صحيحة تمتد في الاتجاهين تعطي الأعداد الصحيحة غير السالبة.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_floor",
+      "variantMode": 0,
+      "nativeVisuals": [
+        49
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": 1,
+        "b": 0.5,
+        "c": 0,
+        "d": 0,
+        "nested": true,
+        "range": "{0,1,2,…}"
+      },
+      "nativeExampleIndex": 48
+    },
+    {
+      "id": "Q36",
+      "sourceElementId": "G11-011-T2-Q36",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة أكبر عدد صحيح وتحديد مداها",
+      "prompt": "مثّل f(x)=|⌊3x⌋| وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R={0,1,2,…}",
+      "steps": [
+        "احسب أكبر عدد صحيح لا يتجاوز المدخل الداخلي؛ عند −2.3 تكون القيمة −3.",
+        "القيمة المطلقة لقيم صحيحة تمتد في الاتجاهين تعطي الأعداد الصحيحة غير السالبة.",
+        "ارسم درجة أفقية لكل مجال؛ انتبه إلى النهايات."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_floor",
+      "variantMode": 1,
+      "nativeVisuals": [
+        50
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم درجات مع نقاط مفتوحة ومغلقة",
+        "المجال الحقيقي",
+        "المدى المتقطع"
+      ],
+      "mathematics": {
+        "k": 1,
+        "b": 3,
+        "c": 0,
+        "d": 0,
+        "nested": true,
+        "range": "{0,1,2,…}"
+      },
+      "nativeExampleIndex": 49
+    },
+    {
+      "id": "Q37",
+      "sourceElementId": "G11-011-T2-Q37",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "جمع الدالة الدرجية والخطية والقيمة المطلقة في تعريف متسق",
+      "prompt": "مثّل g(x)={⌊x⌋ إذا x<−3؛ x+2 إذا −3≤x≤4؛ −|x| إذا x>4} وحدد المجال والمدى. اشرح لماذا لا يجوز وضع الحد الأخير x>2 مع بقاء الشرط الأوسط كما هو.",
+      "answer": "D=ℝ؛ R=(−∞,−4]∪[−1,6]؛ التعريف المتداخل يعطي مخرجين لبعض x.",
+      "steps": [
+        "الفرع الأول مخرجاته أعداد صحيحة ≤−4؛ عند x<−3 توجد القيمة −4.",
+        "الفرع الثالث x>4 يعطي (−∞,−4)؛ اتحاده مع −4 يعطي (−∞,−4].",
+        "الأوسط [-1,6]. إذا استعملنا x>2 فإن x=3 يعطي 5 و−3."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 3,
+      "nativeVisuals": [
+        51
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم الدرجات والخط والقيمة المطلقة",
+        "المجال",
+        "اتحاد المدى",
+        "تفسير تعارض شروط المصدر"
+      ],
+      "mathematics": null,
+      "nativeExampleIndex": 50
+    },
+    {
+      "id": "Q38",
+      "sourceElementId": "G11-011-T2-Q38",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم قطع قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل h(x)={−|x| إذا x<−5؛ |x| إذا −5≤x≤3؛ |−x| إذا x>3} وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=(−∞,−5)∪[0,∞)",
+      "steps": [
+        "الفرع الأول y=x<−5.",
+        "الأوسط يعطي [0,5]، والثالث (3,∞).",
+        "اتحادها كما في الإجابة."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 3,
+      "nativeVisuals": [
+        52
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "رسم",
+        "مجال",
+        "مدى"
+      ],
+      "mathematics": null,
+      "nativeExampleIndex": 51
+    },
+    {
+      "id": "Q39a",
+      "sourceElementId": "G11-011-T2-Q39a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "جدول قيم دالتين",
+      "prompt": "أنشئ جدولًا لـ f(x)=|x|−3 وg(x)=|2x| عند الأعداد الصحيحة من −4 إلى 4.",
+      "answer": "قيم الجدول المرتبط؛ عند x=0: f=−3، g=0",
+      "steps": [
+        "عوّض كل مدخل، وحافظ على ترتيب الأعمدة."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        53
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 52
+    },
+    {
+      "id": "Q39b",
+      "sourceElementId": "G11-011-T2-Q39b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمثيل دالتين منفصلتين",
+      "prompt": "مثّل الدالتين على مقياس مناسب.",
+      "answer": "رأس f عند (0,−3)، ورأس g عند (0,0).",
+      "steps": [
+        "مثّل نقاط الجدول؛ كل فرع مستقيم."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        54
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 53
+    },
+    {
+      "id": "Q39c",
+      "sourceElementId": "G11-011-T2-Q39c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب ميول القواطع",
+      "prompt": "احسب ميول الدالتين بين نقطتين متتاليتين يسار الصفر ويمينه.",
+      "answer": "f: −1 يسارًا و1 يمينًا؛ g: −2 يسارًا و2 يمينًا",
+      "steps": [
+        "فرق y على فرق x في كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 0,
+      "nativeVisuals": [],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 54
+    },
+    {
+      "id": "Q39d",
+      "sourceElementId": "G11-011-T2-Q39d",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تعميم علاقة الميلين",
+      "prompt": "كيف يرتبط ميل فرعي دالة القيمة المطلقة؟",
+      "answer": "متساويان في القيمة المطلقة ومتعاكسان في الإشارة.",
+      "steps": [
+        "تماثل الفرعين حول المستقيم الرأسي المار بالرأس."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        54
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 55
+    },
+    {
+      "id": "Q40",
+      "sourceElementId": "G11-011-T2-Q40",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "بناء علاقة قيمة مطلقة ذات مجال غير سالب ومدى حقيقي",
+      "prompt": "أنشئ علاقة قيمة مطلقة مجالها x≥0 ومداها جميع الأعداد الحقيقية.",
+      "answer": "x=|y|؛ ليست دالة y في x",
+      "steps": [
+        "لكل x>0 يوجد y=x أو y=−x.",
+        "كل عدد حقيقي y يحقق العلاقة عند x=|y|."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_relation",
+      "variantMode": 0,
+      "nativeVisuals": [
+        55
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 56
+    },
+    {
+      "id": "Q41",
+      "sourceElementId": "G11-011-T2-Q41",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم علاقة قيمة مطلقة في متغيرين",
+      "prompt": "مثّل |y|=2|x+2|−4.",
+      "answer": "D=(−∞,−4]∪[0,∞)؛ R=ℝ؛ ليست دالة y في x",
+      "steps": [
+        "يجب أن يكون 2|x+2|−4≥0.",
+        "عند كل x مسموح، y=±(2|x+2|−4).",
+        "ارسم الفرعين على كل جزء من المجال."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_relation",
+      "variantMode": 1,
+      "nativeVisuals": [
+        56
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 57
+    },
+    {
+      "id": "Q42",
+      "sourceElementId": "G11-011-T2-Q42",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "مثال مضاد لتعميم عن دالة أكبر عدد صحيح",
+      "prompt": "هل ⌊x⌋ يساوي تقريب x إلى أقرب عدد صحيح لكل x غير صحيح؟ أعط مثالًا مضادًا.",
+      "answer": "خطأ؛ ⌊2.8⌋=2 بينما الأقرب 3.",
+      "steps": [
+        "أكبر عدد صحيح لا يتجاوز x يختلف عن التقريب المعتاد."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 58
+    },
+    {
+      "id": "Q43",
+      "sourceElementId": "G11-011-T2-Q43",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "بناء دالة قيمة مطلقة تحقق قيمة معلومة",
+      "prompt": "اكتب دالة قيمة مطلقة تحقق f(6)=−4.",
+      "answer": "مثال: f(x)=|x−6|−4",
+      "steps": [
+        "عند x=6 يصبح ما داخل القيمة المطلقة صفرًا."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 59
+    },
+    {
+      "id": "Q44",
+      "sourceElementId": "G11-011-T2-Q44",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 111,
+          "printedPage": 310,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 120,
+          "printedPage": 98,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تفسير نمذجة متعددة التعريف",
+      "prompt": "كيف تمثل الدوال متعددة التعريف مسائل الحياة بدقة؟",
+      "answer": "تسمح بتغيير القاعدة عند تغير معدل أو رسم أو حد فاصل.",
+      "steps": [
+        "مثال رسوم إصلاح الساعات أو مطابقة التبرعات؛ حدد الشمول عند الحد."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 60
+    },
+    {
+      "id": "Q45",
+      "sourceElementId": "G11-011-T2-Q45",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "أوجد قاعدة الحد النوني للجدول (2,8)،(4,14)،(6,20)،(8,26).",
+      "answer": "y=3n+2",
+      "steps": [
+        "فرق 6 لكل زيادتين، ثم المقطع 2."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        57
+      ],
+      "assessmentRoute": "STANDARDIZED_TRANSFER_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 61
+    },
+    {
+      "id": "Q46",
+      "sourceElementId": "G11-011-T2-Q46",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "في حل 4(x+3)=x+3: 1)4x+12=x+3؛ 2)3x+12=3؛ 3)3x=15؛ 4)x=5. ما أول خطأ؟",
+      "answer": "الخطوة 3؛ الصحيح 3x=−9 ثم x=−3",
+      "steps": [
+        "اطرح 12 من الطرفين."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "STANDARDIZED_TRANSFER_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 62
+    },
+    {
+      "id": "Q47",
+      "sourceElementId": "G11-011-T2-Q47",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "12 عددًا صحيحًا متتاليًا؛ مجموع الستة الأولى 351. مجموع الستة الأخيرة؟ اختر 351،357،381،387.",
+      "answer": "387",
+      "steps": [
+        "كل حد في النصف الأخير يزيد 6 عن نظيره، فالمجموع يزيد 36."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "STANDARDIZED_TRANSFER_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 63
+    },
+    {
+      "id": "Q48",
+      "sourceElementId": "G11-011-T2-Q48",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "لأي دالة f(−3/4)≠−1؟ A:4x/3؛ B:|−4x/3|؛ C:⌊x⌋؛ D:⌊4x/3⌋؛ E:−|4x/3|.",
+      "answer": "B",
+      "steps": [
+        "A,C,D,E تعطي −1؛ B تعطي 1."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "STANDARDIZED_TRANSFER_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 64
+    },
+    {
+      "id": "Q49",
+      "sourceElementId": "G11-011-T2-Q49",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "في بيانات افتراضية، إقليم أ 352000 مشارك رياضي، يزيد عن إقليم ب بـ16000. اكتب معادلة وأوجد عدد ب.",
+      "answer": "n+16000=352000؛ n=336000",
+      "steps": [
+        "اطرح 16000."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        58
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 65
+    },
+    {
+      "id": "Q50",
+      "sourceElementId": "G11-011-T2-Q50",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "اكتب مستقيمًا يمر بـ(−5,−2) ومتعامدًا مع y=−3x+1.",
+      "answer": "y=x/3−1/3",
+      "steps": [
+        "المقلوب السالب 1/3؛ b=−2+5/3."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 66
+    },
+    {
+      "id": "Q51",
+      "sourceElementId": "G11-011-T2-Q51",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "اكتب مستقيمًا يمر بـ(5,0) وموازيًا لـ4x+2y=8.",
+      "answer": "y=−2x+10",
+      "steps": [
+        "الميل −2."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 67
+    },
+    {
+      "id": "Q52",
+      "sourceElementId": "G11-011-T2-Q52",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "اكتب مستقيمًا يمر بالأصل ومتعامدًا مع 3x−4y=12.",
+      "answer": "y=−4x/3",
+      "steps": [
+        "ميل المرجع 3/4؛ المقلوب السالب −4/3."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 68
+    },
+    {
+      "id": "Q53",
+      "sourceElementId": "G11-011-T2-Q53",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "إذا f(x)=−3x+5، أوجد f(2c).",
+      "answer": "−6c+5",
+      "steps": [
+        "عوّض 2c."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 69
+    },
+    {
+      "id": "Q54",
+      "sourceElementId": "G11-011-T2-Q54",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "إذا g(x)=−x²، أوجد g(a+2).",
+      "answer": "−a²−4a−4",
+      "steps": [
+        "وسّع −(a+2)²."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 70
+    },
+    {
+      "id": "Q55",
+      "sourceElementId": "G11-011-T2-Q55",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "إذا h(x)=−2x²−5x+8، أوجد h(5).",
+      "answer": "−67",
+      "steps": [
+        "−50−25+8."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 71
+    },
+    {
+      "id": "G1-Q56",
+      "sourceElementId": "G11-011-T2-G1-Q56",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "هل المستطيلان بأبعاد 24×8 و30×10 متشابهان؟",
+      "answer": "نعم؛ 24/30=8/10=4/5",
+      "steps": [
+        "النسب المتناظرة متساوية."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        59
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 72
+    },
+    {
+      "id": "Q56",
+      "sourceElementId": "G11-011-T2-Q56",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "printedItem": 56
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "printedItem": 57
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "مثّل y=−0.5x+7 بيانيًا.",
+      "answer": "ميل -0.5 ومقطع 7.",
+      "steps": [
+        "اختر نقطتين من المعادلة وارسم المستقيم."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        60
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 73
+    },
+    {
+      "id": "Q57",
+      "sourceElementId": "G11-011-T2-Q57",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "printedItem": 57
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "printedItem": 58
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "مثّل y=3x/2+3 بيانيًا.",
+      "answer": "ميل 1.5 ومقطع 3.",
+      "steps": [
+        "اختر نقطتين من المعادلة وارسم المستقيم."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        61
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 74
+    },
+    {
+      "id": "Q58",
+      "sourceElementId": "G11-011-T2-Q58",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 112,
+          "printedPage": 311,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "printedItem": 58
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 121,
+          "printedPage": 99,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "printedItem": 59
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة تراكمية أو انتقالية",
+      "prompt": "مثّل 8x+4y=36 بيانيًا.",
+      "answer": "ميل -2 ومقطع 9.",
+      "steps": [
+        "اختر نقطتين من المعادلة وارسم المستقيم."
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        62
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "actions": [],
+      "mathematics": null,
+      "nativeExampleIndex": 75
+    }
+  ],
+  "guidedExamples": [
+    {
+      "id": "EX1",
+      "sourceElementId": "G11-011-T2-EX1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 106,
+          "printedPage": 305,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 115,
+          "printedPage": 93,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={x-1 إذا x<-2؛ x+4 إذا x≥-2}، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=(−∞,-3)∪[2,∞)",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع ℝ؛ اتحاد مداها (−∞,-3)∪[2,∞).",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 0,
+      "nativeVisuals": [
+        3
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 1,
+            "b": -1,
+            "l": null,
+            "h": -2,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 1,
+            "b": 4,
+            "l": -2,
+            "h": null,
+            "lc": true,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "(−∞,-3)∪[2,∞)"
+      },
+      "nativeExampleIndex": 0
+    },
+    {
+      "id": "G1",
+      "sourceElementId": "G11-011-T2-G1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 106,
+          "printedPage": 305,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 115,
+          "printedPage": 93,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "رسم دالة متعددة التعريف وتحديد المجال والمدى",
+      "prompt": "مثّل الدالة f(x)={x+3 إذا x<0؛ x إذا x≥0}، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=ℝ",
+      "steps": [
+        "ارسم كل صيغة على مجالها فقط؛ لا تصل الفروع عبر فجوة.",
+        "اتحاد مجالات الفروع ℝ؛ اتحاد مداها ℝ.",
+        "تحقق من شمول الحدود وإشارة ميل كل فرع."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "variantMode": 1,
+      "nativeVisuals": [
+        4
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "تمثيل الفروع",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 1,
+            "b": 3,
+            "l": null,
+            "h": 0,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 1,
+            "b": 0,
+            "l": 0,
+            "h": null,
+            "lc": true,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "ℝ"
+      },
+      "nativeExampleIndex": 1
+    },
+    {
+      "id": "EX2",
+      "sourceElementId": "G11-011-T2-EX2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 107,
+          "printedPage": 306,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 116,
+          "printedPage": 94,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={2x+2 إذا x<1؛ −x+3 إذا 1≤x≤3؛ 4 إذا x>3}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "2x+2 إذا x<1؛ −x+3 إذا 1≤x≤3؛ 4 إذا x>3"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 0,
+      "nativeVisuals": [
+        5
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 2,
+            "b": 2,
+            "l": null,
+            "h": 1,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": -1,
+            "b": 3,
+            "l": 1,
+            "h": 3,
+            "lc": true,
+            "hc": true
+          },
+          {
+            "m": 0,
+            "b": 4,
+            "l": 3,
+            "h": null,
+            "lc": false,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "(−∞,4]"
+      },
+      "nativeExampleIndex": 2
+    },
+    {
+      "id": "G2A",
+      "sourceElementId": "G11-011-T2-G2A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 107,
+          "printedPage": 306,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 116,
+          "printedPage": 94,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={-0.5x-1 إذا x≤-2؛ 3 إذا -2<x<2؛ 3x-2 إذا x≥2}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "-0.5x-1 إذا x≤-2؛ 3 إذا -2<x<2؛ 3x-2 إذا x≥2"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 1,
+      "nativeVisuals": [
+        6
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": -0.5,
+            "b": -1,
+            "l": null,
+            "h": -2,
+            "lc": false,
+            "hc": true
+          },
+          {
+            "m": 0,
+            "b": 3,
+            "l": -2,
+            "h": 2,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": 3,
+            "b": -2,
+            "l": 2,
+            "h": null,
+            "lc": true,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 3
+    },
+    {
+      "id": "G2B",
+      "sourceElementId": "G11-011-T2-G2B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 107,
+          "printedPage": 306,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 116,
+          "printedPage": 94,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "كتابة دالة متعددة التعريف من رسم",
+      "prompt": "اكتب قاعدة كل فرع وحدوده من الرسم المرتبط، وحدد مجال كل فرع.",
+      "answer": "f(x)={3x إذا x<-1؛ −x+1 إذا -1≤x<3؛ −x+8 إذا x≥3}",
+      "steps": [
+        "اقرأ نقطتين من كل فرع ثم احسب الميل والمقطع.",
+        "اقرأ الدوائر المفتوحة والمغلقة وحدد شرط كل فرع.",
+        "3x إذا x<-1؛ −x+1 إذا -1≤x<3؛ −x+8 إذا x≥3"
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.piecewise_rule",
+      "variantMode": 2,
+      "nativeVisuals": [
+        7
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "قراءة نقاط الرسم",
+        "كتابة قواعد الفروع",
+        "تحديد حدود كل فرع"
+      ],
+      "mathematics": {
+        "branches": [
+          {
+            "m": 3,
+            "b": 0,
+            "l": null,
+            "h": -1,
+            "lc": false,
+            "hc": false
+          },
+          {
+            "m": -1,
+            "b": 1,
+            "l": -1,
+            "h": 3,
+            "lc": true,
+            "hc": false
+          },
+          {
+            "m": -1,
+            "b": 8,
+            "l": 3,
+            "h": null,
+            "lc": true,
+            "hc": false
+          }
+        ],
+        "domain": "ℝ",
+        "range": "(−∞,5]"
+      },
+      "nativeExampleIndex": 4
+    },
+    {
+      "id": "EX3",
+      "sourceElementId": "G11-011-T2-EX3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 108,
+          "printedPage": 307,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 117,
+          "printedPage": 95,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "نموذج تكلفة درجية لأي جزء من الساعة",
+      "prompt": "مركز إصلاح يتقاضى 45 AED عن أول ساعة أو جزء منها و30 عن كل ساعة إضافية أو جزء منها. أنشئ جدولًا ورسمًا لخمس ساعات.",
+      "answer": "T(x)=45+30(⌈x⌉−1)، x>0؛ 45،75،105،135،165",
+      "steps": [
+        "أول فترة 0<x≤1؛ كل زيادة إلى ساعة جديدة تزيد 30.",
+        "الطرف الأيسر مفتوح والأيمن مغلق."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 0,
+      "nativeVisuals": [
+        8,
+        9
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "بناء جدول",
+        "رسم الدرجات",
+        "تفسير حدود التكلفة"
+      ],
+      "mathematics": null,
+      "nativeExampleIndex": 5
+    },
+    {
+      "id": "G3",
+      "sourceElementId": "G11-011-T2-G3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 108,
+          "printedPage": 307,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 117,
+          "printedPage": 95,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "الدفع مقابل الصناديق المكتملة",
+      "prompt": "يدفع مركز إعادة تدوير 6 AED لكل صندوق مكتمل ولا يدفع عن الجزء. ارسم P(x) لعدد الصناديق أو أجزائها.",
+      "answer": "P(x)=6⌊x⌋، x≥0",
+      "steps": [
+        "من 0 حتى أقل من 1: صفر؛ من 1 حتى أقل من 2: 6.",
+        "الحد الأيسر مشمول."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.step_context",
+      "variantMode": 1,
+      "nativeVisuals": [
+        10
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "النموذج",
+        "الرسم"
+      ],
+      "mathematics": null,
+      "nativeExampleIndex": 6
+    },
+    {
+      "id": "EX4",
+      "sourceElementId": "G11-011-T2-EX4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|2x|-3، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[-3,∞)؛ الرأس (0,-3)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=-3.",
+        "الميلان على جانبي الرأس -2 و2.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 0,
+      "nativeVisuals": [
+        11
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 2,
+        "c": 0,
+        "d": -3,
+        "h": 0,
+        "k": -3,
+        "range": "[-3,∞)"
+      },
+      "nativeExampleIndex": 7
+    },
+    {
+      "id": "G4A",
+      "sourceElementId": "G11-011-T2-G4A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=|x-3|، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[0,∞)؛ الرأس (3,0)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=3، y=0.",
+        "الميلان على جانبي الرأس -1 و1.",
+        "يفتح الرسم لأعلى؛ المدى يبدأ عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 1,
+      "nativeVisuals": [
+        12
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": 1,
+        "b": 1,
+        "c": -3,
+        "d": 0,
+        "h": 3,
+        "k": 0,
+        "range": "[0,∞)"
+      },
+      "nativeExampleIndex": 8
+    },
+    {
+      "id": "G4B",
+      "sourceElementId": "G11-011-T2-G4B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 109,
+          "printedPage": 308,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 118,
+          "printedPage": 96,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "رسم دالة قيمة مطلقة وتحديد المجال والمدى",
+      "prompt": "مثّل f(x)=−|x|+2، وحدد المجال والمدى.",
+      "answer": "D=ℝ؛ R=(−∞,2]؛ الرأس (0,2)",
+      "steps": [
+        "الرأس عند bx+c=0؛ x=0، y=2.",
+        "الميلان على جانبي الرأس 1 و-1.",
+        "يفتح الرسم لأسفل؛ المدى ينتهي عند قيمة الرأس."
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l05.absolute_profile",
+      "variantMode": 2,
+      "nativeVisuals": [
+        13
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "actions": [
+        "الرسم",
+        "المجال",
+        "المدى"
+      ],
+      "mathematics": {
+        "a": -1,
+        "b": 1,
+        "c": 0,
+        "d": 2,
+        "h": 0,
+        "k": 2,
+        "range": "(−∞,2]"
+      },
+      "nativeExampleIndex": 9
+    }
+  ],
+  "coolDown": {
+    "prompt": "للدالة f(x)=−2|x−1|+4، حدد الرأس والمدى. ثم احسب ⌊−2.3⌋.",
+    "answer": "الرأس (1,4)؛ المدى (−∞,4]؛ ⌊−2.3⌋=−3",
+    "steps": [
+      "داخل القيمة المطلقة صفر عند x=1.",
+      "المعامل الخارجي سالب فيفتح الرسم لأسفل.",
+      "أكبر صحيح لا يتجاوز −2.3 هو −3."
+    ]
+  },
+  "sourceBodyPages": [
+    {
+      "book": "T2",
+      "physical": "106–112",
+      "printed": "305–311"
+    },
+    {
+      "book": "G1",
+      "physical": "115–121",
+      "printed": "93–99"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "sourceReviewNotes": [
+    "All 14 body pages visually reviewed; T2 113/G1 122 start the next lesson's exploration 5-6/2-6 and are excluded here. G1-only rectangle similarity Q56 retained; G1 Q57–59 correspond to T2 Q56–58. Both source Q37 have overlapping middle and last intervals (3<x≤5); original valid counterpart explicitly explains the overlap with a counterexample; not silently copied. Intro tax table replaced with explicitly fictional tier model. Source graph functions reconstructed with original mathematics. Source atomic ledger, exact families and canonical pack binding pending."
+  ],
+  "instructionVisuals": {
+    "tax": 0,
+    "floorConcept": 1,
+    "absConcept": 2
+  },
+  "nativeWorkedExampleCount": 77,
+  "nativeVisualCount": 63,
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED"
+}
