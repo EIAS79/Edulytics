@@ -1,0 +1,4979 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-012",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:06",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "تحليل التمثيلات البيانية للدوال والعلاقات",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "A_C_IN_PROGRESS",
+  "sourceBodyPages": [
+    {
+      "book": "M3",
+      "physical": "103–113",
+      "printed": "707–717"
+    }
+  ],
+  "objectives": [
+    "استخدام الرسوم لتقدير قيم الدوال والمجال والمدى والتقاطعات والأصفار",
+    "استكشاف التناظر وتحديد الدوال الفردية والزوجية"
+  ],
+  "sections": [
+    {
+      "title": "تقدير قيم الدوال من الرسم",
+      "text": "الرسم هو مجموعة نقاط (x,f(x)). لتقدير f(c) اتبع الخط الرأسي x=c إلى المنحنى ثم اقرأ الإحداثي الرأسي. لتقدير المدخلات التي تحقق f(x)=k اتبع الخط الأفقي y=k واقرأ الإحداثيات الأفقية لجميع التقاطعات في المجال. الرسم تقديري؛ تحقق بالقاعدة عندما تكون معطاة، ولا تفترض أن النافذة تعرض المنحنى كاملًا.",
+      "example": "إذا f(x)=|x|+3 فإن f(−2)=5، وقد نجد قيمتين للمدخل عندما f(x)=5."
+    },
+    {
+      "title": "المجال والمدى من الرسم",
+      "text": "المجال إسقاط الرسم على محور x، والمدى إسقاطه على محور y. الدائرة المفتوحة تستبعد تلك النقطة فقط، والمغلقة تشملها، والسهم يدل على امتداد. قد تتحقق القيمة الرأسية المستبعدة عند مدخل آخر؛ افحص الرسم كله. اكتب اتحاد الفترات والنقاط المنفردة عند الفجوات، واللانهاية لا تشمل.",
+      "example": "منحنى y=(x−2)²−3 مجاله ℝ ومداه [−3,∞)."
+    },
+    {
+      "title": "التقاطعات والأصفار",
+      "text": "التقاطع الرأسي (0,f(0)) يوجد فقط إذا كان 0 في المجال. الأصفار جذور f(x)=0، وهي الإحداثيات الأفقية لنقاط تقاطع الرسم مع محور x، سواء قطعه المنحنى أو لامسه. لا تُعد أصفار المقام جذورًا للدالة، وافحص الجذور في التعبير الأصلي.",
+      "example": "f(x)=(x−4)² له صفر مكرر 4، ومقطع رأسي 16."
+    },
+    {
+      "title": "اختبارات التناظر للعلاقات",
+      "text": "التناظر حول محور x يقابل (x,y) بـ(x,−y)، وحول محور y يقابلها بـ(−x,y)، وحول الأصل يقابلها بـ(−x,−y). يمكن لعلاقة أن تحقق أكثر من نوع. في الاختبار الجبري استبدل الإحداثيات في المعادلة، وتأكد من تكافؤ العلاقة على مجالها، لا من تطابق شكل جزئي للرسم فقط.",
+      "example": "x²+y²=16 متناظرة حول المحورين والأصل؛ xy=6 متناظرة حول الأصل فقط."
+    },
+    {
+      "title": "الدوال الزوجية والفردية",
+      "text": "يجب أن يكون المجال متناظرًا حول الصفر. الدالة الزوجية تحقق f(−x)=f(x) لكل x، وتناظرها حول y. الدالة الفردية تحقق f(−x)=−f(x)، وتناظرها حول الأصل. إذا كان المجال غير متناظر، أو فشل الاختباران، فهي ليست أيًا منهما. الدالة الصفرية على مجال متناظر تحقق الشرطين.",
+      "example": "x⁴+3 زوجية؛ x³−3x فردية؛ x²+x ليست أيًا منهما."
+    },
+    {
+      "title": "النماذج والمجال المناسب",
+      "text": "في سياق الزمن أو القياس حدّد وحدات المحاور والمجال المعطى. قد لا تكون القيمة الجبرية خارج مدة الرصد ذات معنى عملي. قارِن التقدير البياني بالتعويض أو الحل العددي، وميّز قيمة عظمى على مجال محدد من عظمى على جميع الأعداد.",
+      "example": "نموذج P(t) على [0,12] لا يعطي مبررًا للتنبؤ بعد 12 دون بيانات إضافية."
+    },
+    {
+      "title": "السلوك قرب نقاط الاستبعاد",
+      "text": "لا تعوّض قيمة تجعل المقام صفرًا. لبحث سلوك الدالة قرب قيمة مستبعدة، استخدم قيمًا متقاربة من الجانبين، وافصل فروع الرسم. قد تتجه القيم إلى جهتين مختلفتين أو تزداد دون حد؛ لا يعوض ذلك عن عدم تعريف الدالة عند النقطة.",
+      "example": "f(x)=1/(x−3): عند 2.99 القيمة −100، وعند 3.01 القيمة 100؛ x=3 مستبعد."
+    }
+  ],
+  "items": [
+    {
+      "id": "Q1",
+      "sourceElementId": "G11-012-M3-Q1",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير قيمة دالة والتحقق جبريًا",
+      "prompt": "استعمل الرسم الأصلي للدالة f(x)=60−4√x لتقدير f(4)، f(9)، f(16) ثم تحقّق من القاعدة.",
+      "answer": "52؛ 48؛ 44",
+      "steps": [
+        "حدد المدخل على محور x، وانتقل رأسيًا حتى الرسم ثم اقرأ الارتفاع.",
+        "عوّض كل مدخل في القاعدة؛ القيمة غير معرّفة عند مدخل خارج المجال.",
+        "القيم بالترتيب: 52؛ 48؛ 44."
+      ],
+      "actions": [
+        "تقدير f(4) من الرسم",
+        "تحقق جبري عند 4",
+        "تقدير f(9) من الرسم",
+        "تحقق جبري عند 9",
+        "تقدير f(16) من الرسم",
+        "تحقق جبري عند 16"
+      ],
+      "nativeVisuals": [
+        0
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 22
+    },
+    {
+      "id": "Q2",
+      "sourceElementId": "G11-012-M3-Q2",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير قيمة دالة والتحقق جبريًا",
+      "prompt": "استعمل الرسم الأصلي للدالة f(x)=x³−3x²+2 لتقدير f(-2)، f(1)، f(4) ثم تحقّق من القاعدة.",
+      "answer": "−18؛ 0؛ 18",
+      "steps": [
+        "حدد المدخل على محور x، وانتقل رأسيًا حتى الرسم ثم اقرأ الارتفاع.",
+        "عوّض كل مدخل في القاعدة؛ القيمة غير معرّفة عند مدخل خارج المجال.",
+        "القيم بالترتيب: −18؛ 0؛ 18."
+      ],
+      "actions": [
+        "تقدير f(-2) من الرسم",
+        "تحقق جبري عند -2",
+        "تقدير f(1) من الرسم",
+        "تحقق جبري عند 1",
+        "تقدير f(4) من الرسم",
+        "تحقق جبري عند 4"
+      ],
+      "nativeVisuals": [
+        1
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 23
+    },
+    {
+      "id": "Q3",
+      "sourceElementId": "G11-012-M3-Q3",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير قيمة دالة والتحقق جبريًا",
+      "prompt": "استعمل الرسم الأصلي للدالة f(x)=|x|+3 لتقدير f(-7)، f(-2)، f(0) ثم تحقّق من القاعدة.",
+      "answer": "10؛ 5؛ 3",
+      "steps": [
+        "حدد المدخل على محور x، وانتقل رأسيًا حتى الرسم ثم اقرأ الارتفاع.",
+        "عوّض كل مدخل في القاعدة؛ القيمة غير معرّفة عند مدخل خارج المجال.",
+        "القيم بالترتيب: 10؛ 5؛ 3."
+      ],
+      "actions": [
+        "تقدير f(-7) من الرسم",
+        "تحقق جبري عند -7",
+        "تقدير f(-2) من الرسم",
+        "تحقق جبري عند -2",
+        "تقدير f(0) من الرسم",
+        "تحقق جبري عند 0"
+      ],
+      "nativeVisuals": [
+        2
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 24
+    },
+    {
+      "id": "Q4",
+      "sourceElementId": "G11-012-M3-Q4",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير قيمة دالة والتحقق جبريًا",
+      "prompt": "استعمل الرسم الأصلي للدالة f(x)=−4 إذا x<2؛ x−1 إذا x≥2 لتقدير f(-5)، f(2)، f(8) ثم تحقّق من القاعدة.",
+      "answer": "−4؛ 1؛ 7",
+      "steps": [
+        "حدد المدخل على محور x، وانتقل رأسيًا حتى الرسم ثم اقرأ الارتفاع.",
+        "عوّض كل مدخل في القاعدة؛ القيمة غير معرّفة عند مدخل خارج المجال.",
+        "القيم بالترتيب: −4؛ 1؛ 7."
+      ],
+      "actions": [
+        "تقدير f(-5) من الرسم",
+        "تحقق جبري عند -5",
+        "تقدير f(2) من الرسم",
+        "تحقق جبري عند 2",
+        "تقدير f(8) من الرسم",
+        "تحقق جبري عند 8"
+      ],
+      "nativeVisuals": [
+        3
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 25
+    },
+    {
+      "id": "Q5",
+      "sourceElementId": "G11-012-M3-Q5",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير قيمة دالة والتحقق جبريًا",
+      "prompt": "استعمل الرسم الأصلي للدالة f(x)=(x−2)/x لتقدير f(-2)، f(0.5)، f(0) ثم تحقّق من القاعدة.",
+      "answer": "2؛ −3؛ غير معرّفة",
+      "steps": [
+        "حدد المدخل على محور x، وانتقل رأسيًا حتى الرسم ثم اقرأ الارتفاع.",
+        "عوّض كل مدخل في القاعدة؛ القيمة غير معرّفة عند مدخل خارج المجال.",
+        "القيم بالترتيب: 2؛ −3؛ غير معرّفة."
+      ],
+      "actions": [
+        "تقدير f(-2) من الرسم",
+        "تحقق جبري عند -2",
+        "تقدير f(0.5) من الرسم",
+        "تحقق جبري عند 0.5",
+        "تقدير f(0) من الرسم",
+        "تحقق جبري عند 0"
+      ],
+      "nativeVisuals": [
+        4
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 26
+    },
+    {
+      "id": "Q6",
+      "sourceElementId": "G11-012-M3-Q6",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير قيمة دالة والتحقق جبريًا",
+      "prompt": "استعمل الرسم الأصلي للدالة f(x)=(x−2)/x² لتقدير f(-1)، f(1.5)، f(2) ثم تحقّق من القاعدة.",
+      "answer": "−3؛ −2/9؛ 0",
+      "steps": [
+        "حدد المدخل على محور x، وانتقل رأسيًا حتى الرسم ثم اقرأ الارتفاع.",
+        "عوّض كل مدخل في القاعدة؛ القيمة غير معرّفة عند مدخل خارج المجال.",
+        "القيم بالترتيب: −3؛ −2/9؛ 0."
+      ],
+      "actions": [
+        "تقدير f(-1) من الرسم",
+        "تحقق جبري عند -1",
+        "تقدير f(1.5) من الرسم",
+        "تحقق جبري عند 1.5",
+        "تقدير f(2) من الرسم",
+        "تحقق جبري عند 2"
+      ],
+      "nativeVisuals": [
+        5
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 5,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 27
+    },
+    {
+      "id": "Q7",
+      "sourceElementId": "G11-012-M3-Q7",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير نموذج رباعي وعكس القراءة",
+      "prompt": "R(t)=0.0005t⁴−0.02t³+0.35t²+2t+32، 0≤t≤16. قدّر من الرسم R(0)،R(6)،R(12)؛ تحقق بالتعويض. قدّر السنة التي تبلغ فيها R مقدار R(8).",
+      "answer": "32؛ 52.928؛ 82.208 ألف طن؛ نحو 2008 (R(8)=62.208).",
+      "steps": [
+        "المدخل t عدد السنوات بعد 2000.",
+        "اقرأ ارتفاع المنحنى عند كل مدخل ثم احسب كثير الحدود.",
+        "اقرأ تقاطع الخط الأفقي عند القيمة المطلوبة؛ النموذج متزايد على المجال."
+      ],
+      "actions": [
+        "ثلاث قراءات من الرسم",
+        "ثلاثة تعويضات",
+        "عكس القراءة إلى سنة"
+      ],
+      "nativeVisuals": [
+        6
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_context",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 28
+    },
+    {
+      "id": "Q8",
+      "sourceElementId": "G11-012-M3-Q8",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نموذج تربيعي وتحديد زمن من قيمة",
+      "prompt": "W(t)=8t²−6t+450، 0≤t≤30. قدّر الاستهلاك في 1995، واحسبه، ثم قدّر متى يصل إلى W(25)=5300 مليون لتر.",
+      "answer": "2160 مليون لتر؛ 2005.",
+      "steps": [
+        "1995 يقابل t=15؛ 8×225−90+450=2160.",
+        "حل W(t)=5300؛ الجذر المقبول t=25، والآخر سالب خارج المجال.",
+        "1980+25=2005."
+      ],
+      "actions": [
+        "تقدير الاستهلاك",
+        "التحقق الجبري",
+        "تقدير السنة",
+        "تأكيد الجذر"
+      ],
+      "nativeVisuals": [
+        7
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_context",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 29
+    },
+    {
+      "id": "Q9",
+      "sourceElementId": "G11-012-M3-Q9",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "من منحنى y=2+√|x| أوجد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[2,∞)",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال ℝ والمدى [2,∞)."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        8
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 30
+    },
+    {
+      "id": "Q10",
+      "sourceElementId": "G11-012-M3-Q10",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "من منحنى y=(x²−4)²/4−3 أوجد المجال والمدى.",
+      "answer": "D=ℝ؛ R=[−3,∞)",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال ℝ والمدى [−3,∞)."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        9
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 31
+    },
+    {
+      "id": "Q11",
+      "sourceElementId": "G11-012-M3-Q11",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "اقرأ مجال المنحنى ومداه من الرسم المحدود.",
+      "answer": "D=(−4,4]؛ R=[−1,5]",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال (−4,4] والمدى [−1,5]."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        10
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 32
+    },
+    {
+      "id": "Q12",
+      "sourceElementId": "G11-012-M3-Q12",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "حدد مجال الرسم ومداه، وراع الفجوة الرأسية.",
+      "answer": "D=(−∞,8]؛ R={−2}∪(0,∞)",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال (−∞,8] والمدى {−2}∪(0,∞)."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        11
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 33
+    },
+    {
+      "id": "Q13",
+      "sourceElementId": "G11-012-M3-Q13",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "استخرج المجال والمدى من الرسم المتعرج.",
+      "answer": "D=[−6,6]؛ R=[−5,5]",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال [−6,6] والمدى [−5,5]."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        12
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 34
+    },
+    {
+      "id": "Q14",
+      "sourceElementId": "G11-012-M3-Q14",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 109,
+          "printedPage": 713,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "استخرج المجال والمدى للرسم ذو السهم الأيسر والطرف الأيمن المغلق.",
+      "answer": "D=(−∞,7]؛ R=[−4,∞)",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال (−∞,7] والمدى [−4,∞)."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        13
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 35
+    },
+    {
+      "id": "Q15",
+      "sourceElementId": "G11-012-M3-Q15",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة مجالات ومديات وأربع قيم من منحنيات مقارنة",
+      "prompt": "أربعة منحنيات لعينات افتراضية على −100≤t≤100. أوجد مجال ومدى كل منحنى، وقدّر الطاقة عند 0°C.",
+      "answer": "المجال لكل منها [−100,100]؛ المديات أ:{2}؛ ب:[0.6,1.8]؛ ج:[0.3,1.5]؛ د:[0.2,1.3]؛ عند الصفر 2،1.2،1.5،0.4.",
+      "steps": [
+        "إسقاط كل منحنى على المحورين.",
+        "عند t=0 اقرأ تقاطع كل سلسلة مع المحور الرأسي."
+      ],
+      "actions": [
+        "المجال والمدى لكل عينة",
+        "القراءات الأربع عند الصفر"
+      ],
+      "nativeVisuals": [
+        14
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 36
+    },
+    {
+      "id": "Q16",
+      "sourceElementId": "G11-012-M3-Q16",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=√(x−2)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: لا يوجد؛ الأصفار: 2",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع لا يوجد، والأصفار 2."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        15
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 37
+    },
+    {
+      "id": "Q17",
+      "sourceElementId": "G11-012-M3-Q17",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=x(x−3)(x+1)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 0؛ الأصفار: −1،0،3",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 0، والأصفار −1،0،3."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        16
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 38
+    },
+    {
+      "id": "Q18",
+      "sourceElementId": "G11-012-M3-Q18",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=∛x، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 0؛ الأصفار: 0",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 0، والأصفار 0."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        17
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 39
+    },
+    {
+      "id": "Q19",
+      "sourceElementId": "G11-012-M3-Q19",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=√(x+4)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 2؛ الأصفار: −4",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 2، والأصفار −4."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        18
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 40
+    },
+    {
+      "id": "Q20",
+      "sourceElementId": "G11-012-M3-Q20",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(x−4)²، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 16؛ الأصفار: 4 (جذر مكرر)",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 16، والأصفار 4 (جذر مكرر)."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        19
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 41
+    },
+    {
+      "id": "Q21",
+      "sourceElementId": "G11-012-M3-Q21",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=2x²−x−3، ثم احسبها جبريًا.",
+      "answer": "مقطع y: −3؛ الأصفار: −1،3/2",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع −3، والأصفار −1،3/2."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        20
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 42
+    },
+    {
+      "id": "Q22",
+      "sourceElementId": "G11-012-M3-Q22",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(x+2)³، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 8؛ الأصفار: −2",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 8، والأصفار −2."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        21
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 5,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 43
+    },
+    {
+      "id": "Q23",
+      "sourceElementId": "G11-012-M3-Q23",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(x+4)(x+1)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 4؛ الأصفار: −4،−1",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 4، والأصفار −4،−1."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        22
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 44
+    },
+    {
+      "id": "Q24",
+      "sourceElementId": "G11-012-M3-Q24",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة x²+4y²=36 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "x وy والأصل",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "كل تغيير إشارة يبقي المربعات كما هي.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        23
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 45
+    },
+    {
+      "id": "Q25",
+      "sourceElementId": "G11-012-M3-Q25",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة x=y²−2 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "محور x فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "استبدال y بـ−y لا يغير المعادلة.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        24
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 46
+    },
+    {
+      "id": "Q26",
+      "sourceElementId": "G11-012-M3-Q26",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة x=−2y وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "الأصل فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "استبدال x,y معًا بسالبيهما يبقي المعادلة مكافئة.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        25
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 47
+    },
+    {
+      "id": "Q27",
+      "sourceElementId": "G11-012-M3-Q27",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة 4x²−9y²=36 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "x وy والأصل",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "كل متغير يظهر بمربع.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        26
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 48
+    },
+    {
+      "id": "Q28",
+      "sourceElementId": "G11-012-M3-Q28",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة y=x³/4 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "الأصل فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "f(−x)=−f(x).",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        27
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 49
+    },
+    {
+      "id": "Q29",
+      "sourceElementId": "G11-012-M3-Q29",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة y=−8/x وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "الأصل فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "−8/(−x)=−(−8/x).",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        28
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 50
+    },
+    {
+      "id": "Q30",
+      "sourceElementId": "G11-012-M3-Q30",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة y=x³−2x²+3x−5 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "لا تناظر من الأنواع الثلاثة",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "الثابت والحد الزوجي يمنعان تناظر الأصل، والحد الفردي يمنع تناظر y.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        29
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 51
+    },
+    {
+      "id": "Q31",
+      "sourceElementId": "G11-012-M3-Q31",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة y=x⁴−6x² وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "محور y فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "جميع القوى زوجية، وليست الدالة صفرية.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        30
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 52
+    },
+    {
+      "id": "Q32",
+      "sourceElementId": "G11-012-M3-Q32",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة 9(y+3)²−4(x−2)²=36 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "لا تناظر حول x أو y أو الأصل",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "المركز (2,−3)؛ ليس الأصل، ومحورا التناظر مزاحان.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        31
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 53
+    },
+    {
+      "id": "Q33",
+      "sourceElementId": "G11-012-M3-Q33",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة (y−4)²+4x²=16 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "محور y فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "تغيير إشارة x يبقي المعادلة؛ إشارة y حول الصفر لا تبقيها.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        32
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 54
+    },
+    {
+      "id": "Q34",
+      "sourceElementId": "G11-012-M3-Q34",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=x²+4x+8، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست زوجية ولا فردية",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "الحد الخطي يغيّر إشارته والثابت لا يتغير."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        33
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 55
+    },
+    {
+      "id": "Q35",
+      "sourceElementId": "G11-012-M3-Q35",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=−3x³+4x−5، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست أيًا منهما",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "حد ثابت غير صفري مع حدود فردية."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        34
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 56
+    },
+    {
+      "id": "Q36",
+      "sourceElementId": "G11-012-M3-Q36",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=√(x+5)، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست أيًا منهما",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "المجال [−5,∞) غير متناظر حول الصفر."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        35
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 57
+    },
+    {
+      "id": "Q37",
+      "sourceElementId": "G11-012-M3-Q37",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=√(x²−4)، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "المجال متناظر، وf(−x)=f(x)."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        36
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 58
+    },
+    {
+      "id": "Q38",
+      "sourceElementId": "G11-012-M3-Q38",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=3x، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "فردية؛ الأصل",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "f(−x)=−3x=−f(x)."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        37
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 59
+    },
+    {
+      "id": "Q39",
+      "sourceElementId": "G11-012-M3-Q39",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=|x|³، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "|−x|³=|x|³."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        38
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 60
+    },
+    {
+      "id": "Q40",
+      "sourceElementId": "G11-012-M3-Q40",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=(x+3)/(x−2)، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست أيًا منهما",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "المجال يستبعد 2 دون −2."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        39
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 61
+    },
+    {
+      "id": "Q41",
+      "sourceElementId": "G11-012-M3-Q41",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 110,
+          "printedPage": 714,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=x²/(x+2)، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست أيًا منهما",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "المجال يستبعد −2 دون 2."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        40
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 62
+    },
+    {
+      "id": "Q42",
+      "sourceElementId": "G11-012-M3-Q42",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقدير قيم من رسم دون قاعدة معطاة",
+      "prompt": "اقرأ من الرسم f(−2)، f(−6)، f(0).",
+      "answer": "−4؛ −8؛ غير معرّفة",
+      "steps": [
+        "عند −2 يتقاطع العمود مع القطعة اليسرى عند −4.",
+        "النقطة عند −6 مغلقة؛ x=0 غير مشمول."
+      ],
+      "actions": [
+        "قراءة كل قيمة",
+        "تمييز المدخل المستبعد"
+      ],
+      "nativeVisuals": [
+        48
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 6,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 63
+    },
+    {
+      "id": "Q43",
+      "sourceElementId": "G11-012-M3-Q43",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة منحنى بمجال محدود يسارًا",
+      "prompt": "قدّر g(−8)،g(−6)،g(−3) من الرسم.",
+      "answer": "غير معرّفة؛ 1؛ 2",
+      "steps": [
+        "الرسم يبدأ عند −7؛ لا تقاطع رأسي عند −8.",
+        "اقرأ الارتفاعين عند −6 و−3."
+      ],
+      "actions": [
+        "ثلاث قراءات"
+      ],
+      "nativeVisuals": [
+        49
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_value",
+      "variantMode": 7,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 64
+    },
+    {
+      "id": "Q44",
+      "sourceElementId": "G11-012-M3-Q44",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "مجال ومدى منفصلان وصفر من مخطط نقطي",
+      "prompt": "أوجد المجال والمدى، وفي أي مباراة كان الكسب صفرًا؟",
+      "answer": "D={1,2,3,5,6,7,8,9,10,11,12}؛ R={−5,−4,0,12,13,14,16,18,22,23,31}؛ المباراة 8.",
+      "steps": [
+        "اقرأ الإحداثيات الأولى والثانية دون تكرار.",
+        "ابحث عن النقطة الواقعة على محور x."
+      ],
+      "actions": [
+        "المجال",
+        "المدى",
+        "صفر العلاقة"
+      ],
+      "nativeVisuals": [
+        50
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.finite_graph_read",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 65
+    },
+    {
+      "id": "Q45",
+      "sourceElementId": "G11-012-M3-Q45",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تحليل نموذج تربيعي في سياق",
+      "prompt": "H(t)=0.5t²+0.5t+1، 0≤t≤5. أوجد المجال؛ قدّر H(2) وتحقق، وأوجد مقطع y والأصفار إن وجدت وفسر.",
+      "answer": "D=[0,5]؛ H(2)=4 ملايين؛ مقطع y=1 مليون؛ لا أصفار.",
+      "steps": [
+        "الزمن يبدأ عند 2000 وينتهي عند 2005.",
+        "H(2)=2+1+1=4.",
+        "H(0)=1؛ لكل t≥0 القيمة موجبة."
+      ],
+      "actions": [
+        "المجال",
+        "التقدير",
+        "التحقق",
+        "المقطع",
+        "الأصفار",
+        "التفسير"
+      ],
+      "nativeVisuals": [
+        51
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_context",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 66
+    },
+    {
+      "id": "Q46",
+      "sourceElementId": "G11-012-M3-Q46",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استقصاء قوى الدوال",
+      "prompt": "ارسم f(x)=xⁿ للأعداد الصحيحة n=1…6. صف المجالات والمديات والتناظر، ثم استنتج حالة n=35.",
+      "answer": "D=ℝ للجميع؛ الزوجية: R=[0,∞) وتناظر y؛ الفردية: R=ℝ وتناظر الأصل؛ n=35 فردية ومداها ℝ.",
+      "steps": [
+        "كل قوة صحيحة موجبة معرفة لكل حقيقي.",
+        "(−x)ⁿ=(−1)ⁿxⁿ؛ قارن مع f(x)."
+      ],
+      "actions": [
+        "ستة رسوم",
+        "ستة مجالات ومديات",
+        "ستة تصنيفات",
+        "تعميم n=35"
+      ],
+      "nativeVisuals": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 67
+    },
+    {
+      "id": "Q47",
+      "sourceElementId": "G11-012-M3-Q47",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نموذج رباعي ومجال مرتبط وقيمة قصوى",
+      "prompt": "C(t)=0.1t⁴−2t³+9t²+20t على 0≤t≤5 في تجربة صبغة افتراضية. ارسم، وحدد المجال ذي الصلة، وقدّر أكبر قراءة وزمنها.",
+      "answer": "[0,5]؛ أكبر قراءة نحو 137.5 عند t=5.",
+      "steps": [
+        "على النافذة المحددة اقرأ أعلى نقطة.",
+        "C(5)=62.5−250+225+100=137.5؛ النموذج متزايد في المجال (معدل تغيره موجب)."
+      ],
+      "actions": [
+        "التمثيل",
+        "المجال",
+        "القيمة العظمى",
+        "زمنها"
+      ],
+      "nativeVisuals": [
+        58
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 68
+    },
+    {
+      "id": "Q48",
+      "sourceElementId": "G11-012-M3-Q48",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(5x−2)/x، ثم احسبها جبريًا.",
+      "answer": "مقطع y: لا يوجد؛ الأصفار: 2/5",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع لا يوجد، والأصفار 2/5."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        59
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 69
+    },
+    {
+      "id": "Q49",
+      "sourceElementId": "G11-012-M3-Q49",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(x²+4)/(x+2)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 2؛ الأصفار: لا أصفار",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 2، والأصفار لا أصفار."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        60
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 6,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 70
+    },
+    {
+      "id": "Q50",
+      "sourceElementId": "G11-012-M3-Q50",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=√(x²+2x−3)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: لا يوجد؛ الأصفار: −3،1",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع لا يوجد، والأصفار −3،1."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        61
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 7,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 71
+    },
+    {
+      "id": "Q51",
+      "sourceElementId": "G11-012-M3-Q51",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=2√(x+9)−8، ثم احسبها جبريًا.",
+      "answer": "مقطع y: −2؛ الأصفار: 7",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع −2، والأصفار 7."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        62
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 8,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 72
+    },
+    {
+      "id": "Q52",
+      "sourceElementId": "G11-012-M3-Q52",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=−6+3/x، ثم احسبها جبريًا.",
+      "answer": "مقطع y: لا يوجد؛ الأصفار: 1/2",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع لا يوجد، والأصفار 1/2."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        63
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 73
+    },
+    {
+      "id": "Q53",
+      "sourceElementId": "G11-012-M3-Q53",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=8/x+4، ثم احسبها جبريًا.",
+      "answer": "مقطع y: لا يوجد؛ الأصفار: −2",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع لا يوجد، والأصفار −2."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        64
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 74
+    },
+    {
+      "id": "Q54",
+      "sourceElementId": "G11-012-M3-Q54",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة نسبة وتجاوز حد من نموذج تربيعي",
+      "prompt": "P(t)=−0.1t²+4t+24، 0≤t≤26. ارسم وقدّر P(15) إلى أقرب نسبة صحيحة؛ في أي سنوات تتجاوز 60%؟",
+      "answer": "P(15)=61.5% ≈62%؛ 20−2√10<t≤26؛ السنوات الصحيحة 2004–2016.",
+      "steps": [
+        "−0.1t²+4t+24>60 ⇔ t²−40t+360<0.",
+        "الجذران 20±2√10 ≈13.675 و26.325؛ تقاطع مع [0,26].",
+        "إذن 13.675<t≤26، والسنوات الصحيحة 2004 إلى 2016."
+      ],
+      "actions": [
+        "تمثيل",
+        "تقدير النسبة",
+        "تحديد السنوات"
+      ],
+      "nativeVisuals": [
+        65
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_context",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 75
+    },
+    {
+      "id": "Q55",
+      "sourceElementId": "G11-012-M3-Q55",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "استخرج المجال والمدى للرسم ذي الأجزاء الثلاثة.",
+      "answer": "D=(−7,−3]∪(−2,∞)؛ R=(−6,∞)",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال (−7,−3]∪(−2,∞) والمدى (−6,∞)."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        66
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 76
+    },
+    {
+      "id": "Q56",
+      "sourceElementId": "G11-012-M3-Q56",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "حدد المجال والمدى لجميع أجزاء الرسم.",
+      "answer": "D=[−7,−3)∪[0,5)∪(7,∞)؛ R=(−∞,4)∪{6}",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال [−7,−3)∪[0,5)∪(7,∞) والمدى (−∞,4)∪{6}."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        67
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 77
+    },
+    {
+      "id": "Q57",
+      "sourceElementId": "G11-012-M3-Q57",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "استخرج المجال والمدى مع ملاحظة الشعاعين.",
+      "answer": "D=(−∞,−5]∪[0,4)∪[7,∞)؛ R=[−8,∞)",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال (−∞,−5]∪[0,4)∪[7,∞) والمدى [−8,∞)."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        68
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 78
+    },
+    {
+      "id": "Q58",
+      "sourceElementId": "G11-012-M3-Q58",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 111,
+          "printedPage": 715,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "استخرج المجال والمدى للرسم.",
+      "answer": "D=(−∞,−6]∪[0,5)∪(7,9)؛ R=(−∞,8]∪{10}",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال (−∞,−6]∪[0,5)∪(7,9) والمدى (−∞,8]∪{10}."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        69
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 79
+    },
+    {
+      "id": "Q59",
+      "sourceElementId": "G11-012-M3-Q59",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تحليل نموذج نسبة تغير وملاءمته للتنبؤ",
+      "prompt": "P(t)=0.001t³−0.01t²−0.4t+10 على −10≤t≤50. اقرأ المجال والمدى التقريبي، المقطع الرأسي، هل توجد أصفار؟ وقدّر P(50) وناقش صلاحية التنبؤ.",
+      "answer": "D=[−10,50]؛ R تقريبًا [5.3,90]؛ مقطع y=10؛ لا أصفار في المجال؛ P(50)=90%، لا يكفي النموذج وحده لإثبات واقعية التنبؤ.",
+      "steps": [
+        "اقرأ القيم الحدية وأدنى ارتفاع في النافذة.",
+        "P(0)=10، P(50)=125−25−20+10=90.",
+        "أدنى قيمة موجبة تقارب 5.32 عند t≈15.35؛ لا تقاطع x."
+      ],
+      "actions": [
+        "المجال",
+        "المدى",
+        "المقطع",
+        "الأصفار",
+        "التنبؤ",
+        "نقد الصلاحية"
+      ],
+      "nativeVisuals": [
+        70
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 80
+    },
+    {
+      "id": "Q60",
+      "sourceElementId": "G11-012-M3-Q60",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تحليل نموذج رباعي للسوق",
+      "prompt": "P(t)=0.002t⁴−0.03t³+0.2t²−0.7t+1.5 على [0,12]. ارسم، وقدّر المجال والمدى والمقطع y والأصفار.",
+      "answer": "D=[0,12]؛ R تقريبًا [0.55,11.53]؛ مقطع y=1.5؛ لا أصفار ضمن المجال.",
+      "steps": [
+        "القيمة عند 0 هي 1.5؛ افحص أدنى وأعلى ارتفاع في النافذة.",
+        "P(12)=11.532؛ أدنى قيمة تقريبًا 0.53 عند t≈4.",
+        "لا يقطع الرسم محور x في المجال."
+      ],
+      "actions": [
+        "تمثيل",
+        "مجال",
+        "مدى",
+        "مقطع",
+        "أصفار"
+      ],
+      "nativeVisuals": [
+        71
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 81
+    },
+    {
+      "id": "Q61",
+      "sourceElementId": "G11-012-M3-Q61",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استقصاء دالة قرب قيمة مستبعدة",
+      "prompt": "للدالة f(x)=1/(x−3)، استكمل جدولًا حول 3: 2.9،2.99،2.999،3،3.001،3.01،3.1. صف السلوك من الجانبين، وناقش مدى اتفاق الرسم مع الجدول وسبب عدم التعريف.",
+      "answer": "−10،−100،−1000،غير معرّفة،1000،100،10؛ من اليسار −∞ ومن اليمين +∞؛ المقام صفر عند 3.",
+      "steps": [
+        "عوّض دون تقريب يغير الإشارة.",
+        "كلما صغر |x−3| كبر |f(x)|.",
+        "لا يوجد ناتج عند 3؛ لا يصل الرسم بين الفرعين."
+      ],
+      "actions": [
+        "سبع قيم",
+        "سلوك الجانبين",
+        "مقارنة الرسم",
+        "تفسير الاستبعاد"
+      ],
+      "nativeVisuals": [
+        72,
+        73
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.near_asymptote",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 82
+    },
+    {
+      "id": "Q62",
+      "sourceElementId": "G11-012-M3-Q62",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=x²−9، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "(−x)²−9=f(x)."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        41
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 83
+    },
+    {
+      "id": "Q63",
+      "sourceElementId": "G11-012-M3-Q63",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل g(x)=x²−25، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "كل القوى زوجية."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        42
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 84
+    },
+    {
+      "id": "Q64",
+      "sourceElementId": "G11-012-M3-Q64",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل h(x)=x⁶+3، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "القوة السادسة زوجية."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        43
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 85
+    },
+    {
+      "id": "Q65",
+      "sourceElementId": "G11-012-M3-Q65",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=x⁵، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "فردية؛ الأصل",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "(−x)⁵=−x⁵."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        44
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 86
+    },
+    {
+      "id": "Q66",
+      "sourceElementId": "G11-012-M3-Q66",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل g(x)=x⁴+6x²+25، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "كل القوى زوجية والثابت."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        45
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 87
+    },
+    {
+      "id": "Q67",
+      "sourceElementId": "G11-012-M3-Q67",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل h(x)=x⁵−12x³+8x، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "فردية؛ الأصل",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "كل القوى فردية."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        46
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 88
+    },
+    {
+      "id": "Q68",
+      "sourceElementId": "G11-012-M3-Q68",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=x⁴−3x³−4x²+2x+6، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست أيًا منهما",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "حدود فردية وزوجية غير صفرية."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        47
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 89
+    },
+    {
+      "id": "Q69",
+      "sourceElementId": "G11-012-M3-Q69",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "بناء رسم مفتوح متناظر",
+      "prompt": "أنشئ رسمًا يمر بالنقاط (−3,8)،(−5,4)،(−6,2) ويكون متناظرًا حول y.",
+      "answer": "(3,8)،(5,4)،(6,2)؛ ويمكن إنشاء رسم مناسب يضم هذه النقاط.",
+      "steps": [
+        "اعكس x فقط.",
+        "أضف جميع صور النقاط، ثم تحقق من تناظر الرسم كله؛ لا يلزم رسم وحيد."
+      ],
+      "actions": [
+        "إنشاء الرسم",
+        "التحقق من التناظر"
+      ],
+      "nativeVisuals": [
+        74
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.symmetry_points",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 90
+    },
+    {
+      "id": "Q70",
+      "sourceElementId": "G11-012-M3-Q70",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "بناء رسم مفتوح متناظر",
+      "prompt": "أنشئ رسمًا يمر بالنقاط (0,0)،(2,5)،(4,9) ويكون متناظرًا حول x.",
+      "answer": "(0,0)،(2,−5)،(4,−9)؛ ويمكن إنشاء رسم مناسب يضم هذه النقاط.",
+      "steps": [
+        "اعكس y فقط.",
+        "أضف جميع صور النقاط، ثم تحقق من تناظر الرسم كله؛ لا يلزم رسم وحيد."
+      ],
+      "actions": [
+        "إنشاء الرسم",
+        "التحقق من التناظر"
+      ],
+      "nativeVisuals": [
+        75
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.symmetry_points",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 91
+    },
+    {
+      "id": "Q71",
+      "sourceElementId": "G11-012-M3-Q71",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "بناء رسم مفتوح متناظر",
+      "prompt": "أنشئ رسمًا يمر بالنقاط (−1,−4)،(−2,−8)،(−3,−12) ويكون متناظرًا حول الأصل.",
+      "answer": "(1,4)،(2,8)،(3,12)؛ ويمكن إنشاء رسم مناسب يضم هذه النقاط.",
+      "steps": [
+        "اعكس الإشارتين.",
+        "أضف جميع صور النقاط، ثم تحقق من تناظر الرسم كله؛ لا يلزم رسم وحيد."
+      ],
+      "actions": [
+        "إنشاء الرسم",
+        "التحقق من التناظر"
+      ],
+      "nativeVisuals": [
+        76
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.symmetry_points",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 92
+    },
+    {
+      "id": "Q72",
+      "sourceElementId": "G11-012-M3-Q72",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "بناء رسم مفتوح متناظر",
+      "prompt": "أنشئ رسمًا يمر بالنقاط (4,−12)،(6,−8)،(8,−4) ويكون متناظرًا حول y (دالة زوجية).",
+      "answer": "(−4,−12)،(−6,−8)،(−8,−4)؛ ويمكن إنشاء رسم مناسب يضم هذه النقاط.",
+      "steps": [
+        "f(−x)=f(x).",
+        "أضف جميع صور النقاط، ثم تحقق من تناظر الرسم كله؛ لا يلزم رسم وحيد."
+      ],
+      "actions": [
+        "إنشاء الرسم",
+        "التحقق من التناظر"
+      ],
+      "nativeVisuals": [
+        77
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.symmetry_points",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 93
+    },
+    {
+      "id": "Q73",
+      "sourceElementId": "G11-012-M3-Q73",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تبرير عدد المقاطع",
+      "prompt": "لماذا لا يمكن لدالة أن تقطع محور y في أكثر من نقطة، بينما قد تقطع محور x مرات عديدة؟",
+      "answer": "المحور y هو x=0 وله مخرج واحد على الأكثر؛ المحور x هو y=0 وقد تتشارك مدخلات كثيرة المخرج صفرًا.",
+      "steps": [
+        "طبق تعريف الدالة على المدخل 0.",
+        "الأصفار مدخلات مختلفة وقد تكون متعددة."
+      ],
+      "actions": [
+        "تفسير المقطع الرأسي",
+        "تفسير تعدد الأصفار"
+      ],
+      "nativeVisuals": [
+        2
+      ],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 94
+    },
+    {
+      "id": "Q74",
+      "sourceElementId": "G11-012-M3-Q74",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "مجال دالة نسبية من الرسم والتحليل",
+      "prompt": "ارسم f(x)=(2x²+3x−2)/(x³−4x²−12x). خمّن المجال، وأكّد بتحليل المقام.",
+      "answer": "ℝ\\{−2,0,6}؛ (−∞,−2)∪(−2,0)∪(0,6)∪(6,∞).",
+      "steps": [
+        "المقام x(x−6)(x+2).",
+        "استبعد كل صفر للمقام حتى إذا اختصر عامل مشترك؛ الدالة الأصلية غير معرفة عنده."
+      ],
+      "actions": [
+        "رسم",
+        "تخمين مجال",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        78
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 95
+    },
+    {
+      "id": "Q75",
+      "sourceElementId": "G11-012-M3-Q75",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "صح أو خطأ مع تبرير",
+      "prompt": "لكل عدد صحيح n، مدى f(x)=nx² هو y≥0.",
+      "answer": "خطأ",
+      "steps": [
+        "إذا n<0 فالمدى y≤0؛ وإذا n=0 فالمدى {0}."
+      ],
+      "actions": [
+        "التصنيف",
+        "برهان أو مثال مضاد"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_reasoning",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 96
+    },
+    {
+      "id": "Q76",
+      "sourceElementId": "G11-012-M3-Q76",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "صح أو خطأ مع تبرير",
+      "prompt": "لكل عدد صحيح n، مدى f(x)=√(nx) هو جميع y≥0.",
+      "answer": "خطأ",
+      "steps": [
+        "عند n=0 تكون الدالة صفرية فقط؛ عندما n≠0 يتحقق y≥0."
+      ],
+      "actions": [
+        "التصنيف",
+        "برهان أو مثال مضاد"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_reasoning",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 97
+    },
+    {
+      "id": "Q77",
+      "sourceElementId": "G11-012-M3-Q77",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "صح أو خطأ مع تبرير",
+      "prompt": "كل دالة فردية متناظرة أيضًا حول y=−x.",
+      "answer": "خطأ",
+      "steps": [
+        "f(x)=2x فردية لكن انعكاس (1,2) عبر y=−x يعطي (−2,−1) وهو ليس على الرسم."
+      ],
+      "actions": [
+        "التصنيف",
+        "برهان أو مثال مضاد"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_reasoning",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 98
+    },
+    {
+      "id": "Q78",
+      "sourceElementId": "G11-012-M3-Q78",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "صح أو خطأ مع تبرير",
+      "prompt": "دوران رسم دالة زوجية 180° حول الأصل يعطي دالة زوجية.",
+      "answer": "صحيح",
+      "steps": [
+        "g(x)=−f(−x)=−f(x)؛ g(−x)=g(x)."
+      ],
+      "actions": [
+        "التصنيف",
+        "برهان أو مثال مضاد"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_reasoning",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 99
+    },
+    {
+      "id": "Q79",
+      "sourceElementId": "G11-012-M3-Q79",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج زوجية أو فردية تركيب",
+      "prompt": "إذا a دالة فردية ذات مجال متناظر، صنّف b(x)=a(−x) (قد تكون صفرية فتكون الصفتان).",
+      "answer": "فردية",
+      "steps": [
+        "b(−x)=a(x)=−b(x)."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير رمزي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_composition",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 100
+    },
+    {
+      "id": "Q80",
+      "sourceElementId": "G11-012-M3-Q80",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج زوجية أو فردية تركيب",
+      "prompt": "إذا a دالة فردية ذات مجال متناظر، صنّف b(x)=−a(x) (قد تكون صفرية فتكون الصفتان).",
+      "answer": "فردية",
+      "steps": [
+        "b(−x)=−a(−x)=a(x)=−b(x)."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير رمزي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_composition",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 101
+    },
+    {
+      "id": "Q81",
+      "sourceElementId": "G11-012-M3-Q81",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج زوجية أو فردية تركيب",
+      "prompt": "إذا a دالة فردية ذات مجال متناظر، صنّف b(x)=[a(x)]² (قد تكون صفرية فتكون الصفتان).",
+      "answer": "زوجية",
+      "steps": [
+        "تربيع الإشارة السالبة لا يغير الناتج."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير رمزي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_composition",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 102
+    },
+    {
+      "id": "Q82",
+      "sourceElementId": "G11-012-M3-Q82",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج زوجية أو فردية تركيب",
+      "prompt": "إذا a دالة فردية ذات مجال متناظر، صنّف b(x)=a(|x|) (قد تكون صفرية فتكون الصفتان).",
+      "answer": "زوجية",
+      "steps": [
+        "|−x|=|x|."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير رمزي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_composition",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 103
+    },
+    {
+      "id": "Q83",
+      "sourceElementId": "G11-012-M3-Q83",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج زوجية أو فردية تركيب",
+      "prompt": "إذا a دالة فردية ذات مجال متناظر، صنّف b(x)=[a(x)]³ (قد تكون صفرية فتكون الصفتان).",
+      "answer": "فردية",
+      "steps": [
+        "المكعب يحافظ على انعكاس الإشارة."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير رمزي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_composition",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 104
+    },
+    {
+      "id": "Q84",
+      "sourceElementId": "G11-012-M3-Q84",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استقصاء التناظر واختبار الخط الرأسي",
+      "prompt": "هل التناظر حول x=4 يعني أن العلاقة تمثل دالة دائمًا أم أحيانًا أم لا؟",
+      "answer": "أحيانًا",
+      "steps": [
+        "y=(x−4)² دالة؛ الدائرة مركزها (4,0) ليست دالة."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير ومثال"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 105
+    },
+    {
+      "id": "Q85",
+      "sourceElementId": "G11-012-M3-Q85",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استقصاء التناظر واختبار الخط الرأسي",
+      "prompt": "هل التناظر حول y=2 يعني أن العلاقة تمثل دالة دائمًا أم أحيانًا أم لا؟",
+      "answer": "أحيانًا؛ إذا كانت دالة فإنها ثابتة y=2",
+      "steps": [
+        "كل نقطة خارج المحور يقابلها مخرج مختلف للمدخل نفسه."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير ومثال"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 106
+    },
+    {
+      "id": "Q86",
+      "sourceElementId": "G11-012-M3-Q86",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استقصاء التناظر واختبار الخط الرأسي",
+      "prompt": "هل التناظر حول y=x يعني أن العلاقة تمثل دالة دائمًا أم أحيانًا أم لا؟",
+      "answer": "أحيانًا",
+      "steps": [
+        "y=x دالة؛ العلاقة xy=0 ليست دالة."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير ومثال"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 107
+    },
+    {
+      "id": "Q87",
+      "sourceElementId": "G11-012-M3-Q87",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استقصاء التناظر واختبار الخط الرأسي",
+      "prompt": "هل التناظر حول محوري x وy معًا يعني أن العلاقة تمثل دالة دائمًا أم أحيانًا أم لا؟",
+      "answer": "أحيانًا؛ إذا كانت دالة فلابد أن تكون صفرية على مجال متناظر",
+      "steps": [
+        "تناظر x يفرض y=−y لكل مدخل في الدالة."
+      ],
+      "actions": [
+        "تصنيف",
+        "تبرير ومثال"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "nativeExampleIndex": 108
+    },
+    {
+      "id": "Q88",
+      "sourceElementId": "G11-012-M3-Q88",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 112,
+          "printedPage": 716,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إمكان الجمع بين الزوجية والفردية",
+      "prompt": "هل يمكن أن تكون دالة زوجية وفردية في الوقت نفسه؟",
+      "answer": "نعم؛ الدالة الصفرية على مجال متناظر، ولا غيرها.",
+      "steps": [
+        "f(−x)=f(x) وf(−x)=−f(x) ⇒ 2f(x)=0.",
+        "إذن f(x)=0 لكل x في المجال."
+      ],
+      "actions": [
+        "استنتاج",
+        "برهان"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": "uae.g11.unified.u02.l06.parity_reasoning",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 109
+    },
+    {
+      "id": "Q89",
+      "sourceElementId": "G11-012-M3-Q89",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "g(x)=x²−8x+2؛ أوجد g(2)،g(−3x)،g(1+2n)",
+      "answer": "−10؛ 9x²+24x+2؛ 4n²−12n−5",
+      "steps": [
+        "عوّض كل مدخل مع المحافظة على مجال الدالة الأصلية."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 110
+    },
+    {
+      "id": "Q90",
+      "sourceElementId": "G11-012-M3-Q90",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "h(x)=2x²+6x−5؛ أوجد h(−4)،h(3x)،h(2+m)",
+      "answer": "3؛ 18x²+18x−5؛ 2m²+14m+15",
+      "steps": [
+        "عوّض كل مدخل مع المحافظة على مجال الدالة الأصلية."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 111
+    },
+    {
+      "id": "Q91",
+      "sourceElementId": "G11-012-M3-Q91",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "p(x)=(3x³+2)/(x²−1)؛ أوجد p(2)،p(x²)،p(x+1)",
+      "answer": "26/3؛ (3x⁶+2)/(x⁴−1)، x≠±1؛ (3(x+1)³+2)/((x+1)²−1)، x≠0,−2",
+      "steps": [
+        "عوّض كل مدخل مع المحافظة على مجال الدالة الأصلية."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 112
+    },
+    {
+      "id": "Q92",
+      "sourceElementId": "G11-012-M3-Q92",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد مقاييس انتشار الدرجات الافتراضية 70، 80، 90، 60، 100، 80، 70، 90، 60، 100",
+      "answer": "المدى 40؛ متوسط 80؛ التباين السكاني 200؛ الانحراف √200≈14.14؛ Q1=70 وQ3=90 والمدى الربيعي 20.",
+      "steps": [
+        "رتّب القيم؛ احسب متوسط مربعات الفروق وربيعات النصفين."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 113
+    },
+    {
+      "id": "Q93",
+      "sourceElementId": "G11-012-M3-Q93",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "رزمة 52 بطاقة من أربع ألوان متساوية، كل لون مرقم 1–13. اختيار 5 بلا إرجاع: (أ)3 حمراء و2 صفراء؛ (ب)1 بالرقم 1 و2 بالرقم 11 و2 بالرقم 13؛ (ج)كلها تحمل 11 أو12 أو13.",
+      "answer": "C(13,3)C(13,2)/C(52,5)؛ 4C(4,2)²/C(52,5)؛ C(12,5)/C(52,5).",
+      "steps": [
+        "عدد الاختيارات غير المرتبة الكلي C(52,5)؛ احسب الحالات الملائمة لكل وصف."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 114
+    },
+    {
+      "id": "Q94",
+      "sourceElementId": "G11-012-M3-Q94",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "A=[1,2;−3,4]، B=[2,−1;5,0]. أوجد 4A−2B.",
+      "answer": "[0,10;−22,16]",
+      "steps": [
+        "اضرب كل عنصر ثم اطرح المواضع المتناظرة."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 115
+    },
+    {
+      "id": "Q95",
+      "sourceElementId": "G11-012-M3-Q95",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "C عمود [2;4] وA مصفوفة 2×2. هل 3C+2A معرّفة؟",
+      "answer": "غير معرّفة",
+      "steps": [
+        "الجمع يتطلب تساوي الأبعاد."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 116
+    },
+    {
+      "id": "Q96",
+      "sourceElementId": "G11-012-M3-Q96",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "A=[1,2;−3,4]، B=[2,−1;5,0]. أوجد −2(B−3A).",
+      "answer": "[2,14;−28,24]",
+      "steps": [
+        "اطرح المصفوفات ثم اضرب في −2."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 117
+    },
+    {
+      "id": "Q97",
+      "sourceElementId": "G11-012-M3-Q97",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد 8^(1/3)",
+      "answer": "2",
+      "steps": [
+        "الأس الكسري جذر وقوة؛ الأس السالب مقلوب."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 118
+    },
+    {
+      "id": "Q98",
+      "sourceElementId": "G11-012-M3-Q98",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد 64^(5/6)",
+      "answer": "32",
+      "steps": [
+        "الأس الكسري جذر وقوة؛ الأس السالب مقلوب."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 119
+    },
+    {
+      "id": "Q99",
+      "sourceElementId": "G11-012-M3-Q99",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد 25^(−1/2)",
+      "answer": "1/5",
+      "steps": [
+        "الأس الكسري جذر وقوة؛ الأس السالب مقلوب."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 120
+    },
+    {
+      "id": "Q100",
+      "sourceElementId": "G11-012-M3-Q100",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد 81^(−3/4)",
+      "answer": "1/27",
+      "steps": [
+        "الأس الكسري جذر وقوة؛ الأس السالب مقلوب."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 121
+    },
+    {
+      "id": "Q101",
+      "sourceElementId": "G11-012-M3-Q101",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد 16^(3/2)",
+      "answer": "64",
+      "steps": [
+        "الأس الكسري جذر وقوة؛ الأس السالب مقلوب."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 122
+    },
+    {
+      "id": "Q102",
+      "sourceElementId": "G11-012-M3-Q102",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد 49^(−3/2)",
+      "answer": "1/343",
+      "steps": [
+        "الأس الكسري جذر وقوة؛ الأس السالب مقلوب."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 123
+    },
+    {
+      "id": "Q103",
+      "sourceElementId": "G11-012-M3-Q103",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "في نموذج وراثة رمزي، وسّع (A+B)².",
+      "answer": "A²+2AB+B²",
+      "steps": [
+        "طبّق مربع مجموع حدين."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 124
+    },
+    {
+      "id": "Q104",
+      "sourceElementId": "G11-012-M3-Q104",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "بسّط (3+i)(2+4i).",
+      "answer": "2+14i",
+      "steps": [
+        "وزّع واستعمل i²=−1."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 125
+    },
+    {
+      "id": "Q105",
+      "sourceElementId": "G11-012-M3-Q105",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "بسّط (2+3i)².",
+      "answer": "−5+12i",
+      "steps": [
+        "وسّع المربع واستعمل i²=−1."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 126
+    },
+    {
+      "id": "Q106",
+      "sourceElementId": "G11-012-M3-Q106",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "بسّط (2−i)(3+i)(1−2i).",
+      "answer": "5−15i",
+      "steps": [
+        "أول عاملين 7−i؛ ضربهما في 1−2i يعطي 5−15i."
+      ],
+      "actions": [
+        "حل بند المراجعة"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 127
+    },
+    {
+      "id": "Q107",
+      "sourceElementId": "G11-012-M3-Q107",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة انتقالية معيارية",
+      "prompt": "مثلث قائم وتره √n، ضلع قائم 2، n>4. أوجد الضلع الآخر.",
+      "answer": "√(n−4)",
+      "steps": [
+        "فيثاغورس."
+      ],
+      "actions": [
+        "حل بند انتقالي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 128
+    },
+    {
+      "id": "Q108",
+      "sourceElementId": "G11-012-M3-Q108",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة انتقالية معيارية",
+      "prompt": "مدى f(x)=x²+2 عندما −2<x<4.",
+      "answer": "[2,18)",
+      "steps": [
+        "الحد الأدنى عند 0؛ الحد الأعلى غير مشمول."
+      ],
+      "actions": [
+        "حل بند انتقالي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 129
+    },
+    {
+      "id": "Q109",
+      "sourceElementId": "G11-012-M3-Q109",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة انتقالية معيارية",
+      "prompt": "اختر الزوجية: x⁴+3x²−2، x³+x، x²+x، x+2.",
+      "answer": "x⁴+3x²−2",
+      "steps": [
+        "لا حدود فردية."
+      ],
+      "actions": [
+        "حل بند انتقالي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 130
+    },
+    {
+      "id": "Q110",
+      "sourceElementId": "G11-012-M3-Q110",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 113,
+          "printedPage": 717,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "مراجعة انتقالية معيارية",
+      "prompt": "مجال (x+2)/(x²−9x).",
+      "answer": "(−∞,0)∪(0,9)∪(9,∞)",
+      "steps": [
+        "استبعد صفري المقام."
+      ],
+      "actions": [
+        "حل بند انتقالي"
+      ],
+      "nativeVisuals": [],
+      "digitalFamily": null,
+      "variantMode": null,
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "nativeExampleIndex": 131
+    }
+  ],
+  "guidedExamples": [
+    {
+      "id": "EX1",
+      "sourceElementId": "G11-012-M3-EX1",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 103,
+          "printedPage": 707,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تقدير قيمة وعكس القراءة",
+      "prompt": "R(t)=2t³−12t²+35t+10، 0≤t≤10. قدّر R(7) من الرسم، ثم عوّض؛ وقدّر متى تتجاوز R قيمة R(6).",
+      "answer": "353 مليون؛ بعد سنة 2006.",
+      "steps": [
+        "اقرأ ارتفاع الرسم عند 7، ثم احسب.",
+        "R(7)=686−588+245+10=353.",
+        "الدالة متزايدة في المجال؛ تجاوز R(6) يحدث عندما t>6."
+      ],
+      "actions": [
+        "قراءة قيمة",
+        "تحقق",
+        "عكس القراءة",
+        "تفسير سنة"
+      ],
+      "nativeVisuals": [
+        79
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_context",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 0
+    },
+    {
+      "id": "G1",
+      "sourceElementId": "G11-012-M3-G1",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 104,
+          "printedPage": 708,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تقدير قيمة من نموذج رباعي",
+      "prompt": "V(t)=0.002t⁴−0.1t³+1.5t²−6t+30 على [0,20]. قدّر قيمة اليوم العاشر وتحقق؛ متى تبلغ V(0)=30؟",
+      "answer": "V(10)=40؛ t≈0.00، 6.34، 20.00",
+      "steps": [
+        "عوّض 10: 20−100+150−60+30=40.",
+        "اقرأ تقاطعات الخط y=30، ثم افحص الجذور من المعادلة.",
+        "حل المعادلة عدديًا في المجال المعطى: 0.00، 6.34، 20.00."
+      ],
+      "actions": [
+        "تقدير القيمة",
+        "تعويض",
+        "قراءة تقاطعات أفقية",
+        "تحقق"
+      ],
+      "nativeVisuals": [
+        80
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_context",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 1
+    },
+    {
+      "id": "EX2",
+      "sourceElementId": "G11-012-M3-EX2",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 104,
+          "printedPage": 708,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "أوجد المجال والمدى من المنحنى ذي الثقب والسهم.",
+      "answer": "D=[−7,−3)∪(−3,∞)؛ R=[−9,∞)",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال [−7,−3)∪(−3,∞) والمدى [−9,∞)."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        81
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 2
+    },
+    {
+      "id": "G2A",
+      "sourceElementId": "G11-012-M3-G2A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 104,
+          "printedPage": 708,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "أوجد المجال والمدى من القوس.",
+      "answer": "D=[−2,6)؛ R=[0,4]",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال [−2,6) والمدى [0,4]."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        82
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 3
+    },
+    {
+      "id": "G2B",
+      "sourceElementId": "G11-012-M3-G2B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 104,
+          "printedPage": 708,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "قراءة المجال والمدى",
+      "prompt": "أوجد المجال والمدى.",
+      "answer": "D=[−4,∞)؛ R=(−∞,−2]∪{6}",
+      "steps": [
+        "أسقط الرسم على المحور الأفقي للمجال والرأسي للمدى.",
+        "راعِ الدوائر المفتوحة والمغلقة والأسهم والفجوات؛ لا تستنتج نهاية من حافة النافذة.",
+        "المجال [−4,∞) والمدى (−∞,−2]∪{6}."
+      ],
+      "actions": [
+        "المجال",
+        "المدى"
+      ],
+      "nativeVisuals": [
+        83
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
+      "variantMode": null,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 4
+    },
+    {
+      "id": "EX3A",
+      "sourceElementId": "G11-012-M3-EX3A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 105,
+          "printedPage": 709,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(−3x³+5)/2، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 5/2؛ الأصفار: ∛(5/3)",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 5/2، والأصفار ∛(5/3)."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        84
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 5
+    },
+    {
+      "id": "EX3B",
+      "sourceElementId": "G11-012-M3-EX3B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 105,
+          "printedPage": 709,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة g(x)=|x−4|−2، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 2؛ الأصفار: 2،6",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 2، والأصفار 2،6."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        85
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 6
+    },
+    {
+      "id": "G3A",
+      "sourceElementId": "G11-012-M3-G3A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 105,
+          "printedPage": 709,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=x³+x²−5x+3، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 3؛ الأصفار: −3،1",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 3، والأصفار −3،1."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        86
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 7
+    },
+    {
+      "id": "G3B",
+      "sourceElementId": "G11-012-M3-G3B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 105,
+          "printedPage": 709,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة h(x)=√(x²+9)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 3؛ الأصفار: لا أصفار",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 3، والأصفار لا أصفار."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        87
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 6,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 8
+    },
+    {
+      "id": "EX4",
+      "sourceElementId": "G11-012-M3-EX4",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 106,
+          "printedPage": 710,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=2x²−x−3، ثم احسبها جبريًا.",
+      "answer": "مقطع y: −3؛ الأصفار: −1،3/2",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع −3، والأصفار −1،3/2."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        88
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 9
+    },
+    {
+      "id": "G4A",
+      "sourceElementId": "G11-012-M3-G4A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 106,
+          "printedPage": 710,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=x(x−2)(x−3)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 0؛ الأصفار: 0،2،3",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 0، والأصفار 0،2،3."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        89
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 10
+    },
+    {
+      "id": "G4B",
+      "sourceElementId": "G11-012-M3-G4B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 106,
+          "printedPage": 710,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "المقاطع الرأسية والأصفار",
+      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة h(x)=√(4x+4)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 2؛ الأصفار: −1",
+      "steps": [
+        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
+        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
+        "المقطع 2، والأصفار −1."
+      ],
+      "actions": [
+        "تقدير المقطع الرأسي",
+        "إيجاد المقطع جبريًا",
+        "تقدير الأصفار",
+        "إيجاد الأصفار جبريًا"
+      ],
+      "nativeVisuals": [
+        90
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 11
+    },
+    {
+      "id": "EX5A",
+      "sourceElementId": "G11-012-M3-EX5A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 107,
+          "printedPage": 711,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة x−y²=2 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "محور x فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "(6,2) و(6,−2)، واستبدال y بسالبه يبقي المربع.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        91
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 12
+    },
+    {
+      "id": "EX5B",
+      "sourceElementId": "G11-012-M3-EX5B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 107,
+          "printedPage": 711,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة xy=6 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "الأصل فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "(3,2) و(−3,−2)؛ حاصل ضرب السالبين 6.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        92
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 13
+    },
+    {
+      "id": "G5A",
+      "sourceElementId": "G11-012-M3-G5A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 107,
+          "printedPage": 711,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة y=−x²+5 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "محور y فقط",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "تعويض −x يبقي x².",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        93
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 14
+    },
+    {
+      "id": "G5B",
+      "sourceElementId": "G11-012-M3-G5B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 107,
+          "printedPage": 711,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تناظر علاقة حول المحاور أو الأصل",
+      "prompt": "افحص الرسم للعلاقة x²+y²=16 وحدد كل تناظر حول x أو y أو الأصل. ادعم بنقاط متناظرة ثم أكد بالتعويض.",
+      "answer": "x وy والأصل",
+      "steps": [
+        "اختبر (x,−y) لتناظر x، و(−x,y) لتناظر y، و(−x,−y) لتناظر الأصل.",
+        "كل تغيير للإشارات يبقي المربعات.",
+        "لا يكفي توافق نقطتين لإثبات التناظر العام؛ اختبر المعادلة المكافئة."
+      ],
+      "actions": [
+        "اختبار محور x",
+        "اختبار محور y",
+        "اختبار الأصل",
+        "دعم عددي",
+        "تأكيد جبري"
+      ],
+      "nativeVisuals": [
+        94
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 15
+    },
+    {
+      "id": "EX6A",
+      "sourceElementId": "G11-012-M3-EX6A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 108,
+          "printedPage": 712,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=x³−3x، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "فردية؛ الأصل",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "f(−x)=−f(x)."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        95
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 16
+    },
+    {
+      "id": "EX6B",
+      "sourceElementId": "G11-012-M3-EX6B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 108,
+          "printedPage": 712,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل g(x)=x⁴+3، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "g(−x)=g(x)."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        96
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 17
+    },
+    {
+      "id": "EX6C",
+      "sourceElementId": "G11-012-M3-EX6C",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 108,
+          "printedPage": 712,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل h(x)=x³−x²−2x، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست أيًا منهما",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "الحد الزوجي والفردي غير صفريين."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        97
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 2,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 18
+    },
+    {
+      "id": "G6A",
+      "sourceElementId": "G11-012-M3-G6A",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 108,
+          "printedPage": 712,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل f(x)=3/x²، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "زوجية؛ محور y",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "المجال ℝ\\{0} متناظر؛ المربع لا يتغير."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        98
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 0,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 19
+    },
+    {
+      "id": "G6B",
+      "sourceElementId": "G11-012-M3-G6B",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 108,
+          "printedPage": 712,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل g(x)=3√x، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "ليست أيًا منهما",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "المجال [0,∞) ليس متناظرًا حول الصفر."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        99
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 3,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 20
+    },
+    {
+      "id": "G6C",
+      "sourceElementId": "G11-012-M3-G6C",
+      "sourceLocations": [
+        {
+          "book": "M3",
+          "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+          "physicalPage": 108,
+          "printedPage": 712,
+          "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+          "edition": "2019–2020",
+          "term": "T3",
+          "pathway": "Advanced",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تصنيف الزوجية والفردية",
+      "prompt": "مثّل h(x)=x⁵−3x³+2x، وصنّفها زوجية أو فردية أو ليست أيًا منهما. أكّد جبريًا وصف التناظر.",
+      "answer": "فردية؛ الأصل",
+      "steps": [
+        "افحص أولًا تماثل المجال حول الصفر.",
+        "احسب f(−x) وقارن مع f(x) و−f(x).",
+        "كل الحدود فردية."
+      ],
+      "actions": [
+        "تمثيل بياني",
+        "تصنيف",
+        "تأكيد جبري",
+        "وصف التناظر"
+      ],
+      "nativeVisuals": [
+        100
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
+      "variantMode": 1,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "nativeExampleIndex": 21
+    }
+  ],
+  "coolDown": {
+    "prompt": "للدالة f(x)=x²−9 أوجد المجال والمدى والمقطع y والأصفار، وصنف التناظر.",
+    "answer": "D=ℝ؛ R=[−9,∞)؛ مقطع y=−9؛ الأصفار ±3؛ زوجية.",
+    "steps": [
+      "كثيرة حدود معرفة لكل حقيقي، الرأس (0,−9).",
+      "f(0)=−9؛ x²=9 ⇒ x=±3.",
+      "f(−x)=f(x)."
+    ],
+    "nativeVisuals": [
+      103
+    ]
+  },
+  "instructionVisuals": [
+    79,
+    101,
+    102
+  ],
+  "sourceReviewNotes": [
+    "11 physical pages M3 103–113 inspected from attached Arabic source; numbered exercises 1–110 mapped to original equivalents, source-guided examples and graph functions included. Review tasks separated. Contextual financial/pharmaceutical examples are fictional mathematical models. Native visual binding is authored; runtime unverified. Atomic ledger, numerical verification, exact family eligibility, canonical link and tests remain."
+  ],
+  "sourceElementDenominatorVerified": false,
+  "nativeWorkedExampleCount": 133,
+  "nativeVisualCount": 104,
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingWork": [
+    "Verify all model estimates, original-equivalent answers and graph endpoint semantics; integrate bounded source-scoped exact families, canonical pack, teacher rubrics, written tests and atomic evidence before closure."
+  ]
+}
