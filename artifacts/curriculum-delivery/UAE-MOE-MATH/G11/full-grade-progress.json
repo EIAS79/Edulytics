@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 4,
-  "firstIncompleteLessonOrdinal": 5,
-  "readyForStageD": 4,
-  "activeLesson": "G11-005",
+  "lastClosedLessonOrdinal": 5,
+  "firstIncompleteLessonOrdinal": 6,
+  "readyForStageD": 5,
+  "activeLesson": "G11-006",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -72,20 +72,14 @@
       "indexCode": "G11-005",
       "unitOrdinal": 1,
       "titleAr": "حل المتباينات",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:05",
-      "sourceDenominatorVerified": false,
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-stage-a-c-checkpoint.json",
+      "sourceDenominatorVerified": true,
       "testsRun": "WRITTEN_NOT_RUN",
-      "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-content-draft.json",
-      "nativeRichV2Candidate": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json",
-      "stageA": "PAIRED_14_SOURCE_PAGES_REVIEWED; FINAL_ELEMENT_LEDGER_PENDING",
-      "stageB": "ORIGINAL_ARABIC_DRAFT_AND_RICHV2_CANDIDATE_AUTHORED; CANONICAL_PACK_LINK_PENDING",
-      "stageC": "29_FIXTURE_SPECIFICATIONS_WRITTEN; EXACT_FAMILY_ARABIC_SOURCE_MATCH_AND_ROUTING_PENDING",
-      "remainingWork": [
-        "Finish atomic source ledger, original visual requirements and canonical content pack linking.",
-        "Reuse existing exact interval verification where mathematically suitable; generic existing both-sides family emits English prompts, so verify/extend Arabic source-specific routing instead of linking blindly.",
-        "Finish skill contracts, teacher-review boundary and written tests; close 005 before 006."
-      ]
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_NATIVE_CONTENT_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "TEN_SOURCE_SCOPED_BOUNDED_FAMILIES_REGISTERED_IN_SHARED_EXACT_ENGINE; WRITTEN_NOT_RUN"
     },
     {
       "ordinal": 6,
@@ -1175,14 +1169,12 @@
   "lesson005Draft": {
     "contentDraftCommit": "156fa795d1406b6f317411364b6e40646220d90a",
     "richCandidateCommit": "785a595e2f3ea43051ba43e2eeb0f42b3d6fc17d",
+    "status": "READY_FOR_STAGE_D",
     "numberedItems": 66,
-    "numberedSubActions": 73,
-    "guidedExamples": 13,
-    "nativeCandidateExamples": 87,
-    "nativeCandidateVisuals": 10,
-    "fixtureSpecifications": 29,
-    "desktopCalls": 0,
-    "testsRun": "WRITTEN_NOT_RUN",
-    "status": "A_C_IN_PROGRESS"
+    "numberedActions": 113,
+    "originalWorkedExamples": 87,
+    "nativeVisuals": 21,
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-stage-a-c-checkpoint.json",
+    "testsRun": "WRITTEN_NOT_RUN"
   }
 }

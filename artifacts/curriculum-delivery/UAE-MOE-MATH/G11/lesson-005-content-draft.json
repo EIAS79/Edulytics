@@ -6,7 +6,7 @@
   "title": "حل المتباينات",
   "academicLanguage": "ar",
   "direction": "rtl",
-  "status": "A_C_IN_PROGRESS",
+  "status": "ORIGINAL_ARABIC_STAGE_B_AUTHORED_PENDING_D",
   "sourceBodyPages": [
     {
       "book": "T2",
@@ -22,7 +22,8 @@
   "sourceReviewNotes": [
     "Direct visual review of all 14 attached pages; corresponding pages share the same 66 numbered items and guided examples. No Desktop Commander; no TinyFish.",
     "Instructional wording and examples independently authored. Item 43 previews two-variable inequalities; preserve as transfer, not compound inequalities. Items 50–66 are transfer or cumulative review and excluded from current mastery.",
-    "Source worked-example check on T2 p49/G1 p58 contains an inconsistent displayed constant in one substitution line; use the original model and correct arithmetic in the independent example."
+    "Source worked-example check on T2 p49/G1 p58 contains an inconsistent displayed constant in one substitution line; use the original model and correct arithmetic in the independent example.",
+    "Final native source review preserves all numbered items; negative fractional slope for item 43, two incorrect solutions for item 45, area/distribution context for item 60. Original affine responses independently checked at exact boundary and one point each side; runtime tests not executed."
   ],
   "objectives": [
     "حل المتباينات ذات الخطوة الواحدة",
@@ -31,7 +32,7 @@
   "sections": [
     {
       "title": "ترتيب الأعداد ورموز المقارنة",
-      "text": "المتباينة تقارن مقدارين. الرمزان < و> يستبعدان المساواة، والرمزان ≤ و≥ يسمحان بها. مجموعة الحل تتكون من جميع القيم التي تحقق العبارة. على خط الأعداد نضع دائرة مفتوحة للحد المستبعد ونقطة مغلقة للحد المشمول، ونمد الشعاع في جهة الحل.",
+      "text": "المتباينة تقارن مقدارين. الرمزان < و> يستبعدان المساواة، والرمزان ≤ و≥ يسمحان بها. مجموعة الحل تتكون من جميع القيم التي تحقق العبارة. على خط الأعداد نضع دائرة مفتوحة للحد المستبعد ونقطة مغلقة للحد المشمول، ونمد الشعاع في جهة الحل. ولأي عددين حقيقيين a,b تتحقق واحدة فقط من a<b أو a=b أو a>b؛ والرمز ≠ يعني عدم المساواة. خواص الترتيب تنطبق أيضًا على ≤ و≥؛ أما ≠ فيحافظ على عدم المساواة عند التحويلات العكسية.",
       "example": "x≤−2: نقطة مغلقة عند −2 وشعاع يسارًا؛ −3 و−2 حلان، و−1 ليس حلًا."
     },
     {
@@ -51,7 +52,7 @@
     },
     {
       "title": "رمز بناء المجموعة والتحقق",
-      "text": "نكتب المجموعة مثل {x∈ℝ | x≥3}. تحقق بالتعويض بالحد نفسه وبقيمة من كل جهة؛ تحقق الحد يحدد شموله، ومقارنة الطرفين في الأصل تختبر الاتجاه.",
+      "text": "نكتب المجموعة مثل {x∈ℝ | x≥3}. تحقق بالتعويض بالحد نفسه وبقيمة من كل جهة؛ تحقق الحد يحدد شموله، ومقارنة الطرفين في الأصل تختبر الاتجاه. إذا اختفى المتغير، مثل 2x+9>2(x+3)، فالعبارة 9>6 صحيحة لكل x؛ أما 2x+1>2x+4 فحلها ∅.",
       "example": "−2x<6 ⇔ x>−3؛ عند x=−3 المساواة لا تحقق الشرط."
     },
     {
@@ -62,7 +63,7 @@
     {
       "title": "التمثيل المتعدد والتبرير",
       "text": "يمكن تصنيف نقاط المستوى بتعويض إحداثياتها في متباينة بمتغيرين. المستقيم الموافق للمساواة يمثل الحد الفاصل؛ افحص نقطة لا تقع على المستقيم لتحديد الجهة. يظل الرسم الحر والتفسير الرياضي ومقارنة الاستراتيجيات مهام مراجعة معلم.",
-      "example": "للمتباينة y≥2x−1 تحقق النقطة (1,2)، ولا تحقق (1,0)، وتحقق (1,1) الواقعة على الحد."
+      "example": "للمتباينة y≥−x/2+2 تحقق النقطة (0,3)، ولا تحقق (0,0)، وتحقق (2,1) الواقعة على الحد."
     }
   ],
   "items": [
@@ -99,9 +100,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x < 5.",
         "الحد 5، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           1,
@@ -122,6 +123,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 0,
+      "nativeVisual": {
+        "visualIndex": 14,
+        "row": 0
       }
     },
     {
@@ -157,9 +164,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x < 19.",
         "الحد 19، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -1,
@@ -180,6 +187,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 1,
+      "nativeVisual": {
+        "visualIndex": 14,
+        "row": 1
       }
     },
     {
@@ -215,9 +228,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x ≤ -3.",
         "الحد -3، نقطة مغلقة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           0,
@@ -238,6 +251,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 3,
+      "nativeVisual": {
+        "visualIndex": 14,
+        "row": 2
       }
     },
     {
@@ -273,9 +292,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x ≥ 7.",
         "الحد 7، نقطة مغلقة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -6,
@@ -296,6 +315,12 @@
           "included": true,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 3,
+      "nativeVisual": {
+        "visualIndex": 14,
+        "row": 3
       }
     },
     {
@@ -331,9 +356,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x < 3.",
         "الحد 3، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -5,
@@ -354,6 +379,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 7,
+      "nativeVisual": {
+        "visualIndex": 14,
+        "row": 4
       }
     },
     {
@@ -389,9 +420,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x ≥ -3.",
         "الحد -3، نقطة مغلقة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           7,
@@ -412,6 +443,12 @@
           "included": true,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 6,
+      "nativeVisual": {
+        "visualIndex": 15,
+        "row": 0
       }
     },
     {
@@ -447,9 +484,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x ≥ 4.",
         "الحد 4، نقطة مغلقة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           2,
@@ -470,6 +507,12 @@
           "included": true,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 17,
+      "nativeVisual": {
+        "visualIndex": 15,
+        "row": 1
       }
     },
     {
@@ -505,9 +548,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x ≥ -9.",
         "الحد -9، نقطة مغلقة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -2,
@@ -528,6 +571,12 @@
           "included": true,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 18,
+      "nativeVisual": {
+        "visualIndex": 15,
+        "row": 2
       }
     },
     {
@@ -563,9 +612,11 @@
         "n≤119/3.",
         "39 صندوقًا؛ 40 يتجاوز الحد."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 0
     },
     {
       "id": "10",
@@ -600,9 +651,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x > -5.",
         "الحد -5، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           1,
@@ -623,6 +674,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 0,
+      "nativeVisual": {
+        "visualIndex": 15,
+        "row": 3
       }
     },
     {
@@ -658,9 +715,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x ≤ -6.",
         "الحد -6، نقطة مغلقة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           1,
@@ -681,6 +738,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 0,
+      "nativeVisual": {
+        "visualIndex": 15,
+        "row": 4
       }
     },
     {
@@ -716,9 +779,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x < -5.",
         "الحد -5، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           8,
@@ -739,6 +802,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 2,
+      "nativeVisual": {
+        "visualIndex": 16,
+        "row": 0
       }
     },
     {
@@ -774,9 +843,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x ≤ 2/3.",
         "الحد 2/3، نقطة مغلقة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -15,
@@ -797,6 +866,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 3,
+      "nativeVisual": {
+        "visualIndex": 16,
+        "row": 1
       }
     },
     {
@@ -832,9 +907,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x ≥ 15.",
         "الحد 15، نقطة مغلقة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -1,
@@ -855,6 +930,12 @@
           "included": true,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 4,
+      "nativeVisual": {
+        "visualIndex": 16,
+        "row": 2
       }
     },
     {
@@ -890,9 +971,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x < 32.",
         "الحد 32، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           1,
@@ -913,6 +994,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 5,
+      "nativeVisual": {
+        "visualIndex": 16,
+        "row": 3
       }
     },
     {
@@ -948,9 +1035,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x ≤ 7.",
         "الحد 7، نقطة مغلقة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           5,
@@ -971,6 +1058,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 6,
+      "nativeVisual": {
+        "visualIndex": 16,
+        "row": 4
       }
     },
     {
@@ -1006,9 +1099,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x < 3.",
         "الحد 3، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -7,
@@ -1029,6 +1122,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 7,
+      "nativeVisual": {
+        "visualIndex": 17,
+        "row": 0
       }
     },
     {
@@ -1064,9 +1163,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x ≤ 2.",
         "الحد 2، نقطة مغلقة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           0,
@@ -1087,6 +1186,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 8,
+      "nativeVisual": {
+        "visualIndex": 17,
+        "row": 1
       }
     },
     {
@@ -1122,9 +1227,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x < 2.",
         "الحد 2، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           0,
@@ -1145,6 +1250,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 8,
+      "nativeVisual": {
+        "visualIndex": 17,
+        "row": 2
       }
     },
     {
@@ -1180,9 +1291,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x > 5.",
         "الحد 5، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           4,
@@ -1203,6 +1314,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 14,
+      "nativeVisual": {
+        "visualIndex": 17,
+        "row": 3
       }
     },
     {
@@ -1238,9 +1355,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x < 4.",
         "الحد 4، دائرة مفتوحة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           7,
@@ -1261,6 +1378,12 @@
           "included": false,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 21,
+      "nativeVisual": {
+        "visualIndex": 17,
+        "row": 4
       }
     },
     {
@@ -1296,9 +1419,11 @@
         "0.3x≥2.85.",
         "x≥9.5."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 1
     },
     {
       "id": "23",
@@ -1333,9 +1458,12 @@
         "4x<28.",
         "x<7."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.verbal_interval",
+      "modelFamily": "uae.g11.unified.u01.l05.verbal_model",
+      "variantMode": 0
     },
     {
       "id": "24",
@@ -1370,9 +1498,12 @@
         "5x≥−30.",
         "x≥−6."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.verbal_interval",
+      "modelFamily": "uae.g11.unified.u01.l05.verbal_model",
+      "variantMode": 1
     },
     {
       "id": "25",
@@ -1407,9 +1538,12 @@
         "6x>8.",
         "x>4/3."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.verbal_interval",
+      "modelFamily": "uae.g11.unified.u01.l05.verbal_model",
+      "variantMode": 2
     },
     {
       "id": "26",
@@ -1444,9 +1578,12 @@
         "x+5<−12.",
         "x<−17."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.verbal_interval",
+      "modelFamily": "uae.g11.unified.u01.l05.verbal_model",
+      "variantMode": 3
     },
     {
       "id": "27",
@@ -1474,16 +1611,19 @@
         }
       ],
       "expectedMathematics": "زمن حركة مع زمن توقف",
-      "prompt": "راكب دراجة سرعته 8 km/h ويتوقف نصف ساعة. كم ساعة إجمالية يحتاج لقطع 36 km على الأقل؟",
+      "prompt": "راكب دراجة سرعته 8 km/h، ويتوقف 20 دقيقة للاستراحة و10 دقائق للتصوير. كم ساعة إجمالية يحتاج لقطع 36 km على الأقل؟",
       "answer": "t≥5 ساعات",
       "steps": [
+        "زمن التوقف الكلي 30 دقيقة = 0.5 ساعة.",
         "8(t−0.5)≥36.",
         "t−0.5≥4.5.",
-        "t≥5."
+        "t≥5 ساعات."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 2
     },
     {
       "id": "28",
@@ -1518,9 +1658,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x > 3.",
         "الحد 3، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -4,
@@ -1541,6 +1681,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 1,
+      "nativeVisual": {
+        "visualIndex": 18,
+        "row": 0
       }
     },
     {
@@ -1576,9 +1722,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x > -1.",
         "الحد -1، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -18,
@@ -1599,6 +1745,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 25,
+      "nativeVisual": {
+        "visualIndex": 18,
+        "row": 1
       }
     },
     {
@@ -1634,9 +1786,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x ≤ 20.",
         "الحد 20، نقطة مغلقة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -3,
@@ -1657,6 +1809,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 20,
+      "nativeVisual": {
+        "visualIndex": 18,
+        "row": 2
       }
     },
     {
@@ -1692,9 +1850,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x > 10.",
         "الحد 10، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           35,
@@ -1715,6 +1873,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 12,
+      "nativeVisual": {
+        "visualIndex": 18,
+        "row": 3
       }
     },
     {
@@ -1750,9 +1914,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x ≤ 6.",
         "الحد 6، نقطة مغلقة، الشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           12,
@@ -1773,6 +1937,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16,
+      "nativeVisual": {
+        "visualIndex": 18,
+        "row": 4
       }
     },
     {
@@ -1808,9 +1978,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x > -5.",
         "الحد -5، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -8,
@@ -1831,6 +2001,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16,
+      "nativeVisual": {
+        "visualIndex": 19,
+        "row": 0
       }
     },
     {
@@ -1866,9 +2042,9 @@
         "اقسم على معامل موجب مع حفظ الاتجاه: x > -7/3.",
         "الحد -7/3، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           9,
@@ -1889,6 +2065,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 10,
+      "nativeVisual": {
+        "visualIndex": 19,
+        "row": 1
       }
     },
     {
@@ -1924,9 +2106,9 @@
         "اقسم على معامل سالب واعكس الاتجاه: x > -7/11.",
         "الحد -7/11، دائرة مفتوحة، الشعاع يمينًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           -11,
@@ -1947,6 +2129,12 @@
           "included": false,
           "direction": "right"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 19,
+      "nativeVisual": {
+        "visualIndex": 19,
+        "row": 2
       }
     },
     {
@@ -1982,9 +2170,9 @@
         "اطرح 15x وأضف 6: x≤9.",
         "نقطة مغلقة عند 9 وشعاع يسارًا."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
       "exactAffine": {
         "left": [
           16,
@@ -2005,6 +2193,12 @@
           "included": true,
           "direction": "left"
         }
+      },
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 11,
+      "nativeVisual": {
+        "visualIndex": 19,
+        "row": 3
       }
     },
     {
@@ -2039,9 +2233,11 @@
         "عمولة العقد 0.04×750=30.",
         "الدخل 320+30n."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_model",
+      "variantMode": 3
     },
     {
       "id": "37b",
@@ -2075,9 +2271,11 @@
         "30n≥330.",
         "n≥11؛ أقل عدد 11."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 3
     },
     {
       "id": "38",
@@ -2112,9 +2310,12 @@
         "12x+18<10x+45.",
         "x<27/2."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.verbal_interval",
+      "modelFamily": "uae.g11.unified.u01.l05.verbal_model",
+      "variantMode": 4
     },
     {
       "id": "39",
@@ -2149,9 +2350,12 @@
         "9≤3x/2.",
         "x≥6."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.verbal_interval",
+      "modelFamily": "uae.g11.unified.u01.l05.verbal_model",
+      "variantMode": 5
     },
     {
       "id": "40",
@@ -2186,9 +2390,11 @@
         "30≥4x.",
         "0<x≤15/2."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 5
     },
     {
       "id": "41a",
@@ -2222,9 +2428,11 @@
         "المسافة اليومية الجديدة 6+d.",
         "ثلاثة أمثالها يجب ألا تقل عن 30."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_model",
+      "variantMode": 6
     },
     {
       "id": "41b",
@@ -2258,9 +2466,11 @@
         "6+d≥10.",
         "d≥4."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 6
     },
     {
       "id": "42",
@@ -2295,9 +2505,11 @@
         "0.08x>12.",
         "x>150."
       ],
-      "assessmentRoute": "HYBRID_PENDING",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 4
     },
     {
       "id": "43a",
@@ -2324,16 +2536,19 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "جدول صدق نقاط",
-      "prompt": "صنف (0,0)، (0,2)، (1,1)، (2,1)، (−1,0) بالنسبة إلى y≥x+1.",
-      "answer": "F,T,F,F,T",
+      "expectedMathematics": "جدول صدق خمس نقاط لمتباينة بميل كسري سالب",
+      "prompt": "صنف (0,0)، (0,3)، (2,1)، (2,0)، (−2,3) بالنسبة إلى y≥−x/2+2.",
+      "answer": "F,T,T,F,T",
       "steps": [
-        "عوّض كل زوج في الطرفين.",
-        "المساواة مقبولة."
+        "احسب −x/2+2 لكل نقطة: 2،2،1،1،3.",
+        "قارن y بالحد الموافق.",
+        "المساواة مقبولة: F,T,T,F,T."
       ],
-      "assessmentRoute": "PENDING_EXACT_FAMILY_MATCH",
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.point_truth_table",
+      "variantMode": 0
     },
     {
       "id": "43b",
@@ -2361,15 +2576,16 @@
         }
       ],
       "expectedMathematics": "رسم حد ونقاط صدق",
-      "prompt": "ارسم y=x+1 ثم مثّل النقاط الخمس وصنفها.",
-      "answer": "خط متصل يمر (0,1) و(1,2)؛ النقاط الصحيحة فوق الخط أو عليه.",
+      "prompt": "ارسم y=−x/2+2 ثم مثّل النقاط الخمس من 43a وصنفها.",
+      "answer": "خط متصل يمر (0,2) و(4,0)؛ النقاط الصحيحة فوق الخط أو عليه.",
       "steps": [
-        "حد المقارنة هو المستقيم.",
-        "اربط التصنيف بموقع النقطة."
+        "الميل −1/2 والمقطع 2.",
+        "ارسم المستقيم المتصل ومثّل النقاط الخمس.",
+        "ضع T عند النقاط المحققة وF عند غير المحققة."
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "43c",
@@ -2397,14 +2613,16 @@
         }
       ],
       "expectedMathematics": "تفسير نصف المستوى",
-      "prompt": "صف موقع جميع حلول y≥x+1 وعلل.",
+      "prompt": "صف موقع جميع حلول y≥−x/2+2 وعلل.",
       "answer": "على المستقيم وفوقه.",
       "steps": [
-        "عند كل x تكون y على الأقل x+1."
+        "عند كل x يكون الحد −x/2+2.",
+        "تتحقق المتباينة عندما تكون y مساوية لهذا الحد أو أكبر منه.",
+        "النقاط أسفل المستقيم غير محققة."
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "44",
@@ -2438,9 +2656,11 @@
         "أشد النهايتين عند اقتراب y من 0.5 من الأعلى.",
         "النهايتان غير مشمولتين."
       ],
-      "assessmentRoute": "HYBRID_PENDING",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.ratio_bounds",
+      "variantMode": 0
     },
     {
       "id": "45",
@@ -2468,16 +2688,19 @@
         }
       ],
       "expectedMathematics": "تحليل خطأ عكس الرمز",
-      "prompt": "طالب يحل (3x+2)/(−4)−2>−5 ويحصل x>10/3. صحح خطأه.",
-      "answer": "x<10/3",
+      "prompt": "في (3x+2)/(−4)−2>−5، قلب الطالب أ الرمز عند إضافة 2، ولم يقلب الطالب ب الرمز عند الضرب في −4. هل أيهما صحيح؟ صحح وعلل.",
+      "answer": "كلاهما أخطأ؛ x<10/3.",
       "steps": [
-        "(3x+2)/(−4)>−3.",
-        "الضرب في −4 يعكس الرمز: 3x+2<12.",
-        "x<10/3."
+        "إضافة 2 تحفظ الاتجاه: (3x+2)/(−4)>−3؛ خطأ أ هو القلب عند الجمع.",
+        "الضرب في −4 يعكس الاتجاه: 3x+2<12؛ خطأ ب عدم القلب.",
+        "3x<10؛ إذن x<10/3.",
+        "مثلًا x=0 يحقق الأصل، أما x=4 فلا يحققه."
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.affine_interval",
+      "variantMode": 22
     },
     {
       "id": "46",
@@ -2510,9 +2733,11 @@
       "steps": [
         "−|t|=t<0؛ −t>0."
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.truth_classification",
+      "variantMode": 0
     },
     {
       "id": "47",
@@ -2543,15 +2768,17 @@
       "prompt": "أضلاع مثلث 2x+3 وx+7 و3x. جد مجال x الذي يسمح بمثلث غير منعدم.",
       "answer": "x>1",
       "steps": [
-        "3x>0.",
+        "الأضلاع 2x+3، x+7، 3x؛ يلزم x>0.",
         "(2x+3)+(x+7)>3x دائمًا.",
-        "(2x+3)+3x>x+7 ⇒ x>1.",
-        "(x+7)+3x>2x+3 ⇒ x>−2.",
-        "تقاطع القيود x>1."
+        "(2x+3)+3x>x+7 ⇒ 4x>4 ⇒ x>1.",
+        "(x+7)+3x>2x+3 ⇒ 2x>−4 ⇒ x>−2.",
+        "تقاطع القيود مع x>0 هو x>1."
       ],
-      "assessmentRoute": "HYBRID_PENDING",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.triangle_bound",
+      "variantMode": 0
     },
     {
       "id": "48",
@@ -2586,7 +2813,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "49",
@@ -2621,7 +2848,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "elementCategory": "lesson_assessment",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "50",
@@ -2656,7 +2883,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "standardized_transfer",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "51",
@@ -2691,7 +2918,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "standardized_transfer",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "52",
@@ -2726,7 +2953,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "standardized_transfer",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "53",
@@ -2762,7 +2989,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "standardized_transfer",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "54",
@@ -2797,7 +3024,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "55",
@@ -2832,7 +3059,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "56",
@@ -2867,7 +3094,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "57",
@@ -2902,7 +3129,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "58a",
@@ -2937,7 +3164,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "58b",
@@ -2972,7 +3199,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "59a",
@@ -3007,7 +3234,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "59b",
@@ -3042,7 +3269,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "59c",
@@ -3077,7 +3304,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "60",
@@ -3105,14 +3332,16 @@
         }
       ],
       "expectedMathematics": "مراجعة تراكمية أو مهارة سابقة",
-      "prompt": "احسب 24×37 ذهنيًا بالتوزيع.",
-      "answer": "888",
+      "prompt": "غرفة مستطيلة أبعادها 24 m و37 m. احسب مساحتها ذهنيًا باستخدام خاصية التوزيع.",
+      "answer": "888 m²",
       "steps": [
-        "24×(40−3)=960−72=888."
+        "A=24×37.",
+        "24×(40−3)=960−72=888.",
+        "وحدة المساحة m²."
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "61",
@@ -3147,7 +3376,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "62",
@@ -3182,7 +3411,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "63",
@@ -3217,7 +3446,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "64",
@@ -3252,7 +3481,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "65",
@@ -3287,7 +3516,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     },
     {
       "id": "66",
@@ -3322,7 +3551,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "elementCategory": "cumulative_review",
-      "integrationStatus": "DRAFT_NOT_NATIVE_INTEGRATED"
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D"
     }
   ],
   "guidedExamples": [
@@ -3357,9 +3586,13 @@
       "steps": [
         "أضف 7 للطرفين.",
         "دائرة مفتوحة عند 12 وشعاع يسارًا.",
-        "11 يحقق، 12 لا يحقق."
+        "11 يحقق، 12 لا يحقق.",
+        "اختبر x=11 في الأصل فتحصل على 4<5؛ وx=12 يعطي مساواة لا تحقق الشرط."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 0,
+      "nativeVisualIndex": 5
     },
     {
       "id": "G1A",
@@ -3392,7 +3625,10 @@
       "steps": [
         "اطرح 5x ثم 1."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16,
+      "nativeVisualIndex": 20
     },
     {
       "id": "G1B",
@@ -3425,7 +3661,10 @@
       "steps": [
         "اطرح 6x وأضف 5."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16,
+      "nativeVisualIndex": 20
     },
     {
       "id": "EX2",
@@ -3456,9 +3695,13 @@
       "prompt": "−3.5x≤−21",
       "answer": "x≥6",
       "steps": [
-        "اقسم على −3.5 واعكس الرمز؛ نقطة مغلقة يمينًا."
+        "اقسم على −3.5 واعكس الرمز؛ نقطة مغلقة يمينًا.",
+        "عند x=6 الطرفان −21؛ وعند x=5 يصبح −17.5>−21، فيُستبعد."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 24,
+      "nativeVisualIndex": 5
     },
     {
       "id": "G2A",
@@ -3491,7 +3734,10 @@
       "steps": [
         "اقسم على −5."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 3,
+      "nativeVisualIndex": 5
     },
     {
       "id": "G2B",
@@ -3524,7 +3770,10 @@
       "steps": [
         "اقسم على −7.5."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 24,
+      "nativeVisualIndex": 5
     },
     {
       "id": "EX3",
@@ -3557,9 +3806,13 @@
       "steps": [
         "−15x≤2x+40.",
         "−17x≤40.",
-        "x≥−40/17."
+        "x≥−40/17.",
+        "عند x=−40/17 يتساوى الطرفان؛ اختبر x=0 فيحقق القيد، وx=−3 لا يحققه."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 27,
+      "nativeVisualIndex": 6
     },
     {
       "id": "G3A",
@@ -3593,7 +3846,10 @@
         "−16x≤−3x+17.",
         "−13x≤17."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 26,
+      "nativeVisualIndex": 6
     },
     {
       "id": "G3B",
@@ -3627,7 +3883,10 @@
         "−35x≤−3x+10.",
         "−32x≤10."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 15,
+      "nativeVisualIndex": 6
     },
     {
       "id": "G3C",
@@ -3661,7 +3920,10 @@
         "12x−8≤16x+10.",
         "−4x≤18."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 23,
+      "nativeVisualIndex": 6
     },
     {
       "id": "G3D",
@@ -3695,7 +3957,10 @@
         "−12x+15>6x+12.",
         "−18x>−3."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 9,
+      "nativeVisualIndex": 6
     },
     {
       "id": "EX4",
@@ -3728,9 +3993,13 @@
       "steps": [
         "20+0.08n≥65.",
         "n≥562.5.",
-        "أصغر عدد صحيح 563."
+        "أصغر عدد صحيح 563.",
+        "20+0.08×563=65.04، و20+0.08×562=64.96؛ إذن 563 هو الأصغر."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 8,
+      "nativeVisualIndex": 7
     },
     {
       "id": "G4",
@@ -3764,12 +4033,44 @@
         "42+0.30n<60.",
         "n<60؛ أكبر عدد صحيح 59."
       ],
-      "status": "ORIGINAL_DRAFT_NOT_NATIVE_INTEGRATED"
+      "status": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 7,
+      "nativeVisualIndex": 7
     }
   ],
   "instructionalSourceActions": [
     {
-      "id": "OBJ1",
+      "sourceElementId": "G11-005-T2-INTRO",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 46,
+          "printedPage": 245,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 55,
+          "printedPage": 33,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "مقارنة الرسم الشهري والحصة المشمولة ومعدل التكلفة",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/0",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-OBJ1",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3793,10 +4094,12 @@
         }
       ],
       "expectedMathematics": "حل المتباينات أحادية الخطوة",
-      "status": "DRAFT_MAPPING"
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "OBJ2",
+      "sourceElementId": "G11-005-T2-OBJ2",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3820,10 +4123,12 @@
         }
       ],
       "expectedMathematics": "حل المتباينات متعددة الخطوات",
-      "status": "DRAFT_MAPPING"
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/3",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "INTRO",
+      "sourceElementId": "G11-005-T2-TRICHOTOMY",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3846,11 +4151,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "مقارنة رسوم خدمة ثابتة ومتغيرة",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "واحدة فقط من < أو = أو >؛ تعريف مجموعة الحل",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/0",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "ADD",
+      "sourceElementId": "G11-005-T2-ADD-LT",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3873,11 +4180,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "خواص الجمع وترتيب الأعداد",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "خاصية الجمع وحفظ ترتيب الطرفين في حالة LT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "SUB",
+      "sourceElementId": "G11-005-T2-SUB-LT",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3900,11 +4209,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "خواص الطرح وترتيب الأعداد",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "خاصية الطرح وحفظ ترتيب الطرفين في حالة LT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "TRICHOTOMY",
+      "sourceElementId": "G11-005-T2-ADD-GT",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3927,11 +4238,71 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "ثلاثية المقارنة للأعداد الحقيقية",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "خاصية الجمع وحفظ ترتيب الطرفين في حالة GT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "SYMBOLS",
+      "sourceElementId": "G11-005-T2-SUB-GT",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 46,
+          "printedPage": 245,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 55,
+          "printedPage": 33,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "خاصية الطرح وحفظ ترتيب الطرفين في حالة GT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-OTHER-REL",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 46,
+          "printedPage": 245,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 55,
+          "printedPage": 33,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "امتداد الخواص إلى ≤ و≥ و≠",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/0",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-SYMBOLS",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3954,11 +4325,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "رموز المتباينات وشمول الحد",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "معاني رموز المتباينات والحد المفتوح والمغلق",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "MULT",
+      "sourceElementId": "G11-005-T2-MULT-POS-LT",
       "sourceLocations": [
         {
           "book": "T2",
@@ -3981,11 +4354,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "الضرب الموجب والسالب",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "التحويل MULT POS وحفظ أو قلب الترتيب LT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "DIV",
+      "sourceElementId": "G11-005-T2-MULT-POS-GT",
       "sourceLocations": [
         {
           "book": "T2",
@@ -4008,11 +4383,187 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "القسمة الموجبة والسالبة",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "التحويل MULT POS وحفظ أو قلب الترتيب GT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "SET",
+      "sourceElementId": "G11-005-T2-MULT-NEG-LT",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحويل MULT NEG وحفظ أو قلب الترتيب LT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-MULT-NEG-GT",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحويل MULT NEG وحفظ أو قلب الترتيب GT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-DIV-POS-LT",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحويل DIV POS وحفظ أو قلب الترتيب LT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-DIV-POS-GT",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحويل DIV POS وحفظ أو قلب الترتيب GT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-DIV-NEG-LT",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحويل DIV NEG وحفظ أو قلب الترتيب LT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-DIV-NEG-GT",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحويل DIV NEG وحفظ أو قلب الترتيب GT",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-SET",
       "sourceLocations": [
         {
           "book": "T2",
@@ -4035,38 +4586,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "رمز بناء المجموعة",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "رمز بناء المجموعة وقراءته",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "CHECK1",
-      "sourceLocations": [
-        {
-          "book": "T2",
-          "physicalPage": 47,
-          "printedPage": 246,
-          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
-          "edition": "2023–2024 cover; 2022–2023 interior",
-          "term": "T2",
-          "pathway": "Applied",
-          "sourceLanguage": "ar"
-        },
-        {
-          "book": "G1",
-          "physicalPage": 56,
-          "printedPage": 34,
-          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
-          "edition": "2018 copyright",
-          "term": "T1",
-          "pathway": "General",
-          "sourceLanguage": "ar"
-        }
-      ],
-      "expectedMathematics": "التحقق بقيمة داخل وخارج المجموعة",
-      "status": "DRAFT_MAPPING"
-    },
-    {
-      "id": "CHECK2",
+      "sourceElementId": "G11-005-T2-MULTI",
       "sourceLocations": [
         {
           "book": "T2",
@@ -4089,38 +4615,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "التحقق بعد قسمة سالبة",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "إزالة المقامات ونقل الحدود وقسمة المعامل",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/3",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "CHECK3",
-      "sourceLocations": [
-        {
-          "book": "T2",
-          "physicalPage": 48,
-          "printedPage": 247,
-          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
-          "edition": "2023–2024 cover; 2022–2023 interior",
-          "term": "T2",
-          "pathway": "Applied",
-          "sourceLanguage": "ar"
-        },
-        {
-          "book": "G1",
-          "physicalPage": 57,
-          "printedPage": 35,
-          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
-          "edition": "2018 copyright",
-          "term": "T1",
-          "pathway": "General",
-          "sourceLanguage": "ar"
-        }
-      ],
-      "expectedMathematics": "التحقق بعد خطوات متعددة",
-      "status": "DRAFT_MAPPING"
-    },
-    {
-      "id": "MODEL",
+      "sourceElementId": "G11-005-T2-MODEL",
       "sourceLocations": [
         {
           "book": "T2",
@@ -4143,11 +4644,13 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "الشرح والمتغير والمتباينة والحل والتحقق",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "فهم المسألة وتحديد المتغير ووحدة القياس وكتابة القيد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/7",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     },
     {
-      "id": "MODEL-DOMAIN",
+      "sourceElementId": "G11-005-T2-MODEL-DOMAIN",
       "sourceLocations": [
         {
           "book": "T2",
@@ -4170,8 +4673,821 @@
           "sourceLanguage": "ar"
         }
       ],
-      "expectedMathematics": "مجال العدد الصحيح في السياق",
-      "status": "DRAFT_MAPPING"
+      "expectedMathematics": "التحقق من الحل وتفسير الحد في مجال الأعداد الصحيحة",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/ExplanationParagraphs/5",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "جمع أو طرح ورسم",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 0,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G1A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "متغير في الطرفين",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G1A-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16
+    },
+    {
+      "sourceElementId": "G11-005-T2-G1B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "متغير في الطرفين",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G1B-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 16
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "قسمة سالبة عشرية",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 24,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G2A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "قسمة سالبة",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 3,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G2A-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 3
+    },
+    {
+      "sourceElementId": "G11-005-T2-G2B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "قسمة سالبة عشرية",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 24,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G2B-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 24
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "مقام ومتغيران",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 27,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "مقام ومتغيران",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 26,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3A-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 26
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "مقام سالب",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 15,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3B-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 15
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3C",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "توزيع في الطرفين",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 23,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3C-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 23
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3D",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "توزيع سالب",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 9,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G3D-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل وتمثيل مجموعة الحل على خط الأعداد",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.number_line_solution",
+      "variantMode": 9
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 49,
+          "printedPage": 248,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 58,
+          "printedPage": 36,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "نموذج دخل وحد أدنى صحيح",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 8,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 49,
+          "printedPage": 248,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 58,
+          "printedPage": 36,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "تكلفة قصوى صارمة",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 7,
+      "nativeVisualArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+    },
+    {
+      "sourceElementId": "G11-005-T2-G4-ACTION",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 49,
+          "printedPage": 248,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 58,
+          "printedPage": 36,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "حل قيد تكلفة وتفسير عدد صحيح",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual.",
+      "digitalFamily": "uae.g11.unified.u01.l05.context_boundary",
+      "variantMode": 7
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX1-CHECK",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 47,
+          "printedPage": 246,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 56,
+          "printedPage": 34,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحقق من الحل بالتعويض في العلاقة الأصلية",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX2-CHECK",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحقق من الحل بالتعويض في العلاقة الأصلية",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX3-CHECK",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 48,
+          "printedPage": 247,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 57,
+          "printedPage": 35,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحقق من الحل بالتعويض في العلاقة الأصلية",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
+    },
+    {
+      "sourceElementId": "G11-005-T2-EX4-CHECK",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 49,
+          "printedPage": 248,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 58,
+          "printedPage": 36,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "expectedMathematics": "التحقق من الحل بالتعويض في العلاقة الأصلية",
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "verificationMethod": "Source teaching function mapped to original explanation, example or visual."
     }
   ],
   "visualSourceActions": [
@@ -4201,7 +5517,10 @@
       ],
       "functionalPurpose": "جدول مقارنة عرضين",
       "originalDesign": "جدول رسوم ثابتة ومتغيرة أصلي",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 0,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/0",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V2",
@@ -4229,7 +5548,10 @@
       ],
       "functionalPurpose": "نموذج انتقال موجب مع الحفاظ على الترتيب",
       "originalDesign": "خط أعداد: −2 و3 ينتقلان +4 إلى 2 و7",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 1,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/1",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V3",
@@ -4257,7 +5579,10 @@
       ],
       "functionalPurpose": "نموذج انتقال سالب",
       "originalDesign": "خط أعداد: 1 و5 ينتقلان −3 إلى −2 و2",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 2,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/2",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V4",
@@ -4285,7 +5610,10 @@
       ],
       "functionalPurpose": "شعاع وحد مستبعد",
       "originalDesign": "دائرة مفتوحة عند 12 وشعاع يسارًا",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 5,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V5",
@@ -4313,7 +5641,10 @@
       ],
       "functionalPurpose": "شعاع وحد مشمول",
       "originalDesign": "نقطة مغلقة عند 6 وشعاع يمينًا",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 5,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V6",
@@ -4341,7 +5672,10 @@
       ],
       "functionalPurpose": "شعاع بحد كسري",
       "originalDesign": "نقطة مغلقة عند −40/17 وشعاع يمينًا",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 6,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V7",
@@ -4369,7 +5703,10 @@
       ],
       "functionalPurpose": "مخطط من الكلام إلى الرموز",
       "originalDesign": "دخل ثابت + معدل×عدد ≥ هدف",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 7,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/7",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V8",
@@ -4397,7 +5734,10 @@
       ],
       "functionalPurpose": "مربع ومستطيل ممتد",
       "originalDesign": "مربع ضلعه x ومستطيل بعداه x+6 وx+9",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 8,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/8",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V9",
@@ -4425,7 +5765,10 @@
       ],
       "functionalPurpose": "جدول تكلفة شركتين",
       "originalDesign": "عرض A:32 و0.18؛ B:44 و0.10",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 9,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/9",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V10",
@@ -4453,7 +5796,10 @@
       ],
       "functionalPurpose": "جدول نقاط وتمثيل حد مستقيم",
       "originalDesign": "y=x+1 والنقاط الخمس",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 11,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/11",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "id": "V11",
@@ -4481,7 +5827,40 @@
       ],
       "functionalPurpose": "لوحتا تحليل خطأ",
       "originalDesign": "خطوة ضرب سالبة مع مقارنة اتجاهين",
-      "status": "DESIGN_ONLY_NATIVE_VISUAL_PENDING"
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 12,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/12",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "id": "V10-TABLE",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 51,
+          "printedPage": 250,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 60,
+          "printedPage": 38,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "functionalPurpose": "جدول نتائج التعويض لخمس نقاط",
+      "status": "ORIGINAL_NATIVE_VISUAL_AUTHORED_PENDING_D",
+      "nativeVisualIndex": 10,
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/10",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     }
   ],
   "coolDown": {
@@ -5400,11 +6779,16 @@
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "remainingWork": [
-    "Review source actions against full static ledger including visual sub-actions and any additional guided checks.",
-    "Integrate draft into native content and Rich V2, implement original visuals, verify each mathematical solution.",
-    "Match and enable actual existing exact families, extend only if necessary; write independent verifier and targeted fixtures, update checkpoint and progress only after A/B/C gates.",
-    "No READY_FOR_STAGE_D claim."
+    "Stage D: build, targeted runtime generation/verification, rendering and Arabic-only route checks; no publication."
+  ],
+  "nativeWorkedExampleCount": 87,
+  "nativeVisualCount": 21,
+  "canonicalBodySha256": "6fe362eb7cf35f2671725e77a5b9bea22beda87db5365ae511795216358e61ca",
+  "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-teacher-rubric.json",
+  "targetedTestArtifacts": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalityTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-targeted-test-fixtures.json"
   ]
 }

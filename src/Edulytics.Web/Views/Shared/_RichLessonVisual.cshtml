@@ -461,10 +461,21 @@
             {
                 var op=row.Cells.Count>0?row.Cells[0]:"";
                 var boundText=row.Cells.Count>1?row.Cells[1]:"";
-                if(op is not ("<" or "≤" or ">" or "≥") ||
-                    !decimal.TryParse(boundText,System.Globalization.NumberStyles.Number,
-                        System.Globalization.CultureInfo.InvariantCulture,out decimal bound) ||
-                    bound < -1000 || bound > 1000) continue;
+                if(op is not ("<" or "≤" or ">" or "≥")) continue;
+                long numerator=0, denominator=1;
+                bool fractional=false;
+                if(!decimal.TryParse(boundText,System.Globalization.NumberStyles.Number,
+                        System.Globalization.CultureInfo.InvariantCulture,out decimal bound))
+                {
+                    var pair=boundText.Split('/');
+                    if(pair.Length!=2 ||
+                        !long.TryParse(pair[0],System.Globalization.NumberStyles.AllowLeadingSign,System.Globalization.CultureInfo.InvariantCulture,out numerator) ||
+                        !long.TryParse(pair[1],System.Globalization.NumberStyles.None,System.Globalization.CultureInfo.InvariantCulture,out denominator) ||
+                        denominator<1 || denominator>100000 || numerator< -100000000 || numerator>100000000) continue;
+                    bound=(decimal)numerator/denominator;
+                    fractional=true;
+                }
+                if(bound < -1000 || bound > 1000) continue;
                 var left=op is "<" or "≤";
                 var inclusive=op is "≤" or "≥";
                 var start=left?48:320;
@@ -480,7 +491,15 @@
                         var x=320+tick*65;
                         var value=bound+tick;
                         <line x1="@x" y1="48" x2="@x" y2="62" stroke="currentColor" stroke-width="1.3"/>
-                        @Html.Raw(FormattableString.Invariant($"<text x=\"{x}\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">{value:0.#}</text>"))
+                        string tickText=value.ToString("0.########",System.Globalization.CultureInfo.InvariantCulture);
+                        if(fractional)
+                        {
+                            long n=numerator+tick*denominator, d=denominator;
+                            long a=Math.Abs(n), b=d;
+                            while(b!=0){long r=a%b;a=b;b=r;}
+                            tickText=d/a==1?FormattableString.Invariant($"{n/a}"):FormattableString.Invariant($"{n/a}/{d/a}");
+                        }
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"{x}\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">{tickText}</text>"))
                     }
                     <line x1="@start" y1="55" x2="@finish" y2="55" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
                     @if(left)
@@ -841,6 +860,70 @@
                     <text x="85" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(1)</text>
                     <text x="257" y="123" text-anchor="end" fill="currentColor" font-size="15">@Label(2)</text>
                     <text x="322" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(3)</text>
+                }
+                else if (shape == "inequality-expanded-rectangle")
+                {
+                    <rect x="85" y="35" width="320" height="180" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+                    <rect x="85" y="110" width="105" height="105" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+                    <text x="137" y="235" text-anchor="middle" fill="currentColor" font-size="16">@Label(0)</text>
+                    <text x="70" y="164" text-anchor="end" fill="currentColor" font-size="16">@Label(0)</text>
+                    <text x="300" y="235" text-anchor="middle" fill="currentColor" font-size="16">@Label(1)</text>
+                    <text x="70" y="76" text-anchor="end" fill="currentColor" font-size="16">@Label(2)</text>
+                    <text x="245" y="25" text-anchor="middle" fill="currentColor" font-size="16">@Label(3)</text>
+                    <text x="420" y="130" fill="currentColor" font-size="16">@Label(4)</text>
+                }
+                else if (shape == "inequality-point-classification")
+                {
+                    <polygon points="150,30 350,30 350,140 150,40" fill="#dcfce7" fill-opacity=".72"/>
+                    @for(int t=-5;t<=5;t++)
+                    {
+                        var gx=250+t*20;var gy=130-t*20;
+                        <line x1="@gx" y1="30" x2="@gx" y2="230" stroke="#94a3b8" stroke-opacity=".5"/>
+                        <line x1="150" y1="@gy" x2="350" y2="@gy" stroke="#94a3b8" stroke-opacity=".5"/>
+                        @if(t!=0)
+                        {
+                            @Html.Raw(FormattableString.Invariant($"<text x=\"{gx}\" y=\"145\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\">{t}</text>"))
+                            @Html.Raw(FormattableString.Invariant($"<text x=\"242\" y=\"{gy+4}\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\">{t}</text>"))
+                        }
+                    }
+                    <path d="M150 130 H350 M250 30 V230" stroke="currentColor" stroke-width="1.7" fill="none"/>
+                    <line x1="150" y1="40" x2="350" y2="140" stroke="#1d4ed8" stroke-width="2.5"/>
+                    <text x="360" y="130" fill="currentColor" font-size="15">x</text>
+                    <text x="257" y="23" fill="currentColor" font-size="15">y</text>
+                    @foreach(var row in Model.Rows)
+                    {
+                        if(row.Cells.Count<2 ||
+                           !int.TryParse(row.Cells[0],out int xx)||!int.TryParse(row.Cells[1],out int yy)||
+                           xx< -5||xx>5||yy< -5||yy>5) continue;
+                        var px=250+20*xx;var py=130-20*yy;
+                        bool truth=2*yy>=-xx+4;
+                        <circle cx="@px" cy="@py" r="4.5" fill="@(truth?"#15803d":"#b91c1c")" stroke="white" stroke-width="1"/>
+                        <text x="@(px+7)" y="@(py-6)" fill="currentColor" font-size="12">@(truth?"T":"F")</text>
+                    }
+                }
+                else if (shape == "inequality-translation")
+                {
+                    <line x1="25" y1="88" x2="475" y2="88" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="25" y1="184" x2="475" y2="184" stroke="currentColor" stroke-width="1.5"/>
+                    @for(int t=-5;t<=10;t++)
+                    {
+                        var tx=25+(t+5)*30;
+                        <line x1="@tx" x2="@tx" y1="83" y2="93" stroke="currentColor"/>
+                        <line x1="@tx" x2="@tx" y1="179" y2="189" stroke="currentColor"/>
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"{tx}\" y=\"104\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">{t}</text>"))
+                        @Html.Raw(FormattableString.Invariant($"<text x=\"{tx}\" y=\"201\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">{t}</text>"))
+                    }
+                    @foreach(var row in Model.Rows)
+                    {
+                        if(row.Cells.Count<2||!int.TryParse(row.Cells[0],out int before)||!int.TryParse(row.Cells[1],out int after)||
+                           before< -5||before>10||after< -5||after>10) continue;
+                        var px=25+(before+5)*30;var qx=25+(after+5)*30;
+                        <circle cx="@px" cy="88" r="5" fill="#1d4ed8"/>
+                        <circle cx="@qx" cy="184" r="5" fill="#15803d"/>
+                        <line x1="@px" y1="111" x2="@qx" y2="167" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>
+                        <text x="@px" y="72" text-anchor="middle" font-size="13" fill="currentColor">@row.Label</text>
+                        <text x="@qx" y="222" text-anchor="middle" font-size="13" fill="currentColor">@row.Label</text>
+                    }
                 }
                 else if (shape == "absolute-distance-pair")
                 {
