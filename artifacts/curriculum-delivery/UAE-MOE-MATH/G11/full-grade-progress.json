@@ -47,7 +47,7 @@
       "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:03",
       "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-003-stage-a-c-checkpoint.json",
-      "stageA": "SOURCE_PAGES_REVIEWED_NUMBERED_INVENTORY_AUTHORED_INSTRUCTIONAL_VISUAL_REVIEW_PENDING",
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
       "stageB": "ORIGINAL_ARABIC_NATIVE_CONTENT_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
       "stageC": "TEN_NEW_BOUNDED_FAMILIES_AND_TWO_EXISTING_EXACT_AFFINE_FAMILIES_REGISTERED; WRITTEN_NOT_RUN",
       "testsRun": "WRITTEN_NOT_RUN",
@@ -58,8 +58,14 @@
       "indexCode": "G11-004",
       "unitOrdinal": 1,
       "titleAr": "حل معادلات القيمة المطلقة",
-      "status": "A_C_PENDING",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:04"
+      "status": "A_C_IN_PROGRESS",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:04",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-004-stage-a-c-checkpoint.json",
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_NATIVE_CONTENT_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "PENDING_EXACT_CONTRACTS_AND_WRITTEN_FIXTURES",
+      "sourceDenominatorVerified": true,
+      "testsRun": "NOT_RUN"
     },
     {
       "ordinal": 5,
@@ -1134,5 +1140,16 @@
     "reuseRegistered": 2,
     "testsRun": "WRITTEN_NOT_RUN",
     "authoringHead": "f99361caabf85fb9724596faa799434171061813"
+  },
+  "lesson004Draft": {
+    "numberedActions": 81,
+    "instructionalActions": 29,
+    "visualFunctions": 15,
+    "originalWorkedExamples": 96,
+    "nativeVisualEntries": 12,
+    "testsRun": "NOT_RUN",
+    "authoringHead": "4759b37d9719607bc43800c25f8dcf4d801dfd22",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l04-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json"
   }
 }

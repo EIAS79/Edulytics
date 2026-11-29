@@ -842,6 +842,35 @@
                     <text x="257" y="123" text-anchor="end" fill="currentColor" font-size="15">@Label(2)</text>
                     <text x="322" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(3)</text>
                 }
+                else if (shape == "absolute-distance-pair")
+                {
+                    <line x1="30" y1="155" x2="470" y2="155" stroke="currentColor" stroke-width="2"/>
+                    <path d="M30 155 L40 150 V160 Z M470 155 L460 150 V160 Z" fill="currentColor"/>
+                    @for(int t=0;t<=8;t++)
+                    {
+                        var xx=70+t*45;
+                        <line x1="@xx" x2="@xx" y1="147" y2="163" stroke="currentColor" stroke-width="1.5"/>
+                    }
+                    <path d="M70 114 V90 H250 V114 M250 114 V90 H430 V114" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+                    <circle cx="70" cy="155" r="5" fill="#1d4ed8"/>
+                    <circle cx="250" cy="155" r="5" fill="#334155"/>
+                    <circle cx="430" cy="155" r="5" fill="#1d4ed8"/>
+                    <text x="70" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(0)</text>
+                    <text x="250" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(1)</text>
+                    <text x="430" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(2)</text>
+                    <text x="160" y="76" text-anchor="middle" fill="currentColor" font-size="17">@Label(3)</text>
+                    <text x="340" y="76" text-anchor="middle" fill="currentColor" font-size="17">@Label(3)</text>
+                }
+                else if (shape == "absolute-review-prism")
+                {
+                    <polygon points="115,75 345,75 410,30 180,30" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+                    <polygon points="115,75 345,75 345,215 115,215" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                    <polygon points="345,75 410,30 410,170 345,215" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+                    <path d="M180 30 V170 H410 M180 170 L115 215" fill="none" stroke="#334155" stroke-dasharray="5 4"/>
+                    <text x="230" y="241" fill="currentColor" font-size="17" text-anchor="middle">@Label(0)</text>
+                    <text x="92" y="150" fill="currentColor" font-size="17" text-anchor="end">@Label(1)</text>
+                    <text x="381" y="211" fill="currentColor" font-size="17">@Label(2)</text>
+                }
                 else if (shape == "bisectors")
                 {
                     <polygon points="100,215 400,215 250,30" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>

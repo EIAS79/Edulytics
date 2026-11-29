@@ -1,0 +1,1415 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-004",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:04",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "حل معادلات القيمة المطلقة",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "ORIGINAL_ARABIC_STAGE_B_AUTHORED_STAGE_C_PENDING",
+  "objectives": [
+    "إيجاد قيم تعابير القيمة المطلقة",
+    "حل معادلات القيمة المطلقة والتحقق من الحلول"
+  ],
+  "sections": [
+    {
+      "title": "القيمة المطلقة والمسافة",
+      "text": "القيمة المطلقة |u| هي المسافة بين العدد u والصفر. لذلك |u|≥0. إذا u≥0 فإن |u|=u، وإذا u<0 فإن |u|=−u. تعامل مع الرمزين | | كأقواس: عوّض ونفّذ ما بداخلهما، ثم خذ القيمة المطلقة، ثم نفّذ العمليات الخارجية.",
+      "example": "|−5|=5، ولكن −|−5|=−5."
+    },
+    {
+      "title": "المعادلة ذات المسافة الثابتة",
+      "text": "إذا r>0 فإن |ax+b|=r تعادل ax+b=r أو ax+b=−r. إذا r=0 يوجد حل واحد عند ax+b=0 (a≠0)، وإذا r<0 فلا حل. اعزل القيمة المطلقة قبل فصل الحالتين. المجموعة الخالية ∅ تعني عدم وجود حل، وليست العدد صفرًا.",
+      "example": "|2x−3|=7 ⇒ 2x−3=±7 ⇒ x=5 أو −2."
+    },
+    {
+      "title": "المركز ونصف المدى",
+      "text": "لحدين L≤U يكون المركز c=(L+U)/2 ونصف المدى r=(U−L)/2. تمثل المعادلة |x−c|=r الحدين فقط. أما القيم داخل هامش مسموح فتحتاج متباينة |x−c|≤r. مع خطأ قياس أقصاه r، تضمن قراءة x بلوغ حد أدنى L إذا كان x−r≥L.",
+      "example": "بين 18 و26: c=22، r=4، والحدان يحققان |x−22|=4."
+    },
+    {
+      "title": "الطرف الآخر المتغير والحل الدخيل",
+      "text": "إذا |u(x)|=v(x) يجب أن يكون v(x)≥0. حل u=v وu=−v ثم اختبر كل مرشح في المعادلة الأصلية؛ الحل الدخيل قيمة تحقق علاقة مشتقة ولا تحقق الأصل. مع عامل خارجي اعزله أولًا أو حل المعادلة بعد فصل إشارة التعبير الداخلي.",
+      "example": "|x+8|=3x−4 يعطي x=6 وx=−1 مرشحين؛ الثاني مرفوض لأن الطرف الأيمن سالب."
+    },
+    {
+      "title": "قيمتان مطلقتان وتبرير المقارنة",
+      "text": "قسّم خط الأعداد عند أصفار التعبيرين، أو افحص تراكيب الإشارات الأربعة مع شروطها. احذف أي مرشح يخالف شرطه أو المعادلة الأصلية. إضافة أو طرح العدد نفسه من طرفي متباينة لا يغير ترتيبها. استخدم مثالًا مضادًا لرفض الادعاء العام، وميّز بين دائمًا وأحيانًا وأبدًا.",
+      "example": "|2x−2|+2=|8−x|؛ نقطتا الفصل 1 و8؛ الحلّان −4 و8/3."
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "expectedMathematics": "قيمة مطلقة لفرق",
+      "prompt": "عند x=−5 احسب |x−7|.",
+      "answer": "12",
+      "steps": [
+        "عوّض x=−5.",
+        "−5−7=−12.",
+        "|−12|=12."
+      ],
+      "route": "value:0",
+      "sourceElementId": "G11-004-T2-Q1",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "2",
+      "expectedMathematics": "قيمة مطلقة لحاصل ضرب",
+      "prompt": "عند y=−8 احسب |6y|.",
+      "answer": "48",
+      "steps": [
+        "عوّض y=−8.",
+        "6(−8)=−48.",
+        "|−48|=48."
+      ],
+      "route": "value:1",
+      "sourceElementId": "G11-004-T2-Q2",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "3",
+      "expectedMathematics": "عامل سالب خارج القيمة المطلقة",
+      "prompt": "عند x=−5,y=−8 احسب −2|xy|.",
+      "answer": "−80",
+      "steps": [
+        "xy=40.",
+        "|40|=40.",
+        "−2×40=−80."
+      ],
+      "route": "value:2",
+      "sourceElementId": "G11-004-T2-Q3",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "4",
+      "expectedMathematics": "معامل سالب وثابت خارجي",
+      "prompt": "عند x=−5 احسب −3|2x+7|−5.",
+      "answer": "−14",
+      "steps": [
+        "2(−5)+7=−3.",
+        "|−3|=3.",
+        "−3×3−5=−14."
+      ],
+      "route": "value:3",
+      "sourceElementId": "G11-004-T2-Q4",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "5a",
+      "expectedMathematics": "نمذجة حدين حراريين",
+      "prompt": "خزان تجريبي حرارته المثلى بين 18 و26°C. اكتب معادلة القيمة المطلقة للحدين.",
+      "answer": "|x−22|=4",
+      "steps": [
+        "المركز (18+26)/2=22.",
+        "نصف المدى (26−18)/2=4.",
+        "|x−22|=4."
+      ],
+      "route": "model:0",
+      "sourceElementId": "G11-004-T2-Q5a",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "5b",
+      "expectedMathematics": "حل معادلة الحدين",
+      "prompt": "حل معادلة التطبيق 5a.",
+      "answer": "18،26",
+      "steps": [
+        "x−22=4 أو −4.",
+        "x=26 أو 18.",
+        "كلاهما يبعد 4 عن 22."
+      ],
+      "route": "bounds:0",
+      "sourceElementId": "G11-004-T2-Q5b",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "5c",
+      "expectedMathematics": "خطأ قياس وضمان حد أدنى",
+      "prompt": "مقياس الخزان خطؤه لا يزيد على 0.6°C. ما أقل قراءة تضمن أن الحرارة الحقيقية لا تقل عن 18°C؟ فسّر.",
+      "answer": "18.6°C",
+      "steps": [
+        "قد تكون القيمة الحقيقية أقل من القراءة بـ0.6.",
+        "اشترط x−0.6≥18.",
+        "x≥18.6؛ أسوأ حالة 18."
+      ],
+      "route": "bounds:2+review",
+      "sourceElementId": "G11-004-T2-Q5c",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "6",
+      "expectedMathematics": "حل معادلة قيمة مطلقة بإزاحة",
+      "prompt": "حل |x+7|=11 وتحقق.",
+      "answer": "{−18,4}",
+      "steps": [
+        "x+7=11 أو −11.",
+        "x=4 أو −18.",
+        "|4+7|=|−18+7|=11."
+      ],
+      "route": "roots:0",
+      "sourceElementId": "G11-004-T2-Q6",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "7",
+      "expectedMathematics": "حل قيمة مطلقة بطرح ثابت",
+      "prompt": "حل |y−6|=9.",
+      "answer": "{−3,15}",
+      "steps": [
+        "y−6=±9.",
+        "y=6±9.",
+        "|15−6|=|−3−6|=9."
+      ],
+      "route": "roots:0",
+      "sourceElementId": "G11-004-T2-Q7",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "8",
+      "expectedMathematics": "اعزل القيمة المطلقة بطرح ثابت",
+      "prompt": "حل |a−3|+5=12.",
+      "answer": "{−4,10}",
+      "steps": [
+        "اطرح 5: |a−3|=7.",
+        "a−3=±7 ⇒ a=10 أو −4.",
+        "|7|+5=|−7|+5=12."
+      ],
+      "route": "roots:1",
+      "sourceElementId": "G11-004-T2-Q8",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "9",
+      "expectedMathematics": "عدم حل بعد طرح ثابت",
+      "prompt": "حل |b−4|+7=3.",
+      "answer": "∅",
+      "steps": [
+        "اطرح 7.",
+        "|b−4|=−4.",
+        "المقدار غير سالب، لا حل."
+      ],
+      "route": "roots:1",
+      "sourceElementId": "G11-004-T2-Q9",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "10",
+      "expectedMathematics": "عامل خارجي موجب وثابت",
+      "prompt": "حل 4|2x−5|−6=6.",
+      "answer": "{1,4}",
+      "steps": [
+        "أضف 6 واقسم على 4: |2x−5|=3.",
+        "2x−5=±3 ⇒ x=4 أو 1.",
+        "4×3−6=6 لكليهما."
+      ],
+      "route": "roots:9",
+      "sourceElementId": "G11-004-T2-Q10",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "11",
+      "expectedMathematics": "عامل خارجي سالب",
+      "prompt": "حل −3|4y+1|=−15.",
+      "answer": "{−3/2,1}",
+      "steps": [
+        "اقسم على −3: |4y+1|=5.",
+        "4y+1=±5 ⇒ y=1 أو −3/2.",
+        "−3×5=−15 لكليهما."
+      ],
+      "route": "roots:2",
+      "sourceElementId": "G11-004-T2-Q11",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "12",
+      "expectedMathematics": "متغير في الطرف الآخر وحل دخيل",
+      "prompt": "حل |a−5|=2a−4.",
+      "answer": "{3}",
+      "steps": [
+        "a−5=2a−4 ⇒ a=−1؛ أو −a+5=2a−4 ⇒ a=3.",
+        "عند −1 الطرف الآخر −6، مرفوض.",
+        "عند 3: |−2|=2."
+      ],
+      "route": "roots:4",
+      "sourceElementId": "G11-004-T2-Q12",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "13",
+      "expectedMathematics": "متغير في الطرف الآخر وحل دخيل",
+      "prompt": "حل |b+7|=3b+1.",
+      "answer": "{3}",
+      "steps": [
+        "b+7=3b+1 ⇒ b=3؛ أو −b−7=3b+1 ⇒ b=−2.",
+        "عند −2 الطرف الآخر −5، مرفوض.",
+        "عند 3: |10|=10."
+      ],
+      "route": "roots:4",
+      "sourceElementId": "G11-004-T2-Q13",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "14",
+      "expectedMathematics": "قيمة مطلقة لضرب عشري",
+      "prompt": "إذا c=3.6 فاحسب |−4c|.",
+      "answer": "14.4",
+      "steps": [
+        "−4×3.6=−14.4.",
+        "المسافة عن الصفر موجبة.",
+        "|−14.4|=14.4."
+      ],
+      "route": "value:4",
+      "sourceElementId": "G11-004-T2-Q14",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "15",
+      "expectedMathematics": "قيمة مطلقة لضرب سالب",
+      "prompt": "إذا b=−7 فاحسب |6b|.",
+      "answer": "42",
+      "steps": [
+        "6×(−7)=−42.",
+        "خذ المسافة عن الصفر.",
+        "|−42|=42."
+      ],
+      "route": "value:5",
+      "sourceElementId": "G11-004-T2-Q15",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "16",
+      "expectedMathematics": "فرق عددين سالبين",
+      "prompt": "إذا a=−2,b=−7 فاحسب |a−b|.",
+      "answer": "5",
+      "steps": [
+        "a−b=−2−(−7).",
+        "−2+7=5.",
+        "|5|=5."
+      ],
+      "route": "value:6",
+      "sourceElementId": "G11-004-T2-Q16",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "17",
+      "expectedMathematics": "فرق صحيح سالب وعشري موجب",
+      "prompt": "إذا b=−7,c=3.6 فاحسب |b−c|.",
+      "answer": "10.6",
+      "steps": [
+        "−7−3.6=−10.6.",
+        "المسافة عن الصفر غير سالبة.",
+        "|−10.6|=10.6."
+      ],
+      "route": "value:7",
+      "sourceElementId": "G11-004-T2-Q17",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "18",
+      "expectedMathematics": "فرق حدين جبريين داخل القيمة المطلقة",
+      "prompt": "إذا a=−2,b=−7 فاحسب |2b−5a|.",
+      "answer": "4",
+      "steps": [
+        "2(−7)−5(−2)=−14+10.",
+        "المقدار −4.",
+        "|−4|=4."
+      ],
+      "route": "value:8",
+      "sourceElementId": "G11-004-T2-Q18",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "19",
+      "expectedMathematics": "معامل خارجي وفرق عشري",
+      "prompt": "إذا a=−2,c=3.6 فاحسب 3|5a−2c|.",
+      "answer": "51.6",
+      "steps": [
+        "5(−2)−2(3.6)=−17.2.",
+        "القيمة المطلقة 17.2.",
+        "3×17.2=51.6."
+      ],
+      "route": "value:9",
+      "sourceElementId": "G11-004-T2-Q19",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "20",
+      "expectedMathematics": "سالب قيمة مطلقة لفرق",
+      "prompt": "إذا a=−2,c=3.6 فاحسب −|4c−a|.",
+      "answer": "−16.4",
+      "steps": [
+        "4(3.6)−(−2)=16.4.",
+        "|16.4|=16.4.",
+        "السالب الخارجي يعطي −16.4."
+      ],
+      "route": "value:10",
+      "sourceElementId": "G11-004-T2-Q20",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "21",
+      "expectedMathematics": "سالب قيمة مطلقة لحاصل ضرب ثلاثة متغيرات",
+      "prompt": "إذا a=−2,b=−7,c=3.6 فاحسب −|abc|.",
+      "answer": "−50.4",
+      "steps": [
+        "(−2)(−7)=14.",
+        "14×3.6=50.4.",
+        "−|50.4|=−50.4."
+      ],
+      "route": "value:11",
+      "sourceElementId": "G11-004-T2-Q21",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "22",
+      "expectedMathematics": "نمذجة حرارة مركزية بانحراف عشري",
+      "prompt": "تضبط عملية تجفيف عند 150°C بانحراف 12.5°C. اكتب معادلة الحدين وأوجدهما.",
+      "answer": "|x−150|=12.5؛ 137.5 و162.5",
+      "steps": [
+        "المركز 150 ونصف المدى 12.5.",
+        "x−150=±12.5.",
+        "x=137.5 أو 162.5؛ كلاهما يبعد 12.5."
+      ],
+      "route": "bounds:1+review",
+      "sourceElementId": "G11-004-T2-Q22",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "23",
+      "expectedMathematics": "إزاحة سالبة داخل القيمة المطلقة",
+      "prompt": "حل |z−11|=19.",
+      "answer": "{−8,30}",
+      "steps": [
+        "z−11=±19.",
+        "z=11±19.",
+        "|−8−11|=|30−11|=19."
+      ],
+      "route": "roots:0",
+      "sourceElementId": "G11-004-T2-Q23",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "24",
+      "expectedMathematics": "إزاحة موجبة داخل القيمة المطلقة",
+      "prompt": "حل |w+8|=15.",
+      "answer": "{−23,7}",
+      "steps": [
+        "w+8=±15.",
+        "w=−8±15.",
+        "|−23+8|=|7+8|=15."
+      ],
+      "route": "roots:0",
+      "sourceElementId": "G11-004-T2-Q24",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "25",
+      "expectedMathematics": "قيمة مطلقة في الطرف الأيمن",
+      "prompt": "حل 12=|d+4|.",
+      "answer": "{−16,8}",
+      "steps": [
+        "d+4=±12.",
+        "d=−4±12.",
+        "|−16+4|=|8+4|=12."
+      ],
+      "route": "roots:0",
+      "sourceElementId": "G11-004-T2-Q25",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "26",
+      "expectedMathematics": "قيمة مطلقة في الطرف الأيمن",
+      "prompt": "حل 28=|x−7|.",
+      "answer": "{−21,35}",
+      "steps": [
+        "x−7=±28.",
+        "x=7±28.",
+        "|−21−7|=|35−7|=28."
+      ],
+      "route": "roots:0",
+      "sourceElementId": "G11-004-T2-Q26",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "27",
+      "expectedMathematics": "قسمة على معامل خارجي موجب",
+      "prompt": "حل 4|q+5|=28.",
+      "answer": "{−12,2}",
+      "steps": [
+        "اقسم على 4: |q+5|=7.",
+        "q=−5±7.",
+        "4|±7|=28."
+      ],
+      "route": "roots:16",
+      "sourceElementId": "G11-004-T2-Q27",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "28",
+      "expectedMathematics": "قسمة على معامل خارجي سالب",
+      "prompt": "حل −4|r+3|=−20.",
+      "answer": "{−8,2}",
+      "steps": [
+        "اقسم على −4: |r+3|=5.",
+        "r=−3±5.",
+        "−4|±5|=−20."
+      ],
+      "route": "roots:2",
+      "sourceElementId": "G11-004-T2-Q28",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "29",
+      "expectedMathematics": "قيمة مطلقة تساوي صفرًا",
+      "prompt": "حل 5|3a−6|=0.",
+      "answer": "{2}",
+      "steps": [
+        "اقسم على 5.",
+        "3a−6=0 ⇒ a=2.",
+        "5|3×2−6|=0."
+      ],
+      "route": "reuse:one_solution",
+      "sourceElementId": "G11-004-T2-Q29",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "30",
+      "expectedMathematics": "حل كسري وحيد عند الصفر",
+      "prompt": "حل 6|4w+1|=0.",
+      "answer": "{−1/4}",
+      "steps": [
+        "القيمة المطلقة صفر.",
+        "4w+1=0 ⇒ w=−1/4.",
+        "6|4(−1/4)+1|=0."
+      ],
+      "route": "roots:3",
+      "sourceElementId": "G11-004-T2-Q30",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "31",
+      "expectedMathematics": "قيمة سالبة بعد العزل",
+      "prompt": "حل 3|2x−5|+7=4.",
+      "answer": "∅",
+      "steps": [
+        "اطرح 7: 3|2x−5|=−3.",
+        "اقسم على 3: |2x−5|=−1.",
+        "لا توجد قيمة تحقق ذلك."
+      ],
+      "route": "roots:1",
+      "sourceElementId": "G11-004-T2-Q31",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "32",
+      "expectedMathematics": "حلان كسريان بعد العزل",
+      "prompt": "حل 5|4y+1|−9=−7.",
+      "answer": "{−7/20,−3/20}",
+      "steps": [
+        "5|4y+1|=2 ⇒ |4y+1|=2/5.",
+        "4y+1=±2/5 ⇒ y=−3/20 أو −7/20.",
+        "5×(2/5)−9=−7."
+      ],
+      "route": "roots:9",
+      "sourceElementId": "G11-004-T2-Q32",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "33",
+      "expectedMathematics": "عامل خارجي سالب يؤدي إلى مدى سالب",
+      "prompt": "حل −4|2t−3|−10=−2.",
+      "answer": "∅",
+      "steps": [
+        "أضف 10: −4|2t−3|=8.",
+        "اقسم على −4: |2t−3|=−2.",
+        "المجموعة خالية."
+      ],
+      "route": "roots:10",
+      "sourceElementId": "G11-004-T2-Q33",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "34",
+      "expectedMathematics": "عامل سالب وثابت وحلان كسريان",
+      "prompt": "حل −4|5z+3|−2=−18.",
+      "answer": "{−7/5,1/5}",
+      "steps": [
+        "أضف 2 واقسم على −4: |5z+3|=4.",
+        "5z+3=±4 ⇒ z=1/5 أو −7/5.",
+        "−4×4−2=−18."
+      ],
+      "route": "roots:14",
+      "sourceElementId": "G11-004-T2-Q34",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "35",
+      "expectedMathematics": "حدا وزن بدقة جزء من مئة",
+      "prompt": "عبوة كتلتها المطلوبة 6.25 g، ويُرفض وزن يختلف بأكثر من 0.03 g. اكتب معادلة الحدين وأوجدهما.",
+      "answer": "|x−6.25|=0.03؛ 6.22 و6.28 g",
+      "steps": [
+        "المركز 6.25 والانحراف 0.03.",
+        "x=6.25±0.03.",
+        "الحدان 6.22 و6.28؛ القيم بينهما مقبولة."
+      ],
+      "route": "bounds:1+review",
+      "sourceElementId": "G11-004-T2-Q35",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "36",
+      "expectedMathematics": "عامل متغير خارج قيمة مطلقة",
+      "prompt": "إذا r=−5,t=4 فاحسب 14−t|2r+3|.",
+      "answer": "−14",
+      "steps": [
+        "2r+3=−7.",
+        "t|−7|=4×7=28.",
+        "14−28=−14."
+      ],
+      "route": "value:12",
+      "sourceElementId": "G11-004-T2-Q36",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "37",
+      "expectedMathematics": "حاصل ضرب متغيرات وعبارة خارجية",
+      "prompt": "إذا r=−5,q=−6,t=4 فاحسب 3q+|2rt+q|.",
+      "answer": "28",
+      "steps": [
+        "2rt+q=2(−5)(4)−6=−46.",
+        "3q=−18 و|−46|=46.",
+        "−18+46=28."
+      ],
+      "route": "value:13",
+      "sourceElementId": "G11-004-T2-Q37",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "38",
+      "expectedMathematics": "متغير سالب يضرب قيمة مطلقة",
+      "prompt": "إذا r=−5,q=−6,t=4 فاحسب −4t−q|6r−t|.",
+      "answer": "188",
+      "steps": [
+        "6r−t=−34.",
+        "−q|−34|=6×34=204.",
+        "−16+204=188."
+      ],
+      "route": "value:14",
+      "sourceElementId": "G11-004-T2-Q38",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "39",
+      "expectedMathematics": "عامل خارجي وطرف متغير وحلان",
+      "prompt": "حل 6x=2|4x−3|.",
+      "answer": "{3/7,3}",
+      "steps": [
+        "اقسم على 2: 3x=|4x−3|.",
+        "4x−3=3x ⇒ x=3؛ أو −4x+3=3x ⇒ x=3/7.",
+        "كلاهما موجب ويحقق الأصل."
+      ],
+      "route": "roots:13",
+      "sourceElementId": "G11-004-T2-Q39",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "40",
+      "expectedMathematics": "طرف خطي بمعامل سالب واختبار مرشح",
+      "prompt": "حل −5y+2=|3y+6|.",
+      "answer": "{−1/2}",
+      "steps": [
+        "3y+6=−5y+2 ⇒ y=−1/2؛ أو −3y−6=−5y+2 ⇒ y=4.",
+        "عند 4 الطرف الأيسر −18، مرفوض.",
+        "عند −1/2 الطرفان 9/2."
+      ],
+      "route": "roots:5",
+      "sourceElementId": "G11-004-T2-Q40",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "41",
+      "expectedMathematics": "مساواة طرف خطي بسالب قيمة مطلقة",
+      "prompt": "حل 5z+14=−|2z+6|.",
+      "answer": "{−20/7}",
+      "steps": [
+        "5z+14=−2z−6 ⇒ z=−20/7؛ أو 5z+14=2z+6 ⇒ z=−8/3.",
+        "عند −8/3 الطرف الأيسر 2/3 والأيمن −2/3.",
+        "عند −20/7 الطرفان −2/7."
+      ],
+      "route": "roots:11",
+      "sourceElementId": "G11-004-T2-Q41",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "42",
+      "expectedMathematics": "طرف خطي سالب وحلان حقيقيان",
+      "prompt": "حل −4y−3=|5y+17|.",
+      "answer": "{−14,−20/9}",
+      "steps": [
+        "5y+17=−4y−3 ⇒ y=−20/9؛ أو −5y−17=−4y−3 ⇒ y=−14.",
+        "عند −20/9 الطرفان 53/9.",
+        "عند −14 الطرفان 53."
+      ],
+      "route": "roots:15",
+      "sourceElementId": "G11-004-T2-Q42",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "43",
+      "expectedMathematics": "نموذج مستوى قياس واقعي وتعليل",
+      "prompt": "متوسط ارتفاع سطح خزان مائي 125 m والانحراف الموسمي 18 m. اكتب معادلة الحدين، احسبهما وفسّر معقولية النتيجة.",
+      "answer": "|x−125|=18؛ 107 و143 m",
+      "steps": [
+        "الحدان يبعدان 18 عن 125.",
+        "x=125±18.",
+        "107 و143 موجبان ومتساويا البعد؛ معقولان وفق النموذج."
+      ],
+      "route": "bounds:1+review",
+      "sourceElementId": "G11-004-T2-Q43",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "44a",
+      "expectedMathematics": "إنشاء خط أعداد بخمس نقاط مسماة",
+      "prompt": "ضع A=−4,B=1,C=−2,D=3,F=6 على خط أعداد ذي مقياس ثابت.",
+      "answer": "A,C,B,D,F من اليسار إلى اليمين",
+      "steps": [
+        "حدد المجال من −4 إلى 6.",
+        "اجعل المسافة بين عددين صحيحين متتاليين ثابتة.",
+        "ضع النقاط الخمس بحسب قيمها."
+      ],
+      "route": "review",
+      "sourceElementId": "G11-004-T2-Q44a",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "44b",
+      "expectedMathematics": "إكمال جدول جمع وطرح يحفظ الترتيب",
+      "prompt": "للقيم في 44a، قارن A+C مع B+C، A+D مع B+D، A+F مع B+F، ثم بالعكس؛ كرر باستبدال الجمع بالطرح.",
+      "answer": "<,<,<,>,>,>,<,<,<,>,>,>",
+      "steps": [
+        "الجمع: −6<−1، −1<4، 2<7.",
+        "الطرح: −2<3، −7<−2، −10<−5.",
+        "بعكس الطرفين تصبح المقارنات >."
+      ],
+      "route": "compare:0",
+      "sourceElementId": "G11-004-T2-Q44b",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "44c",
+      "expectedMathematics": "وصف النمط لفظيًا",
+      "prompt": "صف ما لاحظته في جدول 44b.",
+      "answer": "إضافة العدد نفسه أو طرحه لا يغيّر اتجاه المقارنة.",
+      "steps": [
+        "A<B قبل العملية.",
+        "بعد جمع أو طرح C أو D أو F بقي A أصغر.",
+        "عكس ترتيب الطرفين وحده يعكس الرمز."
+      ],
+      "route": "review",
+      "sourceElementId": "G11-004-T2-Q44c",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "44d",
+      "expectedMathematics": "تعميم جبري لمقارنة بعد إزاحة",
+      "prompt": "اكتب النمط السابق جبريًا باستعمال x بدل C,D,F.",
+      "answer": "إذا A<B فإن A+x<B+x وA−x<B−x؛ وعكس ترتيب الطرفين يعكس المقارنة.",
+      "steps": [
+        "من A<B يكون B−A>0.",
+        "(B+x)−(A+x)=B−A.",
+        "(B−x)−(A−x)=B−A>0."
+      ],
+      "route": "review",
+      "sourceElementId": "G11-004-T2-Q44d",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "45",
+      "expectedMathematics": "نقد حلين وحذف حل دخيل",
+      "prompt": "في |2x+12|=−4x، طالب قبل −2 و6، وآخر قبل 6 فقط. من الصحيح؟ علل.",
+      "answer": "كلاهما خاطئ؛ الحل الوحيد −2",
+      "steps": [
+        "2x+12=−4x ⇒ x=−2؛ أو −2x−12=−4x ⇒ x=6.",
+        "−2 يعطي 8=8، و6 يعطي 24≠−24.",
+        "الطرف الأيمن عند 6 سالب، إذن {−2}."
+      ],
+      "route": "roots:5+review",
+      "sourceElementId": "G11-004-T2-Q45",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "46",
+      "expectedMathematics": "معادلة بقيمتين مطلقتين وحالات أربع",
+      "prompt": "حل |2x−2|+2=|8−x| واعرض تراكيب الإشارتين.",
+      "answer": "{−4,8/3}",
+      "steps": [
+        "إذا x≤1 وx≤8: 4−2x=8−x ⇒ x=−4؛ وإذا x≥1 وx≤8: 2x=8−x ⇒ x=8/3.",
+        "إذا x≥1 وx≥8: 2x=x−8 ⇒ x=−8 خارج المجال؛ وإذا x≤1 وx≥8 فلا مجال.",
+        "−4 يحقق 12=12، و8/3 يحقق 16/3=16/3."
+      ],
+      "route": "roots:8+review",
+      "sourceElementId": "G11-004-T2-Q46",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "47",
+      "expectedMathematics": "أحيانًا: أثر الإزاحة على مسافة من الصفر",
+      "prompt": "إذا |a|>6 فهل |a+2|>8 دائمًا أم أحيانًا أم أبدًا؟",
+      "answer": "أحيانًا",
+      "steps": [
+        "a=7 يحقق الفرض والنتيجة: |9|>8.",
+        "a=−7 يحقق الفرض لكن |−5|≤8.",
+        "مثال مؤيد ومثال مضاد ⇒ أحيانًا."
+      ],
+      "route": "truth:0+review",
+      "sourceElementId": "G11-004-T2-Q47",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "48",
+      "expectedMathematics": "دائمًا: قيمة مطلقة مع ثابت موجب",
+      "prompt": "إذا |x|<4 فهل |x|+2>0 دائمًا أم أحيانًا أم أبدًا؟",
+      "answer": "دائمًا",
+      "steps": [
+        "|x|≥0 لكل عدد.",
+        "|x|+2≥2.",
+        "2>0، إذن دائمًا."
+      ],
+      "route": "truth:1+review",
+      "sourceElementId": "G11-004-T2-Q48",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "49",
+      "expectedMathematics": "دائمًا: مسافة عن مركز فترة",
+      "prompt": "إذا 2≤y≤8 فهل |y−5|≤3 دائمًا أم أحيانًا أم أبدًا؟",
+      "answer": "دائمًا",
+      "steps": [
+        "اطرح 5: −3≤y−5≤3.",
+        "المسافة عن الصفر لا تتجاوز 3.",
+        "الطرفان يحققان المساواة."
+      ],
+      "route": "truth:2+review",
+      "sourceElementId": "G11-004-T2-Q49",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "50",
+      "expectedMathematics": "إنشاء معادلة لا حل لها بكل معاملات غير صفرية",
+      "prompt": "أنشئ معادلة من الصورة |ax+b|=cx+d بلا حل، حيث a,b,c,d≠0، واثبت ذلك.",
+      "answer": "مثل |2x+2|=x−5",
+      "steps": [
+        "يلزم x−5≥0 ⇒ x≥5.",
+        "حينها |2x+2|=2x+2>x−5.",
+        "لا يوجد حل، وكل المعاملات غير صفرية."
+      ],
+      "route": "review",
+      "sourceElementId": "G11-004-T2-Q50",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "51",
+      "expectedMathematics": "كتابة رياضية: دور الرموز",
+      "prompt": "اشرح كيف تعبر رموز القيمة المطلقة عن فكرة رياضية، مع مثال.",
+      "answer": "|x−10|=3 يصف نقطتين تبعدان 3 عن 10، وهما 7 و13.",
+      "steps": [
+        "رمز القيمة المطلقة يعبر عن مسافة لا اتجاه.",
+        "المقدار x−10 يمثل فرقًا عن المركز.",
+        "المعادلة تختصر الحالتين x=10±3."
+      ],
+      "route": "review",
+      "sourceElementId": "G11-004-T2-Q51",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "52",
+      "expectedMathematics": "نقل معياري: حل نظام خطي",
+      "prompt": "إذا 3x−y=4 وx+2y=13، فما y؟",
+      "answer": "5",
+      "steps": [
+        "من الأولى y=3x−4.",
+        "x+2(3x−4)=13 ⇒ x=3.",
+        "y=5، والتحقق 3+10=13."
+      ],
+      "route": "transfer",
+      "sourceElementId": "G11-004-T2-Q52",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "53",
+      "expectedMathematics": "نقل معياري: احتمال اتحاد حدثين متداخلين",
+      "prompt": "لأربعة صفوف، لكل صف طالبان وممثلان للمعلمين. يختار عضو عشوائيًا. ما احتمال أنه من الصف الحادي عشر أو ممثل للمعلمين؟",
+      "answer": "5/8",
+      "steps": [
+        "المجموع 4×4=16.",
+        "الصف الحادي عشر 4 والمعلمون 8 والتداخل 2.",
+        "(4+8−2)/16=10/16=5/8."
+      ],
+      "route": "transfer",
+      "sourceElementId": "G11-004-T2-Q53",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "54",
+      "expectedMathematics": "نقل معياري: معادلة مكافئة بعد التوزيع",
+      "prompt": "أوجد معادلة مكافئة لـ3(8−2x)=5−2(4−3x) على صورة ax=b.",
+      "answer": "12x=27",
+      "steps": [
+        "اليسار 24−6x.",
+        "اليمين 5−8+6x=−3+6x.",
+        "أضف 3 و6x للطرفين: 27=12x."
+      ],
+      "route": "transfer",
+      "sourceElementId": "G11-004-T2-Q54",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "55",
+      "expectedMathematics": "نقل معياري: قطر مربع ومسافة رأس",
+      "prompt": "مربع ضلعه 4، ورأسه (2,1). أي نقطة من (−2,−3)،(−2,5)،(6,−3)،(6,5)،(2,5) لا يمكن أن تكون الرأس المقابل قطريًا؟",
+      "answer": "(2,5)",
+      "steps": [
+        "طول القطر 4√2 ومربعه 32.",
+        "الأربع الأولى لها فرق إحداثيين مقداره 4 و4، فالمربع 32.",
+        "(2,5) فرقها (0,4)، مربع المسافة 16 فقط."
+      ],
+      "route": "transfer",
+      "sourceElementId": "G11-004-T2-Q55",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "56",
+      "expectedMathematics": "مراجعة معادلة خطية",
+      "prompt": "حل 5x+4=34.",
+      "answer": "6",
+      "steps": [
+        "5x=30.",
+        "x=6.",
+        "5×6+4=34."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q56",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "57",
+      "expectedMathematics": "مراجعة التوزيع على طرفي المعادلة",
+      "prompt": "حل 4p−9=3(8+5p).",
+      "answer": "−3",
+      "steps": [
+        "4p−9=24+15p.",
+        "−11p=33.",
+        "p=−3؛ الطرفان −21."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q57",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "58",
+      "expectedMathematics": "مراجعة معاملات كسرية",
+      "prompt": "حل (5/7)y−8=(2/7)y+4.",
+      "answer": "28",
+      "steps": [
+        "(3/7)y=12.",
+        "اضرب في 7/3: y=28.",
+        "الطرفان 12."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q58",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "59a",
+      "expectedMathematics": "مراجعة ادخار على فترتين",
+      "prompt": "في أول 6 أشهر ادخر شخص أقل من ثلثي ثمن جهاز بـ60 درهمًا، وفي الستة التالية أكثر من ربعه بـ40. بقي 420. أوجد الثمن.",
+      "answer": "4800 درهم",
+      "steps": [
+        "ليكن الثمن P: 2P/3−60+P/4+40+420=P.",
+        "11P/12+400=P.",
+        "P/12=400 ⇒ P=4800."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q59a",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "59b",
+      "expectedMathematics": "مراجعة متوسط ادخار شهري",
+      "prompt": "احسب متوسط الادخار الشهري خلال السنة في 59a.",
+      "answer": "365 درهمًا",
+      "steps": [
+        "الفترة الأولى 3200−60=3140.",
+        "الثانية 1200+40=1240.",
+        "(3140+1240)/12=365."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q59b",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "59c",
+      "expectedMathematics": "مراجعة زمن بلوغ هدف الادخار",
+      "prompt": "كم شهرًا كاملًا يحتاج ليكمل 420 درهمًا عند متوسط 365 شهريًا؟",
+      "answer": "شهران",
+      "steps": [
+        "بعد شهر يجمع 365<420.",
+        "بعد شهرين يجمع 730≥420.",
+        "الحد الأدنى من الأشهر الكاملة 2."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q59c",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "60",
+      "expectedMathematics": "مراجعة خاصية التبديل",
+      "prompt": "سم الخاصية في (2+9)+13=13+(2+9).",
+      "answer": "التبديل في الجمع",
+      "steps": [
+        "اعتبر (2+9) مقدارًا واحدًا.",
+        "تبادل المقداران موضعيهما.",
+        "لم تتغير العملية أو قيمة المجموع."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q60",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "61",
+      "expectedMathematics": "مراجعة التوزيع على الطرح",
+      "prompt": "سم الخاصية في k(11−6)=11k−6k.",
+      "answer": "التوزيع",
+      "steps": [
+        "العامل k خارج القوس.",
+        "ضرب في 11 وفي 6.",
+        "بقي الطرح بين حاصلَي الضرب."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q61",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "62",
+      "expectedMathematics": "مراجعة تجميع حدود متشابهة",
+      "prompt": "بسّط 8a+4b−5a−6b.",
+      "answer": "3a−2b",
+      "steps": [
+        "8a−5a=3a.",
+        "4b−6b=−2b.",
+        "3a−2b."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q62",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "63",
+      "expectedMathematics": "مراجعة تجميع حدين بمتغيرين",
+      "prompt": "بسّط 4x+6y+9x−4y.",
+      "answer": "13x+2y",
+      "steps": [
+        "4x+9x=13x.",
+        "6y−4y=2y.",
+        "13x+2y."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q63",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "64",
+      "expectedMathematics": "مراجعة توزيع ثم تجميع",
+      "prompt": "بسّط 2(13x−7y)+3(5y−2x).",
+      "answer": "20x+y",
+      "steps": [
+        "26x−14y+15y−6x.",
+        "(26−6)x+(−14+15)y.",
+        "20x+y."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q64",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "65",
+      "expectedMathematics": "مراجعة توزيع معاملين موجبين",
+      "prompt": "بسّط 3(8m−5a)+2(7a−4m).",
+      "answer": "16m−a",
+      "steps": [
+        "24m−15a+14a−8m.",
+        "24m−8m=16m.",
+        "−15a+14a=−a."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q65",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "66",
+      "expectedMathematics": "مراجعة توزيع عامل سالب",
+      "prompt": "بسّط 7(r+6t)−3(11t+4r).",
+      "answer": "−5r+9t",
+      "steps": [
+        "7r+42t−33t−12r.",
+        "7r−12r=−5r.",
+        "42t−33t=9t."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q66",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "67",
+      "expectedMathematics": "مراجعة توزيع وتجميع فرق",
+      "prompt": "بسّط 5(12c−8d)−4(d+5c).",
+      "answer": "40c−44d",
+      "steps": [
+        "60c−40d−4d−20c.",
+        "60c−20c=40c.",
+        "−40d−4d=−44d."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q67",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "68",
+      "expectedMathematics": "مراجعة مساحة سطح منشور مستطيل",
+      "prompt": "منشور أبعاده 9 و5 و6 cm. احسب مساحة سطحه.",
+      "answer": "258 cm²",
+      "steps": [
+        "مساحات الأوجه المختلفة 45،54،30.",
+        "كل وجه له مقابل مساوٍ.",
+        "2(45+54+30)=258 cm²."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q68",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "69",
+      "expectedMathematics": "مراجعة معادلة خطية",
+      "prompt": "حل 12x+7=31.",
+      "answer": "2",
+      "steps": [
+        "12x=24.",
+        "x=2.",
+        "12×2+7=31."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q69",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "70",
+      "expectedMathematics": "مراجعة معادلة عشرية",
+      "prompt": "حل 3.2y+5.6=18.4.",
+      "answer": "4",
+      "steps": [
+        "3.2y=12.8.",
+        "y=12.8/3.2=4.",
+        "3.2×4+5.6=18.4."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q70",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "71",
+      "expectedMathematics": "مراجعة متغير على طرفين",
+      "prompt": "حل 7a+6=5a−8.",
+      "answer": "−7",
+      "steps": [
+        "2a+6=−8.",
+        "2a=−14 ⇒ a=−7.",
+        "الطرفان −43."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q71",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "72",
+      "expectedMathematics": "مراجعة التوزيع على طرف",
+      "prompt": "حل 4(w−2)=3w−5.",
+      "answer": "3",
+      "steps": [
+        "4w−8=3w−5.",
+        "w=3.",
+        "4(3−2)=3×3−5=4."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q72",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "73",
+      "expectedMathematics": "مراجعة معامل كسري",
+      "prompt": "حل (3b−6)/3=4+5b.",
+      "answer": "−3/2",
+      "steps": [
+        "b−2=4+5b.",
+        "−4b=6 ⇒ b=−3/2.",
+        "الطرفان −7/2."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q73",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    },
+    {
+      "id": "74",
+      "expectedMathematics": "مراجعة توزيع وقسمة ثم عزل",
+      "prompt": "حل (8p−12)/4=9+3p.",
+      "answer": "−12",
+      "steps": [
+        "2p−3=9+3p.",
+        "−p=12 ⇒ p=−12.",
+        "الطرفان −27."
+      ],
+      "route": "review_prior",
+      "sourceElementId": "G11-004-T2-Q74",
+      "integrationStatus": "ORIGINAL_NATIVE_AUTHORED_STAGE_C_PENDING"
+    }
+  ],
+  "guidedExamples": [
+    {
+      "id": "EX1",
+      "example": {
+        "Title": "مثال موجه EX1",
+        "Question": "احسب 6.8−|3n+2| إذا n=−3.4.",
+        "Method": "تعويض وتقييم عشري",
+        "Steps": [
+          "3(−3.4)+2=−8.2.",
+          "|−8.2|=8.2.",
+          "6.8−8.2=−1.4."
+        ],
+        "Answer": "−1.4",
+        "Check": "6.8−8.2=−1.4."
+      }
+    },
+    {
+      "id": "GUIDE1A",
+      "example": {
+        "Title": "مثال موجه GUIDE1A",
+        "Question": "احسب |5x+2|−2½ عند x=−2.",
+        "Method": "قيمة مطلقة وطرح عدد كسري",
+        "Steps": [
+          "5(−2)+2=−8.",
+          "|−8|=8.",
+          "8−5/2=11/2."
+        ],
+        "Answer": "5½",
+        "Check": "8−5/2=11/2."
+      }
+    },
+    {
+      "id": "GUIDE1B",
+      "example": {
+        "Title": "مثال موجه GUIDE1B",
+        "Question": "احسب 2⅓−|3y+1| عند y=−5/6.",
+        "Method": "تعويض كسر وطرح",
+        "Steps": [
+          "3(−5/6)+1=−3/2.",
+          "القيمة المطلقة 3/2.",
+          "7/3−3/2=5/6."
+        ],
+        "Answer": "5/6",
+        "Check": "7/3−3/2=5/6."
+      }
+    },
+    {
+      "id": "EX2",
+      "example": {
+        "Title": "مثال موجه EX2",
+        "Question": "مساحة لوحة مرجعية 180 cm² بانحراف 24 cm²؛ اكتب معادلة الحدين واحسبهما.",
+        "Method": "مركز ونصف مدى",
+        "Steps": [
+          "المركز 180 والمدى من المركز 24.",
+          "x−180=±24.",
+          "x=156 أو 204؛ كلاهما يبعد 24."
+        ],
+        "Answer": "|x−180|=24؛ 156 و204 cm²",
+        "Check": "x=156 أو 204؛ كلاهما يبعد 24."
+      }
+    },
+    {
+      "id": "GUIDE2A",
+      "example": {
+        "Title": "مثال موجه GUIDE2A",
+        "Question": "حل 10=|x+9|.",
+        "Method": "حالتا إشارة",
+        "Steps": [
+          "x+9=±10.",
+          "x=−9±10.",
+          "|−19+9|=|1+9|=10."
+        ],
+        "Answer": "{−19,1}",
+        "Check": "|−19+9|=|1+9|=10."
+      }
+    },
+    {
+      "id": "GUIDE2B",
+      "example": {
+        "Title": "مثال موجه GUIDE2B",
+        "Question": "حل 7=|y+4|.",
+        "Method": "حالتا إشارة",
+        "Steps": [
+          "y+4=±7.",
+          "y=−4±7.",
+          "|−11+4|=|3+4|=7."
+        ],
+        "Answer": "{−11,3}",
+        "Check": "|−11+4|=|3+4|=7."
+      }
+    },
+    {
+      "id": "EX3",
+      "example": {
+        "Title": "مثال موجه EX3",
+        "Question": "حل |2x−5|+6=2.",
+        "Method": "المجموعة الخالية",
+        "Steps": [
+          "اطرح 6.",
+          "|2x−5|=−4.",
+          "لا يمكن لقيمة مطلقة أن تكون سالبة."
+        ],
+        "Answer": "∅",
+        "Check": "لا يمكن لقيمة مطلقة أن تكون سالبة."
+      }
+    },
+    {
+      "id": "GUIDE3A",
+      "example": {
+        "Title": "مثال موجه GUIDE3A",
+        "Question": "حل −3|2a|=9.",
+        "Method": "عزل عامل سالب",
+        "Steps": [
+          "اقسم على −3.",
+          "|2a|=−3.",
+          "لا حل."
+        ],
+        "Answer": "∅",
+        "Check": "لا حل."
+      }
+    },
+    {
+      "id": "GUIDE3B",
+      "example": {
+        "Title": "مثال موجه GUIDE3B",
+        "Question": "حل |5b−2|+6=0.",
+        "Method": "عزل ثابت",
+        "Steps": [
+          "اطرح 6.",
+          "|5b−2|=−6.",
+          "لا حل."
+        ],
+        "Answer": "∅",
+        "Check": "لا حل."
+      }
+    },
+    {
+      "id": "EX4",
+      "example": {
+        "Title": "مثال موجه EX4",
+        "Question": "حل |x+8|=3x−4 مع التحقق.",
+        "Method": "رفض حل دخيل",
+        "Steps": [
+          "x+8=3x−4 ⇒ x=6؛ أو −x−8=3x−4 ⇒ x=−1.",
+          "عند −1 الطرفان 7 و−7، مرفوض.",
+          "عند 6 الطرفان 14؛ الحل {6}."
+        ],
+        "Answer": "{6}",
+        "Check": "عند 6 الطرفان 14؛ الحل {6}."
+      }
+    },
+    {
+      "id": "GUIDE4A",
+      "example": {
+        "Title": "مثال موجه GUIDE4A",
+        "Question": "حل 3|x+2|−x=5x−3.",
+        "Method": "عامل خارجي ومتغير خارج القيمة المطلقة",
+        "Steps": [
+          "3|x+2|=6x−3 ⇒ |x+2|=2x−1.",
+          "x+2=2x−1 ⇒ x=3؛ أو −x−2=2x−1 ⇒ x=−1/3.",
+          "عند 3 الطرفان 12؛ عند −1/3 الطرف الأيمن −14/3 والأيسر 16/3، مرفوض."
+        ],
+        "Answer": "{3}",
+        "Check": "عند 3 الطرفان 12؛ عند −1/3 الطرف الأيمن −14/3 والأيسر 16/3، مرفوض."
+      }
+    },
+    {
+      "id": "GUIDE4B",
+      "example": {
+        "Title": "مثال موجه GUIDE4B",
+        "Question": "حل 2|3x+3|−x=2x+6.",
+        "Method": "تحقق من حلين",
+        "Steps": [
+          "2|3x+3|=3x+6.",
+          "6x+6=3x+6 ⇒ x=0؛ أو −6x−6=3x+6 ⇒ x=−4/3.",
+          "عند 0 الطرفان 6، وعند −4/3 الطرفان 10/3."
+        ],
+        "Answer": "{−4/3,0}",
+        "Check": "عند 0 الطرفان 6، وعند −4/3 الطرفان 10/3."
+      }
+    },
+    {
+      "id": "WHY",
+      "example": {
+        "Title": "مثال موجه WHY",
+        "Question": "جهاز يقيس مسافة مرجعية 125.6 m بانحراف 0.4 m. ما الحدان؟",
+        "Method": "القياس والمسافة",
+        "Steps": [
+          "اكتب |x−125.6|=0.4.",
+          "x−125.6=±0.4.",
+          "x=125.2 أو 126.0."
+        ],
+        "Answer": "125.2 و126.0 m",
+        "Check": "x=125.2 أو 126.0."
+      }
+    },
+    {
+      "id": "ZERO",
+      "example": {
+        "Title": "مثال موجه ZERO",
+        "Question": "حل |3x−6|=0.",
+        "Method": "حل وحيد عند نصف مدى صفر",
+        "Steps": [
+          "المسافة عن الصفر تساوي صفرًا فقط عند الصفر.",
+          "3x−6=0.",
+          "x=2، والتعويض يعطي 0."
+        ],
+        "Answer": "{2}",
+        "Check": "x=2، والتعويض يعطي 0."
+      }
+    },
+    {
+      "id": "COOLDOWN",
+      "example": {
+        "Title": "مثال موجه COOLDOWN",
+        "Question": "تقويم ختامي مستقل: احسب −|2(−3)+1|، ثم حل 2|3x−4|=10 وبيّن لماذا |x−2|=−1 بلا حل.",
+        "Method": "Cool-down أصلي يغطي الهدفين",
+        "Steps": [
+          "2(−3)+1=−5، إذن −|−5|=−5.",
+          "|3x−4|=5 ⇒ 3x−4=±5 ⇒ x=3 أو −1/3.",
+          "الثانية تطلب مسافة سالبة؛ مستحيلة."
+        ],
+        "Answer": "−5؛ {−1/3,3}؛ ∅",
+        "Check": "الثانية تطلب مسافة سالبة؛ مستحيلة."
+      }
+    }
+  ],
+  "nativeWorkedExampleCount": 96,
+  "nativeVisualCount": 12,
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "sourceReviewNotes": [
+    "G1 printed example 2 contains contradictory numerical text after solution, and T2 check has a numerical typo. Original consistent centre-radius example replaces the source numbers.",
+    "Independent original Cool-down created; no teacher-only content claimed."
+  ],
+  "remainingWork": [
+    "Register exact source-specific extensions and reuse routes, author fixtures, close C."
+  ]
+}
