@@ -912,7 +912,7 @@ internal static class UaeG11Unit2FunctionQuestions
         {
             // Test exact algebraic parity; asymmetric natural domain fails both.
             string expected=p.M switch {0 or 4=>"زوجية",1=>"فردية",5=>"كلاهما",_=>"ليستأيًامنهما"};
-            return s==expected||(p.M is 2 or 3&&s is "ليستأيامنهما" or "ليستزوجيةولافردية");
+            return s==expected||((p.M is 2 or 3)&&(s is "ليستأيامنهما" or "ليستزوجيةولافردية"));
         }
         if(f==GAGraphContext)return GAOrdered(s,GAContext(p).Answer);
         if(f==GAFiniteGraphRead){var(x,y)=GAFinite(p);return parts.Length==3&&SetEqual(parts[0],x)&&SetEqual(parts[1],y)&&Eq(parts[2],x[Array.IndexOf(y,0)]);}

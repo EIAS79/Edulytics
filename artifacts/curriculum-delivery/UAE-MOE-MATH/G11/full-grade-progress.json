@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 11,
-  "firstIncompleteLessonOrdinal": 12,
-  "readyForStageD": 11,
-  "activeLesson": "G11-012",
+  "lastClosedLessonOrdinal": 12,
+  "firstIncompleteLessonOrdinal": 13,
+  "readyForStageD": 12,
+  "activeLesson": "G11-013",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -172,14 +172,14 @@
       "indexCode": "G11-012",
       "unitOrdinal": 2,
       "titleAr": "تحليل التمثيلات البيانية للدوال والعلاقات",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:06",
-      "stageA": "M3_SOURCE_PAGES_103_113_REVIEWED; ATOMIC_LEDGER_PENDING",
-      "stageB": "ORIGINAL_ARABIC_AND_RICHV2_AUTHORED; CANONICAL_BINDING_PENDING",
-      "stageC": "ELEVEN_SHARED_ENGINE_FAMILIES_AUTHORED; WRITTEN_FIXTURES_PENDING",
-      "sourceDenominatorVerified": false,
-      "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-content-draft.json",
-      "testsRun": "NOT_RUN"
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-a-c-checkpoint.json",
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "ELEVEN_BOUNDED_SOURCE_SCOPED_FAMILIES_IN_SHARED_UNIT_ENGINE; WRITTEN_NOT_RUN"
     },
     {
       "ordinal": 13,
@@ -1283,13 +1283,16 @@
     "testsRun": "WRITTEN_NOT_RUN"
   },
   "lesson012Draft": {
-    "status": "A_C_IN_PROGRESS",
+    "status": "READY_FOR_STAGE_D",
     "numberedItems": 110,
     "sourcePages": 11,
     "originalWorkedExamples": 133,
     "nativeVisuals": 109,
     "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-content-draft.json",
     "richPath": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l06-ar.rich-lesson-v2.json",
-    "familiesAuthored": 11
+    "familiesAuthored": 11,
+    "numberedActions": 374,
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-a-c-checkpoint.json",
+    "testsRun": "WRITTEN_NOT_RUN"
   }
 }
