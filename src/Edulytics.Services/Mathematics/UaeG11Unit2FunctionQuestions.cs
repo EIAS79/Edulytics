@@ -28,7 +28,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string ContextDomain=Prefix+"context_domain";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G,int O);
-    private static int Modes(string f)=>f switch {Relation=>8,Equation=>15,Evaluation=>9,Substitute=>3,Domain=>11,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>8,Truth=>8,RationalSub=>4,RadicalSub=>3,RationalDiff=>2,RadicalDiff=>1,SymbolicDiff=>6,GraphTruth=>6,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {Relation=>8,Equation=>16,Evaluation=>9,Substitute=>3,Domain=>11,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>10,Truth=>8,RationalSub=>5,RadicalSub=>4,RationalDiff=>6,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -86,7 +86,8 @@ internal static class UaeG11Unit2FunctionQuestions
             11=>($"x=−y²", "(-∞,0]",all,0,0,0),
             12=>($"x=|y|",positive,all,0,0,0),
             13=>($"y²={a}(x+{b})",$"[-{b},∞)",all,0,0,0),
-            _=>($"y=x³−{3*a*a}x",all,all,1,0,1)
+            14=>($"y=x³−{3*a*a}x",all,all,1,0,1),
+            _=>($"x/y=y−{2*a}، y≠0",$"[-{a*a},∞)","(-∞,0)∪(0,∞)",0,0,0)
         };
     }
     private static (string Rule,string Input,long N,long D) EvalData(P p)
@@ -179,8 +180,18 @@ internal static class UaeG11Unit2FunctionQuestions
             4=>($"G(1)={a}،G(2)={b}،G(3)={c}،G(n+1)=(G(n−2)G(n−1)+{d})/G(n). أوجد G(4).",a*b+d,c),
             5=>($"مسافة مرحلة أولى {a*b} km بسرعة {b}، وثانية {c*d} km بسرعة {d}، وثالثة {e*g} km بسرعة {g}. أوجد الزمن الكلي بالساعات.",a+c+e,1),
             6=>($"نموذج قياس f(t)={a}t²+{b}t+{c}. قيمة الرصد عند t={d} هي {a*d*d+b*d+c+e}. أوجد الخطأ المطلق.",e,1),
-            _=>($"مظروف طوله L بين {a} و{a+b} cm ونسبة L/h={c}. أوجد المساحة القصوى بدقة.",(a+b)*(a+b),c)
+            7=>($"مظروف طوله L بين {a} و{a+b} cm ونسبة L/h={c}. أوجد المساحة القصوى بدقة.",(a+b)*(a+b),c),
+            8=>($"لدائرة محيطها {Num(a,b)}، أوجد معامل 1/π في مساحتها.",a*a,4*b*b),
+            _=>RecursiveData(p)
         };
+    }
+    private static (string Prompt,long N,long D) RecursiveData(P p)
+    {
+        // Original recurrence with positive rational values; f4, f5, f6.
+        long n4=p.A*p.B+p.D,d4=p.C;
+        long n5=(p.B*p.C+p.D)*d4,d5=n4;
+        long n6=(p.C*n4+p.D*d4)*d5,d6=d4*n5;
+        return ($"G(1)={p.A}،G(2)={p.B}،G(3)={p.C}،G(n+1)=(G(n−2)G(n−1)+{p.D})/G(n). أوجد G(6) بدقة.",n6,d6);
     }
     private static string TruthPrompt(P p)=>p.M switch
     {
@@ -204,7 +215,8 @@ internal static class UaeG11Unit2FunctionQuestions
         if(p.M==0)return ($"f(x)=({a}x+{b})/(x−{c})²؛ عوّض x={k}z+{t}. أدخل معاملات البسط Az+B ثم المقام (Cz+D)² بصيغة A,B,C,D؛ ثم ; ثم مجال z بالفترات.",new long[]{a*k,a*t+b,k,t-c},Exclude(c-t,k));
         if(p.M==1)return ($"f(x)=({a}x+{b})/((x+{c})(x+{p.G}))؛ عوّض x={k}z+{t}. أدخل A,B للبسط، وC,D,E للمقام Cz²+Dz+E دون اختزال؛ ثم ; ثم المجال.",new long[]{a*k,a*t+b,k*k,k*(2*t+c+p.G),(t+c)*(t+p.G)},Exclude2(-c-t,-p.G-t,k));
         if(p.M==2)return ($"f(x)={a}x³/((x+{c})(x−{p.G}))؛ عوّض x={k}z+{t}. أدخل معاملات البسط A,B,C,D من التكعيبي إلى الثابت، ثم معاملات المقام E,F,G من التربيعي إلى الثابت دون اختزال؛ ثم ; ثم المجال.",new long[]{a*k*k*k,3*a*k*k*t,3*a*k*t*t,a*t*t*t,k*k,k*(2*t+c-p.G),(t+c)*(t-p.G)},Exclude2(-c-t,p.G-t,k));
-        return ($"f(x)={a}−{b}/({c}x+{p.G})؛ عوّض x={k}z+{t}. اكتب معاملات f(kz+t)=A−B/(Cz+D) دون اختزال A,B,C,D؛ ثم ; ثم المجال.",new long[]{a,b,c*k,c*t+p.G},Exclude(-c*t-p.G,c*k));
+        if(p.M==3)return ($"f(x)={a}−{b}/({c}x+{p.G})؛ عوّض x={k}z+{t}. اكتب معاملات f(kz+t)=A−B/(Cz+D) دون اختزال A,B,C,D؛ ثم ; ثم المجال.",new long[]{a,b,c*k,c*t+p.G},Exclude(-c*t-p.G,c*k));
+        return ($"f(x)=−{a}+({b}x+{c})/x؛ عوّض x={k}z+{t}. بسّط إلى A+B/(Cz+D) وأدخل A,B,C,D دون تغيير المقام؛ ثم ; ثم المجال.",new long[]{b-a,c,k,t},Exclude(-t,k));
     }
     private static string Exclude(long n,long d)=>$"(-∞,{Num(n,d)})∪({Num(n,d)},∞)";
     private static string Exclude2(long n,long m,long d)
@@ -222,7 +234,8 @@ internal static class UaeG11Unit2FunctionQuestions
             return ($"f(x)={a}+√(x²−{b*b})؛ عوّض x={k}z+{t}. أدخل معاملات f(kz+t)=A+√(Bz²+Cz+D): A,B,C,D؛ ثم ; ثم المجال.",new long[]{a,k*k,2*k*t,t*t-b*b},$"(-∞,{Num(l,k)}]∪[{Num(r,k)},∞)");
         }
         if(p.M==1)return ($"f(x)={a}√({b*b}x²)؛ عوّض x={k}z+{t}. اكتب معاملات A|Bz+C| حيث B=k,C=t: A,B,C.",new long[]{a*b,k,t},null);
-        return ($"f(x)={a}√(2x²)؛ أوجد f(−{k*k}) في الصورة A√2. أدخل A.",new long[]{a*k*k},null);
+        if(p.M==2)return ($"f(x)={a}√(2x²)؛ أوجد f(−{k*k}) في الصورة A√2. أدخل A.",new long[]{a*k*k},null);
+        return ($"f(x)={a}√(2x²)؛ عوّض x={k}z+{t}. اكتب الناتج في الصورة A√2|Bz+C| بمعاملات A,B,C مع إبقاء التعبير داخل القيمة المطلقة كما في المدخل.",new long[]{a,k,t},null);
     }
     private static (string Prompt,long[] Coeff,string? Domain) ExtraSymbolic(string f,P p)
     {
@@ -232,9 +245,15 @@ internal static class UaeG11Unit2FunctionQuestions
         if(f==RationalDiff)
         {
             if(p.M==0)return ($"f(x)={a}/(x+{b}). بسّط حاصل الفرق في الصورة A/((a+B)(a+h+B))؛ أدخل A,B، مع h≠0 وa,a+h≠−{b}.",new long[]{-a,b},null);
-            return ($"f(x)={a}/({b}−x). بسّط حاصل الفرق في الصورة A/((B−a)(B−a−h))؛ أدخل A,B، مع h≠0 وa,a+h≠{b}.",new long[]{a,b},null);
+            if(p.M==1)return ($"f(x)={a}/({b}−x). بسّط حاصل الفرق في الصورة A/((B−a)(B−a−h))؛ أدخل A,B، مع h≠0 وa,a+h≠{b}.",new long[]{a,b},null);
+            bool plus=p.M<=3;bool shifted=p.M%2==1;
+            return ($"f(x)={a}/({(plus?$"x+{b}":$"{b}−x")}). أوجد f({(shifted?"a+h":"a")}) في الصورة A/({(plus?(shifted?"a+h+B":"a+B"):(shifted?"B−a−h":"B−a"))})؛ أدخل A,B.",new long[]{a,b},null);
         }
-        if(f==RadicalDiff)return ($"f(x)={a}√(x+{b}). بسّط حاصل الفرق في الصورة A/(√(a+h+B)+√(a+B))؛ أدخل A,B، مع h≠0 وa,a+h≥−{b}.",new long[]{a,b},null);
+        if(f==RadicalDiff)
+        {
+            if(p.M==0)return ($"f(x)={a}√(x+{b}). بسّط حاصل الفرق في الصورة A/(√(a+h+B)+√(a+B))؛ أدخل A,B، مع h≠0 وa,a+h≥−{b}.",new long[]{a,b},null);
+            return ($"f(x)={a}√(x+{b})؛ أوجد f({(p.M==1?"a":"a+h")}) في الصورة A√({(p.M==1?"a+B":"a+h+B")})؛ أدخل A,B مع شرط عدم سلبية ما تحت الجذر.",new long[]{a,b},null);
+        }
         int n=p.M==0?0:p.M==1?1:p.M==2?2:p.M==3?3:p.M==4?5:2;
         long coefficient=p.O%2==0?a:-a;
         int input=p.G%2==0?0:1;
@@ -258,7 +277,9 @@ internal static class UaeG11Unit2FunctionQuestions
             2=>($"لمنحنى y=x³−{3*a*a}x، ما أعداد التقاطعات الممكنة مع خط أفقي؟ اكتب الأعداد بالترتيب التصاعدي.","1,2,3"),
             3=>($"لمنحنى y={a}x³، كم تقاطعًا مع كل خط أفقي؟","1"),
             4=>($"الرسم يحوي القطعتين y=−{a} عندما x≤0 وy=x عندما 0≤x≤{b}. هل الرسم دالة؟ أجب 1 أو 0.","0"),
-            _=>($"الرسم y=1/(x²−{a*a}) على مجاله المسموح. هل هو دالة؟ أجب 1 أو 0.","1")
+            5=>($"الرسم y=1/(x²−{a*a}) على مجاله المسموح. هل هو دالة؟ أجب 1 أو 0.","1"),
+            6=>($"الرسم منطقة مظللة كاملة تحقق y≤{a}x−{b}. هل يمثل y دالة في x؟ أجب 1 أو 0.","0"),
+            _=>($"رسم فرعين y=1+√(−x−{a}) حين x≤−{a}، وy=1+√(x−{a}) حين x≥{a}. هل يمثل دالة؟ أجب 1 أو 0.","1")
         };
     }
     private static (string Prompt,string Set) ContextDomainData(P p)=>p.M switch
@@ -309,6 +330,81 @@ internal static class UaeG11Unit2FunctionQuestions
         {var z=ExtraSymbolic(f,v);return Vec(z.Coeff)+(z.Domain is null?"":";"+z.Domain);}
         return TruthValue(v)?"صحيح":"خطأ";
     }
+    private static bool PolynomialEquals(string[] coeff,int start,int length,Func<int,long> expected)
+    {
+        for(int x=-length;x<=length;x++)
+        {
+            System.Numerics.BigInteger sum=0,den=1;
+            for(int i=0;i<length;i++)
+            {
+                if(!Rational(coeff[start+i],out long n,out long d))return false;
+                sum=sum*d+(System.Numerics.BigInteger)n*Pow(x,length-1-i)*den;den*=d;
+            }
+            if(sum!=expected(x)*den)return false;
+        }
+        return true;
+    }
+    private static bool VerifyRationalSub(P p,string[] parts)
+    {
+        if(parts.Length!=2)return false;
+        var xs=parts[0].Split(',');int a=p.A,b=p.B,c=p.C,g=p.G,k=p.O%2==0?p.D:-p.D,t=p.E;
+        int Input(int z)=>k*z+t;
+        bool coefficients=p.M switch
+        {
+            0=>xs.Length==4&&PolynomialEquals(xs,0,2,z=>a*Input(z)+b)&&PolynomialEquals(xs,2,2,z=>Input(z)-c),
+            1=>xs.Length==5&&PolynomialEquals(xs,0,2,z=>a*Input(z)+b)&&PolynomialEquals(xs,2,3,z=>(Input(z)+c)*(Input(z)+g)),
+            2=>xs.Length==7&&PolynomialEquals(xs,0,4,z=>a*Pow(Input(z),3))&&PolynomialEquals(xs,4,3,z=>(Input(z)+c)*(Input(z)-g)),
+            3=>xs.Length==4&&Eq(xs[0],a)&&Eq(xs[1],b)&&PolynomialEquals(xs,2,2,z=>c*Input(z)+g),
+            _=>xs.Length==4&&Eq(xs[0],b-a)&&Eq(xs[1],c)&&PolynomialEquals(xs,2,2,z=>Input(z))
+        };
+        if(!coefficients)return false;
+        (long N,long D)[] roots=p.M switch
+        {
+            0=>[(c-t,k)],1=>[(-c-t,k),(-g-t,k)],2=>[(-c-t,k),(g-t,k)],
+            3=>[(-c*t-g,c*k)],_=>[(-t,k)]
+        };
+        return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(roots,(n,d)=>{
+            var input=k*n+t*d;
+            return p.M switch {0=>input!=c*d,1=>input!=-c*d&&input!=-g*d,
+                2=>input!=-c*d&&input!=g*d,3=>c*input!=-g*d,_=>!input.IsZero};
+        },parts[1]);
+    }
+    private static bool VerifyRadicalSub(P p,string[] parts)
+    {
+        var xs=parts[0].Split(',');int a=p.A,b=p.B,k=p.O%2==0?p.D:-p.D,t=p.E;
+        if(p.M==0)
+        {
+            return parts.Length==2&&xs.Length==4&&Eq(xs[0],a)&&PolynomialEquals(xs,1,3,z=>Pow(k*z+t,2)-b*b)&&
+                UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(new (long N,long D)[]{(-b-t,k),(b-t,k)},(n,d)=>{var u=k*n+t*d;return u*u>=b*b*d*d;},parts[1]);
+        }
+        if(parts.Length!=1)return false;
+        if(p.M==2)return xs.Length==1&&Eq(xs[0],a*Math.Abs(k*k));
+        return xs.Length==3&&Eq(xs[0],p.M==1?a*b:a)&&PolynomialEquals(xs,1,2,z=>k*z+t);
+    }
+    private static bool VerifyDomain(P p,string s)
+    {
+        long a=p.A,b=p.B,c=p.C;
+        (long N,long D)[] roots=p.M switch
+        {
+            0=>[(0,1),(a,1)],1=>[(-a,1),(-a-b,1)],2=>[(a,1)],
+            3 or 4 or 5=>[(-a,1),(a,1)],6=>[(-a,1)],7=>[(0,1),(-c,1)],
+            9=>[(-a,1),(-a-b,1),(c,1)],10=>[(-a,1),(c,1)],_=>[]
+        };
+        return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(roots,(n,d)=>p.M switch
+        {
+            0=>!n.IsZero&&n!=a*d,
+            1=>n!=-a*d&&n!=(-a-b)*d,
+            2=>n>=a*d,
+            3=>n*n<=a*a*d*d,
+            4=>n*n>=a*a*d*d,
+            5=>n*n>a*a*d*d,
+            6=>n>-a*d,
+            7=>!n.IsZero&&n!=-c*d,
+            9=>n!=-a*d&&n!=(-a-b)*d&&n!=c*d,
+            10=>n!=-a*d&&n!=c*d,
+            _=>true
+        },s);
+    }
     internal static bool Verify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
@@ -328,7 +424,7 @@ internal static class UaeG11Unit2FunctionQuestions
             var z=EquationData(v);return parts.Length==5&&UaeG11U01L06CompoundInequalities.EquivalentInterval(z.D,parts[0])&&
                 UaeG11U01L06CompoundInequalities.EquivalentInterval(z.R,parts[1])&&Eq(parts[2],z.F)&&Eq(parts[3],z.I)&&Eq(parts[4],z.S);
         }
-        if(f==Domain)return UaeG11U01L06CompoundInequalities.EquivalentInterval(DomainData(v).Set,s);
+        if(f==Domain)return VerifyDomain(v,s);
         if(f==Interval)return UaeG11U01L06CompoundInequalities.EquivalentInterval(IntervalData(v).Set,s);
         if(f==Evaluation){var z=EvalData(v);return Eq(s,z.N,z.D);}
         if(f==Piecewise){var z=PieceData(v);return Eq(s,z.N,z.D);}
@@ -374,7 +470,9 @@ internal static class UaeG11Unit2FunctionQuestions
         if(f==Context){var z=ContextData(v);return Eq(s,z.N,z.D);}
         if(f==GraphTruth)return s==GraphData(v).Answer;
         if(f==ContextDomain)return UaeG11U01L06CompoundInequalities.EquivalentInterval(ContextDomainData(v).Set,s);
-        if(f is RationalSub or RadicalSub or RationalDiff or RadicalDiff or SymbolicDiff)
+        if(f==RationalSub)return VerifyRationalSub(v,parts);
+        if(f==RadicalSub)return VerifyRadicalSub(v,parts);
+        if(f is RationalDiff or RadicalDiff or SymbolicDiff)
         {
             var z=ExtraSymbolic(f,v);
             return z.Domain is null?parts.Length==1&&Vector(parts[0],z.Coeff):

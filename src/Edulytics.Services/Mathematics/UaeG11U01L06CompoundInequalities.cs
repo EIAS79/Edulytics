@@ -239,6 +239,11 @@ internal static class UaeG11U01L06CompoundInequalities
         return true;
     }
     // Shared exact set-equivalence entry point for domains/ranges of later lessons.
+    internal static bool VerifyIntervalPredicate(IEnumerable<(long N,long D)> breakpoints,Func<BigInteger,BigInteger,bool> original,string proposed)
+    {
+        var roots=breakpoints.Select(q=>Q.Of(q.N,q.D)).ToArray();
+        return VerifySet(new Shape("",roots,x=>original(x.N,x.D)),Normalize(proposed));
+    }
     internal static bool EquivalentInterval(string expected,string proposed)
     {
         if(!ParseSet(Normalize(expected),out var reference))return false;
