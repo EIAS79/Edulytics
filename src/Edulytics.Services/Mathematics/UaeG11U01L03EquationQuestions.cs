@@ -18,7 +18,7 @@ internal static partial class UaeG11U01L03EquationQuestions
     internal const string Count=Prefix+"equation_solution_kind";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private readonly record struct P(int M,int A,int B,int C,int D,int E,int G);
-    internal static bool Supports(string? f)=>f is Equation or Property or Context or Pair or Related or Count;
+    internal static bool Supports(string? f)=>f is Equation or Property or Context or Pair or Related or Count || IsSymbolic(f);
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
         v=default;
@@ -35,7 +35,7 @@ internal static partial class UaeG11U01L03EquationQuestions
             Pair=>m is 0 or 1,
             Related=>m is 0 or 1,
             Count=>m is 0 or 1,
-            _=>false
+            _=>SymbolicMode(f,m)
         };
     }
     private static string DecimalTenths(int n)=>((decimal)n/10m).ToString("0.0",CultureInfo.InvariantCulture);
@@ -92,6 +92,7 @@ internal static partial class UaeG11U01L03EquationQuestions
     }
     internal static Item Build(string f,Random r)
     {
+        if(IsSymbolic(f))return BuildSymbolic(f,r);
         if(!Supports(f))throw new InvalidOperationException("Unknown source equation family");
         int modes=f switch {Equation=>21,Property=>8,Context=>7,_=>2};
         Dictionary<string,int> p;P v;
@@ -127,6 +128,7 @@ internal static partial class UaeG11U01L03EquationQuestions
     }
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(IsSymbolic(f))return SolveSymbolic(f,p);
         if(!Read(f,p,out P v))throw new InvalidOperationException("Invalid bounded source equation parameters");
         var (m,a,b,c,d,e,g)=v;
         if(f==Equation)
@@ -144,6 +146,7 @@ internal static partial class UaeG11U01L03EquationQuestions
 
     internal static bool Verify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
+        if(IsSymbolic(f))return VerifySymbolic(f,p,raw);
         if(!Read(f,p,out P v)||string.IsNullOrWhiteSpace(raw)||raw.Length>160)return false;
         var (m,a,b,c,d,e,g)=v;
         string s=Normalize(raw);
