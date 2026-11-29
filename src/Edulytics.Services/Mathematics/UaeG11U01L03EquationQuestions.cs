@@ -29,9 +29,9 @@ internal static partial class UaeG11U01L03EquationQuestions
         if(new[]{a,b,c,d,e,g}.Any(n=>n<2||n>9))return false;
         v=new(m,a,b,c,d,e,g);
         return f switch {
-            Equation=>m is >=0 and <=25 && (m!=6||a*b!=d*e) && (m!=11||a!=d)
+            Equation=>m is >=0 and <=28 && (m!=6||a*b!=d*e) && (m!=11||a!=d)
                 &&(m!=13||b*d!=e*a)&&(m!=18||a*e!=c*b)&&(m!=19||b*c!=d)
-                &&(m!=23||a*c*g!=e*d*b)&&(m!=24||a!=c),
+                &&(m!=23||a*c*g!=e*d*b)&&(m!=24||a!=c)&&(m!=27||a*b!=d*e),
             Property=>m is >=0 and <=8,
             Context=>m is >=0 and <=6,
             Pair=>m is 0 or 1,
@@ -68,7 +68,10 @@ internal static partial class UaeG11U01L03EquationQuestions
             22=>$"({a}/{b})({c}x−{d})+({e}/{g})({d}x+{c})={b}",
             23=>$"({a}/{b})({c}x+{d})−({e}/{g})({d}x−{c})={b}",
             24=>$"−{a}(x−{b})+{c}x={d}",
-            _=>$"x/{a}+{b}={c}"
+            25=>$"x/{a}+{b}={c}",
+            26=>$"{a}(−{b}x−{c})−{d}({e}x+{g})={e}",
+            27=>$"−{a}({b}x−{c})+{d}({e}x−{g})={e}",
+            _=>$"{a}x+{b}={c}"
         };
     }
     private static string PropertyPrompt(P v)
@@ -103,7 +106,7 @@ internal static partial class UaeG11U01L03EquationQuestions
     {
         if(IsSymbolic(f))return BuildSymbolic(f,r);
         if(!Supports(f))throw new InvalidOperationException("Unknown source equation family");
-        int modes=f switch {Equation=>26,Property=>9,Context=>7,Related=>3,AbsoluteTable=>1,_=>2};
+        int modes=f switch {Equation=>29,Property=>9,Context=>7,Related=>3,AbsoluteTable=>1,_=>2};
         Dictionary<string,int> p;P v;
         do {p=new(){{"mode",r.Next(modes)},{"a",r.Next(2,10)},{"b",r.Next(2,10)},{"c",r.Next(2,10)},{"d",r.Next(2,10)},{"e",r.Next(2,10)},{"g",r.Next(2,10)}};}while(!Read(f,p,out v));
         var (m,a,b,c,d,e,g)=v;
@@ -136,7 +139,8 @@ internal static partial class UaeG11U01L03EquationQuestions
             20=>(100,-a-10*b),21=>(-a,-b*c),
             22=>(a*c*g+e*d*b,-a*d*g+e*c*b-b*b*g),
             23=>(a*c*g-e*d*b,a*d*g+e*c*b-b*b*g),
-            24=>(c-a,a*b-d),_=>(1,a*(b-c))
+            24=>(c-a,a*b-d),25=>(1,a*(b-c)),
+            26=>(-a*b-d*e,-a*c-d*g-e),27=>(-a*b+d*e,a*c-d*g-e),_=>(a,b-c)
         };
     }
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
@@ -223,7 +227,9 @@ internal static partial class UaeG11U01L03EquationQuestions
             20=>100*n-a*q==10*b*q,21=>-a*n==b*c*q,
             22=>a*g*(c*n-d*q)+e*b*(d*n+c*q)==b*b*g*q,
             23=>a*g*(c*n+d*q)-e*b*(d*n-c*q)==b*b*g*q,
-            24=>-a*(n-b*q)+c*n==d*q,_=>n+a*b*q==a*c*q
+            24=>-a*(n-b*q)+c*n==d*q,25=>n+a*b*q==a*c*q,
+            26=>a*(-b*n-c*q)-d*(e*n+g*q)==e*q,
+            27=>-a*(b*n-c*q)+d*(e*n-g*q)==e*q,_=>a*n+b*q==c*q
         };
     }
 }

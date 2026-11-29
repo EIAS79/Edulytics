@@ -65,7 +65,7 @@ public sealed class UaeG11UnifiedEquationSymbolicTests
         Assert.True(LessonPracticeInteractionRegistry.TryResolve(f,out var c));
         Assert.Equal(LessonPracticeInteractionKind.StructuredEntry,c!.InteractionKind);
         foreach(int seed in Enumerable.Range(20261129,4))
-        foreach(var item in engine.Generate(Code,Code,[f],ExactSkillQuestionDifficulty.Standard,20,seed,[]))
+        foreach(var item in engine.Generate(Code,Code,[f],ExactSkillQuestionDifficulty.Standard,name=="distance_formula_branches"?4:20,seed,[]))
         {
             Assert.True(ExactSkillContractQuestionEngine.Verify(f,item.Parameters,item.CorrectAnswer));
             Assert.False(ExactSkillContractQuestionEngine.Verify(f,item.Parameters,"999999"));

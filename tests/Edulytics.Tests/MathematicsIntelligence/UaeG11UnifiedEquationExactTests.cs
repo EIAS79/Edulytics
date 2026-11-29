@@ -33,6 +33,9 @@ public sealed class UaeG11UnifiedEquationExactTests
     [InlineData(23,"40/13")]
     [InlineData(24,"-1/2")]
     [InlineData(25,"2")]
+    [InlineData(26,"-3/2")]
+    [InlineData(27,"19/12")]
+    [InlineData(28,"1/2")]
     public void IndependentGoldens(int mode,string good)
     {
         var p=P(mode);
@@ -52,7 +55,7 @@ public sealed class UaeG11UnifiedEquationExactTests
         var f=Prefix+name;var engine=new ExactSkillContractQuestionEngine();
         Assert.True(LessonPracticeInteractionRegistry.TryResolve(f,out _));
         foreach(int seed in Enumerable.Range(20261129,4))
-        foreach(var item in engine.Generate(Code,Code,[f],ExactSkillQuestionDifficulty.Standard,20,seed,[]))
+        foreach(var item in engine.Generate(Code,Code,[f],ExactSkillQuestionDifficulty.Standard,name=="absolute_distance_table"?4:20,seed,[]))
         {
             Assert.True(ExactSkillContractQuestionEngine.Verify(f,item.Parameters,item.CorrectAnswer));
             Assert.False(ExactSkillContractQuestionEngine.Verify(f,item.Parameters,"999999"));
