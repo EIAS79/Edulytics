@@ -583,7 +583,7 @@ internal static class UaeG11Unit2FunctionQuestions
             var z=LinearStandard(v);var q=s.Split(',');
             if(q.Length!=3||q.Any(x=>!long.TryParse(x,out _)))return false;
             long a=long.Parse(q[0]),b=long.Parse(q[1]),c=long.Parse(q[2]);
-            return a>0&&Math.Abs(a)<=1000000&&Math.Abs(b)<=1000000&&Math.Abs(c)<=1000000&&Common(Common(a,b),c)==1&&a*z.B==b*z.A&&a*z.C==c*z.A;
+            return a is >0 and <=1000000&&b is >=-1000000 and <=1000000&&c is >=-1000000 and <=1000000&&Common(Common(a,b),c)==1&&a*z.B==b*z.A&&a*z.C==c*z.A;
         }
         if(f==Intercepts)
         {

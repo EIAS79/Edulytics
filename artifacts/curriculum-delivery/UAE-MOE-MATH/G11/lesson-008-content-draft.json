@@ -201,7 +201,7 @@
         "0.6×5=3."
       ],
       "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
-      "digitalFamily": "uae.g11.unified.u02.l01.exact_evaluation",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
       "variantMode": 0
     },
     {
@@ -941,7 +941,7 @@
         "12.4×20=248."
       ],
       "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
-      "digitalFamily": "uae.g11.unified.u02.l01.exact_evaluation",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
       "variantMode": 0
     },
     {
@@ -1685,7 +1685,7 @@
         "2.5+21=23.5."
       ],
       "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
-      "digitalFamily": "uae.g11.unified.u02.l01.exact_evaluation",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
       "variantMode": 0
     },
     {
@@ -2112,7 +2112,7 @@
         "3×24−12=60."
       ],
       "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
-      "digitalFamily": "uae.g11.unified.u02.l01.exact_evaluation",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
       "variantMode": 0
     },
     {
@@ -2178,7 +2178,13 @@
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
       "variantMode": null,
-      "nativeVisual": 17
+      "nativeVisual": 17,
+      "nativeVisuals": [
+        17,
+        27,
+        28,
+        29
+      ]
     },
     {
       "id": "Q51b",
@@ -2367,12 +2373,16 @@
       "prompt": "أربع بطاقات: y=3x+2؛ جدول (0,6),(1,3),(2,0),(3,−3)؛ الرسم المرفق y=x+2؛ y=3xy. أيها مختلف؟",
       "answer": "y=3xy؛ حاصل ضرب متغيرين، لا معادلة خطية.",
       "steps": [
-        "الثلاثة الأولى تمثل مستقيمًا واحدًا في كل بطاقة. الرابعة تعطي x=0 أو y=1/3."
+        "الثلاثة الأولى تمثل مستقيمًا واحدًا في كل بطاقة. الرابعة تعطي y(1−3x)=0، أي y=0 أو x=1/3؛ اتحاد مستقيمين لا معادلة خطية واحدة."
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
       "variantMode": null,
-      "nativeVisual": 19
+      "nativeVisual": 19,
+      "nativeVisuals": [
+        19,
+        30
+      ]
     },
     {
       "id": "Q56a",
@@ -2557,14 +2567,14 @@
       ],
       "elementCategory": "standardized_transfer",
       "expectedMathematics": "تمييز الدالة الخطية",
-      "prompt": "هل أي من x²، √(x−1)، √(16−x²)، 3/x، 5x دالة خطية؟ دالة خطية؟ علّل.",
+      "prompt": "أي الدوال الآتية خطية: x²، √(x−1)، √(16−x²)، 3/x، 5x؟",
       "answer": "f(x)=5x",
       "steps": [
-        "فقط f(x)=5x لها صورة mx+b."
+        "فقط 5x لها صورة mx+b."
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
-      "variantMode": 0
+      "digitalFamily": null,
+      "variantMode": null
     },
     {
       "id": "Q61",
@@ -2596,7 +2606,10 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "variantMode": null
+      "variantMode": null,
+      "nativeVisuals": [
+        31
+      ]
     },
     {
       "id": "Q62",
@@ -2628,7 +2641,10 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "variantMode": null
+      "variantMode": null,
+      "nativeVisuals": [
+        32
+      ]
     },
     {
       "id": "Q63",
@@ -2653,14 +2669,17 @@
       ],
       "elementCategory": "cumulative_review",
       "expectedMathematics": "مراجعة سابقة",
-      "prompt": "جدول (−4,−2),(−3,−1),(−3,−1),(7,9). أوجد المجال والمدى وصنف في ℝ.",
-      "answer": "D={−4,−3,7}؛ R={−2,−1,9}؛ دالة واحد لواحد غير شاملة ℝ.",
+      "prompt": "جدول (−5,−3),(−2,1),(−2,1),(6,8). أوجد المجال والمدى وصنف في ℝ.",
+      "answer": "D={−5,−2,6}؛ R={−3,1,8}؛ دالة واحد لواحد غير شاملة ℝ.",
       "steps": [
         "تكرار الزوج نفسه لا ينقض تعريف الدالة."
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "variantMode": null
+      "variantMode": null,
+      "nativeVisuals": [
+        33
+      ]
     },
     {
       "id": "Q64",
@@ -3463,7 +3482,7 @@
         "L(4)=4.5×4+3=21."
       ],
       "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
-      "digitalFamily": "uae.g11.unified.u02.l01.exact_evaluation",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
       "variantMode": 0
     },
     {
@@ -3839,11 +3858,12 @@
   ],
   "sourceElementDenominatorVerified": true,
   "sourceReviewNotes": [
-    "All 14 physical pages of paired T2/G1 visually inspected; matching lesson and algebra lab. Original variants, same teaching functions. Review tasks retained separately from current mastery. No source artwork republished."
+    "All 14 physical pages of paired T2/G1 visually inspected; matching lesson and algebra lab. Original variants, same teaching functions. Review tasks retained separately from current mastery. No source artwork republished.",
+    "Restricted the current-lesson allowlist to linear source families; retained shared engine arithmetic rather than allowing all modes of an earlier nonlinear evaluation family. Added separate graphs for the three-function comparison and actual prior-review visual forms; corrected factorization in the odd-card explanation."
   ],
   "nativeWorkedExampleCount": 51,
-  "nativeVisualCount": 27,
+  "nativeVisualCount": 34,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "canonicalBodySha256": "c580231cbcf086a4fa00bf2e788d65053374648f3b9bf60f08741307114de9d4"
+  "canonicalBodySha256": "045d491b14ea72d84ad250d31803dc58468515c7997fdac933999d4f7ee0a82d"
 }

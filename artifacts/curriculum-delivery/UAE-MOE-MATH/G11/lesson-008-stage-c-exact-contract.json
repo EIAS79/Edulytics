@@ -9,8 +9,7 @@
     "uae.g11.unified.u02.l02.intercepts",
     "uae.g11.unified.u02.l02.linear_context",
     "uae.g11.unified.u02.l02.linear_properties",
-    "uae.g11.unified.u02.l02.linear_zero",
-    "uae.g11.unified.u02.l01.exact_evaluation"
+    "uae.g11.unified.u02.l02.linear_zero"
   ],
   "forbiddenQuestionFamilies": [
     "English-emitting generic functions",
@@ -83,16 +82,6 @@
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Exact rational zero by original affine coefficient equality.",
-      "registryStatus": "StageCAuthoredPendingD"
-    },
-    {
-      "family": "uae.g11.unified.u02.l01.exact_evaluation",
-      "skillId": "functions.evaluate.exact",
-      "answerType": "contract_defined",
-      "ranges": "Reuse exact numerical substitution from 007; linear mode matches source objective.",
-      "renderer": "StructuredEntry",
-      "grader": "ExactSkillContractQuestionEngine.Verify",
-      "independentVerifier": "Existing exact rational substitution.",
       "registryStatus": "StageCAuthoredPendingD"
     }
   ],
