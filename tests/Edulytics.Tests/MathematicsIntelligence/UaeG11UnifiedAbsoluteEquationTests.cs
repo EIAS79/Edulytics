@@ -29,6 +29,7 @@ public sealed class UaeG11UnifiedAbsoluteEquationTests
     [InlineData(16,"-7,1")]
     [InlineData(17,"∅")]
     [InlineData(18,"1,3")]
+    [InlineData(19,"-21/10,-9/10")]
     public void CompleteRootSets(int mode,string good)
     {
         var f=Prefix+"affine_absolute_roots";var p=P(mode);

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:04",
-  "status": "STAGE_C_AUTHORED_EVIDENCE_CLOSE_PENDING",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
   "allowedQuestionFamilies": [
     "uae.g9.general.u02.l05.two_solutions",
     "uae.g9.general.u02.l05.one_solution",
@@ -37,7 +37,7 @@
       "family": "uae.g11.unified.u01.l04.affine_absolute_roots",
       "skillId": "algebra.linear.solve",
       "answerType": "contract_defined",
-      "modes": "0–18",
+      "modes": "0–19",
       "ranges": "2..9 for a,b,c,d,e,g; nonzero piecewise slopes; complete finite exact rational set",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -105,7 +105,64 @@
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAbsoluteEquationTests.cs"
   ],
   "testsRun": "WRITTEN_NOT_RUN",
-  "pending": [
-    "Finalize per-element family routes, evidence and checkpoint."
-  ]
+  "pending": [],
+  "cooldown": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-004-teacher-rubric.json#COOLDOWN",
+    "digitalSourceVariants": [
+      {
+        "family": "uae.g11.unified.u01.l04.signed_rational_absolute_value",
+        "mode": 3
+      },
+      {
+        "family": "uae.g11.unified.u01.l04.affine_absolute_roots",
+        "mode": 16
+      },
+      {
+        "family": "uae.g11.unified.u01.l04.affine_absolute_roots",
+        "mode": 17
+      }
+    ],
+    "status": "AUTHORED_WRITTEN_NOT_RUN"
+  },
+  "teacherReviewRequired": [
+    "5c",
+    "22",
+    "35",
+    "43",
+    "44a",
+    "44c",
+    "44d",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "COOLDOWN"
+  ],
+  "visualRequirements": [
+    "G11-004-T2-VIS-MEASUREMENT_CONTEXT",
+    "G11-004-T2-VIS-DISTANCE_LINE",
+    "G11-004-T2-VIS-CENTER_RADIUS",
+    "G11-004-T2-VIS-CASE_SPLIT",
+    "G11-004-T2-VIS-TWO_ROOT_LINE",
+    "G11-004-T2-VIS-NO_SOLUTION",
+    "G11-004-T2-VIS-EXTRANEOUS_CHECK",
+    "G11-004-T2-VIS-TEMPERATURE_CONTEXT",
+    "G11-004-T2-VIS-WEIGHT_CONTEXT",
+    "G11-004-T2-VIS-NUMBER_LINE",
+    "G11-004-T2-VIS-ADDITION_TABLE",
+    "G11-004-T2-VIS-SUBTRACTION_TABLE",
+    "G11-004-T2-VIS-ERROR_COMPARISON",
+    "G11-004-T2-VIS-DOUBLE_ABS_CASES",
+    "G11-004-T2-VIS-PRISM"
+  ],
+  "cumulativeReview": {
+    "sourceItems": "52–74",
+    "transferItems": 4,
+    "prerequisiteReviewItems": 21,
+    "classification": "NOT_CURRENT_LESSON_MASTERY"
+  }
 }

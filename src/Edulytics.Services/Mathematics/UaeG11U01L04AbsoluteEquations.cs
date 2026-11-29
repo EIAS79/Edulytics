@@ -28,7 +28,7 @@ internal static class UaeG11U01L04AbsoluteEquations
             ||!p.TryGetValue("d",out int d)||!p.TryGetValue("e",out int e)||!p.TryGetValue("g",out int g))return false;
         if(new[]{a,b,c,d,e,g}.Any(n=>n<2||n>9))return false;
         v=new(m,a,b,c,d,e,g);
-        return f switch {Roots=>m is >=0 and <=18,Value=>m is >=0 and <=17,Bounds=>m is >=0 and <=4,Model=>m is 0 or 1 or 3 or 4,Truth=>m is >=0 and <=2,Compare=>m is 0 or 1,_=>false};
+        return f switch {Roots=>m is >=0 and <=19,Value=>m is >=0 and <=17,Bounds=>m is >=0 and <=4,Model=>m is 0 or 1 or 3 or 4,Truth=>m is >=0 and <=2,Compare=>m is 0 or 1,_=>false};
     }
     private static Equation Shape(P v)
     {
@@ -52,7 +52,8 @@ internal static class UaeG11U01L04AbsoluteEquations
             15=>new(1,a,a*(c+1),0,0,0,0,0,-(a-1),-c),
             16=>new(d,1,g%2==0?b:-b,0,0,0,0,0,0,d*c),
             17=>new(d,a,-b,0,c+e,0,0,0,0,c),
-            _=>new(d,a,-b,-1,0,0,0,0,d*(a-1)-1,0)
+            18=>new(d,a,-b,-1,0,0,0,0,d*(a-1)-1,0),
+            _=>new(d,a,b,0,-(c+e),0,0,0,0,-c)
         };
     }
     private static string S(int n)=>n<0?"−"+(-n).ToString(CultureInfo.InvariantCulture):"+"+n.ToString(CultureInfo.InvariantCulture);
@@ -79,7 +80,8 @@ internal static class UaeG11U01L04AbsoluteEquations
             15=>$"−{a-1}x−{c}=|{a}x+{a*(c+1)}|",
             16=>$"{d}|{Affine(1,z.B)}|={d*c}",
             17=>$"{d}|{a}x−{b}|+{c+e}={c}",
-            _=>$"{d}|{a}x−{b}|−x={d*(a-1)-1}x"
+            18=>$"{d}|{a}x−{b}|−x={d*(a-1)-1}x",
+            _=>$"{d}|{a}x+{b}|−{c+e}=−{c}"
         };
     }
     private static (long N,long D) Reduce(long n,long d)
@@ -184,7 +186,7 @@ internal static class UaeG11U01L04AbsoluteEquations
     internal static Item Build(string f,Random r)
     {
         if(!Supports(f))throw new InvalidOperationException("Unknown G11 absolute family");
-        int modes=f switch {Roots=>19,Value=>18,Compare=>2,Bounds=>5,Model=>4,_=>3};
+        int modes=f switch {Roots=>20,Value=>18,Compare=>2,Bounds=>5,Model=>4,_=>3};
         int m=r.Next(modes);if(f==Model&&m>=2)m++;
         var p=new Dictionary<string,int>{{"mode",m},{"a",r.Next(2,10)},{"b",r.Next(2,10)},{"c",r.Next(2,10)},{"d",r.Next(2,10)},{"e",r.Next(2,10)},{"g",r.Next(2,10)}};
         if(!Read(f,p,out P v))throw new InvalidOperationException("Invalid bounded parameters");
