@@ -53,6 +53,11 @@
       "title": "السلوك قرب نقاط الاستبعاد",
       "text": "لا تعوّض قيمة تجعل المقام صفرًا. لبحث سلوك الدالة قرب قيمة مستبعدة، استخدم قيمًا متقاربة من الجانبين، وافصل فروع الرسم. قد تتجه القيم إلى جهتين مختلفتين أو تزداد دون حد؛ لا يعوض ذلك عن عدم تعريف الدالة عند النقطة.",
       "example": "f(x)=1/(x−3): عند 2.99 القيمة −100، وعند 3.01 القيمة 100؛ x=3 مستبعد."
+    },
+    {
+      "title": "اختيار نافذة مناسبة",
+      "text": "عند استعمال حاسبة الرسم، اختر نافذة تُظهر السلوك المطلوب. قد تخفي نافذة ضيقة بعض الجذور أو النقاط القصوى؛ غيّر تدريج المحورين ثم تحقق جبريًا.",
+      "example": "قارن النافذة الضيقة والواسعة للدالة x⁴−12x³."
     }
   ],
   "items": [
@@ -328,9 +333,14 @@
         "اقرأ تقاطع الخط الأفقي عند القيمة المطلوبة؛ النموذج متزايد على المجال."
       ],
       "actions": [
-        "ثلاث قراءات من الرسم",
-        "ثلاثة تعويضات",
-        "عكس القراءة إلى سنة"
+        "تقدير R(0)",
+        "التحقق R(0)",
+        "تقدير R(6)",
+        "التحقق R(6)",
+        "تقدير R(12)",
+        "التحقق R(12)",
+        "تقدير سنة بلوغ R(8)",
+        "تفسيرها في السياق"
       ],
       "nativeVisuals": [
         6
@@ -412,7 +422,7 @@
         8
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 0,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 30
     },
@@ -449,7 +459,7 @@
         9
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 1,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 31
     },
@@ -486,7 +496,7 @@
         10
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 2,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 32
     },
@@ -523,7 +533,7 @@
         11
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 4,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 33
     },
@@ -560,7 +570,7 @@
         12
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 2,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 34
     },
@@ -597,7 +607,7 @@
         13
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 5,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 35
     },
@@ -626,8 +636,18 @@
         "عند t=0 اقرأ تقاطع كل سلسلة مع المحور الرأسي."
       ],
       "actions": [
-        "المجال والمدى لكل عينة",
-        "القراءات الأربع عند الصفر"
+        "مجال أ",
+        "مدى أ",
+        "مجال ب",
+        "مدى ب",
+        "مجال ج",
+        "مدى ج",
+        "مجال د",
+        "مدى د",
+        "قراءة أ عند الصفر",
+        "قراءة ب عند الصفر",
+        "قراءة ج عند الصفر",
+        "قراءة د عند الصفر"
       ],
       "nativeVisuals": [
         14
@@ -789,7 +809,7 @@
         18
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
-      "variantMode": 0,
+      "variantMode": 8,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 40
     },
@@ -1345,7 +1365,7 @@
         32
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
-      "variantMode": 4,
+      "variantMode": 5,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 54
     },
@@ -1835,10 +1855,34 @@
         "(−x)ⁿ=(−1)ⁿxⁿ؛ قارن مع f(x)."
       ],
       "actions": [
-        "ستة رسوم",
-        "ستة مجالات ومديات",
-        "ستة تصنيفات",
-        "تعميم n=35"
+        "رسم x^1",
+        "مجال x^1",
+        "مدى x^1",
+        "تناظر x^1",
+        "رسم x^2",
+        "مجال x^2",
+        "مدى x^2",
+        "تناظر x^2",
+        "رسم x^3",
+        "مجال x^3",
+        "مدى x^3",
+        "تناظر x^3",
+        "رسم x^4",
+        "مجال x^4",
+        "مدى x^4",
+        "تناظر x^4",
+        "رسم x^5",
+        "مجال x^5",
+        "مدى x^5",
+        "تناظر x^5",
+        "رسم x^6",
+        "مجال x^6",
+        "مدى x^6",
+        "تناظر x^6",
+        "تعميم المجال عند 35",
+        "تعميم المدى عند 35",
+        "تعميم التناظر عند 35",
+        "تبرير التعميم"
       ],
       "nativeVisuals": [
         52,
@@ -1871,11 +1915,12 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "نموذج رباعي ومجال مرتبط وقيمة قصوى",
-      "prompt": "C(t)=0.1t⁴−2t³+9t²+20t على 0≤t≤5 في تجربة صبغة افتراضية. ارسم، وحدد المجال ذي الصلة، وقدّر أكبر قراءة وزمنها.",
-      "answer": "[0,5]؛ أكبر قراءة نحو 137.5 عند t=5.",
+      "prompt": "في نموذج حسابي لصبغة مختبرية افتراضية C(t)=81−(t−3)⁴ على 0≤t≤6، مثّل الدالة، وحدد مجالها ذي الصلة، وقدّر أكبر قراءة وزمنها.",
+      "answer": "[0,6]؛ أكبر قراءة 81 عند t=3.",
       "steps": [
-        "على النافذة المحددة اقرأ أعلى نقطة.",
-        "C(5)=62.5−250+225+100=137.5؛ النموذج متزايد في المجال (معدل تغيره موجب)."
+        "الزمن يبدأ عند 0 وينتهي عند 6 في النموذج.",
+        "اقرأ أعلى نقطة في الرسم، ثم لاحظ أن (t−3)⁴≥0، وتساوي صفرًا فقط عند 3.",
+        "C(3)=81، وبذلك القيمة العظمى 81."
       ],
       "actions": [
         "التمثيل",
@@ -1886,9 +1931,9 @@
       "nativeVisuals": [
         58
       ],
-      "digitalFamily": null,
-      "variantMode": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": "uae.g11.unified.u02.l06.graph_context",
+      "variantMode": 4,
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 68
     },
     {
@@ -1909,16 +1954,14 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(5x−2)/x، ثم احسبها جبريًا.",
-      "answer": "مقطع y: لا يوجد؛ الأصفار: 2/5",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=(5x−2)/x، ثم احسبها جبريًا.",
+      "answer": "الأصفار: 2/5",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع لا يوجد، والأصفار 2/5."
+        "الأصفار: 2/5",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -1926,7 +1969,7 @@
         59
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
-      "variantMode": 0,
+      "variantMode": 9,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 69
     },
@@ -1948,16 +1991,14 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(x²+4)/(x+2)، ثم احسبها جبريًا.",
-      "answer": "مقطع y: 2؛ الأصفار: لا أصفار",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=(x²+4)/(x+2)، ثم احسبها جبريًا.",
+      "answer": "الأصفار: لا أصفار",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع 2، والأصفار لا أصفار."
+        "الأصفار: لا أصفار",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -1987,16 +2028,14 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=√(x²+2x−3)، ثم احسبها جبريًا.",
-      "answer": "مقطع y: لا يوجد؛ الأصفار: −3،1",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=√(x²+2x−3)، ثم احسبها جبريًا.",
+      "answer": "الأصفار: −3،1",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع لا يوجد، والأصفار −3،1."
+        "الأصفار: −3،1",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -2026,16 +2065,14 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=2√(x+9)−8، ثم احسبها جبريًا.",
-      "answer": "مقطع y: −2؛ الأصفار: 7",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=2√(x+9)−8، ثم احسبها جبريًا.",
+      "answer": "الأصفار: 7",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع −2، والأصفار 7."
+        "الأصفار: 7",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -2065,16 +2102,14 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=−6+3/x، ثم احسبها جبريًا.",
-      "answer": "مقطع y: لا يوجد؛ الأصفار: 1/2",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=−6+3/x، ثم احسبها جبريًا.",
+      "answer": "الأصفار: 1/2",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع لا يوجد، والأصفار 1/2."
+        "الأصفار: 1/2",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -2082,7 +2117,7 @@
         63
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
-      "variantMode": 0,
+      "variantMode": 9,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 73
     },
@@ -2104,16 +2139,14 @@
       ],
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=8/x+4، ثم احسبها جبريًا.",
-      "answer": "مقطع y: لا يوجد؛ الأصفار: −2",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=8/x+4، ثم احسبها جبريًا.",
+      "answer": "الأصفار: −2",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع لا يوجد، والأصفار −2."
+        "الأصفار: −2",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -2121,7 +2154,7 @@
         64
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
-      "variantMode": 0,
+      "variantMode": 9,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 74
     },
@@ -2196,7 +2229,7 @@
         66
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 5,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 76
     },
@@ -2233,7 +2266,7 @@
         67
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 4,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 77
     },
@@ -2270,7 +2303,7 @@
         68
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 5,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 78
     },
@@ -2307,7 +2340,7 @@
         69
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 7,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 79
     },
@@ -2330,11 +2363,11 @@
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "تحليل نموذج نسبة تغير وملاءمته للتنبؤ",
       "prompt": "P(t)=0.001t³−0.01t²−0.4t+10 على −10≤t≤50. اقرأ المجال والمدى التقريبي، المقطع الرأسي، هل توجد أصفار؟ وقدّر P(50) وناقش صلاحية التنبؤ.",
-      "answer": "D=[−10,50]؛ R تقريبًا [5.3,90]؛ مقطع y=10؛ لا أصفار في المجال؛ P(50)=90%، لا يكفي النموذج وحده لإثبات واقعية التنبؤ.",
+      "answer": "D=[−10,50]؛ R تقريبًا [5.12,90]؛ مقطع y=10؛ لا أصفار في المجال؛ P(50)=90%، ولا يثبت النموذج وحده واقعية التنبؤ.",
       "steps": [
         "اقرأ القيم الحدية وأدنى ارتفاع في النافذة.",
         "P(0)=10، P(50)=125−25−20+10=90.",
-        "أدنى قيمة موجبة تقارب 5.32 عند t≈15.35؛ لا تقاطع x."
+        "أدنى قراءة من المنحنى نحو 5.12 عند t≈15.35؛ لا تقاطع مع x في المجال."
       ],
       "actions": [
         "المجال",
@@ -2371,10 +2404,10 @@
       "elementCategory": "lesson_assessment",
       "expectedMathematics": "تحليل نموذج رباعي للسوق",
       "prompt": "P(t)=0.002t⁴−0.03t³+0.2t²−0.7t+1.5 على [0,12]. ارسم، وقدّر المجال والمدى والمقطع y والأصفار.",
-      "answer": "D=[0,12]؛ R تقريبًا [0.55,11.53]؛ مقطع y=1.5؛ لا أصفار ضمن المجال.",
+      "answer": "D=[0,12]؛ R تقريبًا [0.49,11.53]؛ مقطع y=1.5؛ لا أصفار ضمن المجال.",
       "steps": [
         "القيمة عند 0 هي 1.5؛ افحص أدنى وأعلى ارتفاع في النافذة.",
-        "P(12)=11.532؛ أدنى قيمة تقريبًا 0.53 عند t≈4.",
+        "P(12)=11.532؛ أدنى قيمة تقريبًا 0.486 عند t≈4.41.",
         "لا يقطع الرسم محور x في المجال."
       ],
       "actions": [
@@ -2418,9 +2451,16 @@
         "لا يوجد ناتج عند 3؛ لا يصل الرسم بين الفرعين."
       ],
       "actions": [
-        "سبع قيم",
-        "سلوك الجانبين",
-        "مقارنة الرسم",
+        "قيمة عند 2.9",
+        "قيمة عند 2.99",
+        "قيمة عند 2.999",
+        "عدم التعريف عند 3",
+        "قيمة عند 3.001",
+        "قيمة عند 3.01",
+        "قيمة عند 3.1",
+        "سلوك اليسار",
+        "سلوك اليمين",
+        "مقارنة الرسم بالجدول",
         "تفسير الاستبعاد"
       ],
       "nativeVisuals": [
@@ -2845,7 +2885,7 @@
         77
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.symmetry_points",
-      "variantMode": 3,
+      "variantMode": 0,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 93
     },
@@ -3409,7 +3449,9 @@
         "عوّض كل مدخل مع المحافظة على مجال الدالة الأصلية."
       ],
       "actions": [
-        "حل بند المراجعة"
+        "الجزء أ",
+        "الجزء ب",
+        "الجزء ج"
       ],
       "nativeVisuals": [],
       "digitalFamily": null,
@@ -3441,7 +3483,9 @@
         "عوّض كل مدخل مع المحافظة على مجال الدالة الأصلية."
       ],
       "actions": [
-        "حل بند المراجعة"
+        "الجزء أ",
+        "الجزء ب",
+        "الجزء ج"
       ],
       "nativeVisuals": [],
       "digitalFamily": null,
@@ -3473,7 +3517,9 @@
         "عوّض كل مدخل مع المحافظة على مجال الدالة الأصلية."
       ],
       "actions": [
-        "حل بند المراجعة"
+        "الجزء أ",
+        "الجزء ب",
+        "الجزء ج"
       ],
       "nativeVisuals": [],
       "digitalFamily": null,
@@ -3537,7 +3583,9 @@
         "عدد الاختيارات غير المرتبة الكلي C(52,5)؛ احسب الحالات الملائمة لكل وصف."
       ],
       "actions": [
-        "حل بند المراجعة"
+        "الجزء أ",
+        "الجزء ب",
+        "الجزء ج"
       ],
       "nativeVisuals": [],
       "digitalFamily": null,
@@ -3987,7 +4035,9 @@
       "actions": [
         "حل بند انتقالي"
       ],
-      "nativeVisuals": [],
+      "nativeVisuals": [
+        108
+      ],
       "digitalFamily": null,
       "variantMode": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
@@ -4202,7 +4252,7 @@
         81
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 5,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 2
     },
@@ -4239,7 +4289,7 @@
         82
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 6,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 3
     },
@@ -4276,7 +4326,7 @@
         83
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_domain_range",
-      "variantMode": null,
+      "variantMode": 4,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 4
     },
@@ -4298,18 +4348,16 @@
       ],
       "elementCategory": "guided_example",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=(−3x³+5)/2، ثم احسبها جبريًا.",
-      "answer": "مقطع y: 5/2؛ الأصفار: ∛(5/3)",
+      "prompt": "قدّر من الرسم المقطع مع المحور y للدالة f(x)=(−3x³+5)/2، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 5/2",
       "steps": [
         "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
-        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع 5/2، والأصفار ∛(5/3)."
+        "مقطع y: 5/2",
+        "عوّض x=0 في القاعدة الأصلية للتأكد."
       ],
       "actions": [
         "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
-        "تقدير الأصفار",
-        "إيجاد الأصفار جبريًا"
+        "إيجاد المقطع جبريًا"
       ],
       "nativeVisuals": [
         84
@@ -4337,24 +4385,22 @@
       ],
       "elementCategory": "guided_example",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة g(x)=|x−4|−2، ثم احسبها جبريًا.",
-      "answer": "مقطع y: 2؛ الأصفار: 2،6",
+      "prompt": "قدّر من الرسم المقطع مع المحور y للدالة g(x)=|x−4|−2، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 2",
       "steps": [
         "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
-        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع 2، والأصفار 2،6."
+        "مقطع y: 2",
+        "عوّض x=0 في القاعدة الأصلية للتأكد."
       ],
       "actions": [
         "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
-        "تقدير الأصفار",
-        "إيجاد الأصفار جبريًا"
+        "إيجاد المقطع جبريًا"
       ],
       "nativeVisuals": [
         85
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.graph_zeros",
-      "variantMode": 3,
+      "variantMode": 10,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 6
     },
@@ -4376,18 +4422,16 @@
       ],
       "elementCategory": "guided_example",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=x³+x²−5x+3، ثم احسبها جبريًا.",
-      "answer": "مقطع y: 3؛ الأصفار: −3،1",
+      "prompt": "قدّر من الرسم المقطع مع المحور y للدالة f(x)=x³+x²−5x+3، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 3",
       "steps": [
         "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
-        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع 3، والأصفار −3،1."
+        "مقطع y: 3",
+        "عوّض x=0 في القاعدة الأصلية للتأكد."
       ],
       "actions": [
         "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
-        "تقدير الأصفار",
-        "إيجاد الأصفار جبريًا"
+        "إيجاد المقطع جبريًا"
       ],
       "nativeVisuals": [
         86
@@ -4415,18 +4459,16 @@
       ],
       "elementCategory": "guided_example",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة h(x)=√(x²+9)، ثم احسبها جبريًا.",
-      "answer": "مقطع y: 3؛ الأصفار: لا أصفار",
+      "prompt": "قدّر من الرسم المقطع مع المحور y للدالة h(x)=√(x²+9)، ثم احسبها جبريًا.",
+      "answer": "مقطع y: 3",
       "steps": [
         "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
-        "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع 3، والأصفار لا أصفار."
+        "مقطع y: 3",
+        "عوّض x=0 في القاعدة الأصلية للتأكد."
       ],
       "actions": [
         "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
-        "تقدير الأصفار",
-        "إيجاد الأصفار جبريًا"
+        "إيجاد المقطع جبريًا"
       ],
       "nativeVisuals": [
         87
@@ -4454,16 +4496,14 @@
       ],
       "elementCategory": "guided_example",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=2x²−x−3، ثم احسبها جبريًا.",
-      "answer": "مقطع y: −3؛ الأصفار: −1،3/2",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=2x²−x−3، ثم احسبها جبريًا.",
+      "answer": "الأصفار: −1،3/2",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع −3، والأصفار −1،3/2."
+        "الأصفار: −1،3/2",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -4493,16 +4533,14 @@
       ],
       "elementCategory": "guided_example",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة f(x)=x(x−2)(x−3)، ثم احسبها جبريًا.",
-      "answer": "مقطع y: 0؛ الأصفار: 0،2،3",
+      "prompt": "قدّر من الرسم الأصفار للدالة f(x)=x(x−2)(x−3)، ثم احسبها جبريًا.",
+      "answer": "الأصفار: 0،2،3",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع 0، والأصفار 0،2،3."
+        "الأصفار: 0،2،3",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -4532,16 +4570,14 @@
       ],
       "elementCategory": "guided_example",
       "expectedMathematics": "المقاطع الرأسية والأصفار",
-      "prompt": "قدّر من الرسم المقاطع مع المحورين للدالة h(x)=√(4x+4)، ثم احسبها جبريًا.",
-      "answer": "مقطع y: 2؛ الأصفار: −1",
+      "prompt": "قدّر من الرسم الأصفار للدالة h(x)=√(4x+4)، ثم احسبها جبريًا.",
+      "answer": "الأصفار: −1",
       "steps": [
-        "مقطع y عند x=0 إذا كان في المجال؛ وإلا لا يوجد.",
         "الأصفار هي قيم x التي تحقق f(x)=0 ضمن المجال؛ افحص الحلول في القاعدة.",
-        "المقطع 2، والأصفار −1."
+        "الأصفار: −1",
+        "تحقق من كل جذر في المجال والتعبير الأصلي."
       ],
       "actions": [
-        "تقدير المقطع الرأسي",
-        "إيجاد المقطع جبريًا",
         "تقدير الأصفار",
         "إيجاد الأصفار جبريًا"
       ],
@@ -4586,7 +4622,8 @@
         "تأكيد جبري"
       ],
       "nativeVisuals": [
-        91
+        91,
+        106
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
       "variantMode": 1,
@@ -4626,7 +4663,8 @@
         "تأكيد جبري"
       ],
       "nativeVisuals": [
-        92
+        92,
+        107
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.relation_symmetry",
       "variantMode": 2,
@@ -4865,7 +4903,7 @@
         98
       ],
       "digitalFamily": "uae.g11.unified.u02.l06.function_parity",
-      "variantMode": 0,
+      "variantMode": 4,
       "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
       "nativeExampleIndex": 19
     },
@@ -4963,17 +5001,22 @@
   "instructionVisuals": [
     79,
     101,
-    102
+    102,
+    104,
+    105,
+    106,
+    107
   ],
   "sourceReviewNotes": [
-    "11 physical pages M3 103–113 inspected from attached Arabic source; numbered exercises 1–110 mapped to original equivalents, source-guided examples and graph functions included. Review tasks separated. Contextual financial/pharmaceutical examples are fictional mathematical models. Native visual binding is authored; runtime unverified. Atomic ledger, numerical verification, exact family eligibility, canonical link and tests remain."
+    "11 physical pages M3 103–113 inspected from attached Arabic source; numbered exercises 1–110 mapped to original equivalents, source-guided examples and graph functions included. Review tasks separated. Contextual financial/pharmaceutical examples are fictional mathematical models. Native visual binding is authored; runtime unverified. Atomic ledger, numerical verification, exact family eligibility, canonical link and tests remain.",
+    "Corrected model extrema, bounded interior maximum and source-specific intercept-only/zero-only prompts; added original window-selection graphs, actual unbounded arrow rendering, symmetry point tables and transfer figure. Eleven bounded Arabic exact companion families integrated into the existing unit engine; actual graphical estimates and free construction remain teacher-reviewed."
   ],
   "sourceElementDenominatorVerified": false,
   "nativeWorkedExampleCount": 133,
-  "nativeVisualCount": 104,
+  "nativeVisualCount": 109,
   "testsRun": "NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingWork": [
-    "Verify all model estimates, original-equivalent answers and graph endpoint semantics; integrate bounded source-scoped exact families, canonical pack, teacher rubrics, written tests and atomic evidence before closure."
+    "Finalize canonical pack, written tests and atomic source-action/teacher evidence; verify all route anchors before closure."
   ]
 }

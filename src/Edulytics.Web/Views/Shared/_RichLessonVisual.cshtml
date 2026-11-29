@@ -690,7 +690,7 @@
         <div dir="ltr" style="max-width:760px">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" role="img" aria-label="@Model.Description" style="width:100%;height:auto">
                 <title>@Model.Title</title><desc>@Model.Description</desc>
-                <defs><clipPath id="@clip"><rect x="62" y="58" width="520" height="286"/></clipPath></defs>
+                <defs><clipPath id="@clip"><rect x="62" y="58" width="520" height="286"/></clipPath><marker id="@(clip+"-arrow")" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="context-stroke"/></marker></defs>
                 @for(int t=0;t<=5;t++)
                 {
                     double xx=xmin+t*(xmax-xmin)/5,yy=ymin+t*(ymax-ymin)/5;
@@ -713,7 +713,7 @@
                     {
                         if(row.Cells.Count<3||row.Cells.Count%2!=1||row.Cells.Count>1001)continue;
                         string kind=row.Cells[0];
-                        if(kind is not ("curve" or "points" or "open" or "closed" or "region" or "dashed"))continue;
+                        if(kind is not ("curve" or "curve-start" or "curve-end" or "curve-both" or "points" or "open" or "closed" or "region" or "dashed"))continue;
                         var pts=new List<(double X,double Y)>();
                         bool valid=true;
                         for(int j=1;j+1<row.Cells.Count;j+=2)
@@ -728,9 +728,9 @@
                         {
                             <polygon points="@coords" fill="@color" fill-opacity=".19"/>
                         }
-                        else if(kind is "curve" or "dashed")
+                        else if(kind is "curve" or "curve-start" or "curve-end" or "curve-both" or "dashed")
                         {
-                            <polyline points="@coords" stroke="@color" stroke-width="2.4" fill="none" stroke-dasharray="@(kind=="dashed"?"6 4":"none")"/>
+                            <polyline points="@coords" stroke="@color" stroke-width="2.4" fill="none" stroke-dasharray="@(kind=="dashed"?"6 4":"none")" marker-start="@(kind is "curve-start" or "curve-both"?$"url(#{clip}-arrow)":"none")" marker-end="@(kind is "curve-end" or "curve-both"?$"url(#{clip}-arrow)":"none")"/>
                         }
                         else
                         {

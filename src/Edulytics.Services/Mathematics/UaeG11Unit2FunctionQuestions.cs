@@ -279,7 +279,18 @@ internal static class UaeG11Unit2FunctionQuestions
     }
     private static bool IsSpecial(string f)=>f is SpecialPiece or SpecialRule or SpecialFloor or SpecialAbs or SpecialAbsRule or SpecialAbsFloor or SpecialStep or SpecialRelation;
 
-    private static int Modes(string f)=>f switch {SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    const string GAGraphValue="uae.g11.unified.u02.l06.graph_value";
+    const string GAGraphDomainRange="uae.g11.unified.u02.l06.graph_domain_range";
+    const string GAGraphZeros="uae.g11.unified.u02.l06.graph_zeros";
+    const string GARelationSymmetry="uae.g11.unified.u02.l06.relation_symmetry";
+    const string GAFunctionParity="uae.g11.unified.u02.l06.function_parity";
+    const string GAGraphContext="uae.g11.unified.u02.l06.graph_context";
+    const string GAFiniteGraphRead="uae.g11.unified.u02.l06.finite_graph_read";
+    const string GANearAsymptote="uae.g11.unified.u02.l06.near_asymptote";
+    const string GASymmetryPoints="uae.g11.unified.u02.l06.symmetry_points";
+    const string GAParityReasoning="uae.g11.unified.u02.l06.parity_reasoning";
+    const string GAParityComposition="uae.g11.unified.u02.l06.parity_composition";
+    private static int Modes(string f)=>f switch {GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -683,13 +694,247 @@ internal static class UaeG11Unit2FunctionQuestions
         ($"لهرم مربع ارتفاع {p.B*p.C} cm وطول ضلع القاعدة {2*p.C} cm. أوجد مقدار ميل الوجه في مقطع رأسي.",p.B*p.C,p.C):
         ($"قياس كائن من {p.B} إلى {p.B+p.A*p.C} خلال {p.A} سنوات؛ قدّر القياس بعد {p.D} سنوات إضافية إذا بقي المعدل ثابتًا.",p.B+(p.A+p.D)*p.C,1);
 
+
+    // Unit 02 graph analysis. Reuse shared Arabic rational parsing and
+    // interval equivalence. Native source graphs and free graphical
+    // interpretation remain explicitly teacher-reviewed, not text substitutes.
+    private static bool IsGraphAnalysis(string f)=>f is GAGraphValue or GAGraphDomainRange or GAGraphZeros or GARelationSymmetry or GAFunctionParity or GAGraphContext or GAFiniteGraphRead or GANearAsymptote or GASymmetryPoints or GAParityReasoning or GAParityComposition;
+    private static bool GAEqual(string raw,string expected)
+    {
+        if(Rational(expected,out long n,out long d)&&Rational(raw,out long a,out long b))
+            return (System.Numerics.BigInteger)a*d==(System.Numerics.BigInteger)n*b;
+        string x=Normalize(raw),y=Normalize(expected);
+        if(y=="غيرمعرفة")return x is "غيرمعرفة" or "غيرمعرف" or "غيرمحددة";
+        if(y=="لايوجد")return x is "لايوجد" or "لاأصفار" or "∅";
+        return x==y;
+    }
+    private static bool GAOrdered(string raw,string expected,char sep=',')
+    {
+        var a=raw.Split(sep);var b=expected.Split(sep);
+        return a.Length==b.Length&&a.Select((x,i)=>GAEqual(x,b[i])).All(x=>x);
+    }
+    private static bool GASet(string raw,string expected)
+    {
+        var a=raw.Trim('{','}').Split(',');var b=expected.Trim('{','}').Split(',');
+        return a.Length==b.Length&&b.All(v=>a.Count(x=>GAEqual(x,v))==1);
+    }
+    private static (string Prompt,string Answer) GAValues(P p)
+    {
+        var(m,a,b,c,d,e,g,o)=p;
+        string rule,inputs;string[] values;
+        switch(m)
+        {
+            case 0:
+                rule=$"{10*g}−{a}√x";inputs=$"0,{b*b},{c*c}";
+                values=[Num(10*g),Num(10*g-a*b),Num(10*g-a*c)];break;
+            case 1:
+                rule=$"x³−{a}x²+{b}";inputs=$"-{c},0,{d}";
+                values=[Num(-c*c*c-a*c*c+b),Num(b),Num(d*d*d-a*d*d+b)];break;
+            case 2:
+                rule=$"|x|+{a}";inputs=$"-{b},0,{c}";
+                values=[Num(b+a),Num(a),Num(c+a)];break;
+            case 3:
+                rule=$"−{b} إذا x<{a}؛ x+{c} إذا x≥{a}";inputs=$"{a-1},{a},{a+d}";
+                values=[Num(-b),Num(a+c),Num(a+d+c)];break;
+            case 4:
+                rule=$"(x−{a})/x";inputs=$"-{b},1/{c},0";
+                values=[Num(b+a,b),Num(1-a*c),"غيرمعرفة"];break;
+            case 5:
+                rule=$"(x−{a})/x²";inputs=$"-{b},{a},0";
+                values=[Num(-b-a,b*b),"0","غيرمعرفة"];break;
+            case 6:
+                rule=$"قطعة تصل ({-a},0) و(0,{a}) مع استبعاد (0,{a})؛ نقطة منفردة ({b},{c})";
+                inputs=$"-{a},0,{b}";values=["0","غيرمعرفة",Num(c)];break;
+            default:
+                rule=$"√(x+{a})";inputs=$"-{a+1},{1-a},{b*b-a}";
+                values=["غيرمعرفة","1",Num(b)];break;
+        }
+        return ($"للدالة أو الرسم الموصوف: {rule}. أوجد القيم عند المدخلات {inputs} بالترتيب، مفصولة بفواصل. اكتب غير معرفة عند عدم وجود قيمة.",string.Join(",",values));
+    }
+    private static (string Prompt,string Domain,string Range) GADomains(P p)
+    {
+        int a=p.A,b=p.B,c=p.C,d=p.D;
+        return p.M switch
+        {
+            0=>($"y={a}+√|x|","ℝ",$"[{a},∞)"),
+            1=>($"y=(x²−{a*a})²−{b}","ℝ",$"[-{b},∞)"),
+            2=>($"قطعة مستقيمة من (-{a},-{b}) غير مشمولة إلى ({c},{d}) مشمولة",$"(-{a},{c}]",$"(-{b},{d}]"),
+            3=>($"f(x)=(x+1)/(x(x−{a})(x+{b}))؛ المطلوب المجال فقط",$"(-∞,-{b})∪(-{b},0)∪(0,{a})∪({a},∞)",""),
+            4=>($"جزء y={b} على [-{a},0)، وشعاع y=x+{c} عندما x≥{d}",$"[-{a},0)∪[{d},∞)",$"[{b},{b}]∪[{d+c},∞)"),
+            5=>($"شعاع y=x عندما x≤−{a}، وقطعة y=x على [0,{b})",$"(-∞,-{a}]∪[0,{b})",$"(-∞,-{a}]∪[0,{b})"),
+            6=>($"قوس y=√({a*a}−x²) على [-{a},{a})",$"[-{a},{a})",$"[0,{a}]"),
+            _=>($"شعاع y=−x عندما x>{a}، ونقطة منعزلة (−{b},{c})",$"[-{b},-{b}]∪({a},∞)",$"(-∞,-{a})∪[{c},{c}]")
+        };
+    }
+    private static (string Rule,string Y,string Z) GAZeros(P p)
+    {
+        int a=p.A,b=p.B,c=p.C;
+        return p.M switch
+        {
+            0=>($"√(x−{a})","لايوجد",Num(a)),
+            1=>($"x(x−{a})(x+{b})","0",Vec(-b,0,a)),
+            2=>($"∛x","0","0"),
+            3=>($"(x−{a})²",Num(a*a),Num(a)),
+            4=>($"({a}x−{b})(x+{c})",Num(-b*c),Num(-c)+","+Num(b,a)),
+            5=>($"(x+{a})³",Num(a*a*a),Num(-a)),
+            6=>($"(x²+{a})/(x+{b})",Num(a,b),"لايوجد"),
+            7=>($"√((x+{a})(x−{b}))","لايوجد",Vec(-a,b)),
+            8=>($"2√(x+{a*a})−{2*(a+b)}",Num(-2*b),Num((a+b)*(a+b)-a*a)),
+            9=>($"({a}x−{b})/x","لايوجد",Num(b,a)),
+            _=>($"|x−{a}|−{b}",Num(a-b),Vec(a-b,a+b))
+        };
+    }
+    private static (string Text,int[] Sym) GASymmetry(P p)
+    {
+        int a=p.A,b=p.B;
+        return p.M switch
+        {
+            0=>($"x²+{a}y²={b*b}",[1,1,1]),
+            1=>($"x−y²={a}",[1,0,0]),
+            2=>($"xy={a}",[0,0,1]),
+            3=>($"y=x³+x²+{a}",[0,0,0]),
+            4=>($"y=x⁴−{a}x²+{b}",[0,1,0]),
+            _=>($"(y−{a})²+{b}x²={a*a}",[0,1,0])
+        };
+    }
+    private static (string Rule,string Category) GAParity(P p)
+    {
+        int a=p.A,b=p.B,c=p.C;
+        return p.M switch
+        {
+            0=>($"{a}x⁴+{b}x²+{c}","زوجية"),
+            1=>($"{a}x⁵−{b}x³+{c}x","فردية"),
+            2=>($"{a}x³+{b}x²+{c}","ليست أيًا منهما"),
+            3=>($"√(x+{a})","ليست أيًا منهما"),
+            4=>($"{a}/x²","زوجية"),
+            _=>("0 على ℝ","كلاهما")
+        };
+    }
+    private static long GAPoly(int mode,P p,long x)=>mode switch
+    {
+        0=>x*x*x-3*x*x+p.A*x+p.B,
+        1=>p.A*x*x+p.B*x+p.C,
+        2=>x*x*x*x-p.A*x*x+p.B*x+p.C,
+        _=>p.A*x+p.B
+    };
+    private static (string Prompt,string Answer) GAContext(P p)
+    {
+        int a=p.A,b=p.B,c=p.C,d=p.D;
+        if(p.M==0)return ($"نموذج قياس افتراضي F(t)=t³−3t²+{a}t+{b} على [0,{d+c}]. أوجد F({c}) جبريًا.",Num(GAPoly(0,p,c)));
+        if(p.M==1)return ($"نموذج استهلاك W(t)={a}t²+{b}t+{c} على [0,{d+c}]. في أي زمن يبلغ {GAPoly(1,p,d)} وحدة؟",Num(d));
+        if(p.M==2)return ($"نموذج رصد P(t)=t⁴−{a}t²+{b}t+{c} على [0,{d+c}]. احسب P(0) ثم P({d}).",Vec(GAPoly(2,p,0),GAPoly(2,p,d)));
+        if(p.M==3)return ($"نموذج نسبة P(t)={a}t+{b} على [0,{c+d}]. ما أول زمن يبلغ فيه {a*c+b}؟",Num(c));
+        return ($"نموذج قراءة افتراضية C(t)={a*a*a*a}−(t−{a})⁴ على [0,{2*a}]. أوجد أكبر قراءة وزمنها، مفصولين بفاصلة.",Vec((long)a*a*a*a,a));
+    }
+    private static (int[] X,int[] Y) GAFinite(P p)=>([1,2,4,6,8],[-p.A,p.B,0,p.B+p.C,-p.D]);
+    private static (string Prompt,string Answer) GAReflect(P p)
+    {
+        int x=-p.A,y=p.B,u=p.C,v=-p.D;
+        string axis=p.M==0?"y":p.M==1?"x":"الأصل";
+        int sx=p.M==1?1:-1,sy=p.M==0?1:-1;
+        return ($"أوجد صور النقطتين ({x},{y}) و({u},{v}) بالانعكاس حول {axis}. أدخل x1,y1,x2,y2 بالترتيب.",Vec(sx*x,sy*y,sx*u,sy*v));
+    }
+    private static string GAReason(P p)=>p.M switch
+    {
+        0=>"لكل n صحيح، مدى nx² هو جميع القيم غير السالبة.",
+        1=>"لكل n صحيح، مدى √(nx) هو جميع القيم غير السالبة.",
+        2=>"كل دالة فردية متناظرة حول المستقيم y=−x.",
+        3=>"دوران رسم دالة زوجية 180° حول الأصل يعطي دالة زوجية.",
+        _=>"يمكن لدالة على مجال متناظر أن تكون زوجية وفردية معًا."
+    };
+    private static string GAComposition(P p)=>p.M switch
+    {
+        0=>"a(−x)",1=>"−a(x)",2=>"[a(x)]²",3=>"a(|x|)",_=>"[a(x)]³"
+    };
+    private static string GAPrompt(string f,P p)
+    {
+        if(f==GAGraphValue)return GAValues(p).Prompt;
+        if(f==GAGraphDomainRange){var z=GADomains(p);return $"حلل العلاقة: {z.Prompt}. اكتب {(p.M==3?"المجال فقط":"المجال ثم المدى مفصولين بفاصلة منقوطة")} بترميز الفترات؛ استعمل [a,a] للنقطة المفردة وℝ لكل الحقيقية.";}
+        if(f==GAGraphZeros){var z=GAZeros(p);return $"للدالة f(x)={z.Rule}، أوجد {(p.O==1?"الأصفار فقط":p.O==2?"قيمة المقطع y فقط":"قيمة المقطع y ثم الأصفار مفصولين بفاصلة منقوطة")}. افصل الأصفار بفواصل، واكتب لا يوجد إن لم توجد قيمة.";}
+        if(f==GARelationSymmetry){var z=GASymmetry(p);return $"للعلاقة {z.Text}، أدخل ثلاث قيم 1 أو 0 لوجود التناظر حول x ثم y ثم الأصل، مفصولة بفواصل. برر التعويض مع المعلم.";}
+        if(f==GAFunctionParity)return $"صنف f(x)={GAParity(p).Rule} على مجالها الطبيعي: زوجية، فردية، ليست أيًا منهما، أو كلاهما. افحص تماثل المجال أولًا.";
+        if(f==GAGraphContext)return GAContext(p).Prompt;
+        if(f==GAFiniteGraphRead){var(x,y)=GAFinite(p);return $"بيانات منفصلة: {string.Join("، ",x.Zip(y,(u,v)=>$"({u},{v})"))}. اكتب المجال ثم المدى ثم المدخل الذي يعطي صفرًا؛ افصل الحقول بفواصل منقوطة والعناصر بفواصل.";}
+        if(f==GANearAsymptote)return $"للدالة f(x)=1/(x−{p.A})، احسب القيم عند x={p.A}-1/10، {p.A}-1/100، {p.A}، {p.A}+1/100، {p.A}+1/10. ثم اكتب اتجاه التباعد من اليسار ومن اليمين باستعمال ±∞. افصل القيم السبع بفواصل واكتب غير معرفة عند نقطة الاستبعاد.";
+        if(f==GASymmetryPoints)return GAReflect(p).Prompt;
+        if(f==GAParityReasoning)return GAReason(p)+" صح أم خطأ؟ برر مع المعلم.";
+        return $"إذا a دالة فردية على مجال متناظر، فما الصفة المضمونة للدالة b(x)={GAComposition(p)}: زوجية أم فردية؟ قد تكون الدالة الصفرية كلاهما.";
+    }
+    private static string GASolve(string f,P p)
+    {
+        if(f==GAGraphValue)return GAValues(p).Answer;
+        if(f==GAGraphDomainRange){var z=GADomains(p);return p.M==3?z.Domain:z.Domain+";"+z.Range;}
+        if(f==GAGraphZeros){var z=GAZeros(p);return p.O==1?z.Z:p.O==2?z.Y:z.Y+";"+z.Z;}
+        if(f==GARelationSymmetry)return Vec(GASymmetry(p).Sym.Select(x=>(long)x).ToArray());
+        if(f==GAFunctionParity)return GAParity(p).Category;
+        if(f==GAGraphContext)return GAContext(p).Answer;
+        if(f==GAFiniteGraphRead){var(x,y)=GAFinite(p);return string.Join(",",x)+";"+string.Join(",",y.Distinct().Order())+";4";}
+        if(f==GANearAsymptote)return "-10,-100,غيرمعرفة,100,10,-∞,+∞";
+        if(f==GASymmetryPoints)return GAReflect(p).Answer;
+        if(f==GAParityReasoning)return p.M>=3?"صحيح":"خطأ";
+        return p.M is 2 or 3?"زوجية":"فردية";
+    }
+    private static bool GAVerify(string f,P p,string raw)
+    {
+        string s=Normalize(raw);var parts=s.Split(';');
+        if(f==GAGraphValue)return GAOrdered(s,GAValues(p).Answer);
+        if(f==GAGraphDomainRange)
+        {
+            var z=GADomains(p);
+            if(p.M==3)return UaeG11U01L06CompoundInequalities.EquivalentInterval(z.Domain,s);
+            return parts.Length==2&&UaeG11U01L06CompoundInequalities.EquivalentInterval(z.Domain,parts[0])&&
+                UaeG11U01L06CompoundInequalities.EquivalentInterval(z.Range,parts[1]);
+        }
+        if(f==GAGraphZeros)
+        {
+            var z=GAZeros(p);
+            return p.O==1?GASet(s,z.Z):p.O==2?GAEqual(s,z.Y):
+                parts.Length==2&&GAEqual(parts[0],z.Y)&&GASet(parts[1],z.Z);
+        }
+        if(f==GARelationSymmetry)
+        {
+            // Derive all three invariance flags from monomial parity.
+            // Global sign multiplication of the implicit polynomial is allowed.
+            (int X,int Y)[] powers=p.M switch
+            {
+                0=>[(2,0),(0,2),(0,0)],
+                1=>[(1,0),(0,2),(0,0)],
+                2=>[(1,1),(0,0)],
+                3=>[(0,1),(3,0),(2,0),(0,0)],
+                4=>[(0,1),(4,0),(2,0),(0,0)],
+                // (y-a)^2+b*x^2=a^2: constant cancels.
+                _=>[(0,2),(0,1),(2,0)]
+            };
+            long Flag(Func<(int X,int Y),int> parity)=>powers.Select(q=>parity(q)%2).Distinct().Count()==1?1:0;
+            return Vector(s,Flag(q=>q.Y),Flag(q=>q.X),Flag(q=>q.X+q.Y));
+        }
+        if(f==GAFunctionParity)
+        {
+            // Test exact algebraic parity; asymmetric natural domain fails both.
+            string expected=p.M switch {0 or 4=>"زوجية",1=>"فردية",5=>"كلاهما",_=>"ليستأيًامنهما"};
+            return s==expected||(p.M is 2 or 3&&s is "ليستأيامنهما" or "ليستزوجيةولافردية");
+        }
+        if(f==GAGraphContext)return GAOrdered(s,GAContext(p).Answer);
+        if(f==GAFiniteGraphRead){var(x,y)=GAFinite(p);return parts.Length==3&&SetEqual(parts[0],x)&&SetEqual(parts[1],y)&&Eq(parts[2],x[Array.IndexOf(y,0)]);}
+        if(f==GANearAsymptote)
+        {
+            var z=s.Split(',');if(z.Length!=7)return false;
+            // Each reciprocal is verified from (x-a)*f(x)=1.
+            return Eq(z[0],-10)&&Eq(z[1],-100)&&GAEqual(z[2],"غيرمعرفة")&&Eq(z[3],100)&&Eq(z[4],10)&&z[5]=="-∞"&&(z[6]=="+∞"||z[6]=="∞");
+        }
+        if(f==GASymmetryPoints)return GAOrdered(s,GAReflect(p).Answer);
+        if(f==GAParityReasoning)return p.M>=3?s is "صحيح" or "صح":s is "خطأ" or "خطا";
+        return p.M is 2 or 3?s=="زوجية":s=="فردية";
+    }
+
     internal static Item Build(string f,Random random)
     {
         if(!Supports(f))throw new InvalidOperationException("Unsupported unit 02 family");
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(IsSpecial(f))prompt=SpecialPrompt(f,v);
+        if(IsGraphAnalysis(f))prompt=GAPrompt(f,v);
+        else if(IsSpecial(f))prompt=SpecialPrompt(f,v);
         else if(f is LinePoint or LineTwo or LineRelated)prompt=WriteLineData(f,v).Prompt;
         else if(f==LineContext)prompt=WritingContext(v).Prompt;
         else if(f==LineCrossing)prompt=CrossingData(v).Prompt;
@@ -727,6 +972,7 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(IsGraphAnalysis(f))return GASolve(f,v);
         if(IsSpecial(f))return SpecialSolve(f,v);
         if(f is LinePoint or LineTwo or LineRelated){var z=WriteLineData(f,v);return Num(z.MN,z.MD)+","+Num(z.Y1*z.MD-z.MN*z.X1,z.MD*z.Scale);}
         if(f==LineContext){var z=WritingContext(v);return Num(z.M,z.D)+","+Num(z.B,z.D)+","+Num(z.M*z.X+z.B,z.D);}
@@ -890,6 +1136,7 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(IsGraphAnalysis(f))return GAVerify(f,v,s);
         if(IsSpecial(f))return SpecialVerify(f,v,s);
         if(f is LinePoint or LineTwo or LineRelated)return VerifyWrittenLine(f,v,s);
         if(f==LineContext)return VerifyWritingContext(v,s);
