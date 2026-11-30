@@ -2,14 +2,23 @@
   "schemaVersion": 1,
   "indexCode": "G11-013",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:07",
-  "status": "A_C_IN_PROGRESS",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
   "allowedQuestionFamilies": [
     "uae.g11.unified.u02.l07.parent_classify",
     "uae.g11.unified.u02.l07.point_transform",
     "uae.g11.unified.u02.l07.recover_parameters",
     "uae.g11.unified.u02.l07.absolute_transform",
     "uae.g11.unified.u02.l07.quadratic_context",
-    "uae.g11.unified.u02.l07.transformed_floor"
+    "uae.g11.unified.u02.l07.transformed_floor",
+    "uae.g11.unified.u02.l07.transform_descriptors",
+    "uae.g11.unified.u02.l07.parent_profile",
+    "uae.g11.unified.u02.l07.graph_inequality_comparison",
+    "uae.g11.unified.u01.l06.absolute_interval",
+    "uae.g11.unified.u02.l01.piecewise_value",
+    "uae.g11.unified.u02.l05.piecewise_domain_range",
+    "uae.g11.unified.u02.l05.floor_profile",
+    "uae.g11.unified.u02.l05.absolute_floor",
+    "uae.g11.unified.u02.l06.graph_domain_range"
   ],
   "forbiddenQuestionFamilies": [
     "English-emitting generic families",
@@ -48,7 +57,7 @@
       "family": "uae.g11.unified.u02.l07.recover_parameters",
       "skillId": "supporting.functions.core",
       "answerType": "contract_defined",
-      "ranges": "0–2: quadratic, absolute and cubic; anchor plus non-anchor point",
+      "ranges": "0–4: quadratic, absolute, cubic, square root and reciprocal; anchor/asymptotes plus one non-anchor point",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Candidate must agree with given anchor and satisfy independent point equation.",
@@ -83,6 +92,36 @@
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Use defining integer floor inequalities rather than generator floor calculation.",
       "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l07.transform_descriptors",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–2: signed a,b, integer/reciprocal b, shifts, both reflections",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact algebraic input-map equation, scale magnitudes, sign flags.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l07.parent_profile",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–9: constant, identity, quadratic, cubic, root, reciprocal, absolute, greatest integer, quartic, zero",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent original set predicates at all breakpoints and cells; explicit parity and intercept.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l07.graph_inequality_comparison",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–2: absolute vs affine, two absolute expressions, three-expression chain; strict/inclusive endpoints",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Shared exact interval-predicate verifier checks original expressions, not solver text.",
+      "registryStatus": "StageCAuthoredPendingD"
     }
   ],
   "teacherReviewRequiredFor": [
@@ -96,14 +135,39 @@
     "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l07-ar.rich-lesson-v2.json",
     "freeGraphScoring": "TEACHER_REVIEW_REQUIRED"
   },
-  "remainingGaps": [
-    "Complete atomic source actions, exact skill linkage and teacher rubric",
-    "Static final review and closure"
-  ],
+  "remainingGaps": [],
   "testsWritten": [
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedTransformationTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedTransformationTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-targeted-test-fixtures.json"
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "productionRouting": false
+  "productionRouting": false,
+  "reusedFamilies": [
+    {
+      "family": "uae.g11.unified.u01.l06.absolute_interval",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph construction remains teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph construction remains teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.piecewise_domain_range",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph construction remains teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.floor_profile",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph construction remains teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.absolute_floor",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph construction remains teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.graph_domain_range",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph construction remains teacher review."
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-teacher-rubric.json"
 }

@@ -32,6 +32,27 @@ public sealed class UaeG11UnifiedTransformationTests
     [InlineData("transformed_floor",1,0,"-35")]
     [InlineData("transformed_floor",2,0,"-9")]
     [InlineData("transformed_floor",2,3,"-1")]
+    [InlineData("recover_parameters",3,0,"2,-4,5")]
+    [InlineData("recover_parameters",4,1,"-2,-4,5")]
+    [InlineData("transform_descriptors",0,0,"4,-5,1,2,0,0")]
+    [InlineData("transform_descriptors",1,1,"4/3,-5,1/3,2,1,0")]
+    [InlineData("transform_descriptors",2,2,"-12,-5,3,2,0,1")]
+    [InlineData("parent_profile",0,0,"ℝ;[-2,-2];زوجية;∅;-2")]
+    [InlineData("parent_profile",1,0,"ℝ;ℝ;فردية;[0,0];0")]
+    [InlineData("parent_profile",2,0,"ℝ;[0,∞);زوجية;[0,0];0")]
+    [InlineData("parent_profile",3,0,"ℝ;ℝ;فردية;[0,0];0")]
+    [InlineData("parent_profile",4,0,"[0,∞);[0,∞);لا زوجية ولا فردية;[0,0];0")]
+    [InlineData("parent_profile",5,0,"(-∞,0)∪(0,∞);(-∞,0)∪(0,∞);فردية;∅;لا يوجد")]
+    [InlineData("parent_profile",6,0,"ℝ;[0,∞);زوجية;[0,0];0")]
+    [InlineData("parent_profile",7,0,"ℝ;ℤ;لا زوجية ولا فردية;[0,1);0")]
+    [InlineData("parent_profile",8,0,"ℝ;[0,∞);زوجية;[0,0];0")]
+    [InlineData("parent_profile",9,0,"ℝ;[0,0];كلاهما;ℝ;0")]
+    [InlineData("graph_inequality_comparison",0,0,"(1/2,∞)")]
+    [InlineData("graph_inequality_comparison",0,3,"(-∞,1/2]")]
+    [InlineData("graph_inequality_comparison",1,1,"[-7,7]")]
+    [InlineData("graph_inequality_comparison",1,2,"(-∞,-7)∪(7,∞)")]
+    [InlineData("graph_inequality_comparison",2,0,"(-6,7)")]
+    [InlineData("graph_inequality_comparison",2,3,"[-6,7]")]
     public void IndependentlyComputedGoldens(string name,int mode,int op,string expected)
     {
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+name,P(mode,op),expected));
@@ -47,6 +68,12 @@ public sealed class UaeG11UnifiedTransformationTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"absolute_transform",P(2,1),"14,22"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"transformed_floor",P(0),"-13"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"quadratic_context",P(0),"4,-37"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"transform_descriptors",P(1,1),"4/3,-5,3,2,1,0"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"transform_descriptors",P(1,1),"٤/٣،−٥،١/٣،٢،١،٠"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"parent_profile",P(5),"ℝ;ℝ;فردية;∅;0"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"parent_profile",P(7),"ℝ;ℝ;لازوجيةولافردية;[0,1);0"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"graph_inequality_comparison",P(2),"[-6,7)"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"graph_inequality_comparison",P(0,3),"(−∞،١/٢]"));
         var invalid=P(3);
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"point_transform",invalid,"4,5"));
     }
@@ -57,6 +84,9 @@ public sealed class UaeG11UnifiedTransformationTests
     [InlineData("absolute_transform")]
     [InlineData("quadratic_context")]
     [InlineData("transformed_floor")]
+    [InlineData("transform_descriptors")]
+    [InlineData("parent_profile")]
+    [InlineData("graph_inequality_comparison")]
     public void FixedSeedsArabicAndNoAnswerLeak(string name)
     {
         var family=Prefix+name;
@@ -82,5 +112,10 @@ public sealed class UaeG11UnifiedTransformationTests
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH","PED:UAE-MOE-MATH:L11:ADVANCED:02:07"));
         Assert.Null(RichLessonContentV2Registry.Find(Code,"en"));
         Assert.Null(RichLessonContentV2Registry.Find("PED:UAE-MOE-MATH:L11:GENERAL:02:07","ar"));
+        var rich=RichLessonContentV2Registry.Find(Code,"ar")!;
+        Assert.Contains(rich.WorkedExamples,x=>x.Title.EndsWith("COOLDOWN"));
+        Assert.Contains(rich.Visuals,x=>x.PrimaryLabel=="unit2-function-graph-v1"&&x.Rows.Any(r=>r.Cells[0]=="open"));
+        Assert.Contains(rich.Visuals,x=>x.PrimaryLabel=="unit2-function-graph-v1"&&x.Rows.Any(r=>r.Cells[0]=="region"));
+        Assert.Contains(rich.Visuals,x=>x.PrimaryLabel=="unit2-mapping-v1");
     }
 }

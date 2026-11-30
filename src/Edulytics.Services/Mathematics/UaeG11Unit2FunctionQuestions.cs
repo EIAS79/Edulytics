@@ -290,7 +290,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string GASymmetryPoints="uae.g11.unified.u02.l06.symmetry_points";
     const string GAParityReasoning="uae.g11.unified.u02.l06.parity_reasoning";
     const string GAParityComposition="uae.g11.unified.u02.l06.parity_composition";
-    private static int Modes(string f)=>f switch {TrParent=>8,TrPoint=>3,TrRecover=>3,TrAbsolute=>3,TrContext=>1,TrFloor=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -936,7 +936,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string TrAbsolute="uae.g11.unified.u02.l07.absolute_transform";
     const string TrContext="uae.g11.unified.u02.l07.quadratic_context";
     const string TrFloor="uae.g11.unified.u02.l07.transformed_floor";
-    private static bool IsTransform(string f)=>f is TrParent or TrPoint or TrRecover or TrAbsolute or TrContext or TrFloor;
+    private static bool IsTransform(string f)=>f is TrParent or TrPoint or TrRecover or TrAbsolute or TrContext or TrFloor or TrDescribe or TrProfile or TrLab;
     private static string TrParentRule(P p)=>p.M switch
     {
         0=>$"{-p.A}",1=>$"{p.A}x+({-p.C})",2=>$"{p.A}(x+{p.C})²-{p.D}",
@@ -952,10 +952,10 @@ internal static class UaeG11Unit2FunctionQuestions
         if(p.O>=2)bn=-bn;
         return(a,bn,bd,p.C,-p.D,p.E,-p.G);
     }
-    private static long TrBasis(int mode,long x)=>mode switch{0=>x*x,1=>Math.Abs(x),_=>x*x*x};
+    private static long TrBasis(int mode,long x)=>mode switch{0=>x*x,1=>Math.Abs(x),2=>x*x*x,3=>(long)Math.Sqrt(x),_=>1/x};
     private static (long A,long H,long K,long X,long Y) TrRecoveryData(P p)
     {
-        long a=p.O%2==0?p.A:-p.A,h=-p.C,k=p.D,x=h+p.B;
+        long a=p.O%2==0?p.A:-p.A,h=-p.C,k=p.D,x=h+(p.M==3?p.B*p.B:p.M==4?1:p.B);
         return(a,h,k,x,a*TrBasis(p.M,x-h)+k);
     }
     private static long TrOriginal(P p,long x)=>p.O%2==0?x*x-p.B*p.B:p.B*x-p.C;
@@ -973,8 +973,89 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         var(n,d)=TrFloorInput(p);return ((n-p.C*d)*(p.M==1?p.B:1),d*(p.M==2?p.B:1));
     }
+
+    const string TrDescribe="uae.g11.unified.u02.l07.transform_descriptors";
+    const string TrProfile="uae.g11.unified.u02.l07.parent_profile";
+    const string TrLab="uae.g11.unified.u02.l07.graph_inequality_comparison";
+    private static (long A,long BN,long BD,long C,long K) TrDescriptorData(P p)
+    {
+        long a=p.O%2==0?p.A:-p.A,bn=p.M==1?p.B:1,bd=p.M==2?p.B:1;
+        if(p.O>=2)bn=-bn;
+        return(a,bn,bd,p.G%2==0?-p.C:p.C,-p.D);
+    }
+    private static string TrProfileRule(P p)=>p.M switch
+    {0=>Num(-p.A),1=>"x",2=>"x²",3=>"x³",4=>"√x",5=>"1/x",6=>"|x|",7=>"⌊x⌋",8=>"x⁴",_=>"0"};
+    private static (string Domain,string Range,string Parity,string Zeros,string Y) TrProfileData(P p)
+    {
+        const string real="ℝ",nonnegative="[0,∞)",nonzero="(-∞,0)∪(0,∞)",zero="[0,0]";
+        return p.M switch
+        {
+            0=>(real,$"[-{p.A},-{p.A}]","زوجية","∅",Num(-p.A)),
+            1 or 3=>(real,real,"فردية",zero,"0"),
+            2 or 6 or 8=>(real,nonnegative,"زوجية",zero,"0"),
+            4=>(nonnegative,nonnegative,"لازوجيةولافردية",zero,"0"),
+            5=>(nonzero,nonzero,"فردية","∅","لايوجد"),
+            7=>(real,"ℤ","لازوجيةولافردية","[0,1)","0"),
+            _=>(real,zero,"كلاهما",real,"0")
+        };
+    }
+    private static string TrRel(int o)=>o switch{0=>"<",1=>"≤",2=>">",_=>"≥"};
+    private static bool TrCompare(System.Numerics.BigInteger a,System.Numerics.BigInteger b,int o)=>o switch{0=>a<b,1=>a<=b,2=>a>b,_=>a>=b};
+    private static string TrLabPrompt(P p)
+    {
+        if(p.M==0)return $"قارن بيانيًا |x−{p.C}| {TrRel(p.O)} x+{p.B}. اكتب مجموعة الحل بالفترات؛ الرسم والتبرير مع المعلم.";
+        if(p.M==1)return $"قارن بيانيًا |x−{p.C}| {TrRel(p.O)} −|x+{p.C}|+{2*(p.C+p.B)}. اكتب مجموعة الحل بالفترات؛ الرسم والتبرير مع المعلم.";
+        int h=p.A,b=h+p.C,r=h+p.D;
+        return $"حل بيانيًا −2x−{h+b} {TrRel(p.O&1)} |x+{h}| {TrRel((p.O>>1)&1)} −|x−{h}|+{2*r}. اكتب التقاطع بالفترات؛ الرسم والتبرير مع المعلم.";
+    }
+    private static string TrLabAnswer(P p)
+    {
+        if(p.M==0)
+        {
+            string t=Num(p.C-p.B,2);
+            return p.O switch{0=>$"({t},∞)",1=>$"[{t},∞)",2=>$"(-∞,{t})",_=>$"(-∞,{t}]"};
+        }
+        if(p.M==1)
+        {
+            int r=p.C+p.B;
+            return p.O switch{0=>$"(-{r},{r})",1=>$"[-{r},{r}]",2=>$"(-∞,-{r})∪({r},∞)",_=>$"(-∞,-{r}]∪[{r},∞)"};
+        }
+        int h=p.A,b=h+p.C,r2=h+p.D,l=Math.Max(-b,-r2);
+        bool lc=(l!=-b||(p.O&1)!=0)&&(l!=-r2||(p.O&2)!=0),hc=(p.O&2)!=0;
+        return (lc?"[":"(")+l+","+r2+(hc?"]":")");
+    }
+    private static bool TrLabVerify(P p,string s)
+    {
+        if(p.M==0)return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(new (long,long)[]{(p.C,1),(p.C-p.B,2)},
+            (n,d)=>TrCompare(System.Numerics.BigInteger.Abs(n-p.C*d),n+p.B*d,p.O),s);
+        if(p.M==1)
+        {
+            int h=p.C,r=h+p.B;
+            return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(new (long,long)[]{(-r,1),(-h,1),(h,1),(r,1)},
+                (n,d)=>TrCompare(System.Numerics.BigInteger.Abs(n-h*d),-System.Numerics.BigInteger.Abs(n+h*d)+2*r*d,p.O),s);
+        }
+        int k=p.A,b=k+p.C,r2=k+p.D;
+        return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(new (long,long)[]{(-b,1),(-r2,1),(-k,1),(k,1),(r2,1)},
+            (n,d)=>TrCompare(-2*n-(k+b)*d,System.Numerics.BigInteger.Abs(n+k*d),p.O&1)&&TrCompare(System.Numerics.BigInteger.Abs(n+k*d),-System.Numerics.BigInteger.Abs(n-k*d)+2*r2*d,(p.O>>1)&1),s);
+    }
+    private static bool TrProfileVerify(P p,string s)
+    {
+        var q=s.Split(';');if(q.Length!=5)return false;
+        var roots=new (long,long)[]{(-p.A,1),(0,1),(1,1)};
+        bool D(System.Numerics.BigInteger n,System.Numerics.BigInteger den)=>p.M==4?n>=0:p.M==5?n!=0:true;
+        bool R(System.Numerics.BigInteger n,System.Numerics.BigInteger den)=>p.M switch{0=>n==-p.A*den,2 or 4 or 6 or 8=>n>=0,5=>n!=0,9=>n==0,_=>true};
+        bool Z(System.Numerics.BigInteger n,System.Numerics.BigInteger den)=>p.M switch{0 or 5=>false,7=>n>=0&&n<den,9=>true,_=>n==0};
+        string parity=p.M switch{0 or 2 or 6 or 8=>"زوجية",1 or 3 or 5=>"فردية",4 or 7=>"لازوجيةولافردية",_=>"كلاهما"};
+        bool parityOk=q[2]==parity||(parity=="لازوجيةولافردية"&&(q[2] is "ليستأيًامنهما" or "ليستأيمنهما"));
+        return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(roots,D,q[0])&&
+            (p.M==7?(q[1] is "ℤ" or "Z"):UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(roots,R,q[1]))&&parityOk&&
+            UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(roots,Z,q[3])&&(p.M==5?q[4]=="لايوجد":TrExact(q[4],p.M==0?-p.A:0));
+    }
     private static string TrPrompt(string f,P p)
     {
+        if(f==TrDescribe){var z=TrDescriptorData(p);return $"g(x)={z.A}f(({Num(z.BN,z.BD)})x+({z.C}))+({z.K}). أدخل h,k في a f(b(x−h))+k، ثم عامل القياس الأفقي الموجب والرأسي الموجب، ثم 1 أو 0 لوجود انعكاس حول x وحول y، مفصولة بفواصل.";}
+        if(f==TrProfile)return $"حلل الدالة الأصلية f(x)={TrProfileRule(p)}. أدخل المجال؛ المدى؛ التناظر (زوجية، فردية، لا زوجية ولا فردية، كلاهما)؛ مجموعة الأصفار؛ قيمة مقطع y. استعمل الفترات وℝ وℤ و∅ و[0,0] للنقطة المفردة، واكتب لا يوجد للمقطع غير الموجود.";
+        if(f==TrLab)return TrLabPrompt(p);
         if(f==TrParent)return $"صنف الدالة f(x)={TrParentRule(p)} بحسب عائلتها الأصلية: ثابتة، خطية، تربيعية، تكعيبية، جذرية، مقلوب، قيمة مطلقة، أكبر عدد صحيح.";
         if(f==TrPoint)
         {
@@ -983,8 +1064,9 @@ internal static class UaeG11Unit2FunctionQuestions
         }
         if(f==TrRecover)
         {
-            var z=TrRecoveryData(p);string shape=p.M==0?"(x−h)²":p.M==1?"|x−h|":"(x−h)³";
-            string anchor=p.M==2?"مركز التناظر":"الرأس";
+            var z=TrRecoveryData(p);string shape=p.M switch{0=>"(x−h)²",1=>"|x−h|",2=>"(x−h)³",3=>"√(x−h)",_=>"/(x−h)"};
+            if(p.M==4)return $"دالة y=a/(x−h)+k، خطا تقاربها x={z.H} وy={z.K}، وتمر بالنقطة ({z.X},{z.Y}). أوجد a,h,k بالترتيب.";
+            string anchor=p.M==2?"مركز التناظر":p.M==3?"نقطة البداية":"الرأس";
             return $"منحنى من الشكل y=a{shape}+k، {anchor} ({z.H},{z.K})، ويمر بالنقطة ({z.X},{z.Y}). أوجد a,h,k بالترتيب.";
         }
         if(f==TrAbsolute)
@@ -999,6 +1081,9 @@ internal static class UaeG11Unit2FunctionQuestions
     }
     private static string TrSolve(string f,P p)
     {
+        if(f==TrDescribe){var z=TrDescriptorData(p);return string.Join(",",Num(-z.C*z.BD,z.BN),Num(z.K),Num(z.BD,Math.Abs(z.BN)),Num(Math.Abs(z.A)),z.A<0?"1":"0",z.BN<0?"1":"0");}
+        if(f==TrProfile){var q=TrProfileData(p);return string.Join(";",q.Domain,q.Range,q.Parity,q.Zeros,q.Y);}
+        if(f==TrLab)return TrLabAnswer(p);
         if(f==TrParent)return TrParentAnswer(p);
         if(f==TrPoint){var z=TrPointData(p);return Num(z.H*z.BN+z.X*z.BD,z.BN)+","+Num(z.K+z.A*z.Y);}
         if(f==TrRecover){var z=TrRecoveryData(p);return Vec(z.A,z.H,z.K);}
@@ -1014,6 +1099,9 @@ internal static class UaeG11Unit2FunctionQuestions
     private static bool TrVerify(string f,P p,string raw)
     {
         var parts=raw.Split(',');
+        if(f==TrDescribe){var z=TrDescriptorData(p);return parts.Length==6&&TrExact(parts[0],-z.C*z.BD,z.BN)&&TrExact(parts[1],z.K)&&TrExact(parts[2],z.BD,Math.Abs(z.BN))&&TrExact(parts[3],Math.Abs(z.A))&&TrExact(parts[4],z.A<0?1:0)&&TrExact(parts[5],z.BN<0?1:0);}
+        if(f==TrProfile)return TrProfileVerify(p,raw);
+        if(f==TrLab)return TrLabVerify(p,raw);
         if(f==TrParent)return raw==TrParentAnswer(p);
         if(f==TrPoint)
         {

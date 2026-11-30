@@ -2,51 +2,71 @@
   "schemaVersion": 1,
   "indexCode": "G11-013",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:07",
-  "status": "A_C_IN_PROGRESS",
-  "stageA": "SOURCE_PAGES_REVIEWED_AND_NUMBERED_EQUIVALENTS_AUTHORED; ATOMIC_DENOMINATOR_PENDING",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
   "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
-  "stageC": "SIX_BOUNDED_FAMILIES_AUTHORED; REMAINING_SOURCE_ACTION_LINKAGE_AND_RUBRIC_PENDING",
+  "stageC": "NINE_BOUNDED_FAMILIES_AND_SIX_EXISTING_MATCHED_FAMILIES; WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "sourceParityPercent": null,
-  "firstIncompleteLessonOrdinal": 13,
-  "nextEligibleLessonOrdinal": 13,
+  "firstIncompleteLessonOrdinal": 14,
+  "nextEligibleLessonOrdinal": 14,
   "sourceCounts": {
     "numberedItems": 224,
-    "authoredItems": 224,
-    "guidedExamples": 44,
-    "labItems": 9,
+    "labNumberedItems": 8,
+    "numberedActions": 579,
+    "instructionalActions": 223,
+    "visualFunctions": 327,
     "nativeWorkedExamples": 278,
-    "nativeVisuals": 194,
-    "duplicateVisualsReused": 50
+    "nativeVisualEntries": 194,
+    "finiteGraphCoordinates": 20870
   },
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
-  "remainingGaps": [
-    "إكمال جرد عناصر الشرح والمفاهيم والرسوم المصدرية وربط الأفعال الفرعية لكل مصدر",
-    "إكمال عقد المهارات الرقمية وrubric المعلم ومراجع الاختبارات والـCheckpoint النهائي",
-    "مراجعة static نهائية وتسجيل الإغلاق قبل G11-014"
-  ],
+  "remainingGaps": [],
   "authoringEvidence": {
-    "parentCommit": "eb1523d145170c19c6c0bd7dd629763ad2f37f10",
+    "parentCommit": "6595e8f8a10ca7948d105fe9370fd4b59f242adb",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l07-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "96fac147db2efddb21beb07408e74c1ff662f316a11dfd1a18154af57cf1927a",
+    "canonicalBodySha256": "a123976c0a32f7ce74db9ada623009a56e6df615131e425c62f163027a07f57b",
     "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])",
-    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-content-draft.json",
-    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-stage-c-exact-contract.json"
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-targeted-test-fixtures.json"
   },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-teacher-rubric.json",
+  "stageDOutstanding": [
+    "Build, targeted/runtime/visual/Arabic-only routing tests and independent measured coverage confirmation; not run during A–B–C."
+  ],
   "continuationLog": {
-    "DesktopCalls": 0,
     "StartedUtc": null,
-    "ClosedUtc": null,
+    "ClosedUtc": "2026-11-30T00:18:01.550Z",
     "DurationSeconds": null,
+    "DesktopCalls": 0,
     "GitHubCalls": null,
-    "note": "No fabricated historical timing; this candidate is not a closure.",
-    "TestsWritten": [
-      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedTransformationTests.cs"
+    "FinalAssemblyGitHubCalls": 17,
+    "ModifiedPaths": [
+      "src/Edulytics.Services/Mathematics/UaeG11Unit2FunctionQuestions.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedTransformationTests.cs",
+      "src/Edulytics.Core/Mathematics/Generation/question-family-registry.v1.json",
+      "src/Edulytics.Core/Mathematics/Curriculum/lesson-skill-mappings.v1.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-stage-c-exact-contract.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-targeted-test-fixtures.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-content-draft.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l07-ar.rich-lesson-v2.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-teacher-rubric.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-source-evidence.md",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-stage-a-c-checkpoint.json"
     ],
-    "TestsRun": "NOT_RUN"
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedTransformationTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-targeted-test-fixtures.json"
+    ],
+    "TestsRun": "NOT_RUN",
+    "note": "Original work began across prior turns without a recorded start; no fabricated elapsed duration or aggregate calls. ClosedUtc records the final static authoring gate; commit timestamp authoritative for persistence."
   }
 }
