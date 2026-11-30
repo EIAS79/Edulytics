@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
+  "status": "PARTIAL_STAGE_C_AUTHORED_NOT_READY",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u03.l05.matrix_dimensions",
+    "uae.g11.unified.u03.l05.matrix_entry",
+    "uae.g11.unified.u03.l05.matrix_type",
+    "uae.g11.unified.u03.l05.matrix_equality",
+    "uae.g11.unified.u03.l05.matrix_equality_variables",
+    "uae.g11.unified.u03.l05.matrix_data_order",
+    "uae.g11.unified.u03.l05.matrix_totals",
+    "uae.g11.unified.u03.l05.matrix_weighted_revenue",
+    "uae.g11.unified.u03.l05.matrix_table_comparison"
+  ],
+  "verification": {
+    "matrix_dimensions": "Actual rectangular row/column counts",
+    "matrix_entry": "Exact indexed entry in source matrix",
+    "matrix_type": "Independent shape and zero-entry flags; simultaneous categories allowed",
+    "matrix_equality": "Compare dimensions and every corresponding element",
+    "matrix_equality_variables": "Exact substitution into every corresponding-entry equation; unique diagonal or invertible coupled system",
+    "matrix_data_order": "Each submitted row must equal an unused source record; verify original order or descending key",
+    "matrix_totals": "Independent nested summation of rows, columns and grand total",
+    "matrix_weighted_revenue": "Exact sum of quantity times corresponding price for each row and grand total",
+    "matrix_table_comparison": "Evaluate every original statement and accept unique false index"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixFundamentalsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "remaining": [
+    "Native content, source ledger, teacher rubrics and closure evidence"
+  ]
+}
