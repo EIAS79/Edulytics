@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 19,
-  "firstIncompleteLessonOrdinal": 20,
-  "readyForStageD": 19,
-  "activeLesson": "G11-020",
+  "lastClosedLessonOrdinal": 20,
+  "firstIncompleteLessonOrdinal": 21,
+  "readyForStageD": 20,
+  "activeLesson": "G11-021",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -285,8 +285,14 @@
       "indexCode": "G11-020",
       "unitOrdinal": 3,
       "titleAr": "أنظمة المعادلات بثلاثة متغيرات والأنظمة الخطية متعددة المتغيرات وعمليات الصف الأولية",
-      "status": "A_C_IN_PROGRESS",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:04"
+      "status": "READY_FOR_STAGE_D",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:04",
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "FIFTEEN_SOURCE_SPECIFIC_EXTENSIONS_AND_SIX_REUSED_FAMILIES; WRITTEN_NOT_RUN",
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-stage-a-c-checkpoint.json"
     },
     {
       "ordinal": 21,
@@ -1494,8 +1500,8 @@
     "path": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-content-draft.json",
     "authoredItems": 121,
     "guidedExamples": 36,
-    "sourceElementDenominatorVerified": false,
-    "status": "A_C_IN_PROGRESS",
+    "sourceElementDenominatorVerified": true,
+    "status": "READY_FOR_STAGE_D",
     "testsRun": "WRITTEN_NOT_RUN",
     "advancedNumberedAlternatives": 74,
     "M4Review": "VISUAL_291_301_REVIEWED",
@@ -1531,6 +1537,18 @@
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l04-ar.rich-lesson-v2.json",
     "provisionalLedgerRows": 1370,
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-teacher-rubric.json",
-    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-targeted-test-fixtures.json"
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-targeted-test-fixtures.json",
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-stage-a-c-checkpoint.json",
+    "sourceCounts": {
+      "numberedItems": 242,
+      "uniqueNumberedAlternatives": 121,
+      "numberedActions": 704,
+      "printedMultipartChildren": 46,
+      "instructionalActions": 396,
+      "visualFunctions": 164,
+      "originalCoolDownActions": 3,
+      "nativeWorkedExamples": 158,
+      "nativeVisualEntries": 80
+    }
   }
 }
