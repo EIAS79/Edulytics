@@ -459,16 +459,119 @@ internal static class UaeG11Unit2FunctionQuestions
             bool reversed=pts.All(z=>Enumerable.Range(0,pts.Length).Count(i=>InvEq(a[2*i],z.Y)&&InvEq(a[2*i+1],z.X))==1);
             return reversed&&SetEqual(parts[1],pts.Select(z=>z.Y))&&SetEqual(parts[2],pts.Select(z=>z.X))&&InvEq(parts[3],pts.All(z=>pts.All(t=>t.Y!=z.Y||t.X==z.X))?1:0);
         }
-        var q=InvData(f,p);int offset=q.Numbers.Length>0?1:0;
-        if(parts.Length!=offset+q.Sets.Length)return false;
-        if(offset==1)
+        // Independent source-equation constraints: do not call InvData or InvSolve.
+        // Each candidate is checked against the original relation and domain.
+        long a=p.A,b=p.B,c=p.C,d=p.D,e=p.E,g=p.G;
+        long sign=p.O%2==0?1:-1,k=sign*b,h=p.O>=2?-c:c,scale=sign*a;
+        var xs=parts[0].Split(',');
+        bool Count(int n,int fields=1)=>xs.Length==n&&parts.Length==fields;
+        bool E(int i,long n,long den=1)=>i<xs.Length&&InvEq(xs[i],n,den);
+        bool Set(int i,(long,long)[] cuts,Func<System.Numerics.BigInteger,System.Numerics.BigInteger,bool> pred)=>i<parts.Length&&UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(cuts,pred,parts[i]);
+        bool All(int i)=>Set(i,[],(n,q)=>true);
+        bool Half(int i,long edge,bool right,bool closed=true)=>Set(i,[(edge,1)],(n,q)=>right?(closed?n>=edge*q:n>edge*q):(closed?n<=edge*q:n<edge*q));
+        bool Except(int i,long edge)=>Set(i,[(edge,1)],(n,q)=>n!=edge*q);
+        // Given candidate coefficient z, check A*z=B by exact rational cross-products.
+        bool Linear(int i,long A,long B)=>A!=0&&E(i,B,A);
+        if(f==InvAffine)
         {
-            var a=parts[0].Split(',');
-            if(a.Length!=q.Numbers.Length)return false;
-            // Rational identities, not literal string comparisons; coefficient form is fixed by the prompt.
-            if(!q.Numbers.Select((n,i)=>InvEq(a[i],n.N,n.D)).All(x=>x))return false;
+            long den=p.M==0?1:d;
+            return Count(2)&&Linear(0,scale,den)&&Linear(1,scale,-k);
         }
-        return q.Sets.Select((z,i)=>UaeG11U01L06CompoundInequalities.EquivalentInterval(z,parts[i+offset])).All(x=>x);
+        if(f==InvBranch)
+        {
+            if(p.M==2)return Count(3)&&E(0,h)&&Linear(1,scale,1)&&Linear(2,scale,-k);
+            if(p.M==3)return Count(2,3)&&Linear(0,scale,-1)&&Linear(1,scale,scale*h+k)&&Half(1,k,scale>0)&&Half(2,h,false);
+            bool right=p.M==0;
+            return Count(4,3)&&E(0,h)&&E(1,right?1:-1)&&Linear(2,scale,1)&&Linear(3,scale,-k)&&Half(1,k,scale>0)&&Half(2,h,right);
+        }
+        if(f==InvRadical)
+        {
+            if(p.M==0)
+            {
+                if(!Count(3,3)||!CoReadCoefficients(parts[0],3,out var cand))return false;
+                // At three distinct attainable outputs of the original radical,
+                // the candidate quadratic must return the original input.
+                for(long u=0;u<=2;u++){var z=CoCandidate(cand,scale*u+k);if(z.N!=(h+u*u)*z.D)return false;}
+                return Half(1,k,scale>0)&&Half(2,h,true);
+            }
+            return Count(2,3)&&E(0,h)&&E(1,sign*a*a)&&Half(1,0,true,false)&&Half(2,h,sign>0,false);
+        }
+        if(f==InvRational)
+        {
+            // (y-k)(x-h)=scale. The pole and horizontal asymptote swap.
+            return Count(3,3)&&E(0,h)&&E(1,scale)&&E(2,k)&&Except(1,k)&&Except(2,h);
+        }
+        if(f==InvProfile)
+        {
+            if(!Count(1,3))return false;
+            // Each condition below is derived from the original function's
+            // attainable output set and input restrictions.
+            return p.M switch
+            {
+                0 or 4=>E(0,1)&&All(1)&&All(2),
+                1=>E(0,0)&&Set(1,[(b,1)],(n,q)=>n==b*q)&&All(2),
+                2 or 5=>E(0,0)&&Half(1,b,true)&&All(2),
+                3=>E(0,1)&&Half(1,b,false)&&Half(2,c,false),
+                6=>E(0,1)&&Except(1,b)&&Except(2,c),
+                7 or 11=>E(0,1)&&Half(1,b,true)&&Half(2,c,true),
+                8=>E(0,0)&&All(1)&&All(2),
+                9=>E(0,0)&&Set(1,[(0,1),(a,1)],(n,q)=>n>=0&&n<=a*q)&&Set(2,[(-a,1),(a,1)],(n,q)=>n*n<=a*a*q*q),
+                _=>E(0,1)&&Half(1,0,true,false)&&Half(2,c,true,false)
+            };
+        }
+        if(f==InvPair)
+        {
+            // For restricted monotone branches the unshifted inverse returns
+            // the original x. An added nonzero shift violates that identity;
+            // the unrestricted quadratic always loses the sign of x-c.
+            bool valid=p.M!=4&&p.O%2==0;
+            return Count(1)&&E(0,valid?1:0);
+        }
+        if(f==InvContext)
+        {
+            if(!Count(1))return false;
+            return p.M switch
+            {
+                0=>Linear(0,b,b*c),
+                1=>Linear(0,a,b*c),
+                2=>Linear(0,e,e*a),
+                3=>Linear(0,100+b,(100+b)*100*c),
+                4=>Rational(xs[0],out long n,out long den)&&den!=0&&n>=0&&(System.Numerics.BigInteger)n*n==(System.Numerics.BigInteger)a*a*den*den,
+                _=>Linear(0,c,(c*c*c+a*c+b)-c*c*c-b)
+            };
+        }
+        if(f==InvCompose)
+        {
+            if(p.M==4)
+            {
+                if(!Count(3)||!CoReadCoefficients(parts[0],3,out var cand))return false;
+                for(long x=-1;x<=1;x++){var z=CoCandidate(cand,x);if(z.N*a*c!=(System.Numerics.BigInteger)(x-b)*(x+d)*z.D)return false;}
+                return true;
+            }
+            if(!Count(2)||!CoReadCoefficients(parts[0],2,out var line))return false;
+            bool reverse=p.M is 1 or 2;
+            for(long x=0;x<=1;x++)
+            {
+                // Evaluate the forward composition first, then the candidate inverse.
+                long y=reverse?c*(a*x+b)-d:a*(c*x-d)+b;
+                var z=CoCandidate(line,y);if(z.N!=x*z.D)return false;
+            }
+            return true;
+        }
+        if(f==InvPiece)
+        {
+            if(p.M==1)return Count(1,3)&&E(0,0)&&All(1)&&All(2);
+            return Count(4,3)&&Linear(0,a,1)&&Linear(1,a,a*c-b)&&Linear(2,e,1)&&Linear(3,e,e*c-b-d)&&
+                Set(1,[(b,1),(b+d,1)],(n,q)=>n<=b*q||n>(b+d)*q)&&All(2);
+        }
+        return p.M switch
+        {
+            0=>Count(2)&&E(0,c*e-d)&&E(1,a*e+b),
+            1=>Count(2)&&E(0,d)&&E(1,a*c+b),
+            2=>parts.Length==2&&Half(0,d,true)&&Half(1,a*c+b,false),
+            3=>Count(2)&&E(0,b+1)&&E(1,2*b+1),
+            _=>Count(3)&&E(0,-a*a*a)&&E(1,-a-c)&&E(2,1)
+        };
     }
 
     private static int Modes(string f)=>f switch {InvFinite=>4,InvProfile=>12,InvAffine=>2,InvBranch=>4,InvRadical=>2,InvRational=>2,InvPair=>5,InvContext=>6,InvCompose=>5,InvPiece=>2,InvParam=>5,OpRange=>8,OpQuotient=>6,OpCoeff=>3,OpDomain=>8,CoCoeff=>4,CoEval=>8,CoDomain=>8,CoFinite=>2,CoContext=>5,CoRecover=>7,CoRange=>6,TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};

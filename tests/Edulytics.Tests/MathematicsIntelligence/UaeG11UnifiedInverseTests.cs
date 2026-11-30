@@ -84,6 +84,7 @@ public sealed class UaeG11UnifiedInverseTests
             Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"999999"));
             Assert.Contains(q.Prompt,c=>c>='\u0600'&&c<='\u06FF');
             Assert.DoesNotContain("Find ",q.Prompt);
+            Assert.DoesNotContain("الإجابة:",q.Prompt);
         }
     }
 }
