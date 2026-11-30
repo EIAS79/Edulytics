@@ -67946,6 +67946,78 @@
       "status": "StageCAuthoredPendingD",
       "productionRouting": false,
       "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u03.l04.echelon_matrix",
+      "version": 1,
+      "skillId": "algebra.matrices.augmented_row_reduce",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "contract_defined",
+      "verificationPolicy": "g11-unified-multivariable-exact-row-span-v1",
+      "representations": [
+        "matrix",
+        "symbolic"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u03.l04.reduced_matrix",
+      "version": 1,
+      "skillId": "algebra.matrices.rref",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "contract_defined",
+      "verificationPolicy": "g11-unified-multivariable-exact-row-span-v1",
+      "representations": [
+        "matrix",
+        "symbolic"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u03.l04.four_variable_free_parameter",
+      "version": 1,
+      "skillId": "algebra.linear.three_variable_systems",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "contract_defined",
+      "verificationPolicy": "g11-unified-multivariable-exact-row-span-v1",
+      "representations": [
+        "matrix",
+        "symbolic"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+      "version": 1,
+      "skillId": "algebra.matrices.augmented_system_setup",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "contract_defined",
+      "verificationPolicy": "g11-unified-multivariable-exact-row-span-v1",
+      "representations": [
+        "matrix",
+        "symbolic"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
     }
   ],
   "variantPolicy": {

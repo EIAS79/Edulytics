@@ -44,4 +44,63 @@ public sealed class UaeG11UnifiedRowOperationsTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"augmented_matrix",p,"1,2,-1,-4"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"three_variable_solution",p,"2/0,-1,4"));
     }
+
+    private static Dictionary<string,int> ExtendedP(int mode,int size=3,int scale=1)
+    {
+        var p=P(mode);p["w"]=2;p["size"]=size;p["scale"]=scale;return p;
+    }
+    [Fact]
+    public void FullEchelonAndReducedFormsHaveIndependentRowSpan()
+    {
+        var p=ExtendedP(1);
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"echelon_matrix",p,"1,2,-1,-4,0,1,3,11,0,0,1,4"));
+        // An alternative row-equivalent echelon basis is valid, not required to match one algorithm.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"echelon_matrix",p,"1,0,0,2,0,1,0,-1,0,0,1,4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"echelon_matrix",p,"1,2,-1,-4,0,2,6,22,0,0,1,4"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"reduced_matrix",p,"1,0,0,2,0,1,0,-1,0,0,1,4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"reduced_matrix",p,"1,2,-1,-4,0,1,3,11,0,0,1,4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"reduced_matrix",p,"1,0,0,2,0,1,0,-1,0,0,1,5"));
+    }
+    [Fact]
+    public void InconsistentAndDependentMatricesRetainAugmentedColumn()
+    {
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"reduced_matrix",ExtendedP(0),"1,0,-7,0,0,1,3,0,0,0,0,1"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"reduced_matrix",ExtendedP(2),"1,0,-7,-26,0,1,3,11,0,0,0,0"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"reduced_matrix",ExtendedP(0),"1,0,-7,-26,0,1,3,11,0,0,0,0"));
+    }
+    [Fact]
+    public void FourVariableParameterAndScaledMatrix()
+    {
+        var p=ExtendedP(2,4,2);
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"four_variable_free_parameter",p,"38,-18,-15,7,8,-2"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"four_variable_free_parameter",p,"38,-18,-15,7,8,2"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"four_variable_augmented_matrix",p,"1/2,1,-1/2,1,0,1,5/2,1/2,3/2,9/2,-1/2,0,4,-1,13,0,1/2,1,-1,3/2"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"four_variable_augmented_matrix",p,"1,2,-1,2,0"));
+    }
+    [Theory]
+    [InlineData("echelon_matrix")]
+    [InlineData("reduced_matrix")]
+    [InlineData("four_variable_free_parameter")]
+    [InlineData("four_variable_augmented_matrix")]
+    public void WrittenFixedSeedContract(string suffix)
+    {
+        var family=Prefix+suffix;
+        Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family));
+        Assert.True(LessonPracticeInteractionRegistry.TryResolve(family,out var renderer));
+        Assert.Equal(LessonPracticeInteractionKind.StructuredEntry,renderer!.InteractionKind);
+        var engine=new ExactSkillContractQuestionEngine();
+        foreach(var seed in new[]{20261130,20261201,20261202})
+        {
+            var questions=engine.Generate("PED:UAE-MOE-MATH:L11:UNIFIED:03:04","PED:UAE-MOE-MATH:L11:UNIFIED:03:04",[family],ExactSkillQuestionDifficulty.Standard,8,seed,[]).ToArray();
+            Assert.NotEmpty(questions);
+            foreach(var q in questions)
+            {
+                Assert.True(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,q.CorrectAnswer));
+                Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"999999"));
+                Assert.Contains(q.Prompt,ch=>ch>='\u0600'&&ch<='\u06ff');
+                Assert.DoesNotContain("CorrectAnswer",q.Prompt);
+            }
+        }
+    }
+
 }

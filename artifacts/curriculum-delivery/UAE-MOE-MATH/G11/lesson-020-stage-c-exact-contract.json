@@ -35,7 +35,11 @@
     "uae.g11.unified.u03.l04.augmented_matrix",
     "uae.g11.unified.u03.l04.row_operation",
     "uae.g11.unified.u03.l04.echelon_form",
-    "uae.g11.unified.u03.l04.free_parameter_solution"
+    "uae.g11.unified.u03.l04.free_parameter_solution",
+    "uae.g11.unified.u03.l04.echelon_matrix",
+    "uae.g11.unified.u03.l04.reduced_matrix",
+    "uae.g11.unified.u03.l04.four_variable_free_parameter",
+    "uae.g11.unified.u03.l04.four_variable_augmented_matrix"
   ],
   "reusedCandidateFamilies": [
     "uae.g10.general.u03.l04.three_var_x",
@@ -51,12 +55,15 @@
     "augmented_matrix": "Exact ordered coefficients and constants",
     "row_operation": "Independent column-wise elementary operation",
     "echelon_form": "Pivot ordering, zero rows, pivot normalization and pivot column conditions",
-    "free_parameter_solution": "Exact constant and parameter coefficients in original equations and rank 2"
+    "free_parameter_solution": "Exact constant and parameter coefficients in original equations and rank 2",
+    "echelon_matrix": "Exact normalized echelon basis with independent rank by minors and row-span membership of each original row; accept alternate valid REF",
+    "reduced_matrix": "Exact reduced echelon pivot columns plus independent rank and row-span membership",
+    "four_variable_free_parameter": "Rank 3 of first three columns and substitution of constant and parameter coefficients in original 3×5 system",
+    "four_variable_augmented_matrix": "Exact ordered scaled coefficients/constants in 4×5 matrix"
   },
   "remaining": [
-    "General 4-variable systems and full row-reduction response contract",
     "Complete source action and visual coverage review",
     "Native RichV2/canonical pack and full source evidence"
   ],
-  "testsRun": "NOT_RUN"
+  "testsRun": "WRITTEN_NOT_RUN"
 }

@@ -8,7 +8,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
 {
     const string RowPrefix="uae.g11.unified.u03.l04.";
     private static bool RowSupports(string? f)=>f is not null && f.StartsWith(RowPrefix,StringComparison.Ordinal) &&
-        f[RowPrefix.Length..] is "three_variable_solution" or "three_variable_classification" or "augmented_matrix" or "row_operation" or "echelon_form" or "free_parameter_solution";
+        f[RowPrefix.Length..] is "three_variable_solution" or "three_variable_classification" or "augmented_matrix" or "row_operation" or "echelon_form" or "free_parameter_solution" || RowExtendedSupports(f);
 
     private sealed record RowData(int A,int B,int C,int X,int Y,int Z,int K,int Mode);
     private static bool ReadRow(IReadOnlyDictionary<string,int> p,out RowData d)
@@ -46,6 +46,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     };
     internal static Item BuildRow(string f,Random random)
     {
+        if(RowExtendedSupports(f))return BuildRowExtended(f,random);
         int Nonzero()=>random.Next(1,5)*(random.Next(2)==0?-1:1);
         var p=new Dictionary<string,int>{{"a",Nonzero()},{"b",Nonzero()},{"c",Nonzero()},
           {"x",random.Next(-5,6)},{"y",random.Next(-5,6)},{"z",random.Next(-5,6)},{"k",Nonzero()},{"mode",random.Next(3)}};
@@ -65,6 +66,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string SolveRow(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(RowExtendedSupports(f))return SolveRowExtended(f,p);
         if(!RowSupports(f)||!ReadRow(p,out var d))throw new InvalidOperationException("Invalid row parameters");
         var a=RowMatrix(d,RowMode(f,d));
         return f switch
@@ -99,7 +101,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             int k=Array.FindIndex(a[r],v=>v!=0);
             if(k<0){zero=true;continue;}
             if(zero||k<=prev)return 0;
-            if(a[r][k]!=1)reduced=false;
+            if(a[r][k]!=1)return 0;
             for(int s=0;s<a.Length;s++)if(s!=r&&a[s][k]!=0)reduced=false;
             prev=k;
         }
@@ -112,6 +114,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool VerifyRow(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
+        if(RowExtendedSupports(f))return VerifyRowExtended(f,p,raw);
         if(!RowSupports(f)||!ReadRow(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string[] q=Normalize(raw).Trim('(',')','[',']').Split(',');
         var a=RowMatrix(d,RowMode(f,d));
