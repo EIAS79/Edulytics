@@ -98,6 +98,9 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static int RowParameterSecond(RowData d)=>5+Math.Abs(d.B)%5;
     private static int RowParameterL(RowData d)=>RowParameterH(d)*(RowParameterSecond(d)+1)-RowParameterS(d);
 
+    private static int RowRadicalS(RowData d)=>3+Math.Abs(d.X)%6;
+    private static int RowRadicalDiscriminant(int s)=>(s+1)*(s+1)+8*s;
+
     private static Item BuildRowSource(string f,Random random)
     {
         int Nonzero()=>random.Next(1,5)*(random.Next(2)==0?-1:1);
@@ -115,6 +118,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             RowPrefix+"row_operation_identification"=>$"حدد العملية الأولية التي تحول المصفوفة {RowScaledText(a,scale)} إلى {RowScaledText(b,scale)}. أدخل النوع (0 تبديل،1 ضرب صف،2 إضافة مضاعف)، رقم الصف الهدف، رقم الصف المصدر، المعامل. في التبديل المعامل 1، وفي الضرب رقم المصدر يساوي الهدف.",
             RowPrefix+"context_three_variable_solution"=>$"تباع ثلاثة أصناف من القرطاسية: دفاتر وأقلام وملفات. في كل صف من الجدول النصي التالي تظهر كميات الأصناف بالترتيب ثم الإيراد بالدرهم: {RowMatrixText(RowContextMatrix(d))}. احسب سعر الوحدة من كل صنف، وأدخل الأسعار الثلاثة بالترتيب.",
             RowPrefix+"quadratic_coefficients_from_points"=>$"تمر الدالة التربيعية y=ax²+bx+c بالنقاط (-1,{RowPolynomial(d,-1)}) و(0,{RowPolynomial(d,0)}) و(2,{RowPolynomial(d,2)}). أنشئ نظام المعادلات، ثم أدخل a,b,c بالترتيب.",
+            RowPrefix+"parameter_consistency" when d.Mode==2=>$"في النظام x+y={RowRadicalS(d)}؛ x+ky={RowRadicalS(d)+1}؛ x+z={RowRadicalS(d)}؛ kx−2z=0، أوجد قيمتي k اللتين تجعلانه متسقًا وله حل وحيد عند تثبيت k. اكتب الحلين في صورة (p±√q)/r، وأدخل p,q,r بالترتيب. تقبل الصور المكافئة.",
             RowPrefix+"parameter_consistency"=>$"في النظام x+y={RowParameterS(d)}؛ 2y−kz={2*RowParameterH(d)}؛ x+2z={RowParameterS(d)-RowParameterH(d)}؛ −x+ky+z={RowParameterL(d)}، أوجد قيمتي k اللتين تجعلانه متسقًا وله حل وحيد عند تثبيت k. أدخل القيمتين بأي ترتيب.",
             _=>throw new InvalidOperationException()
         };
@@ -130,6 +134,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             RowPrefix+"row_operation_identification"=>RowFlat([d.Mode,spec.Target+1,spec.Source+1,spec.Factor]),
             RowPrefix+"context_three_variable_solution"=>RowFlat([Math.Abs(d.X)+2,Math.Abs(d.Y)+2,Math.Abs(d.Z)+2]),
             RowPrefix+"quadratic_coefficients_from_points"=>RowFlat([d.A,d.B,d.C]),
+            RowPrefix+"parameter_consistency" when d.Mode==2=>RowFlat([RowRadicalS(d)+1,RowRadicalDiscriminant(RowRadicalS(d)),2*RowRadicalS(d)]),
             RowPrefix+"parameter_consistency"=>RowFlat([4,RowParameterSecond(d)]),
             _=>throw new InvalidOperationException()
         };
@@ -153,7 +158,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             var expected=RowTwoMatrix(d).SelectMany(r=>r).ToArray();
             return q.Length==expected.Length&&q.Select((v,i)=>Eq(v,expected[i],scale)).All(v=>v);
         }
-        int count=f==RowPrefix+"row_operation_identification"?4:f==RowPrefix+"parameter_consistency"?2:3;
+        int count=f==RowPrefix+"row_operation_identification"?4:f==RowPrefix+"parameter_consistency"&&d.Mode!=2?2:3;
         if(q.Length!=count)return false;
         var values=new RowFraction[count];
         for(int i=0;i<count;i++)
@@ -171,7 +176,17 @@ internal static partial class UaeG11Unit3SystemsQuestions
             return ok&&valid&&expected.Zip(actual,(x,y)=>x.SequenceEqual(y)).All(x=>x);
         }
         if(f==RowPrefix+"parameter_consistency")
-            return !values[0].Equals(values[1])&&RowParameterWorks(d,values[0])&&RowParameterWorks(d,values[1]);
+        {
+            if(d.Mode!=2)return !values[0].Equals(values[1])&&RowParameterWorks(d,values[0])&&RowParameterWorks(d,values[1]);
+            // Eliminate x and z: y=z, (k-1)y=1, k(S-y)-2y=0.
+            // Thus S*k^2-(S+1)*k-2=0; k=1 is not a root and y is unique.
+            // Independently verify the submitted radical pair by exact sum/product.
+            var p0=values[0];var q0=values[1];var r0=values[2];
+            if(q0.Num.Sign<=0||r0.Zero)return false;
+            var S=RowFraction.Of(RowRadicalS(d));
+            return (RowFraction.Of(2)*p0*S-r0*(S+RowFraction.Of(1))).Zero &&
+                   ((p0*p0-q0)*S+RowFraction.Of(2)*r0*r0).Zero;
+        }
         if(f==RowPrefix+"quadratic_coefficients_from_points")
             return new[]{-1,0,2}.All(x=>(values[0]*RowFraction.Of(x*x)+values[1]*RowFraction.Of(x)+values[2]-RowFraction.Of(RowPolynomial(d,x))).Zero);
         var matrix=RowContextMatrix(d);

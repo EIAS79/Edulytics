@@ -170,4 +170,18 @@ public sealed class UaeG11UnifiedRowOperationsTests
             }
     }
 
+
+    [Fact]
+    public void ParameterConsistencyAcceptsEquivalentExactRadicalPair()
+    {
+        var p=ExtendedP(2); // S=5; k=(3±√19)/5.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"6,76,10"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"3,19,5"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"٣،١٩،٥"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"3,20,5"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"3,19,0"));
+        p["x"]=0; // S=3; k=(2±√10)/3.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"2,10,3"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"1,10,3"));
+    }
 }
