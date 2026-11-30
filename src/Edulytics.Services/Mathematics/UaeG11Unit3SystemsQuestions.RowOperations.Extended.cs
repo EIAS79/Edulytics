@@ -10,7 +10,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
 {
     private static bool RowExtendedSupports(string? f)=>f is
         RowPrefix+"echelon_matrix" or RowPrefix+"reduced_matrix" or
-        RowPrefix+"four_variable_free_parameter" or RowPrefix+"four_variable_augmented_matrix";
+        RowPrefix+"four_variable_free_parameter" or RowPrefix+"four_variable_augmented_matrix" || RowSourceSupports(f);
 
     private readonly record struct RowFraction
     {
@@ -35,7 +35,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         w=0;size=0;scale=0;
         if(!ReadRow(p,out d)||!p.TryGetValue("w",out w)||!p.TryGetValue("size",out size)||!p.TryGetValue("scale",out scale))return false;
-        return p.Count==11&&w is >=-5 and <=5&&size is 3 or 4&&scale is 1 or 2 or 5 or 10;
+        return p.Count==11&&w is >=-5 and <=5&&size is >=2 and <=5&&scale is 1 or 2 or 5 or 10;
     }
     private static int[][] RowFourMatrix(RowData d,int w,bool square)
     {
@@ -52,7 +52,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static int[][] RowExtendedMatrix(string f,RowData d,int w,int size)=>
         f==RowPrefix+"four_variable_free_parameter"?RowFourMatrix(d,w,false):
         f==RowPrefix+"four_variable_augmented_matrix"?RowFourMatrix(d,w,true):
-        size==4?RowFourMatrix(d,w,false):RowMatrix(d,d.Mode);
+        size==5?RowFourMatrix(d,w,true):size==4?RowFourMatrix(d,w,false):size==2?RowTwoMatrix(d):RowMatrix(d,d.Mode);
 
     private static string RowScaledText(int[][] a,int scale)=>string.Join(" ؛ ",a.Select(r=>"["+string.Join(",",r.Select(v=>new RowFraction(v,scale).ToString()))+"]"));
     private static string RowScaledEquations(int[][] a,int scale)=>string.Join(" ؛ ",a.Select(r=>
@@ -85,10 +85,11 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static Item BuildRowExtended(string f,Random random)
     {
+        if(RowSourceSupports(f))return BuildRowSource(f,random);
         int Nonzero()=>random.Next(1,5)*(random.Next(2)==0?-1:1);
         var p=new Dictionary<string,int>{{"a",Nonzero()},{"b",Nonzero()},{"c",Nonzero()},
           {"x",random.Next(-5,6)},{"y",random.Next(-5,6)},{"z",random.Next(-5,6)},{"k",Nonzero()},{"mode",random.Next(3)},
-          {"w",random.Next(-5,6)},{"size",random.Next(3,5)},{"scale",new[]{1,2,5,10}[random.Next(4)]}};
+          {"w",random.Next(-5,6)},{"size",random.Next(2,6)},{"scale",new[]{1,2,5,10}[random.Next(4)]}};
         if(!RowExtendedRead(p,out var d,out var w,out var size,out var scale))throw new InvalidOperationException("Invalid row extension parameters");
         var a=RowExtendedMatrix(f,d,w,size);
         string prompt=f switch
@@ -103,6 +104,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string SolveRowExtended(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(RowSourceSupports(f))return SolveRowSource(f,p);
         if(!RowExtendedSupports(f)||!RowExtendedRead(p,out var d,out var w,out var size,out var scale))throw new InvalidOperationException("Invalid row extension parameters");
         var a=RowExtendedMatrix(f,d,w,size);
         return f switch
@@ -142,6 +144,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool VerifyRowExtended(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
+        if(RowSourceSupports(f))return VerifyRowSource(f,p,raw);
         if(!RowExtendedSupports(f)||!RowExtendedRead(p,out var d,out var w,out var size,out var scale)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         var a=RowExtendedMatrix(f,d,w,size);
         var q=Normalize(raw).Trim('(',')','[',']').Split(',');
@@ -167,6 +170,6 @@ internal static partial class UaeG11Unit3SystemsQuestions
         int cols=a[0].Length;
         var submitted=fractions.Chunk(cols).ToArray();
         int rank=RowSubmittedForm(submitted,f==RowPrefix+"reduced_matrix",out var pivots);
-        return rank==RowRank(a,cols)&&a.All(row=>RowInSubmittedSpan(row,submitted,pivots));
+        return rank==RowRankByMinors(a,cols)&&a.All(row=>RowInSubmittedSpan(row,submitted,pivots));
     }
 }

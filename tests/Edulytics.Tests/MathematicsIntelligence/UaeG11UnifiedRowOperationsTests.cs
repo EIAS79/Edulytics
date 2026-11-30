@@ -121,4 +121,53 @@ public sealed class UaeG11UnifiedRowOperationsTests
         Assert.Contains(rich.Visuals,v=>v.Title=="مصفوفة مختزلة لثلاث معادلات بأربعة متغيرات");
     }
 
+
+    [Fact]
+    public void SourceTaskExactResponsesAndBoundaryCases()
+    {
+        var p=ExtendedP(1,2,2);
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"two_variable_augmented_matrix",p,"1/2,1,0,1,5/2,-1/2"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"two_variable_augmented_matrix",p,"1,2,0,2,5,-1"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"reduced_matrix",p,"1,0,2,0,1,-1"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"context_three_variable_solution",p,"4,3,6"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"context_three_variable_solution",p,"4,3,5"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"quadratic_coefficients_from_points",p,"2,-1,3"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"quadratic_coefficients_from_points",p,"2,1,3"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"4,6"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"6,4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"4,4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_consistency",p,"4,-3/2"));
+    }
+    [Theory]
+    [InlineData(0,5,"0,3,1,1")]
+    [InlineData(0,5,"0,1,3,1")]
+    [InlineData(1,4,"1,4,4,2")]
+    [InlineData(2,5,"2,3,1,2")]
+    public void SourceOperationIdentificationAcceptsMathematicallyEquivalentResponse(int mode,int size,string answer)
+    {
+        var p=ExtendedP(mode,size);
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"row_operation_identification",p,answer));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"row_operation_identification",p,"2,1,1,0"));
+    }
+    [Theory]
+    [InlineData("two_variable_augmented_matrix")]
+    [InlineData("row_operation_identification")]
+    [InlineData("context_three_variable_solution")]
+    [InlineData("quadratic_coefficients_from_points")]
+    [InlineData("parameter_consistency")]
+    public void AdditionalSourceTasksWrittenFixedSeeds(string suffix)
+    {
+        string family=Prefix+suffix,code="PED:UAE-MOE-MATH:L11:UNIFIED:03:04";
+        Assert.True(LessonPracticeInteractionRegistry.TryResolve(family,out var renderer));
+        Assert.Equal(LessonPracticeInteractionKind.StructuredEntry,renderer!.InteractionKind);
+        var engine=new ExactSkillContractQuestionEngine();
+        foreach(var seed in new[]{20261130,20261201,20261202})
+            foreach(var q in engine.Generate(code,code,[family],ExactSkillQuestionDifficulty.Standard,8,seed,[]))
+            {
+                Assert.True(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,q.CorrectAnswer));
+                Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"999999"));
+                Assert.Contains(q.Prompt,ch=>ch>='\u0600'&&ch<='\u06ff');
+            }
+    }
+
 }

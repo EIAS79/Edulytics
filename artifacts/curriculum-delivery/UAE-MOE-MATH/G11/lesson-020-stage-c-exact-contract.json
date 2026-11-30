@@ -39,7 +39,12 @@
     "uae.g11.unified.u03.l04.echelon_matrix",
     "uae.g11.unified.u03.l04.reduced_matrix",
     "uae.g11.unified.u03.l04.four_variable_free_parameter",
-    "uae.g11.unified.u03.l04.four_variable_augmented_matrix"
+    "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.row_operation_identification",
+    "uae.g11.unified.u03.l04.context_three_variable_solution",
+    "uae.g11.unified.u03.l04.quadratic_coefficients_from_points",
+    "uae.g11.unified.u03.l04.parameter_consistency"
   ],
   "reusedCandidateFamilies": [
     "uae.g10.general.u03.l04.three_var_x",
@@ -56,13 +61,18 @@
     "row_operation": "Independent column-wise elementary operation",
     "echelon_form": "Pivot ordering, zero rows, pivot normalization and pivot column conditions",
     "free_parameter_solution": "Exact constant and parameter coefficients in original equations and rank 2",
-    "echelon_matrix": "Exact normalized echelon basis with independent rank by minors and row-span membership of each original row; accept alternate valid REF",
-    "reduced_matrix": "Exact reduced echelon pivot columns plus independent rank and row-span membership",
+    "echelon_matrix": "Exact normalized echelon basis with independent rank via integer minors for 2–4 rows and membership in submitted row span; alternate valid REF accepted",
+    "reduced_matrix": "Exact normalized reduced pivot columns, independent rank via minors for 2–4 rows, row-span membership",
     "four_variable_free_parameter": "Rank 3 of first three columns and substitution of constant and parameter coefficients in original 3×5 system",
-    "four_variable_augmented_matrix": "Exact ordered scaled coefficients/constants in 4×5 matrix"
+    "four_variable_augmented_matrix": "Exact ordered scaled coefficients/constants in 4×5 matrix",
+    "two_variable_augmented_matrix": "Exact ordered scaled coefficients/constants in 2×3",
+    "row_operation_identification": "Apply submitted elementary operation to original rows and compare every resulting entry with target matrix; accept reversed equivalent swap",
+    "context_three_variable_solution": "Exact independent substitution of positive unit prices into every original revenue row",
+    "quadratic_coefficients_from_points": "Exact substitution in all three points at distinct x",
+    "parameter_consistency": "Distinct candidate values independently establish consistency by exact substitution and independent nonzero elimination coefficient; both roots required"
   },
   "remaining": [
-    "Complete atomic denominator and per-source action/digital assignment, teacher rubrics and final targeted fixture audit"
+    "Final atomic source mapping and teacher rubrics; fixture cross-check"
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l04-ar.rich-lesson-v2.json",
