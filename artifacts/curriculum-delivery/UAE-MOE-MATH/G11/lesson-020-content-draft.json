@@ -31,7 +31,7 @@
       "file": "01-1.pdf",
       "physical": "291–301",
       "printed": "272–282",
-      "reviewStatus": "PENDING"
+      "reviewStatus": "VISUALLY_REVIEWED_291_301"
     }
   ],
   "sections": [
@@ -932,6 +932,3091 @@
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
       "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q1",
+      "sourceItem": "M12-Q1",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 1x + 2y = -2 ؛ 2x + 5y = -3",
+      "answer": "(-4، 1)",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، -2] ؛ [2، 5، -3]",
+        "R2 ← R2−(2)R1: [1، 2، -2] ؛ [0، 1، 1]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          -2
+        ],
+        [
+          2,
+          5,
+          -3
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q2",
+      "sourceItem": "M12-Q2",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x + 8y = 30 ؛ 1x + 3y = 11",
+      "answer": "(-1، 4)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 8، 30] ؛ [1، 3، 11]",
+        "R1 ← R1/(2): [1، 4، 15] ؛ [1، 3، 11]",
+        "R2 ← R2−(1)R1: [1، 4، 15] ؛ [0، -1، -4]",
+        "R2 ← R2/(-1): [1، 4، 15] ؛ [0، 1، 4]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          8,
+          30
+        ],
+        [
+          1,
+          3,
+          11
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q3",
+      "sourceItem": "M12-Q3",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 1x + 4y = -6 ؛ 2x + 11y = -18",
+      "answer": "(2، -2)",
+      "steps": [
+        "المصفوفة الموسعة: [1، 4، -6] ؛ [2، 11، -18]",
+        "R2 ← R2−(2)R1: [1، 4، -6] ؛ [0، 3، -6]",
+        "R2 ← R2/(3): [1، 4، -6] ؛ [0، 1، -2]",
+        "التعويض الخلفي من آخر محور يعطي x=2، y=-2.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          4,
+          -6
+        ],
+        [
+          2,
+          11,
+          -18
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q4",
+      "sourceItem": "M12-Q4",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x + 3y = -5 ؛ 1x + 1y = -3",
+      "answer": "(-4، 1)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 3، -5] ؛ [1، 1، -3]",
+        "R1 ← R1/(2): [1، 3/2، -5/2] ؛ [1، 1، -3]",
+        "R2 ← R2−(1)R1: [1، 3/2، -5/2] ؛ [0، -1/2، -1/2]",
+        "R2 ← R2/(-1/2): [1، 3/2، -5/2] ؛ [0، 1، 1]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          3,
+          -5
+        ],
+        [
+          1,
+          1,
+          -3
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q5",
+      "sourceItem": "M12-Q5",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 1x − 1y − 2z = -5 ؛ 2x + 0y − 3z = -2 ؛ -1x + 4y + 6z = 17",
+      "answer": "(-1، 4، 0)",
+      "steps": [
+        "المصفوفة الموسعة: [1، -1، -2، -5] ؛ [2، 0، -3، -2] ؛ [-1، 4، 6، 17]",
+        "R2 ← R2−(2)R1: [1، -1، -2، -5] ؛ [0، 2، 1، 8] ؛ [-1، 4، 6، 17]",
+        "R3 ← R3−(-1)R1: [1، -1، -2، -5] ؛ [0، 2، 1، 8] ؛ [0، 3، 4، 12]",
+        "R2 ← R2/(2): [1، -1، -2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 3، 4، 12]",
+        "R3 ← R3−(3)R2: [1، -1، -2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 5/2، 0]",
+        "R3 ← R3/(5/2): [1، -1، -2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 1، 0]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4، z=0.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          -1,
+          -2,
+          -5
+        ],
+        [
+          2,
+          0,
+          -3,
+          -2
+        ],
+        [
+          -1,
+          4,
+          6,
+          17
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q6",
+      "sourceItem": "M12-Q6",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x + 2y − 1z = -3 ؛ 1x + 0y − 1z = -1 ؛ -1x + 3y + 5z = 7",
+      "answer": "(2، -2، 3)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 2، -1، -3] ؛ [1، 0، -1، -1] ؛ [-1، 3، 5، 7]",
+        "R1 ← R1/(2): [1، 1، -1/2، -3/2] ؛ [1، 0، -1، -1] ؛ [-1، 3، 5، 7]",
+        "R2 ← R2−(1)R1: [1، 1، -1/2، -3/2] ؛ [0، -1، -1/2، 1/2] ؛ [-1، 3، 5، 7]",
+        "R3 ← R3−(-1)R1: [1، 1، -1/2، -3/2] ؛ [0، -1، -1/2، 1/2] ؛ [0، 4، 9/2، 11/2]",
+        "R2 ← R2/(-1): [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 4، 9/2، 11/2]",
+        "R3 ← R3−(4)R2: [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/2، 15/2]",
+        "R3 ← R3/(5/2): [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "التعويض الخلفي من آخر محور يعطي x=2، y=-2، z=3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          2,
+          -1,
+          -3
+        ],
+        [
+          1,
+          0,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q7",
+      "sourceItem": "M12-Q7",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 1x + 1y + 0z = -3 ؛ 2x + 4y + 1z = -7 ؛ -1x + 2y + 4z = -6",
+      "answer": "(-4، 1، -3)",
+      "steps": [
+        "المصفوفة الموسعة: [1، 1، 0، -3] ؛ [2، 4، 1، -7] ؛ [-1، 2، 4، -6]",
+        "R2 ← R2−(2)R1: [1، 1، 0، -3] ؛ [0، 2، 1، -1] ؛ [-1، 2، 4، -6]",
+        "R3 ← R3−(-1)R1: [1، 1، 0، -3] ؛ [0، 2، 1، -1] ؛ [0، 3، 4، -9]",
+        "R2 ← R2/(2): [1، 1، 0، -3] ؛ [0، 1، 1/2، -1/2] ؛ [0، 3، 4، -9]",
+        "R3 ← R3−(3)R2: [1، 1، 0، -3] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/2، -15/2]",
+        "R3 ← R3/(5/2): [1، 1، 0، -3] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1، z=-3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          1,
+          0,
+          -3
+        ],
+        [
+          2,
+          4,
+          1,
+          -7
+        ],
+        [
+          -1,
+          2,
+          4,
+          -6
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q8",
+      "sourceItem": "M12-Q8",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x − 2y + 3z = -10 ؛ 1x − 2y + 1z = -9 ؛ -1x + 5y + 3z = 21",
+      "answer": "(-1، 4، 0)",
+      "steps": [
+        "المصفوفة الموسعة: [2، -2، 3، -10] ؛ [1، -2، 1، -9] ؛ [-1، 5، 3، 21]",
+        "R1 ← R1/(2): [1، -1، 3/2، -5] ؛ [1، -2، 1، -9] ؛ [-1، 5، 3، 21]",
+        "R2 ← R2−(1)R1: [1، -1، 3/2، -5] ؛ [0، -1، -1/2، -4] ؛ [-1، 5، 3، 21]",
+        "R3 ← R3−(-1)R1: [1، -1، 3/2، -5] ؛ [0، -1، -1/2، -4] ؛ [0، 4، 9/2، 16]",
+        "R2 ← R2/(-1): [1، -1، 3/2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 4، 9/2، 16]",
+        "R3 ← R3−(4)R2: [1، -1، 3/2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 5/2، 0]",
+        "R3 ← R3/(5/2): [1، -1، 3/2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 1، 0]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4، z=0.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          -2,
+          3,
+          -10
+        ],
+        [
+          1,
+          -2,
+          1,
+          -9
+        ],
+        [
+          -1,
+          5,
+          3,
+          21
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q9",
+      "sourceItem": "M12-Q9",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: -1x + 1y = -9 ؛ 2x − 3y = -6",
+      "answer": "[-1، 1، -9] ؛ [2، -3، -6]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          -1,
+          1,
+          -9
+        ],
+        [
+          2,
+          -3,
+          -6
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q10",
+      "sourceItem": "M12-Q10",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: 0x + 2y = -10 ؛ 3x − 2y = -7",
+      "answer": "[0، 2، -10] ؛ [3، -2، -7]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          0,
+          2,
+          -10
+        ],
+        [
+          3,
+          -2,
+          -7
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q11",
+      "sourceItem": "M12-Q11",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: 1x + 3y − 2z = -11 ؛ -3x − 1y + 1z = -8 ؛ 0x + 2y − 3z = -5",
+      "answer": "[1، 3، -2، -11] ؛ [-3، -1، 1، -8] ؛ [0، 2، -3، -5]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          3,
+          -2,
+          -11
+        ],
+        [
+          -3,
+          -1,
+          1,
+          -8
+        ],
+        [
+          0,
+          2,
+          -3,
+          -5
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q12",
+      "sourceItem": "M12-Q12",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: 2x − 3y − 1z = -12 ؛ -2x + 0y + 2z = -9 ؛ 1x + 3y − 2z = -6",
+      "answer": "[2، -3، -1، -12] ؛ [-2، 0، 2، -9] ؛ [1، 3، -2، -6]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          -3,
+          -1,
+          -12
+        ],
+        [
+          -2,
+          0,
+          2,
+          -9
+        ],
+        [
+          1,
+          3,
+          -2,
+          -6
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q13",
+      "sourceItem": "M12-Q13",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: 3x − 2y + 0z + 2w = -13 ؛ -1x + 1y + 3z − 2w = -10 ؛ 2x − 3y − 1z + 1w = -7 ؛ -2x + 0y + 2z − 3w = -4",
+      "answer": "[3، -2، 0، 2، -13] ؛ [-1، 1، 3، -2، -10] ؛ [2، -3، -1، 1، -7] ؛ [-2، 0، 2، -3، -4]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          3,
+          -2,
+          0,
+          2,
+          -13
+        ],
+        [
+          -1,
+          1,
+          3,
+          -2,
+          -10
+        ],
+        [
+          2,
+          -3,
+          -1,
+          1,
+          -7
+        ],
+        [
+          -2,
+          0,
+          2,
+          -3,
+          -4
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q14",
+      "sourceItem": "M12-Q14",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: -3x − 1y + 1z + 3w = -14 ؛ 0x + 2y − 3z − 1w = -11 ؛ 3x − 2y + 0z + 2w = -8 ؛ -1x + 1y + 3z − 2w = -5",
+      "answer": "[-3، -1، 1، 3، -14] ؛ [0، 2، -3، -1، -11] ؛ [3، -2، 0، 2، -8] ؛ [-1، 1، 3، -2، -5]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          -3,
+          -1,
+          1,
+          3,
+          -14
+        ],
+        [
+          0,
+          2,
+          -3,
+          -1,
+          -11
+        ],
+        [
+          3,
+          -2,
+          0,
+          2,
+          -8
+        ],
+        [
+          -1,
+          1,
+          3,
+          -2,
+          -5
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q15",
+      "sourceItem": "M12-Q15",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نمذجة أسعار ثلاثة منتجات",
+      "prompt": "بيعت 24 كراسة و18 قلمًا و12 ملفًا بمجموع 180 درهمًا. سعر القلم أقل من الكراسة بدرهمين وسعر الملف ضعف سعر القلم. (أ) اكتب النظام، (ب) المصفوفة الموسعة، (ج) حل وفسر.",
+      "answer": "x=4، y=2، z=4 دراهم؛ 24x+18y+12z=180؛ x−y=2؛ z−2y=0؛ المصفوفة [24،18،12،180]؛ [1،−1،0،2]؛ [0،−2،1،0].",
+      "steps": [
+        "عوض x=y+2 وz=2y: 66y+48=180.",
+        "y=2 ثم x=z=4.",
+        "تحقق من مجموع الإيرادات."
+      ],
+      "actions": [
+        "صياغة ثلاث معادلات",
+        "كتابة المصفوفة",
+        "الحل والتفسير"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q16",
+      "sourceItem": "M12-Q16",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [1، 4، 8] ؛ [0، 1، 3]",
+      "answer": "نعم؛ المحاور تساوي 1 وتتقدم يمينًا والصفوف الصفرية في الأسفل.",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q17",
+      "sourceItem": "M12-Q17",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [1، 3، 7] ؛ [0، 0، 1]",
+      "answer": "نعم؛ المحاور تساوي 1 وتتقدم يمينًا والصفوف الصفرية في الأسفل.",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q18",
+      "sourceItem": "M12-Q18",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [1، 2، 4] ؛ [1، 5، 8] ؛ [0، 1، 2]",
+      "answer": "لا: المحور لا يتقدم يمينًا",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q19",
+      "sourceItem": "M12-Q19",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [1، 4، 2] ؛ [0، 1، 7] ؛ [0، 0، 1]",
+      "answer": "نعم؛ المحاور تساوي 1 وتتقدم يمينًا والصفوف الصفرية في الأسفل.",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q20",
+      "sourceItem": "M12-Q20",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [0، 1، 3، 5] ؛ [0، 0، 1، 2] ؛ [0، 0، 1، 4] ؛ [0، 0، 0، 0]",
+      "answer": "لا: المحور لا يتقدم يمينًا",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          0,
+          1,
+          3,
+          5
+        ],
+        [
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q21",
+      "sourceItem": "M12-Q21",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [0، 1، 3، 2] ؛ [0، 0، 1، 9] ؛ [0، 0، 0، 1] ؛ [0، 0، 0، 0]",
+      "answer": "نعم؛ المحاور تساوي 1 وتتقدم يمينًا والصفوف الصفرية في الأسفل.",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q22",
+      "sourceItem": "M12-Q22",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 4y = -6 ؛ 2x + 11y = -18",
+      "answer": "(2، -2)",
+      "steps": [
+        "المصفوفة الموسعة: [1، 4، -6] ؛ [2، 11، -18]",
+        "R2 ← R2−(2)R1: [1، 4، -6] ؛ [0، 3، -6]",
+        "R2 ← R2/(3): [1، 4، -6] ؛ [0، 1، -2]",
+        "R1 ← R1−(4)R2: [1، 0، 2] ؛ [0، 1، -2]",
+        "التعويض الخلفي من آخر محور يعطي x=2، y=-2.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          4,
+          -6
+        ],
+        [
+          2,
+          11,
+          -18
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q23",
+      "sourceItem": "M12-Q23",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x + 3y = -5 ؛ 1x + 1y = -3",
+      "answer": "(-4، 1)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 3، -5] ؛ [1، 1، -3]",
+        "R1 ← R1/(2): [1، 3/2، -5/2] ؛ [1، 1، -3]",
+        "R2 ← R2−(1)R1: [1، 3/2، -5/2] ؛ [0، -1/2، -1/2]",
+        "R2 ← R2/(-1/2): [1، 3/2، -5/2] ؛ [0، 1، 1]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          3,
+          -5
+        ],
+        [
+          1,
+          1,
+          -3
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q24",
+      "sourceItem": "M12-Q24",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y = 7 ؛ 2x + 6y = 22",
+      "answer": "(-1، 4)",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 7] ؛ [2، 6، 22]",
+        "R2 ← R2−(2)R1: [1، 2، 7] ؛ [0، 2، 8]",
+        "R2 ← R2/(2): [1، 2، 7] ؛ [0، 1، 4]",
+        "R1 ← R1−(2)R2: [1، 0، -1] ؛ [0، 1، 4]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          2,
+          6,
+          22
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q25",
+      "sourceItem": "M12-Q25",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x + 9y = -14 ؛ 1x + 3y = -4",
+      "answer": "(2، -2)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 9، -14] ؛ [1، 3، -4]",
+        "R1 ← R1/(2): [1، 9/2، -7] ؛ [1، 3، -4]",
+        "R2 ← R2−(1)R1: [1، 9/2، -7] ؛ [0، -3/2، 3]",
+        "R2 ← R2/(-3/2): [1، 9/2، -7] ؛ [0، 1، -2]",
+        "التعويض الخلفي من آخر محور يعطي x=2، y=-2.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          9,
+          -14
+        ],
+        [
+          1,
+          3,
+          -4
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q26",
+      "sourceItem": "M12-Q26",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 1y + 1z = -6 ؛ 2x + 4y + 3z = -13 ؛ -1x + 2y + 3z = -3",
+      "answer": "(-4، 1، -3)",
+      "steps": [
+        "المصفوفة الموسعة: [1، 1، 1، -6] ؛ [2، 4، 3، -13] ؛ [-1، 2، 3، -3]",
+        "R2 ← R2−(2)R1: [1، 1، 1، -6] ؛ [0، 2، 1، -1] ؛ [-1، 2، 3، -3]",
+        "R3 ← R3−(-1)R1: [1، 1، 1، -6] ؛ [0، 2، 1، -1] ؛ [0، 3، 4، -9]",
+        "R2 ← R2/(2): [1، 1، 1، -6] ؛ [0، 1، 1/2، -1/2] ؛ [0، 3، 4، -9]",
+        "R3 ← R3−(3)R2: [1، 1، 1، -6] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/2، -15/2]",
+        "R3 ← R3/(5/2): [1، 1، 1، -6] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "R1 ← R1−(1)R3: [1، 1، 0، -3] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "R2 ← R2−(1/2)R3: [1، 1، 0، -3] ؛ [0، 1، 0، 1] ؛ [0، 0، 1، -3]",
+        "R1 ← R1−(1)R2: [1، 0، 0، -4] ؛ [0، 1، 0، 1] ؛ [0، 0، 1، -3]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1، z=-3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          1,
+          1,
+          -6
+        ],
+        [
+          2,
+          4,
+          3,
+          -13
+        ],
+        [
+          -1,
+          2,
+          3,
+          -3
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q27",
+      "sourceItem": "M12-Q27",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x − 2y + 5z = -10 ؛ 1x − 2y + 2z = -9 ؛ -1x + 5y + 2z = 21",
+      "answer": "(-1، 4، 0)",
+      "steps": [
+        "المصفوفة الموسعة: [2، -2، 5، -10] ؛ [1، -2، 2، -9] ؛ [-1، 5، 2، 21]",
+        "R1 ← R1/(2): [1، -1، 5/2، -5] ؛ [1، -2، 2، -9] ؛ [-1، 5، 2، 21]",
+        "R2 ← R2−(1)R1: [1، -1، 5/2، -5] ؛ [0، -1، -1/2، -4] ؛ [-1، 5، 2، 21]",
+        "R3 ← R3−(-1)R1: [1، -1، 5/2، -5] ؛ [0، -1، -1/2، -4] ؛ [0، 4، 9/2، 16]",
+        "R2 ← R2/(-1): [1، -1، 5/2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 4، 9/2، 16]",
+        "R3 ← R3−(4)R2: [1، -1، 5/2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 5/2، 0]",
+        "R3 ← R3/(5/2): [1، -1، 5/2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 1، 0]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4، z=0.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          -2,
+          5,
+          -10
+        ],
+        [
+          1,
+          -2,
+          2,
+          -9
+        ],
+        [
+          -1,
+          5,
+          2,
+          21
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q28",
+      "sourceItem": "M12-Q28",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x − 1y − 2z = -2 ؛ 2x + 0y − 3z = -5 ؛ -1x + 4y + 6z = 8",
+      "answer": "(2، -2، 3)",
+      "steps": [
+        "المصفوفة الموسعة: [1، -1، -2، -2] ؛ [2، 0، -3، -5] ؛ [-1، 4، 6، 8]",
+        "R2 ← R2−(2)R1: [1، -1، -2، -2] ؛ [0، 2، 1، -1] ؛ [-1، 4، 6، 8]",
+        "R3 ← R3−(-1)R1: [1، -1، -2، -2] ؛ [0، 2، 1، -1] ؛ [0، 3، 4، 6]",
+        "R2 ← R2/(2): [1، -1، -2، -2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 3، 4، 6]",
+        "R3 ← R3−(3)R2: [1، -1، -2، -2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/2، 15/2]",
+        "R3 ← R3/(5/2): [1، -1، -2، -2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "R1 ← R1−(-2)R3: [1، -1، 0، 4] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "R2 ← R2−(1/2)R3: [1، -1، 0، 4] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3]",
+        "R1 ← R1−(-1)R2: [1، 0، 0، 2] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3]",
+        "التعويض الخلفي من آخر محور يعطي x=2، y=-2، z=3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          -1,
+          -2,
+          -2
+        ],
+        [
+          2,
+          0,
+          -3,
+          -5
+        ],
+        [
+          -1,
+          4,
+          6,
+          8
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q29",
+      "sourceItem": "M12-Q29",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x + 2y − 1z = -3 ؛ 1x + 0y − 1z = -1 ؛ -1x + 3y + 5z = -8",
+      "answer": "(-4، 1، -3)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 2، -1، -3] ؛ [1، 0، -1، -1] ؛ [-1، 3، 5، -8]",
+        "R1 ← R1/(2): [1، 1، -1/2، -3/2] ؛ [1، 0، -1، -1] ؛ [-1، 3، 5، -8]",
+        "R2 ← R2−(1)R1: [1، 1، -1/2، -3/2] ؛ [0، -1، -1/2، 1/2] ؛ [-1، 3، 5، -8]",
+        "R3 ← R3−(-1)R1: [1، 1، -1/2، -3/2] ؛ [0، -1، -1/2، 1/2] ؛ [0، 4، 9/2، -19/2]",
+        "R2 ← R2/(-1): [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 4، 9/2، -19/2]",
+        "R3 ← R3−(4)R2: [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/2، -15/2]",
+        "R3 ← R3/(5/2): [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1، z=-3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          2,
+          -1,
+          -3
+        ],
+        [
+          1,
+          0,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          3,
+          5,
+          -8
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q30",
+      "sourceItem": "M12-Q30",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نمذجة نظام خطي من جدول",
+      "prompt": "مبيعات مقصف في ثلاث فترات. في كل صف تظهر كميات عصير، شاي، قهوة ثم الإجمالي بالدرهم: [2، 3، 1، 35] ؛ [1، 2، 4، 51] ؛ [3، 1، 2، 43]. عرّف المتغيرات، واكتب النظام وحله وفسر النتيجة.",
+      "answer": "عصير=7 درهمًا؛ شاي=4 درهمًا؛ قهوة=9 درهمًا",
+      "steps": [
+        "كل صف يعطي معادلة خطية؛ المتغيرات هي أسعار الوحدات.",
+        "2x + 3y + 1z = 35 ؛ 1x + 2y + 4z = 51 ؛ 3x + 1y + 2z = 43",
+        "R1 ← R1/(2): [1، 3/2، 1/2، 35/2] ؛ [1، 2، 4، 51] ؛ [3، 1، 2، 43]",
+        "R2 ← R2−(1)R1: [1، 3/2، 1/2، 35/2] ؛ [0، 1/2، 7/2، 67/2] ؛ [3، 1، 2، 43]",
+        "R3 ← R3−(3)R1: [1، 3/2، 1/2، 35/2] ؛ [0، 1/2، 7/2، 67/2] ؛ [0، -7/2، 1/2، -19/2]",
+        "R2 ← R2/(1/2): [1، 3/2، 1/2، 35/2] ؛ [0، 1، 7، 67] ؛ [0، -7/2، 1/2، -19/2]",
+        "R3 ← R3−(-7/2)R2: [1، 3/2، 1/2، 35/2] ؛ [0، 1، 7، 67] ؛ [0، 0، 25، 225]",
+        "R3 ← R3/(25): [1، 3/2، 1/2، 35/2] ؛ [0، 1، 7، 67] ؛ [0، 0، 1، 9]",
+        "بالتعويض الخلفي نحصل على 7، 4، 9؛ تحقق من الإجماليات."
+      ],
+      "actions": [
+        "قراءة جدول",
+        "صياغة النظام",
+        "حل وتفسير"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          3,
+          1,
+          35
+        ],
+        [
+          1,
+          2,
+          4,
+          51
+        ],
+        [
+          3,
+          1,
+          2,
+          43
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q31",
+      "sourceItem": "M12-Q31",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نمذجة نظام خطي من جدول",
+      "prompt": "ثلاث باقات من الزهور. في كل صف تظهر كميات وردة، قرنفل، زنبق ثم الإجمالي بالدرهم: [2، 1، 3، 37] ؛ [1، 3، 2، 30] ؛ [3، 2، 1، 29]. عرّف المتغيرات، واكتب النظام وحله وفسر النتيجة.",
+      "answer": "وردة=5 درهمًا؛ قرنفل=3 درهمًا؛ زنبق=8 درهمًا",
+      "steps": [
+        "كل صف يعطي معادلة خطية؛ المتغيرات هي أسعار الوحدات.",
+        "2x + 1y + 3z = 37 ؛ 1x + 3y + 2z = 30 ؛ 3x + 2y + 1z = 29",
+        "R1 ← R1/(2): [1، 1/2، 3/2، 37/2] ؛ [1، 3، 2، 30] ؛ [3، 2، 1، 29]",
+        "R2 ← R2−(1)R1: [1، 1/2، 3/2، 37/2] ؛ [0، 5/2، 1/2، 23/2] ؛ [3، 2، 1، 29]",
+        "R3 ← R3−(3)R1: [1، 1/2، 3/2، 37/2] ؛ [0، 5/2، 1/2، 23/2] ؛ [0، 1/2، -7/2، -53/2]",
+        "R2 ← R2/(5/2): [1، 1/2، 3/2، 37/2] ؛ [0، 1، 1/5، 23/5] ؛ [0، 1/2، -7/2، -53/2]",
+        "R3 ← R3−(1/2)R2: [1، 1/2، 3/2، 37/2] ؛ [0، 1، 1/5، 23/5] ؛ [0، 0، -18/5، -144/5]",
+        "R3 ← R3/(-18/5): [1، 1/2، 3/2، 37/2] ؛ [0، 1، 1/5، 23/5] ؛ [0، 0، 1، 8]",
+        "بالتعويض الخلفي نحصل على 5، 3، 8؛ تحقق من الإجماليات."
+      ],
+      "actions": [
+        "قراءة جدول",
+        "صياغة النظام",
+        "حل وتفسير"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          1,
+          3,
+          37
+        ],
+        [
+          1,
+          3,
+          2,
+          30
+        ],
+        [
+          3,
+          2,
+          1,
+          29
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q32",
+      "sourceItem": "M12-Q32",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 3y − 2z = 3 ؛ 0x + 1y + 2z = 4 ؛ 2x + 6y − 4z = 6",
+      "answer": "z=z حر ؛ x=-9 + (8)z ؛ y=4 + (-2)z",
+      "steps": [
+        "المصفوفة الموسعة: [1، 3، -2، 3] ؛ [0، 1، 2، 4] ؛ [2، 6، -4، 6]",
+        "R3 ← R3−(2)R1: [1، 3، -2، 3] ؛ [0، 1، 2، 4] ؛ [0، 0، 0، 0]",
+        "R1 ← R1−(3)R2: [1، 0، -8، -9] ؛ [0، 1، 2، 4] ؛ [0، 0، 0، 0]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          3,
+          -2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          6,
+          -4,
+          6
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q33",
+      "sourceItem": "M12-Q33",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 1y − 1z = 4 ؛ 0x + 1y + 2z = 5 ؛ 2x + 2y − 2z = 9",
+      "answer": "لا يوجد حل.",
+      "steps": [
+        "المصفوفة الموسعة: [1، 1، -1، 4] ؛ [0، 1، 2، 5] ؛ [2، 2، -2، 9]",
+        "R3 ← R3−(2)R1: [1، 1، -1، 4] ؛ [0، 1، 2، 5] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 1، -1، 0] ؛ [0، 1، 2، 5] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 1، -1، 0] ؛ [0، 1، 2، 0] ؛ [0، 0، 0، 1]",
+        "R1 ← R1−(1)R2: [1، 0، -3، 0] ؛ [0، 1، 2، 0] ؛ [0، 0، 0، 1]",
+        "صف معاملات صفري مع ثابت غير صفري يعني تناقضًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          1,
+          -1,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          2,
+          -2,
+          9
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q34",
+      "sourceItem": "M12-Q34",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y + 0z = 5 ؛ 0x + 1y + 2z = 6 ؛ 2x + 4y + 0z = 10",
+      "answer": "z=z حر ؛ x=-7 + (4)z ؛ y=6 + (-2)z",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 0، 5] ؛ [0، 1، 2، 6] ؛ [2، 4، 0، 10]",
+        "R3 ← R3−(2)R1: [1، 2، 0، 5] ؛ [0، 1، 2، 6] ؛ [0، 0، 0، 0]",
+        "R1 ← R1−(2)R2: [1، 0، -4، -7] ؛ [0، 1، 2، 6] ؛ [0، 0، 0، 0]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          4,
+          0,
+          10
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q35",
+      "sourceItem": "M12-Q35",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 3y + 1z = 1 ؛ 0x + 1y + 2z = 7 ؛ 2x + 6y + 2z = 3",
+      "answer": "لا يوجد حل.",
+      "steps": [
+        "المصفوفة الموسعة: [1، 3، 1، 1] ؛ [0، 1، 2، 7] ؛ [2، 6، 2، 3]",
+        "R3 ← R3−(2)R1: [1، 3، 1، 1] ؛ [0، 1، 2، 7] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 3، 1، 0] ؛ [0، 1، 2، 7] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 3، 1، 0] ؛ [0، 1، 2، 0] ؛ [0، 0، 0، 1]",
+        "R1 ← R1−(3)R2: [1، 0، -5، 0] ؛ [0، 1، 2، 0] ؛ [0، 0، 0، 1]",
+        "صف معاملات صفري مع ثابت غير صفري يعني تناقضًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          7
+        ],
+        [
+          2,
+          6,
+          2,
+          3
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q36",
+      "sourceItem": "M12-Q36",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 1y − 2z = 2 ؛ 0x + 1y + 2z = 2 ؛ 2x + 2y − 4z = 4",
+      "answer": "z=z حر ؛ x=0 + (4)z ؛ y=2 + (-2)z",
+      "steps": [
+        "المصفوفة الموسعة: [1، 1، -2، 2] ؛ [0، 1، 2، 2] ؛ [2، 2، -4، 4]",
+        "R3 ← R3−(2)R1: [1، 1، -2، 2] ؛ [0، 1، 2، 2] ؛ [0، 0، 0، 0]",
+        "R1 ← R1−(1)R2: [1، 0، -4، 0] ؛ [0، 1، 2، 2] ؛ [0، 0، 0، 0]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          1,
+          -2,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          -4,
+          4
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q37",
+      "sourceItem": "M12-Q37",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y − 1z = 3 ؛ 0x + 1y + 2z = 3 ؛ 2x + 4y − 2z = 7",
+      "answer": "لا يوجد حل.",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، -1، 3] ؛ [0، 1، 2، 3] ؛ [2، 4، -2، 7]",
+        "R3 ← R3−(2)R1: [1، 2، -1، 3] ؛ [0، 1، 2، 3] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 2، -1، 0] ؛ [0، 1، 2، 3] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 2، -1، 0] ؛ [0، 1، 2، 0] ؛ [0، 0، 0، 1]",
+        "R1 ← R1−(2)R2: [1، 0، -5، 0] ؛ [0، 1، 2، 0] ؛ [0، 0، 0، 1]",
+        "صف معاملات صفري مع ثابت غير صفري يعني تناقضًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          -1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          -2,
+          7
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q38",
+      "sourceItem": "M12-Q38",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y + 3z − 1w = 5 ؛ 0x + 1y + 3z + 2w = -2 ؛ 0x + 0y + 1z + 3w = 4",
+      "answer": "w=w حر ؛ x=21 + (-4)w ؛ y=-14 + (7)w ؛ z=4 + (-3)w",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 3، -1، 5] ؛ [0، 1، 3، 2، -2] ؛ [0، 0، 1، 3، 4]",
+        "R1 ← R1−(3)R3: [1، 2، 0، -10، -7] ؛ [0، 1، 3، 2، -2] ؛ [0، 0، 1، 3، 4]",
+        "R2 ← R2−(3)R3: [1، 2، 0، -10، -7] ؛ [0، 1، 0، -7، -14] ؛ [0، 0، 1، 3، 4]",
+        "R1 ← R1−(2)R2: [1، 0، 0، 4، 21] ؛ [0، 1، 0، -7، -14] ؛ [0، 0، 1، 3، 4]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          3,
+          -1,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          -2
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          4
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q39",
+      "sourceItem": "M12-Q39",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 299,
+          "printedPage": 280
+        },
+        {
+          "book": "M4",
+          "physicalPage": 299,
+          "printedPage": 280
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y + 4z − 1w = 5 ؛ 0x + 1y + 3z + 2w = -2 ؛ 0x + 0y + 1z + 1w = 4",
+      "answer": "w=w حر ؛ x=17 + (3)w ؛ y=-14 + (1)w ؛ z=4 + (-1)w",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 4، -1، 5] ؛ [0، 1، 3، 2، -2] ؛ [0، 0، 1، 1، 4]",
+        "R1 ← R1−(4)R3: [1، 2، 0، -5، -11] ؛ [0، 1، 3، 2، -2] ؛ [0، 0، 1، 1، 4]",
+        "R2 ← R2−(3)R3: [1، 2، 0، -5، -11] ؛ [0، 1، 0، -1، -14] ؛ [0، 0، 1، 1، 4]",
+        "R1 ← R1−(2)R2: [1، 0، 0، -3، 17] ؛ [0، 1، 0، -1، -14] ؛ [0، 0، 1، 1، 4]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          4,
+          -1,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          -2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          4
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q40",
+      "sourceItem": "M12-Q40",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذجا درجة الصف والصف المختزل",
+      "prompt": "أوجد نموذج درجة الصف ونموذج درجة الصف المختزل للنظام. 1/2x + 2y = 0 ؛ 2/3x + 3y = 1/3",
+      "answer": "REF: [1، 4، 0] ؛ [0، 1، 1] ؛ RREF: [1، 0، -4] ؛ [0، 1، 1] ؛ (-4، 1)",
+      "steps": [
+        "المصفوفة الموسعة: [1/2، 2، 0] ؛ [2/3، 3، 1/3]",
+        "R1 ← R1/(1/2): [1، 4، 0] ؛ [2/3، 3، 1/3]",
+        "R2 ← R2−(2/3)R1: [1، 4، 0] ؛ [0، 1/3، 1/3]",
+        "R2 ← R2/(1/3): [1، 4، 0] ؛ [0، 1، 1]",
+        "نموذج درجة الصف: [1، 4، 0] ؛ [0، 1، 1]",
+        "R1 ← R1−(4)R2: [1، 0، -4] ؛ [0، 1، 1]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "method": "both"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q41",
+      "sourceItem": "M12-Q41",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذجا درجة الصف والصف المختزل",
+      "prompt": "أوجد نموذج درجة الصف ونموذج درجة الصف المختزل للنظام. 1/5x + 2/5y = 7/5 ؛ 1/10x + 1/10y = 3/10",
+      "answer": "REF: [1، 2، 7] ؛ [0، 1، 4] ؛ RREF: [1، 0، -1] ؛ [0، 1، 4] ؛ (-1، 4)",
+      "steps": [
+        "المصفوفة الموسعة: [1/5، 2/5، 7/5] ؛ [1/10، 1/10، 3/10]",
+        "R1 ← R1/(1/5): [1، 2، 7] ؛ [1/10، 1/10، 3/10]",
+        "R2 ← R2−(1/10)R1: [1، 2، 7] ؛ [0، -1/10، -2/5]",
+        "R2 ← R2/(-1/10): [1، 2، 7] ؛ [0، 1، 4]",
+        "نموذج درجة الصف: [1، 2، 7] ؛ [0، 1، 4]",
+        "R1 ← R1−(2)R2: [1، 0، -1] ؛ [0، 1، 4]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            3,
+            10
+          ]
+        ]
+      ],
+      "method": "both"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q42",
+      "sourceItem": "M12-Q42",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذجا درجة الصف والصف المختزل",
+      "prompt": "أوجد نموذج درجة الصف ونموذج درجة الصف المختزل للنظام. 1/2x − 1/2y + 1z = 5 ؛ 2/3x + 0y + 5/3z = 19/3 ؛ -1/4x + 1y + 1/2z = -1",
+      "answer": "REF: [1، -1، 2، 10] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3] ؛ RREF: [1، 0، 0، 2] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3] ؛ (2، -2، 3)",
+      "steps": [
+        "المصفوفة الموسعة: [1/2، -1/2، 1، 5] ؛ [2/3، 0، 5/3، 19/3] ؛ [-1/4، 1، 1/2، -1]",
+        "R1 ← R1/(1/2): [1، -1، 2، 10] ؛ [2/3، 0، 5/3، 19/3] ؛ [-1/4، 1، 1/2، -1]",
+        "R2 ← R2−(2/3)R1: [1، -1، 2، 10] ؛ [0، 2/3، 1/3، -1/3] ؛ [-1/4، 1، 1/2، -1]",
+        "R3 ← R3−(-1/4)R1: [1، -1، 2، 10] ؛ [0، 2/3، 1/3، -1/3] ؛ [0، 3/4، 1، 3/2]",
+        "R2 ← R2/(2/3): [1، -1، 2، 10] ؛ [0، 1، 1/2، -1/2] ؛ [0، 3/4، 1، 3/2]",
+        "R3 ← R3−(3/4)R2: [1، -1، 2، 10] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/8، 15/8]",
+        "R3 ← R3/(5/8): [1، -1، 2، 10] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "نموذج درجة الصف: [1، -1، 2، 10] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "R1 ← R1−(2)R3: [1، -1، 0، 4] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "R2 ← R2−(1/2)R3: [1، -1، 0، 4] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3]",
+        "R1 ← R1−(-1)R2: [1، 0، 0، 2] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3]",
+        "التعويض الخلفي من آخر محور يعطي x=2، y=-2، z=3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            19,
+            3
+          ]
+        ],
+        [
+          [
+            -1,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "method": "both"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q43",
+      "sourceItem": "M12-Q43",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "نموذجا درجة الصف والصف المختزل",
+      "prompt": "أوجد نموذج درجة الصف ونموذج درجة الصف المختزل للنظام. 1/5x + 1/5y − 3/10z = 3/10 ؛ 1/10x + 0y − 1/5z = 1/5 ؛ -1/10x + 3/10y + 3/5z = -11/10",
+      "answer": "REF: [1، 1، -3/2، 3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3] ؛ RREF: [1، 0، 0، -4] ؛ [0، 1، 0، 1] ؛ [0، 0، 1، -3] ؛ (-4، 1، -3)",
+      "steps": [
+        "المصفوفة الموسعة: [1/5، 1/5، -3/10، 3/10] ؛ [1/10، 0، -1/5، 1/5] ؛ [-1/10، 3/10، 3/5، -11/10]",
+        "R1 ← R1/(1/5): [1، 1، -3/2، 3/2] ؛ [1/10، 0، -1/5، 1/5] ؛ [-1/10، 3/10، 3/5، -11/10]",
+        "R2 ← R2−(1/10)R1: [1، 1، -3/2، 3/2] ؛ [0، -1/10، -1/20، 1/20] ؛ [-1/10، 3/10، 3/5، -11/10]",
+        "R3 ← R3−(-1/10)R1: [1، 1، -3/2، 3/2] ؛ [0، -1/10، -1/20، 1/20] ؛ [0، 2/5، 9/20، -19/20]",
+        "R2 ← R2/(-1/10): [1، 1، -3/2، 3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 2/5، 9/20، -19/20]",
+        "R3 ← R3−(2/5)R2: [1، 1، -3/2، 3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1/4، -3/4]",
+        "R3 ← R3/(1/4): [1، 1، -3/2، 3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "نموذج درجة الصف: [1، 1، -3/2، 3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "R1 ← R1−(-3/2)R3: [1، 1، 0، -3] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "R2 ← R2−(1/2)R3: [1، 1، 0، -3] ؛ [0، 1، 0، 1] ؛ [0، 0، 1، -3]",
+        "R1 ← R1−(1)R2: [1، 0، 0، -4] ؛ [0، 1، 0، 1] ؛ [0، 0، 1، -3]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1، z=-3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            -3,
+            10
+          ],
+          [
+            3,
+            10
+          ]
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          [
+            -1,
+            10
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            -11,
+            10
+          ]
+        ]
+      ],
+      "method": "both"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q44",
+      "sourceItem": "M12-Q44",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "قروض وفائدة بسيطة",
+      "prompt": "بلغ مجموع ثلاثة قروض 120000 درهم بفائدة سنوية 4% و6% و8% على الترتيب. القرض الأول أقل من الثاني بـ10000 درهم، ومجموع الفائدة السنوية 7600 درهم. اكتب نظامًا وحله.",
+      "answer": "30000، 40000، 50000 درهم.",
+      "steps": [
+        "x+y+z=120000؛ y−x=10000؛ 4x+6y+8z=760000.",
+        "عوض y=x+10000 وz=110000−2x.",
+        "−6x+940000=760000 فينتج x=30000.",
+        "الفوائد: 1200+2400+4000=7600."
+      ],
+      "actions": [
+        "صياغة قيود القروض",
+        "تحويل النسب",
+        "الحل والتحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q45",
+      "sourceItem": "M12-Q45",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "تحديد عملية الصف",
+      "prompt": "حدد عملية الصف التي تحول [1، 2، 3، 4، 5] ؛ [2، 0، 1، -2، 7] ؛ [0، 3، -1، 1، 4] إلى [1، 2، 3، 4، 5] ؛ [2، 0، 1، -2، 7] ؛ [4، 3، 1، -3، 18].",
+      "answer": "R3 ← R3+2R2",
+      "steps": [
+        "قارن الصفوف وحدد الصف المتغير.",
+        "اطرح الصف القديم من الجديد؛ الفرق مضاعف للصف الآخر.",
+        "تحقق في عمود الثوابت أيضًا."
+      ],
+      "actions": [
+        "استنتاج عملية الصف",
+        "التحقق من جميع المدخلات"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixBefore": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          0,
+          1,
+          -2,
+          7
+        ],
+        [
+          0,
+          3,
+          -1,
+          1,
+          4
+        ]
+      ],
+      "matrixAfter": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          0,
+          1,
+          -2,
+          7
+        ],
+        [
+          4,
+          3,
+          1,
+          -3,
+          18
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q46",
+      "sourceItem": "M12-Q46",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "تحديد عملية الصف",
+      "prompt": "حدد عملية الصف التي تحول [2، 1، -1، 5] ؛ [3، -2، 4، 6] ؛ [1، 3، 2، -1] إلى [2، 1، -1، 5] ؛ [3، -2، 4، 6] ؛ [7، 6، -1، 14].",
+      "answer": "R3 ← R3+3R1",
+      "steps": [
+        "قارن الصفوف وحدد الصف المتغير.",
+        "اطرح الصف القديم من الجديد؛ الفرق مضاعف للصف الآخر.",
+        "تحقق في عمود الثوابت أيضًا."
+      ],
+      "actions": [
+        "استنتاج عملية الصف",
+        "التحقق من جميع المدخلات"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixBefore": [
+        [
+          2,
+          1,
+          -1,
+          5
+        ],
+        [
+          3,
+          -2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          2,
+          -1
+        ]
+      ],
+      "matrixAfter": [
+        [
+          2,
+          1,
+          -1,
+          5
+        ],
+        [
+          3,
+          -2,
+          4,
+          6
+        ],
+        [
+          7,
+          6,
+          -1,
+          14
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q47",
+      "sourceItem": "M12-Q47",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "تحديد عملية الصف",
+      "prompt": "حدد عملية الصف التي تحول [1، 2، 3، 4، 5] ؛ [2، 0، 1، -2، 7] ؛ [0، 3، -1، 1، 4] إلى [1، 2، 3، 4، 5] ؛ [2، 0، 1، -2، 7] ؛ [8، 3، 3، -7، 32].",
+      "answer": "R3 ← R3+4R2",
+      "steps": [
+        "قارن الصفوف وحدد الصف المتغير.",
+        "اطرح الصف القديم من الجديد؛ الفرق مضاعف للصف الآخر.",
+        "تحقق في عمود الثوابت أيضًا."
+      ],
+      "actions": [
+        "استنتاج عملية الصف",
+        "التحقق من جميع المدخلات"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixBefore": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          0,
+          1,
+          -2,
+          7
+        ],
+        [
+          0,
+          3,
+          -1,
+          1,
+          4
+        ]
+      ],
+      "matrixAfter": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          0,
+          1,
+          -2,
+          7
+        ],
+        [
+          8,
+          3,
+          3,
+          -7,
+          32
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q48",
+      "sourceItem": "M12-Q48",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "تحديد عملية الصف",
+      "prompt": "حدد عملية الصف التي تحول [2، 1، -1، 5] ؛ [3، -2، 4، 6] ؛ [1، 3، 2، -1] إلى [2، 1، -1، 5] ؛ [3، -2، 4، 6] ؛ [11، 8، -3، 24].",
+      "answer": "R3 ← R3+5R1",
+      "steps": [
+        "قارن الصفوف وحدد الصف المتغير.",
+        "اطرح الصف القديم من الجديد؛ الفرق مضاعف للصف الآخر.",
+        "تحقق في عمود الثوابت أيضًا."
+      ],
+      "actions": [
+        "استنتاج عملية الصف",
+        "التحقق من جميع المدخلات"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixBefore": [
+        [
+          2,
+          1,
+          -1,
+          5
+        ],
+        [
+          3,
+          -2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          2,
+          -1
+        ]
+      ],
+      "matrixAfter": [
+        [
+          2,
+          1,
+          -1,
+          5
+        ],
+        [
+          3,
+          -2,
+          4,
+          6
+        ],
+        [
+          11,
+          8,
+          -3,
+          24
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q49",
+      "sourceItem": "M12-Q49",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "مزج محلولين",
+      "prompt": "نحتاج 12 لترًا بتركيز 30% من محلولين بتركيزي 20% و50%. اكتب نظامًا وحدد كمية كل محلول.",
+      "answer": "8 لترات من 20% و4 لترات من 50%.",
+      "steps": [
+        "x+y=12؛ 0.2x+0.5y=3.6.",
+        "اطرح 0.2 من معادلة الحجم بعد ضربها في 0.2: 0.3y=1.2.",
+        "y=4 وx=8؛ تحقق 1.6+2=3.6."
+      ],
+      "actions": [
+        "صياغة حفظ الحجم والمادة المذابة",
+        "الحل وتفسير الوحدات"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q50",
+      "sourceItem": "M12-Q50",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "بناء نظام غير محدد",
+      "prompt": "أنشئ ثلاث معادلات بثلاثة متغيرات لها عدد لا نهائي من الحلول، وبرر ذلك.",
+      "answer": "مثال: x+y+z=6؛ 2x+2y+2z=12؛ y−z=1. الحل (5−2t،1+t،t).",
+      "steps": [
+        "المعادلة الثانية ضعف الأولى.",
+        "اختر z=t؛ y=1+t وx=5−2t.",
+        "التعويض يحقق المعادلات لأي t حقيقي."
+      ],
+      "actions": [
+        "إنشاء نظام",
+        "برهان وجود حلول غير منتهية"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q51",
+      "sourceItem": "M12-Q51",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "معامل مجهول واتساق نظام زائد القيود",
+      "prompt": "ما قيمة k التي تجعل النظام x+y=5؛ y+z=7؛ x+2z=8؛ 2x+ky+z=18 متسقًا وحيد الحل؟",
+      "answer": "k=36/11.",
+      "steps": [
+        "من أول ثلاث معادلات: x=5−y وz=7−y؛ 19−3y=8؛ y=11/3 وx=4/3 وz=10/3.",
+        "المعادلة الرابعة تصبح 6+(11/3)k=18؛ k=36/11."
+      ],
+      "actions": [
+        "حل نظام مستقل",
+        "فرض اتساق المعادلة الرابعة"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q52",
+      "sourceItem": "M12-Q52",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "تحليل تكافؤ نموذجين",
+      "prompt": "للنظام x+y+z=6؛ y+z=4؛ z=1، اقترح طالب النموذج [1،1،1،6]؛ [0،1،1،4]؛ [0،0،1،1] وآخر [1،0،0،2]؛ [0،1،0،3]؛ [0،0،1،1]. هل كلاهما مكافئ؟",
+      "answer": "نعم؛ كلاهما يعطي (2،3،1)، والأول درجة صف والثاني مختزل.",
+      "steps": [
+        "من الأول z=1 ثم y=3 ثم x=2.",
+        "الثاني يعطي الحل نفسه مباشرة.",
+        "تحقق من كل معادلة أصلية."
+      ],
+      "actions": [
+        "تمييز REF وRREF",
+        "تبرير تكافؤ الحل"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q53",
+      "sourceItem": "M12-Q53",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "تبرير أثر صف صفري",
+      "prompt": "صحح العبارة: إذا كان آخر صف من مصفوفة موسعة صفريًا فإن النظام مستحيل.",
+      "answer": "خطأ. مثال [1،2،3]؛ [0،0،0] يعطي x=3−2y وحلولًا غير منتهية.",
+      "steps": [
+        "صف 0=0 لا يفرض قيدًا جديدًا.",
+        "الصف [0،0،1] هو التناقض."
+      ],
+      "actions": [
+        "نقد ادعاء",
+        "مثال مضاد"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q54",
+      "sourceItem": "M12-Q54",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "استنتاج معادلة قطع مكافئ من نقاط",
+      "prompt": "يمر منحنى f(x)=ax²+bx+c بالنقاط (−1،6)،(0،1)،(2،3). (أ) اكتب النظام، (ب) حله بالمصفوفة، (ج) اكتب المعادلة وتحقق من النقاط.",
+      "answer": "f(x)=2x²−3x+1.",
+      "steps": [
+        "a−b+c=6؛ c=1؛ 4a+2b+c=3.",
+        "a−b=5؛ 2a+b=1؛ 3a=6.",
+        "a=2، b=−3، c=1؛ قيم الدالة عند −1 و0 و2 هي 6،1،3."
+      ],
+      "actions": [
+        "قراءة نقاط",
+        "تكوين نظام",
+        "حل المعاملات",
+        "التحقق من المنحنى"
+      ],
+      "nativeVisuals": [
+        {
+          "kind": "coordinate_points",
+          "points": [
+            [
+              -1,
+              6
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "function": "2x^2-3x+1"
+        }
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-Q55",
+      "sourceItem": "M12-Q55",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 300,
+          "printedPage": 281
+        },
+        {
+          "book": "M4",
+          "physicalPage": 300,
+          "printedPage": 281
+        }
+      ],
+      "elementCategory": "practice",
+      "topic": "مقارنة طريقتي الحذف",
+      "prompt": "قارن حذف جاوس بحذف جاوس–جوردان من حيث الناتج والخطوة الأخيرة.",
+      "answer": "جاوس: درجة صف ثم تعويض خلفي. جاوس–جوردان: درجة صف مختزل بتصفير العناصر أعلى المحاور أيضًا.",
+      "steps": [
+        "كلتا الطريقتين تستخدمان عمليات صف أولية قابلة للعكس.",
+        "عند وجود متغير حر أو تناقض يجب تفسير مجموعة الحل، لا الاكتفاء بمصفوفة الوحدة."
+      ],
+      "actions": [
+        "مقارنة الخوارزميتين",
+        "تفسير حالات الحل"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
     }
   ],
   "guidedExamples": [
@@ -955,7 +4040,7 @@
       "prompt": "ما المعنى الهندسي لمجموعة الحل في نظام من ثلاث معادلات خطية بثلاثة متغيرات؟",
       "answer": "الحل المشترك هو تقاطع المستويات الثلاثة: نقطة واحدة، أو مجموعة غير منتهية مثل مستقيم أو مستوى، أو المجموعة الخالية.",
       "steps": [
-        "يمثل كل معادلة خطية ذات معاملات غير صفرية كلها مستوى في الفضاء.",
+        "تمثل كل معادلة خطية بثلاثة متغيرات مستوى في الفضاء إذا كان واحد على الأقل من معاملاتها غير صفري.",
         "اختبر وجود نقطة مشتركة في المستويات جميعًا، لا في اثنين فقط.",
         "ميز بين التقاطع المشترك على مستقيم والتناقض وعدم وجود نقطة مشتركة."
       ],
@@ -1132,6 +4217,11 @@
           "book": "M1",
           "physicalPage": 291,
           "printedPage": 272
+        },
+        {
+          "book": "M4",
+          "physicalPage": 291,
+          "printedPage": 272
         }
       ],
       "elementCategory": "instructional_concept",
@@ -1160,36 +4250,39 @@
           "book": "M1",
           "physicalPage": 292,
           "printedPage": 273
+        },
+        {
+          "book": "M4",
+          "physicalPage": 292,
+          "printedPage": 273
         }
       ],
       "elementCategory": "instructional_concept",
       "topic": "حذف جاوس",
-      "prompt": "حل النظام باستعمال عمليات صف مكافئة، وتحقق من جميع المعادلات الأصلية. 4x -4y -4z = 12 ؛ -1x +3y -2z = -16 ؛ 2x -1y +5z = 25",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 4x − 4y − 4z = 12 ؛ -1x + 3y − 2z = -16 ؛ 2x − 1y + 5z = 25",
       "answer": "(4، -2، 3)",
       "steps": [
-        "اكتب المصفوفة الموسعة بترتيب المتغيرات نفسه: [4، -4، -4، 12] ؛ [-1، 3، -2، -16] ؛ [2، -1، 5، 25]",
-        "R1 ← (1/4)R1: [1، -1، -1، 3] ؛ [-1، 3، -2، -16] ؛ [2، -1، 5، 25]",
-        "R2 ← R2+(1)R1: [1، -1، -1، 3] ؛ [0، 2، -3، -13] ؛ [2، -1، 5، 25]",
-        "R3 ← R3+(-2)R1: [1، -1، -1، 3] ؛ [0، 2، -3، -13] ؛ [0، 1، 7، 19]",
-        "R2 ← (1/2)R2: [1، -1، -1، 3] ؛ [0، 1، -3/2، -13/2] ؛ [0، 1، 7، 19]",
-        "R1 ← R1+(1)R2: [1، 0، -5/2، -7/2] ؛ [0، 1، -3/2، -13/2] ؛ [0، 1، 7، 19]",
-        "R3 ← R3+(-1)R2: [1، 0، -5/2، -7/2] ؛ [0، 1، -3/2، -13/2] ؛ [0، 0، 17/2، 51/2]",
-        "R3 ← (2/17)R3: [1، 0، -5/2، -7/2] ؛ [0، 1، -3/2، -13/2] ؛ [0، 0، 1، 3]",
-        "R1 ← R1+(5/2)R3: [1، 0، 0، 4] ؛ [0، 1، -3/2، -13/2] ؛ [0، 0، 1، 3]",
-        "R2 ← R2+(3/2)R3: [1، 0، 0، 4] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3]",
-        "فسّر الصفوف النهائية: المحور يحدد متغيرًا تابعًا، والعمود غير المحوري لمتغير حر، وصف التناقض يعني استحالة الحل.",
-        "عوّض الثلاثية أو الرباعية الناتجة في كل معادلة أصلية للتحقق."
+        "المصفوفة الموسعة: [4، -4، -4، 12] ؛ [-1، 3، -2، -16] ؛ [2، -1، 5، 25]",
+        "R1 ← R1/(4): [1، -1، -1، 3] ؛ [-1، 3، -2، -16] ؛ [2، -1، 5، 25]",
+        "R2 ← R2−(-1)R1: [1، -1، -1، 3] ؛ [0، 2، -3، -13] ؛ [2، -1، 5، 25]",
+        "R3 ← R3−(2)R1: [1، -1، -1، 3] ؛ [0، 2، -3، -13] ؛ [0، 1، 7، 19]",
+        "R2 ← R2/(2): [1، -1، -1، 3] ؛ [0، 1، -3/2، -13/2] ؛ [0، 1، 7، 19]",
+        "R3 ← R3−(1)R2: [1، -1، -1، 3] ؛ [0، 1، -3/2، -13/2] ؛ [0، 0، 17/2، 51/2]",
+        "R3 ← R3/(17/2): [1، -1، -1، 3] ؛ [0، 1، -3/2، -13/2] ؛ [0، 0، 1، 3]",
+        "التعويض الخلفي من آخر محور يعطي x=4، y=-2، z=3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
       ],
       "actions": [
-        "كتابة المصفوفة الموسعة",
-        "تنفيذ عمليات الصف الأولية",
-        "تفسير المحاور والصفوف الصفرية والتناقض",
-        "تحديد مجموعة الحل والتحقق"
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
       ],
       "nativeVisuals": [],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "method": "gauss"
     },
     {
       "sourceElementId": "G11-020-M1-EX2",
@@ -1197,6 +4290,11 @@
       "sourceLocations": [
         {
           "book": "M1",
+          "physicalPage": 293,
+          "printedPage": 274
+        },
+        {
+          "book": "M4",
           "physicalPage": 293,
           "printedPage": 274
         }
@@ -1227,6 +4325,11 @@
           "book": "M1",
           "physicalPage": 294,
           "printedPage": 275
+        },
+        {
+          "book": "M4",
+          "physicalPage": 294,
+          "printedPage": 275
         }
       ],
       "elementCategory": "instructional_concept",
@@ -1253,6 +4356,11 @@
       "sourceLocations": [
         {
           "book": "M1",
+          "physicalPage": 296,
+          "printedPage": 277
+        },
+        {
+          "book": "M4",
           "physicalPage": 296,
           "printedPage": 277
         }
@@ -1293,6 +4401,11 @@
           "book": "M1",
           "physicalPage": 297,
           "printedPage": 278
+        },
+        {
+          "book": "M4",
+          "physicalPage": 297,
+          "printedPage": 278
         }
       ],
       "elementCategory": "instructional_concept",
@@ -1324,6 +4437,11 @@
       "sourceLocations": [
         {
           "book": "M1",
+          "physicalPage": 297,
+          "printedPage": 278
+        },
+        {
+          "book": "M4",
           "physicalPage": 297,
           "printedPage": 278
         }
@@ -1359,6 +4477,11 @@
           "book": "M1",
           "physicalPage": 298,
           "printedPage": 279
+        },
+        {
+          "book": "M4",
+          "physicalPage": 298,
+          "printedPage": 279
         }
       ],
       "elementCategory": "instructional_concept",
@@ -1383,23 +4506,866 @@
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
       "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-EX4",
+      "sourceItem": "M12-EX4",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 295,
+          "printedPage": 276
+        },
+        {
+          "book": "M4",
+          "physicalPage": 295,
+          "printedPage": 276
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "نمذجة نظام خطي من جدول",
+      "prompt": "تكلفة الإقامة والطعام والتنقل يوميًا في ثلاث مدن بالدرهم موضحة بالصفوف التالية (أ،ب،ج، الإجمالي): [60،80،50،590]؛ [30،40،20،280]؛ [10،20،30،190]. أوجد عدد الأيام في كل مدينة بحذف جاوس.",
+      "answer": "أ=2، ب=4، ج=3 أيام.",
+      "steps": [
+        "اكتب 60x+80y+50z=590؛ 30x+40y+20z=280؛ 10x+20y+30z=190.",
+        "اطرح ضعف الصف الثاني من الأول فتحصل على 10z=30، إذن z=3.",
+        "بعد التعويض: 3x+4y=22؛ x+2y=10. اطرح ثلاثة أضعاف الأخيرة من الأولى: −2y=−8.",
+        "y=4 وx=2. تحقق من الإجماليات 590 و280 و190."
+      ],
+      "actions": [
+        "قراءة جدول",
+        "صياغة النظام",
+        "حل وتفسير"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          60,
+          80,
+          50,
+          590
+        ],
+        [
+          30,
+          40,
+          20,
+          280
+        ],
+        [
+          10,
+          20,
+          30,
+          190
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-G1A",
+      "sourceItem": "M12-G1A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 292,
+          "printedPage": 273
+        },
+        {
+          "book": "M4",
+          "physicalPage": 292,
+          "printedPage": 273
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 1x − 1y − 1z = -2 ؛ 2x + 0y − 1z = -5 ؛ -1x + 4y + 5z = -7",
+      "answer": "(-4، 1، -3)",
+      "steps": [
+        "المصفوفة الموسعة: [1، -1، -1، -2] ؛ [2، 0، -1، -5] ؛ [-1، 4، 5، -7]",
+        "R2 ← R2−(2)R1: [1، -1، -1، -2] ؛ [0، 2، 1، -1] ؛ [-1، 4، 5، -7]",
+        "R3 ← R3−(-1)R1: [1، -1، -1، -2] ؛ [0، 2، 1، -1] ؛ [0، 3، 4، -9]",
+        "R2 ← R2/(2): [1، -1، -1، -2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 3، 4، -9]",
+        "R3 ← R3−(3)R2: [1، -1، -1، -2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/2، -15/2]",
+        "R3 ← R3/(5/2): [1، -1، -1، -2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، -3]",
+        "التعويض الخلفي من آخر محور يعطي x=-4، y=1، z=-3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          -1,
+          -1,
+          -2
+        ],
+        [
+          2,
+          0,
+          -1,
+          -5
+        ],
+        [
+          -1,
+          4,
+          5,
+          -7
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G1B",
+      "sourceItem": "M12-G1B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 292,
+          "printedPage": 273
+        },
+        {
+          "book": "M4",
+          "physicalPage": 292,
+          "printedPage": 273
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس والتعويض الخلفي",
+      "prompt": "حل النظام بحذف جاوس ثم التعويض الخلفي. 2x + 2y + 1z = 6 ؛ 1x + 0y + 0z = -1 ؛ -1x + 3y + 4z = 13",
+      "answer": "(-1، 4، 0)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 2، 1، 6] ؛ [1، 0، 0، -1] ؛ [-1، 3، 4، 13]",
+        "R1 ← R1/(2): [1، 1، 1/2، 3] ؛ [1، 0، 0، -1] ؛ [-1، 3، 4، 13]",
+        "R2 ← R2−(1)R1: [1، 1، 1/2، 3] ؛ [0، -1، -1/2، -4] ؛ [-1، 3، 4، 13]",
+        "R3 ← R3−(-1)R1: [1، 1، 1/2، 3] ؛ [0، -1، -1/2، -4] ؛ [0، 4، 9/2، 16]",
+        "R2 ← R2/(-1): [1، 1، 1/2، 3] ؛ [0، 1، 1/2، 4] ؛ [0، 4، 9/2، 16]",
+        "R3 ← R3−(4)R2: [1، 1، 1/2، 3] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 5/2، 0]",
+        "R3 ← R3/(5/2): [1، 1، 1/2، 3] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 1، 0]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4، z=0.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "التعويض الخلفي",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          2,
+          1,
+          6
+        ],
+        [
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          3,
+          4,
+          13
+        ]
+      ],
+      "method": "gauss"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G2A",
+      "sourceItem": "M12-G2A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 293,
+          "printedPage": 274
+        },
+        {
+          "book": "M4",
+          "physicalPage": 293,
+          "printedPage": 274
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: 1x + 0y + 2z + 3w = 4 ؛ 0x + 2y − 1z + 0w = 3 ؛ 3x + 1y + 0z − 2w = 6",
+      "answer": "[1، 0، 2، 3، 4] ؛ [0، 2، -1، 0، 3] ؛ [3، 1، 0، -2، 6]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          -1,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          -2,
+          6
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-G2B",
+      "sourceItem": "M12-G2B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 293,
+          "printedPage": 274
+        },
+        {
+          "book": "M4",
+          "physicalPage": 293,
+          "printedPage": 274
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "كتابة المصفوفة الموسعة",
+      "prompt": "اكتب المصفوفة الموسعة للنظام بالترتيب المعطى: 1x + 0y + 2z + 3w = 5 ؛ 0x + 2y − 1z + 0w = 3 ؛ 3x + 1y + 0z − 2w = 6",
+      "answer": "[1، 0، 2، 3، 5] ؛ [0، 2، -1، 0، 3] ؛ [3، 1، 0، -2، 6]",
+      "steps": [
+        "ثبت ترتيب المتغيرات في الأعمدة.",
+        "أدرج صفرًا إذا غاب حد، ثم ضع الثوابت في العمود الأخير."
+      ],
+      "actions": [
+        "تحديد المعاملات",
+        "ترميز الحدود الغائبة",
+        "إضافة الثوابت"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          0,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          -1,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          -2,
+          6
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-G3A",
+      "sourceItem": "M12-G3A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 294,
+          "printedPage": 275
+        },
+        {
+          "book": "M4",
+          "physicalPage": 294,
+          "printedPage": 275
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [0، 1، 3، 5] ؛ [0، 0، 1، 2] ؛ [0، 0، 1، 4] ؛ [0، 0، 0، 0]",
+      "answer": "لا: المحور لا يتقدم يمينًا",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          0,
+          1,
+          3,
+          5
+        ],
+        [
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-G3B",
+      "sourceItem": "M12-G3B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 294,
+          "printedPage": 275
+        },
+        {
+          "book": "M4",
+          "physicalPage": 294,
+          "printedPage": 275
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [1، 4، 8] ؛ [0، 1، 3]",
+      "answer": "نعم؛ المحاور تساوي 1 وتتقدم يمينًا والصفوف الصفرية في الأسفل.",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-G3C",
+      "sourceItem": "M12-G3C",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 294,
+          "printedPage": 275
+        },
+        {
+          "book": "M4",
+          "physicalPage": 294,
+          "printedPage": 275
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "نموذج درجة الصف",
+      "prompt": "هل المصفوفة التالية في نموذج درجة الصف بحسب تعريف الدرس؟ برّر: [1، 2، 4] ؛ [1، 5، 8] ؛ [0، 1، 2]",
+      "answer": "لا: المحور لا يتقدم يمينًا",
+      "steps": [
+        "حدد أول عنصر غير صفري في كل صف، بما فيه عمود الثوابت.",
+        "افحص ترتيب المحاور والصفوف الصفرية."
+      ],
+      "actions": [
+        "قراءة المصفوفة",
+        "فحص شروط درجة الصف"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sourceElementId": "G11-020-M12-G4",
+      "sourceItem": "M12-G4",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 295,
+          "printedPage": 276
+        },
+        {
+          "book": "M4",
+          "physicalPage": 295,
+          "printedPage": 276
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "نمذجة أيام السفر",
+      "prompt": "صفوف النفقات اليومية في ثلاث مدن وإجمالي كل بند: [50،70،40،350]؛ [20،30،10،140]؛ [10،20،20،100]. أوجد أيام كل مدينة.",
+      "answer": "(2،3،1) أيام.",
+      "steps": [
+        "اقسم المعادلات على 10: 5x+7y+4z=35؛ 2x+3y+z=14؛ x+2y+2z=10.",
+        "من الثالثة x=10−2y−2z؛ بالتعويض في الثانية: y+3z=6.",
+        "في الأولى: 3y+6z=15؛ اطرح ثلاثة أضعاف المعادلة y+3z=6 فينتج −3z=−3.",
+        "z=1، y=3، x=2؛ تحقق من الإجماليات."
+      ],
+      "actions": [
+        "نمذجة جدول",
+        "فحص المجال"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G5A",
+      "sourceItem": "M12-G5A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 296,
+          "printedPage": 277
+        },
+        {
+          "book": "M4",
+          "physicalPage": 296,
+          "printedPage": 277
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x − 1y − 2z = -5 ؛ 2x + 0y − 3z = -2 ؛ -1x + 4y + 6z = 17",
+      "answer": "(-1، 4، 0)",
+      "steps": [
+        "المصفوفة الموسعة: [1، -1، -2، -5] ؛ [2، 0، -3، -2] ؛ [-1، 4، 6، 17]",
+        "R2 ← R2−(2)R1: [1، -1، -2، -5] ؛ [0، 2، 1، 8] ؛ [-1، 4، 6، 17]",
+        "R3 ← R3−(-1)R1: [1، -1، -2، -5] ؛ [0، 2، 1، 8] ؛ [0، 3، 4، 12]",
+        "R2 ← R2/(2): [1، -1، -2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 3، 4، 12]",
+        "R3 ← R3−(3)R2: [1، -1، -2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 5/2، 0]",
+        "R3 ← R3/(5/2): [1، -1، -2، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 1، 0]",
+        "R1 ← R1−(-2)R3: [1، -1، 0، -5] ؛ [0، 1، 1/2، 4] ؛ [0، 0، 1، 0]",
+        "R2 ← R2−(1/2)R3: [1، -1، 0، -5] ؛ [0، 1، 0، 4] ؛ [0، 0، 1، 0]",
+        "R1 ← R1−(-1)R2: [1، 0، 0، -1] ؛ [0، 1، 0، 4] ؛ [0، 0، 1، 0]",
+        "التعويض الخلفي من آخر محور يعطي x=-1، y=4، z=0.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          -1,
+          -2,
+          -5
+        ],
+        [
+          2,
+          0,
+          -3,
+          -2
+        ],
+        [
+          -1,
+          4,
+          6,
+          17
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G5B",
+      "sourceItem": "M12-G5B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 296,
+          "printedPage": 277
+        },
+        {
+          "book": "M4",
+          "physicalPage": 296,
+          "printedPage": 277
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 2x + 2y − 1z = -3 ؛ 1x + 0y − 1z = -1 ؛ -1x + 3y + 5z = 7",
+      "answer": "(2، -2، 3)",
+      "steps": [
+        "المصفوفة الموسعة: [2، 2، -1، -3] ؛ [1، 0، -1، -1] ؛ [-1، 3، 5، 7]",
+        "R1 ← R1/(2): [1، 1، -1/2، -3/2] ؛ [1، 0، -1، -1] ؛ [-1، 3، 5، 7]",
+        "R2 ← R2−(1)R1: [1، 1، -1/2، -3/2] ؛ [0، -1، -1/2، 1/2] ؛ [-1، 3، 5، 7]",
+        "R3 ← R3−(-1)R1: [1، 1، -1/2، -3/2] ؛ [0، -1، -1/2، 1/2] ؛ [0، 4، 9/2، 11/2]",
+        "R2 ← R2/(-1): [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 4، 9/2، 11/2]",
+        "R3 ← R3−(4)R2: [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 5/2، 15/2]",
+        "R3 ← R3/(5/2): [1، 1، -1/2، -3/2] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "R1 ← R1−(-1/2)R3: [1، 1، 0، 0] ؛ [0، 1، 1/2، -1/2] ؛ [0، 0، 1، 3]",
+        "R2 ← R2−(1/2)R3: [1، 1، 0، 0] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3]",
+        "R1 ← R1−(1)R2: [1، 0، 0، 2] ؛ [0، 1، 0، -2] ؛ [0، 0، 1، 3]",
+        "التعويض الخلفي من آخر محور يعطي x=2، y=-2، z=3.",
+        "تحقق بالتعويض في المعادلات الأصلية جميعًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          2,
+          2,
+          -1,
+          -3
+        ],
+        [
+          1,
+          0,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G6A",
+      "sourceItem": "M12-G6A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 297,
+          "printedPage": 278
+        },
+        {
+          "book": "M4",
+          "physicalPage": 297,
+          "printedPage": 278
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y + 3z = 4 ؛ 0x + 1y + 1z = 2 ؛ 2x + 4y + 6z = 9",
+      "answer": "لا يوجد حل.",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 3، 4] ؛ [0، 1، 1، 2] ؛ [2، 4، 6، 9]",
+        "R3 ← R3−(2)R1: [1، 2، 3، 4] ؛ [0، 1، 1، 2] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 2، 3، 0] ؛ [0، 1، 1، 2] ؛ [0، 0، 0، 1]",
+        "صف التناقض يصفر عمود الثوابت فوقه: [1، 2، 3، 0] ؛ [0، 1، 1، 0] ؛ [0، 0، 0، 1]",
+        "R1 ← R1−(2)R2: [1، 0، 1، 0] ؛ [0، 1، 1، 0] ؛ [0، 0، 0، 1]",
+        "صف معاملات صفري مع ثابت غير صفري يعني تناقضًا."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          6,
+          9
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G6B",
+      "sourceItem": "M12-G6B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 297,
+          "printedPage": 278
+        },
+        {
+          "book": "M4",
+          "physicalPage": 297,
+          "printedPage": 278
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y + 3z = 4 ؛ 0x + 1y + 1z = 2 ؛ 2x + 4y + 6z = 8",
+      "answer": "z=z حر ؛ x=0 + (-1)z ؛ y=2 + (-1)z",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 3، 4] ؛ [0، 1، 1، 2] ؛ [2، 4، 6، 8]",
+        "R3 ← R3−(2)R1: [1، 2، 3، 4] ؛ [0، 1، 1، 2] ؛ [0، 0، 0، 0]",
+        "R1 ← R1−(2)R2: [1، 0، 1، 0] ؛ [0، 1، 1، 2] ؛ [0، 0، 0، 0]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          6,
+          8
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G7A",
+      "sourceItem": "M12-G7A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 298,
+          "printedPage": 279
+        },
+        {
+          "book": "M4",
+          "physicalPage": 298,
+          "printedPage": 279
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y + 0z + 1w = 5 ؛ 0x + 1y + 2z + 3w = 1 ؛ 0x + 0y + 1z + 2w = 4",
+      "answer": "w=w حر ؛ x=19 + (-3)w ؛ y=-7 + (1)w ؛ z=4 + (-2)w",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 0، 1، 5] ؛ [0، 1، 2، 3، 1] ؛ [0، 0، 1، 2، 4]",
+        "R2 ← R2−(2)R3: [1، 2، 0، 1، 5] ؛ [0، 1، 0، -1، -7] ؛ [0، 0، 1، 2، 4]",
+        "R1 ← R1−(2)R2: [1، 0، 0، 3، 19] ؛ [0، 1، 0، -1، -7] ؛ [0، 0، 1، 2، 4]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          4
+        ]
+      ],
+      "method": "jordan"
+    },
+    {
+      "sourceElementId": "G11-020-M12-G7B",
+      "sourceItem": "M12-G7B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 298,
+          "printedPage": 279
+        },
+        {
+          "book": "M4",
+          "physicalPage": 298,
+          "printedPage": 279
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "حذف جاوس–جوردان",
+      "prompt": "حل النظام بحذف جاوس–جوردان. 1x + 2y + 0z + 1w = 6 ؛ 0x + 1y + 2z + 3w = 1 ؛ 0x + 0y + 1z + 2w = 4",
+      "answer": "w=w حر ؛ x=20 + (-3)w ؛ y=-7 + (1)w ؛ z=4 + (-2)w",
+      "steps": [
+        "المصفوفة الموسعة: [1، 2، 0، 1، 6] ؛ [0، 1، 2، 3، 1] ؛ [0، 0، 1، 2، 4]",
+        "R2 ← R2−(2)R3: [1، 2، 0، 1، 6] ؛ [0، 1، 0، -1، -7] ؛ [0، 0، 1، 2، 4]",
+        "R1 ← R1−(2)R2: [1، 0، 0، 3، 20] ؛ [0، 1، 0، -1، -7] ؛ [0، 0، 1، 2، 4]",
+        "المتغيرات غير المحورية حرة في مجموعة الأعداد الحقيقية؛ عوض الصيغة العامة في جميع المعادلات."
+      ],
+      "actions": [
+        "تحويل النظام إلى مصفوفة موسعة",
+        "عمليات صف مكافئة",
+        "تحديد المحاور والحلول",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_PARTIAL_SOURCE_REVIEW",
+      "matrixInput": [
+        [
+          1,
+          2,
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          4
+        ]
+      ],
+      "method": "jordan"
     }
   ],
   "instructionVisuals": [],
   "sourceElementDenominatorVerified": false,
   "sourceReviewNotes": [
     "قرئت صفحات G1/T2/M1 المحددة. صفحات M4 لم تقرأ بعد لهذا الدرس. المراجعات الشاملة وأسئلة منتصف الوحدة ليست محصورة بعد.",
-    "البدائل الحالية ليست حصرًا نهائيًا. الحلول المصفوفية محسوبة بكسور مختزلة عند التأليف، وليست نتائج تشغيل اختبارات."
+    "البدائل الحالية ليست حصرًا نهائيًا. الحلول المصفوفية محسوبة بكسور مختزلة عند التأليف، وليست نتائج تشغيل اختبارات.",
+    "تمت قراءة M4 بصريًا صفحات PDF 291–301 على Our-CS ومقارنتها مع الصفحات 291–301 في M1؛ توافق مواضع أمثلة الدرس والتدريبات 1–55 والمراجعة 56–74. البدائل المشتركة تحفظ موضع كل طبعة مستقلًا؛ لا ادعاء بتطابق الملفين على مستوى البايت.",
+    "أضيفت بدائل مستقلة للتدريبات المتقدمة 1–55 والتمارين الموجهة؛ لا يزال جرد مراجعات 56–74 وG1/T2 والمطابقة على مستوى الأفعال والربط الأصلي مطلوبًا."
   ],
   "remainingWork": [
-    "استكمال قراءة M4 ومقارنة المواضع",
-    "إكمال بدائل الأسئلة السياقية والهندسية والمراجعات والأسئلة المتقدمة مع فصل الحذف بجاوس عن جاوس–جوردان",
-    "إكمال المرئيات وسجل المطابقة الذرية",
-    "ربط العائلات الموجودة وإكمال التوسعات الضرورية والملفات الأصلية واختبارات المرحلة C المكتوبة"
+    "إكمال بدائل المراجعة المتقدمة 56–74، وبنود G1/T2 الناقصة ومراجعات منتصف الوحدة المناسبة",
+    "مراجعة دقة كل بديل وملاءمة الأفعال والمرئيات؛ استكمال سجل المطابقة الذرية",
+    "ربط المحركات وعائلات الأسئلة والملفات الأصلية واختبارات المرحلة C المكتوبة"
   ],
   "testsRun": "NOT_RUN",
   "stageD": "NOT_STARTED",
   "continuationLog": {
-    "note": "مسودة جزئية؛ لا إغلاق ولا احتساب ضمن READY_FOR_STAGE_D"
+    "note": "حفظ تقدم جزئي بعد قراءة M4 ومقارنة M1؛ لا إغلاق ولا احتساب ضمن READY_FOR_STAGE_D",
+    "advancedNumberedAlternatives": 55,
+    "testsRun": "NOT_RUN"
   }
 }
