@@ -103,4 +103,22 @@ public sealed class UaeG11UnifiedRowOperationsTests
         }
     }
 
+
+    [Fact]
+    public void NativeLessonIdentityArabicAndSpatialFigures()
+    {
+        const string code="PED:UAE-MOE-MATH:L11:UNIFIED:03:04";
+        var pack=Assert.Single(Edulytics.Data.Seeding.MathematicsCanonicalLessonContentSeeder.LoadEmbeddedDocuments(),x=>x.Lessons.Any(y=>y.LessonCode==code));
+        Assert.Equal("ar",Assert.Single(Assert.Single(pack.Lessons,x=>x.LessonCode==code).Translations).CultureCode);
+        var rich=Edulytics.Core.Curriculum.RichLessonContentV2Registry.Find(code,"ar");
+        Assert.NotNull(rich);
+        Assert.Equal(code,rich!.LessonCode);
+        Assert.Equal("أنظمة المعادلات بثلاثة متغيرات والأنظمة الخطية متعددة المتغيرات وعمليات الصف الأولية",rich.Title);
+        Assert.Null(Edulytics.Core.Curriculum.RichLessonContentV2Registry.Find(code,"en"));
+        Assert.False(Edulytics.Services.LessonContent.LessonContentPolicy.IsUaeG11ArabicLesson("US-CCSS-MATH",code));
+        Assert.False(Edulytics.Services.LessonContent.LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH","PED:UAE-MOE-MATH:L11:ADVANCED:03:04"));
+        Assert.Contains(rich.Visuals,v=>v.PrimaryLabel=="unit3-spatial-projection-v1"&&v.Title=="تقاطع المستويات في نقطة واحدة"&&v.Rows.Any(r=>r.Label=="(0,0,0)"&&r.Cells.SequenceEqual(new[]{"point","250","155"})));
+        Assert.Contains(rich.Visuals,v=>v.Title=="مصفوفة مختزلة لثلاث معادلات بأربعة متغيرات");
+    }
+
 }

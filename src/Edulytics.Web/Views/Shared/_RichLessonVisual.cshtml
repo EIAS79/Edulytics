@@ -83,6 +83,59 @@
             }
         </div>
     }
+    else if (Model.Kind == RichLessonVisualKind.ComparisonTable && Model.PrimaryLabel == "unit3-spatial-projection-v1")
+    {
+        // Original bounded 2D projections of the actual 3D plane equations.
+        // Accept finite numeric coordinates only; never inject raw markup.
+        var palette = new[]{"#2563eb","#d97706","#059669","#7c3aed"};
+        <div dir="ltr" style="max-width:620px">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img" aria-label="@Model.Description" style="width:100%;height:auto">
+                <title>@Model.Title</title><desc>@Model.Description</desc>
+                @for(var index=0;index<Model.Rows.Count;index++)
+                {
+                    var r=Model.Rows[index];
+                    if(r.Cells.Count<3||r.Cells.Count>81||r.Cells.Count%2!=1)continue;
+                    var kind=r.Cells[0];
+                    if(kind is not ("polygon" or "line" or "point"))continue;
+                    var coordinates=new List<(double X,double Y)>();
+                    bool valid=true;
+                    for(int i=1;i<r.Cells.Count;i+=2)
+                    {
+                        if(!double.TryParse(r.Cells[i],System.Globalization.NumberStyles.Float,System.Globalization.CultureInfo.InvariantCulture,out double x) ||
+                           !double.TryParse(r.Cells[i+1],System.Globalization.NumberStyles.Float,System.Globalization.CultureInfo.InvariantCulture,out double y) ||
+                           !double.IsFinite(x)||!double.IsFinite(y)||x<0||x>500||y<0||y>320){valid=false;break;}
+                        coordinates.Add((x,y));
+                    }
+                    if(!valid)continue;
+                    var color=palette[index%palette.Length];
+                    var coords=string.Join(" ",coordinates.Select(q=>FormattableString.Invariant($"{q.X},{q.Y}")));
+                    if(kind=="polygon"&&coordinates.Count>=3)
+                    {
+                        <polygon points="@coords" fill="@color" fill-opacity=".26" stroke="@color" stroke-width="2"/>
+                    }
+                    else if(kind=="line"&&coordinates.Count>=2)
+                    {
+                        <polyline points="@coords" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="7 3"/>
+                    }
+                    else if(kind=="point")
+                    {
+                        foreach(var q in coordinates)
+                        {
+                            <circle cx="@q.X" cy="@q.Y" r="5" fill="currentColor"/>
+                        }
+                    }
+                }
+            </svg>
+            <div style="display:flex;flex-wrap:wrap;gap:12px" dir="rtl">
+                @for(var index=0;index<Model.Rows.Count;index++)
+                {
+                    var r=Model.Rows[index];
+                    var color=r.Cells.FirstOrDefault()=="polygon"?palette[index%palette.Length]:"currentColor";
+                    <span><span style="display:inline-block;width:12px;height:4px;background:@color"></span> @r.Label</span>
+                }
+            </div>
+        </div>
+    }
     else if (Model.Kind == RichLessonVisualKind.ComparisonTable && Model.PrimaryLabel == "unit2-mapping-v1")
     {
         var pairs=Model.Rows.Where(r=>r.Cells.Count>=2).Select(r=>(L:r.Cells[0],R:r.Cells[1])).ToList();
