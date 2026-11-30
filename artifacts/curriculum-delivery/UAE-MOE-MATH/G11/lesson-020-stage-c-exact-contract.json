@@ -1,0 +1,62 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:04",
+  "status": "PARTIAL_STAGE_C_AUTHORED_NOT_READY",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "physical": "175–181",
+      "printed": "153–159"
+    },
+    {
+      "book": "T2",
+      "file": "02.pdf",
+      "physical": "166–172",
+      "printed": "365–371"
+    },
+    {
+      "book": "M1",
+      "file": "01.pdf",
+      "physical": "291–301",
+      "printed": "272–282"
+    },
+    {
+      "book": "M4",
+      "file": "01-1.pdf",
+      "physical": "291–301",
+      "printed": "272–282",
+      "reviewStatus": "VISUALLY_REVIEWED_291_301"
+    }
+  ],
+  "newFamilies": [
+    "uae.g11.unified.u03.l04.three_variable_solution",
+    "uae.g11.unified.u03.l04.three_variable_classification",
+    "uae.g11.unified.u03.l04.augmented_matrix",
+    "uae.g11.unified.u03.l04.row_operation",
+    "uae.g11.unified.u03.l04.echelon_form",
+    "uae.g11.unified.u03.l04.free_parameter_solution"
+  ],
+  "reusedCandidateFamilies": [
+    "uae.g10.general.u03.l04.three_var_x",
+    "uae.g10.general.u03.l04.three_var_y",
+    "uae.g10.general.u03.l04.three_var_z",
+    "uae.g10.general.u03.l09.row_operation_entry",
+    "uae.g10.general.u03.l09.rref_solution_x",
+    "uae.g10.general.u03.l09.rref_solution_y"
+  ],
+  "verification": {
+    "three_variable_solution": "Exact substitution in original equations and rank 3",
+    "three_variable_classification": "Coefficient and augmented matrix rank via independent exact minors",
+    "augmented_matrix": "Exact ordered coefficients and constants",
+    "row_operation": "Independent column-wise elementary operation",
+    "echelon_form": "Pivot ordering, zero rows, pivot normalization and pivot column conditions",
+    "free_parameter_solution": "Exact constant and parameter coefficients in original equations and rank 2"
+  },
+  "remaining": [
+    "General 4-variable systems and full row-reduction response contract",
+    "Complete source action and visual coverage review",
+    "Native RichV2/canonical pack and full source evidence"
+  ],
+  "testsRun": "NOT_RUN"
+}
