@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-015",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:09",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l09.inverse_relation",
+    "uae.g11.unified.u02.l09.inverse_profile",
+    "uae.g11.unified.u02.l09.inverse_affine",
+    "uae.g11.unified.u02.l09.inverse_branch",
+    "uae.g11.unified.u02.l09.inverse_radical",
+    "uae.g11.unified.u02.l09.inverse_rational",
+    "uae.g11.unified.u02.l09.inverse_pair",
+    "uae.g11.unified.u02.l09.inverse_context",
+    "uae.g11.unified.u02.l09.inverse_composition",
+    "uae.g11.unified.u02.l09.inverse_piecewise",
+    "uae.g11.unified.u02.l09.inverse_parametric",
+    "uae.g11.unified.u02.l08.composition_coefficients",
+    "uae.g11.unified.u02.l08.composition_evaluation",
+    "uae.g11.unified.u02.l08.composition_domain",
+    "uae.g11.unified.u02.l08.composition_range",
+    "uae.g11.unified.u02.l06.graph_value"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic families",
+    "Unrelated prerequisite review used as current mastery",
+    "Text-only algebra scored as proof of accurate free graph construction"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "UaeG11U01L06CompoundInequalities.EquivalentInterval",
+    "StructuredEntry",
+    "unit2-function-graph-v1"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_relation",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "عكس الأزواج والمجال والمدى وكون المعكوس دالة",
+      "modes": 4,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_profile",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "المجال والمدى واختبار الخط الأفقي والفرع المقيد",
+      "modes": 12,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_affine",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "معكوس خطية بمعاملات صحيحة وكسرية",
+      "modes": 2,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_branch",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "معكوس تربيعية مقيدة وتكعيبية وقيمة مطلقة مقيدة",
+      "modes": 4,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_radical",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "معكوس الجذر ومقلوب الجذر مع قيد المجال والمدى",
+      "modes": 2,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_rational",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "معكوس كسر خطي مع الاستبعادات",
+      "modes": 2,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_pair",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "التحقق من المعكوسين بالتركيبين ومجاليهما",
+      "modes": 5,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_context",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "استرجاع مدخل من نموذج تكلفة أو تحويل أو مساحة أو معامل",
+      "modes": 6,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_composition",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "معكوس التركيب وترتيبه وحاصل ضرب المعكوسين",
+      "modes": 5,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_piecewise",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "عكس فرعين منفصلين أو متداخلين وتحديد المجالات",
+      "modes": 2,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_parametric",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "تبديل الإحداثيات الوسيطية وقصر المجال وعد نقاط العينة",
+      "modes": 5,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "verificationMethod": "Exact rational coefficient/coordinate equality, original relation pair membership and equivalent interval sets; independent manually computed golden fixtures; runtime not run.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "reusedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l08.composition_coefficients",
+      "reason": "Matching exact subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_evaluation",
+      "reason": "Matching exact subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_domain",
+      "reason": "Matching exact subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_range",
+      "reason": "Matching exact subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.graph_value",
+      "reason": "Matching exact subskill; free graph and reasoning remain teacher review."
+    }
+  ],
+  "teacherReviewRequiredFor": [
+    "الرسم الحر والانعكاس حول y=x وقراءة الرسوم الفعلية",
+    "إثبات المعكوس بالتركيبين وشرح القيود والرتابة",
+    "الإنشاء والاستقصاء وتفسير السياق والتقريب",
+    "المختبر والتمثيل الوسيطي وتغيير النافذة والخطوة"
+  ],
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l09-ar.rich-lesson-v2.json",
+    "freeGraphScoring": "TEACHER_REVIEW_REQUIRED"
+  },
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-015-teacher-rubric.json",
+  "remainingGaps": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInverseTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-015-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-015-source-elements.json"
+}

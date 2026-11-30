@@ -290,7 +290,188 @@ internal static class UaeG11Unit2FunctionQuestions
     const string GASymmetryPoints="uae.g11.unified.u02.l06.symmetry_points";
     const string GAParityReasoning="uae.g11.unified.u02.l06.parity_reasoning";
     const string GAParityComposition="uae.g11.unified.u02.l06.parity_composition";
-    private static int Modes(string f)=>f switch {OpRange=>8,OpQuotient=>6,OpCoeff=>3,OpDomain=>8,CoCoeff=>4,CoEval=>8,CoDomain=>8,CoFinite=>2,CoContext=>5,CoRecover=>7,CoRange=>6,TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+
+    // Lesson 09: exact inverse relations and functions. Free drawing/proof remains teacher reviewed.
+    const string InvFinite="uae.g11.unified.u02.l09.inverse_relation";
+    const string InvProfile="uae.g11.unified.u02.l09.inverse_profile";
+    const string InvAffine="uae.g11.unified.u02.l09.inverse_affine";
+    const string InvBranch="uae.g11.unified.u02.l09.inverse_branch";
+    const string InvRadical="uae.g11.unified.u02.l09.inverse_radical";
+    const string InvRational="uae.g11.unified.u02.l09.inverse_rational";
+    const string InvPair="uae.g11.unified.u02.l09.inverse_pair";
+    const string InvContext="uae.g11.unified.u02.l09.inverse_context";
+    const string InvCompose="uae.g11.unified.u02.l09.inverse_composition";
+    const string InvPiece="uae.g11.unified.u02.l09.inverse_piecewise";
+    const string InvParam="uae.g11.unified.u02.l09.inverse_parametric";
+    private static bool IsInverse(string f)=>f is InvFinite or InvProfile or InvAffine or InvBranch or InvRadical or InvRational or InvPair or InvContext or InvCompose or InvPiece or InvParam;
+    private sealed record InverseTask(string Prompt,(long N,long D)[] Numbers,string[] Sets);
+    private static (long N,long D) Iq(long n,long d=1)=>(n,d);
+    private static string InvHalf(long k,bool right,bool closed=true)=>right?$"{(closed?"[":"(")}{k},∞)":$"(-∞,{k}{(closed?"]":")")}";
+    private static InverseTask InvData(string f,P p)
+    {
+        long a=p.A,b=p.B,c=p.C,d=p.D,e=p.E,g=p.G;
+        long sign=p.O%2==0?1:-1, k=sign*b, h=p.O>=2?-c:c, side=p.M%2==0?1:-1;
+        string all="ℝ";
+        if(f==InvAffine)
+        {
+            long slope=sign*a,den=p.M==0?1:d;
+            return new($"إذا f(x)=({slope}x+({k}))/{den}، أوجد معكوسها mx+n. أدخل m,n بالترتيب.",[Iq(den,slope),Iq(-k,slope)],[]);
+        }
+        if(f==InvBranch)
+        {
+            long scale=sign*a;
+            if(p.M==2)return new($"إذا f(x)={scale}(x−({h}))³+({k})، اكتب المعكوس H+∛(Ax+B). أدخل H,A,B.",[Iq(h),Iq(1,scale),Iq(-k,scale)],[]);
+            if(p.M==3)
+            {
+                return new($"إذا f(x)={scale}|x−({h})|+({k}) مع x≤{h}، اكتب المعكوس mx+n ثم مجاله ومداه. افصل المعاملين بفاصلة والحقول بفاصلة منقوطة.",
+                    [Iq(-1,scale),Iq(h*scale+k,scale)],[InvHalf(k,scale>0),InvHalf(h,false)]);
+            }
+            return new($"إذا f(x)={scale}(x−({h}))²+({k}) مع x{(side>0?"≥":"≤")}{h}، اكتب المعكوس H+S√(Ax+B)، حيث S=1 أو -1. أدخل H,S,A,B؛المجال؛المدى.",
+                [Iq(h),Iq(side),Iq(1,scale),Iq(-k,scale)],[InvHalf(k,scale>0),InvHalf(h,side>0)]);
+        }
+        if(f==InvRadical)
+        {
+            if(p.M==0)
+            {
+                long scale=sign*a;
+                return new($"إذا f(x)={scale}√(x−({h}))+({k})، اكتب المعكوس Ax²+Bx+C؛ ثم المجال؛ ثم المدى. أدخل A,B,C بفواصل.",
+                    [Iq(1,a*a),Iq(-2*k,a*a),Iq(k*k+h*a*a,a*a)],[InvHalf(k,scale>0),InvHalf(h,true)]);
+            }
+            return new($"إذا f(x)={a}/√({(sign>0?$"x−({h})":$"{h}−x")})، اكتب المعكوس H+C/x²؛المجال؛المدى. أدخل H,C بفاصلة.",
+                [Iq(h),Iq(sign*a*a)],["(0,∞)",InvHalf(h,sign>0,false)]);
+        }
+        if(f==InvRational)
+        {
+            long scale=sign*a;
+            string rule=p.M==0?$"{k}+({scale})/(x−({h}))":$"({k}x+({scale-k*h}))/(x−({h}))";
+            return new($"إذا f(x)={rule}، اكتب المعكوس H+A/(x−K). أدخل H,A,K؛المجال؛المدى.",
+                [Iq(h),Iq(scale),Iq(k)],[CoExcept(k),CoExcept(h)]);
+        }
+        if(f==InvProfile)
+        {
+            string rule,domain=all,range=all;bool yes=true;
+            switch(p.M)
+            {
+                case 0:rule=$"{a}x+{b}";break;
+                case 1:rule=b.ToString();range=$"[{b},{b}]";yes=false;break;
+                case 2:rule=$"{a}(x−{c})²+{b}";range=InvHalf(b,true);yes=false;break;
+                case 3:rule=$"−{a}(x−{c})²+{b}، x≤{c}";domain=InvHalf(c,false);range=InvHalf(b,false);break;
+                case 4:rule=$"(x−{c})³+{b}";break;
+                case 5:rule=$"|x−{c}|+{b}";range=InvHalf(b,true);yes=false;break;
+                case 6:rule=$"{a}/(x−{c})+{b}";domain=CoExcept(c);range=CoExcept(b);break;
+                case 7:rule=$"√(x−{c})+{b}";domain=InvHalf(c,true);range=InvHalf(b,true);break;
+                case 8:rule=$"x³−{a*a}x";yes=false;break;
+                case 9:rule=$"√({a*a}−x²)";domain=$"[-{a},{a}]";range=$"[0,{a}]";yes=false;break;
+                case 10:rule=$"{a}/√(x−{c})";domain=InvHalf(c,true,false);range="(0,∞)";break;
+                default:rule=$"|x−{c}|+{b}، x≥{c}";domain=InvHalf(c,true);range=InvHalf(b,true);break;
+            }
+            return new($"للدالة f(x)={rule}، أدخل 1 إذا كان معكوسها دالة أو 0 إذا لم يكن؛ ثم مجال المعكوس بوصفه علاقة؛ ثم مداه. افصل الحقول بفاصلة منقوطة.",[Iq(yes?1:0)],[range,domain]);
+        }
+        if(f==InvPair)
+        {
+            string fr,gr;bool yes=p.O%2==0;long shift=yes?0:1;
+            switch(p.M)
+            {
+                case 0:fr=$"{a}x+{b}";gr=$"(x−{b})/{a}+{shift}";break;
+                case 1:fr=$"{a}(x−{c})²+{b}، x≥{c}";gr=$"{c}+√((x−{b})/{a})+{shift}، x≥{b}";break;
+                case 2:fr=$"{a}√(x−{c})+{b}، x≥{c}";gr=$"((x−{b})/{a})²+{c}+{shift}، x≥{b}";break;
+                case 3:fr=$"{a}/(x−{c})+{b}، x≠{c}";gr=$"{c}+{a}/(x−{b})+{shift}، x≠{b}";break;
+                default:fr=$"{a}(x−{c})²+{b} على ℝ";gr=$"{c}+√((x−{b})/{a})، x≥{b}";yes=false;break;
+            }
+            return new($"هل f(x)={fr} وg(x)={gr} معكوستان على المجالين المحددين؟ أدخل 1 لنعم أو 0 للا. برهن بالتركيبين مع المعلم.",[Iq(yes?1:0)],[]);
+        }
+        if(f==InvContext)
+        {
+            return p.M switch
+            {
+                0=>new($"راتب C(x)={10*a}+{b}x AED بعد x طلبات. كم طلبًا إذا كان الراتب {10*a+b*c} AED؟",[Iq(c)],[]),
+                1=>new($"السيارة تقطع {a} km لكل لتر. كم لترًا يلزم لقطع {b*c} km؟",[Iq(b*c,a)],[]),
+                2=>new($"تكلفة {a+b} زهرة، سعر النوع الأول {d+e} AED والثاني {d} AED. إذا دفعت {d*(a+b)+e*a} AED فكم زهرة من النوع الأول؟",[Iq(a)],[]),
+                3=>new($"سعر نهائي C(x)=({100+b}/100)x+{10*a} AED. إذا كانت التكلفة {Num((100+b)*100*c+1000*a,100)} AED فأوجد السعر الأصلي.",[Iq(100*c)],[]),
+                4=>new($"مساحة دائرة {a*a}π cm². استرجع نصف القطر غير السالب بالسنتيمتر.",[Iq(a)],[]),
+                _=>new($"إذا f(x)=x³+Ax+{b} وf⁻¹({c*c*c+a*c+b})={c}، أوجد A.",[Iq(a)],[])
+            };
+        }
+        if(f==InvCompose)
+        {
+            string fr=$"{a}x+{b}",gr=$"{c}x−{d}";
+            if(p.M==4)return new($"إذا f(x)={fr} وg(x)={gr}، أوجد f⁻¹(x)g⁻¹(x)=Ax²+Bx+C. أدخل A,B,C.",[Iq(1,a*c),Iq(d-b,a*c),Iq(-b*d,a*c)],[]);
+            bool reverse=p.M is 1 or 2;
+            string expression=p.M switch{0=>"(f∘g)⁻¹",1=>"(g∘f)⁻¹",2=>"f⁻¹∘g⁻¹",_=>"g⁻¹∘f⁻¹"};
+            long intercept=reverse?c*b-d:b-a*d;
+            return new($"إذا f(x)={fr} وg(x)={gr}، أوجد {expression} في الصورة mx+n. أدخل m,n.",[Iq(1,a*c),Iq(-intercept,a*c)],[]);
+        }
+        if(f==InvPiece)
+        {
+            // At x=c the left branch ends at b; the right begins at b+gap.
+            long gap=p.M==0?d:-d;
+            string rule=$"{a}(x−{c})+{b} إذا x≤{c}؛ {e}(x−{c})+({b+gap}) إذا x>{c}";
+            if(p.M==1)return new($"الدالة f(x)={rule}. هل معكوسها دالة؟ أدخل 1 لنعم أو 0 للا؛ مجال العلاقة العكسية؛ مداها.",[Iq(0)],[all,all]);
+            return new($"الدالة f(x)={rule}. اكتب معاملي المعكوس mx+n للفرع الأول ثم الثاني (m1,n1,m2,n2)؛ ثم مجال المعكوس؛ ثم مداه.",
+                [Iq(1,a),Iq(a*c-b,a),Iq(1,e),Iq(e*c-b-gap,e)],[$"(-∞,{b}]∪({b+gap},∞)",all]);
+        }
+        if(p.M==0)
+            return new($"X(t)={a}t+{b}، Y(t)={c}t−{d}. عند t={e} أدخل إحداثيي النقطة في المعكوس بعد تبديل X,Y.",[Iq(c*e-d),Iq(a*e+b)],[]);
+        if(p.M==1)
+            return new($"X(t)={a}t+{b}، Y(t)=(t−{c})²+{d}. اختر الفرع t≥{c}. أدخل حد مجال المعكوس السفلي؛ ثم حد مداه السفلي (كلاهما مشمولان).",[Iq(d),Iq(a*c+b)],[]);
+        if(p.M==2)
+            return new($"X(t)={a}t+{b}، Y(t)=(t−{c})²+{d}. اختر الفرع t≤{c}. أدخل مجال المعكوس ثم مداه (بفاصلة منقوطة).",[],[InvHalf(d,true),InvHalf(a*c+b,false)]);
+        if(p.M==3)
+            return new($"تتغير t من 0 إلى {a*b} بخطوة {a} ثم بخطوة {Num(a,2)}. أدخل عدد النقاط شاملًا طرفي المجال في كل مرة.",[Iq(b+1),Iq(2*b+1)],[]);
+        return new($"X=t−{c}، Y=t³. اكتب إحداثيي نقطة المعكوس عند t=−{a} ثم أدخل 1 إن كان المعكوس دالة أو 0 خلاف ذلك.",[Iq(-a*a*a),Iq(-a-c),Iq(1)],[]);
+    }
+    private static (int X,int Y)[] InvPoints(P p)
+    {
+        int[] xs=[-p.A,0,p.B,p.B+p.C],ys=[-p.D,p.E,p.E+p.G,p.G];
+        if(p.M is 1 or 3)ys[3]=ys[0];
+        if(p.M is 2 or 3)xs[2]=xs[1];
+        // Keep distinct pairs and distinct outputs in the nonrepeated modes.
+        if(ys[3]==ys[1]&&p.M is 0 or 2)ys[3]=p.E+p.G+1;
+        return xs.Zip(ys,(x,y)=>(x,y)).Distinct().ToArray();
+    }
+    private static string InvPrompt(string f,P p)
+    {
+        if(f!=InvFinite)return InvData(f,p).Prompt;
+        var pts=InvPoints(p);
+        return "للعلاقة {"+string.Join("،",pts.Select(z=>$"({z.X},{z.Y})"))+"}، اعكس الأزواج. أدخل الإحداثيات المسطحة للمعكوس x1,y1,x2,y2,...؛ ثم المجال؛ ثم المدى؛ ثم 1 إذا كانت العلاقة العكسية دالة و0 خلاف ذلك. افصل الحقول بفاصلة منقوطة، والأعداد داخلها بفواصل.";
+    }
+    private static string InvSolve(string f,P p)
+    {
+        if(f==InvFinite)
+        {
+            var pts=InvPoints(p);
+            return string.Join(",",pts.SelectMany(z=>new[]{z.Y,z.X}))+";"+string.Join(",",pts.Select(z=>z.Y).Distinct().Order())+";"+string.Join(",",pts.Select(z=>z.X).Distinct().Order())+";"+(pts.GroupBy(z=>z.Y).All(z=>z.Select(t=>t.X).Distinct().Count()==1)?"1":"0");
+        }
+        var q=InvData(f,p);var fields=new List<string>();
+        if(q.Numbers.Length>0)fields.Add(string.Join(",",q.Numbers.Select(z=>Num(z.N,z.D))));
+        fields.AddRange(q.Sets);return string.Join(";",fields);
+    }
+    private static bool InvEq(string s,long n,long d=1)=>Rational(s,out long u,out long v)&&v!=0&&(System.Numerics.BigInteger)u*d==(System.Numerics.BigInteger)n*v;
+    private static bool InvVerify(string f,P p,string raw)
+    {
+        var parts=raw.Split(';');
+        if(f==InvFinite)
+        {
+            var pts=InvPoints(p);
+            if(parts.Length!=4)return false;
+            var a=parts[0].Split(',');
+            if(a.Length!=2*pts.Length)return false;
+            bool reversed=pts.All(z=>Enumerable.Range(0,pts.Length).Count(i=>InvEq(a[2*i],z.Y)&&InvEq(a[2*i+1],z.X))==1);
+            return reversed&&SetEqual(parts[1],pts.Select(z=>z.Y))&&SetEqual(parts[2],pts.Select(z=>z.X))&&InvEq(parts[3],pts.All(z=>pts.All(t=>t.Y!=z.Y||t.X==z.X))?1:0);
+        }
+        var q=InvData(f,p);int offset=q.Numbers.Length>0?1:0;
+        if(parts.Length!=offset+q.Sets.Length)return false;
+        if(offset==1)
+        {
+            var a=parts[0].Split(',');
+            if(a.Length!=q.Numbers.Length)return false;
+            // Rational identities, not literal string comparisons; coefficient form is fixed by the prompt.
+            if(!q.Numbers.Select((n,i)=>InvEq(a[i],n.N,n.D)).All(x=>x))return false;
+        }
+        return q.Sets.Select((z,i)=>UaeG11U01L06CompoundInequalities.EquivalentInterval(z,parts[i+offset])).All(x=>x);
+    }
+
+    private static int Modes(string f)=>f switch {InvFinite=>4,InvProfile=>12,InvAffine=>2,InvBranch=>4,InvRadical=>2,InvRational=>2,InvPair=>5,InvContext=>6,InvCompose=>5,InvPiece=>2,InvParam=>5,OpRange=>8,OpQuotient=>6,OpCoeff=>3,OpDomain=>8,CoCoeff=>4,CoEval=>8,CoDomain=>8,CoFinite=>2,CoContext=>5,CoRecover=>7,CoRange=>6,TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -1605,7 +1786,8 @@ internal static class UaeG11Unit2FunctionQuestions
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(IsComposition(f))prompt=CompositionPrompt(f,v);
+        if(IsInverse(f))prompt=InvPrompt(f,v);
+        else if(IsComposition(f))prompt=CompositionPrompt(f,v);
         else if(IsTransform(f))prompt=TrPrompt(f,v);
         else if(IsGraphAnalysis(f))prompt=GAPrompt(f,v);
         else if(IsSpecial(f))prompt=SpecialPrompt(f,v);
@@ -1646,6 +1828,7 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(IsInverse(f))return InvSolve(f,v);
         if(IsComposition(f))return CompositionSolve(f,v);
         if(IsTransform(f))return TrSolve(f,v);
         if(IsGraphAnalysis(f))return GASolve(f,v);
@@ -1812,6 +1995,7 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(IsInverse(f))return InvVerify(f,v,s);
         if(IsComposition(f))return CompositionVerify(f,v,s);
         if(IsTransform(f))return TrVerify(f,v,s);
         if(IsGraphAnalysis(f))return GAVerify(f,v,s);
