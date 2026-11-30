@@ -574,7 +574,7 @@ internal static class UaeG11Unit2FunctionQuestions
         };
     }
 
-    private static int Modes(string f)=>f switch {InvFinite=>4,InvProfile=>12,InvAffine=>2,InvBranch=>4,InvRadical=>2,InvRational=>2,InvPair=>5,InvContext=>6,InvCompose=>5,InvPiece=>2,InvParam=>5,OpRange=>8,OpQuotient=>6,OpCoeff=>3,OpDomain=>8,CoCoeff=>4,CoEval=>8,CoDomain=>8,CoFinite=>2,CoContext=>5,CoRecover=>7,CoRange=>6,TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {IgLinear=>6,IgAbs=>6,IgRegions=>5,IgPiece=>4,IgContext=>4,InvFinite=>4,InvProfile=>12,InvAffine=>2,InvBranch=>4,InvRadical=>2,InvRational=>2,InvPair=>5,InvContext=>6,InvCompose=>5,InvPiece=>2,InvParam=>5,OpRange=>8,OpQuotient=>6,OpCoeff=>3,OpDomain=>8,CoCoeff=>4,CoEval=>8,CoDomain=>8,CoFinite=>2,CoContext=>5,CoRecover=>7,CoRange=>6,TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -1883,13 +1883,198 @@ internal static class UaeG11Unit2FunctionQuestions
         return CoRecoverVerify(p,raw);
     }
 
+
+    // Lesson 10: exact companions for graphical inequalities. Free drawing,
+    // accurate shading and justification are separately teacher-reviewed.
+    const string IgLinear="uae.g11.unified.u02.l10.linear_boundary";
+    const string IgAbs="uae.g11.unified.u02.l10.absolute_boundary";
+    const string IgRegions="uae.g11.unified.u02.l10.absolute_regions";
+    const string IgPiece="uae.g11.unified.u02.l10.piecewise_membership";
+    const string IgContext="uae.g11.unified.u02.l10.constraint_model";
+    private static bool IsInequalityGraph(string f)=>f is IgLinear or IgAbs or IgRegions or IgPiece or IgContext;
+    private static string IgSign(int op)=>op switch{0=>"<",1=>"≤",2=>">",_=>"≥"};
+    private static bool IgCompare(System.Numerics.BigInteger lhs,System.Numerics.BigInteger rhs,int op)=>op switch{0=>lhs<rhs,1=>lhs<=rhs,2=>lhs>rhs,_=>lhs>=rhs};
+    private static int IgBit(bool v)=>v?1:0;
+    private static bool IgClosed(P p)=>p.O%2==1;
+    private static bool IgEqual(string raw,long n,long d=1)
+    {
+        return Rational(raw,out long a,out long b)&&b!=0&&(System.Numerics.BigInteger)a*d==(System.Numerics.BigInteger)b*n;
+    }
+    private static bool IgVector(string raw,params long[] values)
+    {
+        var q=raw.Split(',');return q.Length==values.Length&&q.Select((v,i)=>IgEqual(v,values[i])).All(v=>v);
+    }
+    private static (long A,long B,long C,long X,long Y) IgLine(P p)
+    {
+        long a=p.A,b=p.B,c=p.C,d=p.D,e=p.E;
+        return p.M switch{0=>(a,b,c,0L,0L),1=>(a,-b,c,d,e),2=>(-a,b,-c,d,-e),3=>(a,0L,a*c,c,e),4=>(0L,-b,-b*c,d,c),_=>(2*a,3*b,c,-d,e)};
+    }
+    private static string IgLinePrompt(P p)
+    {
+        var z=IgLine(p);string shape=z.B==0?"x=k (اكتب m=0)":"y=mx+k";
+        return $"مثّل {z.A}x+({z.B})y{IgSign(p.O)}{z.C}. اكتب معاملات الحد {shape}، ثم 1 للحد المشمول أو 0 للمستبعد، ثم 1 للتظليل أعلى/يمين أو −1 لأسفل/يسار، ثم 1 إذا كانت ({z.X},{z.Y}) تحقق المتباينة أو 0 خلاف ذلك. أدخل m,k,الشمول,الجهة,العضوية مفصولة بفواصل.";
+    }
+    private static string IgLineSolve(P p)
+    {
+        var z=IgLine(p);long coef=z.B==0?z.A:z.B;
+        bool up=(p.O>=2)==(coef>0);
+        return $"{(z.B==0?"0":Num(-z.A,z.B))},{Num(z.C,coef)},{IgBit(IgClosed(p))},{(up?1:-1)},{IgBit(IgCompare(z.A*z.X+z.B*z.Y,z.C,p.O))}";
+    }
+    private static bool IgLineVerify(P p,string raw)
+    {
+        var q=raw.Split(',');if(q.Length!=5||!Rational(q[0],out long mn,out long md)||md==0||!Rational(q[1],out long kn,out long kd)||kd==0)return false;
+        var z=IgLine(p);
+        if(z.B==0){if(mn!=0||(System.Numerics.BigInteger)z.A*kn!=z.C*(System.Numerics.BigInteger)kd)return false;}
+        else
+        {
+            // At x=0 and x=1 the submitted boundary must satisfy the original equation.
+            if((System.Numerics.BigInteger)z.B*kn!=z.C*(System.Numerics.BigInteger)kd)return false;
+            if((System.Numerics.BigInteger)z.A*md*kd+(System.Numerics.BigInteger)z.B*(mn*(System.Numerics.BigInteger)kd+kn*(System.Numerics.BigInteger)md)!=z.C*(System.Numerics.BigInteger)md*kd)return false;
+        }
+        // Test a point on the proposed side, one unit beyond a boundary point.
+        long coeff=z.B==0?z.A:z.B;bool upper=IgCompare(z.C+coeff,z.C,p.O);
+        return IgEqual(q[2],p.O is 1 or 3?1:0)&&IgEqual(q[3],upper?1:-1)&&IgEqual(q[4],IgBit(IgCompare(z.A*z.X+z.B*z.Y,z.C,p.O)));
+    }
+    private static (long S,long D,long A,long B,long C,long X,long Y) IgAbsolute(P p)
+    {
+        long s=p.M is 2 or 5?-2:p.M==1?2:1, d=p.D,a=p.M is 3 or 5?-p.A:p.A,b=p.M is 1 or 4?-p.B:p.B,c=p.C;
+        if(p.M==0){b=1;c=0;}
+        long x=p.M%2==0?0:p.E,y=-p.G;
+        return(s,d,a,b,c,x,y);
+    }
+    private static string IgAbsPrompt(P p)
+    {
+        var z=IgAbsolute(p);
+        return $"مثّل {z.S}y+({z.D}){IgSign(p.O)}({z.A})|({z.B})x−{z.C}|. أدخل إحداثيي الرأس h,k ثم ميل الفرع الأيسر ثم الأيمن ثم 1 للحد المشمول أو 0، ثم 1 لأعلى أو −1 لأسفل، ثم 1 إذا كانت ({z.X},{z.Y}) تحقق الشرط أو 0. افصل القيم بفواصل.";
+    }
+    private static string IgAbsSolve(P p)
+    {
+        var z=IgAbsolute(p);long a=z.A*Math.Abs(z.B);
+        return $"{Num(z.C,z.B)},{Num(-z.D,z.S)},{Num(-a,z.S)},{Num(a,z.S)},{IgBit(IgClosed(p))},{((p.O>=2)==(z.S>0)?1:-1)},{IgBit(IgCompare(z.S*z.Y+z.D,z.A*Math.Abs(z.B*z.X-z.C),p.O))}";
+    }
+    private static bool IgAbsVerify(P p,string raw)
+    {
+        var q=raw.Split(',');if(q.Length!=7)return false;var z=IgAbsolute(p);
+        // Vertex occurs where the inner affine expression vanishes. Check slopes
+        // via boundary values one x-unit to each side of the vertex.
+        if(!IgEqual(q[0],z.C,z.B)||!IgEqual(q[1],-z.D,z.S))return false;
+        if(!IgEqual(q[2],-z.A*Math.Abs(z.B),z.S)||!IgEqual(q[3],z.A*Math.Abs(z.B),z.S))return false;
+        bool upper=IgCompare(z.S,0,p.O);
+        return IgEqual(q[4],p.O is 1 or 3?1:0)&&IgEqual(q[5],upper?1:-1)&&IgEqual(q[6],IgBit(IgCompare(z.S*z.Y+z.D,z.A*Math.Abs(z.B*z.X-z.C),p.O)));
+    }
+    private static (string Rule,(long X,long Y)[] Points) IgRegionData(P p)
+    {
+        long a=p.A,b=p.B,c=p.C;
+        return p.M switch
+        {
+            0=>($"|x−y|{IgSign(p.O)}{a}",[(0,0),(a,0),(a+1,0)]),
+            1=>($"|x+{b}y|{IgSign(p.O)}{c}",[(0,0),(c,0),(c+1,0)]),
+            2=>($"|{a}x−y|{IgSign(p.O)}(-{c})",[(0,0),(1,a),(0,c)]),
+            3=>($"|x+y|{IgSign(p.O)}0",[(0,0),(a,-a),(a,b)]),
+            _=>($"|y|{IgSign(p.O)}|x|",[(a,b),(a,-a),(0,c)])
+        };
+    }
+    private static string IgRegionPrompt(P p)
+    {
+        var z=IgRegionData(p);
+        return $"للمتباينة {z.Rule}، اختبر النقاط بالترتيب {string.Join("، ",z.Points.Select(t=>$"({t.X},{t.Y})"))}. اكتب 1 لكل نقطة تحققها و0 خلاف ذلك، مفصولة بفواصل. ارسم المنطقة وبررها مع المعلم.";
+    }
+    private static bool IgRegionMember(P p,long x,long y)
+    {
+        long left=p.M switch{0=>Math.Abs(x-y),1=>Math.Abs(x+p.B*y),2=>Math.Abs(p.A*x-y),3=>Math.Abs(x+y),_=>Math.Abs(y)};
+        long right=p.M switch{0=>p.A,1=>p.C,2=>-p.C,3=>0,_=>Math.Abs(x)};
+        return IgCompare(left,right,p.O);
+    }
+    private static long IgFloor(long n,long d)=>n>=0?n/d:-((-n+d-1)/d);
+    private static (string Rule,(long X2,long Y)[] Points) IgPieceData(P p)
+    {
+        long a=p.A,b=p.B,c=p.C;
+        return p.M switch
+        {
+            0=>($"y{IgSign(p.O)}⌊x⌋", [(-1,-1),(0,0),(2*a,a)]),
+            1=>($"y{IgSign(p.O)}⌊x+{a}⌋", [(-2*a-1,-1),(-2*a,0),(2,b)]),
+            2=>($"y{IgSign(p.O)}|⌊x⌋|+{b}",[(-1,b+1),(0,b),(2*a,a+b)]),
+            _=>($"y{IgSign(p.O)}g(x)، حيث g(x)=|x+{a}| إذا x≤−{a}؛ −|x| إذا −{a}<x<{b}؛ |x−{c}| إذا x≥{b}",[(-2*a,0),(0,0),(2*b,Math.Abs(b-c))])
+        };
+    }
+    private static long IgPieceTwice(P p,long x2)
+    {
+        if(p.M==0)return 2*IgFloor(x2,2);
+        if(p.M==1)return 2*IgFloor(x2+2*p.A,2);
+        if(p.M==2)return 2*(Math.Abs(IgFloor(x2,2))+p.B);
+        if(x2<=-2*p.A)return Math.Abs(x2+2*p.A);
+        if(x2<2*p.B)return -Math.Abs(x2);
+        return Math.Abs(x2-2*p.C);
+    }
+    private static string IgPiecePrompt(P p)
+    {
+        var z=IgPieceData(p);
+        return $"للمتباينة {z.Rule}، أوجد قيمة الحد عند كل مدخل ثم عضوية النقطة. النقاط بالترتيب {string.Join("، ",z.Points.Select(t=>$"({Num(t.X2,2)},{t.Y})"))}. أدخل قيم الحدود الثلاث ثم عضويات النقاط الثلاث (1 أو 0)، مفصولة بفواصل.";
+    }
+    private static string IgPieceSolve(P p)
+    {
+        var z=IgPieceData(p);return string.Join(",",z.Points.Select(t=>Num(IgPieceTwice(p,t.X2),2)))+","+string.Join(",",z.Points.Select(t=>IgBit(IgCompare(2*t.Y,IgPieceTwice(p,t.X2),p.O))));
+    }
+    private static bool IgPieceVerify(P p,string raw)
+    {
+        var q=raw.Split(',');if(q.Length!=6)return false;var z=IgPieceData(p);
+        for(int i=0;i<3;i++)
+        {
+            var t=z.Points[i];long bound;
+            // Direct definition of floor at rational inputs; test active branch.
+            long n=t.X2+(p.M==1?2*p.A:0),floor=n/2;if(n<0&&n%2!=0)floor--;
+            if(p.M==0||p.M==1)bound=2*floor;
+            else if(p.M==2)bound=2*(Math.Abs(floor)+p.B);
+            else bound=t.X2<=-2*p.A?Math.Abs(t.X2+2*p.A):t.X2<2*p.B?-Math.Abs(t.X2):Math.Abs(t.X2-2*p.C);
+            if(!IgEqual(q[i],bound,2)||!IgEqual(q[i+3],IgBit(IgCompare(2*t.Y,bound,p.O))))return false;
+        }
+        return true;
+    }
+    private static (long A,long B,long C,long X,long Y,bool Min,string Context) IgModel(P p)
+    {
+        long a=p.A,b=p.B,x=p.C,y=p.D,c=a*x+b*y+(p.O%2==0?p.E:-Math.Min(p.E,b*y));
+        bool min=p.M>=2;
+        return (a,b,c,x,y,min,p.M switch{0=>"يشتري طالب قطعتين بسعرَي الوحدة المبينين",1=>"ينظم مركز فترتين تدريبيتين بمدتي الوحدة المبينتين",2=>"يكسب عامل من وظيفتين بمعدلَي الوحدة المبينين",_=>"تجمع لجنة نقاطًا من نشاطين بمعدلَي الوحدة المبينين"});
+    }
+    private static string IgContextPrompt(P p)
+    {
+        var z=IgModel(p);
+        return $"{z.Context}: {z.A} و{z.B} لكل وحدة من x وy بالترتيب، والقيمة {(z.Min?"المطلوبة على الأقل":"المتاحة على الأكثر")} {z.C}. x وy عددان صحيحان غير سالبين. أدخل A,B,C في Ax+By {(z.Min?"≥":"≤")} C، ثم 1 إذا كان ({z.X},{z.Y}) ممكنًا أو 0، ثم {(z.Min?"أقل":"أكبر")} y صحيح ممكن عندما x={z.X}، مفصولة بفواصل.";
+    }
+    private static string IgContextSolve(P p)
+    {
+        var z=IgModel(p);long r=z.C-z.A*z.X;
+        long y=z.Min?Math.Max(0,(r+z.B-1)/z.B):r/z.B;
+        return Vec(z.A,z.B,z.C,IgBit(z.Min?z.A*z.X+z.B*z.Y>=z.C:z.A*z.X+z.B*z.Y<=z.C),y);
+    }
+    private static bool IgContextVerify(P p,string raw)
+    {
+        var z=IgModel(p);var q=raw.Split(',');if(q.Length!=5||!IgEqual(q[0],z.A)||!IgEqual(q[1],z.B)||!IgEqual(q[2],z.C)||!Rational(q[4],out long n,out long d)||d==0||n%d!=0)return false;
+        long y=n/d;if(y<0||y>1000)return false;
+        bool Fits(long k)=>z.Min?z.A*z.X+z.B*k>=z.C:z.A*z.X+z.B*k<=z.C;
+        bool extreme=Fits(y)&&(z.Min?(y==0||!Fits(y-1)):!Fits(y+1));
+        return extreme&&IgEqual(q[3],IgBit(Fits(z.Y)));
+    }
+    private static string IgPrompt(string f,P p)=>f switch{IgLinear=>IgLinePrompt(p),IgAbs=>IgAbsPrompt(p),IgRegions=>IgRegionPrompt(p),IgPiece=>IgPiecePrompt(p),_=>IgContextPrompt(p)};
+    private static string IgSolve(string f,P p)=>f switch{IgLinear=>IgLineSolve(p),IgAbs=>IgAbsSolve(p),IgRegions=>Vec(IgRegionData(p).Points.Select(t=>(long)IgBit(IgRegionMember(p,t.X,t.Y))).ToArray()),IgPiece=>IgPieceSolve(p),_=>IgContextSolve(p)};
+    private static bool IgVerify(string f,P p,string raw)
+    {
+        if(f==IgLinear)return IgLineVerify(p,raw);
+        if(f==IgAbs)return IgAbsVerify(p,raw);
+        if(f==IgPiece)return IgPieceVerify(p,raw);
+        if(f==IgContext)return IgContextVerify(p,raw);
+        var pts=IgRegionData(p).Points;
+        return IgVector(raw,pts.Select(t=>(long)IgBit(IgRegionMember(p,t.X,t.Y))).ToArray());
+    }
+
     internal static Item Build(string f,Random random)
     {
         if(!Supports(f))throw new InvalidOperationException("Unsupported unit 02 family");
         var p=new Dictionary<string,int>{{"mode",random.Next(Modes(f))},{"a",random.Next(2,10)},{"b",random.Next(2,10)},{"c",random.Next(2,10)},{"d",random.Next(2,10)},{"e",random.Next(2,10)},{"g",random.Next(2,10)},{"op",random.Next(4)}};
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid bounded parameters");
         string prompt;
-        if(IsInverse(f))prompt=InvPrompt(f,v);
+        if(IsInequalityGraph(f))prompt=IgPrompt(f,v);
+        else if(IsInverse(f))prompt=InvPrompt(f,v);
         else if(IsComposition(f))prompt=CompositionPrompt(f,v);
         else if(IsTransform(f))prompt=TrPrompt(f,v);
         else if(IsGraphAnalysis(f))prompt=GAPrompt(f,v);
@@ -1931,6 +2116,7 @@ internal static class UaeG11Unit2FunctionQuestions
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!Read(f,p,out var v))throw new InvalidOperationException("Invalid unit 02 parameters");
+        if(IsInequalityGraph(f))return IgSolve(f,v);
         if(IsInverse(f))return InvSolve(f,v);
         if(IsComposition(f))return CompositionSolve(f,v);
         if(IsTransform(f))return TrSolve(f,v);
@@ -2098,6 +2284,7 @@ internal static class UaeG11Unit2FunctionQuestions
     {
         if(!Read(f,p,out var v)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
         string s=Normalize(raw);var parts=s.Split(';');
+        if(IsInequalityGraph(f))return IgVerify(f,v,s);
         if(IsInverse(f))return InvVerify(f,v,s);
         if(IsComposition(f))return CompositionVerify(f,v,s);
         if(IsTransform(f))return TrVerify(f,v,s);
