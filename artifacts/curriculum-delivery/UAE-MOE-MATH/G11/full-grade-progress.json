@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 13,
-  "firstIncompleteLessonOrdinal": 14,
-  "readyForStageD": 13,
-  "activeLesson": "G11-014",
+  "lastClosedLessonOrdinal": 14,
+  "firstIncompleteLessonOrdinal": 15,
+  "readyForStageD": 14,
+  "activeLesson": "G11-015",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -201,15 +201,15 @@
       "indexCode": "G11-014",
       "unitOrdinal": 2,
       "titleAr": "العمليات على الدوال وتركيب الدوال",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:08",
       "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-content-draft.json",
-      "sourceDenominatorVerified": false,
-      "testsRun": "NOT_RUN",
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
       "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-stage-a-c-checkpoint.json",
-      "stageA": "SOURCE_SCOPE_AND_NUMBERED_DRAFT_COMPLETE; ATOMIC_ACTION_AUDIT_PENDING",
-      "stageB": "ORIGINAL_ARABIC_NATIVE_CANDIDATE_AUTHORED; B_RUNTIME_UNVERIFIED",
-      "stageC": "EXACT_COMPANIONS_PENDING"
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "ELEVEN_BOUNDED_FAMILIES_AND_FIVE_EXISTING_MATCHED_FAMILIES; WRITTEN_NOT_RUN"
     },
     {
       "ordinal": 15,
@@ -1325,19 +1325,20 @@
     "testsRun": "WRITTEN_NOT_RUN"
   },
   "lesson014Draft": {
-    "status": "A_C_IN_PROGRESS",
-    "uniqueAuthoredNumberedItems": 194,
-    "sourceNumberedItemsRepresented": 280,
-    "guidedExamples": 30,
-    "nativeWorkedExamples": 225,
-    "nativeVisuals": 38,
+    "status": "READY_FOR_STAGE_D",
+    "numberedItems": 280,
+    "uniqueNumberedAlternatives": 194,
+    "numberedActions": 1151,
+    "instructionalActions": 253,
+    "visualFunctions": 69,
+    "originalCoolDownActions": 5,
+    "nativeWorkedExamples": 226,
+    "nativeVisualEntries": 40,
+    "finiteGraphCoordinates": 3520,
     "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-content-draft.json",
     "richPath": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l08-ar.rich-lesson-v2.json",
     "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-stage-a-c-checkpoint.json",
-    "remainingWork": [
-      "إكمال جرد عناصر الشرح والإجراءات والرسوم المصدرية وربطها بالأدلة",
-      "توسعة المحرك المشترك للعمليات والتركيب والمجالات؛ ربط السجل وعقد المهارات ومراجعة المعلم وكتابة الاختبارات",
-      "إتمام التحقق الثابت والإغلاق قبل G11-015"
-    ]
+    "remainingWork": [],
+    "testsRun": "WRITTEN_NOT_RUN"
   }
 }
