@@ -1,3 +1,4 @@
+using Edulytics.Core.Mathematics.Practice;
 using Edulytics.Core.Curriculum;
 using Edulytics.Services.Mathematics;
 using Edulytics.Services.LessonContent;
@@ -51,5 +52,46 @@ public sealed class UaeG11Unit3SystemsTests
         Assert.NotNull(RichLessonContentV2Registry.Find(lesson,"ar"));
         Assert.Null(RichLessonContentV2Registry.Find(lesson,"en"));
         Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+    }
+
+    [Fact]
+    public void ArabicDigitsAndMalformedDenominator()
+    {
+        var p=P(2,3,7,1,-2,1);
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"system_solution",p,"١٧/٧،٥/٧"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"system_solution",p,"17/0,5/7"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"system_solution",P(2,3,7,4,6,14),"2,1"));
+    }
+
+    [Theory]
+    [InlineData("system_solution")]
+    [InlineData("system_classification")]
+    [InlineData("system_approximate")]
+    [InlineData("system_membership")]
+    [InlineData("system_break_even")]
+    [InlineData("system_parameter")]
+    public void FixedSeedsAndArabicExactRoute(string suffix)
+    {
+        const string lesson="PED:UAE-MOE-MATH:L11:UNIFIED:03:01";
+        var family=Prefix+suffix;
+        Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family));
+        Assert.True(LessonPracticeInteractionRegistry.TryResolve(family,out var renderer));
+        Assert.Equal(LessonPracticeInteractionKind.StructuredEntry,renderer!.InteractionKind);
+        var engine=new ExactSkillContractQuestionEngine();
+        foreach(int seed in Enumerable.Range(20261130,4))
+        {
+            var batch=engine.Generate(lesson,lesson,[family],ExactSkillQuestionDifficulty.Standard,12,seed,[]).ToArray();
+            Assert.NotEmpty(batch);
+            foreach(var q in batch)
+            {
+                Assert.True(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,q.CorrectAnswer));
+                Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"999999"));
+                Assert.Contains(q.Prompt,c=>c>='\u0600'&&c<='\u06FF');
+                Assert.DoesNotContain("Find ",q.Prompt);
+                Assert.DoesNotContain("الإجابة:",q.Prompt);
+            }
+        }
+        Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH","PED:UAE-MOE-MATH:L11:ADVANCED:03:01"));
+        Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("US-CCSS-MATH",lesson));
     }
 }

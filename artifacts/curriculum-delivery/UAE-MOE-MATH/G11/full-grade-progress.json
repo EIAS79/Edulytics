@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 16,
-  "firstIncompleteLessonOrdinal": 17,
-  "readyForStageD": 16,
-  "activeLesson": "G11-017",
+  "lastClosedLessonOrdinal": 17,
+  "firstIncompleteLessonOrdinal": 18,
+  "readyForStageD": 17,
+  "activeLesson": "G11-018",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -246,11 +246,13 @@
       "indexCode": "G11-017",
       "unitOrdinal": 3,
       "titleAr": "حل أنظمة المعادلات",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:01",
       "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-content-draft.json",
-      "sourceDenominatorVerified": false,
-      "testsRun": "WRITTEN_NOT_RUN"
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-a-c-checkpoint.json",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-source-evidence.md"
     },
     {
       "ordinal": 18,
@@ -1395,23 +1397,33 @@
     "remainingWork": []
   },
   "lesson017Draft": {
-    "status": "A_C_IN_PROGRESS",
+    "status": "READY_FOR_STAGE_D",
     "uniqueAuthoredNumberedItems": 97,
     "sourceNumberedItemsRepresented": 194,
     "guidedExamples": 24,
     "nativeVisualCandidates": 62,
     "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-content-draft.json",
-    "remainingWork": [
-      "إتمام المطابقة النهائية لكل إجراء مصدري وربطه بالعائلة أو مراجعة المعلم، وتحديث الأدلة وإغلاق Checkpoint."
-    ],
+    "remainingWork": [],
     "nativeWorkedExamples": 122,
-    "nativeVisualEntries": 62,
+    "nativeVisualEntries": 63,
     "richPath": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l01-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
     "registeredPendingFamilies": 6,
     "reuseRegistered": 3,
     "stageCExactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-c-exact-contract.json",
     "testsRun": "WRITTEN_NOT_RUN",
-    "authoringHead": "c76f90d17fb6dd5a0ea48b82549c8a827fb9762b"
+    "authoringHead": "c76f90d17fb6dd5a0ea48b82549c8a827fb9762b",
+    "numberedItems": 194,
+    "bodyNumberedItems": 194,
+    "lessonSpecificReviewNumberedItems": 0,
+    "uniqueNumberedAlternatives": 97,
+    "numberedActions": 778,
+    "instructionalActions": 230,
+    "visualFunctions": 126,
+    "originalCoolDownActions": 4,
+    "finiteGraphCoordinates": 898,
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-c-exact-contract.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-source-elements.json",
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-a-c-checkpoint.json"
   }
 }

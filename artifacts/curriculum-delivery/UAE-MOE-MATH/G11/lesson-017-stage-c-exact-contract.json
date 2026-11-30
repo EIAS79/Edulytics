@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "indexCode": "G11-017",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:01",
-  "status": "STAGE_C_AUTHORED_PENDING_FINAL_STATIC_CLOSURE",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -39,9 +39,18 @@
     "uae.g11.unified.u03.l01.system_parameter"
   ],
   "reusedFamilies": [
-    "uae.g10.general.u03.l01.graph_intersection_x",
-    "uae.g10.general.u03.l01.graph_intersection_y",
-    "uae.g10.general.u03.l01.graph_solution_count"
+    {
+      "family": "uae.g10.general.u03.l01.graph_intersection_x",
+      "reason": "Arabic integer-coordinate/classification graphical systems; matching exact companion only"
+    },
+    {
+      "family": "uae.g10.general.u03.l01.graph_intersection_y",
+      "reason": "Arabic integer-coordinate/classification graphical systems; matching exact companion only"
+    },
+    {
+      "family": "uae.g10.general.u03.l01.graph_solution_count",
+      "reason": "Arabic integer-coordinate/classification graphical systems; matching exact companion only"
+    }
   ],
   "teacherReviewRequiredFor": [
     "الرسم الحر وتفسير الجدول",
@@ -49,13 +58,102 @@
     "التفسير السياقي والمعلمات والإنشاءات المفتوحة"
   ],
   "testsWritten": [
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Unit3SystemsTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Unit3SystemsTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-targeted-test-fixtures.json"
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
-  "remainingWork": [
-    "إتمام المطابقة النهائية لكل إجراء مصدري وربطه بالعائلة أو مراجعة المعلم، وتحديث الأدلة وإغلاق Checkpoint."
+  "remainingWork": [],
+  "authoringCommit": "c76f90d17fb6dd5a0ea48b82549c8a827fb9762b",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u03.l01.system_solution",
+    "uae.g11.unified.u03.l01.system_classification",
+    "uae.g11.unified.u03.l01.system_approximate",
+    "uae.g11.unified.u03.l01.system_membership",
+    "uae.g11.unified.u03.l01.system_break_even",
+    "uae.g11.unified.u03.l01.system_parameter",
+    "uae.g10.general.u03.l01.graph_intersection_x",
+    "uae.g10.general.u03.l01.graph_intersection_y",
+    "uae.g10.general.u03.l01.graph_solution_count"
   ],
-  "authoringCommit": "c76f90d17fb6dd5a0ea48b82549c8a827fb9762b"
+  "forbiddenQuestionFamilies": [
+    "unrelated skill or pathway families",
+    "English-emitting families",
+    "automatic credit for open graphs or reasoning"
+  ],
+  "reuseEngine": [
+    "ExactSkillContractQuestionEngine",
+    "UaeG10GraphSystemsResponse",
+    "UaeG11U01L02RealNumberQuestions.Rational",
+    "unit2-function-graph-v1"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l01.system_solution",
+      "skillId": "algebra.linear.system.graphical_solution",
+      "answerType": "contract_defined",
+      "ranges": "حل النظام بزوج مرتب دقيق، معاملات صحيحة وكسور وعشريات، ومحدد غير صفري",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "التعويض بالزوج في المعادلتين الأصليتين باستخدام الكسور الدقيقة",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_classification",
+      "skillId": "algebra.linear.system.graphical_solution",
+      "answerType": "contract_defined",
+      "ranges": "تمييز الحل الوحيد أو عدم الحل أو عدد غير منته من الحلول",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تناسُب معاملات المعادلتين والثوابت أو عدمه",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_approximate",
+      "skillId": "algebra.linear.system.graphical_solution",
+      "answerType": "contract_defined",
+      "ranges": "تقريب نقطة التقاطع إلى أقرب جزء من مئة",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "حساب التقاطع الكسري وتقريب مستقل عشريًا",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_membership",
+      "skillId": "algebra.linear.system.graphical_solution",
+      "answerType": "contract_defined",
+      "ranges": "تحديد تحقق الزوج في كل واحدة من ثلاث معادلات ثم في النظام كاملًا",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "التعويض في جميع المعادلات الأصلية",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_break_even",
+      "skillId": "algebra.linear.system.graphical_solution",
+      "answerType": "contract_defined",
+      "ranges": "حل التعادل الكسري والحد الصحيح الأدنى بلا خسارة وحساب الربح",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "التحقق من نقطة التعادل، ومن عدم الخسارة عند الحد، والخسارة عند العدد السابق",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_parameter",
+      "skillId": "algebra.linear.system.graphical_solution",
+      "answerType": "contract_defined",
+      "ranges": "إيجاد جذري المعلمة ومعالجة حالة المعامل الصفري",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "التحقق من الجذرين وحالة الصفر دون قسمة على مجهول قد يساوي صفرًا",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l01-ar.rich-lesson-v2.json",
+    "freeGraphScoring": "TEACHER_REVIEW_REQUIRED"
+  },
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-teacher-rubric.json",
+  "remainingGaps": []
 }
