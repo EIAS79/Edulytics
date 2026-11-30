@@ -54,10 +54,10 @@
       "skillId": "algebra.linear.inequality.solve",
       "answerType": "contract_defined",
       "modes": 5,
-      "ranges": "العضوية في الشريط واتحاد منطقتين وخلو الحل أو شمول المستوى والقيم المطلقة على الطرفين",
+      "ranges": "العضوية في الشريط واتحاد منطقتين وخلو الحل أو شمول المستوى والقيم المطلقة على الطرفين؛ تصنيف مجموعة الحل بأكملها إلى شريط أو خارج شريط أو قطاعين أو مستقيم أو كل المستوى أو الخالية.",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
-      "independentVerifier": "evaluate original absolute inequality at three exact ordered pairs; test boundary and sign case",
+      "independentVerifier": "Verify original membership by comparing squares for nonnegative RHS and direct sign logic for negative RHS; independently classify global geometry.",
       "registryStatus": "StageCAuthoredPendingD"
     },
     {

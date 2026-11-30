@@ -87,43 +87,43 @@
       "family": "uae.g11.unified.u02.l10.absolute_regions",
       "mode": 0,
       "op": 2,
-      "answer": "0,0,1"
+      "answer": "0,0,1,3"
     },
     {
       "family": "uae.g11.unified.u02.l10.absolute_regions",
       "mode": 0,
       "op": 3,
-      "answer": "0,1,1"
+      "answer": "0,1,1,3"
     },
     {
       "family": "uae.g11.unified.u02.l10.absolute_regions",
       "mode": 1,
       "op": 1,
-      "answer": "1,1,0"
+      "answer": "1,1,0,2"
     },
     {
       "family": "uae.g11.unified.u02.l10.absolute_regions",
       "mode": 2,
       "op": 3,
-      "answer": "1,1,1"
+      "answer": "1,1,1,1"
     },
     {
       "family": "uae.g11.unified.u02.l10.absolute_regions",
       "mode": 2,
       "op": 0,
-      "answer": "0,0,0"
+      "answer": "0,0,0,0"
     },
     {
       "family": "uae.g11.unified.u02.l10.absolute_regions",
       "mode": 3,
       "op": 2,
-      "answer": "0,0,1"
+      "answer": "0,0,1,5"
     },
     {
       "family": "uae.g11.unified.u02.l10.absolute_regions",
       "mode": 4,
       "op": 2,
-      "answer": "1,0,1"
+      "answer": "1,0,1,6"
     },
     {
       "family": "uae.g11.unified.u02.l10.piecewise_membership",
@@ -184,6 +184,24 @@
       "mode": 3,
       "op": 1,
       "answer": "2,3,17,1,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.absolute_regions",
+      "mode": 3,
+      "op": 1,
+      "answer": "1,1,0,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.absolute_regions",
+      "mode": 3,
+      "op": 3,
+      "answer": "1,1,1,1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.absolute_regions",
+      "mode": 4,
+      "op": 0,
+      "answer": "0,0,0,7"
     }
   ],
   "negativeAndBoundaryCases": [
@@ -193,7 +211,8 @@
     "floor at negative half and integer",
     "piecewise cutoff equality",
     "integer feasible extremum",
-    "Arabic/Western digits and malformed rational"
+    "Arabic/Western digits and malformed rational",
+    "classification of empty, whole, line-only, line-excluded and wedge regions"
   ],
   "staticAuthoringChecks": [
     "native polygon shading vs original predicate and boundary inclusion",

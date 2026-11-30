@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 15,
-  "firstIncompleteLessonOrdinal": 16,
-  "readyForStageD": 15,
-  "activeLesson": "G11-016",
+  "lastClosedLessonOrdinal": 16,
+  "firstIncompleteLessonOrdinal": 17,
+  "readyForStageD": 16,
+  "activeLesson": "G11-017",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -231,11 +231,15 @@
       "indexCode": "G11-016",
       "unitOrdinal": 2,
       "titleAr": "التمثيل البياني للمتباينات الخطية ومتباينات القيمة المطلقة",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:10",
       "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-content-draft.json",
-      "sourceDenominatorVerified": false,
-      "testsRun": "NOT_RUN"
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-a-c-checkpoint.json",
+      "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+      "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+      "stageC": "FIVE_BOUNDED_FAMILIES_AND_FOUR_EXISTING_MATCHED_FAMILIES; WRITTEN_NOT_RUN"
     },
     {
       "ordinal": 17,
@@ -1370,17 +1374,21 @@
     "testsRun": "WRITTEN_NOT_RUN"
   },
   "lesson016Draft": {
-    "status": "A_C_IN_PROGRESS",
-    "uniqueAuthoredNumberedItems": 57,
-    "sourceNumberedItemsRepresented": 114,
-    "guidedExamples": 10,
-    "nativeVisualCandidates": 59,
+    "status": "READY_FOR_STAGE_D",
+    "numberedItems": 132,
+    "bodyNumberedItems": 114,
+    "lessonSpecificReviewNumberedItems": 18,
+    "uniqueNumberedAlternatives": 66,
+    "numberedActions": 408,
+    "instructionalActions": 124,
+    "visualFunctions": 134,
+    "originalCoolDownActions": 3,
+    "nativeWorkedExamples": 78,
+    "nativeVisualEntries": 68,
+    "finiteGraphCoordinates": 1812,
     "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-content-draft.json",
-    "remainingWork": [
-      "التحقق من دقة كل فعل مصدري وربط الأدلة وRubric",
-      "ربط المحتوى الأصلي وRichV2",
-      "توسعة المحرك المشترك للعضوية والحدود والتظليل، وكتابة الاختبارات دون تشغيلها",
-      "الإغلاق وفق الخطة قبل G11-017"
-    ]
+    "richPath": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l10-ar.rich-lesson-v2.json",
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-a-c-checkpoint.json",
+    "remainingWork": []
   }
 }

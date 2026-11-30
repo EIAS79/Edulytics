@@ -6,7 +6,7 @@
   "title": "التمثيل البياني للمتباينات الخطية ومتباينات القيمة المطلقة",
   "academicLanguage": "ar",
   "direction": "rtl",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceBodyPages": [
     {
       "book": "G1",
@@ -120,11 +120,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        10
+        9
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 11,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q2",
@@ -170,11 +172,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        11
+        10
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 12,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q3",
@@ -220,11 +224,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        12
+        11
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 13,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q4",
@@ -270,11 +276,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        13
+        12
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 14,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q5",
@@ -306,25 +314,27 @@
       "elementCategory": "lesson_assessment",
       "topic": "شراء نوعين من السوائل",
       "expectedMathematics": "شراء نوعين من السوائل",
-      "prompt": "سعر لتر الوقود 4 AED وسعر لتر الزيت 3 AED. الميزانية 48 AED؛ x عدد لترات الوقود وy عدد لترات الزيت. اكتب المتباينة، وارسم المنطقة في الربع الأول، ثم اختبر الزوج (8,7).",
-      "answer": "4x+3y≤48، x,y≥0. (8,7) لا يحقق القيد.",
+      "prompt": "سعر وحدة الوقود 4.25 AED وسعر وحدة الزيت 2.50 AED. الميزانية لا تتجاوز 48 AED؛ x عدد وحدات الوقود وy عدد وحدات الزيت. اكتب المتباينة، وارسمها، ثم اختبر (8,7) وفسر.",
+      "answer": "4.25x+2.50y≤48، x,y≥0. الزوج (8,7) غير ممكن؛ التكلفة 51.50 AED.",
       "steps": [
-        "اضرب كل عدد في تكلفته أو وزنه واجمع.",
-        "حدد الحد المتصل؛ استعمل فقط الربع الأول وفكر في القيم الصحيحة عند عد القطع.",
-        "عند (8,7): 53≤48."
+        "اجمع تكلفتي الكميتين.",
+        "الحد 4.25x+2.5y=48 متصل؛ ظلل جهته التي تضم الأصل في الربع الأول.",
+        "4.25×8+2.5×7=51.50>48."
       ],
       "actions": [
-        "صياغة المتباينة",
-        "تحديد القيود الواقعية",
-        "رسم الحد وتظليل المنطقة",
-        "التحقق من الحلول"
+        "صياغة المتباينة بمعاملات عشرية",
+        "رسم الحد",
+        "التظليل في الربع الأول",
+        "اختبار الحل والتفسير"
       ],
       "nativeVisuals": [
-        14
+        57
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 15,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-Q6",
@@ -370,11 +380,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        15
+        13
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 16,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q7",
@@ -420,11 +432,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        16
+        14
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 17,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q8",
@@ -470,11 +484,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        17
+        15
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 18,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q9",
@@ -520,11 +536,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        18
+        16
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 19,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q10",
@@ -556,12 +574,12 @@
       "elementCategory": "lesson_assessment",
       "topic": "رسم متباينة خطية",
       "expectedMathematics": "رسم متباينة خطية",
-      "prompt": "مثّل بيانيًا 2y≤10، وحدد نوع الحد والمنطقة باستعمال نقطة اختبار.",
-      "answer": "الحد 2y=10 متصل؛ ظلل أسفل الحد. النقطة (0,0) تحقق المتباينة.",
+      "prompt": "مثّل 2y+4≤14 بيانيًا، وحدد نوع الحد والمنطقة باستعمال نقطة اختبار.",
+      "answer": "y≤5؛ الحد y=5 متصل وظلل أسفله.",
       "steps": [
-        "استبدل رمز المتباينة بالمساواة وارسم الحد من نقطتين.",
-        "الحد المتصل لـ≤ أو ≥، والمتقطع لـ< أو >.",
-        "عوّض (0,0) فتحصل على 0≤10، وهي صحيحة؛ ظلل الجهة المناسبة."
+        "اطرح 4 ثم اقسم على 2.",
+        "ارسم y=5 واشمل الحد.",
+        "الأصل يحقق 4≤14."
       ],
       "actions": [
         "رسم الحد",
@@ -570,11 +588,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        19
+        17
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 20,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q11",
@@ -620,11 +640,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        20
+        18
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 21,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q12",
@@ -670,11 +692,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        21
+        19
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 22,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q13",
@@ -706,12 +730,11 @@
       "elementCategory": "lesson_assessment",
       "topic": "رسم متباينة خطية",
       "expectedMathematics": "رسم متباينة خطية",
-      "prompt": "مثّل بيانيًا -2x+3y≥12، وحدد نوع الحد والمنطقة باستعمال نقطة اختبار.",
-      "answer": "الحد -2x+3y=12 متصل؛ ظلل أعلى الحد. النقطة (0,0) لا تحقق المتباينة.",
+      "prompt": "مثّل y≥(2/3)x+4 بيانيًا، وحدد نوع الحد والمنطقة.",
+      "answer": "الحد y=(2/3)x+4 متصل؛ ظلل أعلاه.",
       "steps": [
-        "استبدل رمز المتباينة بالمساواة وارسم الحد من نقطتين.",
-        "الحد المتصل لـ≤ أو ≥، والمتقطع لـ< أو >.",
-        "عوّض (0,0) فتحصل على 0≥12، وهي خاطئة؛ ظلل الجهة المناسبة."
+        "ارسم النقطتين (0,4) و(3,6).",
+        "اختبر الأصل؛ 0≥4 خاطئة فظلل الجهة المقابلة."
       ],
       "actions": [
         "رسم الحد",
@@ -720,11 +743,13 @@
         "تظليل جهة الحل"
       ],
       "nativeVisuals": [
-        22
+        20
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 23,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-Q14",
@@ -756,25 +781,27 @@
       "elementCategory": "lesson_assessment",
       "topic": "حد قبول مجموع درجات",
       "expectedMathematics": "حد قبول مجموع درجات",
-      "prompt": "الدرجة القصوى 1000 في القسم الأول و1000 في الثاني، والمجموع المطلوب 1500 على الأقل. x وy درجتا القسمين. اكتب المتباينة، وارسم المنطقة في الربع الأول، ثم اختبر الزوج (680,830).",
-      "answer": "x+y≥1500، x,y≥0. (680,830) يحقق القيد.",
+      "prompt": "الدرجة القصوى 1000 في كل قسم، والمجموع المطلوب 1500 على الأقل. x وy درجتا القسمين. اكتب المتباينة ومجال الدرجتين، وارسم المنطقة ثم قرر هل تؤهل درجتا 680 و830 للقبول.",
+      "answer": "x+y≥1500 مع 0≤x≤1000 و0≤y≤1000؛ (680,830) تؤهل لأن 1510≥1500.",
       "steps": [
-        "اضرب كل عدد في تكلفته أو وزنه واجمع.",
-        "حدد الحد المتصل؛ استعمل فقط الربع الأول وفكر في القيم الصحيحة عند عد القطع.",
-        "عند (680,830): 1510≥1500."
+        "الحد الأدنى مجموع الدرجتين؛ لا تتجاوز أي درجة 1000.",
+        "ارسم الجزء فوق x+y=1500 داخل مربع الدرجات.",
+        "680+830=1510."
       ],
       "actions": [
-        "صياغة المتباينة",
-        "تحديد القيود الواقعية",
-        "رسم الحد وتظليل المنطقة",
-        "التحقق من الحلول"
+        "صياغة القيد",
+        "تحديد حدود كل درجة",
+        "رسم وتظليل المنطقة",
+        "تقييم الزوج والتفسير"
       ],
       "nativeVisuals": [
-        23
+        21
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 24,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-Q15",
@@ -820,11 +847,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        24
+        22
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 25,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q16",
@@ -856,12 +885,12 @@
       "elementCategory": "lesson_assessment",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y≤|x−3|−5 بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (3,-5)؛ الحد متصل؛ ظلل أسفل المنحنى.",
+      "prompt": "مثّل y+5≤|x−3| بيانيًا.",
+      "answer": "y≤|x−3|−5؛ الرأس (3,−5)، الحد متصل والتظليل أسفله.",
       "steps": [
-        "ارسم y=|x−3|−5 برأس (3,-5) وفرعين ميلهما -1 و1.",
-        "اشمل نقاط المساواة.",
-        "اختبر (3,-6)؛ تقع في الحل."
+        "اطرح 5 من الطرفين.",
+        "ارسم الرأس والفرعين.",
+        "اختبر (3,−6)؛ −1≤0 صحيحة."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -870,11 +899,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        25
+        23
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 26,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q17",
@@ -906,12 +937,12 @@
       "elementCategory": "lesson_assessment",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y<2|x|+4 بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (0,4)؛ الحد متقطع؛ ظلل أسفل المنحنى.",
+      "prompt": "مثّل y−4<|−2x| بيانيًا.",
+      "answer": "y<2|x|+4؛ الرأس (0,4)، الحد متقطع والتظليل أسفله.",
       "steps": [
-        "ارسم y=2|x|+4 برأس (0,4) وفرعين ميلهما -2 و2.",
-        "لا تشمل نقاط المساواة.",
-        "اختبر (0,3)؛ تقع في الحل."
+        "أضف 4؛ |−2x|=2|x|.",
+        "ارسم الحد المتقطع.",
+        "الأصل يحقق −4<0."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -920,11 +951,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        26
+        24
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 27,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q18",
@@ -956,12 +989,12 @@
       "elementCategory": "lesson_assessment",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y<2|x+3|−6 بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (-3,-6)؛ الحد متقطع؛ ظلل أسفل المنحنى.",
+      "prompt": "مثّل y+6<3|(2/3)x+2| بيانيًا.",
+      "answer": "y<2|x+3|−6؛ الرأس (−3,−6)، ميلا الفرعين −2 و2، الحد متقطع وظلل أسفله.",
       "steps": [
-        "ارسم y=2|x+3|−6 برأس (-3,-6) وفرعين ميلهما -2 و2.",
-        "لا تشمل نقاط المساواة.",
-        "اختبر (-3,-7)؛ تقع في الحل."
+        "استخرج 2/3 من داخل القيمة المطلقة: 3×(2/3)=2.",
+        "اطرح 6.",
+        "اختبر (−3,−7)؛ −1<0."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -970,11 +1003,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        27
+        25
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 28,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q19",
@@ -1006,12 +1041,12 @@
       "elementCategory": "lesson_assessment",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y>2|x−1|−2 بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (1,-2)؛ الحد متقطع؛ ظلل أعلى المنحنى.",
+      "prompt": "مثّل 2y+4>|4x−4| بيانيًا.",
+      "answer": "y>2|x−1|−2؛ الرأس (1,−2)، الحد متقطع والتظليل أعلاه.",
       "steps": [
-        "ارسم y=2|x−1|−2 برأس (1,-2) وفرعين ميلهما -2 و2.",
-        "لا تشمل نقاط المساواة.",
-        "اختبر (1,-1)؛ تقع في الحل."
+        "اطرح 4 واقسم على 2 الموجب.",
+        "|4x−4|=4|x−1|.",
+        "اختبر (1,−1)."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -1020,11 +1055,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        28
+        26
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 29,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q20",
@@ -1056,12 +1093,12 @@
       "elementCategory": "lesson_assessment",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y≥-3|x−1| بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (1,0)؛ الحد متصل؛ ظلل أعلى المنحنى.",
+      "prompt": "مثّل −y≤|3x−3| بيانيًا.",
+      "answer": "y≥−3|x−1|؛ الرأس (1,0)، الحد متصل وظلل أعلاه.",
       "steps": [
-        "ارسم y=-3|x−1| برأس (1,0) وفرعين ميلهما 3 و-3.",
-        "اشمل نقاط المساواة.",
-        "اختبر (1,1)؛ تقع في الحل."
+        "اضرب في −1 واقلب الرمز إلى ≥.",
+        "ارسم V المقلوب.",
+        "(1,1) تحقق −1≤0."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -1070,11 +1107,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        29
+        27
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 30,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q21",
@@ -1120,11 +1159,13 @@
         "التحقق من الحلول"
       ],
       "nativeVisuals": [
-        30
+        28
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 31,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-Q22",
@@ -1156,12 +1197,11 @@
       "elementCategory": "lesson_assessment",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y≥2|x+4| بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (-4,0)؛ الحد متصل؛ ظلل أعلى المنحنى.",
+      "prompt": "مثّل y≥|−2x−8| بيانيًا.",
+      "answer": "y≥2|x+4|؛ الرأس (−4,0)، الحد متصل وظلل أعلاه.",
       "steps": [
-        "ارسم y=2|x+4| برأس (-4,0) وفرعين ميلهما -2 و2.",
-        "اشمل نقاط المساواة.",
-        "اختبر (-4,1)؛ تقع في الحل."
+        "استخرج المعامل −2 من داخل القيمة المطلقة فتخرج قيمته 2.",
+        "ارسم الفرعين وحدد المنطقة."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -1170,11 +1210,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        31
+        29
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 32,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q23",
@@ -1220,11 +1262,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        32
+        30
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 33,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q24",
@@ -1256,12 +1300,12 @@
       "elementCategory": "lesson_assessment",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y>-2|x+3|+2 بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (-3,2)؛ الحد متقطع؛ ظلل أعلى المنحنى.",
+      "prompt": "مثّل y−2>−2|x+3| بيانيًا.",
+      "answer": "y>−2|x+3|+2؛ الرأس (−3,2)، الحد متقطع وظلل أعلاه.",
       "steps": [
-        "ارسم y=-2|x+3|+2 برأس (-3,2) وفرعين ميلهما 2 و-2.",
-        "لا تشمل نقاط المساواة.",
-        "اختبر (-3,3)؛ تقع في الحل."
+        "أضف 2 للطرفين.",
+        "ارسم V المقلوب.",
+        "اختبر (−3,3)."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -1270,11 +1314,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        33
+        31
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 34,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-Q25",
@@ -1319,11 +1365,13 @@
         "تظليل منطقتين"
       ],
       "nativeVisuals": [
-        34
+        32
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_regions",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 35,
+      "teacherRubric": "REGIONS"
     },
     {
       "sourceElementId": "G11-016-GT-Q26",
@@ -1367,11 +1415,13 @@
         "تظليل الاتحاد"
       ],
       "nativeVisuals": [
-        35
+        33
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_regions",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 36,
+      "teacherRubric": "REGIONS"
     },
     {
       "sourceElementId": "G11-016-GT-Q27",
@@ -1414,11 +1464,13 @@
         "تظليل المستوى"
       ],
       "nativeVisuals": [
-        36
+        34
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_regions",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 37,
+      "teacherRubric": "REGIONS"
     },
     {
       "sourceElementId": "G11-016-GT-Q28",
@@ -1466,11 +1518,13 @@
         "التحقق من الحلول"
       ],
       "nativeVisuals": [
-        37
+        35
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 38,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-Q29",
@@ -1518,11 +1572,13 @@
         "التحقق من الحلول"
       ],
       "nativeVisuals": [
-        38
+        36
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 39,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-Q30",
@@ -1567,11 +1623,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        39
+        37
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.piecewise_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 40,
+      "teacherRubric": "PIECE"
     },
     {
       "sourceElementId": "G11-016-GT-Q31",
@@ -1616,11 +1674,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        40
+        38
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.piecewise_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 41,
+      "teacherRubric": "PIECE"
     },
     {
       "sourceElementId": "G11-016-GT-Q32",
@@ -1665,11 +1725,13 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        41
+        39
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.piecewise_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 42,
+      "teacherRubric": "PIECE"
     },
     {
       "sourceElementId": "G11-016-GT-Q33",
@@ -1712,11 +1774,13 @@
         "التحقق من الأرباع"
       ],
       "nativeVisuals": [
-        42
+        40
       ],
       "digitalFamily": null,
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 43,
+      "teacherRubric": "PROOF"
     },
     {
       "sourceElementId": "G11-016-GT-Q34",
@@ -1762,11 +1826,13 @@
         "تظليل المنطقة"
       ],
       "nativeVisuals": [
-        43
+        41
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.piecewise_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 44,
+      "teacherRubric": "PIECE"
     },
     {
       "sourceElementId": "G11-016-GT-Q35",
@@ -1809,12 +1875,14 @@
         "اختبار نقطة والتبرير"
       ],
       "nativeVisuals": [
-        44,
-        45
+        42,
+        43
       ],
       "digitalFamily": null,
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 45,
+      "teacherRubric": "PROOF"
     },
     {
       "sourceElementId": "G11-016-GT-Q36",
@@ -1857,11 +1925,13 @@
         "تقديم مثال وتبرير"
       ],
       "nativeVisuals": [
-        46
+        44
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_regions",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 46,
+      "teacherRubric": "REGIONS"
     },
     {
       "sourceElementId": "G11-016-GT-Q37",
@@ -1903,9 +1973,11 @@
         "تبرير خلو المجموعة"
       ],
       "nativeVisuals": [],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_regions",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 47,
+      "teacherRubric": "REGIONS"
     },
     {
       "sourceElementId": "G11-016-GT-Q38",
@@ -1951,7 +2023,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 48,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q39",
@@ -1994,7 +2068,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 49,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q40",
@@ -2036,11 +2112,13 @@
         "التبرير"
       ],
       "nativeVisuals": [
-        47
+        45
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 50,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q41",
@@ -2069,7 +2147,7 @@
           "printedPage": 325
         }
       ],
-      "elementCategory": "lesson_assessment",
+      "elementCategory": "cumulative_review",
       "topic": "مدى دالة غير موجبة",
       "expectedMathematics": "مدى دالة غير موجبة",
       "prompt": "أي دالة مداها جميع الأعداد الحقيقية غير الموجبة: −x، ⌊x⌋، |x|، −|x|؟",
@@ -2083,8 +2161,10 @@
       ],
       "nativeVisuals": [],
       "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 51,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q42",
@@ -2127,11 +2207,13 @@
         "تكوين القاعدة"
       ],
       "nativeVisuals": [
-        48
+        46
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 52,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q43",
@@ -2174,11 +2256,13 @@
         "تكوين القاعدة"
       ],
       "nativeVisuals": [
-        49
+        47
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 53,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q44",
@@ -2221,11 +2305,13 @@
         "تكوين القاعدة"
       ],
       "nativeVisuals": [
-        50
+        48
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 54,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q45",
@@ -2268,11 +2354,13 @@
         "ضبط النهايات"
       ],
       "nativeVisuals": [
-        51
+        49
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 55,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q46",
@@ -2315,11 +2403,13 @@
         "ضبط النهايات"
       ],
       "nativeVisuals": [
-        52
+        50
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 56,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q47",
@@ -2362,11 +2452,13 @@
         "ضبط النهايات"
       ],
       "nativeVisuals": [
-        53
+        51
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 57,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q48",
@@ -2410,7 +2502,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 58,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q49",
@@ -2454,7 +2548,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 59,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q50",
@@ -2498,7 +2594,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 60,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q51",
@@ -2542,7 +2640,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 61,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q52",
@@ -2587,7 +2687,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 62,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q53",
@@ -2632,7 +2734,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 63,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q54",
@@ -2677,7 +2781,9 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 64,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q55",
@@ -2720,11 +2826,13 @@
         "رسم المستقيم"
       ],
       "nativeVisuals": [
-        54
+        52
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 65,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q56",
@@ -2767,11 +2875,13 @@
         "رسم المستقيم"
       ],
       "nativeVisuals": [
-        55
+        53
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 66,
+      "teacherRubric": "REVIEW"
     },
     {
       "sourceElementId": "G11-016-GT-Q57",
@@ -2814,11 +2924,485 @@
         "رسم المستقيم"
       ],
       "nativeVisuals": [
-        56
+        54
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 67,
+      "teacherRubric": "REVIEW"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q51",
+      "sourceItem": "GT-REVIEW-Q51",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: تمثيل متباينة خطية",
+      "expectedMathematics": "مراجعة الدرس: تمثيل متباينة خطية",
+      "prompt": "مثّل x−2y<8 بيانيًا وحدد نوع الحد والجهة.",
+      "answer": "y>x/2−4؛ الحد متقطع والتظليل أعلاه.",
+      "steps": [
+        "ارسم الحد بالمساواة.",
+        "اعزل y؛ اقلب الرمز عند القسمة على سالب.",
+        "اختبر نقطة لا تقع على الحد."
+      ],
+      "actions": [
+        "رسم الحد",
+        "تحديد نوع الحد",
+        "تحديد الجهة بنقطة اختبار"
+      ],
+      "nativeVisuals": [
+        60
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 68,
+      "teacherRubric": "LINEAR"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q52",
+      "sourceItem": "GT-REVIEW-Q52",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: تمثيل متباينة خطية",
+      "expectedMathematics": "مراجعة الدرس: تمثيل متباينة خطية",
+      "prompt": "مثّل y≥3x−2 بيانيًا وحدد نوع الحد والجهة.",
+      "answer": "y≥3x−2؛ الحد متصل والتظليل أعلاه.",
+      "steps": [
+        "ارسم الحد بالمساواة.",
+        "اعزل y؛ اقلب الرمز عند القسمة على سالب.",
+        "اختبر نقطة لا تقع على الحد."
+      ],
+      "actions": [
+        "رسم الحد",
+        "تحديد نوع الحد",
+        "تحديد الجهة بنقطة اختبار"
+      ],
+      "nativeVisuals": [
+        61
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 69,
+      "teacherRubric": "LINEAR"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q53",
+      "sourceItem": "GT-REVIEW-Q53",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: تمثيل متباينة خطية",
+      "expectedMathematics": "مراجعة الدرس: تمثيل متباينة خطية",
+      "prompt": "مثّل 3x+2y≤12 بيانيًا وحدد نوع الحد والجهة.",
+      "answer": "y≤6−3x/2؛ الحد متصل والتظليل أسفله.",
+      "steps": [
+        "ارسم الحد بالمساواة.",
+        "اعزل y؛ اقلب الرمز عند القسمة على سالب.",
+        "اختبر نقطة لا تقع على الحد."
+      ],
+      "actions": [
+        "رسم الحد",
+        "تحديد نوع الحد",
+        "تحديد الجهة بنقطة اختبار"
+      ],
+      "nativeVisuals": [
+        62
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 70,
+      "teacherRubric": "LINEAR"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q54",
+      "sourceItem": "GT-REVIEW-Q54",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: تمثيل متباينة خطية",
+      "expectedMathematics": "مراجعة الدرس: تمثيل متباينة خطية",
+      "prompt": "مثّل y<−2x−3 بيانيًا وحدد نوع الحد والجهة.",
+      "answer": "y<−2x−3؛ الحد متقطع والتظليل أسفله.",
+      "steps": [
+        "ارسم الحد بالمساواة.",
+        "اعزل y؛ اقلب الرمز عند القسمة على سالب.",
+        "اختبر نقطة لا تقع على الحد."
+      ],
+      "actions": [
+        "رسم الحد",
+        "تحديد نوع الحد",
+        "تحديد الجهة بنقطة اختبار"
+      ],
+      "nativeVisuals": [
+        63
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 71,
+      "teacherRubric": "LINEAR"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q55",
+      "sourceItem": "GT-REVIEW-Q55",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "expectedMathematics": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "prompt": "مثّل y>|3x| بيانيًا.",
+      "answer": "y>3|x|؛ الرأس (0,0)؛ حد متقطع وتظليل أعلى المنحنى.",
+      "steps": [
+        "اعزل y مع الحفاظ على اتجاه المتباينة.",
+        "ارسم الرأس والفرعين.",
+        "اختبر نقطة في جهة الحل."
+      ],
+      "actions": [
+        "تبسيط المتباينة",
+        "رسم الرأس والفرعين",
+        "تحديد شمول الحد",
+        "تظليل جهة الحل"
+      ],
+      "nativeVisuals": [
+        22
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 72,
+      "teacherRubric": "ABS"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q56",
+      "sourceItem": "GT-REVIEW-Q56",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "expectedMathematics": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "prompt": "مثّل y≥|2x−4| بيانيًا.",
+      "answer": "y≥2|x−2|؛ الرأس (2,0)؛ حد متصل وتظليل أعلى المنحنى.",
+      "steps": [
+        "اعزل y مع الحفاظ على اتجاه المتباينة.",
+        "ارسم الرأس والفرعين.",
+        "اختبر نقطة في جهة الحل."
+      ],
+      "actions": [
+        "تبسيط المتباينة",
+        "رسم الرأس والفرعين",
+        "تحديد شمول الحد",
+        "تظليل جهة الحل"
+      ],
+      "nativeVisuals": [
+        64
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 73,
+      "teacherRubric": "ABS"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q57",
+      "sourceItem": "GT-REVIEW-Q57",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "expectedMathematics": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "prompt": "مثّل y+4<|x+2| بيانيًا.",
+      "answer": "y<|x+2|−4؛ الرأس (-2,-4)؛ حد متقطع وتظليل أسفل المنحنى.",
+      "steps": [
+        "اعزل y مع الحفاظ على اتجاه المتباينة.",
+        "ارسم الرأس والفرعين.",
+        "اختبر نقطة في جهة الحل."
+      ],
+      "actions": [
+        "تبسيط المتباينة",
+        "رسم الرأس والفرعين",
+        "تحديد شمول الحد",
+        "تظليل جهة الحل"
+      ],
+      "nativeVisuals": [
+        65
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 74,
+      "teacherRubric": "ABS"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q58",
+      "sourceItem": "GT-REVIEW-Q58",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "expectedMathematics": "مراجعة الدرس: رسم متباينة قيمة مطلقة",
+      "prompt": "مثّل 2y≤|x−4| بيانيًا.",
+      "answer": "y≤|x−4|/2؛ الرأس (4,0)؛ حد متصل وتظليل أسفل المنحنى.",
+      "steps": [
+        "اعزل y مع الحفاظ على اتجاه المتباينة.",
+        "ارسم الرأس والفرعين.",
+        "اختبر نقطة في جهة الحل."
+      ],
+      "actions": [
+        "تبسيط المتباينة",
+        "رسم الرأس والفرعين",
+        "تحديد شمول الحد",
+        "تظليل جهة الحل"
+      ],
+      "nativeVisuals": [
+        66
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 75,
+      "teacherRubric": "ABS"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-Q59",
+      "sourceItem": "GT-REVIEW-Q59",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مراجعة الدرس: نموذج مشتريات كتب",
+      "expectedMathematics": "مراجعة الدرس: نموذج مشتريات كتب",
+      "prompt": "رصيد قسيمة 100 AED. ثمن كتاب عادي 10 AED وكتاب بغلاف مقوى 15 AED؛ x وy عددا الكتابين. اكتب المتباينة وارسم منطقة الحلول الممكنة.",
+      "answer": "10x+15y≤100؛ x,y عددان صحيحان غير سالبين. الحد متصل وظلل الربع الأول أسفله، مثل (4,4).",
+      "steps": [
+        "اجمع التكلفتين.",
+        "الحد الأقصى 100؛ ارسم الحد المتصل.",
+        "اقتصر على الإحداثيات الصحيحة غير السالبة."
+      ],
+      "actions": [
+        "صياغة المتباينة",
+        "رسم الحد",
+        "تظليل الحلول الصحيحة"
+      ],
+      "nativeVisuals": [
+        67
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 76,
+      "teacherRubric": "CONTEXT"
     }
   ],
   "guidedExamples": [
@@ -2868,9 +3452,11 @@
       "nativeVisuals": [
         0
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 0,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-BOUNDARY-CONCEPT",
@@ -2918,9 +3504,11 @@
       "nativeVisuals": [
         1
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 1,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-EX1",
@@ -2968,9 +3556,11 @@
       "nativeVisuals": [
         2
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 2,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-G1A",
@@ -3018,9 +3608,11 @@
       "nativeVisuals": [
         3
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 3,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-G1B",
@@ -3068,9 +3660,11 @@
       "nativeVisuals": [
         4
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 4,
+      "teacherRubric": "LINEAR"
     },
     {
       "sourceElementId": "G11-016-GT-EX2",
@@ -3102,25 +3696,28 @@
       "elementCategory": "guided_example",
       "topic": "قيد وقت التدريب",
       "expectedMathematics": "قيد وقت التدريب",
-      "prompt": "درس قصير نصف ساعة ودرس طويل ساعة؛ لا يتجاوز الوقت 18 ساعة أسبوعيًا. x عدد الدروس القصيرة وy الطويلة. اكتب المتباينة، وارسم المنطقة في الربع الأول، ثم اختبر الزوج (24,9).",
-      "answer": "x+2y≤36، x,y≥0. (24,9) لا يحقق القيد.",
+      "prompt": "درس قصير نصف ساعة ودرس طويل ساعة؛ لا يتجاوز الوقت 18 ساعة أسبوعيًا. x عدد الدروس القصيرة وy الطويلة. اكتب المتباينة وارسمها ثم اختبر 24 درسًا قصيرًا و9 دروس طويلة.",
+      "answer": "0.5x+y≤18، أي x+2y≤36 مع x,y عددين صحيحين غير سالبين. (24,9) غير ممكن؛ 12+9=21>18.",
       "steps": [
-        "اضرب كل عدد في تكلفته أو وزنه واجمع.",
-        "حدد الحد المتصل؛ استعمل فقط الربع الأول وفكر في القيم الصحيحة عند عد القطع.",
-        "عند (24,9): 42≤36."
+        "اجمع زمن الدروس: 0.5x+y.",
+        "اضرب في 2 الموجب إذا أردت معاملات صحيحة.",
+        "الحد متصل والتظليل في الربع الأول الذي يحتوي الأصل.",
+        "اختبر الزوج بالزمن الأصلي."
       ],
       "actions": [
-        "صياغة المتباينة",
-        "تحديد القيود الواقعية",
-        "رسم الحد وتظليل المنطقة",
-        "التحقق من الحلول"
+        "صياغة المتباينة بمعامل كسري",
+        "تمثيل الحد المتصل",
+        "تقييد الحل للربع الأول",
+        "اختبار زوج والتفسير"
       ],
       "nativeVisuals": [
         5
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 5,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-G2",
@@ -3152,27 +3749,26 @@
       "elementCategory": "guided_example",
       "topic": "قيد مشتريات متنوعة",
       "expectedMathematics": "قيد مشتريات متنوعة",
-      "prompt": "معك 17 AED؛ رسم الدخول 5 AED. ثمن المشروب 1 AED والقطعة 0.25 AED. x عدد المشروبات وy عدد القطع؛ بعد ضرب القيد في 4. اكتب المتباينة، وارسم المنطقة في الربع الأول، ثم اذكر ثلاثة أزواج ممكنة .",
-      "answer": "4x+y≤48، x,y≥0. من الحلول (5,8)، (8,12)، (0,48).",
+      "prompt": "معك 17 AED؛ رسم الدخول 5 AED. ثمن المشروب 1 AED والقطعة 0.25 AED. x عدد المشروبات وy عدد القطع. اكتب المتباينة وارسم المنطقة.",
+      "answer": "5+x+0.25y≤17، أي 4x+y≤48، مع x,y∈ℤ≥0. الحد متصل والجهة التي تحتوي الأصل مظللة.",
       "steps": [
-        "اضرب كل عدد في تكلفته أو وزنه واجمع.",
-        "حدد الحد المتصل؛ استعمل فقط الربع الأول وفكر في القيم الصحيحة عند عد القطع.",
-        "عند (5,8): 28≤48.",
-        "عند (8,12): 44≤48.",
-        "عند (0,48): 48≤48."
+        "اطرح 5 من الميزانية.",
+        "اضرب في 4 الموجب.",
+        "اعتمد الربع الأول والنقاط الصحيحة."
       ],
       "actions": [
-        "صياغة المتباينة",
-        "تحديد القيود الواقعية",
-        "رسم الحد وتظليل المنطقة",
-        "التحقق من الحلول"
+        "صياغة القيد بالرسم الثابت والكلفة العشرية",
+        "رسم الحد",
+        "تقييد الحلول الصحيحة"
       ],
       "nativeVisuals": [
         6
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.constraint_model",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 6,
+      "teacherRubric": "CONTEXT"
     },
     {
       "sourceElementId": "G11-016-GT-EX3",
@@ -3220,9 +3816,11 @@
       "nativeVisuals": [
         7
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 7,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-G3A",
@@ -3270,9 +3868,11 @@
       "nativeVisuals": [
         8
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 8,
+      "teacherRubric": "ABS"
     },
     {
       "sourceElementId": "G11-016-GT-G3B",
@@ -3304,12 +3904,12 @@
       "elementCategory": "guided_example",
       "topic": "تمثيل متباينة قيمة مطلقة",
       "expectedMathematics": "تمثيل متباينة قيمة مطلقة",
-      "prompt": "مثّل y≥|x+2|+3 بيانيًا، وحدد الرأس وشمول الحد والمنطقة.",
-      "answer": "الرأس (-2,3)؛ الحد متصل؛ ظلل أعلى المنحنى.",
+      "prompt": "مثّل y≥3|x+2| بيانيًا وحدد الرأس وشمول الحد والتظليل.",
+      "answer": "الرأس (−2,0)، ميلا الفرعين −3 و3؛ الحد متصل والتظليل أعلاه.",
       "steps": [
-        "ارسم y=|x+2|+3 برأس (-2,3) وفرعين ميلهما -1 و1.",
-        "اشمل نقاط المساواة.",
-        "اختبر (-2,4)؛ تقع في الحل."
+        "حل x+2=0 للرأس.",
+        "ارسم الفرعين بميلين −3 و3.",
+        "اختبر (−2,1)؛ 1≥0."
       ],
       "actions": [
         "رسم الرأس والفرعين",
@@ -3318,11 +3918,65 @@
         "تظليل الحل"
       ],
       "nativeVisuals": [
-        9
+        58
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u02.l10.absolute_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "nativeExampleIndex": 9,
+      "teacherRubric": "ABS"
+    },
+    {
+      "sourceElementId": "G11-016-GT-REVIEW-EX11",
+      "sourceItem": "GT-REVIEW-EX11",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018",
+          "term": "T1",
+          "pathway": "General",
+          "sourceLanguage": "ar",
+          "physicalPage": 140,
+          "printedPage": 118
+        },
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "cover 2023–2024; internal 2022–2023",
+          "term": "T2",
+          "pathway": "Applied",
+          "sourceLanguage": "ar",
+          "physicalPage": 131,
+          "printedPage": 330
+        }
+      ],
+      "elementCategory": "guided_example",
+      "topic": "مراجعة الدرس: تمثيل متباينة خطية",
+      "expectedMathematics": "مراجعة الدرس: تمثيل متباينة خطية",
+      "prompt": "مثّل x−2y>4 بيانيًا وحدد نوع الحد والجهة.",
+      "answer": "y<x/2−2؛ الحد متقطع والتظليل أسفله.",
+      "steps": [
+        "ارسم الحد بالمساواة.",
+        "اعزل y؛ اقلب الرمز عند القسمة على سالب.",
+        "اختبر نقطة لا تقع على الحد."
+      ],
+      "actions": [
+        "رسم الحد",
+        "تحديد نوع الحد",
+        "تحديد الجهة بنقطة اختبار"
+      ],
+      "nativeVisuals": [
+        59
+      ],
+      "digitalFamily": "uae.g11.unified.u02.l10.linear_boundary",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "sourceScope": "LESSON_SPECIFIC_UNIT_REVIEW",
+      "nativeExampleIndex": 10,
+      "teacherRubric": "LINEAR"
     }
   ],
   "instructionVisuals": [
@@ -3709,63 +4363,6 @@
       "Kind": "CoordinatePlane",
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "-8;8;-8;8",
-      "Title": "y≥|x+2|+3",
-      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
-      "Items": [
-        "x",
-        "y"
-      ],
-      "Rows": [
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-2",
-            "3",
-            "-2",
-            "8",
-            "-7",
-            "8"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "curve",
-            "-2",
-            "3",
-            "-7",
-            "8"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "3",
-            "8",
-            "-2",
-            "8",
-            "-2",
-            "3"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "curve",
-            "-2",
-            "3",
-            "3",
-            "8"
-          ]
-        }
-      ]
-    },
-    {
-      "Kind": "CoordinatePlane",
-      "PrimaryLabel": "unit2-function-graph-v1",
-      "SecondaryLabel": "-8;8;-8;8",
       "Title": "y≤3",
       "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
       "Items": [
@@ -3906,41 +4503,6 @@
             "-8",
             "-6.5",
             "8"
-          ]
-        }
-      ]
-    },
-    {
-      "Kind": "CoordinatePlane",
-      "PrimaryLabel": "unit2-function-graph-v1",
-      "SecondaryLabel": "0;14;0;18",
-      "Title": "4x+3y≤48",
-      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
-      "Items": [
-        "x",
-        "y"
-      ],
-      "Rows": [
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "0",
-            "0",
-            "12",
-            "0",
-            "0",
-            "16"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "curve",
-            "0",
-            "16",
-            "12",
-            "0"
           ]
         }
       ]
@@ -5168,7 +5730,7 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "-8;8;-8;8",
       "Title": "حد دالة درجية",
-      "Description": "لكل فترة [n,n+1) قيمة ثابتة؛ حافة الدرجة اليمنى مستبعدة. قارن y بارتفاع الدرجة.",
+      "Description": "لكل فترة [n,n+1) قيمة ثابتة؛ حافة الدرجة اليمنى مستبعدة. قارن y بارتفاع الدرجة. عند الخط الرأسي x=n تطبق الدرجة اليمنى؛ توضح حدود قفزات منطقة الحل شمول القطعة أو استبعادها، وليست وصلًا لمنحنى الدالة.",
       "Items": [
         "x",
         "y"
@@ -5799,604 +6361,393 @@
             "8",
             "8"
           ]
-        }
-      ]
-    },
-    {
-      "Kind": "CoordinatePlane",
-      "PrimaryLabel": "unit2-function-graph-v1",
-      "SecondaryLabel": "-8;8;-8;8",
-      "Title": "حد دالة درجية",
-      "Description": "لكل فترة [n,n+1) قيمة ثابتة؛ حافة الدرجة اليمنى مستبعدة. قارن y بارتفاع الدرجة.",
-      "Items": [
-        "x",
-        "y"
-      ],
-      "Rows": [
+        },
         {
-          "Label": "مجموعة الحل",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "region",
-            "-8",
-            "-8",
+            "dashed",
             "-7",
-            "-8",
             "-7",
-            "-5",
-            "-8",
+            "-7",
+            "-6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-7",
+            "-7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-7",
+            "-6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "-6",
+            "-6",
+            "-6",
             "-5"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "dashed",
-            "-8",
-            "-5",
-            "-7",
+            "open",
+            "-6",
+            "-6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-6",
             "-5"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "-5",
+            "-5",
+            "-5",
+            "-4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "open",
-            "-8",
+            "-5",
             "-5"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-7",
-            "-5"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-7",
-            "-8",
-            "-6",
-            "-8",
-            "-6",
-            "-4",
-            "-7",
+            "closed",
+            "-5",
             "-4"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "-7",
             "-4",
-            "-6",
+            "-4",
+            "-4",
+            "-3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-4",
             "-4"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-7",
-            "-4"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "-6",
-            "-4"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-6",
-            "-8",
-            "-5",
-            "-8",
-            "-5",
-            "-3",
-            "-6",
+            "closed",
+            "-4",
             "-3"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "-6",
             "-3",
-            "-5",
+            "-3",
+            "-3",
+            "-2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-3",
             "-3"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-6",
-            "-3"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "-5",
-            "-3"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-5",
-            "-8",
-            "-4",
-            "-8",
-            "-4",
-            "-2",
-            "-5",
+            "closed",
+            "-3",
             "-2"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "-5",
             "-2",
-            "-4",
+            "-2",
+            "-2",
+            "-1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-2",
             "-2"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-5",
-            "-2"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "-4",
-            "-2"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-4",
-            "-8",
-            "-3",
-            "-8",
-            "-3",
-            "-1",
-            "-4",
+            "closed",
+            "-2",
             "-1"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "-4",
             "-1",
-            "-3",
+            "-1",
+            "-1",
+            "0"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-1",
             "-1"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-4",
-            "-1"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "-3",
-            "-1"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-3",
-            "-8",
-            "-2",
-            "-8",
-            "-2",
-            "0",
-            "-3",
+            "closed",
+            "-1",
             "0"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "-3",
             "0",
-            "-2",
+            "0",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "0",
             "0"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-3",
-            "0"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "-2",
-            "0"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-2",
-            "-8",
-            "-1",
-            "-8",
-            "-1",
-            "1",
-            "-2",
+            "closed",
+            "0",
             "1"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "-2",
             "1",
-            "-1",
+            "1",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "1",
             "1"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-2",
-            "1"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "-1",
-            "1"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "-1",
-            "-8",
-            "0",
-            "-8",
-            "0",
-            "2",
-            "-1",
+            "closed",
+            "1",
             "2"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "-1",
             "2",
-            "0",
+            "2",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "2",
             "2"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "-1",
-            "2"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "0",
-            "2"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "0",
-            "-8",
-            "1",
-            "-8",
-            "1",
-            "3",
-            "0",
+            "closed",
+            "2",
             "3"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "0",
             "3",
-            "1",
+            "3",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "3",
             "3"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "0",
-            "3"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "1",
-            "3"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "1",
-            "-8",
-            "2",
-            "-8",
-            "2",
-            "4",
-            "1",
+            "closed",
+            "3",
             "4"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "1",
             "4",
-            "2",
+            "4",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "4",
             "4"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "1",
-            "4"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "2",
-            "4"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "2",
-            "-8",
-            "3",
-            "-8",
-            "3",
-            "5",
-            "2",
+            "closed",
+            "4",
             "5"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "2",
             "5",
-            "3",
+            "5",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "5",
             "5"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "2",
-            "5"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "3",
-            "5"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "3",
-            "-8",
-            "4",
-            "-8",
-            "4",
-            "6",
-            "3",
+            "closed",
+            "5",
             "6"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "3",
             "6",
-            "4",
-            "6"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "3",
-            "6"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "4",
-            "6"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "4",
-            "-8",
-            "5",
-            "-8",
-            "5",
-            "7",
-            "4",
+            "6",
+            "6",
             "7"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "6",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
           "Cells": [
             "dashed",
-            "4",
             "7",
-            "5",
+            "7",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "7",
             "7"
           ]
         },
         {
-          "Label": "الحد",
+          "Label": "حد قفزة المنطقة",
           "Cells": [
-            "open",
-            "4",
-            "7"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "5",
-            "7"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "5",
-            "-8",
-            "6",
-            "-8",
-            "6",
-            "8",
-            "5",
-            "8"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "dashed",
-            "5",
-            "8",
-            "6",
-            "8"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "5",
-            "8"
-          ]
-        },
-        {
-          "Label": "الحد",
-          "Cells": [
-            "open",
-            "6",
-            "8"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "6",
-            "-8",
-            "7",
-            "-8",
-            "7",
-            "8",
-            "6",
-            "8"
-          ]
-        },
-        {
-          "Label": "مجموعة الحل",
-          "Cells": [
-            "region",
-            "7",
-            "-8",
-            "8",
-            "-8",
-            "8",
-            "8",
+            "closed",
             "7",
             "8"
           ]
@@ -6408,7 +6759,946 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "-8;8;-8;8",
       "Title": "حد دالة درجية",
-      "Description": "لكل فترة [n,n+1) قيمة ثابتة؛ حافة الدرجة اليمنى مستبعدة. قارن y بارتفاع الدرجة.",
+      "Description": "لكل فترة [n,n+1) قيمة ثابتة؛ حافة الدرجة اليمنى مستبعدة. قارن y بارتفاع الدرجة. عند الخط الرأسي x=n تطبق الدرجة اليمنى؛ توضح حدود قفزات منطقة الحل شمول القطعة أو استبعادها، وليست وصلًا لمنحنى الدالة.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "-7",
+            "-8",
+            "-7",
+            "-5",
+            "-8",
+            "-5"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-8",
+            "-5",
+            "-7",
+            "-5"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-8",
+            "-5"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-7",
+            "-5"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-7",
+            "-8",
+            "-6",
+            "-8",
+            "-6",
+            "-4",
+            "-7",
+            "-4"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-7",
+            "-4",
+            "-6",
+            "-4"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-7",
+            "-4"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-6",
+            "-4"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-6",
+            "-8",
+            "-5",
+            "-8",
+            "-5",
+            "-3",
+            "-6",
+            "-3"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-6",
+            "-3",
+            "-5",
+            "-3"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-6",
+            "-3"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-5",
+            "-3"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-5",
+            "-8",
+            "-4",
+            "-8",
+            "-4",
+            "-2",
+            "-5",
+            "-2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-5",
+            "-2",
+            "-4",
+            "-2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-5",
+            "-2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-4",
+            "-2"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-4",
+            "-8",
+            "-3",
+            "-8",
+            "-3",
+            "-1",
+            "-4",
+            "-1"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-4",
+            "-1",
+            "-3",
+            "-1"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-4",
+            "-1"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-3",
+            "-1"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-3",
+            "-8",
+            "-2",
+            "-8",
+            "-2",
+            "0",
+            "-3",
+            "0"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-3",
+            "0",
+            "-2",
+            "0"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-3",
+            "0"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-2",
+            "0"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-2",
+            "-8",
+            "-1",
+            "-8",
+            "-1",
+            "1",
+            "-2",
+            "1"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-2",
+            "1",
+            "-1",
+            "1"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-2",
+            "1"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-1",
+            "1"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-1",
+            "-8",
+            "0",
+            "-8",
+            "0",
+            "2",
+            "-1",
+            "2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-1",
+            "2",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "-1",
+            "2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "0",
+            "-8",
+            "1",
+            "-8",
+            "1",
+            "3",
+            "0",
+            "3"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "0",
+            "3",
+            "1",
+            "3"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "0",
+            "3"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "1",
+            "3"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "1",
+            "-8",
+            "2",
+            "-8",
+            "2",
+            "4",
+            "1",
+            "4"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "1",
+            "4",
+            "2",
+            "4"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "1",
+            "4"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "2",
+            "4"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "2",
+            "-8",
+            "3",
+            "-8",
+            "3",
+            "5",
+            "2",
+            "5"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "2",
+            "5",
+            "3",
+            "5"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "2",
+            "5"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "3",
+            "5"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "3",
+            "-8",
+            "4",
+            "-8",
+            "4",
+            "6",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "3",
+            "6",
+            "4",
+            "6"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "4",
+            "6"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "4",
+            "-8",
+            "5",
+            "-8",
+            "5",
+            "7",
+            "4",
+            "7"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "4",
+            "7",
+            "5",
+            "7"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "4",
+            "7"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "5",
+            "7"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "5",
+            "-8",
+            "6",
+            "-8",
+            "6",
+            "8",
+            "5",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "5",
+            "8",
+            "6",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "5",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "open",
+            "6",
+            "8"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "6",
+            "-8",
+            "7",
+            "-8",
+            "7",
+            "8",
+            "6",
+            "8"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "7",
+            "-8",
+            "8",
+            "-8",
+            "8",
+            "8",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-7",
+            "-5",
+            "-7",
+            "-4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-7",
+            "-5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-7",
+            "-4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-6",
+            "-4",
+            "-6",
+            "-3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-6",
+            "-4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-6",
+            "-3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-5",
+            "-3",
+            "-5",
+            "-2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-5",
+            "-3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-5",
+            "-2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-4",
+            "-2",
+            "-4",
+            "-1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-4",
+            "-2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-4",
+            "-1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-3",
+            "-1",
+            "-3",
+            "0"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-3",
+            "-1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-3",
+            "0"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-2",
+            "0",
+            "-2",
+            "1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-2",
+            "0"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-2",
+            "1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-1",
+            "1",
+            "-1",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-1",
+            "1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "-1",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "0",
+            "2",
+            "0",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "0",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "1",
+            "3",
+            "1",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "1",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "1",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "2",
+            "4",
+            "2",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "2",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "2",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "3",
+            "5",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "3",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "4",
+            "6",
+            "4",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "4",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "4",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "5",
+            "7",
+            "5",
+            "8"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "5",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "5",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "حد دالة درجية",
+      "Description": "لكل فترة [n,n+1) قيمة ثابتة؛ حافة الدرجة اليمنى مستبعدة. قارن y بارتفاع الدرجة. عند الخط الرأسي x=n تطبق الدرجة اليمنى؛ توضح حدود قفزات منطقة الحل شمول القطعة أو استبعادها، وليست وصلًا لمنحنى الدالة.",
       "Items": [
         "x",
         "y"
@@ -6983,6 +8273,370 @@
           "Cells": [
             "open",
             "8",
+            "8"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-6",
+            "7",
+            "-6",
+            "8"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-6",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-6",
+            "8"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-5",
+            "6",
+            "-5",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-5",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-5",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-4",
+            "5",
+            "-4",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-4",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-4",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-3",
+            "4",
+            "-3",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-3",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-3",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-2",
+            "3",
+            "-2",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-2",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-2",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "-1",
+            "2",
+            "-1",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-1",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "-1",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "curve",
+            "0",
+            "1",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "1",
+            "1",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "2",
+            "2",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "3",
+            "3",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "4",
+            "4",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "5",
+            "5",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "5",
+            "5"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "6",
+            "6",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "6",
+            "6"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "7",
+            "7",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "open",
+            "7",
+            "7"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "closed",
+            "7",
             "8"
           ]
         }
@@ -7040,7 +8694,7 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "-8;8;-8;8",
       "Title": "حد متعدد التعريف",
-      "Description": "الحدود عند x=−3 و2 تتبع الفروع المشمولة؛ استعمل الشرط المكتوب في الحل عند القفزات.",
+      "Description": "الشروط الرأسية عند x=−3 و2 تتبع الفروع المشمولة: y>1 وy>3 على الترتيب. القطع الرأسية المتقطعة عند القفزتين مستبعدة.",
       "Items": [
         "x",
         "y"
@@ -7163,6 +8817,36 @@
             "5",
             "0",
             "8",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "-3",
+            "-3",
+            "-3",
+            "1"
+          ]
+        },
+        {
+          "Label": "حد قفزة المنطقة",
+          "Cells": [
+            "dashed",
+            "2",
+            "-2",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "Label": "حد القفزة",
+          "Cells": [
+            "open",
+            "-3",
+            "1",
+            "2",
             "3"
           ]
         }
@@ -9316,6 +11000,499 @@
           ]
         }
       ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "0;13;0;21",
+      "Title": "قيد شراء الوقود والزيت",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "0",
+            "0",
+            "11.29411765",
+            "0",
+            "0",
+            "19.2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "0",
+            "19.2",
+            "11.29411765",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "y≥3|x+2|",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-2",
+            "0",
+            "-2",
+            "8",
+            "-4.66666667",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "-2",
+            "0",
+            "-4.66666667",
+            "8"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "0.66666667",
+            "8",
+            "-2",
+            "8",
+            "-2",
+            "0"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "-2",
+            "0",
+            "0.66666667",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "x−2y>4",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "8",
+            "-8",
+            "8",
+            "2",
+            "-8",
+            "-6"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-8",
+            "-6",
+            "8",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "x−2y<8",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "8",
+            "0",
+            "8",
+            "8",
+            "-8",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-8",
+            "-8",
+            "8",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "y≥3x−2",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "-2",
+            "-8",
+            "3.33333333",
+            "8",
+            "-8",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "-2",
+            "-8",
+            "3.33333333",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "3x+2y≤12",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "8",
+            "-8",
+            "8",
+            "-6",
+            "-1.33333333",
+            "8",
+            "-8",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "8",
+            "-6",
+            "-1.33333333",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "y<−2x−3",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "2.5",
+            "-8",
+            "-5.5",
+            "8",
+            "-8",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "2.5",
+            "-8",
+            "-5.5",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "y≥|2x−4|",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "2",
+            "0",
+            "2",
+            "8",
+            "-2",
+            "8"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "2",
+            "0",
+            "-2",
+            "8"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "6",
+            "8",
+            "2",
+            "8",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "2",
+            "0",
+            "6",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "y+4<|x+2|",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "-2",
+            "-8",
+            "-2",
+            "-4",
+            "-8",
+            "2"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-8",
+            "2",
+            "-2",
+            "-4"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-2",
+            "-8",
+            "8",
+            "-8",
+            "8",
+            "6",
+            "-2",
+            "-4"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "dashed",
+            "-2",
+            "-4",
+            "8",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "2y≤|x−4|",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "-8",
+            "-8",
+            "4",
+            "-8",
+            "4",
+            "0",
+            "-8",
+            "6"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "-8",
+            "6",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "4",
+            "-8",
+            "8",
+            "-8",
+            "8",
+            "2",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "4",
+            "0",
+            "8",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "0;11;0;8",
+      "Title": "ميزانية الكتب",
+      "Description": "المنطقة المظللة تمثل مجموعة الحل؛ الحد المتقطع مستبعد والمتصل مشمول.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "مجموعة الحل",
+          "Cells": [
+            "region",
+            "0",
+            "0",
+            "10",
+            "0",
+            "0",
+            "6.66666667"
+          ]
+        },
+        {
+          "Label": "الحد",
+          "Cells": [
+            "curve",
+            "0",
+            "6.66666667",
+            "10",
+            "0"
+          ]
+        }
+      ]
     }
   ],
   "coolDown": {
@@ -9342,29 +11519,93 @@
     "elementCategory": "original_exit_ticket",
     "expectedMathematics": "تقويم مستقل",
     "nativeVisuals": [
-      57,
-      58
+      55,
+      56
     ],
-    "assessmentRoute": "TEACHER_REVIEW_REQUIRED"
+    "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+    "nativeExampleIndex": 77,
+    "teacherRubric": "COOLDOWN",
+    "digitalFamily": null,
+    "coverageStatus": "OWNER_AUTHORED_INDEPENDENT_EXIT_TICKET"
   },
   "sourceReviewNotes": [
     "قراءة محلية لصفحات G1 131–135 وT2 122–126؛ البدائل المشتركة تحفظ موقعي المصدرين. الدرس لا يمتد إلى مراجعة الوحدة العامة في الصفحات التالية.",
-    "التقويم الختامي أصلي وفق المهارة؛ لا ادعاء بمطابقة تقويم المعلم."
+    "التقويم الختامي أصلي وفق المهارة؛ لا ادعاء بمطابقة تقويم المعلم.",
+    "صححت الصياغة العشرية والكسرية الأصلية، وحدود الدرجات، والقسمة على سالب، والحدود الرأسية عند قفزات الدوال. أضفت فقط فقرة مراجعة هذا الدرس في G1 PDF 140 وT2 PDF 131، مستقلة عن الأسئلة 1–57.",
+    "تحققت من SHA-256 محليًا للكتابين، ومن دعم العارض native لنوعي region وdashed، ومسار StructuredEntry المشترك. لم يشغّل Stage D أو CI."
   ],
-  "sourceElementDenominatorVerified": false,
-  "remainingWork": [
-    "التحقق من دقة كل فعل مصدري وربط الأدلة وRubric",
-    "ربط المحتوى الأصلي وRichV2",
-    "توسعة المحرك المشترك للعضوية والحدود والتظليل، وكتابة الاختبارات دون تشغيلها",
-    "الإغلاق وفق الخطة قبل G11-017"
-  ],
-  "testsRun": "NOT_RUN",
+  "sourceElementDenominatorVerified": true,
+  "remainingWork": [],
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "continuationLog": {
     "StartedUtc": "2026-11-30T01:44:16.545Z",
-    "ClosedUtc": null,
-    "DurationSeconds": null,
+    "ClosedUtc": "2026-11-30T01:55:44.438Z",
+    "DurationSeconds": 688,
     "DesktopCalls": 0,
-    "TestsRun": "NOT_RUN"
-  }
+    "TestsRun": "NOT_RUN",
+    "GitHubCalls": null,
+    "ModifiedPaths": [
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-content-draft.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l10-ar.rich-lesson-v2.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-a-c-checkpoint.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-teacher-rubric.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-source-evidence.md",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-c-exact-contract.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/unit-02-progress-summary.md",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalityGraphTests.cs",
+      "src/Edulytics.Services/Mathematics/UaeG11Unit2FunctionQuestions.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-targeted-test-fixtures.json"
+    ],
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalityGraphTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-targeted-test-fixtures.json"
+    ],
+    "note": "Exact cumulative calls across authoring batches are not available; no fabricated count."
+  },
+  "supplementarySourcePages": [
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "physical": "140 (lesson 2-7 review only)",
+      "printed": "118",
+      "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+      "edition": "2018",
+      "term": "T1",
+      "pathway": "General",
+      "sourceLanguage": "ar"
+    },
+    {
+      "book": "T2",
+      "file": "02.pdf",
+      "physical": "131 (lesson 5-7 review only)",
+      "printed": "330",
+      "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+      "edition": "cover 2023–2024; internal 2022–2023",
+      "term": "T2",
+      "pathway": "Applied",
+      "sourceLanguage": "ar"
+    }
+  ],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalityGraphTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-targeted-test-fixtures.json"
+  ],
+  "stageCPartialFamilies": [
+    "uae.g11.unified.u02.l10.linear_boundary",
+    "uae.g11.unified.u02.l10.absolute_boundary",
+    "uae.g11.unified.u02.l10.absolute_regions",
+    "uae.g11.unified.u02.l10.piecewise_membership",
+    "uae.g11.unified.u02.l10.constraint_model",
+    "uae.g11.unified.u01.l06.absolute_interval",
+    "uae.g11.unified.u02.l05.floor_profile",
+    "uae.g11.unified.u02.l01.piecewise_value",
+    "uae.g11.unified.u02.l07.graph_inequality_comparison"
+  ],
+  "canonicalBodySha256": "57780f932146dae44613d7e108cc849c3a9f0dc6e3d1183b5df38759abf0dedb",
+  "nativeWorkedExampleCount": 78,
+  "nativeVisualCount": 68
 }

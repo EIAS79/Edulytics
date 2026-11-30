@@ -1977,7 +1977,14 @@ internal static class UaeG11Unit2FunctionQuestions
     private static string IgRegionPrompt(P p)
     {
         var z=IgRegionData(p);
-        return $"للمتباينة {z.Rule}، اختبر النقاط بالترتيب {string.Join("، ",z.Points.Select(t=>$"({t.X},{t.Y})"))}. اكتب 1 لكل نقطة تحققها و0 خلاف ذلك، مفصولة بفواصل. ارسم المنطقة وبررها مع المعلم.";
+        return $"للمتباينة {z.Rule}، اختبر النقاط بالترتيب {string.Join("، ",z.Points.Select(t=>$"({t.X},{t.Y})"))}. اكتب 1 لكل نقطة تحققها و0 خلاف ذلك، ثم رمز نوع المنطقة: 0 خالية، 1 المستوى كله، 2 شريط، 3 خارج شريط، 4 مستقيم، 5 المستوى دون مستقيم، 6 قطاعان رأسيان، 7 قطاعان أفقيان. افصل القيم بفواصل؛ ارسم وبرر مع المعلم.";
+    }
+    private static int IgRegionClass(P p)
+    {
+        if(p.M==4)return p.O>=2?6:7;
+        if(p.M==2)return p.O>=2?1:0;
+        if(p.M==3)return p.O switch{0=>0,1=>4,2=>5,_=>1};
+        return p.O>=2?3:2;
     }
     private static bool IgRegionMember(P p,long x,long y)
     {
@@ -2056,7 +2063,7 @@ internal static class UaeG11Unit2FunctionQuestions
         return extreme&&IgEqual(q[3],IgBit(Fits(z.Y)));
     }
     private static string IgPrompt(string f,P p)=>f switch{IgLinear=>IgLinePrompt(p),IgAbs=>IgAbsPrompt(p),IgRegions=>IgRegionPrompt(p),IgPiece=>IgPiecePrompt(p),_=>IgContextPrompt(p)};
-    private static string IgSolve(string f,P p)=>f switch{IgLinear=>IgLineSolve(p),IgAbs=>IgAbsSolve(p),IgRegions=>Vec(IgRegionData(p).Points.Select(t=>(long)IgBit(IgRegionMember(p,t.X,t.Y))).ToArray()),IgPiece=>IgPieceSolve(p),_=>IgContextSolve(p)};
+    private static string IgSolve(string f,P p)=>f switch{IgLinear=>IgLineSolve(p),IgAbs=>IgAbsSolve(p),IgRegions=>Vec(IgRegionData(p).Points.Select(t=>(long)IgBit(IgRegionMember(p,t.X,t.Y))).Append(IgRegionClass(p)).ToArray()),IgPiece=>IgPieceSolve(p),_=>IgContextSolve(p)};
     private static bool IgVerify(string f,P p,string raw)
     {
         if(f==IgLinear)return IgLineVerify(p,raw);
@@ -2064,7 +2071,16 @@ internal static class UaeG11Unit2FunctionQuestions
         if(f==IgPiece)return IgPieceVerify(p,raw);
         if(f==IgContext)return IgContextVerify(p,raw);
         var pts=IgRegionData(p).Points;
-        return IgVector(raw,pts.Select(t=>(long)IgBit(IgRegionMember(p,t.X,t.Y))).ToArray());
+        var q=raw.Split(',');if(q.Length!=4)return false;
+        for(int i=0;i<3;i++)
+        {
+            var t=pts[i];long v=p.M switch{0=>t.X-t.Y,1=>t.X+p.B*t.Y,2=>p.A*t.X-t.Y,3=>t.X+t.Y,_=>t.Y};
+            long k=p.M switch{0=>p.A,1=>p.C,2=>-p.C,3=>0,_=>Math.Abs(t.X)};
+            bool member=k<0?p.O>=2:IgCompare(v*v,k*k,p.O);
+            if(!IgEqual(q[i],IgBit(member)))return false;
+        }
+        int cls=p.M switch{4=>p.O>=2?6:7,2=>p.O>=2?1:0,3=>p.O switch{0=>0,1=>4,2=>5,_=>1},_=>p.O>=2?3:2};
+        return IgEqual(q[3],cls);
     }
 
     internal static Item Build(string f,Random random)
