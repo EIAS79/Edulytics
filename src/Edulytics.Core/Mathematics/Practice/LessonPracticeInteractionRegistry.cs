@@ -245,7 +245,7 @@ public static class LessonPracticeInteractionRegistry
             answerType == "contract_defined")
             return LessonPracticeInteractionKind.StructuredEntry;
 
-        if (familyId.StartsWith("uae.g11.unified.u02.", StringComparison.Ordinal) &&
+        if ((familyId.StartsWith("uae.g11.unified.u02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l01.", StringComparison.Ordinal)) &&
             (answerType is "contract_defined" or "exact_interval_or_union" or "enum_text"))
             return LessonPracticeInteractionKind.StructuredEntry;
 
