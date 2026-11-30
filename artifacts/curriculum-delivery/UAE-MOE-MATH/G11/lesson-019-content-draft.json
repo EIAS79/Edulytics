@@ -698,15 +698,17 @@
       ],
       "elementCategory": "lesson_assessment",
       "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود x−y≤4، −x−y≤-2، y≤7، 5x+8y≤46. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=−5x−15y، وحدد مواضع تحققهما إن وجدتا.",
+      "prompt": "مثّل القيود y≥|x−3|−1، y≤7، 5x+8y≤46. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=−5x−15y، وحدد مواضع تحققهما إن وجدتا.",
       "answer": "منطقة محدودة. الرؤوس: (3,-1)، (6,2)، (-5,7)، (-2,7). العظمى: 0 عند (3,-1). الصغرى: -95 عند (-2,7).",
       "steps": [
+        "حوّل شرط القيمة المطلقة إلى حدين خطيين معًا، وارسم شكل V قبل حساب التقاطعات.",
         "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
         "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
         "جدول قيم الهدف: (3,-1) ↦ 0؛ (6,2) ↦ -60؛ (-5,7) ↦ -80؛ (-2,7) ↦ -95.",
         "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
       ],
       "actions": [
+        "تفكيك القيمة المطلقة إلى حدين متلازمين",
         "رسم كل قيد وتحديد المنطقة المشتركة",
         "حل المعادلات الحدية وحصر الرؤوس",
         "التعويض في دالة الهدف",
@@ -938,15 +940,17 @@
       ],
       "elementCategory": "lesson_assessment",
       "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود x−y≤3، −x−y≤3، −y≤1، y≤5، −x≤5، x≤3، x+3y≤12. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=5x+4y، وحدد مواضع تحققهما إن وجدتا.",
+      "prompt": "مثّل القيود y≥|x|−3، −1≤y≤5، −5≤x≤3، x+3y≤12. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=5x+4y، وحدد مواضع تحققهما إن وجدتا.",
       "answer": "منطقة محدودة. الرؤوس: (2,-1)، (3,0)، (-2,-1)، (-5,2)، (-5,5)، (-3,5)، (3,3). العظمى: 27 عند (3,3). الصغرى: -17 عند (-5,2).",
       "steps": [
+        "حوّل شرط القيمة المطلقة إلى حدين خطيين معًا، وارسم شكل V قبل حساب التقاطعات.",
         "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
         "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
         "جدول قيم الهدف: (2,-1) ↦ 6؛ (3,0) ↦ 15؛ (-2,-1) ↦ -14؛ (-5,2) ↦ -17؛ (-5,5) ↦ -5؛ (-3,5) ↦ 5؛ (3,3) ↦ 27.",
         "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
       ],
       "actions": [
+        "تفكيك القيمة المطلقة إلى حدين متلازمين",
         "رسم كل قيد وتحديد المنطقة المشتركة",
         "حل المعادلات الحدية وحصر الرؤوس",
         "التعويض في دالة الهدف",
@@ -1211,6 +1215,901 @@
         113
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q29",
+      "sourceItem": "GT-Q29",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 173,
+          "printedPage": 151
+        },
+        {
+          "book": "T2",
+          "physicalPage": 164,
+          "printedPage": 363
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "إنشاء منطقة بمساحة معلومة",
+      "prompt": "اكتب نظامًا تكون منطقة حله محدودة، مساحتها 24 وحدة مربعة، وتقع في الربع الرابع.",
+      "answer": "1≤x≤7، −6≤y≤−2؛ مساحة المستطيل 6×4=24.",
+      "steps": [
+        "اختر طولًا وعرضًا حاصل ضربهما 24.",
+        "ضع جميع قيم x موجبة وy سالبة ثم اكتب حدود المستطيل."
+      ],
+      "actions": [
+        "إنشاء قيود",
+        "حساب المساحة",
+        "التحقق من الربع"
+      ],
+      "nativeVisuals": [
+        135
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q30",
+      "sourceItem": "GT-Q30",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 173,
+          "printedPage": 151
+        },
+        {
+          "book": "T2",
+          "physicalPage": 164,
+          "printedPage": 363
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مساحة منطقة بقيمة مطلقة",
+      "prompt": "أوجد مساحة المنطقة x≥|y|، y≤−|x|+4، y≥|x|−4.",
+      "answer": "الرؤوس (2,-2)، (4,0)، (2,2)، (0,0)؛ المساحة 8 وحدة مربعة.",
+      "steps": [
+        "حوّل x≥|y| إلى x≥y وx≥−y، فينتج x≥0.",
+        "استبدل |x| بـx، ثم ارسم الحدين المتبقيين وأوجد التقاطعات.",
+        "احسب مساحة المضلع المرتب."
+      ],
+      "actions": [
+        "تفكيك القيمة المطلقة",
+        "إيجاد الرؤوس",
+        "حساب المساحة"
+      ],
+      "nativeVisuals": [
+        136
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q31",
+      "sourceItem": "GT-Q31",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 173,
+          "printedPage": 151
+        },
+        {
+          "book": "T2",
+          "physicalPage": 164,
+          "printedPage": 363
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مقارنة طبيعة مناطق الحل",
+      "prompt": "أي الرسوم الأربعة (أ–د) يختلف عن البقية من حيث المحدودية؟ برر.",
+      "answer": "الرسم ب غير محدود نحو الأسفل؛ الرسوم أ،ج،د مثلثات محدودة.",
+      "steps": [
+        "افحص امتداد التظليل خارج النافذة.",
+        "في ب، كل نقطة (0,−t) حيث t≥0 تحقق القيود؛ أما البقية فتحدها ثلاثة أضلاع."
+      ],
+      "actions": [
+        "قراءة الرسوم الأربعة",
+        "تمييز المحدودية",
+        "تبرير اتجاه الامتداد"
+      ],
+      "nativeVisuals": [
+        137,
+        138,
+        139,
+        140
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q32",
+      "sourceItem": "GT-Q32",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 173,
+          "printedPage": 151
+        },
+        {
+          "book": "T2",
+          "physicalPage": 164,
+          "printedPage": 363
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استدلال حول المناطق غير المحدودة",
+      "prompt": "هل يستحيل أن تحتوي منطقة غير محدودة على قيمتين عظمى وصغرى لدالة هدف خطية؟",
+      "answer": "العبارة غير صحيحة؛ 0≤x≤5، y≥0، والهدف f=x له صغرى 0 وعظمى 5، رغم امتداد y بلا حد.",
+      "steps": [
+        "اختر شريطًا غير محدود رأسيًا.",
+        "اجعل الهدف يعتمد على x فقط، فتظل قيمه محصورة."
+      ],
+      "actions": [
+        "تقديم مثال مضاد",
+        "تمييز منطقة الحل عن مدى الهدف"
+      ],
+      "nativeVisuals": [
+        141
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q33",
+      "sourceItem": "GT-Q33",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 173,
+          "printedPage": 151
+        },
+        {
+          "book": "T2",
+          "physicalPage": 164,
+          "printedPage": 363
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "تفسير تعدد الحلول المثلى",
+      "prompt": "إذا حققت نقطتان مختلفتان (1,5)،(7,2) القيمة العظمى نفسها للدالة f=2x+4y على مضلع حل محدب، فهل يمكن أن تكونا وحدهما النقطتين المثليين؟",
+      "answer": "لا؛ القيمة 22 عندهما، وكل نقطة من القطعة بينهما تحقق القيود وقيمة الهدف نفسها 22.",
+      "steps": [
+        "احسب قيمة الهدف عند النقطتين.",
+        "بسبب تحدب تقاطع أنصاف المستويات، كل تركيب محدب للنقطتين ممكن.",
+        "خطية الهدف تجعله ثابتًا على القطعة."
+      ],
+      "actions": [
+        "حساب الهدف",
+        "إثبات الحلول المثلى المتعددة"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q34",
+      "sourceItem": "GT-Q34",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "اختيار نظام من مسألة أجور",
+      "prompt": "عمل طالب 120 ساعة بين وظيفتين؛ أجر الأولى 8 والثانية 12 AED، ومجموع الأجر 1200. إذا كانت x ساعات الأولى وy ساعات الثانية، اختر النظام: أ) x+y=120 و8x+12y=1200؛ ب) x+y=1200 و8x+12y=120؛ ج) x+y=120 و12x+8y=1200؛ د) 8x+12y=120 فقط.",
+      "answer": "أ؛ x=60، y=60.",
+      "steps": [
+        "عرّف x ساعات الأولى وy الثانية، ثم اكتب قيد الوقت والأجر.",
+        "اطرح 8(x+y)=960 من قيد الأجر."
+      ],
+      "actions": [
+        "اختيار النظام",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q35",
+      "sourceItem": "GT-Q35",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "حساب نسبة الإكرامية",
+      "prompt": "فاتورة 80 AED وتضاف إكرامية 15%. ما الإجمالي؟",
+      "answer": "92 AED.",
+      "steps": [
+        "الإكرامية 80×0.15=12.",
+        "أضفها إلى الفاتورة."
+      ],
+      "actions": [
+        "حساب النسبة",
+        "حساب الإجمالي"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q36",
+      "sourceItem": "GT-Q36",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "احتمال حدثين مستقلين",
+      "prompt": "اختيار حرف من 20 بطاقة متساوية الاحتمال عليها حرف واحد محدد، ثم رمي حجر أرقام 1–6. ما احتمال الحرف المحدد ورقم زوجي؟",
+      "answer": "(1/20)(3/6)=1/40.",
+      "steps": [
+        "احسب احتمال كل حدث.",
+        "اضرب لاحتمال الحدثين المستقلين."
+      ],
+      "actions": [
+        "حساب احتمالين",
+        "قاعدة الضرب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q37",
+      "sourceItem": "GT-Q37",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "العلاقة بين مستقيمين",
+      "prompt": "ما العلاقة بين y=2x−3 و3y=6x+9؟",
+      "answer": "متوازيان مختلفان؛ الميل 2 في كليهما والمقطعان −3 و3.",
+      "steps": [
+        "اعزل y في المعادلة الثانية.",
+        "قارن الميل والمقطع."
+      ],
+      "actions": [
+        "إعادة ترتيب المعادلة",
+        "تصنيف المستقيمين"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q38",
+      "sourceItem": "GT-Q38",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة أنظمة المتباينات",
+      "prompt": "حل النظام بيانيًا: 2x+y≥4، 3x−y≥1.",
+      "answer": "فوق y=4−2x وتحت y=3x−1، والحدان مشمولان.",
+      "steps": [
+        "ارسم الحدين، متصلين للضعيف ومتقطعين للصارم.",
+        "حدد جهة كل قيد ثم التقاطع."
+      ],
+      "actions": [
+        "رسم الحدود",
+        "تحديد التقاطع"
+      ],
+      "nativeVisuals": [
+        142
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q39",
+      "sourceItem": "GT-Q39",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة أنظمة المتباينات",
+      "prompt": "حل النظام بيانيًا: 2x−y<5، 2y−x<−4.",
+      "answer": "فوق y=2x−5 وتحت y=x/2−2، والحدان مستبعدان.",
+      "steps": [
+        "ارسم الحدين، متصلين للضعيف ومتقطعين للصارم.",
+        "حدد جهة كل قيد ثم التقاطع."
+      ],
+      "actions": [
+        "رسم الحدود",
+        "تحديد التقاطع"
+      ],
+      "nativeVisuals": [
+        143
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q40",
+      "sourceItem": "GT-Q40",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة أنظمة المتباينات",
+      "prompt": "حل النظام بيانيًا: 2y≤x−6، 3y≥2x−3.",
+      "answer": "تحت y=x/2−3 وفوق y=2x/3−1؛ الحدّان مشمولان.",
+      "steps": [
+        "ارسم الحدين، متصلين للضعيف ومتقطعين للصارم.",
+        "حدد جهة كل قيد ثم التقاطع."
+      ],
+      "actions": [
+        "رسم الحدود",
+        "تحديد التقاطع"
+      ],
+      "nativeVisuals": [
+        144
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q41",
+      "sourceItem": "GT-Q41",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة نظام معادلتين في سياق",
+      "prompt": "اشترى فريق x قبعة وy قميصًا؛ في العام الأول 6 AED للقبعة و14 للقميص بإجمالي 248، وفي العام الثاني 8 و16 لنفس الكميات بإجمالي 304. كم اشترى من كل نوع؟",
+      "answer": "6x+14y=248، 8x+16y=304؛ x=18، y=10.",
+      "steps": [
+        "بسّط المعادلتين إلى 3x+7y=124 وx+2y=38.",
+        "عوّض x=38−2y، فينتج y=10 ثم x=18."
+      ],
+      "actions": [
+        "نمذجة الأسعار",
+        "حل النظام",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q42",
+      "sourceItem": "GT-Q42",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة معادلة مستقيم من نقطتين",
+      "prompt": "اكتب معادلة المستقيم المار بالنقطتين (1,4) و(5,-4) بصيغة الميل والمقطع.",
+      "answer": "y=−2x+6",
+      "steps": [
+        "احسب m=(y₂−y₁)/(x₂−x₁).",
+        "عوّض نقطة في y=mx+b لإيجاد b."
+      ],
+      "actions": [
+        "حساب الميل",
+        "إيجاد المقطع",
+        "كتابة المعادلة"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q43",
+      "sourceItem": "GT-Q43",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة معادلة مستقيم من نقطتين",
+      "prompt": "اكتب معادلة المستقيم المار بالنقطتين (-2,5) و(4,2) بصيغة الميل والمقطع.",
+      "answer": "y=−x/2+4",
+      "steps": [
+        "احسب m=(y₂−y₁)/(x₂−x₁).",
+        "عوّض نقطة في y=mx+b لإيجاد b."
+      ],
+      "actions": [
+        "حساب الميل",
+        "إيجاد المقطع",
+        "كتابة المعادلة"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q44",
+      "sourceItem": "GT-Q44",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مقطعي مستقيم",
+      "prompt": "أوجد المقطعين ثم مثّل 3x+(2)y=12 بيانيًا.",
+      "answer": "المقطع الأفقي (4,0)، والرأسي (0,6).",
+      "steps": [
+        "ضع y=0 ثم x=0.",
+        "ارسم المستقيم من نقطتين؛ إذا كان المقطعان متطابقين فاختر نقطة أخرى."
+      ],
+      "actions": [
+        "حساب المقطعين",
+        "التمثيل البياني"
+      ],
+      "nativeVisuals": [
+        145
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q45",
+      "sourceItem": "GT-Q45",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مقطعي مستقيم",
+      "prompt": "أوجد المقطعين ثم مثّل 3x+(-4)y=12 بيانيًا.",
+      "answer": "المقطع الأفقي (4,0)، والرأسي (0,-3).",
+      "steps": [
+        "ضع y=0 ثم x=0.",
+        "ارسم المستقيم من نقطتين؛ إذا كان المقطعان متطابقين فاختر نقطة أخرى."
+      ],
+      "actions": [
+        "حساب المقطعين",
+        "التمثيل البياني"
+      ],
+      "nativeVisuals": [
+        146
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q46",
+      "sourceItem": "GT-Q46",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مقطعي مستقيم",
+      "prompt": "أوجد المقطعين ثم مثّل 2x+(-3)y=6 بيانيًا.",
+      "answer": "المقطع الأفقي (3,0)، والرأسي (0,-2).",
+      "steps": [
+        "ضع y=0 ثم x=0.",
+        "ارسم المستقيم من نقطتين؛ إذا كان المقطعان متطابقين فاختر نقطة أخرى."
+      ],
+      "actions": [
+        "حساب المقطعين",
+        "التمثيل البياني"
+      ],
+      "nativeVisuals": [
+        147
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q47",
+      "sourceItem": "GT-Q47",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مقطعي مستقيم",
+      "prompt": "أوجد المقطعين ثم مثّل 4x+(5)y=20 بيانيًا.",
+      "answer": "المقطع الأفقي (5,0)، والرأسي (0,4).",
+      "steps": [
+        "ضع y=0 ثم x=0.",
+        "ارسم المستقيم من نقطتين؛ إذا كان المقطعان متطابقين فاختر نقطة أخرى."
+      ],
+      "actions": [
+        "حساب المقطعين",
+        "التمثيل البياني"
+      ],
+      "nativeVisuals": [
+        148
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q48",
+      "sourceItem": "GT-Q48",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مقطعي مستقيم",
+      "prompt": "أوجد المقطعين ثم مثّل 1x+(-1)y=0 بيانيًا.",
+      "answer": "المقطع الأفقي (0,0)، والرأسي (0,0).",
+      "steps": [
+        "ضع y=0 ثم x=0.",
+        "ارسم المستقيم من نقطتين؛ إذا كان المقطعان متطابقين فاختر نقطة أخرى."
+      ],
+      "actions": [
+        "حساب المقطعين",
+        "التمثيل البياني"
+      ],
+      "nativeVisuals": [
+        149
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q49",
+      "sourceItem": "GT-Q49",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مقطعي مستقيم",
+      "prompt": "أوجد المقطعين ثم مثّل 3x+(-1)y=2 بيانيًا.",
+      "answer": "المقطع الأفقي (0.66666667,0)، والرأسي (0,-2).",
+      "steps": [
+        "ضع y=0 ثم x=0.",
+        "ارسم المستقيم من نقطتين؛ إذا كان المقطعان متطابقين فاختر نقطة أخرى."
+      ],
+      "actions": [
+        "حساب المقطعين",
+        "التمثيل البياني"
+      ],
+      "nativeVisuals": [
+        150
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q50",
+      "sourceItem": "GT-Q50",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تقييم تعبير متعدد المتغيرات",
+      "prompt": "إذا x=2، y=−3، z=5 فأوجد 1x+(1)y+(1)z.",
+      "answer": "4",
+      "steps": [
+        "عوّض القيم الثلاث مع مراعاة إشاراتها، ثم اجمع الحدود."
+      ],
+      "actions": [
+        "تعويض المتغيرات",
+        "الحساب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q51",
+      "sourceItem": "GT-Q51",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تقييم تعبير متعدد المتغيرات",
+      "prompt": "إذا x=2، y=−3، z=5 فأوجد 3x+(-1)y+(2)z.",
+      "answer": "19",
+      "steps": [
+        "عوّض القيم الثلاث مع مراعاة إشاراتها، ثم اجمع الحدود."
+      ],
+      "actions": [
+        "تعويض المتغيرات",
+        "الحساب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q52",
+      "sourceItem": "GT-Q52",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تقييم تعبير متعدد المتغيرات",
+      "prompt": "إذا x=2، y=−3، z=5 فأوجد -1x+(2)y+(-3)z.",
+      "answer": "-23",
+      "steps": [
+        "عوّض القيم الثلاث مع مراعاة إشاراتها، ثم اجمع الحدود."
+      ],
+      "actions": [
+        "تعويض المتغيرات",
+        "الحساب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q53",
+      "sourceItem": "GT-Q53",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تقييم تعبير متعدد المتغيرات",
+      "prompt": "إذا x=2، y=−3، z=5 فأوجد 4x+(1)y+(-2)z.",
+      "answer": "-5",
+      "steps": [
+        "عوّض القيم الثلاث مع مراعاة إشاراتها، ثم اجمع الحدود."
+      ],
+      "actions": [
+        "تعويض المتغيرات",
+        "الحساب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q54",
+      "sourceItem": "GT-Q54",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تقييم تعبير متعدد المتغيرات",
+      "prompt": "إذا x=2، y=−3، z=5 فأوجد 5x+(-2)y+(3)z.",
+      "answer": "31",
+      "steps": [
+        "عوّض القيم الثلاث مع مراعاة إشاراتها، ثم اجمع الحدود."
+      ],
+      "actions": [
+        "تعويض المتغيرات",
+        "الحساب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-GT-Q55",
+      "sourceItem": "GT-Q55",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 174,
+          "printedPage": 152
+        },
+        {
+          "book": "T2",
+          "physicalPage": 165,
+          "printedPage": 364
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تقييم تعبير متعدد المتغيرات",
+      "prompt": "إذا x=2، y=−3، z=5 فأوجد -3x+(-4)y+(2)z.",
+      "answer": "16",
+      "steps": [
+        "عوّض القيم الثلاث مع مراعاة إشاراتها، ثم اجمع الحدود."
+      ],
+      "actions": [
+        "تعويض المتغيرات",
+        "الحساب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
       "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
     },
@@ -1943,6 +2842,372 @@
       "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
     },
     {
+      "sourceElementId": "G11-019-M1-Q19",
+      "sourceItem": "M1-Q19",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استنتاج معامل دالة الهدف من رأس أمثل",
+      "prompt": "تحت القيود x≥0، y≥1، y≤x+1، x+y≤9، أوجد جميع قيم a التي تجعل للدالة f=−4x+ay قيمة عظمى عند الرأس (0,1).",
+      "answer": "a≤4؛ عند المساواة الحدية قد تشترك رؤوس أخرى في العظمى.",
+      "steps": [
+        "الرؤوس (0,1)،(4,5)،(8,1).",
+        "قارن قيمة الهدف عند الرأس المطلوب بقيمه عند كل رأس آخر.",
+        "a≥−32+a تلقائيًا، وa≥−16+5a ⇒ a≤4.",
+        "خذ تقاطع الشروط."
+      ],
+      "actions": [
+        "تقييم الهدف رمزيًا عند الرؤوس",
+        "إنشاء متباينات في المعامل",
+        "تحديد مجموعة قيم المعامل"
+      ],
+      "nativeVisuals": [
+        151
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q20",
+      "sourceItem": "M1-Q20",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استنتاج معامل دالة الهدف من رأس أمثل",
+      "prompt": "تحت القيود x≥0، y≥1، y≤x+1، x+y≤9، أوجد جميع قيم a التي تجعل للدالة f=−4x+ay قيمة عظمى عند الرأس (4,5).",
+      "answer": "a≥4؛ عند المساواة الحدية قد تشترك رؤوس أخرى في العظمى.",
+      "steps": [
+        "الرؤوس (0,1)،(4,5)،(8,1).",
+        "قارن قيمة الهدف عند الرأس المطلوب بقيمه عند كل رأس آخر.",
+        "−16+5a≥a ⇒ a≥4، و−16+5a≥−32+a ⇒ a≥−4.",
+        "خذ تقاطع الشروط."
+      ],
+      "actions": [
+        "تقييم الهدف رمزيًا عند الرؤوس",
+        "إنشاء متباينات في المعامل",
+        "تحديد مجموعة قيم المعامل"
+      ],
+      "nativeVisuals": [
+        151
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q21",
+      "sourceItem": "M1-Q21",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استنتاج معامل دالة الهدف من رأس أمثل",
+      "prompt": "تحت القيود x≥0، y≥1، y≤x+1، x+y≤9، أوجد جميع قيم a التي تجعل للدالة f=x−ay قيمة عظمى عند الرأس (4,5).",
+      "answer": "a≤−1؛ عند المساواة الحدية قد تشترك رؤوس أخرى في العظمى.",
+      "steps": [
+        "الرؤوس (0,1)،(4,5)،(8,1).",
+        "قارن قيمة الهدف عند الرأس المطلوب بقيمه عند كل رأس آخر.",
+        "4−5a≥−a ⇒ a≤1، و4−5a≥8−a ⇒ a≤−1.",
+        "خذ تقاطع الشروط."
+      ],
+      "actions": [
+        "تقييم الهدف رمزيًا عند الرؤوس",
+        "إنشاء متباينات في المعامل",
+        "تحديد مجموعة قيم المعامل"
+      ],
+      "nativeVisuals": [
+        151
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q22",
+      "sourceItem": "M1-Q22",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استنتاج معامل دالة الهدف من رأس أمثل",
+      "prompt": "تحت القيود x≥0، y≥1، y≤x+1، x+y≤9، أوجد جميع قيم a التي تجعل للدالة f=x−ay قيمة عظمى عند الرأس (8,1).",
+      "answer": "a≥−1؛ عند المساواة الحدية قد تشترك رؤوس أخرى في العظمى.",
+      "steps": [
+        "الرؤوس (0,1)،(4,5)،(8,1).",
+        "قارن قيمة الهدف عند الرأس المطلوب بقيمه عند كل رأس آخر.",
+        "8−a≥−a دائمًا، و8−a≥4−5a ⇒ a≥−1.",
+        "خذ تقاطع الشروط."
+      ],
+      "actions": [
+        "تقييم الهدف رمزيًا عند الرؤوس",
+        "إنشاء متباينات في المعامل",
+        "تحديد مجموعة قيم المعامل"
+      ],
+      "nativeVisuals": [
+        151
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q23",
+      "sourceItem": "M1-Q23",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استنتاج معامل دالة الهدف من رأس أمثل",
+      "prompt": "تحت القيود x≥0، y≥1، y≤x+1، x+y≤9، أوجد جميع قيم a التي تجعل للدالة f=ax+4y قيمة عظمى عند الرأس (8,1).",
+      "answer": "a≥4؛ عند المساواة الحدية قد تشترك رؤوس أخرى في العظمى.",
+      "steps": [
+        "الرؤوس (0,1)،(4,5)،(8,1).",
+        "قارن قيمة الهدف عند الرأس المطلوب بقيمه عند كل رأس آخر.",
+        "8a+4≥4 ⇒ a≥0، و8a+4≥4a+20 ⇒ a≥4.",
+        "خذ تقاطع الشروط."
+      ],
+      "actions": [
+        "تقييم الهدف رمزيًا عند الرؤوس",
+        "إنشاء متباينات في المعامل",
+        "تحديد مجموعة قيم المعامل"
+      ],
+      "nativeVisuals": [
+        151
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q24",
+      "sourceItem": "M1-Q24",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استنتاج معامل دالة الهدف من رأس أمثل",
+      "prompt": "تحت القيود x≥0، y≥1، y≤x+1، x+y≤9، أوجد جميع قيم a التي تجعل للدالة f=ax−3y قيمة عظمى عند الرأس (0,1).",
+      "answer": "a≤0؛ عند المساواة الحدية قد تشترك رؤوس أخرى في العظمى.",
+      "steps": [
+        "الرؤوس (0,1)،(4,5)،(8,1).",
+        "قارن قيمة الهدف عند الرأس المطلوب بقيمه عند كل رأس آخر.",
+        "−3≥8a−3 ⇒ a≤0، و−3≥4a−15 ⇒ a≤3.",
+        "خذ تقاطع الشروط."
+      ],
+      "actions": [
+        "تقييم الهدف رمزيًا عند الرؤوس",
+        "إنشاء متباينات في المعامل",
+        "تحديد مجموعة قيم المعامل"
+      ],
+      "nativeVisuals": [
+        151
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q25",
+      "sourceItem": "M1-Q25",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "إنشاء دالة هدف تحقق الأمثل عند رأس محدد",
+      "prompt": "من الرسم اقترح دالة هدف خطية تحقق قيمة صغرى عند الرأس A.",
+      "answer": "مثال f=1x+(-1)y؛ القيمة صغرى -5 عند A. توجد اختيارات أخرى.",
+      "steps": [
+        "اقرأ إحداثيات الرؤوس A–D.",
+        "اختر معاملي الهدف بحيث يكون الرأس المطلوب في الاتجاه الأمثل.",
+        "قيم الهدف بالترتيب A–D: -5، -2، 6، 0؛ قارنها."
+      ],
+      "actions": [
+        "قراءة الرؤوس",
+        "إنشاء هدف خطي",
+        "التحقق عند جميع الرؤوس"
+      ],
+      "nativeVisuals": [
+        152
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q26",
+      "sourceItem": "M1-Q26",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "إنشاء دالة هدف تحقق الأمثل عند رأس محدد",
+      "prompt": "من الرسم اقترح دالة هدف خطية تحقق قيمة عظمى عند الرأس C.",
+      "answer": "مثال f=1x+(-2)y؛ القيمة عظمى 4 عند C. توجد اختيارات أخرى.",
+      "steps": [
+        "اقرأ إحداثيات الرؤوس A–D.",
+        "اختر معاملي الهدف بحيث يكون الرأس المطلوب في الاتجاه الأمثل.",
+        "قيم الهدف بالترتيب A–D: -12، 1، 4، -4؛ قارنها."
+      ],
+      "actions": [
+        "قراءة الرؤوس",
+        "إنشاء هدف خطي",
+        "التحقق عند جميع الرؤوس"
+      ],
+      "nativeVisuals": [
+        153
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q27",
+      "sourceItem": "M1-Q27",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "إنشاء دالة هدف تحقق الأمثل عند رأس محدد",
+      "prompt": "من الرسم اقترح دالة هدف خطية تحقق قيمة عظمى عند الرأس B.",
+      "answer": "مثال f=-1x+(2)y؛ القيمة عظمى 12 عند B. توجد اختيارات أخرى.",
+      "steps": [
+        "اقرأ إحداثيات الرؤوس A–D.",
+        "اختر معاملي الهدف بحيث يكون الرأس المطلوب في الاتجاه الأمثل.",
+        "قيم الهدف بالترتيب A–D: 10، 12، 6، 3؛ قارنها."
+      ],
+      "actions": [
+        "قراءة الرؤوس",
+        "إنشاء هدف خطي",
+        "التحقق عند جميع الرؤوس"
+      ],
+      "nativeVisuals": [
+        154
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q28",
+      "sourceItem": "M1-Q28",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "إنشاء دالة هدف تحقق الأمثل عند رأس محدد",
+      "prompt": "من الرسم اقترح دالة هدف خطية تحقق قيمة صغرى عند الرأس D.",
+      "answer": "مثال f=0x+(1)y؛ القيمة صغرى 1 عند D. توجد اختيارات أخرى.",
+      "steps": [
+        "اقرأ إحداثيات الرؤوس A–D.",
+        "اختر معاملي الهدف بحيث يكون الرأس المطلوب في الاتجاه الأمثل.",
+        "قيم الهدف بالترتيب A–D: 4، 7، 2، 1؛ قارنها."
+      ],
+      "actions": [
+        "قراءة الرؤوس",
+        "إنشاء هدف خطي",
+        "التحقق عند جميع الرؤوس"
+      ],
+      "nativeVisuals": [
+        155
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
       "sourceElementId": "G11-019-M1-Q29",
       "sourceItem": "M1-Q29",
       "sourceLocations": [
@@ -1981,6 +3246,871 @@
         133
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q30",
+      "sourceItem": "M1-Q30",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "أمثلية بحدود تربيعية وخطية",
+      "prompt": "أوجد عظمى وصغرى f=4x−8y تحت y≥x²−4، y≤−x²+4، y≤2−x.",
+      "answer": "العظمى 65/2 عند (1/4,−63/16)، والصغرى −28 عند (−1,3).",
+      "steps": [
+        "المجال الممكن −2≤x≤2؛ عند تثبيت x تزيد f عندما تقل y.",
+        "للعظمى عوّض y=x²−4، فينتج −8x²+4x+32، رأسه عند x=1/4.",
+        "للصغرى استعمل الحد العلوي الأصغر: القطع العلوي على [−2,−1] والخط على [−1,2]؛ افحص القيم الطرفية والنقاط الحرجة، فتكون −28."
+      ],
+      "actions": [
+        "تحديد حدود المنطقة",
+        "اختزال الهدف على الحدود",
+        "إيجاد رأس دالة تربيعية",
+        "مقارنة القيم"
+      ],
+      "nativeVisuals": [
+        156
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q31",
+      "sourceItem": "M1-Q31",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "أمثلية بحدود تربيعية وخطية",
+      "prompt": "أوجد عظمى وصغرى f=−2x+5y تحت y≥x²−4، y≤−x²+4، y≤x+2.",
+      "answer": "العظمى 13 عند (1,3)، والصغرى −101/5 عند (1/5,−99/25).",
+      "steps": [
+        "عند تثبيت x تزيد f مع y.",
+        "للصغرى استخدم y=x²−4؛ رأس 5x²−2x−20 عند x=1/5.",
+        "للعظمى الحد y=x+2 على [−2,1] ثم y=4−x² على [1,2]؛ قارن 3x+10 و−5x²−2x+20 على مجاليهما."
+      ],
+      "actions": [
+        "اختزال الهدف",
+        "تحديد المجال",
+        "إيجاد النقطة الحرجة",
+        "مقارنة القيم"
+      ],
+      "nativeVisuals": [
+        157
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q32",
+      "sourceItem": "M1-Q32",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مساحة مضلع محدد بقيود خطية",
+      "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود -1x+(0)y≤0، 1x+(0)y≤10، 1x+(3)y≤33، 2x+(-3)y≤-3، -3x+(-1)y≤-7.",
+      "answer": "الرؤوس (1.63636364,2.09090909)، (10,7.66666667)، (0,11)، (0,7) (التقريب العشري عند الحاجة)؛ المساحة ≈ 45.09090909 وحدة مربعة.",
+      "steps": [
+        "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+      ],
+      "actions": [
+        "إيجاد الرؤوس",
+        "التحقق في القيود",
+        "حساب مساحة مضلع"
+      ],
+      "nativeVisuals": [
+        158
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q33",
+      "sourceItem": "M1-Q33",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مساحة مضلع محدد بقيود خطية",
+      "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود 0x+(1)y≤8، -1x+(0)y≤-1، 1x+(-1)y≤4، 2x+(1)y≤20، 3x+(2)y≤18.",
+      "answer": "الرؤوس (1,-3)، (5.2,1.2)، (1,7.5) (التقريب العشري عند الحاجة)؛ المساحة ≈ 22.05 وحدة مربعة.",
+      "steps": [
+        "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+      ],
+      "actions": [
+        "إيجاد الرؤوس",
+        "التحقق في القيود",
+        "حساب مساحة مضلع"
+      ],
+      "nativeVisuals": [
+        159
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q34",
+      "sourceItem": "M1-Q34",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مساحة مضلع محدد بقيود خطية",
+      "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود -1x+(0)y≤0، 1x+(-2)y≤0، -2x+(-1)y≤-4، -2x+(3)y≤15، 1x+(2)y≤18.",
+      "answer": "الرؤوس (0,4)، (1.6,0.8)، (9,4.5)، (3.42857143,7.28571429)، (0,5) (التقريب العشري عند الحاجة)؛ المساحة ≈ 30.44285714 وحدة مربعة.",
+      "steps": [
+        "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+      ],
+      "actions": [
+        "إيجاد الرؤوس",
+        "التحقق في القيود",
+        "حساب مساحة مضلع"
+      ],
+      "nativeVisuals": [
+        160
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q35",
+      "sourceItem": "M1-Q35",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "مساحة مضلع محدد بقيود خطية",
+      "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود 1x+(0)y≤9، 1x+(1)y≤12، 1x+(-2)y≤8، -1x+(3)y≤18، -3x+(-1)y≤-5.",
+      "answer": "الرؤوس (2.57142857,-2.71428571)، (9,0.5)، (9,3)، (4.5,7.5)، (-0.3,5.9) (التقريب العشري عند الحاجة)؛ المساحة ≈ 58.32857143 وحدة مربعة.",
+      "steps": [
+        "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+      ],
+      "actions": [
+        "إيجاد الرؤوس",
+        "التحقق في القيود",
+        "حساب مساحة مضلع"
+      ],
+      "nativeVisuals": [
+        161
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q36",
+      "sourceItem": "M1-Q36",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استنتاج قيود من مضلع",
+      "prompt": "استنتج نظام متباينات يحدد المضلع المعطى رؤوسه A(−3,3)، B(7,1)، C(5,−8)، D(−5,−5).",
+      "answer": "2x+(10)y≤24، 9x+(-2)y≤61، -3x+(-10)y≤65، -8x+(2)y≤30.",
+      "steps": [
+        "لكل ضلع اكتب المعادلة المارة بنقطتي نهايته.",
+        "اختر اتجاه المتباينة باختبار نقطة داخل المضلع.",
+        "تحقق من أن جميع الرؤوس تحقق القيود الأربعة."
+      ],
+      "actions": [
+        "قراءة الرؤوس",
+        "كتابة معادلات الأضلاع",
+        "اختيار الاتجاهات والتحقق"
+      ],
+      "nativeVisuals": [
+        162
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q37",
+      "sourceItem": "M1-Q37",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استدلال حول إشارة قيمة الهدف",
+      "prompt": "هل وجود منطقة الحل بالكامل في الربع الأول يضمن قيمة عظمى موجبة للدالة P=ax+by؟",
+      "answer": "لا. مثلًا 1≤x≤2 و1≤y≤2 مع P=−x−y يعطي عظمى −2؛ وإذا a,b>0 وكانت المنطقة غير محدودة فقد لا توجد عظمى أصلًا. الشرط وحده غير كافٍ.",
+      "steps": [
+        "افصل إشارة المعاملات عن موقع المنطقة.",
+        "أعط مثالًا مضادًا، ثم ناقش ضرورة المحدودية في حالة هدف متزايد."
+      ],
+      "actions": [
+        "تقييم الادعاء",
+        "تقديم مثال مضاد"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q38",
+      "sourceItem": "M1-Q38",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "أمثلية مع ستة قيود",
+      "prompt": "أوجد العظمى والصغرى للدالة f=−6x+3y تحت 0x+(-1)y≤-2، -3x+(-2)y≤-10، -2x+(5)y≤40، 1x+(-1)y≤4، -5x+(4)y≤24، 2x+(1)y≤24.",
+      "answer": "الرؤوس (-0.36363636,5.54545455)، (2,2)، (6,2)، (9.33333333,5.33333333)، (6.66666667,10.66666667)، (2.35294118,8.94117647)؛ العظمى 18.81818182 عند (-0.36363636,5.54545455) والصغرى -40 عند (9.33333333,5.33333333).",
+      "steps": [
+        "احسب تقاطعات الحدود وتحقق من جميع القيود.",
+        "قيم الهدف بالترتيب: 18.81818182، -6، -30، -40، -8، 12.70588235؛ قارنها."
+      ],
+      "actions": [
+        "رسم ستة قيود",
+        "حصر الرؤوس",
+        "تقييم الهدف",
+        "المقارنة"
+      ],
+      "nativeVisuals": [
+        163
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q39",
+      "sourceItem": "M1-Q39",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "إنشاء مسألة برمجة خطية من الحياة",
+      "prompt": "ابتكر مسألة تتضمن أربعة قيود على الأقل ودالة هدف؛ ارسم منطقة الحل وأوجد الأمثل.",
+      "answer": "مثال: متجر ينتج x حزمًا من النوع الأول وy من الثاني، مجموعهما ≤10 والمواد 2x+y≤16؛ x,y≥0. الربح f=5x+4y. العظمى 46 عند (6,4).",
+      "steps": [
+        "اكتب القيود الأربع ودالة الهدف من القصة.",
+        "الرؤوس (0,0)، (8,0)، (6,4)، (0,10) وقيم الهدف 0، 40، 46، 40.",
+        "اختر (6,4)، وهو حل صحيح."
+      ],
+      "actions": [
+        "إنشاء سياق",
+        "كتابة أربعة قيود وهدف",
+        "الرسم",
+        "حل المسألة"
+      ],
+      "nativeVisuals": [
+        164
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q40",
+      "sourceItem": "M1-Q40",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 338,
+          "printedPage": 319
+        },
+        {
+          "book": "M4",
+          "physicalPage": 338,
+          "printedPage": 319
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "استدلال حول عدم وجود الأمثل",
+      "prompt": "هل يمكن ألا توجد قيمة عظمى ولا صغرى لمسألة برمجة خطية؟",
+      "answer": "نعم؛ في y≥0 مع f=x، يمكن زيادة x أو إنقاصه بلا حد مع ثبات y. كذلك عند خلو منطقة الحل لا يوجد حل أمثل.",
+      "steps": [
+        "أعط منطقة غير محدودة واتجاهين ممكنين.",
+        "تحقق أن الهدف يتغير في اتجاهين متعاكسين."
+      ],
+      "actions": [
+        "بناء مثال",
+        "تبرير عدم وجود الحدين"
+      ],
+      "nativeVisuals": [
+        165
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q41",
+      "sourceItem": "M1-Q41",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تحليل الكسور الجزئية",
+      "prompt": "حلل التعبير إلى كسور جزئية: (7y+1)/((y+1)(y−2)).",
+      "answer": "2/(y+1)+5/(y−2)",
+      "steps": [
+        "اكتب كسرًا ذا بسط ثابت لكل عامل خطي، ثم وحّد المقامات وقارن المعاملات.",
+        "2(y−2)+5(y+1)=7y+1؛ تستبعد أصفار المقام الأصلي."
+      ],
+      "actions": [
+        "تحليل المقام",
+        "حل معاملات البسط",
+        "التحقق والمجال"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q42",
+      "sourceItem": "M1-Q42",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تحليل الكسور الجزئية",
+      "prompt": "حلل التعبير إلى كسور جزئية: (x−4)/(x(x−3)).",
+      "answer": "4/(3x)−1/(3(x−3))",
+      "steps": [
+        "اكتب كسرًا ذا بسط ثابت لكل عامل خطي، ثم وحّد المقامات وقارن المعاملات.",
+        "(4/3)(x−3)−x/3=x−4؛ تستبعد أصفار المقام الأصلي."
+      ],
+      "actions": [
+        "تحليل المقام",
+        "حل معاملات البسط",
+        "التحقق والمجال"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q43",
+      "sourceItem": "M1-Q43",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تحليل الكسور الجزئية",
+      "prompt": "حلل التعبير إلى كسور جزئية: (6m+2)/(m²−1).",
+      "answer": "2/(m+1)+4/(m−1)",
+      "steps": [
+        "اكتب كسرًا ذا بسط ثابت لكل عامل خطي، ثم وحّد المقامات وقارن المعاملات.",
+        "2(m−1)+4(m+1)=6m+2؛ تستبعد أصفار المقام الأصلي."
+      ],
+      "actions": [
+        "تحليل المقام",
+        "حل معاملات البسط",
+        "التحقق والمجال"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q44",
+      "sourceItem": "M1-Q44",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة تحليل الكسور الجزئية",
+      "prompt": "حلل التعبير إلى كسور جزئية: (−3y)/((2y−1)(y−1)).",
+      "answer": "3/(2y−1)−3/(y−1)",
+      "steps": [
+        "اكتب كسرًا ذا بسط ثابت لكل عامل خطي، ثم وحّد المقامات وقارن المعاملات.",
+        "3(y−1)−3(2y−1)=−3y؛ تستبعد أصفار المقام الأصلي."
+      ],
+      "actions": [
+        "تحليل المقام",
+        "حل معاملات البسط",
+        "التحقق والمجال"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q45",
+      "sourceItem": "M1-Q45",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة نظام معادلتين في سياق",
+      "prompt": "تستهلك أربع جولات من كل لعبة 40 نقطة، وخمس جولات من الأولى وثلاث من الثانية 44 نقطة. أوجد تكلفة الجولة من كل لعبة.",
+      "answer": "4x+4y=40، 5x+3y=44؛ x=7، y=3.",
+      "steps": [
+        "من الأولى x+y=10.",
+        "عوّض y=10−x في الثانية: 2x=14.",
+        "تحقق: 4×7+4×3=40 و5×7+3×3=44."
+      ],
+      "actions": [
+        "تكوين النظام",
+        "حل المعادلتين",
+        "التحقق"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q46",
+      "sourceItem": "M1-Q46",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة نموذج موجة جيبية",
+      "prompt": "نموذج ارتفاع موجة y=h/2+(h/2)sin(2πt/P). إذا h=4 وP=2 فاكتب النموذج وارسمه خلال أول 10 ثوانٍ. كم مرة يبلغ الارتفاع 1؟",
+      "answer": "y=2+2sin(πt). يتحقق الارتفاع 1 مرتين في كل دورة، وخمس دورات في 10 ثوانٍ؛ 10 مرات.",
+      "steps": [
+        "عوّض h,P.",
+        "الفترة 2، والسعة 2 وخط المنتصف 2.",
+        "حل sin(πt)=−1/2؛ مرتان في كل دورة ولا يتحقق عند الطرفين."
+      ],
+      "actions": [
+        "صياغة النموذج",
+        "تمثيل خمس دورات",
+        "حصر التقاطعات"
+      ],
+      "nativeVisuals": [
+        166
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q47",
+      "sourceItem": "M1-Q47",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة إثبات هوية مثلثية",
+      "prompt": "أثبت أن tanθ sinθ cosθ csc²θ=1 حيث تكون التعبيرات معرفة.",
+      "answer": "tanθ=sinθ/cosθ، وcsc²θ=1/sin²θ؛ بالاختزال sin²θ/sin²θ=1، بشرط sinθ≠0 وcosθ≠0.",
+      "steps": [
+        "اكتب النسب بدلالة الجيب وجيب التمام.",
+        "اختزل العوامل غير الصفرية."
+      ],
+      "actions": [
+        "استبدال المتطابقات",
+        "مراعاة المجال",
+        "الإثبات"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q48",
+      "sourceItem": "M1-Q48",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مساحة مثلث بضلعين وزاوية محصورة",
+      "prompt": "أوجد مساحة مثلث ضلعاه 10 و8 وحدة والزاوية المحصورة 120° إلى أقرب عُشر.",
+      "answer": "34.6 وحدة مربعة.",
+      "steps": [
+        "استعمل A=½bc sinθ لأن الزاوية محصورة بين الضلعين.",
+        "عوّض الزاوية بالدرجات، ثم قرب الناتج النهائي."
+      ],
+      "actions": [
+        "اختيار القانون",
+        "حساب المساحة",
+        "التقريب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q49",
+      "sourceItem": "M1-Q49",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مساحة مثلث بضلعين وزاوية محصورة",
+      "prompt": "أوجد مساحة مثلث ضلعاه 9 و7 وحدة والزاوية المحصورة 40° إلى أقرب عُشر.",
+      "answer": "20.2 وحدة مربعة.",
+      "steps": [
+        "استعمل A=½bc sinθ لأن الزاوية محصورة بين الضلعين.",
+        "عوّض الزاوية بالدرجات، ثم قرب الناتج النهائي."
+      ],
+      "actions": [
+        "اختيار القانون",
+        "حساب المساحة",
+        "التقريب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q50",
+      "sourceItem": "M1-Q50",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مساحة مثلث بضلعين وزاوية محصورة",
+      "prompt": "أوجد مساحة مثلث ضلعاه 14 و9 وحدة والزاوية المحصورة 55° إلى أقرب عُشر.",
+      "answer": "51.6 وحدة مربعة.",
+      "steps": [
+        "استعمل A=½bc sinθ لأن الزاوية محصورة بين الضلعين.",
+        "عوّض الزاوية بالدرجات، ثم قرب الناتج النهائي."
+      ],
+      "actions": [
+        "اختيار القانون",
+        "حساب المساحة",
+        "التقريب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q51",
+      "sourceItem": "M1-Q51",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة مساحة مثلث بضلعين وزاوية محصورة",
+      "prompt": "أوجد مساحة مثلث ضلعاه 7 و4 وحدة والزاوية المحصورة 130° إلى أقرب عُشر.",
+      "answer": "10.7 وحدة مربعة.",
+      "steps": [
+        "استعمل A=½bc sinθ لأن الزاوية محصورة بين الضلعين.",
+        "عوّض الزاوية بالدرجات، ثم قرب الناتج النهائي."
+      ],
+      "actions": [
+        "اختيار القانون",
+        "حساب المساحة",
+        "التقريب"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q52",
+      "sourceItem": "M1-Q52",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة الزوايا الناتجة عن ثلاثة مستقيمات",
+      "prompt": "تتقاطع ثلاثة مستقيمات في نقطة واحدة. في النصف السفلي من المستقيم الأفقي ثلاث زوايا متجاورة مقدارها x،65°،y على الترتيب (y تقابل بالرأس الزاوية المرسومة أعلى اليسار). ما x+y؟",
+      "answer": "115°؛ مجموع الزوايا على خط مستقيم 180°.",
+      "steps": [
+        "استعمل تساوي المتقابلتين بالرأس.",
+        "اطرح 65 من 180."
+      ],
+      "actions": [
+        "قراءة الزوايا",
+        "استعمال الاستقامة والمتقابلات"
+      ],
+      "nativeVisuals": [],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q53",
+      "sourceItem": "M1-Q53",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "topic": "تقويم معياري للبرمجة الخطية",
+      "prompt": "موقف مساحته 480 m²؛ تحتاج السيارة 6 m² والحافلة 24 m²، والعدد الإجمالي ≤50. الرسم 4 AED للسيارة و9 للحافلة. اختر عدد السيارات والحافلات لتعظيم الدخل: أ (50,0)، ب (40,10)، ج (0,20)، د (30,10).",
+      "answer": "ب؛ (40,10) ودخل 250 AED.",
+      "steps": [
+        "اكتب x+y≤50 وx+4y≤80 مع عدم السلبية.",
+        "الرؤوس (0,0)، (50,0)، (40,10)، (0,20)؛ قارن 4x+9y، فالعظمى 250."
+      ],
+      "actions": [
+        "بناء نموذج موقف",
+        "إيجاد الرؤوس",
+        "اختيار الحل الأمثل"
+      ],
+      "nativeVisuals": [
+        167
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    },
+    {
+      "sourceElementId": "G11-019-M1-Q54",
+      "sourceItem": "M1-Q54",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 339,
+          "printedPage": 320
+        },
+        {
+          "book": "M4",
+          "physicalPage": 339,
+          "printedPage": 320
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "topic": "مراجعة المصفوفات والأنظمة الخطية",
+      "prompt": "النظام A: x+2y=5، y+z=3، 0=0. النظام B: x+y=3، y+z=5، 2z=6. أ) اكتب مصفوفتَي المعاملات. ب) احسب AB وBA. ج) اختزل مصفوفة A الموسعة. د) احسب المحددين وحدد القابلية للعكس. هـ) أوجد B⁻¹. و) حل B بالمعكوس. ز) لأي النظامين تصلح كرامر؟ برر.",
+      "answer": "A=[[1,2,0],[0,1,1],[0,0,0]]، B=[[1,1,0],[0,1,1],[0,0,2]]. AB=[[1,3,2],[0,1,3],[0,0,0]]، BA=[[1,3,1],[0,1,1],[0,0,0]]. RREF(A|b)=[[1,0,−2,−1],[0,1,1,3],[0,0,0,0]]. det(A)=0، det(B)=2؛ B⁻¹=[[1,−1,1/2],[0,1,−1/2],[0,0,1/2]]. حل B=(1,2,3). كرامر لـB فقط لأن محدده غير صفري.",
+      "steps": [
+        "كوّن المصفوفتين من المعاملات بالترتيب x,y,z.",
+        "اضرب الصفوف في الأعمدة؛ لا تفترض AB=BA.",
+        "اختزل A بإزالة 2y من الصف الأول؛ A مفردة.",
+        "B مثلثية ومحددها حاصل ضرب القطر 2. استعمل الحذف للحصول على المعكوس، ثم اضرب B⁻¹ في (3,5,6).",
+        "افحص الحل في المعادلات الأصلية وشرط كرامر."
+      ],
+      "actions": [
+        "كتابة مصفوفتين",
+        "ضرب AB وBA",
+        "اختزال مصفوفة موسعة",
+        "حساب المحددين",
+        "إيجاد المعكوس",
+        "حل النظام",
+        "تبرير شرط كرامر"
+      ],
+      "nativeVisuals": [
+        168
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
       "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
     }
@@ -2566,12 +4696,12 @@
       "elementCategory": "guided_example",
       "topic": "تطبيقات البرمجة الخطية",
       "prompt": "لمشتل سعة 1800 شجيرة؛ x النوع الأول وy الثاني، الطلب على الثاني لا يقل عن ضعفي الأول، وy≤3x+600. الربح 3 و2 AED لكل شجيرة. اكتب دالة الهدف والقيود وحدد الإنتاج الأمثل.",
-      "answer": "القيود: -1x+(0)y≤0، 0x+(-1)y≤0، 2x+(-1)y≤0، -3x+(1)y≤600، 1x+(1)y≤1800. دالة الهدف 3x+(2)y. العظمى 2100 عند (300,600). الرأس (600,1200) يحقق الحد الأعلى المستمر، والربح 4200 AED.",
+      "answer": "القيود x,y≥0، y≥2x، y≤3x+600، x+y≤1800. دالة الهدف 3x+2y. العظمى 4200 AED عند (600,1200).",
       "steps": [
         "عرّف x,y وفق السؤال واكتب كل قيد من المعطيات، مع عدم السلبية.",
         "ارسم الحدود وحدد المنطقة الممكنة؛ الرؤوس: (0,600)، (0,0)، (600,1200)، (300,1500).",
         "قيم الهدف عند الرؤوس: (0,600) ↦ 1200؛ (0,0) ↦ 0؛ (600,1200) ↦ 4200؛ (300,1500) ↦ 3900.",
-        "تحقق من الحلول الصحيحة. قارن الحلول الصحيحة في المنطقة؛ لا تقرّب رأسًا كسريًا دون تحقق.",
+        "الحل المستمر الأمثل (600,1200) يحقق القيود وإحداثياه صحيحان؛ لذلك هو أمثل كذلك للعد الصحيح.",
         "الرأس (600,1200) يحقق الحد الأعلى المستمر، والربح 4200 AED."
       ],
       "actions": [
@@ -11363,17 +13493,4268 @@
           ]
         }
       ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "مستطيل في الربع الرابع",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "7",
+            "-6",
+            "7",
+            "-2",
+            "1",
+            "-2",
+            "1",
+            "-6"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=-1",
+          "Cells": [
+            "curve",
+            "1",
+            "-11.2",
+            "1",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "1x+(0)y=7",
+          "Cells": [
+            "curve",
+            "7",
+            "-11.2",
+            "7",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "0x+(-1)y=6",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-6",
+            "11.2",
+            "-6"
+          ]
+        },
+        {
+          "Label": "0x+(1)y=-2",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-2",
+            "11.2",
+            "-2"
+          ]
+        },
+        {
+          "Label": "(1,-6)",
+          "Cells": [
+            "closed",
+            "1",
+            "-6"
+          ]
+        },
+        {
+          "Label": "(7,-6)",
+          "Cells": [
+            "closed",
+            "7",
+            "-6"
+          ]
+        },
+        {
+          "Label": "(7,-2)",
+          "Cells": [
+            "closed",
+            "7",
+            "-2"
+          ]
+        },
+        {
+          "Label": "(1,-2)",
+          "Cells": [
+            "closed",
+            "1",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "منطقة القيمة المطلقة",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "4",
+            "0",
+            "2",
+            "2",
+            "0",
+            "0",
+            "2",
+            "-2"
+          ]
+        },
+        {
+          "Label": "-1x+(1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-11.2",
+            "11.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-1x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "11.2",
+            "11.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "1x+(1)y=4",
+          "Cells": [
+            "curve",
+            "11.2",
+            "-7.2",
+            "-7.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "1x+(-1)y=4",
+          "Cells": [
+            "curve",
+            "11.2",
+            "7.2",
+            "-7.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "(2,-2)",
+          "Cells": [
+            "closed",
+            "2",
+            "-2"
+          ]
+        },
+        {
+          "Label": "(4,0)",
+          "Cells": [
+            "closed",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "(2,2)",
+          "Cells": [
+            "closed",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "الرسم أ",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "0",
+            "0",
+            "5",
+            "5",
+            "-5",
+            "5"
+          ]
+        },
+        {
+          "Label": "1x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-11.2",
+            "11.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-1x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "11.2",
+            "11.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "0x+(1)y=5",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "5",
+            "11.2",
+            "5"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "(5,5)",
+          "Cells": [
+            "closed",
+            "5",
+            "5"
+          ]
+        },
+        {
+          "Label": "(-5,5)",
+          "Cells": [
+            "closed",
+            "-5",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "الرسم ب",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "-11.2",
+            "-11.2",
+            "4",
+            "-11.2",
+            "4",
+            "-4",
+            "0",
+            "0",
+            "-11.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "1x+(1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "11.2",
+            "11.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "-1x+(1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-11.2",
+            "11.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "1x+(0)y=4",
+          "Cells": [
+            "curve",
+            "4",
+            "-11.2",
+            "4",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "(4,-4)",
+          "Cells": [
+            "closed",
+            "4",
+            "-4"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "الرسم ج",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "4",
+            "4",
+            "0",
+            "0",
+            "4",
+            "-4"
+          ]
+        },
+        {
+          "Label": "-1x+(1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-11.2",
+            "11.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-1x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "11.2",
+            "11.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "1x+(0)y=4",
+          "Cells": [
+            "curve",
+            "4",
+            "-11.2",
+            "4",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "(4,-4)",
+          "Cells": [
+            "closed",
+            "4",
+            "-4"
+          ]
+        },
+        {
+          "Label": "(4,4)",
+          "Cells": [
+            "closed",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "الرسم د",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "-4",
+            "-4",
+            "0",
+            "0",
+            "-4",
+            "4"
+          ]
+        },
+        {
+          "Label": "1x+(1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "11.2",
+            "11.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "1x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-11.2",
+            "11.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=4",
+          "Cells": [
+            "curve",
+            "-4",
+            "-11.2",
+            "-4",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "(-4,-4)",
+          "Cells": [
+            "closed",
+            "-4",
+            "-4"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "(-4,4)",
+          "Cells": [
+            "closed",
+            "-4",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "شريط غير محدود بهدف محصور",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "5",
+            "0",
+            "5",
+            "11.2",
+            "0",
+            "11.2",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-11.2",
+            "0",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "1x+(0)y=5",
+          "Cells": [
+            "curve",
+            "5",
+            "-11.2",
+            "5",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "0x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "0",
+            "11.2",
+            "0"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "(5,0)",
+          "Cells": [
+            "closed",
+            "5",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "مراجعة التمثيل البياني",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "7.6",
+            "-11.2",
+            "11.2",
+            "-11.2",
+            "11.2",
+            "11.2",
+            "4.06666667",
+            "11.2",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "Label": "-2x+(-1)y=-4",
+          "Cells": [
+            "curve",
+            "7.6",
+            "-11.2",
+            "-3.6",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-3x+(1)y=-1",
+          "Cells": [
+            "curve",
+            "-3.4",
+            "-11.2",
+            "4.06666667",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "(1,2)",
+          "Cells": [
+            "closed",
+            "1",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "مراجعة التمثيل البياني",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "-11.2",
+            "-11.2",
+            "-3.1",
+            "-11.2",
+            "2",
+            "-1",
+            "-11.2",
+            "-7.6"
+          ]
+        },
+        {
+          "Label": "2x+(-1)y=5",
+          "Cells": [
+            "dashed",
+            "-3.1",
+            "-11.2",
+            "8.1",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-1x+(2)y=-4",
+          "Cells": [
+            "dashed",
+            "-11.2",
+            "-7.6",
+            "11.2",
+            "3.6"
+          ]
+        },
+        {
+          "Label": "(2,-1)",
+          "Cells": [
+            "open",
+            "2",
+            "-1"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-15.8;15.8;-15.8;15.8",
+      "Title": "مراجعة التمثيل البياني",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "-12",
+            "-9",
+            "-15.8",
+            "-10.9",
+            "-15.8",
+            "-11.53333333"
+          ]
+        },
+        {
+          "Label": "-1x+(2)y=-6",
+          "Cells": [
+            "curve",
+            "-15.8",
+            "-10.9",
+            "15.8",
+            "4.9"
+          ]
+        },
+        {
+          "Label": "2x+(-3)y=3",
+          "Cells": [
+            "curve",
+            "-15.8",
+            "-11.53333333",
+            "15.8",
+            "9.53333333"
+          ]
+        },
+        {
+          "Label": "(-12,-9)",
+          "Cells": [
+            "closed",
+            "-12",
+            "-9"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "المقطعان مع المحورين",
+      "Description": "المقطعان قد يتطابقان عند الأصل.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المستقيم",
+          "Cells": [
+            "curve",
+            "-4",
+            "12",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الأفقي",
+          "Cells": [
+            "closed",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الرأسي",
+          "Cells": [
+            "closed",
+            "0",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "المقطعان مع المحورين",
+      "Description": "المقطعان قد يتطابقان عند الأصل.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المستقيم",
+          "Cells": [
+            "curve",
+            "-4",
+            "-6",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الأفقي",
+          "Cells": [
+            "closed",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الرأسي",
+          "Cells": [
+            "closed",
+            "0",
+            "-3"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "المقطعان مع المحورين",
+      "Description": "المقطعان قد يتطابقان عند الأصل.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المستقيم",
+          "Cells": [
+            "curve",
+            "-4",
+            "-4.66666667",
+            "4",
+            "0.66666667"
+          ]
+        },
+        {
+          "Label": "المقطع الأفقي",
+          "Cells": [
+            "closed",
+            "3",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الرأسي",
+          "Cells": [
+            "closed",
+            "0",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "المقطعان مع المحورين",
+      "Description": "المقطعان قد يتطابقان عند الأصل.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المستقيم",
+          "Cells": [
+            "curve",
+            "-4",
+            "7.2",
+            "4",
+            "0.8"
+          ]
+        },
+        {
+          "Label": "المقطع الأفقي",
+          "Cells": [
+            "closed",
+            "5",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الرأسي",
+          "Cells": [
+            "closed",
+            "0",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "المقطعان مع المحورين",
+      "Description": "المقطعان قد يتطابقان عند الأصل.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المستقيم",
+          "Cells": [
+            "curve",
+            "-4",
+            "-4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "Label": "المقطع الأفقي",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الرأسي",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-8;8;-8;8",
+      "Title": "المقطعان مع المحورين",
+      "Description": "المقطعان قد يتطابقان عند الأصل.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المستقيم",
+          "Cells": [
+            "curve",
+            "-4",
+            "-14",
+            "4",
+            "10"
+          ]
+        },
+        {
+          "Label": "المقطع الأفقي",
+          "Cells": [
+            "closed",
+            "0.66666667",
+            "0"
+          ]
+        },
+        {
+          "Label": "المقطع الرأسي",
+          "Cells": [
+            "closed",
+            "0",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "منطقة الحل المشتركة لمسائل معامل الهدف",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "4",
+            "5",
+            "0",
+            "1",
+            "0",
+            "1",
+            "8",
+            "1"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-11.2",
+            "0",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "0x+(-1)y=-1",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "1",
+            "11.2",
+            "1"
+          ]
+        },
+        {
+          "Label": "-1x+(1)y=1",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-10.2",
+            "10.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "1x+(1)y=9",
+          "Cells": [
+            "curve",
+            "11.2",
+            "-2.2",
+            "-2.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "(0,1)",
+          "Cells": [
+            "closed",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "Label": "(8,1)",
+          "Cells": [
+            "closed",
+            "8",
+            "1"
+          ]
+        },
+        {
+          "Label": "(4,5)",
+          "Cells": [
+            "closed",
+            "4",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "منطقة حل ذات رؤوس A–D",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "6",
+            "0",
+            "4",
+            "6",
+            "0",
+            "5",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "-1x+(4)y=20",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "2.2",
+            "11.2",
+            "7.8"
+          ]
+        },
+        {
+          "Label": "6x+(2)y=36",
+          "Cells": [
+            "curve",
+            "9.73333333",
+            "-11.2",
+            "2.26666667",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "0x+(-6)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "0",
+            "11.2",
+            "0"
+          ]
+        },
+        {
+          "Label": "-5x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-11.2",
+            "0",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "D",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "C",
+          "Cells": [
+            "closed",
+            "6",
+            "0"
+          ]
+        },
+        {
+          "Label": "B",
+          "Cells": [
+            "closed",
+            "4",
+            "6"
+          ]
+        },
+        {
+          "Label": "A",
+          "Cells": [
+            "closed",
+            "0",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "منطقة حل ذات رؤوس A–D",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "4",
+            "0",
+            "7",
+            "3",
+            "0",
+            "6",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "Label": "3x+(7)y=42",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "10.8",
+            "11.2",
+            "1.2"
+          ]
+        },
+        {
+          "Label": "3x+(-3)y=12",
+          "Cells": [
+            "curve",
+            "11.2",
+            "7.2",
+            "-7.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "-2x+(-4)y=-8",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "7.6",
+            "11.2",
+            "-3.6"
+          ]
+        },
+        {
+          "Label": "-4x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-11.2",
+            "0",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "D",
+          "Cells": [
+            "closed",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "Label": "C",
+          "Cells": [
+            "closed",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "B",
+          "Cells": [
+            "closed",
+            "7",
+            "3"
+          ]
+        },
+        {
+          "Label": "A",
+          "Cells": [
+            "closed",
+            "0",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "منطقة حل ذات رؤوس A–D",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "3",
+            "3",
+            "6",
+            "6",
+            "0",
+            "6",
+            "-2",
+            "4"
+          ]
+        },
+        {
+          "Label": "-2x+(2)y=12",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-5.2",
+            "5.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "0x+(6)y=36",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "6",
+            "11.2",
+            "6"
+          ]
+        },
+        {
+          "Label": "3x+(-3)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-11.2",
+            "11.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-1x+(-5)y=-18",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "5.84",
+            "11.2",
+            "1.36"
+          ]
+        },
+        {
+          "Label": "A",
+          "Cells": [
+            "closed",
+            "-2",
+            "4"
+          ]
+        },
+        {
+          "Label": "D",
+          "Cells": [
+            "closed",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "Label": "C",
+          "Cells": [
+            "closed",
+            "6",
+            "6"
+          ]
+        },
+        {
+          "Label": "B",
+          "Cells": [
+            "closed",
+            "0",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "منطقة حل ذات رؤوس A–D",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "6",
+            "2",
+            "1",
+            "7",
+            "-2",
+            "4",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "Label": "-3x+(3)y=18",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-5.2",
+            "5.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "5x+(5)y=40",
+          "Cells": [
+            "curve",
+            "11.2",
+            "-3.2",
+            "-3.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "1x+(-5)y=-4",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-1.44",
+            "11.2",
+            "3.04"
+          ]
+        },
+        {
+          "Label": "-3x+(-3)y=-6",
+          "Cells": [
+            "curve",
+            "11.2",
+            "-9.2",
+            "-9.2",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "D",
+          "Cells": [
+            "closed",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "Label": "C",
+          "Cells": [
+            "closed",
+            "6",
+            "2"
+          ]
+        },
+        {
+          "Label": "B",
+          "Cells": [
+            "closed",
+            "1",
+            "7"
+          ]
+        },
+        {
+          "Label": "A",
+          "Cells": [
+            "closed",
+            "-2",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-3;3;-5;5",
+      "Title": "منطقة حل بحدود منحنية",
+      "Description": "افحص نقاط القوس الحرجة بالإضافة إلى تقاطعات الحدود.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة",
+          "Cells": [
+            "region",
+            "-2",
+            "0",
+            "-1.95",
+            "-0.1975",
+            "-1.9",
+            "-0.39",
+            "-1.85",
+            "-0.5775",
+            "-1.8",
+            "-0.76",
+            "-1.75",
+            "-0.9375",
+            "-1.7",
+            "-1.11",
+            "-1.65",
+            "-1.2775",
+            "-1.6",
+            "-1.44",
+            "-1.55",
+            "-1.5975",
+            "-1.5",
+            "-1.75",
+            "-1.45",
+            "-1.8975",
+            "-1.4",
+            "-2.04",
+            "-1.35",
+            "-2.1775",
+            "-1.3",
+            "-2.31",
+            "-1.25",
+            "-2.4375",
+            "-1.2",
+            "-2.56",
+            "-1.15",
+            "-2.6775",
+            "-1.1",
+            "-2.79",
+            "-1.05",
+            "-2.8975",
+            "-1",
+            "-3",
+            "-0.95",
+            "-3.0975",
+            "-0.9",
+            "-3.19",
+            "-0.85",
+            "-3.2775",
+            "-0.8",
+            "-3.36",
+            "-0.75",
+            "-3.4375",
+            "-0.7",
+            "-3.51",
+            "-0.65",
+            "-3.5775",
+            "-0.6",
+            "-3.64",
+            "-0.55",
+            "-3.6975",
+            "-0.5",
+            "-3.75",
+            "-0.45",
+            "-3.7975",
+            "-0.4",
+            "-3.84",
+            "-0.35",
+            "-3.8775",
+            "-0.3",
+            "-3.91",
+            "-0.25",
+            "-3.9375",
+            "-0.2",
+            "-3.96",
+            "-0.15",
+            "-3.9775",
+            "-0.1",
+            "-3.99",
+            "-0.05",
+            "-3.9975",
+            "0",
+            "-4",
+            "0.05",
+            "-3.9975",
+            "0.1",
+            "-3.99",
+            "0.15",
+            "-3.9775",
+            "0.2",
+            "-3.96",
+            "0.25",
+            "-3.9375",
+            "0.3",
+            "-3.91",
+            "0.35",
+            "-3.8775",
+            "0.4",
+            "-3.84",
+            "0.45",
+            "-3.7975",
+            "0.5",
+            "-3.75",
+            "0.55",
+            "-3.6975",
+            "0.6",
+            "-3.64",
+            "0.65",
+            "-3.5775",
+            "0.7",
+            "-3.51",
+            "0.75",
+            "-3.4375",
+            "0.8",
+            "-3.36",
+            "0.85",
+            "-3.2775",
+            "0.9",
+            "-3.19",
+            "0.95",
+            "-3.0975",
+            "1",
+            "-3",
+            "1.05",
+            "-2.8975",
+            "1.1",
+            "-2.79",
+            "1.15",
+            "-2.6775",
+            "1.2",
+            "-2.56",
+            "1.25",
+            "-2.4375",
+            "1.3",
+            "-2.31",
+            "1.35",
+            "-2.1775",
+            "1.4",
+            "-2.04",
+            "1.45",
+            "-1.8975",
+            "1.5",
+            "-1.75",
+            "1.55",
+            "-1.5975",
+            "1.6",
+            "-1.44",
+            "1.65",
+            "-1.2775",
+            "1.7",
+            "-1.11",
+            "1.75",
+            "-0.9375",
+            "1.8",
+            "-0.76",
+            "1.85",
+            "-0.5775",
+            "1.9",
+            "-0.39",
+            "1.95",
+            "-0.1975",
+            "2",
+            "0",
+            "2",
+            "0",
+            "1.95",
+            "0.05",
+            "1.9",
+            "0.1",
+            "1.85",
+            "0.15",
+            "1.8",
+            "0.2",
+            "1.75",
+            "0.25",
+            "1.7",
+            "0.3",
+            "1.65",
+            "0.35",
+            "1.6",
+            "0.4",
+            "1.55",
+            "0.45",
+            "1.5",
+            "0.5",
+            "1.45",
+            "0.55",
+            "1.4",
+            "0.6",
+            "1.35",
+            "0.65",
+            "1.3",
+            "0.7",
+            "1.25",
+            "0.75",
+            "1.2",
+            "0.8",
+            "1.15",
+            "0.85",
+            "1.1",
+            "0.9",
+            "1.05",
+            "0.95",
+            "1",
+            "1",
+            "0.95",
+            "1.05",
+            "0.9",
+            "1.1",
+            "0.85",
+            "1.15",
+            "0.8",
+            "1.2",
+            "0.75",
+            "1.25",
+            "0.7",
+            "1.3",
+            "0.65",
+            "1.35",
+            "0.6",
+            "1.4",
+            "0.55",
+            "1.45",
+            "0.5",
+            "1.5",
+            "0.45",
+            "1.55",
+            "0.4",
+            "1.6",
+            "0.35",
+            "1.65",
+            "0.3",
+            "1.7",
+            "0.25",
+            "1.75",
+            "0.2",
+            "1.8",
+            "0.15",
+            "1.85",
+            "0.1",
+            "1.9",
+            "0.05",
+            "1.95",
+            "0",
+            "2",
+            "-0.05",
+            "2.05",
+            "-0.1",
+            "2.1",
+            "-0.15",
+            "2.15",
+            "-0.2",
+            "2.2",
+            "-0.25",
+            "2.25",
+            "-0.3",
+            "2.3",
+            "-0.35",
+            "2.35",
+            "-0.4",
+            "2.4",
+            "-0.45",
+            "2.45",
+            "-0.5",
+            "2.5",
+            "-0.55",
+            "2.55",
+            "-0.6",
+            "2.6",
+            "-0.65",
+            "2.65",
+            "-0.7",
+            "2.7",
+            "-0.75",
+            "2.75",
+            "-0.8",
+            "2.8",
+            "-0.85",
+            "2.85",
+            "-0.9",
+            "2.9",
+            "-0.95",
+            "2.95",
+            "-1",
+            "3",
+            "-1.05",
+            "2.8975",
+            "-1.1",
+            "2.79",
+            "-1.15",
+            "2.6775",
+            "-1.2",
+            "2.56",
+            "-1.25",
+            "2.4375",
+            "-1.3",
+            "2.31",
+            "-1.35",
+            "2.1775",
+            "-1.4",
+            "2.04",
+            "-1.45",
+            "1.8975",
+            "-1.5",
+            "1.75",
+            "-1.55",
+            "1.5975",
+            "-1.6",
+            "1.44",
+            "-1.65",
+            "1.2775",
+            "-1.7",
+            "1.11",
+            "-1.75",
+            "0.9375",
+            "-1.8",
+            "0.76",
+            "-1.85",
+            "0.5775",
+            "-1.9",
+            "0.39",
+            "-1.95",
+            "0.1975",
+            "-2",
+            "0"
+          ]
+        },
+        {
+          "Label": "القطع السفلي",
+          "Cells": [
+            "curve",
+            "-2",
+            "0",
+            "-1.95",
+            "-0.1975",
+            "-1.9",
+            "-0.39",
+            "-1.85",
+            "-0.5775",
+            "-1.8",
+            "-0.76",
+            "-1.75",
+            "-0.9375",
+            "-1.7",
+            "-1.11",
+            "-1.65",
+            "-1.2775",
+            "-1.6",
+            "-1.44",
+            "-1.55",
+            "-1.5975",
+            "-1.5",
+            "-1.75",
+            "-1.45",
+            "-1.8975",
+            "-1.4",
+            "-2.04",
+            "-1.35",
+            "-2.1775",
+            "-1.3",
+            "-2.31",
+            "-1.25",
+            "-2.4375",
+            "-1.2",
+            "-2.56",
+            "-1.15",
+            "-2.6775",
+            "-1.1",
+            "-2.79",
+            "-1.05",
+            "-2.8975",
+            "-1",
+            "-3",
+            "-0.95",
+            "-3.0975",
+            "-0.9",
+            "-3.19",
+            "-0.85",
+            "-3.2775",
+            "-0.8",
+            "-3.36",
+            "-0.75",
+            "-3.4375",
+            "-0.7",
+            "-3.51",
+            "-0.65",
+            "-3.5775",
+            "-0.6",
+            "-3.64",
+            "-0.55",
+            "-3.6975",
+            "-0.5",
+            "-3.75",
+            "-0.45",
+            "-3.7975",
+            "-0.4",
+            "-3.84",
+            "-0.35",
+            "-3.8775",
+            "-0.3",
+            "-3.91",
+            "-0.25",
+            "-3.9375",
+            "-0.2",
+            "-3.96",
+            "-0.15",
+            "-3.9775",
+            "-0.1",
+            "-3.99",
+            "-0.05",
+            "-3.9975",
+            "0",
+            "-4",
+            "0.05",
+            "-3.9975",
+            "0.1",
+            "-3.99",
+            "0.15",
+            "-3.9775",
+            "0.2",
+            "-3.96",
+            "0.25",
+            "-3.9375",
+            "0.3",
+            "-3.91",
+            "0.35",
+            "-3.8775",
+            "0.4",
+            "-3.84",
+            "0.45",
+            "-3.7975",
+            "0.5",
+            "-3.75",
+            "0.55",
+            "-3.6975",
+            "0.6",
+            "-3.64",
+            "0.65",
+            "-3.5775",
+            "0.7",
+            "-3.51",
+            "0.75",
+            "-3.4375",
+            "0.8",
+            "-3.36",
+            "0.85",
+            "-3.2775",
+            "0.9",
+            "-3.19",
+            "0.95",
+            "-3.0975",
+            "1",
+            "-3",
+            "1.05",
+            "-2.8975",
+            "1.1",
+            "-2.79",
+            "1.15",
+            "-2.6775",
+            "1.2",
+            "-2.56",
+            "1.25",
+            "-2.4375",
+            "1.3",
+            "-2.31",
+            "1.35",
+            "-2.1775",
+            "1.4",
+            "-2.04",
+            "1.45",
+            "-1.8975",
+            "1.5",
+            "-1.75",
+            "1.55",
+            "-1.5975",
+            "1.6",
+            "-1.44",
+            "1.65",
+            "-1.2775",
+            "1.7",
+            "-1.11",
+            "1.75",
+            "-0.9375",
+            "1.8",
+            "-0.76",
+            "1.85",
+            "-0.5775",
+            "1.9",
+            "-0.39",
+            "1.95",
+            "-0.1975",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "Label": "القطع العلوي",
+          "Cells": [
+            "curve",
+            "-2",
+            "0",
+            "-1.95",
+            "0.1975",
+            "-1.9",
+            "0.39",
+            "-1.85",
+            "0.5775",
+            "-1.8",
+            "0.76",
+            "-1.75",
+            "0.9375",
+            "-1.7",
+            "1.11",
+            "-1.65",
+            "1.2775",
+            "-1.6",
+            "1.44",
+            "-1.55",
+            "1.5975",
+            "-1.5",
+            "1.75",
+            "-1.45",
+            "1.8975",
+            "-1.4",
+            "2.04",
+            "-1.35",
+            "2.1775",
+            "-1.3",
+            "2.31",
+            "-1.25",
+            "2.4375",
+            "-1.2",
+            "2.56",
+            "-1.15",
+            "2.6775",
+            "-1.1",
+            "2.79",
+            "-1.05",
+            "2.8975",
+            "-1",
+            "3",
+            "-0.95",
+            "3.0975",
+            "-0.9",
+            "3.19",
+            "-0.85",
+            "3.2775",
+            "-0.8",
+            "3.36",
+            "-0.75",
+            "3.4375",
+            "-0.7",
+            "3.51",
+            "-0.65",
+            "3.5775",
+            "-0.6",
+            "3.64",
+            "-0.55",
+            "3.6975",
+            "-0.5",
+            "3.75",
+            "-0.45",
+            "3.7975",
+            "-0.4",
+            "3.84",
+            "-0.35",
+            "3.8775",
+            "-0.3",
+            "3.91",
+            "-0.25",
+            "3.9375",
+            "-0.2",
+            "3.96",
+            "-0.15",
+            "3.9775",
+            "-0.1",
+            "3.99",
+            "-0.05",
+            "3.9975",
+            "0",
+            "4",
+            "0.05",
+            "3.9975",
+            "0.1",
+            "3.99",
+            "0.15",
+            "3.9775",
+            "0.2",
+            "3.96",
+            "0.25",
+            "3.9375",
+            "0.3",
+            "3.91",
+            "0.35",
+            "3.8775",
+            "0.4",
+            "3.84",
+            "0.45",
+            "3.7975",
+            "0.5",
+            "3.75",
+            "0.55",
+            "3.6975",
+            "0.6",
+            "3.64",
+            "0.65",
+            "3.5775",
+            "0.7",
+            "3.51",
+            "0.75",
+            "3.4375",
+            "0.8",
+            "3.36",
+            "0.85",
+            "3.2775",
+            "0.9",
+            "3.19",
+            "0.95",
+            "3.0975",
+            "1",
+            "3",
+            "1.05",
+            "2.8975",
+            "1.1",
+            "2.79",
+            "1.15",
+            "2.6775",
+            "1.2",
+            "2.56",
+            "1.25",
+            "2.4375",
+            "1.3",
+            "2.31",
+            "1.35",
+            "2.1775",
+            "1.4",
+            "2.04",
+            "1.45",
+            "1.8975",
+            "1.5",
+            "1.75",
+            "1.55",
+            "1.5975",
+            "1.6",
+            "1.44",
+            "1.65",
+            "1.2775",
+            "1.7",
+            "1.11",
+            "1.75",
+            "0.9375",
+            "1.8",
+            "0.76",
+            "1.85",
+            "0.5775",
+            "1.9",
+            "0.39",
+            "1.95",
+            "0.1975",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "Label": "الخط",
+          "Cells": [
+            "curve",
+            "-3",
+            "5",
+            "3",
+            "-1"
+          ]
+        },
+        {
+          "Label": "نقطة حرجة",
+          "Cells": [
+            "closed",
+            "0.25",
+            "-3.9375"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-3;3;-5;5",
+      "Title": "منطقة حل بحدود منحنية",
+      "Description": "افحص نقاط القوس الحرجة بالإضافة إلى تقاطعات الحدود.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة",
+          "Cells": [
+            "region",
+            "-2",
+            "0",
+            "-1.95",
+            "-0.1975",
+            "-1.9",
+            "-0.39",
+            "-1.85",
+            "-0.5775",
+            "-1.8",
+            "-0.76",
+            "-1.75",
+            "-0.9375",
+            "-1.7",
+            "-1.11",
+            "-1.65",
+            "-1.2775",
+            "-1.6",
+            "-1.44",
+            "-1.55",
+            "-1.5975",
+            "-1.5",
+            "-1.75",
+            "-1.45",
+            "-1.8975",
+            "-1.4",
+            "-2.04",
+            "-1.35",
+            "-2.1775",
+            "-1.3",
+            "-2.31",
+            "-1.25",
+            "-2.4375",
+            "-1.2",
+            "-2.56",
+            "-1.15",
+            "-2.6775",
+            "-1.1",
+            "-2.79",
+            "-1.05",
+            "-2.8975",
+            "-1",
+            "-3",
+            "-0.95",
+            "-3.0975",
+            "-0.9",
+            "-3.19",
+            "-0.85",
+            "-3.2775",
+            "-0.8",
+            "-3.36",
+            "-0.75",
+            "-3.4375",
+            "-0.7",
+            "-3.51",
+            "-0.65",
+            "-3.5775",
+            "-0.6",
+            "-3.64",
+            "-0.55",
+            "-3.6975",
+            "-0.5",
+            "-3.75",
+            "-0.45",
+            "-3.7975",
+            "-0.4",
+            "-3.84",
+            "-0.35",
+            "-3.8775",
+            "-0.3",
+            "-3.91",
+            "-0.25",
+            "-3.9375",
+            "-0.2",
+            "-3.96",
+            "-0.15",
+            "-3.9775",
+            "-0.1",
+            "-3.99",
+            "-0.05",
+            "-3.9975",
+            "0",
+            "-4",
+            "0.05",
+            "-3.9975",
+            "0.1",
+            "-3.99",
+            "0.15",
+            "-3.9775",
+            "0.2",
+            "-3.96",
+            "0.25",
+            "-3.9375",
+            "0.3",
+            "-3.91",
+            "0.35",
+            "-3.8775",
+            "0.4",
+            "-3.84",
+            "0.45",
+            "-3.7975",
+            "0.5",
+            "-3.75",
+            "0.55",
+            "-3.6975",
+            "0.6",
+            "-3.64",
+            "0.65",
+            "-3.5775",
+            "0.7",
+            "-3.51",
+            "0.75",
+            "-3.4375",
+            "0.8",
+            "-3.36",
+            "0.85",
+            "-3.2775",
+            "0.9",
+            "-3.19",
+            "0.95",
+            "-3.0975",
+            "1",
+            "-3",
+            "1.05",
+            "-2.8975",
+            "1.1",
+            "-2.79",
+            "1.15",
+            "-2.6775",
+            "1.2",
+            "-2.56",
+            "1.25",
+            "-2.4375",
+            "1.3",
+            "-2.31",
+            "1.35",
+            "-2.1775",
+            "1.4",
+            "-2.04",
+            "1.45",
+            "-1.8975",
+            "1.5",
+            "-1.75",
+            "1.55",
+            "-1.5975",
+            "1.6",
+            "-1.44",
+            "1.65",
+            "-1.2775",
+            "1.7",
+            "-1.11",
+            "1.75",
+            "-0.9375",
+            "1.8",
+            "-0.76",
+            "1.85",
+            "-0.5775",
+            "1.9",
+            "-0.39",
+            "1.95",
+            "-0.1975",
+            "2",
+            "0",
+            "2",
+            "0",
+            "1.95",
+            "0.1975",
+            "1.9",
+            "0.39",
+            "1.85",
+            "0.5775",
+            "1.8",
+            "0.76",
+            "1.75",
+            "0.9375",
+            "1.7",
+            "1.11",
+            "1.65",
+            "1.2775",
+            "1.6",
+            "1.44",
+            "1.55",
+            "1.5975",
+            "1.5",
+            "1.75",
+            "1.45",
+            "1.8975",
+            "1.4",
+            "2.04",
+            "1.35",
+            "2.1775",
+            "1.3",
+            "2.31",
+            "1.25",
+            "2.4375",
+            "1.2",
+            "2.56",
+            "1.15",
+            "2.6775",
+            "1.1",
+            "2.79",
+            "1.05",
+            "2.8975",
+            "1",
+            "3",
+            "0.95",
+            "2.95",
+            "0.9",
+            "2.9",
+            "0.85",
+            "2.85",
+            "0.8",
+            "2.8",
+            "0.75",
+            "2.75",
+            "0.7",
+            "2.7",
+            "0.65",
+            "2.65",
+            "0.6",
+            "2.6",
+            "0.55",
+            "2.55",
+            "0.5",
+            "2.5",
+            "0.45",
+            "2.45",
+            "0.4",
+            "2.4",
+            "0.35",
+            "2.35",
+            "0.3",
+            "2.3",
+            "0.25",
+            "2.25",
+            "0.2",
+            "2.2",
+            "0.15",
+            "2.15",
+            "0.1",
+            "2.1",
+            "0.05",
+            "2.05",
+            "0",
+            "2",
+            "-0.05",
+            "1.95",
+            "-0.1",
+            "1.9",
+            "-0.15",
+            "1.85",
+            "-0.2",
+            "1.8",
+            "-0.25",
+            "1.75",
+            "-0.3",
+            "1.7",
+            "-0.35",
+            "1.65",
+            "-0.4",
+            "1.6",
+            "-0.45",
+            "1.55",
+            "-0.5",
+            "1.5",
+            "-0.55",
+            "1.45",
+            "-0.6",
+            "1.4",
+            "-0.65",
+            "1.35",
+            "-0.7",
+            "1.3",
+            "-0.75",
+            "1.25",
+            "-0.8",
+            "1.2",
+            "-0.85",
+            "1.15",
+            "-0.9",
+            "1.1",
+            "-0.95",
+            "1.05",
+            "-1",
+            "1",
+            "-1.05",
+            "0.95",
+            "-1.1",
+            "0.9",
+            "-1.15",
+            "0.85",
+            "-1.2",
+            "0.8",
+            "-1.25",
+            "0.75",
+            "-1.3",
+            "0.7",
+            "-1.35",
+            "0.65",
+            "-1.4",
+            "0.6",
+            "-1.45",
+            "0.55",
+            "-1.5",
+            "0.5",
+            "-1.55",
+            "0.45",
+            "-1.6",
+            "0.4",
+            "-1.65",
+            "0.35",
+            "-1.7",
+            "0.3",
+            "-1.75",
+            "0.25",
+            "-1.8",
+            "0.2",
+            "-1.85",
+            "0.15",
+            "-1.9",
+            "0.1",
+            "-1.95",
+            "0.05",
+            "-2",
+            "0"
+          ]
+        },
+        {
+          "Label": "القطع السفلي",
+          "Cells": [
+            "curve",
+            "-2",
+            "0",
+            "-1.95",
+            "-0.1975",
+            "-1.9",
+            "-0.39",
+            "-1.85",
+            "-0.5775",
+            "-1.8",
+            "-0.76",
+            "-1.75",
+            "-0.9375",
+            "-1.7",
+            "-1.11",
+            "-1.65",
+            "-1.2775",
+            "-1.6",
+            "-1.44",
+            "-1.55",
+            "-1.5975",
+            "-1.5",
+            "-1.75",
+            "-1.45",
+            "-1.8975",
+            "-1.4",
+            "-2.04",
+            "-1.35",
+            "-2.1775",
+            "-1.3",
+            "-2.31",
+            "-1.25",
+            "-2.4375",
+            "-1.2",
+            "-2.56",
+            "-1.15",
+            "-2.6775",
+            "-1.1",
+            "-2.79",
+            "-1.05",
+            "-2.8975",
+            "-1",
+            "-3",
+            "-0.95",
+            "-3.0975",
+            "-0.9",
+            "-3.19",
+            "-0.85",
+            "-3.2775",
+            "-0.8",
+            "-3.36",
+            "-0.75",
+            "-3.4375",
+            "-0.7",
+            "-3.51",
+            "-0.65",
+            "-3.5775",
+            "-0.6",
+            "-3.64",
+            "-0.55",
+            "-3.6975",
+            "-0.5",
+            "-3.75",
+            "-0.45",
+            "-3.7975",
+            "-0.4",
+            "-3.84",
+            "-0.35",
+            "-3.8775",
+            "-0.3",
+            "-3.91",
+            "-0.25",
+            "-3.9375",
+            "-0.2",
+            "-3.96",
+            "-0.15",
+            "-3.9775",
+            "-0.1",
+            "-3.99",
+            "-0.05",
+            "-3.9975",
+            "0",
+            "-4",
+            "0.05",
+            "-3.9975",
+            "0.1",
+            "-3.99",
+            "0.15",
+            "-3.9775",
+            "0.2",
+            "-3.96",
+            "0.25",
+            "-3.9375",
+            "0.3",
+            "-3.91",
+            "0.35",
+            "-3.8775",
+            "0.4",
+            "-3.84",
+            "0.45",
+            "-3.7975",
+            "0.5",
+            "-3.75",
+            "0.55",
+            "-3.6975",
+            "0.6",
+            "-3.64",
+            "0.65",
+            "-3.5775",
+            "0.7",
+            "-3.51",
+            "0.75",
+            "-3.4375",
+            "0.8",
+            "-3.36",
+            "0.85",
+            "-3.2775",
+            "0.9",
+            "-3.19",
+            "0.95",
+            "-3.0975",
+            "1",
+            "-3",
+            "1.05",
+            "-2.8975",
+            "1.1",
+            "-2.79",
+            "1.15",
+            "-2.6775",
+            "1.2",
+            "-2.56",
+            "1.25",
+            "-2.4375",
+            "1.3",
+            "-2.31",
+            "1.35",
+            "-2.1775",
+            "1.4",
+            "-2.04",
+            "1.45",
+            "-1.8975",
+            "1.5",
+            "-1.75",
+            "1.55",
+            "-1.5975",
+            "1.6",
+            "-1.44",
+            "1.65",
+            "-1.2775",
+            "1.7",
+            "-1.11",
+            "1.75",
+            "-0.9375",
+            "1.8",
+            "-0.76",
+            "1.85",
+            "-0.5775",
+            "1.9",
+            "-0.39",
+            "1.95",
+            "-0.1975",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "Label": "القطع العلوي",
+          "Cells": [
+            "curve",
+            "-2",
+            "0",
+            "-1.95",
+            "0.1975",
+            "-1.9",
+            "0.39",
+            "-1.85",
+            "0.5775",
+            "-1.8",
+            "0.76",
+            "-1.75",
+            "0.9375",
+            "-1.7",
+            "1.11",
+            "-1.65",
+            "1.2775",
+            "-1.6",
+            "1.44",
+            "-1.55",
+            "1.5975",
+            "-1.5",
+            "1.75",
+            "-1.45",
+            "1.8975",
+            "-1.4",
+            "2.04",
+            "-1.35",
+            "2.1775",
+            "-1.3",
+            "2.31",
+            "-1.25",
+            "2.4375",
+            "-1.2",
+            "2.56",
+            "-1.15",
+            "2.6775",
+            "-1.1",
+            "2.79",
+            "-1.05",
+            "2.8975",
+            "-1",
+            "3",
+            "-0.95",
+            "3.0975",
+            "-0.9",
+            "3.19",
+            "-0.85",
+            "3.2775",
+            "-0.8",
+            "3.36",
+            "-0.75",
+            "3.4375",
+            "-0.7",
+            "3.51",
+            "-0.65",
+            "3.5775",
+            "-0.6",
+            "3.64",
+            "-0.55",
+            "3.6975",
+            "-0.5",
+            "3.75",
+            "-0.45",
+            "3.7975",
+            "-0.4",
+            "3.84",
+            "-0.35",
+            "3.8775",
+            "-0.3",
+            "3.91",
+            "-0.25",
+            "3.9375",
+            "-0.2",
+            "3.96",
+            "-0.15",
+            "3.9775",
+            "-0.1",
+            "3.99",
+            "-0.05",
+            "3.9975",
+            "0",
+            "4",
+            "0.05",
+            "3.9975",
+            "0.1",
+            "3.99",
+            "0.15",
+            "3.9775",
+            "0.2",
+            "3.96",
+            "0.25",
+            "3.9375",
+            "0.3",
+            "3.91",
+            "0.35",
+            "3.8775",
+            "0.4",
+            "3.84",
+            "0.45",
+            "3.7975",
+            "0.5",
+            "3.75",
+            "0.55",
+            "3.6975",
+            "0.6",
+            "3.64",
+            "0.65",
+            "3.5775",
+            "0.7",
+            "3.51",
+            "0.75",
+            "3.4375",
+            "0.8",
+            "3.36",
+            "0.85",
+            "3.2775",
+            "0.9",
+            "3.19",
+            "0.95",
+            "3.0975",
+            "1",
+            "3",
+            "1.05",
+            "2.8975",
+            "1.1",
+            "2.79",
+            "1.15",
+            "2.6775",
+            "1.2",
+            "2.56",
+            "1.25",
+            "2.4375",
+            "1.3",
+            "2.31",
+            "1.35",
+            "2.1775",
+            "1.4",
+            "2.04",
+            "1.45",
+            "1.8975",
+            "1.5",
+            "1.75",
+            "1.55",
+            "1.5975",
+            "1.6",
+            "1.44",
+            "1.65",
+            "1.2775",
+            "1.7",
+            "1.11",
+            "1.75",
+            "0.9375",
+            "1.8",
+            "0.76",
+            "1.85",
+            "0.5775",
+            "1.9",
+            "0.39",
+            "1.95",
+            "0.1975",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "Label": "الخط",
+          "Cells": [
+            "curve",
+            "-3",
+            "-1",
+            "3",
+            "5"
+          ]
+        },
+        {
+          "Label": "نقطة حرجة",
+          "Cells": [
+            "closed",
+            "0.2",
+            "-3.96"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-14.65;14.65;-14.65;14.65",
+      "Title": "مضلع لحساب المساحة",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "10",
+            "7.66666667",
+            "10",
+            "7.66666667",
+            "0",
+            "11",
+            "0",
+            "7",
+            "1.63636364",
+            "2.09090909"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-14.65",
+            "0",
+            "14.65"
+          ]
+        },
+        {
+          "Label": "1x+(0)y=10",
+          "Cells": [
+            "curve",
+            "10",
+            "-14.65",
+            "10",
+            "14.65"
+          ]
+        },
+        {
+          "Label": "1x+(3)y=33",
+          "Cells": [
+            "curve",
+            "14.65",
+            "6.11666667",
+            "-10.95",
+            "14.65"
+          ]
+        },
+        {
+          "Label": "2x+(-3)y=-3",
+          "Cells": [
+            "curve",
+            "-14.65",
+            "-8.76666667",
+            "14.65",
+            "10.76666667"
+          ]
+        },
+        {
+          "Label": "-3x+(-1)y=-7",
+          "Cells": [
+            "curve",
+            "7.21666667",
+            "-14.65",
+            "-2.55",
+            "14.65"
+          ]
+        },
+        {
+          "Label": "(1.63636364,2.09090909)",
+          "Cells": [
+            "closed",
+            "1.63636364",
+            "2.09090909"
+          ]
+        },
+        {
+          "Label": "(10,7.66666667)",
+          "Cells": [
+            "closed",
+            "10",
+            "7.66666667"
+          ]
+        },
+        {
+          "Label": "(0,11)",
+          "Cells": [
+            "closed",
+            "0",
+            "11"
+          ]
+        },
+        {
+          "Label": "(0,7)",
+          "Cells": [
+            "closed",
+            "0",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "مضلع لحساب المساحة",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "1",
+            "7.5",
+            "1",
+            "-3",
+            "5.2",
+            "1.2"
+          ]
+        },
+        {
+          "Label": "0x+(1)y=8",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "8",
+            "11.2",
+            "8"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=-1",
+          "Cells": [
+            "curve",
+            "1",
+            "-11.2",
+            "1",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "1x+(-1)y=4",
+          "Cells": [
+            "curve",
+            "11.2",
+            "7.2",
+            "-7.2",
+            "-11.2"
+          ]
+        },
+        {
+          "Label": "2x+(1)y=20",
+          "Cells": [
+            "curve",
+            "11.2",
+            "-2.4",
+            "4.4",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "3x+(2)y=18",
+          "Cells": [
+            "curve",
+            "11.2",
+            "-7.8",
+            "-1.46666667",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "(1,-3)",
+          "Cells": [
+            "closed",
+            "1",
+            "-3"
+          ]
+        },
+        {
+          "Label": "(5.2,1.2)",
+          "Cells": [
+            "closed",
+            "5.2",
+            "1.2"
+          ]
+        },
+        {
+          "Label": "(1,7.5)",
+          "Cells": [
+            "closed",
+            "1",
+            "7.5"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-12.35;12.35;-12.35;12.35",
+      "Title": "مضلع لحساب المساحة",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "3.42857143",
+            "7.28571429",
+            "0",
+            "5",
+            "0",
+            "4",
+            "1.6",
+            "0.8",
+            "9",
+            "4.5"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-12.35",
+            "0",
+            "12.35"
+          ]
+        },
+        {
+          "Label": "1x+(-2)y=0",
+          "Cells": [
+            "curve",
+            "-12.35",
+            "-6.175",
+            "12.35",
+            "6.175"
+          ]
+        },
+        {
+          "Label": "-2x+(-1)y=-4",
+          "Cells": [
+            "curve",
+            "8.175",
+            "-12.35",
+            "-4.175",
+            "12.35"
+          ]
+        },
+        {
+          "Label": "-2x+(3)y=15",
+          "Cells": [
+            "curve",
+            "-12.35",
+            "-3.23333333",
+            "11.025",
+            "12.35"
+          ]
+        },
+        {
+          "Label": "1x+(2)y=18",
+          "Cells": [
+            "curve",
+            "12.35",
+            "2.825",
+            "-6.7",
+            "12.35"
+          ]
+        },
+        {
+          "Label": "(0,4)",
+          "Cells": [
+            "closed",
+            "0",
+            "4"
+          ]
+        },
+        {
+          "Label": "(1.6,0.8)",
+          "Cells": [
+            "closed",
+            "1.6",
+            "0.8"
+          ]
+        },
+        {
+          "Label": "(9,4.5)",
+          "Cells": [
+            "closed",
+            "9",
+            "4.5"
+          ]
+        },
+        {
+          "Label": "(3.42857143,7.28571429)",
+          "Cells": [
+            "closed",
+            "3.42857143",
+            "7.28571429"
+          ]
+        },
+        {
+          "Label": "(0,5)",
+          "Cells": [
+            "closed",
+            "0",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-12.35;12.35;-12.35;12.35",
+      "Title": "مضلع لحساب المساحة",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "9",
+            "0.5",
+            "9",
+            "3",
+            "4.5",
+            "7.5",
+            "-0.3",
+            "5.9",
+            "2.57142857",
+            "-2.71428571"
+          ]
+        },
+        {
+          "Label": "1x+(0)y=9",
+          "Cells": [
+            "curve",
+            "9",
+            "-12.35",
+            "9",
+            "12.35"
+          ]
+        },
+        {
+          "Label": "1x+(1)y=12",
+          "Cells": [
+            "curve",
+            "12.35",
+            "-0.35",
+            "-0.35",
+            "12.35"
+          ]
+        },
+        {
+          "Label": "1x+(-2)y=8",
+          "Cells": [
+            "curve",
+            "-12.35",
+            "-10.175",
+            "12.35",
+            "2.175"
+          ]
+        },
+        {
+          "Label": "-1x+(3)y=18",
+          "Cells": [
+            "curve",
+            "-12.35",
+            "1.88333333",
+            "12.35",
+            "10.11666667"
+          ]
+        },
+        {
+          "Label": "-3x+(-1)y=-5",
+          "Cells": [
+            "curve",
+            "5.78333333",
+            "-12.35",
+            "-2.45",
+            "12.35"
+          ]
+        },
+        {
+          "Label": "(2.57142857,-2.71428571)",
+          "Cells": [
+            "closed",
+            "2.57142857",
+            "-2.71428571"
+          ]
+        },
+        {
+          "Label": "(9,0.5)",
+          "Cells": [
+            "closed",
+            "9",
+            "0.5"
+          ]
+        },
+        {
+          "Label": "(9,3)",
+          "Cells": [
+            "closed",
+            "9",
+            "3"
+          ]
+        },
+        {
+          "Label": "(4.5,7.5)",
+          "Cells": [
+            "closed",
+            "4.5",
+            "7.5"
+          ]
+        },
+        {
+          "Label": "(-0.3,5.9)",
+          "Cells": [
+            "closed",
+            "-0.3",
+            "5.9"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "استنتاج حدود مضلع",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "5",
+            "-8",
+            "7",
+            "1",
+            "-3",
+            "3",
+            "-5",
+            "-5"
+          ]
+        },
+        {
+          "Label": "2x+(10)y=24",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "4.64",
+            "11.2",
+            "0.16"
+          ]
+        },
+        {
+          "Label": "9x+(-2)y=61",
+          "Cells": [
+            "curve",
+            "4.28888889",
+            "-11.2",
+            "9.26666667",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "-3x+(-10)y=65",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "-3.14",
+            "11.2",
+            "-9.86"
+          ]
+        },
+        {
+          "Label": "-8x+(2)y=30",
+          "Cells": [
+            "curve",
+            "-6.55",
+            "-11.2",
+            "-0.95",
+            "11.2"
+          ]
+        },
+        {
+          "Label": "D",
+          "Cells": [
+            "closed",
+            "-5",
+            "-5"
+          ]
+        },
+        {
+          "Label": "C",
+          "Cells": [
+            "closed",
+            "5",
+            "-8"
+          ]
+        },
+        {
+          "Label": "B",
+          "Cells": [
+            "closed",
+            "7",
+            "1"
+          ]
+        },
+        {
+          "Label": "A",
+          "Cells": [
+            "closed",
+            "-3",
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-14.26666667;14.26666667;-14.26666667;14.26666667",
+      "Title": "منطقة حل بستة قيود",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "6.66666667",
+            "10.66666667",
+            "2.35294118",
+            "8.94117647",
+            "-0.36363636",
+            "5.54545455",
+            "2",
+            "2",
+            "6",
+            "2",
+            "9.33333333",
+            "5.33333333"
+          ]
+        },
+        {
+          "Label": "0x+(-1)y=-2",
+          "Cells": [
+            "curve",
+            "-14.26666667",
+            "2",
+            "14.26666667",
+            "2"
+          ]
+        },
+        {
+          "Label": "-3x+(-2)y=-10",
+          "Cells": [
+            "curve",
+            "12.84444444",
+            "-14.26666667",
+            "-6.17777778",
+            "14.26666667"
+          ]
+        },
+        {
+          "Label": "-2x+(5)y=40",
+          "Cells": [
+            "curve",
+            "-14.26666667",
+            "2.29333333",
+            "14.26666667",
+            "13.70666667"
+          ]
+        },
+        {
+          "Label": "1x+(-1)y=4",
+          "Cells": [
+            "curve",
+            "14.26666667",
+            "10.26666667",
+            "-10.26666667",
+            "-14.26666667"
+          ]
+        },
+        {
+          "Label": "-5x+(4)y=24",
+          "Cells": [
+            "curve",
+            "-14.26666667",
+            "-11.83333333",
+            "6.61333333",
+            "14.26666667"
+          ]
+        },
+        {
+          "Label": "2x+(1)y=24",
+          "Cells": [
+            "curve",
+            "14.26666667",
+            "-4.53333333",
+            "4.86666667",
+            "14.26666667"
+          ]
+        },
+        {
+          "Label": "(-0.36363636,5.54545455)",
+          "Cells": [
+            "closed",
+            "-0.36363636",
+            "5.54545455"
+          ]
+        },
+        {
+          "Label": "(2,2)",
+          "Cells": [
+            "closed",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "Label": "(6,2)",
+          "Cells": [
+            "closed",
+            "6",
+            "2"
+          ]
+        },
+        {
+          "Label": "(9.33333333,5.33333333)",
+          "Cells": [
+            "closed",
+            "9.33333333",
+            "5.33333333"
+          ]
+        },
+        {
+          "Label": "(6.66666667,10.66666667)",
+          "Cells": [
+            "closed",
+            "6.66666667",
+            "10.66666667"
+          ]
+        },
+        {
+          "Label": "(2.35294118,8.94117647)",
+          "Cells": [
+            "closed",
+            "2.35294118",
+            "8.94117647"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-13.5;13.5;-13.5;13.5",
+      "Title": "مثال نموذج من إنشاء الطالب",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "0",
+            "10",
+            "0",
+            "0",
+            "8",
+            "0",
+            "6",
+            "4"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-13.5",
+            "0",
+            "13.5"
+          ]
+        },
+        {
+          "Label": "0x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-13.5",
+            "0",
+            "13.5",
+            "0"
+          ]
+        },
+        {
+          "Label": "1x+(1)y=10",
+          "Cells": [
+            "curve",
+            "13.5",
+            "-3.5",
+            "-3.5",
+            "13.5"
+          ]
+        },
+        {
+          "Label": "2x+(1)y=16",
+          "Cells": [
+            "curve",
+            "13.5",
+            "-11",
+            "1.25",
+            "13.5"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "(8,0)",
+          "Cells": [
+            "closed",
+            "8",
+            "0"
+          ]
+        },
+        {
+          "Label": "(6,4)",
+          "Cells": [
+            "closed",
+            "6",
+            "4"
+          ]
+        },
+        {
+          "Label": "(0,10)",
+          "Cells": [
+            "closed",
+            "0",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-11.2;11.2;-11.2;11.2",
+      "Title": "نصف مستوى غير محدود",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "11.2",
+            "0",
+            "11.2",
+            "11.2",
+            "-11.2",
+            "11.2",
+            "-11.2",
+            "0"
+          ]
+        },
+        {
+          "Label": "0x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-11.2",
+            "0",
+            "11.2",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "0;10;-1;5",
+      "Title": "خمس دورات للموجة",
+      "Description": "المستقيم الأفقي y=1 يقطع كل دورة مرتين.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "الموجة",
+          "Cells": [
+            "curve",
+            "0",
+            "2",
+            "0.05",
+            "2.31286893",
+            "0.1",
+            "2.61803399",
+            "0.15",
+            "2.907981",
+            "0.2",
+            "3.1755705",
+            "0.25",
+            "3.41421356",
+            "0.3",
+            "3.61803399",
+            "0.35",
+            "3.78201305",
+            "0.4",
+            "3.90211303",
+            "0.45",
+            "3.97537668",
+            "0.5",
+            "4",
+            "0.55",
+            "3.97537668",
+            "0.6",
+            "3.90211303",
+            "0.65",
+            "3.78201305",
+            "0.7",
+            "3.61803399",
+            "0.75",
+            "3.41421356",
+            "0.8",
+            "3.1755705",
+            "0.85",
+            "2.907981",
+            "0.9",
+            "2.61803399",
+            "0.95",
+            "2.31286893",
+            "1",
+            "2",
+            "1.05",
+            "1.68713107",
+            "1.1",
+            "1.38196601",
+            "1.15",
+            "1.092019",
+            "1.2",
+            "0.8244295",
+            "1.25",
+            "0.58578644",
+            "1.3",
+            "0.38196601",
+            "1.35",
+            "0.21798695",
+            "1.4",
+            "0.09788697",
+            "1.45",
+            "0.02462332",
+            "1.5",
+            "0",
+            "1.55",
+            "0.02462332",
+            "1.6",
+            "0.09788697",
+            "1.65",
+            "0.21798695",
+            "1.7",
+            "0.38196601",
+            "1.75",
+            "0.58578644",
+            "1.8",
+            "0.8244295",
+            "1.85",
+            "1.092019",
+            "1.9",
+            "1.38196601",
+            "1.95",
+            "1.68713107",
+            "2",
+            "2",
+            "2.05",
+            "2.31286893",
+            "2.1",
+            "2.61803399",
+            "2.15",
+            "2.907981",
+            "2.2",
+            "3.1755705",
+            "2.25",
+            "3.41421356",
+            "2.3",
+            "3.61803399",
+            "2.35",
+            "3.78201305",
+            "2.4",
+            "3.90211303",
+            "2.45",
+            "3.97537668",
+            "2.5",
+            "4",
+            "2.55",
+            "3.97537668",
+            "2.6",
+            "3.90211303",
+            "2.65",
+            "3.78201305",
+            "2.7",
+            "3.61803399",
+            "2.75",
+            "3.41421356",
+            "2.8",
+            "3.1755705",
+            "2.85",
+            "2.907981",
+            "2.9",
+            "2.61803399",
+            "2.95",
+            "2.31286893",
+            "3",
+            "2",
+            "3.05",
+            "1.68713107",
+            "3.1",
+            "1.38196601",
+            "3.15",
+            "1.092019",
+            "3.2",
+            "0.8244295",
+            "3.25",
+            "0.58578644",
+            "3.3",
+            "0.38196601",
+            "3.35",
+            "0.21798695",
+            "3.4",
+            "0.09788697",
+            "3.45",
+            "0.02462332",
+            "3.5",
+            "0",
+            "3.55",
+            "0.02462332",
+            "3.6",
+            "0.09788697",
+            "3.65",
+            "0.21798695",
+            "3.7",
+            "0.38196601",
+            "3.75",
+            "0.58578644",
+            "3.8",
+            "0.8244295",
+            "3.85",
+            "1.092019",
+            "3.9",
+            "1.38196601",
+            "3.95",
+            "1.68713107",
+            "4",
+            "2",
+            "4.05",
+            "2.31286893",
+            "4.1",
+            "2.61803399",
+            "4.15",
+            "2.907981",
+            "4.2",
+            "3.1755705",
+            "4.25",
+            "3.41421356",
+            "4.3",
+            "3.61803399",
+            "4.35",
+            "3.78201305",
+            "4.4",
+            "3.90211303",
+            "4.45",
+            "3.97537668",
+            "4.5",
+            "4",
+            "4.55",
+            "3.97537668",
+            "4.6",
+            "3.90211303",
+            "4.65",
+            "3.78201305",
+            "4.7",
+            "3.61803399",
+            "4.75",
+            "3.41421356",
+            "4.8",
+            "3.1755705",
+            "4.85",
+            "2.907981",
+            "4.9",
+            "2.61803399",
+            "4.95",
+            "2.31286893",
+            "5",
+            "2",
+            "5.05",
+            "1.68713107",
+            "5.1",
+            "1.38196601",
+            "5.15",
+            "1.092019",
+            "5.2",
+            "0.8244295",
+            "5.25",
+            "0.58578644",
+            "5.3",
+            "0.38196601",
+            "5.35",
+            "0.21798695",
+            "5.4",
+            "0.09788697",
+            "5.45",
+            "0.02462332",
+            "5.5",
+            "0",
+            "5.55",
+            "0.02462332",
+            "5.6",
+            "0.09788697",
+            "5.65",
+            "0.21798695",
+            "5.7",
+            "0.38196601",
+            "5.75",
+            "0.58578644",
+            "5.8",
+            "0.8244295",
+            "5.85",
+            "1.092019",
+            "5.9",
+            "1.38196601",
+            "5.95",
+            "1.68713107",
+            "6",
+            "2",
+            "6.05",
+            "2.31286893",
+            "6.1",
+            "2.61803399",
+            "6.15",
+            "2.907981",
+            "6.2",
+            "3.1755705",
+            "6.25",
+            "3.41421356",
+            "6.3",
+            "3.61803399",
+            "6.35",
+            "3.78201305",
+            "6.4",
+            "3.90211303",
+            "6.45",
+            "3.97537668",
+            "6.5",
+            "4",
+            "6.55",
+            "3.97537668",
+            "6.6",
+            "3.90211303",
+            "6.65",
+            "3.78201305",
+            "6.7",
+            "3.61803399",
+            "6.75",
+            "3.41421356",
+            "6.8",
+            "3.1755705",
+            "6.85",
+            "2.907981",
+            "6.9",
+            "2.61803399",
+            "6.95",
+            "2.31286893",
+            "7",
+            "2",
+            "7.05",
+            "1.68713107",
+            "7.1",
+            "1.38196601",
+            "7.15",
+            "1.092019",
+            "7.2",
+            "0.8244295",
+            "7.25",
+            "0.58578644",
+            "7.3",
+            "0.38196601",
+            "7.35",
+            "0.21798695",
+            "7.4",
+            "0.09788697",
+            "7.45",
+            "0.02462332",
+            "7.5",
+            "0",
+            "7.55",
+            "0.02462332",
+            "7.6",
+            "0.09788697",
+            "7.65",
+            "0.21798695",
+            "7.7",
+            "0.38196601",
+            "7.75",
+            "0.58578644",
+            "7.8",
+            "0.8244295",
+            "7.85",
+            "1.092019",
+            "7.9",
+            "1.38196601",
+            "7.95",
+            "1.68713107",
+            "8",
+            "2",
+            "8.05",
+            "2.31286893",
+            "8.1",
+            "2.61803399",
+            "8.15",
+            "2.907981",
+            "8.2",
+            "3.1755705",
+            "8.25",
+            "3.41421356",
+            "8.3",
+            "3.61803399",
+            "8.35",
+            "3.78201305",
+            "8.4",
+            "3.90211303",
+            "8.45",
+            "3.97537668",
+            "8.5",
+            "4",
+            "8.55",
+            "3.97537668",
+            "8.6",
+            "3.90211303",
+            "8.65",
+            "3.78201305",
+            "8.7",
+            "3.61803399",
+            "8.75",
+            "3.41421356",
+            "8.8",
+            "3.1755705",
+            "8.85",
+            "2.907981",
+            "8.9",
+            "2.61803399",
+            "8.95",
+            "2.31286893",
+            "9",
+            "2",
+            "9.05",
+            "1.68713107",
+            "9.1",
+            "1.38196601",
+            "9.15",
+            "1.092019",
+            "9.2",
+            "0.8244295",
+            "9.25",
+            "0.58578644",
+            "9.3",
+            "0.38196601",
+            "9.35",
+            "0.21798695",
+            "9.4",
+            "0.09788697",
+            "9.45",
+            "0.02462332",
+            "9.5",
+            "0",
+            "9.55",
+            "0.02462332",
+            "9.6",
+            "0.09788697",
+            "9.65",
+            "0.21798695",
+            "9.7",
+            "0.38196601",
+            "9.75",
+            "0.58578644",
+            "9.8",
+            "0.8244295",
+            "9.85",
+            "1.092019",
+            "9.9",
+            "1.38196601",
+            "9.95",
+            "1.68713107",
+            "10",
+            "2"
+          ]
+        },
+        {
+          "Label": "y=1",
+          "Cells": [
+            "curve",
+            "0",
+            "1",
+            "10",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-59.5;59.5;-59.5;59.5",
+      "Title": "منطقة حل مسألة موقف",
+      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المنطقة الممكنة",
+          "Cells": [
+            "region",
+            "0",
+            "20",
+            "0",
+            "0",
+            "50",
+            "0",
+            "40",
+            "10"
+          ]
+        },
+        {
+          "Label": "-1x+(0)y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "-59.5",
+            "0",
+            "59.5"
+          ]
+        },
+        {
+          "Label": "0x+(-1)y=0",
+          "Cells": [
+            "curve",
+            "-59.5",
+            "0",
+            "59.5",
+            "0"
+          ]
+        },
+        {
+          "Label": "1x+(1)y=50",
+          "Cells": [
+            "curve",
+            "59.5",
+            "-9.5",
+            "-9.5",
+            "59.5"
+          ]
+        },
+        {
+          "Label": "1x+(4)y=80",
+          "Cells": [
+            "curve",
+            "-59.5",
+            "34.875",
+            "59.5",
+            "5.125"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "(50,0)",
+          "Cells": [
+            "closed",
+            "50",
+            "0"
+          ]
+        },
+        {
+          "Label": "(40,10)",
+          "Cells": [
+            "closed",
+            "40",
+            "10"
+          ]
+        },
+        {
+          "Label": "(0,20)",
+          "Cells": [
+            "closed",
+            "0",
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "ComparisonTable",
+      "PrimaryLabel": "",
+      "SecondaryLabel": "",
+      "Title": "مقارنة مصفوفتَي المعاملات",
+      "Description": "اقرأ القيم وتحقق من النتيجة.",
+      "Items": [
+        "الصف",
+        "A",
+        "B"
+      ],
+      "Rows": [
+        {
+          "Label": "1",
+          "Cells": [
+            "1,2,0",
+            "1,1,0"
+          ]
+        },
+        {
+          "Label": "2",
+          "Cells": [
+            "0,1,1",
+            "0,1,1"
+          ]
+        },
+        {
+          "Label": "3",
+          "Cells": [
+            "0,0,0",
+            "0,0,2"
+          ]
+        }
+      ]
     }
   ],
   "sourceElementDenominatorVerified": false,
   "sourceReviewNotes": [
     "تمت قراءة صفحات الأمثلة والأسئلة الخطية في G1/T2 والمتقدم M1. البدائل العددية مترجمة هندسيًا عن بنية القيود مع جداول قيم مستقلة، ولم تُحتسب كمطابقة ذرية نهائية.",
     "M4 غير موجود ضمن الملفات المركبة حاليًا؛ لم تُدّع مطابقة نسخته. يلزم استخدام الجرد المثبت أو الوصول للمصدر عند الحاجة.",
-    "M4 physical PDF 332–339 / printed 313–320 reviewed through Desktop Commander. Source fingerprint from verified inventory; pages visually agree with M1 in the inspected lesson structure and exercises. Independent locators added to existing shared advanced alternatives. Added original contextual optimization tasks and independent Cool-down. Final per-item equivalence, printed review sections and digital contract remain open."
+    "M4 physical PDF 332–339 / printed 313–320 reviewed through Desktop Commander. Source fingerprint from verified inventory; pages visually agree with M1 in the inspected lesson structure and exercises. Independent locators added to existing shared advanced alternatives. Added original contextual optimization tasks and independent Cool-down. Final per-item equivalence, printed review sections and digital contract remain open.",
+    "Completed 55 General/Applied and 54 shared Advanced numbered alternative containers, including 19–28 parameter/graph objective tasks, nonlinear boundary critical points, polygon area, prerequisite review, and matrix review. Corrected greenhouse answer to the feasible vertex and restored explicit absolute value constraints. Final source-action audit remains pending; numbered-container count is not an atomic coverage denominator."
   ],
   "remainingWork": [
-    "استكمال GT 29–55 وM1/M4 19–28 و30–54، مع مراجعة أسئلة القيمة المطلقة GT16/22 وحالات الأمثلية وتحديد الرسوم.",
-    "ربط RichV2 وcanonical وعائلات الأسئلة المعاد استخدامها وتوسعتها عند النقص؛ كتابة الاختبارات والأدلة وCheckpoint."
+    "المراجعة الثابتة النهائية لمطابقة إجراءات المصدر ودقة الأمثلة والرسوم، ثم ربط RichV2 وcanonical.",
+    "إعادة استخدام عائلات البرمجة الخطية الموجودة وتوسعتها عند النقص؛ كتابة الاختبارات والأدلة وCheckpoint."
   ],
   "testsRun": "NOT_RUN",
   "stageD": "NOT_STARTED",
