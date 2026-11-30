@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-017",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:01",
+  "status": "STAGE_C_AUTHORED_PENDING_FINAL_STATIC_CLOSURE",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "physical": "150–159",
+      "printed": "128–137",
+      "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+      "edition": "2018",
+      "term": "T1",
+      "pathway": "General",
+      "sourceLanguage": "ar"
+    },
+    {
+      "book": "T2",
+      "file": "02.pdf",
+      "physical": "141–150",
+      "printed": "340–349",
+      "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+      "edition": "cover 2023–2024; internal 2022–2023",
+      "term": "T2",
+      "pathway": "Applied",
+      "sourceLanguage": "ar"
+    }
+  ],
+  "engineExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.cs",
+  "sharedEngine": "src/Edulytics.Services/Mathematics/ExactSkillContractQuestionEngine.cs",
+  "newFamilies": [
+    "uae.g11.unified.u03.l01.system_solution",
+    "uae.g11.unified.u03.l01.system_classification",
+    "uae.g11.unified.u03.l01.system_approximate",
+    "uae.g11.unified.u03.l01.system_membership",
+    "uae.g11.unified.u03.l01.system_break_even",
+    "uae.g11.unified.u03.l01.system_parameter"
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u03.l01.graph_intersection_x",
+    "uae.g10.general.u03.l01.graph_intersection_y",
+    "uae.g10.general.u03.l01.graph_solution_count"
+  ],
+  "teacherReviewRequiredFor": [
+    "الرسم الحر وتفسير الجدول",
+    "تبرير اختيار الطريقة وخطوات التعويض والحذف",
+    "التفسير السياقي والمعلمات والإنشاءات المفتوحة"
+  ],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Unit3SystemsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingWork": [
+    "إتمام المطابقة النهائية لكل إجراء مصدري وربطه بالعائلة أو مراجعة المعلم، وتحديث الأدلة وإغلاق Checkpoint."
+  ],
+  "authoringCommit": "c76f90d17fb6dd5a0ea48b82549c8a827fb9762b"
+}

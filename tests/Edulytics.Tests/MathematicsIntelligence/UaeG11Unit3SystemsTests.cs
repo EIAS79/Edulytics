@@ -1,3 +1,4 @@
+using Edulytics.Core.Curriculum;
 using Edulytics.Services.Mathematics;
 using Edulytics.Services.LessonContent;
 using Edulytics.Data.Seeding;
