@@ -60,7 +60,6 @@
         "G11-020-M12-Q28",
         "G11-020-M12-Q29",
         "G11-020-M12-Q32",
-        "G11-020-M12-Q37",
         "G11-020-GT-Q30"
       ]
     },
@@ -185,7 +184,8 @@
         "G11-020-M12-Q35",
         "G11-020-M12-Q36",
         "G11-020-M12-Q38",
-        "G11-020-M12-Q39"
+        "G11-020-M12-Q39",
+        "G11-020-M12-Q37"
       ]
     },
     {
@@ -1427,13 +1427,14 @@
     {
       "sourceElementId": "G11-020-M12-Q37",
       "sourceItem": "M12-Q37",
-      "rubric": "SYSTEM",
+      "rubric": "FREE",
       "scope": "CORE",
       "families": [
-        "uae.g11.unified.u03.l04.three_variable_solution",
+        "uae.g11.unified.u03.l04.three_variable_classification",
+        "uae.g11.unified.u03.l04.free_parameter_solution",
         "uae.g11.unified.u03.l04.reduced_matrix"
       ],
-      "note": "الناتج العددي فقط؛ تحقق من خطوات الحل يدويًا.",
+      "note": "البديل يحفظ رتبة 2 وحلًا عامًا بمعلمة واحدة؛ التحقق من خطوات الاختزال يدوي.",
       "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
     },
     {
