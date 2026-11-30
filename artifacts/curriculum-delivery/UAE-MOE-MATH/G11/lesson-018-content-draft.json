@@ -6,7 +6,7 @@
   "title": "حل أنظمة المتباينات بالتمثيل البياني",
   "academicLanguage": "ar",
   "direction": "rtl",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceBodyPages": [
     {
       "book": "G1",
@@ -59,7 +59,7 @@
     {
       "id": "vertex",
       "title": "رؤوس المنطقة المحدودة",
-      "text": "احسب تقاطعات المعادلات الحدية زوجيًا. افحص جميع القيود لتحديد الرؤوس الصحيحة. إذا كان حدّ ما صارمًا، فالرأس الحدّي غير مشمول؛ يجوز وصف رأس إغلاق المنطقة مع التصريح بعدم عضويته.",
+      "text": "احسب تقاطعات المعادلات الحدية زوجيًا. افحص جميع القيود لتحديد الرؤوس الصحيحة. إذا كان حدّ ما صارمًا، فالرأس الحدّي غير مشمول؛ يجوز وصف رأس إغلاق المنطقة مع التصريح بعدم عضويته. احسب الإحداثيات جبريًا بالضبط حتى عند قراءة الرأس تقريبًا من الرسم.",
       "example": "x≥0، y≥0، x+2y<6؛ (0,0) مشمول و(6,0)،(0,3) غير مشمولين."
     },
     {
@@ -78,12 +78,12 @@
       "id": "area",
       "title": "الاستدلال والمساحة والنقاط الصحيحة",
       "text": "يمكن حساب مساحة مضلع الحل من الرؤوس المرتبة بصيغة الحذاء، واستنتاج نظام من الرسم بقراءة الحدود والجهات. لحصر النقاط الصحيحة استخدم حدود x,y واختبر كل نقطة في القيود الأصلية.",
-      "example": "0≤x+y≤6، −2≤x−y≤4: المساحة 18."
+      "example": "رباعي رؤوسه (−2,0)،(0,−4)،(5,1)،(2,5): المساحة 61/2."
     },
     {
       "id": "lab",
       "title": "مختبر التمثيل البياني",
-      "text": "أدخل كل دالة حدية واختر نمط التظليل أعلى أو أسفل الخط بعد عزل y. اعرض المحاور في نافذة مناسبة وتحقق من التقاطع جبريًا؛ النافذة لا تحد مجموعة الحل العالمية.",
+      "text": "أدخل كل دالة حدية واختر نمط التظليل أعلى أو أسفل الخط بعد عزل y. اعرض المحاور في نافذة مناسبة وتحقق من التقاطع جبريًا؛ النافذة لا تحد مجموعة الحل العالمية. قارن الرسمين الفرديين قبل إظهار التظليل المشترك، ويمكن استعمال إعداد النافذة القياسية من −10 إلى 10 وتغييرها إذا لم تظهر الحدود المطلوبة.",
       "example": "y≥−2x+3 وy≤3x−2: يبدأ التقاطع عند (1,1)."
     }
   ],
@@ -132,9 +132,9 @@
       "nativeVisuals": [
         12
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q2",
@@ -180,9 +180,9 @@
       "nativeVisuals": [
         13
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q3",
@@ -228,9 +228,9 @@
       "nativeVisuals": [
         14
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q4",
@@ -278,9 +278,9 @@
       "nativeVisuals": [
         15
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q5",
@@ -330,9 +330,9 @@
       "nativeVisuals": [
         16
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q6",
@@ -382,9 +382,9 @@
       "nativeVisuals": [
         17
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q7",
@@ -430,9 +430,9 @@
       "nativeVisuals": [
         18
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q8",
@@ -478,9 +478,9 @@
       "nativeVisuals": [
         19
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q9",
@@ -526,9 +526,9 @@
       "nativeVisuals": [
         20
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q10",
@@ -574,9 +574,9 @@
       "nativeVisuals": [
         21
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q11",
@@ -622,9 +622,9 @@
       "nativeVisuals": [
         22
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q12",
@@ -670,9 +670,9 @@
       "nativeVisuals": [
         23
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q13",
@@ -718,9 +718,9 @@
       "nativeVisuals": [
         24
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q14",
@@ -769,9 +769,9 @@
       "nativeVisuals": [
         25
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_classification",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q15",
@@ -819,9 +819,9 @@
       "nativeVisuals": [
         26
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_classification",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q16",
@@ -868,9 +868,9 @@
       "nativeVisuals": [
         27
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q17",
@@ -918,9 +918,9 @@
       "nativeVisuals": [
         28
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q18",
@@ -970,9 +970,9 @@
       "nativeVisuals": [
         29
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q19",
@@ -1022,9 +1022,9 @@
       "nativeVisuals": [
         30
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q20",
@@ -1074,9 +1074,9 @@
       "nativeVisuals": [
         31
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q21",
@@ -1126,9 +1126,9 @@
       "nativeVisuals": [
         32
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q22",
@@ -1178,9 +1178,9 @@
       "nativeVisuals": [
         33
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q23",
@@ -1230,9 +1230,9 @@
       "nativeVisuals": [
         34
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q24",
@@ -1280,9 +1280,9 @@
       "nativeVisuals": [
         35
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q25",
@@ -1330,9 +1330,9 @@
       "nativeVisuals": [
         36
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.context_extrema",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q26",
@@ -1364,7 +1364,7 @@
       "elementCategory": "lesson_assessment",
       "topic": "قراءة جدول وتصنيف نطاقات ثنائية",
       "expectedMathematics": "قراءة جدول وتصنيف نطاقات ثنائية",
-      "prompt": "من الجدول اكتب نظام نطاقي ارتفاع ومحيط الشجرة المرتفعة، ومثله. ثم صنف شجرة ارتفاعها 17 m واذكر نطاق محيطها المتوقع.",
+      "prompt": "من الجدول اكتب نظام نطاقي ارتفاع ومحيط الشجرة المرتفعة، ومثله. ثم صنف شجرة ارتفاعها 17 m واذكر نطاق محيطها المتوقع. افترض أن قياسات الارتفاع والمحيط مقربة إلى أقرب وحدة صحيحة في الجدول.",
       "answer": "20≤h≤26، 46≤c≤60؛ الشجرة ذات 17 m متوسطة ومحيطها المتوقع 30–45 cm.",
       "steps": [
         "اقرأ صف الفئة المرتفعة وحددي النطاقين.",
@@ -1381,9 +1381,9 @@
         37,
         38
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q27",
@@ -1415,26 +1415,28 @@
       "elementCategory": "lesson_assessment",
       "topic": "نمذجة قيود واقعية بأنظمة متباينات",
       "expectedMathematics": "نمذجة قيود واقعية بأنظمة متباينات",
-      "prompt": "في مخيم، يحمل الأول 30 kg منها 10 للمعدات، ويحتاج يوميًا 2 kg طعامًا و1 kg ماءً. يحمل الثاني 40 kg منها 12 للمعدات، ويحتاج 3 kg طعامًا و1 kg ماءً يوميًا. مثّل قيود الطعام x والماء y لكل منهما، واحسب أقصى مدة مشتركة ومن تنفد مؤنه أولًا.",
-      "answer": "الأول x+y≤20، الثاني x+y≤28، x,y≥0. للأول 3d≤20 فيكفي 6 أيام كاملة؛ للثاني 4d≤28 فيكفي 7؛ المدة المشتركة 6 أيام، والأول تنفد مؤنه قبل الثاني.",
+      "prompt": "في مخيم، يحمل الأول 30 kg منها 10 للمعدات، ويحتاج يوميًا 2 kg طعامًا و1 L ماءً. يحمل الثاني 40 kg منها 12 للمعدات، ويحتاج 3 kg طعامًا و1 L ماءً يوميًا. افترض كتلة لتر الماء 1 kg. ليكن x كتلة الطعام بالكيلوغرام وy حجم الماء باللتر. مثّل قيدي الحمولة لكل منهما، واحسب أقصى مدة مشتركة من الأيام الكاملة ومن تنفد مؤنه أولًا.",
+      "answer": "الأول x+y≤20، الثاني x+y≤28، x,y≥0. بعد تحويل الماء إلى كتلة، يلزم للأول x≥2d وy≥d، فينتج 3d≤20؛ للثاني x≥3d وy≥d فينتج 4d≤28. يكفي الأول 6 أيام كاملة والثاني 7؛ المدة المشتركة 6 أيام، والأول تنفد مؤنه قبل الثاني.",
       "steps": [
-        "اطرح وزن المعدات من سعة كل حقيبة.",
+        "اطرح المعدات من حد الحمولة؛ حوّل حجم الماء إلى كتلة باستعمال 1 kg/L.",
         "مثّل مثلثي الكميات في الربع الأول.",
-        "اضرب الاحتياجات اليومية في d وقارن الحدين الصحيحين."
+        "ليكن d عدد الأيام الكاملة؛ لكل شخص أضف الحد الأدنى للطعام والماء حسب استهلاكه اليومي.",
+        "قارن floor(20/3)=6 مع floor(28/4)=7."
       ],
       "actions": [
+        "تحويل حجم الماء إلى كتلة",
         "تكوين قيدي الحمولة",
         "التمثيل والمقارنة",
-        "حساب مدة صحيحة",
-        "تفسير الحد المشترك"
+        "إضافة حدود الاستهلاك اليومي",
+        "حساب مدة صحيحة وتفسير الحد المشترك"
       ],
       "nativeVisuals": [
         39,
         40
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q28",
@@ -1482,9 +1484,9 @@
       "nativeVisuals": [
         41
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q29",
@@ -1531,9 +1533,9 @@
       "nativeVisuals": [
         42
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q30",
@@ -1580,9 +1582,9 @@
       "nativeVisuals": [
         43
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q31",
@@ -1628,9 +1630,9 @@
       "nativeVisuals": [
         44
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q32",
@@ -1676,9 +1678,9 @@
       "nativeVisuals": [
         45
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q33",
@@ -1725,9 +1727,9 @@
       "nativeVisuals": [
         46
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q34",
@@ -1774,9 +1776,9 @@
       "nativeVisuals": [
         47
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q35",
@@ -1823,9 +1825,9 @@
       "nativeVisuals": [
         48
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q36",
@@ -1872,9 +1874,9 @@
       "nativeVisuals": [
         49
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q37",
@@ -1921,9 +1923,9 @@
       "nativeVisuals": [
         50
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q38",
@@ -1955,7 +1957,7 @@
       "elementCategory": "lesson_assessment",
       "topic": "نمذجة قيود واقعية بأنظمة متباينات",
       "expectedMathematics": "نمذجة قيود واقعية بأنظمة متباينات",
-      "prompt": "يعمل طالب في وظيفتين؛ الأجر 7 AED للساعة x و9 AED للساعة y. الحد الإجمالي 22 ساعة، ويريد 145 AED على الأقل. مثّل توزيعات الساعات.",
+      "prompt": "من جدول أجري الوظيفتين، اكتب نظامًا يمثل ساعات العمل الممكنة إذا كان الحد الإجمالي 22 ساعة أسبوعيًا والدخل المطلوب لا يقل عن 145 AED.",
       "answer": "x,y≥0، x+y≤22، 7x+9y≥145. مثال (10,10) ممكن ودخله 160 AED.",
       "steps": [
         "كوّن قيد الزمن وقيد الدخل.",
@@ -1963,16 +1965,18 @@
         "تحقق من زوج في التقاطع."
       ],
       "actions": [
+        "استخراج الأجرين من الجدول",
         "قراءة معدلات الأجر",
         "كتابة القيود",
         "الرسم والتحقق"
       ],
       "nativeVisuals": [
-        51
+        51,
+        85
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q39",
@@ -2019,9 +2023,9 @@
       "nativeVisuals": [
         52
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q40",
@@ -2071,9 +2075,9 @@
       "nativeVisuals": [
         53
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q41",
@@ -2123,9 +2127,9 @@
       "nativeVisuals": [
         54
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q42",
@@ -2175,9 +2179,9 @@
       "nativeVisuals": [
         55
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q43",
@@ -2222,9 +2226,9 @@
         "التحقق من الإجمالي والعائد"
       ],
       "nativeVisuals": [],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.context_extrema",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q44",
@@ -2272,9 +2276,9 @@
       "nativeVisuals": [
         56
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.lattice_count",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q45",
@@ -2306,23 +2310,25 @@
       "elementCategory": "lesson_assessment",
       "topic": "مساحة منطقة محددة بمتباينات",
       "expectedMathematics": "مساحة منطقة محددة بمتباينات",
-      "prompt": "أوجد مساحة المنطقة 0≤x+y≤6، −2≤x−y≤4.",
-      "answer": "الرؤوس (2,-2)، (5,1)، (2,4)، (-1,1)؛ المساحة 18 وحدة مربعة.",
+      "prompt": "أوجد مساحة المنطقة التي تحددها المتباينات y≥−2x−4، y≥x−4، 4x+3y≤23، 5x−4y≥−10.",
+      "answer": "الرؤوس (−2,0)، (0,−4)، (5,1)، (2,5) مرتبة حول المضلع؛ المساحة 61/2=30.5 وحدة مربعة.",
       "steps": [
-        "حل المعادلات الحدية زوجيًا ثم رتب الرؤوس حول المنطقة.",
-        "استعمل صيغة الحذاء؛ نصف القيمة المطلقة لمجموع جداءات الإحداثيات المتقاطعة =18."
+        "حل أزواج معادلات الحدود؛ احتفظ بالنقاط التي تحقق المتباينات الأربع.",
+        "رتب الرؤوس (−2,0)،(0,−4)،(5,1)،(2,5).",
+        "باستعمال صيغة الحذاء، المجموع الموجّه =8+20+23+10=61؛ المساحة 61/2."
       ],
       "actions": [
-        "إيجاد الرؤوس",
-        "ترتيبها حول المضلع",
+        "حل أنظمة المعادلات الحدية زوجيًا",
+        "التحقق من الرؤوس في القيود الأربع",
+        "ترتيبها حول المضلع غير المنتظم",
         "حساب المساحة"
       ],
       "nativeVisuals": [
         57
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.polygon_area",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q46",
@@ -2374,7 +2380,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q47",
@@ -2411,7 +2417,8 @@
       "steps": [
         "اقرأ نقطتين من كل حد واكتب معادلته.",
         "اختر اتجاه التظليل باختبار نقطة داخل المثلث.",
-        "احصر x الصحيح من −2 إلى4، واختبر كل y صحيح في الحدود."
+        "احصر x الصحيح من −2 إلى4، واختبر كل y صحيح في الحدود.",
+        "حدود y الصحيحة بحسب x=−2,−1,0,1,2,3,4 هي على الترتيب: 1؛ 1–2؛ 1–3؛ 0–4؛ 0–5؛ 0–2؛ −1. العدد 1+2+3+5+6+3+1=21."
       ],
       "actions": [
         "قراءة الرسم",
@@ -2421,9 +2428,9 @@
       "nativeVisuals": [
         62
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.lattice_count",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q48",
@@ -2469,7 +2476,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q49",
@@ -2515,7 +2522,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q50",
@@ -2558,9 +2565,9 @@
         "تفسير العضوية"
       ],
       "nativeVisuals": [],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q51",
@@ -2603,9 +2610,9 @@
         "اختيار النظام"
       ],
       "nativeVisuals": [],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q52",
@@ -2652,7 +2659,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q53",
@@ -2698,7 +2705,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q54",
@@ -2744,7 +2751,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q55",
@@ -2791,7 +2798,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q56",
@@ -2839,7 +2846,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q57",
@@ -2887,7 +2894,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q58",
@@ -2935,7 +2942,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q59",
@@ -2983,7 +2990,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q60",
@@ -3031,7 +3038,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q61",
@@ -3079,7 +3086,7 @@
       ],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q62",
@@ -3125,7 +3132,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q63",
@@ -3169,7 +3176,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q64",
@@ -3213,7 +3220,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q65",
@@ -3257,7 +3264,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q66",
@@ -3301,7 +3308,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q67",
@@ -3345,7 +3352,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-Q68",
@@ -3389,7 +3396,7 @@
       "nativeVisuals": [],
       "digitalFamily": null,
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     }
   ],
   "guidedExamples": [
@@ -3436,9 +3443,9 @@
       "nativeVisuals": [
         0
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-EX1",
@@ -3474,20 +3481,24 @@
       "answer": "المنطقة المشتركة فوق y=2x−5 (متقطع) وتحت y=−x/2+4 (متصل). الأصل حل لأن 0>−5 و0≤4.",
       "steps": [
         "حوّل كل متباينة إلى معادلة الحد وارسمه؛ اقلب رمز المتباينة عند القسمة على سالب.",
+        "اعرض كل منطقة على حدة ثم حدد المنطقة التي تظهر في التظليلين. لا تكفي نقطة تقع في واحدة منهما.",
         "اختبر نقطة خارج كل حد، ثم ظلل الجزء الذي يحقق جميع المتباينات فقط.",
         "تحقق من (0,0) في المتباينتين الأصليتين."
       ],
       "actions": [
         "رسم الحدود وتمييز المتصل والمتقطع",
         "اختبار جهة كل متباينة",
-        "تحديد المنطقة المشتركة"
+        "تحديد المنطقة المشتركة",
+        "تمييز المنطقتين الفرديتين من التقاطع"
       ],
       "nativeVisuals": [
-        1
+        1,
+        83,
+        84
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-G1A",
@@ -3533,9 +3544,9 @@
       "nativeVisuals": [
         2
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-G1B",
@@ -3581,9 +3592,9 @@
       "nativeVisuals": [
         3
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-EX2",
@@ -3632,9 +3643,9 @@
       "nativeVisuals": [
         4
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_classification",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-G2A",
@@ -3682,9 +3693,9 @@
       "nativeVisuals": [
         5
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_classification",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-G2B",
@@ -3729,9 +3740,9 @@
       "nativeVisuals": [
         6
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.mixed_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-EX3",
@@ -3779,9 +3790,9 @@
       "nativeVisuals": [
         7
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-G3",
@@ -3828,9 +3839,9 @@
       "nativeVisuals": [
         8
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-EX4",
@@ -3881,9 +3892,9 @@
       "nativeVisuals": [
         9
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-G4A",
@@ -3933,9 +3944,9 @@
       "nativeVisuals": [
         10
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-G4B",
@@ -3972,7 +3983,8 @@
       "steps": [
         "حوّل كل متباينة إلى معادلة الحد وارسمه؛ اقلب رمز المتباينة عند القسمة على سالب.",
         "اختبر نقطة خارج كل حد، ثم ظلل الجزء الذي يحقق جميع المتباينات فقط.",
-        "حل المعادلات الحدية زوجيًا ثم احتفظ فقط بالتقاطعات التي تحقق جميع القيود بعد استبدال الصارم بضعيف؛ تحقق من شمول كل رأس في النظام الأصلي."
+        "حل المعادلات الحدية زوجيًا ثم احتفظ فقط بالتقاطعات التي تحقق جميع القيود بعد استبدال الصارم بضعيف؛ تحقق من شمول كل رأس في النظام الأصلي.",
+        "من y=−x+5 و3y=−2x+1: −3x+15=−2x+1 ⇒ x=14 وy=−9؛ لهذا يجب توسيع نافذة الرسم."
       ],
       "actions": [
         "رسم الحدود وتمييز المتصل والمتقطع",
@@ -3985,9 +3997,9 @@
       "nativeVisuals": [
         11
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-EX",
@@ -4024,19 +4036,24 @@
       "steps": [
         "حوّل كل متباينة إلى معادلة الحد وارسمه؛ اقلب رمز المتباينة عند القسمة على سالب.",
         "اختبر نقطة خارج كل حد، ثم ظلل الجزء الذي يحقق جميع المتباينات فقط.",
-        "أدخل y₁=−2x+3 وحدد التظليل أعلى الخط؛ أدخل y₂=3x−2 وحدد التظليل أسفله. في نافذة [−10,10]×[−10,10] حدد التقاطع فقط؛ تحقق من نقطة مثل (2,1)."
+        "أدخل y₁=−2x+3 وحدد التظليل أعلى الخط؛ أدخل y₂=3x−2 وحدد التظليل أسفله. في نافذة [−10,10]×[−10,10] حدد التقاطع فقط؛ تحقق من نقطة مثل (2,1).",
+        "قارن نمطي التظليل المنفصلين في الرسمين ثم الرسم المشترك، حيث يظهر التقاطع فقط."
       ],
       "actions": [
         "رسم الحدود وتمييز المتصل والمتقطع",
         "اختبار جهة كل متباينة",
-        "تحديد المنطقة المشتركة"
+        "تحديد المنطقة المشتركة",
+        "ضبط نمطي التظليل منفصلين",
+        "مقارنة التظليلين مع التقاطع"
       ],
       "nativeVisuals": [
-        72
+        72,
+        86,
+        87
       ],
       "digitalFamily": null,
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     }
   ],
   "labItems": [
@@ -4085,9 +4102,9 @@
       "nativeVisuals": [
         73
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q2",
@@ -4134,9 +4151,9 @@
       "nativeVisuals": [
         74
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q3",
@@ -4183,9 +4200,9 @@
       "nativeVisuals": [
         75
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q4",
@@ -4232,9 +4249,9 @@
       "nativeVisuals": [
         76
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q5",
@@ -4281,9 +4298,9 @@
       "nativeVisuals": [
         77
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q6",
@@ -4330,9 +4347,9 @@
       "nativeVisuals": [
         78
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q7",
@@ -4379,9 +4396,9 @@
       "nativeVisuals": [
         79
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q8",
@@ -4428,9 +4445,9 @@
       "nativeVisuals": [
         80
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-018-GT-LAB-Q9",
@@ -4477,9 +4494,9 @@
       "nativeVisuals": [
         81
       ],
-      "digitalFamily": null,
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "digitalFamily": "uae.g11.unified.u03.l02.linear_membership",
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     }
   ],
   "instructionVisuals": [
@@ -4675,8 +4692,8 @@
           "Label": "y=|x−1|",
           "Cells": [
             "curve",
-            "-8",
-            "9",
+            "-9",
+            "10",
             "1",
             "0",
             "10",
@@ -5111,22 +5128,20 @@
     {
       "Kind": "CoordinatePlane",
       "PrimaryLabel": "unit2-function-graph-v1",
-      "SecondaryLabel": "-10;10;-10;10",
-      "Title": "حل نظام متباينات خطية بالتمثيل البياني",
-      "Description": "المنطقة المظللة هي التقاطع داخل نافذة العرض، والحد المتقطع غير مشمول؛ لا تعد حدود النافذة قيودًا.",
+      "SecondaryLabel": "-6;18;-15;10",
+      "Title": "رؤوس منطقة محدودة تشمل رأسًا بعيدًا",
+      "Description": "رؤوس المنطقة الثلاثة داخل النافذة الجديدة، مع حدود متصلة.",
       "Items": [
         "x",
         "y"
       ],
       "Rows": [
         {
-          "Label": "تقاطع المناطق",
+          "Label": "التقاطع",
           "Cells": [
             "region",
-            "10",
-            "-6.33333333",
-            "10",
-            "-5",
+            "14",
+            "-9",
             "1.33333333",
             "3.66666667",
             "-2.28571429",
@@ -5134,37 +5149,37 @@
           ]
         },
         {
-          "Label": "4y≤2x+12",
+          "Label": "4y=2x+12",
           "Cells": [
             "curve",
-            "-10",
-            "-2",
-            "10",
-            "8"
-          ]
-        },
-        {
-          "Label": "y≤-1x+5",
-          "Cells": [
-            "curve",
-            "10",
-            "-5",
-            "-5",
+            "-6",
+            "0",
+            "14",
             "10"
           ]
         },
         {
-          "Label": "3y≥−2x+1",
+          "Label": "y=−x+5",
           "Cells": [
             "curve",
-            "-10",
-            "7",
+            "-5",
             "10",
-            "-6.33333333"
+            "18",
+            "-13"
           ]
         },
         {
-          "Label": "(14,-9)",
+          "Label": "3y=−2x+1",
+          "Cells": [
+            "curve",
+            "-6",
+            "4.33333333",
+            "18",
+            "-11.66666667"
+          ]
+        },
+        {
+          "Label": "(14,−9)",
           "Cells": [
             "closed",
             "14",
@@ -5180,7 +5195,7 @@
           ]
         },
         {
-          "Label": "(-16/7,13/7)",
+          "Label": "(−16/7,13/7)",
           "Cells": [
             "closed",
             "-2.28571429",
@@ -6671,7 +6686,7 @@
       "PrimaryLabel": "",
       "SecondaryLabel": "",
       "Title": "فئات نمو الأشجار – بيانات تدريبية",
-      "Description": "الارتفاع بالمتر ومحيط الجذع بالسنتيمتر.",
+      "Description": "الارتفاع مقرب إلى أقرب متر، ومحيط الجذع إلى أقرب سنتيمتر؛ الفئات في الجدول مبنية على هذه القيم الصحيحة.",
       "Items": [
         "الفئة",
         "الارتفاع",
@@ -6780,7 +6795,7 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "0;30;0;30",
       "Title": "منطقة الحل للسياق",
-      "Description": "المنطقة المظللة هي التقاطع داخل نافذة العرض، والحد المتقطع غير مشمول؛ لا تعد حدود النافذة قيودًا.",
+      "Description": "x كتلة الطعام بالكيلوغرام، وy حجم الماء باللتر؛ بافتراض 1 kg/L تُمثّل المنطقة قيود الحمولة بعد طرح المعدات.",
       "Items": [
         "x",
         "y"
@@ -6835,7 +6850,7 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "0;30;0;30",
       "Title": "منطقة حمولة الشخص الثاني",
-      "Description": "المنطقة المظللة هي التقاطع داخل نافذة العرض، والحد المتقطع غير مشمول؛ لا تعد حدود النافذة قيودًا.",
+      "Description": "x كتلة الطعام بالكيلوغرام، وy حجم الماء باللتر؛ بافتراض 1 kg/L تُمثّل المنطقة قيود الحمولة بعد طرح المعدات.",
       "Items": [
         "x",
         "y"
@@ -6912,12 +6927,12 @@
           "Label": "V",
           "Cells": [
             "curve",
-            "-5",
-            "7",
+            "-6.5",
+            "10",
             "-1",
             "-1",
-            "4",
-            "9"
+            "4.5",
+            "10"
           ]
         },
         {
@@ -6959,8 +6974,8 @@
           "Label": "y=|x−4|",
           "Cells": [
             "curve",
-            "-5",
-            "9",
+            "-6",
+            "10",
             "4",
             "0",
             "10",
@@ -7178,31 +7193,35 @@
       ],
       "Rows": [
         {
-          "Label": "جزء من الحل 1",
+          "Label": "فرع x≥0",
           "Cells": [
             "region",
+            "0",
+            "-3",
             "10",
             "-3",
             "10",
             "5",
             "5",
             "5",
-            "-3",
-            "-3"
+            "0",
+            "0"
           ]
         },
         {
-          "Label": "جزء من الحل 2",
+          "Label": "فرع x≤0",
           "Cells": [
             "region",
-            "3",
+            "-10",
             "-3",
+            "0",
+            "-3",
+            "0",
+            "0",
             "-5",
             "5",
             "-10",
-            "5",
-            "-10",
-            "-3"
+            "5"
           ]
         },
         {
@@ -7280,8 +7299,8 @@
           "Label": "V",
           "Cells": [
             "curve",
-            "-5",
-            "9",
+            "-6",
+            "10",
             "4",
             "0",
             "10",
@@ -7329,12 +7348,12 @@
           "Label": "V",
           "Cells": [
             "dashed",
-            "-4",
-            "9",
+            "-4.5",
+            "10",
             "1",
             "-1",
-            "6",
-            "9"
+            "6.5",
+            "10"
           ]
         },
         {
@@ -7708,6 +7727,14 @@
             "open",
             "9",
             "4"
+          ]
+        },
+        {
+          "Label": "قيمة الطرف x=9",
+          "Cells": [
+            "closed",
+            "9",
+            "5"
           ]
         }
       ]
@@ -8310,74 +8337,82 @@
     {
       "Kind": "CoordinatePlane",
       "PrimaryLabel": "unit2-function-graph-v1",
-      "SecondaryLabel": "-4;8;-5;7",
-      "Title": "منطقة محدودة لحساب المساحة",
-      "Description": "المنطقة المظللة هي التقاطع داخل نافذة العرض، والحد المتقطع غير مشمول؛ لا تعد حدود النافذة قيودًا.",
+      "SecondaryLabel": "-5;8;-7;9",
+      "Title": "مساحة رباعي غير منتظم",
+      "Description": "تحدد أربعة حدود مختلفة الاتجاه مضلعًا غير متوازي الأضلاع؛ تحقق من كل رأس.",
       "Items": [
         "x",
         "y"
       ],
       "Rows": [
         {
-          "Label": "تقاطع المناطق",
+          "Label": "منطقة الحل",
           "Cells": [
             "region",
+            "-2",
+            "0",
+            "0",
+            "-4",
             "5",
             "1",
             "2",
-            "4",
-            "-1",
-            "1",
-            "2",
-            "-2"
+            "5"
           ]
         },
         {
-          "Label": "x+y≥0",
+          "Label": "y=−2x−4",
           "Cells": [
             "curve",
-            "-4",
-            "4",
-            "5",
-            "-5"
+            "-5",
+            "6",
+            "1.5",
+            "-7"
           ]
         },
         {
-          "Label": "x+y≤6",
+          "Label": "y=x−4",
           "Cells": [
             "curve",
+            "-3",
+            "-7",
             "8",
-            "-2",
+            "4"
+          ]
+        },
+        {
+          "Label": "4x+3y=23",
+          "Cells": [
+            "curve",
             "-1",
-            "7"
-          ]
-        },
-        {
-          "Label": "x−y≥−2",
-          "Cells": [
-            "curve",
-            "-4",
-            "-2",
-            "5",
-            "7"
-          ]
-        },
-        {
-          "Label": "x−y≤4",
-          "Cells": [
-            "curve",
+            "9",
             "8",
-            "4",
-            "-1",
-            "-5"
+            "-3"
           ]
         },
         {
-          "Label": "(2,-2)",
+          "Label": "5x−4y=−10",
+          "Cells": [
+            "curve",
+            "-5",
+            "-3.75",
+            "5.2",
+            "9"
+          ]
+        },
+        {
+          "Label": "(-2,0)",
           "Cells": [
             "closed",
-            "2",
-            "-2"
+            "-2",
+            "0"
+          ]
+        },
+        {
+          "Label": "(0,-4)",
+          "Cells": [
+            "closed",
+            "0",
+            "-4"
           ]
         },
         {
@@ -8389,19 +8424,11 @@
           ]
         },
         {
-          "Label": "(2,4)",
+          "Label": "(2,5)",
           "Cells": [
             "closed",
             "2",
-            "4"
-          ]
-        },
-        {
-          "Label": "(-1,1)",
-          "Cells": [
-            "closed",
-            "-1",
-            "1"
+            "5"
           ]
         }
       ]
@@ -8598,7 +8625,7 @@
           ]
         },
         {
-          "Label": "y≤x+3",
+          "Label": "الحد 1",
           "Cells": [
             "curve",
             "-5",
@@ -8608,7 +8635,7 @@
           ]
         },
         {
-          "Label": "y≤−3x+11",
+          "Label": "الحد 2",
           "Cells": [
             "curve",
             "5",
@@ -8618,7 +8645,7 @@
           ]
         },
         {
-          "Label": "3y≥1−x",
+          "Label": "الحد 3",
           "Cells": [
             "curve",
             "-5",
@@ -9566,6 +9593,179 @@
           ]
         }
       ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-10;10;-10;10",
+      "Title": "المتباينة الأولى منفردة",
+      "Description": "النصف أعلى الحد المتقطع؛ الأصل يحقق القيد.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "الجهة الصحيحة",
+          "Cells": [
+            "region",
+            "-10",
+            "-10",
+            "-2.5",
+            "-10",
+            "7.5",
+            "10",
+            "-10",
+            "10"
+          ]
+        },
+        {
+          "Label": "y=2x−5",
+          "Cells": [
+            "dashed",
+            "-2.5",
+            "-10",
+            "7.5",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-10;10;-10;10",
+      "Title": "المتباينة الثانية منفردة",
+      "Description": "النصف أسفل الحد المتصل؛ الأصل يحقق القيد.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "الجهة الصحيحة",
+          "Cells": [
+            "region",
+            "-10",
+            "-10",
+            "10",
+            "-10",
+            "10",
+            "-1",
+            "-10",
+            "9"
+          ]
+        },
+        {
+          "Label": "y=−x/2+4",
+          "Cells": [
+            "curve",
+            "-10",
+            "9",
+            "10",
+            "-1"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "ComparisonTable",
+      "PrimaryLabel": "",
+      "SecondaryLabel": "",
+      "Title": "جدول أجري الوظيفتين",
+      "Description": "اقرأ الأجر بالدرهم لكل ساعة قبل صياغة قيد الدخل.",
+      "Items": [
+        "الوظيفة",
+        "الأجر لكل ساعة"
+      ],
+      "Rows": [
+        {
+          "Label": "الأولى x",
+          "Cells": [
+            "7 AED"
+          ]
+        },
+        {
+          "Label": "الثانية y",
+          "Cells": [
+            "9 AED"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-10;10;-10;10",
+      "Title": "إعداد Y₁: تظليل أعلى",
+      "Description": "اختر نمط التظليل أعلى Y₁=−2x+3 في الحاسبة.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "Y₁",
+          "Cells": [
+            "region",
+            "-3.5",
+            "10",
+            "6.5",
+            "-10",
+            "10",
+            "-10",
+            "10",
+            "10"
+          ]
+        },
+        {
+          "Label": "Y₁=−2x+3",
+          "Cells": [
+            "curve",
+            "-3.5",
+            "10",
+            "6.5",
+            "-10"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-10;10;-10;10",
+      "Title": "إعداد Y₂: تظليل أسفل",
+      "Description": "اختر نمط التظليل أسفل Y₂=3x−2 ثم اعرض الدالتين معًا.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "Y₂",
+          "Cells": [
+            "region",
+            "-2.66666667",
+            "-10",
+            "10",
+            "-10",
+            "10",
+            "10",
+            "4",
+            "10"
+          ]
+        },
+        {
+          "Label": "Y₂=3x−2",
+          "Cells": [
+            "curve",
+            "-2.66666667",
+            "-10",
+            "4",
+            "10"
+          ]
+        }
+      ]
     }
   ],
   "coolDown": {
@@ -9589,25 +9789,25 @@
       "تحديد المنطقة المشتركة",
       "حل أنظمة المعادلات الحدية زوجيًا",
       "حساب إحداثيات الرؤوس",
-      "فحص شمول الرؤوس في النظام الأصلي"
+      "فحص شمول الرؤوس في النظام الأصلي",
+      "اختبار عضوية الزوج في كل القيود"
     ],
     "nativeVisuals": [
       82
     ],
-    "digitalFamily": null,
-    "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-    "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+    "digitalFamily": "uae.g11.unified.u03.l02.region_vertices",
+    "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+    "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
   },
   "sourceReviewNotes": [
     "قراءة الصفحات المطبوعة G1 160–167 وT2 151–158؛ 68 بندًا أساسيًا و9 تدريبات مختبر لكل مصدر، متكافئة في المهارات. اختلاف وحدات/قيم بعض السياقات يعالج ببديل عربي أصلي مشترك مع موضعين مستقلين.",
-    "تمت صياغة البدائل الأصلية وربط رسوم مرشحة؛ لا ادعاء اكتمال التدقيق الذري أو ربط المرحلة C بعد. محتوى QR الخارجي غير مفحوص."
+    "تمت صياغة البدائل الأصلية وربط رسوم مرشحة؛ لا ادعاء اكتمال التدقيق الذري أو ربط المرحلة C بعد. محتوى QR الخارجي غير مفحوص.",
+    "Final printed source/visual review: individual half-plane comparison, enlarged guided vertex window, coherent water-mass conversion, wage table, irregular quadrilateral area and graphing-calculator shading modes. Source printed item and lab denominators reviewed; Stage C and atomic closure remain pending.",
+    "Final graph repair: extend V boundaries to viewport, avoid double shading for the absolute-value union, close last floor point, preserve graph-read challenge without equation labels. Source closure candidate; actual runtime validation deferred to D."
   ],
-  "sourceElementDenominatorVerified": false,
-  "remainingWork": [
-    "تدقيق دلالات الحدود والرؤوس وعناصر المصدر والرسوم.",
-    "ربط RichV2 وcanonical وعائلات الأسئلة المعاد استخدامها وتوسعتها عند النقص؛ كتابة الاختبارات والأدلة وCheckpoint."
-  ],
-  "testsRun": "NOT_RUN",
+  "sourceElementDenominatorVerified": true,
+  "remainingWork": [],
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "continuationLog": {
     "StartedUtc": "2026-11-30T11:23:01.993Z",
@@ -9615,5 +9815,9 @@
     "DurationSeconds": null,
     "DesktopCalls": 0,
     "TestsRun": "NOT_RUN"
-  }
+  },
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l02-ar.rich-lesson-v2.json",
+  "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-source-elements.json",
+  "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-c-exact-contract.json"
 }

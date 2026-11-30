@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 17,
-  "firstIncompleteLessonOrdinal": 18,
-  "readyForStageD": 17,
-  "activeLesson": "G11-018",
+  "lastClosedLessonOrdinal": 18,
+  "firstIncompleteLessonOrdinal": 19,
+  "readyForStageD": 18,
+  "activeLesson": "G11-019",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -259,11 +259,13 @@
       "indexCode": "G11-018",
       "unitOrdinal": 3,
       "titleAr": "حل أنظمة المتباينات بالتمثيل البياني",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:02",
       "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-content-draft.json",
-      "sourceDenominatorVerified": false,
-      "testsRun": "NOT_RUN"
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-a-c-checkpoint.json",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-source-evidence.md"
     },
     {
       "ordinal": 19,
@@ -1430,7 +1432,7 @@
     "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-a-c-checkpoint.json"
   },
   "lesson018Draft": {
-    "status": "A_C_IN_PROGRESS",
+    "status": "READY_FOR_STAGE_D",
     "sourceBooks": 2,
     "sourceBodyNumberedItems": 136,
     "sourceLabNumberedItems": 18,
@@ -1439,10 +1441,23 @@
     "guidedExamples": 13,
     "nativeVisualCandidates": 83,
     "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-content-draft.json",
-    "testsRun": "NOT_RUN",
-    "remainingWork": [
-      "تدقيق الحدود والرؤوس وعناصر المصدر والرسوم.",
-      "ربط RichV2 وcanonical وعائلات الأسئلة المعاد استخدامها وتوسعتها عند النقص؛ كتابة الاختبارات والأدلة وCheckpoint."
-    ]
+    "testsRun": "WRITTEN_NOT_RUN",
+    "remainingWork": [],
+    "numberedItems": 154,
+    "bodyNumberedItems": 136,
+    "labNumberedItems": 18,
+    "uniqueNumberedAlternatives": 77,
+    "numberedActions": 536,
+    "instructionalActions": 128,
+    "visualFunctions": 174,
+    "originalCoolDownActions": 7,
+    "nativeWorkedExamples": 91,
+    "nativeVisualEntries": 88,
+    "finiteGraphCoordinates": 1682,
+    "richPath": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l02-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-c-exact-contract.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-source-elements.json",
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-a-c-checkpoint.json"
   }
 }
