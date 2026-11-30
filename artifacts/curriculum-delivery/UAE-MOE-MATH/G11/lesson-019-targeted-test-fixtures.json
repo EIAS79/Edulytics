@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-019",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:03",
+  "goldens": [
+    {
+      "family": "uae.g11.unified.u03.l03.bounded_extrema",
+      "parameters": {
+        "a": 1,
+        "b": 2,
+        "m": 2,
+        "k": 3,
+        "c": 12,
+        "d": 4,
+        "u": 2,
+        "v": 3,
+        "mode": 0
+      },
+      "answer": "8,20,1,2,7,2,1,2",
+      "alternate": "8,20,1,2,1,6,1,2"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.bounded_extrema",
+      "mode": 1,
+      "u": 3,
+      "v": 1,
+      "answer": "5,55/3,1,2,5,10/3,1,1"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.bounded_extrema",
+      "mode": 4,
+      "u": 1,
+      "v": 1,
+      "answer": "3,15,1,2,7,8,2,2"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "mode": 0,
+      "answer": "1,8,1,2,0,0,0,0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "mode": 1,
+      "u": 2,
+      "v": 0,
+      "answer": "1,2,1,2,1,10,5,2"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "mode": 2,
+      "u": 2,
+      "v": -1,
+      "answer": "0,0,0,0,0,0,0,0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.parameter_range",
+      "modes": [
+        "-1,2",
+        "1,2",
+        "-1,-2",
+        "1,-2",
+        "1,3",
+        "-1,0"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.integer_context",
+      "mode": 0,
+      "answer": "6,0,12",
+      "alternate": "0,4,12"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.integer_context",
+      "mode": 1,
+      "answer": "5,3,19"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.nonlinear_extrema",
+      "m": 1,
+      "u": 1,
+      "v": 2,
+      "mode": 0,
+      "answer": "-7,65/8,-1,3,1/4,-63/16"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.nonlinear_extrema",
+      "m": 1,
+      "u": 1,
+      "v": 2,
+      "mode": 1,
+      "answer": "-65/8,7,1/4,-63/16,1,3"
+    }
+  ],
+  "defaultParameters": {
+    "a": 1,
+    "b": 2,
+    "m": 2,
+    "k": 3,
+    "c": 12,
+    "d": 4,
+    "u": 2,
+    "v": 3,
+    "mode": 0
+  },
+  "negativeAndBoundaryCases": [
+    "zero denominator",
+    "incorrect vertex with correct objective",
+    "missing tie",
+    "unbounded versus finite extrema",
+    "incorrect parameter range direction",
+    "fractional and infeasible counts",
+    "suboptimal feasible count",
+    "curve interior stationary point",
+    "Arabic/WesternDigits",
+    "NoAnswerLeak",
+    "WrongPathway",
+    "EnglishFallbackRejected",
+    "ExactSourceLessonIdentity"
+  ],
+  "visualAlignment": [
+    {
+      "sourceItem": "M1-EX2",
+      "title": "خطوط مستوى الربح المتوازية",
+      "constraints": [
+        "x,y>=0",
+        "y>=2x",
+        "y<=3x+600",
+        "x+y<=1800"
+      ],
+      "objective": [
+        3,
+        2
+      ],
+      "optimalVertex": [
+        600,
+        1200
+      ],
+      "optimalValue": 4200
+    },
+    {
+      "sourceItem": "M1-Q30",
+      "criticalPoint": [
+        0.25,
+        -3.9375
+      ],
+      "maximum": "65/2"
+    },
+    {
+      "sourceItem": "M1-Q31",
+      "criticalPoint": [
+        0.2,
+        -3.96
+      ],
+      "minimum": "-101/5"
+    },
+    {
+      "sourceItem": "M1-Q29",
+      "feasiblePoint": [
+        11,
+        6
+      ],
+      "regionDimension": 0
+    },
+    {
+      "sourceItem": "GT-Q30",
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "area": 8
+    }
+  ],
+  "fixedSeed": [
+    20261130,
+    20261131,
+    20261132,
+    20261133
+  ],
+  "testsRun": "WRITTEN_NOT_RUN"
+}

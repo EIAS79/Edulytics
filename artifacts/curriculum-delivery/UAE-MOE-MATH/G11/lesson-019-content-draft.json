@@ -6,7 +6,7 @@
   "academicLanguage": "ar",
   "direction": "rtl",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceBodyPages": [
     {
       "book": "G1",
@@ -44,13 +44,13 @@
     {
       "id": "definition",
       "title": "البرمجة الخطية",
-      "text": "اختيار القيم التي تحقق أكبر أو أصغر قيمة لدالة هدف خطية مع مراعاة قيود خطية. منطقة الحل الممكنة هي تقاطع القيود؛ لا يكفي تحقق قيد واحد.",
+      "text": "اختيار القيم التي تحقق أكبر أو أصغر قيمة لدالة هدف خطية مع مراعاة قيود خطية. منطقة الحل الممكنة هي تقاطع القيود؛ لا يكفي تحقق قيد واحد. يسمى المقدار المراد تعظيمه أو تصغيره دالة الهدف f(x,y)=ax+by+c، وتسمى شروط الموارد والحدود قيودًا. الثابت c لا يغير ترتيب قيم الهدف بين النقاط.",
       "example": "زيادة الإيراد أو خفض تكلفة الإنتاج وفق حدود الساعات والمواد."
     },
     {
       "id": "vertices",
       "title": "نظرية الرأس",
-      "text": "في مضلع حل ممكن غير خالٍ ومحدود ومغلق، تتحقق القيم العظمى والصغرى لدالة الهدف الخطية عند رأس على الأقل. ارسم المنطقة، أوجد تقاطعات الحدود، وافحص القيود جميعًا، ثم عوّض في الهدف.",
+      "text": "في مضلع حل ممكن غير خالٍ ومحدود ومغلق، تتحقق القيم العظمى والصغرى لدالة الهدف الخطية عند رأس على الأقل. ارسم المنطقة، أوجد تقاطعات الحدود، وافحص القيود جميعًا، ثم عوّض في الهدف. يمكن استعمال الحاسبة البيانية لقراءة تقاطع الحدود تقريبًا، ثم حل المعادلات الحدية للحصول على الإحداثيات الدقيقة.",
       "example": "قارن f عند كل رأس لا عند نقطة عشوائية."
     },
     {
@@ -62,7 +62,7 @@
     {
       "id": "multiple",
       "title": "تعدد الحلول المثلى",
-      "text": "إذا تساوت قيمة الهدف المثلى عند رأسين متجاورين، فإنها ثابتة على الضلع الواصل بينهما. استعمل خطوط المستوى المتوازية لدالة الهدف لتفسير الحلول المتعددة.",
+      "text": "إذا تساوت قيمة الهدف المثلى عند رأسين متجاورين، فإنها ثابتة على الضلع الواصل بينهما. استعمل خطوط المستوى المتوازية لدالة الهدف لتفسير الحلول المتعددة. خطوط المستوى ax+by=k−c متوازية؛ حرّك الخط باتجاه زيادة k أو نقصانه حتى آخر تماس بالمنطقة الممكنة. إذا كانت المنطقة خالية أصلًا فلا يوجد حل ممكن، بخلاف منطقة فيها نقاط ممكنة وهدف غير محدود.",
       "example": "x+y≤8 وx,y≥0، f=2x+2y: العظمى 16 على x+y=8."
     },
     {
@@ -115,9 +115,9 @@
         12,
         13
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q2",
@@ -155,9 +155,9 @@
         14,
         15
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q3",
@@ -195,9 +195,9 @@
         16,
         17
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q4",
@@ -235,9 +235,9 @@
         18,
         19
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q5",
@@ -275,9 +275,9 @@
         20,
         21
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q6",
@@ -315,9 +315,9 @@
         22,
         23
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q7",
@@ -357,9 +357,9 @@
         98,
         99
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q8",
@@ -397,9 +397,9 @@
         24,
         25
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q9",
@@ -437,9 +437,9 @@
         26,
         27
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q10",
@@ -477,9 +477,9 @@
         28,
         29
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q11",
@@ -517,9 +517,9 @@
         30,
         31
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q12",
@@ -557,9 +557,9 @@
         32,
         33
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q13",
@@ -597,9 +597,9 @@
         34,
         35
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q14",
@@ -637,9 +637,9 @@
         36,
         37
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q15",
@@ -677,9 +677,9 @@
         38,
         39
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q16",
@@ -719,9 +719,9 @@
         40,
         41
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q17",
@@ -759,9 +759,9 @@
         42,
         43
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q18",
@@ -799,9 +799,9 @@
         44,
         45
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q19",
@@ -839,9 +839,9 @@
         46,
         47
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q20",
@@ -879,9 +879,9 @@
         48,
         49
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q21",
@@ -919,9 +919,9 @@
         50,
         51
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q22",
@@ -961,9 +961,9 @@
         52,
         53
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q23",
@@ -1002,9 +1002,9 @@
         101,
         102
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q24",
@@ -1043,9 +1043,9 @@
         103,
         104
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q25",
@@ -1064,7 +1064,7 @@
       ],
       "elementCategory": "lesson_assessment",
       "topic": "تطبيقات البرمجة الخطية",
-      "prompt": "لطلاب البناء 20 يومًا، وينجزون 2.5 مظلة في اليوم المخصص للمظلات وبيتين في اليوم المخصص للبيوت. يلزم 45 مبنى على الأقل. إذا كان العائد 26 AED للمظلة و30 AED للبيت، حدد أيام كل نشاط وكمية الإنتاج والربح الأكبر.",
+      "prompt": "ليكن x عدد أيام بناء المظلات وy عدد أيام بناء البيوت. لطلاب البناء 20 يومًا، وينجزون 2.5 مظلة في اليوم المخصص للمظلات وبيتين في اليوم المخصص للبيوت. يلزم 45 مبنى على الأقل. إذا كان العائد 26 AED للمظلة و30 AED للبيت، حدد أيام كل نشاط وكمية الإنتاج والربح الأكبر.",
       "answer": "القيود: -1x+(0)y≤0، 0x+(-1)y≤0، 1x+(1)y≤20، -2.5x+(-2)y≤-45. دالة الهدف 65x+(60)y. العظمى 1300 عند (20,0). الأمثل 20 يومًا للمظلات وصفر للبيوت؛ 50 مظلة وعائد 1300 AED. إنتاج 2.5 في اليوم معدل متوسط؛ الكمية النهائية صحيحة.",
       "steps": [
         "عرّف x,y وفق السؤال واكتب كل قيد من المعطيات، مع عدم السلبية.",
@@ -1086,9 +1086,9 @@
         105,
         106
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q26",
@@ -1129,9 +1129,9 @@
         107,
         108
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q27",
@@ -1172,9 +1172,9 @@
         110,
         111
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q28",
@@ -1214,9 +1214,9 @@
         112,
         113
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q29",
@@ -1251,7 +1251,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q30",
@@ -1285,9 +1285,9 @@
       "nativeVisuals": [
         136
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l02.polygon_area",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q31",
@@ -1325,7 +1325,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q32",
@@ -1359,7 +1359,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q33",
@@ -1392,7 +1392,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q34",
@@ -1424,7 +1424,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q35",
@@ -1456,7 +1456,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q36",
@@ -1475,7 +1475,7 @@
       ],
       "elementCategory": "cumulative_review",
       "topic": "احتمال حدثين مستقلين",
-      "prompt": "اختيار حرف من 20 بطاقة متساوية الاحتمال عليها حرف واحد محدد، ثم رمي حجر أرقام 1–6. ما احتمال الحرف المحدد ورقم زوجي؟",
+      "prompt": "اختيار حرف من 20 بطاقة متساوية الاحتمال عليها حرف واحد محدد، ثم رمي حجر أرقام 1–6. ما احتمال الحرف المحدد ورقم زوجي؟ اختر: 1/40، 1/20، 1/10، 1/2.",
       "answer": "(1/20)(3/6)=1/40.",
       "steps": [
         "احسب احتمال كل حدث.",
@@ -1488,7 +1488,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q37",
@@ -1507,7 +1507,7 @@
       ],
       "elementCategory": "cumulative_review",
       "topic": "العلاقة بين مستقيمين",
-      "prompt": "ما العلاقة بين y=2x−3 و3y=6x+9؟",
+      "prompt": "ما العلاقة بين y=2x−3 و3y=6x+9؟ اختر: نفس المقطع الرأسي، نفس المقطع الأفقي، متعامدان، متوازيان مختلفان.",
       "answer": "متوازيان مختلفان؛ الميل 2 في كليهما والمقطعان −3 و3.",
       "steps": [
         "اعزل y في المعادلة الثانية.",
@@ -1520,7 +1520,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q38",
@@ -1554,7 +1554,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q39",
@@ -1588,7 +1588,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q40",
@@ -1622,7 +1622,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q41",
@@ -1655,7 +1655,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q42",
@@ -1688,7 +1688,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q43",
@@ -1721,7 +1721,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q44",
@@ -1755,7 +1755,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q45",
@@ -1789,7 +1789,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q46",
@@ -1823,7 +1823,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q47",
@@ -1857,7 +1857,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q48",
@@ -1891,7 +1891,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q49",
@@ -1911,7 +1911,7 @@
       "elementCategory": "cumulative_review",
       "topic": "مراجعة مقطعي مستقيم",
       "prompt": "أوجد المقطعين ثم مثّل 3x+(-1)y=2 بيانيًا.",
-      "answer": "المقطع الأفقي (0.66666667,0)، والرأسي (0,-2).",
+      "answer": "المقطع الأفقي (2/3,0)، والرأسي (0,-2).",
       "steps": [
         "ضع y=0 ثم x=0.",
         "ارسم المستقيم من نقطتين؛ إذا كان المقطعان متطابقين فاختر نقطة أخرى."
@@ -1925,7 +1925,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q50",
@@ -1956,7 +1956,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q51",
@@ -1987,7 +1987,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q52",
@@ -2018,7 +2018,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q53",
@@ -2049,7 +2049,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q54",
@@ -2080,7 +2080,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-Q55",
@@ -2111,7 +2111,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q1",
@@ -2149,9 +2149,9 @@
         66,
         67
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q2",
@@ -2189,9 +2189,9 @@
         68,
         69
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q3",
@@ -2229,9 +2229,9 @@
         70,
         71
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q4",
@@ -2269,9 +2269,9 @@
         72,
         73
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q5",
@@ -2309,9 +2309,9 @@
         74,
         75
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q6",
@@ -2349,9 +2349,9 @@
         76,
         77
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q7",
@@ -2389,9 +2389,9 @@
         78,
         79
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q8",
@@ -2429,9 +2429,9 @@
         80,
         81
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q9",
@@ -2471,9 +2471,9 @@
         123,
         124
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q10",
@@ -2492,15 +2492,17 @@
       ],
       "elementCategory": "lesson_assessment",
       "topic": "تطبيقات البرمجة الخطية",
-      "prompt": "طالب يستطيع العمل 18 ساعة أسبوعيًا، منها 8 ساعات على الأكثر في التدريس الخصوصي y بأجر 16 AED، والباقي في التوصيل x بأجر 9 AED. أوجد أكبر دخل.",
+      "prompt": "طالب يستطيع العمل 18 ساعة أسبوعيًا. يتاح التدريس الخصوصي y ساعتين يوميًا في أربعة أيام فقط بأجر 16 AED للساعة، ويعمل في التوصيل x بأجر 9 AED للساعة. أوجد أكبر دخل.",
       "answer": "القيود: -1x+(0)y≤0، 0x+(-1)y≤0، 1x+(1)y≤18، 0x+(1)y≤8. دالة الهدف 9x+(16)y. العظمى 218 عند (10,8). ",
       "steps": [
+        "حد التدريس الأسبوعي 2×4=8 ساعات.",
         "عرّف x,y وفق السؤال واكتب كل قيد من المعطيات، مع عدم السلبية.",
         "ارسم الحدود وحدد المنطقة الممكنة؛ الرؤوس: (0,0)، (18,0)، (10,8)، (0,8).",
         "قيم الهدف عند الرؤوس: (0,0) ↦ 0؛ (18,0) ↦ 162؛ (10,8) ↦ 218؛ (0,8) ↦ 128.",
         "تحقق من الحلول الصحيحة. الرأس/النقطة الصحيحة تحقق الحد الأمثل المستمر."
       ],
       "actions": [
+        "تحويل الجدول اليومي إلى حد أسبوعي",
         "قراءة المعطيات وتحديد المتغيرين",
         "كتابة القيود ودالة الهدف",
         "رسم منطقة الحل",
@@ -2512,9 +2514,9 @@
         125,
         126
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q11",
@@ -2554,9 +2556,9 @@
         127,
         128
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q12",
@@ -2594,9 +2596,9 @@
         82,
         83
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q13",
@@ -2634,9 +2636,9 @@
         84,
         85
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q14",
@@ -2674,9 +2676,9 @@
         86,
         87
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q15",
@@ -2714,9 +2716,9 @@
         88,
         89
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q16",
@@ -2754,9 +2756,9 @@
         90,
         91
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q17",
@@ -2794,9 +2796,9 @@
         92,
         93
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q18",
@@ -2837,9 +2839,9 @@
         129,
         130
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q19",
@@ -2874,9 +2876,9 @@
       "nativeVisuals": [
         151
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.parameter_range",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q20",
@@ -2911,9 +2913,9 @@
       "nativeVisuals": [
         151
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.parameter_range",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q21",
@@ -2948,9 +2950,9 @@
       "nativeVisuals": [
         151
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.parameter_range",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q22",
@@ -2985,9 +2987,9 @@
       "nativeVisuals": [
         151
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.parameter_range",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q23",
@@ -3022,9 +3024,9 @@
       "nativeVisuals": [
         151
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.parameter_range",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q24",
@@ -3059,9 +3061,9 @@
       "nativeVisuals": [
         151
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.parameter_range",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q25",
@@ -3097,7 +3099,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q26",
@@ -3133,7 +3135,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q27",
@@ -3169,7 +3171,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q28",
@@ -3205,7 +3207,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q29",
@@ -3247,7 +3249,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q30",
@@ -3282,9 +3284,9 @@
       "nativeVisuals": [
         156
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.nonlinear_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q31",
@@ -3319,9 +3321,9 @@
       "nativeVisuals": [
         157
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.nonlinear_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q32",
@@ -3341,10 +3343,11 @@
       "elementCategory": "lesson_assessment",
       "topic": "مساحة مضلع محدد بقيود خطية",
       "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود -1x+(0)y≤0، 1x+(0)y≤10، 1x+(3)y≤33، 2x+(-3)y≤-3، -3x+(-1)y≤-7.",
-      "answer": "الرؤوس (1.63636364,2.09090909)، (10,7.66666667)، (0,11)، (0,7) (التقريب العشري عند الحاجة)؛ المساحة ≈ 45.09090909 وحدة مربعة.",
+      "answer": "الرؤوس (18/11,23/11)، (10,23/3)، (0,11)، (0,7)؛ المساحة الدقيقة 496/11 وحدة مربعة.",
       "steps": [
         "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
-        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط.",
+        "بعد توحيد المقامات في جداءات الحذاء، المساحة الدقيقة 496/11."
       ],
       "actions": [
         "إيجاد الرؤوس",
@@ -3354,9 +3357,9 @@
       "nativeVisuals": [
         158
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l02.polygon_area",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q33",
@@ -3376,10 +3379,11 @@
       "elementCategory": "lesson_assessment",
       "topic": "مساحة مضلع محدد بقيود خطية",
       "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود 0x+(1)y≤8، -1x+(0)y≤-1، 1x+(-1)y≤4، 2x+(1)y≤20، 3x+(2)y≤18.",
-      "answer": "الرؤوس (1,-3)، (5.2,1.2)، (1,7.5) (التقريب العشري عند الحاجة)؛ المساحة ≈ 22.05 وحدة مربعة.",
+      "answer": "الرؤوس (1,-3)، (26/5,6/5)، (1,15/2)؛ المساحة الدقيقة 441/20 وحدة مربعة.",
       "steps": [
         "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
-        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط.",
+        "بعد توحيد المقامات في جداءات الحذاء، المساحة الدقيقة 441/20."
       ],
       "actions": [
         "إيجاد الرؤوس",
@@ -3389,9 +3393,9 @@
       "nativeVisuals": [
         159
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l02.polygon_area",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q34",
@@ -3411,10 +3415,11 @@
       "elementCategory": "lesson_assessment",
       "topic": "مساحة مضلع محدد بقيود خطية",
       "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود -1x+(0)y≤0، 1x+(-2)y≤0، -2x+(-1)y≤-4، -2x+(3)y≤15، 1x+(2)y≤18.",
-      "answer": "الرؤوس (0,4)، (1.6,0.8)، (9,4.5)، (3.42857143,7.28571429)، (0,5) (التقريب العشري عند الحاجة)؛ المساحة ≈ 30.44285714 وحدة مربعة.",
+      "answer": "الرؤوس (0,4)، (8/5,4/5)، (9,9/2)، (24/7,51/7)، (0,5)؛ المساحة الدقيقة 2131/70 وحدة مربعة.",
       "steps": [
         "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
-        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط.",
+        "بعد توحيد المقامات في جداءات الحذاء، المساحة الدقيقة 2131/70."
       ],
       "actions": [
         "إيجاد الرؤوس",
@@ -3424,9 +3429,9 @@
       "nativeVisuals": [
         160
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l02.polygon_area",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q35",
@@ -3446,10 +3451,11 @@
       "elementCategory": "lesson_assessment",
       "topic": "مساحة مضلع محدد بقيود خطية",
       "prompt": "أوجد مساحة منطقة الحل المحددة بالقيود 1x+(0)y≤9، 1x+(1)y≤12، 1x+(-2)y≤8، -1x+(3)y≤18، -3x+(-1)y≤-5.",
-      "answer": "الرؤوس (2.57142857,-2.71428571)، (9,0.5)، (9,3)، (4.5,7.5)، (-0.3,5.9) (التقريب العشري عند الحاجة)؛ المساحة ≈ 58.32857143 وحدة مربعة.",
+      "answer": "الرؤوس (18/7,-19/7)، (9,1/2)، (9,3)، (9/2,15/2)، (-3/10,59/10)؛ المساحة الدقيقة 4083/70 وحدة مربعة.",
       "steps": [
         "حل المعادلات الحدية زوجيًا واحتفظ بالتقاطعات التي تحقق جميع القيود.",
-        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط."
+        "رتب الرؤوس حول المضلع؛ استعمل نصف القيمة المطلقة لمجموع جداءات الحذاء، دون تقريب وسيط.",
+        "بعد توحيد المقامات في جداءات الحذاء، المساحة الدقيقة 4083/70."
       ],
       "actions": [
         "إيجاد الرؤوس",
@@ -3459,9 +3465,9 @@
       "nativeVisuals": [
         161
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l02.polygon_area",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q36",
@@ -3497,7 +3503,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q37",
@@ -3529,7 +3535,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q38",
@@ -3549,10 +3555,10 @@
       "elementCategory": "lesson_assessment",
       "topic": "أمثلية مع ستة قيود",
       "prompt": "أوجد العظمى والصغرى للدالة f=−6x+3y تحت 0x+(-1)y≤-2، -3x+(-2)y≤-10، -2x+(5)y≤40، 1x+(-1)y≤4، -5x+(4)y≤24، 2x+(1)y≤24.",
-      "answer": "الرؤوس (-0.36363636,5.54545455)، (2,2)، (6,2)، (9.33333333,5.33333333)، (6.66666667,10.66666667)، (2.35294118,8.94117647)؛ العظمى 18.81818182 عند (-0.36363636,5.54545455) والصغرى -40 عند (9.33333333,5.33333333).",
+      "answer": "الرؤوس (-4/11,61/11)، (2,2)، (6,2)، (28/3,16/3)، (20/3,32/3)، (40/17,152/17)؛ الصغرى -40 عند (28/3,16/3) والعظمى 207/11 عند (-4/11,61/11).",
       "steps": [
         "احسب تقاطعات الحدود وتحقق من جميع القيود.",
-        "قيم الهدف بالترتيب: 18.81818182، -6، -30، -40، -8، 12.70588235؛ قارنها."
+        "قيم الهدف بالترتيب 207/11، -6، -30، -40، -8، 216/17؛ قارن الكسور الدقيقة."
       ],
       "actions": [
         "رسم ستة قيود",
@@ -3565,7 +3571,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q39",
@@ -3602,7 +3608,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q40",
@@ -3636,7 +3642,7 @@
       ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q41",
@@ -3669,7 +3675,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q42",
@@ -3702,7 +3708,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q43",
@@ -3735,7 +3741,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q44",
@@ -3768,7 +3774,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q45",
@@ -3787,12 +3793,12 @@
       ],
       "elementCategory": "cumulative_review",
       "topic": "مراجعة نظام معادلتين في سياق",
-      "prompt": "تستهلك أربع جولات من كل لعبة 40 نقطة، وخمس جولات من الأولى وثلاث من الثانية 44 نقطة. أوجد تكلفة الجولة من كل لعبة.",
-      "answer": "4x+4y=40، 5x+3y=44؛ x=7، y=3.",
+      "prompt": "تستهلك أربع جولات من كل لعبة 43 نقطة، وخمس جولات من الأولى وثلاث من الثانية 47.25 نقطة. أوجد تكلفة الجولة من كل لعبة.",
+      "answer": "4x+4y=43، 5x+3y=47.25؛ x=7.5، y=3.25.",
       "steps": [
-        "من الأولى x+y=10.",
-        "عوّض y=10−x في الثانية: 2x=14.",
-        "تحقق: 4×7+4×3=40 و5×7+3×3=44."
+        "من الأولى x+y=10.75.",
+        "عوّض y=10.75−x في الثانية: 2x=15 ⇒ x=7.5، y=3.25.",
+        "تحقق: 4×7.5+4×3.25=43 و5×7.5+3×3.25=47.25."
       ],
       "actions": [
         "تكوين النظام",
@@ -3802,7 +3808,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q46",
@@ -3838,7 +3844,7 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q47",
@@ -3871,7 +3877,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q48",
@@ -3904,7 +3910,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q49",
@@ -3937,7 +3943,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q50",
@@ -3970,7 +3976,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q51",
@@ -4003,7 +4009,7 @@
       "nativeVisuals": [],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q52",
@@ -4022,7 +4028,7 @@
       ],
       "elementCategory": "cumulative_review",
       "topic": "مراجعة الزوايا الناتجة عن ثلاثة مستقيمات",
-      "prompt": "تتقاطع ثلاثة مستقيمات في نقطة واحدة. في النصف السفلي من المستقيم الأفقي ثلاث زوايا متجاورة مقدارها x،65°،y على الترتيب (y تقابل بالرأس الزاوية المرسومة أعلى اليسار). ما x+y؟",
+      "prompt": "تتقاطع ثلاثة مستقيمات في نقطة واحدة. في النصف السفلي من المستقيم الأفقي ثلاث زوايا متجاورة مقدارها x،65°،y على الترتيب (y تقابل بالرأس الزاوية المرسومة أعلى اليسار). ما x+y؟ اختر: 65°، 115°، 130°، 180°، 245°.",
       "answer": "115°؛ مجموع الزوايا على خط مستقيم 180°.",
       "steps": [
         "استعمل تساوي المتقابلتين بالرأس.",
@@ -4032,10 +4038,12 @@
         "قراءة الزوايا",
         "استعمال الاستقامة والمتقابلات"
       ],
-      "nativeVisuals": [],
+      "nativeVisuals": [
+        174
+      ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q53",
@@ -4068,9 +4076,9 @@
       "nativeVisuals": [
         167
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-Q54",
@@ -4089,14 +4097,14 @@
       ],
       "elementCategory": "cumulative_review",
       "topic": "مراجعة المصفوفات والأنظمة الخطية",
-      "prompt": "النظام A: x+2y=5، y+z=3، 0=0. النظام B: x+y=3، y+z=5، 2z=6. أ) اكتب مصفوفتَي المعاملات. ب) احسب AB وBA. ج) اختزل مصفوفة A الموسعة. د) احسب المحددين وحدد القابلية للعكس. هـ) أوجد B⁻¹. و) حل B بالمعكوس. ز) لأي النظامين تصلح كرامر؟ برر.",
-      "answer": "A=[[1,2,0],[0,1,1],[0,0,0]]، B=[[1,1,0],[0,1,1],[0,0,2]]. AB=[[1,3,2],[0,1,3],[0,0,0]]، BA=[[1,3,1],[0,1,1],[0,0,0]]. RREF(A|b)=[[1,0,−2,−1],[0,1,1,3],[0,0,0,0]]. det(A)=0، det(B)=2؛ B⁻¹=[[1,−1,1/2],[0,1,−1/2],[0,0,1/2]]. حل B=(1,2,3). كرامر لـB فقط لأن محدده غير صفري.",
+      "prompt": "النظام A: x+2y=5، y+z=3، 2x+5y+z=13. النظام B: x+y+z=6، x+2y+3z=14، 2x+y+3z=13. أ) اكتب مصفوفتَي المعاملات. ب) احسب AB وBA. ج) اختزل مصفوفة A الموسعة. د) احسب المحددين وحدد القابلية للعكس. هـ) أوجد B⁻¹. و) حل B بالمعكوس. ز) لأي النظامين تصلح كرامر؟ برر.",
+      "answer": "A=[[1,2,0],[0,1,1],[2,5,1]]، B=[[1,1,1],[1,2,3],[2,1,3]]. AB=[[3,5,7],[3,3,6],[9,13,20]]، BA=[[3,8,2],[7,19,5],[8,20,4]]. RREF(A|b)=[[1,0,−2,−1],[0,1,1,3],[0,0,0,0]]. det(A)=0، det(B)=3؛ B⁻¹=(1/3)[[3,−2,1],[3,1,−2],[−3,1,1]]. حل B=(1,2,3). كرامر لـB فقط لأن محدده غير صفري.",
       "steps": [
         "كوّن المصفوفتين من المعاملات بالترتيب x,y,z.",
-        "اضرب الصفوف في الأعمدة؛ لا تفترض AB=BA.",
-        "اختزل A بإزالة 2y من الصف الأول؛ A مفردة.",
-        "B مثلثية ومحددها حاصل ضرب القطر 2. استعمل الحذف للحصول على المعكوس، ثم اضرب B⁻¹ في (3,5,6).",
-        "افحص الحل في المعادلات الأصلية وشرط كرامر."
+        "اضرب الصفوف في الأعمدة: AB وBA مختلفان.",
+        "في A، اطرح ضعفي الصف الأول والصف الثاني من الثالث، ثم أزل 2y من الصف الأول؛ A مفردة.",
+        "بالتوسع على الصف الأول في B: det(B)=3+3−3=3. احسب مصفوفة المتممات ثم المنقول والقسمة على 3.",
+        "اضرب B⁻¹ في (6,14,13)، ثم تحقق من (1,2,3) في المعادلات. كرامر تتطلب محددًا غير صفري."
       ],
       "actions": [
         "كتابة مصفوفتين",
@@ -4112,10 +4120,82 @@
       ],
       "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     }
   ],
   "guidedExamples": [
+    {
+      "sourceElementId": "G11-019-GT-INTRO",
+      "sourceItem": "GT-INTRO",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 168,
+          "printedPage": 146
+        },
+        {
+          "book": "T2",
+          "physicalPage": 159,
+          "printedPage": 358
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "قراءة بيانات الإنتاج وتكوين الهدف",
+      "prompt": "من جدول الإنتاج، إذا كان المطلوب 1800 جهاز على الأقل لكل نوبة، عرّف المتغيرين واكتب القيود ودالة التكلفة.",
+      "answer": "500≤x≤1200، 700≤y≤1400، x+y≥1800؛ C=40x+70y.",
+      "steps": [
+        "اقرأ الحدين الأدنى والأعلى والتكلفة من كل صف.",
+        "أضف قيد الإجمالي ودالة تكلفة الوحدات. أكمل الحل الأمثل في مثال الإنتاج الموجه."
+      ],
+      "actions": [
+        "قراءة جدول الإنتاج",
+        "تعريف المتغيرات",
+        "صياغة القيود ودالة التكلفة"
+      ],
+      "nativeVisuals": [
+        169
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-GT-REGIONS",
+      "sourceItem": "GT-REGIONS",
+      "sourceLocations": [
+        {
+          "book": "G1",
+          "physicalPage": 168,
+          "printedPage": 146
+        },
+        {
+          "book": "T2",
+          "physicalPage": 159,
+          "printedPage": 358
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "مفهوم المنطقة الممكنة وحدودها",
+      "prompt": "قارن الرسم المحدود والرسم غير المحدود؛ عيّن منطقة الحل والقيود والرؤوس.",
+      "answer": "في الرسم الأول مضلع مغلق محاط بالقيود. في الرسم الثاني يمتد الحل خارج نافذة العرض. الرؤوس تقاطعات حدود تحقق جميع القيود؛ التحقق من القيم القصوى في المنطقة غير المحدودة يحتاج اتجاهات الامتداد.",
+      "steps": [
+        "اقرأ الحدود والجزء المظلل في كل رسم.",
+        "ميّز الرؤوس من حواف نافذة العرض.",
+        "لا تستنتج وجود الحدين أو عدمهما من عدد الرؤوس فقط."
+      ],
+      "actions": [
+        "تحديد القيود",
+        "قراءة منطقة الحل والرؤوس",
+        "تمييز المحدودية"
+      ],
+      "nativeVisuals": [
+        0,
+        6
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
     {
       "sourceElementId": "G11-019-GT-EX1",
       "sourceItem": "GT-EX1",
@@ -4152,9 +4232,9 @@
         0,
         1
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-G1A",
@@ -4192,9 +4272,9 @@
         2,
         3
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-G1B",
@@ -4232,9 +4312,9 @@
         4,
         5
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-EX2",
@@ -4272,9 +4352,9 @@
         6,
         7
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-G2A",
@@ -4312,9 +4392,9 @@
         8,
         9
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-G2B",
@@ -4352,249 +4432,9 @@
         10,
         11
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
-    },
-    {
-      "sourceElementId": "G11-019-M1-EX1",
-      "sourceItem": "M1-EX1",
-      "sourceLocations": [
-        {
-          "book": "M1",
-          "physicalPage": 333,
-          "printedPage": 314
-        },
-        {
-          "book": "M4",
-          "physicalPage": 333,
-          "printedPage": 314
-        }
-      ],
-      "elementCategory": "guided_example",
-      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود x+y≤8، 2x−y≤8، −x≤-1، −y≤1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=x+3y، وحدد مواضع تحققهما إن وجدتا.",
-      "answer": "منطقة محدودة. الرؤوس: (16/3,8/3)، (1,7)، (7/2,-1)، (1,-1). العظمى: 22 عند (1,7). الصغرى: -2 عند (1,-1).",
-      "steps": [
-        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
-        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
-        "جدول قيم الهدف: (16/3,8/3) ↦ 40/3؛ (1,7) ↦ 22؛ (7/2,-1) ↦ 1/2؛ (1,-1) ↦ -2.",
-        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
-      ],
-      "actions": [
-        "رسم كل قيد وتحديد المنطقة المشتركة",
-        "حل المعادلات الحدية وحصر الرؤوس",
-        "التعويض في دالة الهدف",
-        "التحقق من المحدودية واتجاهات الامتداد",
-        "تحديد القيمة المثلى ومواضع تحققها"
-      ],
-      "nativeVisuals": [
-        54,
-        55
-      ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
-    },
-    {
-      "sourceElementId": "G11-019-M1-G1A",
-      "sourceItem": "M1-G1A",
-      "sourceLocations": [
-        {
-          "book": "M1",
-          "physicalPage": 333,
-          "printedPage": 314
-        },
-        {
-          "book": "M4",
-          "physicalPage": 333,
-          "printedPage": 314
-        }
-      ],
-      "elementCategory": "guided_example",
-      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود −x−y≤3، 6x+3y≤27، −x≤-1، −y≤1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=2x+5y، وحدد مواضع تحققهما إن وجدتا.",
-      "answer": "منطقة محدودة. الرؤوس: (1,7)، (5,-1)، (1,-1). العظمى: 37 عند (1,7). الصغرى: -3 عند (1,-1).",
-      "steps": [
-        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
-        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
-        "جدول قيم الهدف: (1,7) ↦ 37؛ (5,-1) ↦ 5؛ (1,-1) ↦ -3.",
-        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
-      ],
-      "actions": [
-        "رسم كل قيد وتحديد المنطقة المشتركة",
-        "حل المعادلات الحدية وحصر الرؤوس",
-        "التعويض في دالة الهدف",
-        "التحقق من المحدودية واتجاهات الامتداد",
-        "تحديد القيمة المثلى ومواضع تحققها"
-      ],
-      "nativeVisuals": [
-        56,
-        57
-      ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
-    },
-    {
-      "sourceElementId": "G11-019-M1-G1B",
-      "sourceItem": "M1-G1B",
-      "sourceLocations": [
-        {
-          "book": "M1",
-          "physicalPage": 333,
-          "printedPage": 314
-        },
-        {
-          "book": "M4",
-          "physicalPage": 333,
-          "printedPage": 314
-        }
-      ],
-      "elementCategory": "guided_example",
-      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود y≤5، 2x−y≤5، −3x−y≤10. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=5x−6y، وحدد مواضع تحققهما إن وجدتا.",
-      "answer": "منطقة محدودة. الرؤوس: (5,5)، (-5,5)، (-1,-7). العظمى: 37 عند (-1,-7). الصغرى: -55 عند (-5,5).",
-      "steps": [
-        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
-        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
-        "جدول قيم الهدف: (5,5) ↦ -5؛ (-5,5) ↦ -55؛ (-1,-7) ↦ 37.",
-        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
-      ],
-      "actions": [
-        "رسم كل قيد وتحديد المنطقة المشتركة",
-        "حل المعادلات الحدية وحصر الرؤوس",
-        "التعويض في دالة الهدف",
-        "التحقق من المحدودية واتجاهات الامتداد",
-        "تحديد القيمة المثلى ومواضع تحققها"
-      ],
-      "nativeVisuals": [
-        58,
-        59
-      ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
-    },
-    {
-      "sourceElementId": "G11-019-M1-EX3",
-      "sourceItem": "M1-EX3",
-      "sourceLocations": [
-        {
-          "book": "M1",
-          "physicalPage": 335,
-          "printedPage": 316
-        },
-        {
-          "book": "M4",
-          "physicalPage": 335,
-          "printedPage": 316
-        }
-      ],
-      "elementCategory": "guided_example",
-      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود 2x+y≤19، y≤5، x≤9، −x≤-1، −y≤1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=4x+2y، وحدد مواضع تحققهما إن وجدتا.",
-      "answer": "منطقة محدودة. الرؤوس: (7,5)، (9,1)، (1,5)، (9,-1)، (1,-1). العظمى: 38 عند (7,5)، (9,1) وعلى القطعة الواصلة بين الرأسين الأمثلين. الصغرى: 2 عند (1,-1).",
-      "steps": [
-        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
-        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
-        "جدول قيم الهدف: (7,5) ↦ 38؛ (9,1) ↦ 38؛ (1,5) ↦ 14؛ (9,-1) ↦ 34؛ (1,-1) ↦ 2.",
-        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
-      ],
-      "actions": [
-        "رسم كل قيد وتحديد المنطقة المشتركة",
-        "حل المعادلات الحدية وحصر الرؤوس",
-        "التعويض في دالة الهدف",
-        "التحقق من المحدودية واتجاهات الامتداد",
-        "تحديد القيمة المثلى ومواضع تحققها"
-      ],
-      "nativeVisuals": [
-        60,
-        61
-      ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
-    },
-    {
-      "sourceElementId": "G11-019-M1-G3A",
-      "sourceItem": "M1-G3A",
-      "sourceLocations": [
-        {
-          "book": "M1",
-          "physicalPage": 335,
-          "printedPage": 316
-        },
-        {
-          "book": "M4",
-          "physicalPage": 335,
-          "printedPage": 316
-        }
-      ],
-      "elementCategory": "guided_example",
-      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود −4x−3y≤-13، y≤2، −y≤1، x≤5، −x≤-1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=3x+3y، وحدد مواضع تحققهما إن وجدتا.",
-      "answer": "منطقة محدودة. الرؤوس: (7/4,2)، (4,-1)، (5,2)، (5,-1). العظمى: 21 عند (5,2). الصغرى: 9 عند (4,-1).",
-      "steps": [
-        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
-        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
-        "جدول قيم الهدف: (7/4,2) ↦ 45/4؛ (4,-1) ↦ 9؛ (5,2) ↦ 21؛ (5,-1) ↦ 12.",
-        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
-      ],
-      "actions": [
-        "رسم كل قيد وتحديد المنطقة المشتركة",
-        "حل المعادلات الحدية وحصر الرؤوس",
-        "التعويض في دالة الهدف",
-        "التحقق من المحدودية واتجاهات الامتداد",
-        "تحديد القيمة المثلى ومواضع تحققها"
-      ],
-      "nativeVisuals": [
-        62,
-        63
-      ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
-    },
-    {
-      "sourceElementId": "G11-019-M1-G3B",
-      "sourceItem": "M1-G3B",
-      "sourceLocations": [
-        {
-          "book": "M1",
-          "physicalPage": 335,
-          "printedPage": 316
-        },
-        {
-          "book": "M4",
-          "physicalPage": 335,
-          "printedPage": 316
-        }
-      ],
-      "elementCategory": "guided_example",
-      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
-      "prompt": "مثّل القيود x+2y≤15، −y≤-1، −x≤-4. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=4x+8y، وحدد مواضع تحققهما إن وجدتا.",
-      "answer": "منطقة محدودة. الرؤوس: (13,1)، (4,11/2)، (4,1). العظمى: 60 عند (13,1)، (4,11/2) وعلى القطعة الواصلة بين الرأسين الأمثلين. الصغرى: 24 عند (4,1).",
-      "steps": [
-        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
-        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
-        "جدول قيم الهدف: (13,1) ↦ 60؛ (4,11/2) ↦ 60؛ (4,1) ↦ 24.",
-        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
-      ],
-      "actions": [
-        "رسم كل قيد وتحديد المنطقة المشتركة",
-        "حل المعادلات الحدية وحصر الرؤوس",
-        "التعويض في دالة الهدف",
-        "التحقق من المحدودية واتجاهات الامتداد",
-        "تحديد القيمة المثلى ومواضع تحققها"
-      ],
-      "nativeVisuals": [
-        64,
-        65
-      ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-EX3",
@@ -4630,12 +4470,13 @@
         "حساب قيم الهدف واختيار الأمثل"
       ],
       "nativeVisuals": [
+        169,
         94,
         95
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-GT-G3",
@@ -4674,9 +4515,169 @@
         96,
         97
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-INTRO",
+      "sourceItem": "M1-INTRO",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 332,
+          "printedPage": 313
+        },
+        {
+          "book": "M4",
+          "physicalPage": 332,
+          "printedPage": 313
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "نظرية الرأس ودالة الهدف",
+      "prompt": "مثّل x,y≥0، y≥x/2−2، y≤4. أوجد الصغرى والعظمى للدالة f=2x+3y+1.",
+      "answer": "الرؤوس (0,0)،(4,0)،(12,4)،(0,4)، والقيم 1،9،37،13. الصغرى 1 والعظمى 37.",
+      "steps": [
+        "كوّن منطقة الحل من تقاطع القيود.",
+        "أوجد الرؤوس بحل المعادلات الحدية.",
+        "عوّض كل رأس وقارن. الثابت +1 يضيف القيمة نفسها إلى جميع النقاط فلا يغير الرأس الأمثل."
+      ],
+      "actions": [
+        "رسم القيود",
+        "حصر الرؤوس",
+        "تطبيق نظرية الرأس",
+        "تفسير الثابت في الهدف"
+      ],
+      "nativeVisuals": [
+        170,
+        171
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-EX1",
+      "sourceItem": "M1-EX1",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 333,
+          "printedPage": 314
+        },
+        {
+          "book": "M4",
+          "physicalPage": 333,
+          "printedPage": 314
+        }
+      ],
+      "elementCategory": "guided_example",
+      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
+      "prompt": "مثّل القيود x+y≤8، 2x−y≤8، −x≤-1، −y≤1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=x+3y، وحدد مواضع تحققهما إن وجدتا.",
+      "answer": "منطقة محدودة. الرؤوس: (16/3,8/3)، (1,7)، (7/2,-1)، (1,-1). العظمى: 22 عند (1,7). الصغرى: -2 عند (1,-1).",
+      "steps": [
+        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
+        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
+        "جدول قيم الهدف: (16/3,8/3) ↦ 40/3؛ (1,7) ↦ 22؛ (7/2,-1) ↦ 1/2؛ (1,-1) ↦ -2.",
+        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى.",
+        "يمكن قراءة التقاطع تقريبًا بالحاسبة البيانية، ثم حل المعادلتين الحدّيتين للحصول على الكسور الدقيقة."
+      ],
+      "actions": [
+        "رسم كل قيد وتحديد المنطقة المشتركة",
+        "حل المعادلات الحدية وحصر الرؤوس",
+        "التعويض في دالة الهدف",
+        "التحقق من المحدودية واتجاهات الامتداد",
+        "تحديد القيمة المثلى ومواضع تحققها",
+        "استخدام التقاطع البياني للتحقق من الإحداثيات الجبرية الدقيقة"
+      ],
+      "nativeVisuals": [
+        54,
+        55
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-G1A",
+      "sourceItem": "M1-G1A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 333,
+          "printedPage": 314
+        },
+        {
+          "book": "M4",
+          "physicalPage": 333,
+          "printedPage": 314
+        }
+      ],
+      "elementCategory": "guided_example",
+      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
+      "prompt": "مثّل القيود −x−y≤3، 6x+3y≤27، −x≤-1، −y≤1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=2x+5y، وحدد مواضع تحققهما إن وجدتا.",
+      "answer": "منطقة محدودة. الرؤوس: (1,7)، (5,-1)، (1,-1). العظمى: 37 عند (1,7). الصغرى: -3 عند (1,-1).",
+      "steps": [
+        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
+        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
+        "جدول قيم الهدف: (1,7) ↦ 37؛ (5,-1) ↦ 5؛ (1,-1) ↦ -3.",
+        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
+      ],
+      "actions": [
+        "رسم كل قيد وتحديد المنطقة المشتركة",
+        "حل المعادلات الحدية وحصر الرؤوس",
+        "التعويض في دالة الهدف",
+        "التحقق من المحدودية واتجاهات الامتداد",
+        "تحديد القيمة المثلى ومواضع تحققها"
+      ],
+      "nativeVisuals": [
+        56,
+        57
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-G1B",
+      "sourceItem": "M1-G1B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 333,
+          "printedPage": 314
+        },
+        {
+          "book": "M4",
+          "physicalPage": 333,
+          "printedPage": 314
+        }
+      ],
+      "elementCategory": "guided_example",
+      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
+      "prompt": "مثّل القيود y≤5، 2x−y≤5، −3x−y≤10. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=5x−6y، وحدد مواضع تحققهما إن وجدتا.",
+      "answer": "منطقة محدودة. الرؤوس: (5,5)، (-5,5)، (-1,-7). العظمى: 37 عند (-1,-7). الصغرى: -55 عند (-5,5).",
+      "steps": [
+        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
+        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
+        "جدول قيم الهدف: (5,5) ↦ -5؛ (-5,5) ↦ -55؛ (-1,-7) ↦ 37.",
+        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
+      ],
+      "actions": [
+        "رسم كل قيد وتحديد المنطقة المشتركة",
+        "حل المعادلات الحدية وحصر الرؤوس",
+        "التعويض في دالة الهدف",
+        "التحقق من المحدودية واتجاهات الامتداد",
+        "تحديد القيمة المثلى ومواضع تحققها"
+      ],
+      "nativeVisuals": [
+        58,
+        59
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-EX2",
@@ -4702,7 +4703,8 @@
         "ارسم الحدود وحدد المنطقة الممكنة؛ الرؤوس: (0,600)، (0,0)، (600,1200)، (300,1500).",
         "قيم الهدف عند الرؤوس: (0,600) ↦ 1200؛ (0,0) ↦ 0؛ (600,1200) ↦ 4200؛ (300,1500) ↦ 3900.",
         "الحل المستمر الأمثل (600,1200) يحقق القيود وإحداثياه صحيحان؛ لذلك هو أمثل كذلك للعد الصحيح.",
-        "الرأس (600,1200) يحقق الحد الأعلى المستمر، والربح 4200 AED."
+        "الرأس (600,1200) يحقق الحد الأعلى المستمر، والربح 4200 AED.",
+        "حوّل دالة الربح إلى عائلة خطوط 3x+2y=k؛ عند زيادة k تتحرك الخطوط المتوازية حتى آخر تماس عند (600,1200)."
       ],
       "actions": [
         "قراءة المعطيات وتحديد المتغيرين",
@@ -4710,15 +4712,17 @@
         "رسم منطقة الحل",
         "إيجاد الرؤوس",
         "حساب قيم الهدف واختيار الأمثل",
-        "التحقق من الحل الصحيح القابل للتنفيذ"
+        "التحقق من الحل الصحيح القابل للتنفيذ",
+        "رسم خطوط مستوى متوازية وتفسير آخر تماس"
       ],
       "nativeVisuals": [
         114,
-        115
+        115,
+        172
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-G2",
@@ -4757,9 +4761,167 @@
         116,
         117
       ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-CASES",
+      "sourceItem": "M1-CASES",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 335,
+          "printedPage": 316
+        },
+        {
+          "book": "M4",
+          "physicalPage": 335,
+          "printedPage": 316
+        }
+      ],
+      "elementCategory": "instructional_concept",
+      "topic": "تعدد الحلول أو عدم وجود الأمثل",
+      "prompt": "قارن الضلع الأمثل في المثال الموجه، ومنطقة غير محدودة، والنظام x≤1 وx≥3. ما الفرق بين عدم وجود حل ممكن وعدم وجود قيمة عظمى؟",
+      "answer": "على ضلع أمثل كل نقطة ممكنة تحقق قيمة الهدف نفسها. في منطقة غير محدودة قد تكون الحلول الممكنة كثيرة لكن الهدف غير محدود في اتجاه معين. في النظام المتعارض لا توجد أي نقطة ممكنة، ولذلك لا يوجد حل أمثل أصلًا.",
+      "steps": [
+        "اقرأ قيم الهدف عند طرفي الضلع الأمثل.",
+        "اختبر اتجاه امتداد ممكنًا في المنطقة غير المحدودة.",
+        "ميّز عدم وجود حل ممكن من عدم وجود حد أمثل منتهٍ."
+      ],
+      "actions": [
+        "تفسير الحلول المثلى المتعددة",
+        "تمييز عدم محدودية الهدف",
+        "تبرير خلو المنطقة"
+      ],
+      "nativeVisuals": [
+        60,
+        6,
+        173
+      ],
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
       "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-EX3",
+      "sourceItem": "M1-EX3",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 335,
+          "printedPage": 316
+        },
+        {
+          "book": "M4",
+          "physicalPage": 335,
+          "printedPage": 316
+        }
+      ],
+      "elementCategory": "guided_example",
+      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
+      "prompt": "مثّل القيود 2x+y≤19، y≤5، x≤9، −x≤-1، −y≤1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=4x+2y، وحدد مواضع تحققهما إن وجدتا.",
+      "answer": "منطقة محدودة. الرؤوس: (7,5)، (9,1)، (1,5)، (9,-1)، (1,-1). العظمى: 38 عند (7,5)، (9,1) وعلى القطعة الواصلة بين الرأسين الأمثلين. الصغرى: 2 عند (1,-1).",
+      "steps": [
+        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
+        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
+        "جدول قيم الهدف: (7,5) ↦ 38؛ (9,1) ↦ 38؛ (1,5) ↦ 14؛ (9,-1) ↦ 34؛ (1,-1) ↦ 2.",
+        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
+      ],
+      "actions": [
+        "رسم كل قيد وتحديد المنطقة المشتركة",
+        "حل المعادلات الحدية وحصر الرؤوس",
+        "التعويض في دالة الهدف",
+        "التحقق من المحدودية واتجاهات الامتداد",
+        "تحديد القيمة المثلى ومواضع تحققها"
+      ],
+      "nativeVisuals": [
+        60,
+        61
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-G3A",
+      "sourceItem": "M1-G3A",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 335,
+          "printedPage": 316
+        },
+        {
+          "book": "M4",
+          "physicalPage": 335,
+          "printedPage": 316
+        }
+      ],
+      "elementCategory": "guided_example",
+      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
+      "prompt": "مثّل القيود −4x−3y≤-13، y≤2، −y≤1، x≤5، −x≤-1. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=3x+3y، وحدد مواضع تحققهما إن وجدتا.",
+      "answer": "منطقة محدودة. الرؤوس: (7/4,2)، (4,-1)، (5,2)، (5,-1). العظمى: 21 عند (5,2). الصغرى: 9 عند (4,-1).",
+      "steps": [
+        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
+        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
+        "جدول قيم الهدف: (7/4,2) ↦ 45/4؛ (4,-1) ↦ 9؛ (5,2) ↦ 21؛ (5,-1) ↦ 12.",
+        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
+      ],
+      "actions": [
+        "رسم كل قيد وتحديد المنطقة المشتركة",
+        "حل المعادلات الحدية وحصر الرؤوس",
+        "التعويض في دالة الهدف",
+        "التحقق من المحدودية واتجاهات الامتداد",
+        "تحديد القيمة المثلى ومواضع تحققها"
+      ],
+      "nativeVisuals": [
+        62,
+        63
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-019-M1-G3B",
+      "sourceItem": "M1-G3B",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 335,
+          "printedPage": 316
+        },
+        {
+          "book": "M4",
+          "physicalPage": 335,
+          "printedPage": 316
+        }
+      ],
+      "elementCategory": "guided_example",
+      "topic": "البرمجة الخطية ومنطقة الحل الممكنة",
+      "prompt": "مثّل القيود x+2y≤15، −y≤-1، −x≤-4. أوجد الرؤوس والقيمتين العظمى والصغرى للدالة f(x,y)=4x+8y، وحدد مواضع تحققهما إن وجدتا.",
+      "answer": "منطقة محدودة. الرؤوس: (13,1)، (4,11/2)، (4,1). العظمى: 60 عند (13,1)، (4,11/2) وعلى القطعة الواصلة بين الرأسين الأمثلين. الصغرى: 24 عند (4,1).",
+      "steps": [
+        "ارسم الحدود المتصلة وحدد تقاطع أنصاف المستويات.",
+        "حل معادلات الحدود زوجيًا واختبر كل نقطة في القيود جميعًا.",
+        "جدول قيم الهدف: (13,1) ↦ 60؛ (4,11/2) ↦ 60؛ (4,1) ↦ 24.",
+        "قارن قيم الهدف عند الرؤوس. إذا تساوت القيمة المثلى عند رأسين متجاورين فإن جميع نقاط الضلع بينهما مثلى."
+      ],
+      "actions": [
+        "رسم كل قيد وتحديد المنطقة المشتركة",
+        "حل المعادلات الحدية وحصر الرؤوس",
+        "التعويض في دالة الهدف",
+        "التحقق من المحدودية واتجاهات الامتداد",
+        "تحديد القيمة المثلى ومواضع تحققها"
+      ],
+      "nativeVisuals": [
+        64,
+        65
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-EX4",
@@ -4799,9 +4961,9 @@
         118,
         119
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     },
     {
       "sourceElementId": "G11-019-M1-G4",
@@ -4841,9 +5003,9 @@
         121,
         122
       ],
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "digitalFamily": null,
-      "coverageStatus": "ORIGINAL_EQUIVALENT_DRAFT_PENDING_FINAL_ACTION_AUDIT"
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u03.l03.integer_context",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     }
   ],
   "instructionVisuals": [
@@ -7326,7 +7488,7 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "-11;11;-11;11",
       "Title": "منطقة الحل ودالة الهدف −5x−15y",
-      "Description": "المنطقة محدودة؛ الرؤوس تحقق جميع القيود.",
+      "Description": "المنطقة محدودة؛ الرؤوس تحقق جميع القيود. تمثيل حد القيمة المطلقة بصيغة V، مع إبقاء منطقة التقاطع.",
       "Items": [
         "x",
         "y"
@@ -7344,26 +7506,6 @@
             "7",
             "-5",
             "7"
-          ]
-        },
-        {
-          "Label": "x−y=4",
-          "Cells": [
-            "curve",
-            "11",
-            "7",
-            "-7",
-            "-11"
-          ]
-        },
-        {
-          "Label": "−x−y=-2",
-          "Cells": [
-            "curve",
-            "11",
-            "-9",
-            "-9",
-            "11"
           ]
         },
         {
@@ -7415,6 +7557,18 @@
           "Cells": [
             "closed",
             "-2",
+            "7"
+          ]
+        },
+        {
+          "Label": "y=|x−(3)|+(-1)",
+          "Cells": [
+            "curve",
+            "-9",
+            "11",
+            "3",
+            "-1",
+            "11",
             "7"
           ]
         }
@@ -8152,7 +8306,7 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "-11;11;-11;11",
       "Title": "منطقة الحل ودالة الهدف 5x+4y",
-      "Description": "المنطقة محدودة؛ الرؤوس تحقق جميع القيود.",
+      "Description": "المنطقة محدودة؛ الرؤوس تحقق جميع القيود. تمثيل حد القيمة المطلقة بصيغة V، مع إبقاء منطقة التقاطع.",
       "Items": [
         "x",
         "y"
@@ -8176,26 +8330,6 @@
             "2",
             "-2",
             "-1"
-          ]
-        },
-        {
-          "Label": "x−y=3",
-          "Cells": [
-            "curve",
-            "11",
-            "8",
-            "-8",
-            "-11"
-          ]
-        },
-        {
-          "Label": "−x−y=3",
-          "Cells": [
-            "curve",
-            "-11",
-            "8",
-            "8",
-            "-11"
           ]
         },
         {
@@ -8302,6 +8436,18 @@
             "closed",
             "3",
             "3"
+          ]
+        },
+        {
+          "Label": "y=|x−(0)|+(-3)",
+          "Cells": [
+            "curve",
+            "-11",
+            "8",
+            "0",
+            "-3",
+            "11",
+            "8"
           ]
         }
       ]
@@ -13306,26 +13452,12 @@
       "PrimaryLabel": "unit2-function-graph-v1",
       "SecondaryLabel": "-14.65;14.65;-14.65;14.65",
       "Title": "منطقة الحل الممكنة للنموذج",
-      "Description": "تقاطع القيود؛ حواف نافذة العرض ليست قيودًا.",
+      "Description": "المساواتان وقيدا عدم السلبية يحددان نقطة واحدة فقط، لا مضلعًا ذا مساحة.",
       "Items": [
         "x",
         "y"
       ],
       "Rows": [
-        {
-          "Label": "المنطقة الممكنة",
-          "Cells": [
-            "region",
-            "11",
-            "6",
-            "11",
-            "6",
-            "11",
-            "6",
-            "11",
-            "6"
-          ]
-        },
         {
           "Label": "-1x+(0)y=0",
           "Cells": [
@@ -16435,7 +16567,7 @@
           ]
         },
         {
-          "Label": "(1.63636364,2.09090909)",
+          "Label": "(18/11,23/11)",
           "Cells": [
             "closed",
             "1.63636364",
@@ -16443,7 +16575,7 @@
           ]
         },
         {
-          "Label": "(10,7.66666667)",
+          "Label": "(10,23/3)",
           "Cells": [
             "closed",
             "10",
@@ -16550,7 +16682,7 @@
           ]
         },
         {
-          "Label": "(5.2,1.2)",
+          "Label": "(26/5,6/5)",
           "Cells": [
             "closed",
             "5.2",
@@ -16558,7 +16690,7 @@
           ]
         },
         {
-          "Label": "(1,7.5)",
+          "Label": "(1,15/2)",
           "Cells": [
             "closed",
             "1",
@@ -16653,7 +16785,7 @@
           ]
         },
         {
-          "Label": "(1.6,0.8)",
+          "Label": "(8/5,4/5)",
           "Cells": [
             "closed",
             "1.6",
@@ -16661,7 +16793,7 @@
           ]
         },
         {
-          "Label": "(9,4.5)",
+          "Label": "(9,9/2)",
           "Cells": [
             "closed",
             "9",
@@ -16669,7 +16801,7 @@
           ]
         },
         {
-          "Label": "(3.42857143,7.28571429)",
+          "Label": "(24/7,51/7)",
           "Cells": [
             "closed",
             "3.42857143",
@@ -16764,7 +16896,7 @@
           ]
         },
         {
-          "Label": "(2.57142857,-2.71428571)",
+          "Label": "(18/7,-19/7)",
           "Cells": [
             "closed",
             "2.57142857",
@@ -16772,7 +16904,7 @@
           ]
         },
         {
-          "Label": "(9,0.5)",
+          "Label": "(9,1/2)",
           "Cells": [
             "closed",
             "9",
@@ -16788,7 +16920,7 @@
           ]
         },
         {
-          "Label": "(4.5,7.5)",
+          "Label": "(9/2,15/2)",
           "Cells": [
             "closed",
             "4.5",
@@ -16796,7 +16928,7 @@
           ]
         },
         {
-          "Label": "(-0.3,5.9)",
+          "Label": "(-3/10,59/10)",
           "Cells": [
             "closed",
             "-0.3",
@@ -16994,7 +17126,7 @@
           ]
         },
         {
-          "Label": "(-0.36363636,5.54545455)",
+          "Label": "(-4/11,61/11)",
           "Cells": [
             "closed",
             "-0.36363636",
@@ -17018,7 +17150,7 @@
           ]
         },
         {
-          "Label": "(9.33333333,5.33333333)",
+          "Label": "(28/3,16/3)",
           "Cells": [
             "closed",
             "9.33333333",
@@ -17026,7 +17158,7 @@
           ]
         },
         {
-          "Label": "(6.66666667,10.66666667)",
+          "Label": "(20/3,32/3)",
           "Cells": [
             "closed",
             "6.66666667",
@@ -17034,7 +17166,7 @@
           ]
         },
         {
-          "Label": "(2.35294118,8.94117647)",
+          "Label": "(40/17,152/17)",
           "Cells": [
             "closed",
             "2.35294118",
@@ -17725,46 +17857,459 @@
           "Label": "1",
           "Cells": [
             "1,2,0",
-            "1,1,0"
+            "1,1,1"
           ]
         },
         {
           "Label": "2",
           "Cells": [
             "0,1,1",
-            "0,1,1"
+            "1,2,3"
           ]
         },
         {
           "Label": "3",
           "Cells": [
-            "0,0,0",
-            "0,0,2"
+            "2,5,1",
+            "2,1,3"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "ComparisonTable",
+      "PrimaryLabel": "",
+      "SecondaryLabel": "",
+      "Title": "بيانات الإنتاج لكل نوبة",
+      "Description": "بيانات تدريبية أصلية؛ تحقق من المعاملات والحدود.",
+      "Items": [
+        "النوع",
+        "الحد الأدنى",
+        "الحد الأقصى",
+        "تكلفة الوحدة AED"
+      ],
+      "Rows": [
+        {
+          "Label": "الجهاز الأول x",
+          "Cells": [
+            "500",
+            "1200",
+            "40"
+          ]
+        },
+        {
+          "Label": "الجهاز الثاني y",
+          "Cells": [
+            "700",
+            "1400",
+            "70"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "0;14;0;6",
+      "Title": "مثال تمهيدي لمنطقة حل ودالة هدف",
+      "Description": "المضلع في الربع الأول؛ الحد المائل يقيد الإنتاج.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "منطقة الحل",
+          "Cells": [
+            "region",
+            "0",
+            "0",
+            "4",
+            "0",
+            "12",
+            "4",
+            "0",
+            "4"
+          ]
+        },
+        {
+          "Label": "y=x/2−2",
+          "Cells": [
+            "curve",
+            "4",
+            "0",
+            "14",
+            "5"
+          ]
+        },
+        {
+          "Label": "y=4",
+          "Cells": [
+            "curve",
+            "0",
+            "4",
+            "14",
+            "4"
+          ]
+        },
+        {
+          "Label": "x=0",
+          "Cells": [
+            "curve",
+            "0",
+            "0",
+            "0",
+            "6"
+          ]
+        },
+        {
+          "Label": "y=0",
+          "Cells": [
+            "curve",
+            "0",
+            "0",
+            "14",
+            "0"
+          ]
+        },
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "closed",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "Label": "(4,0)",
+          "Cells": [
+            "closed",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "(12,4)",
+          "Cells": [
+            "closed",
+            "12",
+            "4"
+          ]
+        },
+        {
+          "Label": "(0,4)",
+          "Cells": [
+            "closed",
+            "0",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "ComparisonTable",
+      "PrimaryLabel": "",
+      "SecondaryLabel": "",
+      "Title": "قيم الهدف التمهيدي",
+      "Description": "بيانات تدريبية أصلية؛ تحقق من المعاملات والحدود.",
+      "Items": [
+        "الرأس",
+        "القيمة"
+      ],
+      "Rows": [
+        {
+          "Label": "(0,0)",
+          "Cells": [
+            "1"
+          ]
+        },
+        {
+          "Label": "(4,0)",
+          "Cells": [
+            "9"
+          ]
+        },
+        {
+          "Label": "(12,4)",
+          "Cells": [
+            "37"
+          ]
+        },
+        {
+          "Label": "(0,4)",
+          "Cells": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "0;800;0;1800",
+      "Title": "خطوط مستوى الربح المتوازية",
+      "Description": "تحريك 3x+2y=k في اتجاه الزيادة؛ آخر خط يلامس منطقة الحل عند (600,1200).",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "منطقة المشتل",
+          "Cells": [
+            "region",
+            "0",
+            "0",
+            "600",
+            "1200",
+            "300",
+            "1500",
+            "0",
+            "600"
+          ]
+        },
+        {
+          "Label": "3x+2y=1200",
+          "Cells": [
+            "dashed",
+            "0",
+            "600",
+            "400",
+            "0"
+          ]
+        },
+        {
+          "Label": "3x+2y=2400",
+          "Cells": [
+            "dashed",
+            "0",
+            "1200",
+            "800",
+            "0"
+          ]
+        },
+        {
+          "Label": "3x+2y=3600",
+          "Cells": [
+            "dashed",
+            "0",
+            "1800",
+            "800",
+            "600"
+          ]
+        },
+        {
+          "Label": "3x+2y=4200",
+          "Cells": [
+            "curve",
+            "200",
+            "1800",
+            "800",
+            "900"
+          ]
+        },
+        {
+          "Label": "الرأس الأمثل",
+          "Cells": [
+            "closed",
+            "600",
+            "1200"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-2;6;-5;5",
+      "Title": "قيود متعارضة بلا منطقة ممكنة",
+      "Description": "القيد x≤1 إلى اليسار، والقيد x≥3 إلى اليمين؛ لا يوجد تقاطع.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "x=1",
+          "Cells": [
+            "curve",
+            "1",
+            "-5",
+            "1",
+            "5"
+          ]
+        },
+        {
+          "Label": "x=3",
+          "Cells": [
+            "curve",
+            "3",
+            "-5",
+            "3",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "Kind": "CoordinatePlane",
+      "PrimaryLabel": "unit2-function-graph-v1",
+      "SecondaryLabel": "-5;5;-5;5",
+      "Title": "ثلاثة مستقيمات وزوايا عند نقطة تقاطع",
+      "Description": "اقرأ الأقواس المسماة x وy و65°، وانقل y إلى الزاوية المقابلة بالرأس.",
+      "Items": [
+        "x",
+        "y"
+      ],
+      "Rows": [
+        {
+          "Label": "المستقيم الأفقي",
+          "Cells": [
+            "curve",
+            "-4",
+            "0",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "Label": "المستقيم الأول",
+          "Cells": [
+            "curve",
+            "-2.29430575",
+            "-3.27660818",
+            "2.29430575",
+            "3.27660818"
+          ]
+        },
+        {
+          "Label": "المستقيم الثاني",
+          "Cells": [
+            "curve",
+            "2",
+            "-3.46410162",
+            "-2",
+            "3.46410162"
+          ]
+        },
+        {
+          "Label": "x",
+          "Cells": [
+            "curve",
+            "-1.4",
+            "0",
+            "-1.39552303",
+            "-0.11187256",
+            "-1.38212076",
+            "-0.22302962",
+            "-1.3598789",
+            "-0.33276025",
+            "-1.3289397",
+            "-0.44036266",
+            "-1.28950105",
+            "-0.54514865",
+            "-1.24181517",
+            "-0.64644806",
+            "-1.18618705",
+            "-0.74361299",
+            "-1.12297247",
+            "-0.83602203",
+            "-1.05257573",
+            "-0.92308414",
+            "-0.97544706",
+            "-1.00424251",
+            "-0.89207976",
+            "-1.07897808",
+            "-0.80300701",
+            "-1.14681286"
+          ]
+        },
+        {
+          "Label": "65°",
+          "Cells": [
+            "curve",
+            "-0.80300701",
+            "-1.14681286",
+            "-0.69116449",
+            "-1.217494",
+            "-0.57314924",
+            "-1.27730182",
+            "-0.45001525",
+            "-1.32570218",
+            "-0.32286222",
+            "-1.36226282",
+            "-0.19282573",
+            "-1.38665722",
+            "-0.06106714",
+            "-1.39866751",
+            "0.07123684",
+            "-1.39818644",
+            "0.2029046",
+            "-1.38521829",
+            "0.33276025",
+            "-1.3598789",
+            "0.45964405",
+            "-1.32239455",
+            "0.5824228",
+            "-1.27310003",
+            "0.7",
+            "-1.21243557"
+          ]
+        },
+        {
+          "Label": "y",
+          "Cells": [
+            "curve",
+            "-0.7",
+            "1.21243557",
+            "-0.80300701",
+            "1.14681286",
+            "-0.89990265",
+            "1.07246222",
+            "-0.98994949",
+            "0.98994949",
+            "-1.07246222",
+            "0.89990265",
+            "-1.14681286",
+            "0.80300701",
+            "-1.21243557",
+            "0.7",
+            "-1.2688309",
+            "0.59166557",
+            "-1.31556967",
+            "0.4788282",
+            "-1.35229616",
+            "0.36234666",
+            "-1.37873085",
+            "0.24310745",
+            "-1.39467258",
+            "0.12201804",
+            "-1.4",
+            "0"
           ]
         }
       ]
     }
   ],
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "sourceReviewNotes": [
     "تمت قراءة صفحات الأمثلة والأسئلة الخطية في G1/T2 والمتقدم M1. البدائل العددية مترجمة هندسيًا عن بنية القيود مع جداول قيم مستقلة، ولم تُحتسب كمطابقة ذرية نهائية.",
     "M4 غير موجود ضمن الملفات المركبة حاليًا؛ لم تُدّع مطابقة نسخته. يلزم استخدام الجرد المثبت أو الوصول للمصدر عند الحاجة.",
     "M4 physical PDF 332–339 / printed 313–320 reviewed through Desktop Commander. Source fingerprint from verified inventory; pages visually agree with M1 in the inspected lesson structure and exercises. Independent locators added to existing shared advanced alternatives. Added original contextual optimization tasks and independent Cool-down. Final per-item equivalence, printed review sections and digital contract remain open.",
-    "Completed 55 General/Applied and 54 shared Advanced numbered alternative containers, including 19–28 parameter/graph objective tasks, nonlinear boundary critical points, polygon area, prerequisite review, and matrix review. Corrected greenhouse answer to the feasible vertex and restored explicit absolute value constraints. Final source-action audit remains pending; numbered-container count is not an atomic coverage denominator."
+    "Completed 55 General/Applied and 54 shared Advanced numbered alternative containers, including 19–28 parameter/graph objective tasks, nonlinear boundary critical points, polygon area, prerequisite review, and matrix review. Corrected greenhouse answer to the feasible vertex and restored explicit absolute value constraints. Final source-action audit remains pending; numbered-container count is not an atomic coverage denominator.",
+    "Final printed body review: 55 numbered containers each in G1/T2 and 54 each in M1/M4; independent locators preserved. Added production data table, bounded/unbounded concept comparison, advanced vertex theorem, level lines, infeasible and multiple-optimum cases; corrected exact areas/intercepts, nontrivial singular matrix and decimal context, explicit V boundaries and integer threshold. No external QR claim. Written test and runtime evidence deferred to Stage D."
   ],
-  "remainingWork": [
-    "المراجعة الثابتة النهائية لمطابقة إجراءات المصدر ودقة الأمثلة والرسوم، ثم ربط RichV2 وcanonical.",
-    "إعادة استخدام عائلات البرمجة الخطية الموجودة وتوسعتها عند النقص؛ كتابة الاختبارات والأدلة وCheckpoint."
-  ],
-  "testsRun": "NOT_RUN",
+  "remainingWork": [],
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "continuationLog": {
     "StartedUtc": "2026-11-30T12:09:55.064Z",
     "ClosedUtc": null,
     "DurationSeconds": null,
     "DesktopCalls": null,
-    "TestsRun": "NOT_RUN",
-    "note": "Desktop Commander used for M4; cumulative prior call count not verified."
+    "TestsRun": "WRITTEN_NOT_RUN",
+    "note": "Closure candidate; actual persistence via successful branch ref update. Historical cumulative counts not reconstructed.",
+    "GitHubCalls": null
   },
   "coolDown": {
     "sourceElementId": "G11-019-COOLDOWN",
@@ -17787,7 +18332,12 @@
     "nativeVisuals": [
       134
     ],
-    "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-    "digitalFamily": null
-  }
+    "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+    "digitalFamily": "uae.g11.unified.u03.l03.bounded_extrema",
+    "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+  },
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l03-ar.rich-lesson-v2.json",
+  "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-source-elements.json",
+  "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-stage-c-exact-contract.json"
 }

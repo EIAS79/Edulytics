@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-019",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:03",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "physical": "168–174",
+      "printed": "146–152",
+      "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac"
+    },
+    {
+      "book": "T2",
+      "file": "02.pdf",
+      "physical": "159–165",
+      "printed": "358–364",
+      "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb"
+    },
+    {
+      "book": "M1",
+      "file": "01.pdf",
+      "physical": "332–339",
+      "printed": "313–320",
+      "sha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+      "edition": "2026–2027"
+    },
+    {
+      "book": "M4",
+      "file": "01-1.pdf",
+      "physical": "332–339",
+      "printed": "313–320",
+      "sha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+      "edition": "2025–2026"
+    }
+  ],
+  "engineExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.Optimization.cs",
+  "sharedEngine": "src/Edulytics.Services/Mathematics/ExactSkillContractQuestionEngine.cs",
+  "newFamilies": [
+    "uae.g11.unified.u03.l03.bounded_extrema",
+    "uae.g11.unified.u03.l03.unbounded_extrema",
+    "uae.g11.unified.u03.l03.parameter_range",
+    "uae.g11.unified.u03.l03.integer_context",
+    "uae.g11.unified.u03.l03.nonlinear_extrema"
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u03.l03.bounded_extrema",
+    "uae.g11.unified.u03.l03.unbounded_extrema",
+    "uae.g11.unified.u03.l03.parameter_range",
+    "uae.g11.unified.u03.l03.integer_context",
+    "uae.g11.unified.u03.l03.nonlinear_extrema",
+    "uae.g10.general.u03.l03.optimal_objective_value",
+    "uae.g10.general.u03.l03.unique_optimal_vertex",
+    "uae.g11.unified.u03.l02.polygon_area"
+  ],
+  "forbiddenQuestionFamilies": [
+    "unrelated Grade11 lesson or foreign pathway",
+    "English emitting families",
+    "automated success for free graph or proof",
+    "point membership substituted for objective optimization"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l03.bounded_extrema",
+      "skillId": "algebra.linear.programming.optimize",
+      "ranges": "مضلعات مثلثة ورباعية بإحداثيات كسرية، وقيود قيمة مطلقة، قيم صغرى وعظمى ورؤوس أمثل متعددة",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "استخراج التقاطعات من الحدود الأصلية، ومقارنة الهدف بالضرب التبادلي والتحقق من الرأسين والعدد",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.unbounded_extrema",
+      "skillId": "algebra.linear.programming.optimize",
+      "ranges": "أرباع وأشرطة ومناطق V غير محدودة؛ وجود أو عدم وجود كل قيمة قصوى، مع إحداثيات رأس أمثل إن وجدت",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "استنتاج اتجاهات الامتداد من معاملات أنصاف المستويات وفحص تغير الهدف عليها ثم مقارنة الرؤوس",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.parameter_range",
+      "skillId": "algebra.linear.programming.optimize",
+      "ranges": "نطاق معامل هدف خطي يحقق العظمى عند رأس معين، بما فيه المساواة الحدية",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تقييم الجزء الثابت ومعامل المتغير في الهدف عند كل رأس، واستخلاص التقاطع الدقيق للمتباينات",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.integer_context",
+      "skillId": "algebra.linear.programming.optimize",
+      "ranges": "أعداد منتجات أو عاملين صحيحة ضمن موارد وحدود إنتاج أو تغطية، وتعظيم الربح أو تصغير التكلفة",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "فحص القيود الأصلية وحصر النقاط الصحيحة ضمن حد كافٍ مثبت ومقارنة القيمة مع كل نقطة ممكنة",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l03.nonlinear_extrema",
+      "skillId": "algebra.linear.programming.optimize",
+      "ranges": "قيدان تربيعيان وقيد خطي؛ القيم القصوى على الأقواس ونقاط التقاطع، u<v يمنع الضلع الثابت",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "حصر نقاط طرفية وتقاطعات ونقاط حرجة مستقلة، تقييم الهدف بدقة عند الحد العلوي والسفلي",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "reusedFamilies": [
+    {
+      "family": "uae.g10.general.u03.l03.optimal_objective_value",
+      "reason": "Arabic bounded objective value/unique optimal vertex from existing G10 LP; matching companion only."
+    },
+    {
+      "family": "uae.g10.general.u03.l03.unique_optimal_vertex",
+      "reason": "Arabic bounded objective value/unique optimal vertex from existing G10 LP; matching companion only."
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.polygon_area",
+      "reason": "Exact polygon area from existing G11-018 extension, corresponding to the advanced area tasks."
+    }
+  ],
+  "teacherReviewRequiredFor": [
+    "رسم المنطقة واختيار جهة التظليل وخطوط المستوى",
+    "بناء النموذج واختيار دالة الهدف وتفسير الوحدات",
+    "استنتاج القيود من الرسم والبرهان والإنشاءات المفتوحة",
+    "استنتاج جميع الحلول المثلى على ضلع أو شعاع"
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l03-ar.rich-lesson-v2.json",
+    "freeGraphScoring": "TEACHER_REVIEW_REQUIRED",
+    "alignmentFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-targeted-test-fixtures.json"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedOptimizationTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": []
+}

@@ -6,10 +6,10 @@
   "canonicalLessons": 130,
   "canonicalUnits": 19,
   "baseSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "lastClosedLessonOrdinal": 18,
-  "firstIncompleteLessonOrdinal": 19,
-  "readyForStageD": 18,
-  "activeLesson": "G11-019",
+  "lastClosedLessonOrdinal": 19,
+  "firstIncompleteLessonOrdinal": 20,
+  "readyForStageD": 19,
+  "activeLesson": "G11-020",
   "status": "IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "testsRun": "WRITTEN_NOT_RUN",
@@ -272,11 +272,13 @@
       "indexCode": "G11-019",
       "unitOrdinal": 3,
       "titleAr": "إيجاد الحل الأمثل بالبرمجة الخطية",
-      "status": "A_C_IN_PROGRESS",
+      "status": "READY_FOR_STAGE_D",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:03",
       "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-content-draft.json",
-      "sourceDenominatorVerified": false,
-      "testsRun": "NOT_RUN"
+      "sourceDenominatorVerified": true,
+      "testsRun": "WRITTEN_NOT_RUN",
+      "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-stage-a-c-checkpoint.json",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-source-evidence.md"
     },
     {
       "ordinal": 20,
@@ -1464,16 +1466,28 @@
     "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-a-c-checkpoint.json"
   },
   "lesson019Draft": {
-    "status": "A_C_IN_PROGRESS",
+    "status": "READY_FOR_STAGE_D",
     "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-content-draft.json",
     "numberedAlternatives": 109,
     "guidedExamples": 18,
     "nativeVisualCandidates": 169,
-    "testsRun": "NOT_RUN",
-    "remainingWork": [
-      "المراجعة الثابتة النهائية لمطابقة إجراءات المصدر ودقة الأمثلة والرسوم، ثم ربط RichV2 وcanonical.",
-      "إعادة استخدام عائلات البرمجة الخطية الموجودة وتوسعتها عند النقص؛ كتابة الاختبارات والأدلة وCheckpoint."
-    ],
-    "sourceM4BodyReviewed": true
+    "testsRun": "WRITTEN_NOT_RUN",
+    "remainingWork": [],
+    "sourceM4BodyReviewed": true,
+    "numberedItems": 218,
+    "uniqueNumberedAlternatives": 109,
+    "numberedActions": 844,
+    "printedMultipartChildren": 94,
+    "instructionalActions": 258,
+    "visualFunctions": 368,
+    "originalCoolDownActions": 3,
+    "nativeWorkedExamples": 132,
+    "nativeVisualEntries": 175,
+    "finiteGraphCoordinates": 4674,
+    "richPath": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l03-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-stage-c-exact-contract.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-source-elements.json",
+    "checkpoint": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-019-stage-a-c-checkpoint.json"
   }
 }
