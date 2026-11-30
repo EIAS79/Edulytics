@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-021",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
+  "status": "A_C_EXPLICIT_GAP",
+  "stageA": "VISIBLE_SOURCE_ELEMENTS_RECONCILED; DENOMINATOR_INCOMPLETE",
+  "stageB": "VISIBLE_SOURCE_ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; RUNTIME_UNVERIFIED",
+  "stageC": "NINE_SOURCE_SPECIFIC_EXTENSIONS; WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": false,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 21,
+  "nextEligibleLessonOrdinal": 21,
+  "sourceCounts": {
+    "visibleNumberedItems": 23,
+    "referencedUnavailableItems": 2,
+    "uniqueAuthoredNumberedAlternatives": 23,
+    "numberedActions": 70,
+    "printedMultipartChildren": 13,
+    "instructionalActions": 56,
+    "visualFunctions": 56,
+    "originalCoolDownActions": 3,
+    "nativeWorkedExamples": 33,
+    "nativeVisualEntries": 57
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [
+    {
+      "sourceElementId": "G11-021-T2-Q7-UNAVAILABLE",
+      "status": "SOURCE_UNAVAILABLE",
+      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
+      "nextAction": "Obtain complete corresponding source page or documented owner resolution of source omission."
+    },
+    {
+      "sourceElementId": "G11-021-T2-Q8-UNAVAILABLE",
+      "status": "SOURCE_UNAVAILABLE",
+      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
+      "nextAction": "Obtain complete corresponding source page or documented owner resolution of source omission."
+    }
+  ],
+  "authoringEvidence": {
+    "parentCommit": "943826bb6434a9a1a50f8fee5af5a2b56eafd4c7",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l05-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "dd0217ffeb9d2133578a3280f8808238a6f356ef849b6e0c1f1e1345f8d87bf6",
+    "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-targeted-test-fixtures.json"
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-teacher-rubric.json",
+  "continuationLog": {
+    "StartedUtc": null,
+    "RecordedUtc": "2026-11-30T23:10:48.206Z",
+    "DurationSeconds": null,
+    "DesktopCalls": 2,
+    "GitHubCalls": null,
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixFundamentalsTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-targeted-test-fixtures.json"
+    ],
+    "TestsRun": "NOT_RUN",
+    "note": "Actual source lookup two directory reads; cumulative elapsed time unavailable.",
+    "ModifiedPaths": [
+      "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l05-ar.rich-lesson-v2.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-content-draft.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-stage-c-exact-contract.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-teacher-rubric.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-targeted-test-fixtures.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-evidence.md",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-stage-a-c-checkpoint.json"
+    ]
+  }
+}
