@@ -61,6 +61,22 @@ public sealed class UaeG11UnifiedCompositionTests
     [InlineData("composition_range",3,0,"[3,∞)")]
     [InlineData("composition_range",4,0,"[13,∞)")]
     [InlineData("composition_range",5,0,"[0,∞)")]
+    [InlineData("operation_range",0,0,"[-3,∞)")]
+    [InlineData("operation_range",1,0,"(-∞,11]")]
+    [InlineData("operation_range",2,0,"[-4,∞)")]
+    [InlineData("operation_range",3,0,"(-∞,1)∪(1,∞)")]
+    [InlineData("operation_range",4,0,"(-∞,0]∪[8,∞)")]
+    [InlineData("operation_range",5,0,"(-∞,5)∪(5,∞)")]
+    [InlineData("operation_range",6,0,"[-9,∞)")]
+    [InlineData("operation_range",7,0,"(-∞,-2/9]∪(1,∞)")]
+    [InlineData("quotient_rule",0,0,"1,3;1;(-∞,2)∪(2,∞)")]
+    [InlineData("quotient_rule",1,0,"2,3;1,-4;(-∞,4)∪(4,∞)")]
+    [InlineData("quotient_rule",2,0,"1,0,2;1,-3;(-∞,3)∪(3,∞)")]
+    [InlineData("quotient_rule",3,0,"1,3;1;(-∞,-2)∪(-2,2)∪(2,∞)")]
+    [InlineData("quotient_rule",4,0,"1,0,2;1,0,-9;(-∞,-3)∪(-3,3)∪(3,∞)")]
+    [InlineData("quotient_rule",5,0,"1,-2;1;(-∞,-3)∪(-3,∞)")]
+    [InlineData("finite_composition",0,2,"∅;∅;∅")]
+    [InlineData("finite_composition",1,3,"∅;∅;∅")]
     public void IndependentlyComputedGoldens(string name,int mode,int op,string expected)
     {
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+name,P(mode,op),expected));
@@ -69,6 +85,9 @@ public sealed class UaeG11UnifiedCompositionTests
     [Fact]
     public void BoundariesAndWrongOrder()
     {
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"quotient_rule",P(0),"1,3;1;ℝ"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"operation_range",P(7),"(-∞,-2/9)∪[1,∞)"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"finite_composition",P(0,2),"0,0;0;0"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"operation_domain",P(2,3),"ℝ"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"operation_domain",P(1,3),"[-2,3]"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"composition_domain",P(2),"ℝ"));
@@ -91,6 +110,8 @@ public sealed class UaeG11UnifiedCompositionTests
     [InlineData("composition_context")]
     [InlineData("recover_function")]
     [InlineData("composition_range")]
+    [InlineData("operation_range")]
+    [InlineData("quotient_rule")]
     public void FixedSeedsArabicAndIndependentVerification(string name)
     {
         var family=Prefix+name;

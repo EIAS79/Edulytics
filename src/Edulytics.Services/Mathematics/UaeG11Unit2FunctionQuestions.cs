@@ -290,7 +290,7 @@ internal static class UaeG11Unit2FunctionQuestions
     const string GASymmetryPoints="uae.g11.unified.u02.l06.symmetry_points";
     const string GAParityReasoning="uae.g11.unified.u02.l06.parity_reasoning";
     const string GAParityComposition="uae.g11.unified.u02.l06.parity_composition";
-    private static int Modes(string f)=>f switch {OpCoeff=>3,OpDomain=>8,CoCoeff=>4,CoEval=>8,CoDomain=>8,CoFinite=>2,CoContext=>5,CoRecover=>7,CoRange=>6,TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
+    private static int Modes(string f)=>f switch {OpRange=>8,OpQuotient=>6,OpCoeff=>3,OpDomain=>8,CoCoeff=>4,CoEval=>8,CoDomain=>8,CoFinite=>2,CoContext=>5,CoRecover=>7,CoRange=>6,TrParent=>8,TrPoint=>3,TrRecover=>5,TrAbsolute=>3,TrContext=>1,TrFloor=>3,TrDescribe=>3,TrProfile=>10,TrLab=>3,GAGraphValue=>8,GAGraphDomainRange=>8,GAGraphZeros=>11,GARelationSymmetry=>6,GAFunctionParity=>6,GAGraphContext=>5,GAFiniteGraphRead=>1,GANearAsymptote=>1,GASymmetryPoints=>3,GAParityReasoning=>5,GAParityComposition=>5,SpecialPiece=>6,SpecialRule=>4,SpecialFloor=>4,SpecialAbs=>4,SpecialAbsRule=>2,SpecialAbsFloor=>2,SpecialStep=>6,SpecialRelation=>2,LinePoint=>3,LineTwo=>3,LineRelated=>2,LineContext=>7,LineCrossing=>2,DirectVariation=>2,SlopePoints=>6,RateTable=>3,RateCompare=>3,SlopeEquation=>4,MissingCoordinate=>3,QuadraticRate=>2,RateGeometry=>2,LinearClass=>6,StandardForm=>4,Intercepts=>4,LinearContext=>9,LinearProperties=>3,LinearZero=>3,Relation=>8,Equation=>22,Evaluation=>9,Substitute=>3,Domain=>12,Piecewise=>5,Interval=>4,Discrete=>5,Difference=>6,Context=>12,Truth=>9,GeometryModel=>3,RationalSub=>5,RadicalSub=>4,RationalDiff=>9,RadicalDiff=>3,SymbolicDiff=>6,GraphTruth=>8,ContextDomain=>4,_=>0};
     internal static bool Supports(string? f)=>f is not null&&Modes(f)>0;
     private static bool Read(string f,IReadOnlyDictionary<string,int>? p,out P v)
     {
@@ -1158,7 +1158,9 @@ internal static class UaeG11Unit2FunctionQuestions
     const string CoContext="uae.g11.unified.u02.l08.composition_context";
     const string CoRecover="uae.g11.unified.u02.l08.recover_function";
     const string CoRange="uae.g11.unified.u02.l08.composition_range";
-    private static bool IsComposition(string f)=>f is OpCoeff or OpDomain or CoCoeff or CoEval or CoDomain or CoFinite or CoContext or CoRecover or CoRange;
+    const string OpRange="uae.g11.unified.u02.l08.operation_range";
+    const string OpQuotient="uae.g11.unified.u02.l08.quotient_rule";
+    private static bool IsComposition(string f)=>f is OpCoeff or OpDomain or CoCoeff or CoEval or CoDomain or CoFinite or CoContext or CoRecover or CoRange or OpRange or OpQuotient;
     // Coefficients below are stored in ascending powers; responses are descending.
     private static long[] CoTrim(long[] a)
     {
@@ -1363,13 +1365,101 @@ internal static class UaeG11Unit2FunctionQuestions
         ans=all?"ℝ":lower?$"[{endpoint},∞)":$"(-∞,{endpoint}]";
         return new(prompt+" اكتب المدى بالفترات أو ℝ.",ans,all?[]:[(endpoint,1)],(n,d)=>all||(lower?n>=endpoint*d:n<=endpoint*d));
     }
-    private static CoSet CoSetData(string f,P p)=>f==OpDomain?CoOperationSet(p):f==CoDomain?CoCompositionSet(p):CoRangeSet(p);
+    private static CoSet CoOperationRange(P p)
+    {
+        long a=p.A,b=p.B,c=p.C;string prompt,ans;(long,long)[] cuts;Func<System.Numerics.BigInteger,System.Numerics.BigInteger,bool> pred;
+        switch(p.M)
+        {
+            case 0:
+                long lo=a+c-b*b;
+                prompt=$"f(x)=x²+{a}، g(x)={2*b}x+{c}؛ أوجد مدى f+g.";
+                ans=$"[{lo},∞)";cuts=[(lo,1)];pred=(n,d)=>n>=lo*d;break;
+            case 1:
+                long hi=c-a+b*b;
+                prompt=$"f(x)=x²+{a}، g(x)={2*b}x+{c}؛ أوجد مدى g−f.";
+                ans=$"(-∞,{hi}]";cuts=[(hi,1)];pred=(n,d)=>n<=hi*d;break;
+            case 2:
+                prompt=$"f(x)=x−{a}، g(x)=x+{a}؛ أوجد مدى fg.";
+                ans=$"[{-a*a},∞)";cuts=[(-a*a,1)];pred=(n,d)=>n>=-a*a*d;break;
+            case 3:
+                prompt=$"f(x)=x+{a}، g(x)=x−{b}؛ أوجد مدى f/g.";
+                ans=CoExcept(1);cuts=[(1,1)];pred=(n,d)=>n!=d;break;
+            case 4:
+                prompt=$"f(x)=x²، g(x)=x−{a}؛ أوجد مدى f/g.";
+                ans=$"(-∞,0]∪[{4*a},∞)";cuts=[(0,1),(4*a,1)];
+                // The original equation x²−yx+ay=0 admits a real x
+                // iff its discriminant is nonnegative; x=a is never a root.
+                pred=(n,d)=>n*n-4*a*n*d>=0;break;
+            case 5:
+                prompt=$"f(x)=(x−{a})(x+{b})، g(x)=x−{a}؛ أوجد مدى f/g مع حفظ القيد الأصلي.";
+                ans=CoExcept(a+b);cuts=[(a+b,1)];pred=(n,d)=>n!=(a+b)*d;break;
+            case 6:
+                prompt=$"f(x)=x²−{a*a}، g(x)=x²−{a*a+2*b}؛ أوجد مدى fg.";
+                ans=$"[{-b*b},∞)";cuts=[(-b*b,1)];pred=(n,d)=>n>=-b*b*d;break;
+            default:
+                prompt=$"f(x)=x²+{a}، g(x)=x²−{b*b}؛ أوجد مدى f/g.";
+                ans=$"(-∞,{Num(-a,b*b)}]∪(1,∞)";cuts=[(-a,b*b),(1,1)];
+                // Solving y=(t+a)/(t-b²), t=x²>=0 gives
+                // t=(yb²+a)/(y−1), with y≠1 and t≠b².
+                pred=(n,d)=>n!=d&&(b*b*n+a*d)*(n-d)>=0;break;
+        }
+        return new(prompt+" اكتب المدى بالفترات والاتحاد، أو ℝ.",ans,cuts,pred);
+    }
+    private static CoSet CoSetData(string f,P p)=>f==OpDomain?CoOperationSet(p):f==OpRange?CoOperationRange(p):f==CoDomain?CoCompositionSet(p):CoRangeSet(p);
+
+    private sealed record CoQuotient(string Prompt,long[] OriginalN,long[] OriginalD,long[] ReducedN,long[] ReducedD,long[] Exclusions);
+    private static CoQuotient CoQuotientData(P p)
+    {
+        long a=p.A,b=p.B,c=p.C;string f,g;long[] n,d,rn,rd,excluded;
+        switch(p.M)
+        {
+            case 0:
+                f=$"(x−{a})(x+{b})";g=$"x−{a}";n=CoMultiply([-a,1],[b,1]);d=[-a,1];rn=[b,1];rd=[1];excluded=[a];break;
+            case 1:
+                f=$"{a}x+{b}";g=$"x−{c}";n=[b,a];d=[-c,1];rn=n;rd=d;excluded=[c];break;
+            case 2:
+                f=$"x²+{a}";g=$"x−{b}";n=[a,0,1];d=[-b,1];rn=n;rd=d;excluded=[b];break;
+            case 3:
+                f=$"(x²−{a*a})(x+{b})";g=$"x²−{a*a}";d=[-a*a,0,1];n=CoMultiply(d,[b,1]);rn=[b,1];rd=[1];excluded=[-a,a];break;
+            case 4:
+                f=$"x²+{a}";g=$"x²−{b*b}";n=[a,0,1];d=[-b*b,0,1];rn=n;rd=d;excluded=[-b,b];break;
+            default:
+                f=$"(x−{a})/(x+{b})";g=$"1/(x+{b})";n=[-a,1];d=[1];rn=n;rd=d;excluded=[-b];break;
+        }
+        return new($"إذا f(x)={f}، g(x)={g}، بسّط f/g إلى كسر كثيرتي حدود بمقام معامله الرئيس 1. أدخل معاملات البسط من x^{rn.Length-1} حتى الثابت، ثم معاملات المقام من x^{rd.Length-1} حتى الثابت، ثم المجال الأصلي بالفترات؛ افصل الحقول الثلاثة بفاصلة منقوطة. اكتب جميع معاملات الأصفار.",n,d,rn,rd,excluded);
+    }
+    private static string CoQuotientSolve(P p)
+    {
+        var z=CoQuotientData(p);return CoCoefficients(z.ReducedN)+";"+CoCoefficients(z.ReducedD)+";"+CoExcept(z.Exclusions);
+    }
+    private static bool CoQuotientVerify(P p,string raw)
+    {
+        var z=CoQuotientData(p);var parts=raw.Split(';');
+        if(parts.Length!=3||!CoReadCoefficients(parts[0],z.ReducedN.Length,out var n)||!CoReadCoefficients(parts[1],z.ReducedD.Length,out var d))return false;
+        // The stipulated monic reduced denominator is determined by the
+        // original uncancelled factors. Check the original rational identity.
+        if(!CoIdentity(parts[1],z.ReducedD.Length,x=>CoValue(z.ReducedD,x)))return false;
+        for(int x=-3;x<=3;x++)
+        {
+            var pn=CoCandidate(n,x);var qn=CoCandidate(d,x);
+            if(pn.N*qn.D*CoValue(z.OriginalD,x)!=qn.N*pn.D*CoValue(z.OriginalN,x))return false;
+        }
+        return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(z.Exclusions.Select(x=>(x,1L)),(v,w)=>z.Exclusions.All(x=>v!=x*w),parts[2]);
+    }
     // Disjoint key ranges make the two finite maps unambiguous.
     private static (Dictionary<int,int> Outer,Dictionary<int,int> Inner) CoMaps(P p)
     {
         int a=p.A,b=p.B,c=p.C,d=p.D,e=p.E,g=p.G;
         Dictionary<int,int> f=new(){{-a,20+e},{0,30+c},{b,-d},{b+c,40+g}};
         Dictionary<int,int> gmap=new(){{-d,0},{20+e,b},{30+c,-a},{40+g,b+c}};
+        // op=0 gives complete compositions; op=1 partial maps; op>=2
+        // deliberately includes an empty composition in either direction.
+        if(p.O==1){gmap[40+g]=100+g;f[b+c]=200+g;}
+        if(p.O>=2)
+        {
+            if(p.M==0){foreach(int key in gmap.Keys.ToArray())gmap[key]=100+key+100;}
+            else{foreach(int key in f.Keys.ToArray())f[key]=200+key+100;}
+        }
         return p.M==0?(f,gmap):(gmap,f);
     }
     private static string CoFinitePrompt(P p)
@@ -1377,17 +1467,19 @@ internal static class UaeG11Unit2FunctionQuestions
         var (outer,inner)=CoMaps(p);
         var f=p.M==0?outer:inner;var g=p.M==0?inner:outer;
         string T(Dictionary<int,int> d)=>string.Join("، ",d.Select(z=>$"({z.Key},{z.Value})"));
-        return $"f={{{T(f)}}}، g={{{T(g)}}}. أوجد {(p.M==0?"f∘g":"g∘f")}. أدخل الأزواج الناتجة في قائمة مسطحة x,y,x,y ثم المجال ثم المدى؛ افصل الحقول الثلاثة بفاصلة منقوطة، والعناصر بفواصل.";
+        return $"f={{{T(f)}}}، g={{{T(g)}}}. أوجد {(p.M==0?"f∘g":"g∘f")}. أدخل الأزواج الناتجة في قائمة مسطحة x,y,x,y ثم المجال ثم المدى؛ افصل الحقول الثلاثة بفاصلة منقوطة، والعناصر بفواصل. إذا كان التركيب خاليًا فاكتب ∅;∅;∅.";
     }
     private static string CoFiniteSolve(P p)
     {
         var (outer,inner)=CoMaps(p);var pairs=inner.Where(z=>outer.ContainsKey(z.Value)).OrderBy(z=>z.Key).Select(z=>(X:z.Key,Y:outer[z.Value])).ToArray();
+        if(pairs.Length==0)return "∅;∅;∅";
         return string.Join(",",pairs.SelectMany(z=>new[]{z.X,z.Y}))+";"+string.Join(",",pairs.Select(z=>z.X))+";"+string.Join(",",pairs.Select(z=>z.Y).Distinct().OrderBy(z=>z));
     }
     private static bool CoFiniteVerify(P p,string raw)
     {
         var parts=raw.Split(';');if(parts.Length!=3)return false;
         var (outer,inner)=CoMaps(p);var expected=inner.Where(z=>outer.ContainsKey(z.Value)).Select(z=>z.Key).ToArray();
+        if(expected.Length==0)return parts.All(x=>x=="∅"||x=="{}");
         var values=parts[0].Split(',');if(values.Length!=expected.Length*2)return false;
         var seen=new HashSet<int>();var ys=new List<int>();
         for(int i=0;i<values.Length;i+=2)
@@ -1471,7 +1563,8 @@ internal static class UaeG11Unit2FunctionQuestions
     private static string CompositionPrompt(string f,P p)
     {
         if(f is OpCoeff or CoCoeff)return CoPolynomialData(f,p).Prompt;
-        if(f is OpDomain or CoDomain or CoRange)return CoSetData(f,p).Prompt;
+        if(f is OpDomain or CoDomain or CoRange or OpRange)return CoSetData(f,p).Prompt;
+        if(f==OpQuotient)return CoQuotientData(p).Prompt;
         if(f==CoEval)return CoEvalData(p).Prompt;
         if(f==CoFinite)return CoFinitePrompt(p);
         if(f==CoContext)return CoContextData(p).Prompt;
@@ -1480,7 +1573,8 @@ internal static class UaeG11Unit2FunctionQuestions
     private static string CompositionSolve(string f,P p)
     {
         if(f is OpCoeff or CoCoeff)return CoCoefficients(CoPolynomialData(f,p).Result);
-        if(f is OpDomain or CoDomain or CoRange)return CoSetData(f,p).Answer;
+        if(f is OpDomain or CoDomain or CoRange or OpRange)return CoSetData(f,p).Answer;
+        if(f==OpQuotient)return CoQuotientSolve(p);
         if(f==CoEval){var z=CoEvalData(p);return Num(z.N,z.D);}
         if(f==CoFinite)return CoFiniteSolve(p);
         if(f==CoContext){var z=CoContextData(p);return string.Join(",",z.N.Select(n=>Num(n,z.D)));}
@@ -1489,7 +1583,8 @@ internal static class UaeG11Unit2FunctionQuestions
     private static bool CompositionVerify(string f,P p,string raw)
     {
         if(f is OpCoeff or CoCoeff)return CoPolynomialVerify(f,p,raw);
-        if(f is OpDomain or CoDomain or CoRange){var z=CoSetData(f,p);return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(z.Cuts,z.Contains,raw);}
+        if(f==OpQuotient)return CoQuotientVerify(p,raw);
+        if(f is OpDomain or CoDomain or CoRange or OpRange){var z=CoSetData(f,p);return UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate(z.Cuts,z.Contains,raw);}
         if(f==CoEval)
         {
             long x=p.M==3?0:p.O%2==0?2:-2;

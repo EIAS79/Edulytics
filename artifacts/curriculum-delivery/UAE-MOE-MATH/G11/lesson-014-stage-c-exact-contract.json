@@ -17,7 +17,9 @@
     "uae.g11.unified.u02.l01.polynomial_substitution",
     "uae.g11.unified.u02.l01.implicit_domain",
     "uae.g11.unified.u02.l06.graph_value",
-    "uae.g11.unified.u02.l06.parity_composition"
+    "uae.g11.unified.u02.l06.parity_composition",
+    "uae.g11.unified.u02.l08.operation_range",
+    "uae.g11.unified.u02.l08.quotient_rule"
   ],
   "forbiddenQuestionFamilies": [
     "English-emitting generic families",
@@ -130,6 +132,28 @@
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Verify exact range via original nonnegative-square and monotone affine range predicates.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.operation_range",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "مدى الجمع والفرق والضرب والقسمة، بما في ذلك الاستبعاد بعد الاختصار",
+      "modes": 8,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original range predicates from completed squares and discriminant / inverse-ratio existence.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.quotient_rule",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "تبسيط قسمة دالتين مع حفظ المجال والاستبعادات بعد الاختصار",
+      "modes": 6,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original rational cross-product identity at seven exact points, normalized denominator and original domain predicate.",
       "registryStatus": "StageCAuthoredPendingD"
     }
   ],
