@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-013",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:07",
+  "status": "A_C_IN_PROGRESS",
+  "stageA": "SOURCE_PAGES_REVIEWED_AND_NUMBERED_EQUIVALENTS_AUTHORED; ATOMIC_DENOMINATOR_PENDING",
+  "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SIX_BOUNDED_FAMILIES_AUTHORED; REMAINING_SOURCE_ACTION_LINKAGE_AND_RUBRIC_PENDING",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": false,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 13,
+  "nextEligibleLessonOrdinal": 13,
+  "sourceCounts": {
+    "numberedItems": 224,
+    "authoredItems": 224,
+    "guidedExamples": 44,
+    "labItems": 9,
+    "nativeWorkedExamples": 278,
+    "nativeVisuals": 194,
+    "duplicateVisualsReused": 50
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [
+    "إكمال جرد عناصر الشرح والمفاهيم والرسوم المصدرية وربط الأفعال الفرعية لكل مصدر",
+    "إكمال عقد المهارات الرقمية وrubric المعلم ومراجع الاختبارات والـCheckpoint النهائي",
+    "مراجعة static نهائية وتسجيل الإغلاق قبل G11-014"
+  ],
+  "authoringEvidence": {
+    "parentCommit": "eb1523d145170c19c6c0bd7dd629763ad2f37f10",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l07-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "96fac147db2efddb21beb07408e74c1ff662f316a11dfd1a18154af57cf1927a",
+    "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-stage-c-exact-contract.json"
+  },
+  "continuationLog": {
+    "DesktopCalls": 0,
+    "StartedUtc": null,
+    "ClosedUtc": null,
+    "DurationSeconds": null,
+    "GitHubCalls": null,
+    "note": "No fabricated historical timing; this candidate is not a closure.",
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedTransformationTests.cs"
+    ],
+    "TestsRun": "NOT_RUN"
+  }
+}
