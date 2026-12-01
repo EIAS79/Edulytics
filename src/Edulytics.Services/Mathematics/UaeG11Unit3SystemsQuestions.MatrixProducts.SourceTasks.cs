@@ -11,7 +11,9 @@ internal static partial class UaeG11Unit3SystemsQuestions
         MatrixProductPrefix+"matrix_polygon_area" or MatrixProductPrefix+"matrix_contextual_product" or
         MatrixProductPrefix+"matrix_symbolic_product" or MatrixProductPrefix+"matrix_discount_tax" or
         MatrixProductPrefix+"matrix_weighted_comparison" or MatrixProductPrefix+"matrix_product_unknown" or
-        MatrixProductPrefix+"matrix_expression" or MatrixProductPrefix+"matrix_inverse_pair";
+        MatrixProductPrefix+"matrix_expression" or MatrixProductPrefix+"matrix_inverse_pair" or
+        MatrixProductPrefix+"review_linear_regression" or MatrixProductPrefix+"review_exponential_regression" or
+        MatrixProductPrefix+"review_missing_mean" or MatrixProductPrefix+"review_midpoint" or MatrixProductPrefix+"review_multiset_permutation";
     private static int[][] TaskPowerBase(ProductData d)=>(d.Mode%3) switch
     {
         0=>new[]{new[]{1,d.Seed%7-3},new[]{0,1}},
@@ -79,17 +81,37 @@ internal static partial class UaeG11Unit3SystemsQuestions
         return d.Mode%2==0?p:p.Select(r=>new[]{r[0],r[1],r[1]-r[0]}).ToArray();
     }
     // Each matrix cell is represented by coefficients [constant, x, y].
-    private static int[][][] TaskSymbolic(ProductData d,int salt)=>Enumerable.Range(0,2).Select(i=>Enumerable.Range(0,2)
-        .Select(j=>Enumerable.Range(0,3).Select(k=>(d.Seed*(salt+1)+7*i+5*j+11*k+3*i*j+salt)%9-4).ToArray()).ToArray()).ToArray();
+    private static int[][][] TaskSymbolic(ProductData d,int salt,int rows,int cols,bool constant=false)=>Enumerable.Range(0,rows)
+        .Select(i=>Enumerable.Range(0,cols).Select(j=>Enumerable.Range(0,3)
+            .Select(k=>constant&&k>0?0:(d.Seed*(salt+1)+7*i+5*j+11*k+3*i*j+salt)%9-4).ToArray()).ToArray()).ToArray();
+    private static int[][][] TaskSymbolicA(ProductData d)=>TaskSymbolic(d,1,d.Mode>=2?3:2,2);
+    private static int[][][] TaskSymbolicB(ProductData d)=>TaskSymbolic(d,2,d.Mode==1?3:2,d.Mode==2?1:2,d.Mode==3);
+    private static int[][][] TaskSymbolicC(ProductData d)=>TaskSymbolic(d,3,2,1);
     private static string TaskPolynomial(int[] c)=>$"({c[0]}+({c[1]})x+({c[2]})y)";
     private static string TaskSymbolicText(int[][][] a)=>string.Join(" ؛ ",a.Select(r=>"["+string.Join(",",r.Select(TaskPolynomial))+"]"));
+    private static string TaskSymbolicPrompt(ProductData d)
+    {
+        string prompt=$"A={TaskSymbolicText(TaskSymbolicA(d))} وB={TaskSymbolicText(TaskSymbolicB(d))}. ";
+        if(d.Mode==3)prompt+=$"C={TaskSymbolicText(TaskSymbolicC(d))}. أوجد (AB)C. ";
+        else prompt+="أوجد AB. ";
+        return prompt+"إن لم يكن حاصل الضرب معرفًا اكتب غير معرف؛ وإلا أدخل لكل مدخل صفًا بعد صف معاملات 1،x،y،x²،xy،y² بهذا الترتيب (ست قيم).";
+    }
     private static int[] TaskSymbolicCoefficients(ProductData d)
     {
-        var a=TaskSymbolic(d,1);var b=TaskSymbolic(d,2);var result=new List<int>();
-        for(int i=0;i<2;i++)for(int j=0;j<2;j++)
+        var a=TaskSymbolicA(d);var b=TaskSymbolicB(d);
+        if(d.Mode==1)return [];
+        if(d.Mode==3)
+        {
+            // B is constant, so (AB) has degree at most one.
+            var middle=Enumerable.Range(0,a.Length).Select(i=>Enumerable.Range(0,b[0].Length).Select(j=>
+                Enumerable.Range(0,3).Select(coef=>Enumerable.Range(0,a[0].Length).Sum(k=>a[i][k][coef]*b[k][j][0])).ToArray()).ToArray()).ToArray();
+            a=middle;b=TaskSymbolicC(d);
+        }
+        var result=new List<int>();
+        for(int i=0;i<a.Length;i++)for(int j=0;j<b[0].Length;j++)
         {
             var c=new int[6];
-            for(int k=0;k<2;k++)
+            for(int k=0;k<a[0].Length;k++)
             {
                 var u=a[i][k];var v=b[k][j];
                 c[0]+=u[0]*v[0];c[1]+=u[0]*v[1]+u[1]*v[0];c[2]+=u[0]*v[2]+u[2]*v[0];
@@ -155,6 +177,28 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static int[][] TaskPairA(ProductData d)=>new[]{new[]{1,d.Seed%9-4},new[]{0,1}};
     private static int[][] TaskPairB(ProductData d)=>new[]{new[]{1,4-d.Seed%9+(d.Mode%2)},new[]{0,1}};
 
+
+    private static int ReviewLinearA(ProductData d)=>80+5*(d.Seed%9);
+    private static int ReviewLinearB(ProductData d)=>5+d.Seed%7;
+    private static int[] ReviewLinearData(ProductData d)
+    {
+        int a=ReviewLinearA(d),b=ReviewLinearB(d),r=1+d.Seed%4;
+        return [a+r,a+b-r,a+2*b-r,a+3*b+r];
+    }
+    private static int ReviewExpA(ProductData d)=>20*(1+d.Seed%5);
+    private static int ReviewExpB(ProductData d)=>2+d.Seed%2;
+    private static int[] ReviewExpData(ProductData d)
+    {
+        int a=ReviewExpA(d),b=ReviewExpB(d);
+        return [5*a/4,4*a*b/5,4*a*b*b/5,5*a*b*b*b/4];
+    }
+    private static int ReviewMeanRest(ProductData d)=>5+d.Seed%16;
+    private static int ReviewMeanPart(ProductData d)=>3+(d.Seed/16)%12;
+    private static int[] ReviewMidpointData(ProductData d)=>[d.Seed%19-9,(d.Seed/19)%19-9,(d.Seed+7)%19-9,(d.Seed/19+5)%19-9];
+    private static long ReviewFactorial(int n){long f=1;for(int i=2;i<=n;i++)f*=i;return f;}
+    private static int ReviewPermutationN(ProductData d)=>6+d.Seed%3;
+    private static int ReviewPermutationK(ProductData d)=>2+(d.Seed/3)%2;
+
     private static Item BuildMatrixProductTask(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"m",random.Next(1,5)},{"k",random.Next(1,5)},{"p",1},{"n",random.Next(1,5)},
@@ -170,12 +214,17 @@ internal static partial class UaeG11Unit3SystemsQuestions
             MatrixProductPrefix+"matrix_equation_exact"=>d.Mode>=2?$"A={ProductText(a,1)} وXA={ProductText(TaskMultiply(x,a),d.Den)}. أوجد X وأدخل عناصرها الدقيقة صفًا بعد صف.":$"A={ProductText(a,1)} وAX={ProductText(TaskMultiply(a,x),d.Den)}. أوجد X وأدخل عناصرها الدقيقة صفًا بعد صف.",
             MatrixProductPrefix+"matrix_polygon_area"=>$"رؤوس مضلع بسيط مرتبة على حدوده: {ProductText(TaskPolygon(d),1)}. احسب المساحة بالمحددات بتقسيمه إلى مثلثات. أدخل المساحة الكلية.",
             MatrixProductPrefix+"matrix_contextual_product"=>d.Mode%2==0?$"كميات الأصناف للمتاجر Q={ProductText(TaskQuantity(d),1)}، والأسعار خلال فترتين P={ProductText(prices,1)} بالدرهم. احسب إيراد كل متجر لكل فترة QP، واكتب العناصر صفًا بعد صف.":$"كميات الأصناف Q={ProductText(TaskQuantity(d),1)}، وعمودا P={ProductText(prices,1)} هما سعر الشراء ثم البيع بالدرهم. لكل متجر أدخل التكلفة ثم الإيراد ثم الربح.",
-            MatrixProductPrefix+"matrix_symbolic_product"=>$"A={TaskSymbolicText(TaskSymbolic(d,1))} وB={TaskSymbolicText(TaskSymbolic(d,2))}. أوجد AB. لكل مدخل صفًا بعد صف أدخل معاملات 1،x،y،x²،xy،y² بهذا الترتيب (ست قيم، بما فيها الأصفار).",
+            MatrixProductPrefix+"matrix_symbolic_product"=>TaskSymbolicPrompt(d),
             MatrixProductPrefix+"matrix_discount_tax"=>$"أسعار الأصناف بالدرهم P={ProductText(TaskDiscountPrices(d),1)}. خصم الأعمدة بالنسب {string.Join("،",Enumerable.Range(0,d.N).Select(j=>N(TaskDiscountRate(d,j),100)+"%"))} ثم ضريبة {N(TaskTaxRate(d),100)}%. أدخل كل الأسعار بعد الخصم ثم بعد الضريبة ثم قيم الضريبة، صفًا بعد صف، دون تقريب.",
             MatrixProductPrefix+"matrix_weighted_comparison"=>$"مصفوفة الكميات Q={ProductText(TaskQuantity(d),1)}، ومتجه النقاط أو الأسعار P={ProductText(TaskWeights(d).Select(v=>new[]{v}).ToArray(),1)}. أدخل ناتج كل صف ثم رقم أعلى صف (الأول عند التعادل) ثم المجموع الكلي.",
             MatrixProductPrefix+"matrix_product_unknown"=>$"إذا كان [{u.A}x,{u.B}y] ؛ [{u.C}x,−{u.D}y] مضروبًا في [2] ؛ [3] يساوي [{2*u.A*u.X+3*u.B*u.Y}] ؛ [{2*u.C*u.X-3*u.D*u.Y}]، أوجد x ثم y.",
             MatrixProductPrefix+"matrix_expression"=>$"A={ProductText(TaskExprA(d),1)}، B={ProductText(TaskExprB(d),1)}، C={ProductText(TaskExprC(d),1)}. احسب {(d.Mode is 0 or 1?"AB+C":d.Mode==2?"A(B+C)":"(A+C)B")}. أدخل جميع العناصر صفًا بعد صف أو غير معرف.",
             MatrixProductPrefix+"matrix_inverse_pair"=>$"A={ProductText(TaskPairA(d),1)} وB={ProductText(TaskPairB(d),1)}. تحقق من AB وBA. أدخل 1 إذا كانتا متعاكستين و0 إذا لم تكونا.",
+            MatrixProductPrefix+"review_linear_regression"=>$"بيانات y عند t=0,1,2,3 هي {string.Join(",",ReviewLinearData(d))}. أوجد خط الانحدار بالمربعات الصغرى y=a+bt. أدخل a ثم b ثم التوقع عند t=6.",
+            MatrixProductPrefix+"review_exponential_regression"=>$"بيانات y الموجبة عند t=0,1,2,3 هي {string.Join(",",ReviewExpData(d))}. أوجد انحدار ln(y) خطيًا على t للحصول على y=a×b^t. أدخل a ثم b ثم التوقع عند t=4.",
+            MatrixProductPrefix+"review_missing_mean"=>$"متوسط أربعة أعداد هو {N(2L*ReviewMeanRest(d)+2L*ReviewMeanPart(d),4)} ومتوسط اثنين منها {ReviewMeanPart(d)}. أوجد متوسط العددين الآخرين.",
+            MatrixProductPrefix+"review_midpoint"=>$"طرفا قطر مستطيل هما ({ReviewMidpointData(d)[0]},{ReviewMidpointData(d)[1]}) و({ReviewMidpointData(d)[2]},{ReviewMidpointData(d)[3]}). أوجد إحداثيي نقطة تقاطع قطريه بالترتيب.",
+            MatrixProductPrefix+"review_multiset_permutation"=>$"لديك {ReviewPermutationN(d)} بطاقات؛ {ReviewPermutationK(d)} منها تحمل الحرف م والباقي حروف مختلفة عن م وعن بعضها. كم ترتيبًا مختلفًا لجميع البطاقات؟",
             _=>throw new InvalidOperationException()
         };
         return new(f,prompt,SolveMatrixProductTask(f,p),AssessmentItemType.ShortAnswer,p);
@@ -189,12 +238,17 @@ internal static partial class UaeG11Unit3SystemsQuestions
             MatrixProductPrefix+"matrix_equation_exact"=>TaskFlatten(TaskEquationX(d),d.Den),
             MatrixProductPrefix+"matrix_polygon_area"=>N(TaskPolygonDoubleArea(TaskPolygon(d)),2),
             MatrixProductPrefix+"matrix_contextual_product"=>TaskFlatten(TaskContextOutput(d)),
-            MatrixProductPrefix+"matrix_symbolic_product"=>string.Join(",",TaskSymbolicCoefficients(d)),
+            MatrixProductPrefix+"matrix_symbolic_product"=>d.Mode==1?"غير معرف":string.Join(",",TaskSymbolicCoefficients(d)),
             MatrixProductPrefix+"matrix_discount_tax"=>string.Join(",",TaskDiscountNumerators(d).Select(v=>N(v,100000000))),
             MatrixProductPrefix+"matrix_weighted_comparison"=>string.Join(",",TaskWeightedAnswer(d)),
             MatrixProductPrefix+"matrix_product_unknown"=>N(TaskUnknown(d).X)+","+N(TaskUnknown(d).Y),
             MatrixProductPrefix+"matrix_expression"=>TaskExprAnswer(d),
             MatrixProductPrefix+"matrix_inverse_pair"=>d.Mode%2==0?"1":"0",
+            MatrixProductPrefix+"review_linear_regression"=>$"{ReviewLinearA(d)},{ReviewLinearB(d)},{ReviewLinearA(d)+6*ReviewLinearB(d)}",
+            MatrixProductPrefix+"review_exponential_regression"=>$"{ReviewExpA(d)},{ReviewExpB(d)},{ReviewExpA(d)*ReviewExpB(d)*ReviewExpB(d)*ReviewExpB(d)*ReviewExpB(d)}",
+            MatrixProductPrefix+"review_missing_mean"=>N(ReviewMeanRest(d)),
+            MatrixProductPrefix+"review_midpoint"=>N(ReviewMidpointData(d)[0]+ReviewMidpointData(d)[2],2)+","+N(ReviewMidpointData(d)[1]+ReviewMidpointData(d)[3],2),
+            MatrixProductPrefix+"review_multiset_permutation"=>N(ReviewFactorial(ReviewPermutationN(d))/ReviewFactorial(ReviewPermutationK(d))),
             _=>throw new InvalidOperationException()
         };
     }
@@ -291,16 +345,48 @@ internal static partial class UaeG11Unit3SystemsQuestions
             }
             return q.Length==1&&Eq(q[0],inverse?1:0);
         }
-        // Six unisolvent points independently determine a bivariate quadratic.
-        if(q.Length!=24)return false;
-        var left=TaskSymbolic(d,1);var rightM=TaskSymbolic(d,2);
+        if(f==MatrixProductPrefix+"review_linear_regression")
+        {
+            if(q.Length!=3)return false;var data=ReviewLinearData(d);var ab=q.Take(2).ToArray();
+            return TaskExactSum(ab,[4,6],data.Sum())&&TaskExactSum(ab,[6,14],data.Select((v,i)=>v*i).Sum())
+                &&TaskExactSum(q,[1,6,-1],0);
+        }
+        if(f==MatrixProductPrefix+"review_exponential_regression")
+        {
+            if(q.Length!=3||!Rational(q[0],out long an,out long ad)||!Rational(q[1],out long bn,out long bd)||
+                !Rational(q[2],out long pn,out long pd)||an<=0||ad<=0||bn<=0||bd<=0||pn<=0||pd<=0)return false;
+            var data=ReviewExpData(d);BigInteger product=1,weighted=1;
+            for(int i=0;i<data.Length;i++){product*=data[i];weighted*=BigInteger.Pow(data[i],i);}
+            return BigInteger.Pow(an,4)*BigInteger.Pow(bn,6)==product*BigInteger.Pow(ad,4)*BigInteger.Pow(bd,6)
+                &&BigInteger.Pow(an,6)*BigInteger.Pow(bn,14)==weighted*BigInteger.Pow(ad,6)*BigInteger.Pow(bd,14)
+                &&(BigInteger)pn*ad*BigInteger.Pow(bd,4)==(BigInteger)pd*an*BigInteger.Pow(bn,4);
+        }
+        if(f==MatrixProductPrefix+"review_missing_mean")
+            return q.Length==1&&TaskExactSum(q,[2],2L*ReviewMeanRest(d)+2L*ReviewMeanPart(d)-2L*ReviewMeanPart(d));
+        if(f==MatrixProductPrefix+"review_midpoint")
+        {
+            var v=ReviewMidpointData(d);return q.Length==2&&Eq(q[0],v[0]+v[2],2)&&Eq(q[1],v[1]+v[3],2);
+        }
+        if(f==MatrixProductPrefix+"review_multiset_permutation")
+        {
+            int n=ReviewPermutationN(d),k=ReviewPermutationK(d);long choose=1;
+            for(int i=1;i<=k;i++)choose=choose*(n-i+1)/i;
+            return q.Length==1&&Eq(q[0],choose*ReviewFactorial(n-k));
+        }
+        // Six unisolvent points independently determine a bivariate quadratic, including rectangular and chained products.
+        if(d.Mode==1)return Normalize(raw).Trim() is "غير معرف" or "غير معرفة" or "غير معرّف" || Normalize(raw).Trim().Equals("undefined",StringComparison.OrdinalIgnoreCase);
+        var left=TaskSymbolicA(d);var rightM=TaskSymbolicB(d);
+        int rows=left.Length,cols=d.Mode==3?1:rightM[0].Length;
+        if(q.Length!=6*rows*cols)return false;
         int[][] points=[[0,0],[1,0],[-1,0],[0,1],[0,-1],[1,1]];
-        for(int i=0;i<2;i++)for(int j=0;j<2;j++)foreach(var point in points)
+        foreach(var point in points)
         {
             int x=point[0],y=point[1];
-            long target=(long)TaskEval(left[i][0],x,y)*TaskEval(rightM[0][j],x,y)
-                +(long)TaskEval(left[i][1],x,y)*TaskEval(rightM[1][j],x,y);
-            if(!TaskExactSum(q.Skip(6*(2*i+j)).Take(6).ToArray(),[1,x,y,x*x,x*y,y*y],target))return false;
+            int[][] Eval(int[][][] m)=>m.Select(row=>row.Select(cell=>TaskEval(cell,x,y)).ToArray()).ToArray();
+            var expected=TaskMultiply(Eval(left),Eval(rightM));
+            if(d.Mode==3)expected=TaskMultiply(expected,Eval(TaskSymbolicC(d)));
+            for(int i=0;i<rows;i++)for(int j=0;j<cols;j++)
+                if(!TaskExactSum(q.Skip(6*(cols*i+j)).Take(6).ToArray(),[1,x,y,x*x,x*y,y*y],expected[i][j]))return false;
         }
         return true;
     }

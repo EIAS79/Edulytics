@@ -31,7 +31,22 @@ public sealed class UaeG11UnifiedMatrixProductSourceTests
         Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_inverse_pair",P(mode:1),"0"));
         Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_inverse_pair",P(mode:1),"1"));
     }
+    [Fact]
+    public void RectangularSymbolicAndCumulativeReviewGoldenCases()
+    {
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_symbolic_product",P(mode:1),"غير معرف"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_symbolic_product",P(mode:1),"0,0"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"review_linear_regression",P(),"80,5,110"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"review_linear_regression",P(),"81,5,111"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"review_exponential_regression",P(),"20,2,320"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"review_exponential_regression",P(),"20,2,160"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"review_missing_mean",P(),"5"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"review_midpoint",P(),"-11/2,-13/2"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"review_multiset_permutation",P(),"360"));
+    }
     [Theory]
+    [InlineData("review_linear_regression")][InlineData("review_exponential_regression")]
+    [InlineData("review_missing_mean")][InlineData("review_midpoint")][InlineData("review_multiset_permutation")]
     [InlineData("matrix_discount_tax")][InlineData("matrix_weighted_comparison")]
     [InlineData("matrix_product_unknown")][InlineData("matrix_expression")][InlineData("matrix_inverse_pair")]
     [InlineData("matrix_power")][InlineData("matrix_equation_exact")][InlineData("matrix_polygon_area")]

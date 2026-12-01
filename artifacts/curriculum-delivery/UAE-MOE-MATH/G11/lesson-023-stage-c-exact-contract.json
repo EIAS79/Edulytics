@@ -17,7 +17,12 @@
     "uae.g11.unified.u03.l07.matrix_weighted_comparison",
     "uae.g11.unified.u03.l07.matrix_product_unknown",
     "uae.g11.unified.u03.l07.matrix_expression",
-    "uae.g11.unified.u03.l07.matrix_inverse_pair"
+    "uae.g11.unified.u03.l07.matrix_inverse_pair",
+    "uae.g11.unified.u03.l07.review_linear_regression",
+    "uae.g11.unified.u03.l07.review_exponential_regression",
+    "uae.g11.unified.u03.l07.review_missing_mean",
+    "uae.g11.unified.u03.l07.review_midpoint",
+    "uae.g11.unified.u03.l07.review_multiset_permutation"
   ],
   "implementedFamilies": [
     {
@@ -221,6 +226,66 @@
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Exact two-sided identity test; distinguish noninverse candidates."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.review_linear_regression",
+      "skillId": "supporting.functions.core",
+      "relatedAuthoredGroups": [
+        "REVIEW-G"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact least-squares normal equations from noisy observations; prediction verified independently."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.review_exponential_regression",
+      "skillId": "exponentials.g10.source_models",
+      "relatedAuthoredGroups": [
+        "REVIEW-M"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact multiplicative normal-equation identities for log-linear regression and prediction."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.review_missing_mean",
+      "skillId": "statistics.mean.arithmetic.exact",
+      "relatedAuthoredGroups": [
+        "REVIEW-G"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Aggregate total conservation, not the preselected mean."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.review_midpoint",
+      "skillId": "geometry.coordinate.triangle_proofs",
+      "relatedAuthoredGroups": [
+        "REVIEW-G"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Both coordinate averages, including half-integers."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.review_multiset_permutation",
+      "skillId": "probability.permutations_combinations",
+      "relatedAuthoredGroups": [
+        "REVIEW-G"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent choice of repeated-symbol positions and arrangements of distinct symbols."
     }
   ],
   "testsWritten": [
@@ -231,9 +296,7 @@
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
-    "atomic source subpart and visual-function reconciliation including older edition",
-    "selected prior-skill assessment mapping; regression and symbolic product shape variants",
-    "source gap disposition; remaining fixtures"
+    "Final atomic source-action and visual-function crosswalk; source gap disposition and closure"
   ],
   "reusedFamilies": [
     "uae.g11.unified.u03.l04.augmented_matrix",
@@ -244,6 +307,19 @@
     "uae.g11.unified.u03.l06.matrix_scalar_full",
     "uae.g11.unified.u03.l06.matrix_equation",
     "uae.g11.unified.u03.l06.matrix_operation_defined",
-    "uae.g11.unified.u03.l05.matrix_weighted_revenue"
+    "uae.g11.unified.u03.l05.matrix_weighted_revenue",
+    "uae.g11.unified.u02.l07.absolute_transform",
+    "uae.g11.unified.u02.l07.transform_descriptors",
+    "uae.g11.unified.u02.l07.quadratic_context",
+    "uae.g11.unified.u02.l10.constraint_model",
+    "uae.g11.unified.u03.l01.system_solution",
+    "uae.g10.general.u14.l01.angle_inverse_cosine_rounded",
+    "uae.g10.general.u14.l02.degree_to_pi_coefficient",
+    "uae.g10.general.u14.l02.pi_coefficient_to_degree",
+    "uae.g10.general.u05.l04.direct_rational",
+    "uae.g10.general.u05.l04.quadratic_root_set",
+    "uae.g10.general.u05.l05.solve_property_equation",
+    "uae.g10.general.u05.l05.fractional_property_value",
+    "uae.g10.general.u11.l03.similar_triangle_corresponding_side"
   ]
 }
