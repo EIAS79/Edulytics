@@ -1,0 +1,42 @@
+using Edulytics.Core.Mathematics.Practice;
+using Edulytics.Services.Mathematics;
+namespace Edulytics.Tests.MathematicsIntelligence;
+public sealed class UaeG11UnifiedMatrixProductSourceTests
+{
+    const string Prefix="uae.g11.unified.u03.l07.";
+    const string Code="PED:UAE-MOE-MATH:L11:UNIFIED:03:07";
+    static Dictionary<string,int> P(int seed=0,int mode=0)=>new(){{"m",2},{"k",2},{"p",1},{"n",2},{"seed",seed},{"den",2},{"mode",mode}};
+    [Fact]
+    public void PowerZeroAndRotationAndPolygonGoldenCases()
+    {
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_power",P(),"1,0,0,1"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_power",P(7,1),"0,1,-1,0"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_power",P(7,1),"0,-1,1,0"));
+        // Unscaled quadrilateral (0,0),(4,0),(5,3),(1,4): area 14.5; translation preserves it.
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_polygon_area",P(),"29/2"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_polygon_area",P(),"-29/2"));
+    }
+    [Theory]
+    [InlineData("matrix_power")][InlineData("matrix_equation_exact")][InlineData("matrix_polygon_area")]
+    [InlineData("matrix_contextual_product")][InlineData("matrix_symbolic_product")]
+    public void WrittenDeterministicGenerationAndWrongAnswer(string suffix)
+    {
+        string family=Prefix+suffix;
+        Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family));
+        Assert.True(LessonPracticeInteractionRegistry.TryResolve(family,out var renderer));
+        Assert.Equal(LessonPracticeInteractionKind.StructuredEntry,renderer!.InteractionKind);
+        var engine=new ExactSkillContractQuestionEngine();
+        foreach(var q in engine.Generate(Code,Code,[family],ExactSkillQuestionDifficulty.Standard,8,20261201,[]))
+        {
+            Assert.True(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,q.CorrectAnswer));
+            Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"not-an-answer"));
+        }
+        var rng=new Random(20261201);
+        for(int i=0;i<32;i++)
+        {
+            var q=UaeG11Unit3SystemsQuestions.Build(family,rng);
+            Assert.True(UaeG11Unit3SystemsQuestions.Verify(family,q.Parameters,q.Solution));
+            Assert.False(UaeG11Unit3SystemsQuestions.Verify(family,q.Parameters,"999999999"));
+        }
+    }
+}

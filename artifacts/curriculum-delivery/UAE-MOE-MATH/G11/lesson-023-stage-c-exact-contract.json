@@ -7,7 +7,12 @@
     "uae.g11.unified.u03.l07.matrix_product_full",
     "uae.g11.unified.u03.l07.matrix_determinant",
     "uae.g11.unified.u03.l07.matrix_inverse",
-    "uae.g11.unified.u03.l07.matrix_triangle_area"
+    "uae.g11.unified.u03.l07.matrix_triangle_area",
+    "uae.g11.unified.u03.l07.matrix_power",
+    "uae.g11.unified.u03.l07.matrix_equation_exact",
+    "uae.g11.unified.u03.l07.matrix_polygon_area",
+    "uae.g11.unified.u03.l07.matrix_contextual_product",
+    "uae.g11.unified.u03.l07.matrix_symbolic_product"
   ],
   "implementedFamilies": [
     {
@@ -77,19 +82,86 @@
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Independent translated-vector cross product, absolute value divided by two."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_power",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "POWERS"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Closed-form nilpotent/shear, quarter-turn cycle, and rank-one matrix power; exponent zero identity."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_equation_exact",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "MATRIXEQ",
+        "SYSTEM",
+        "ALGEBRA"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact substitution into left/right matrix equation with unique solution; triangular coefficient matrix has nonzero diagonal."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_polygon_area",
+      "skillId": "algebra.matrices.cramer_determinants",
+      "relatedAuthoredGroups": [
+        "AREA",
+        "CALCDET"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent triangle cross products for convex ordered polygon; orientation independent."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_contextual_product",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "SPORT",
+        "WEIGHT",
+        "PROFIT",
+        "TABLEPRODUCT",
+        "TABLEPROFIT"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent per-item weighted sums and cost/revenue difference."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_symbolic_product",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "MIXED",
+        "SYMEQ"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Six unisolvent evaluations for bivariate polynomial coefficients per matrix entry."
     }
   ],
   "testsWritten": [
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductsTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductsTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductSourceTests.cs"
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
-    "atomic subpart coverage and source reconciliation",
-    "full contextual and symbolic products",
-    "matrix equation and powers",
-    "polygon area",
-    "teacher rubrics and remaining fixtures"
+    "atomic source subpart reconciliation and visual-function coverage",
+    "contextual comparison and discounts, symbolic dimension compatibility and selected prior-skill assessment mapping",
+    "source gap disposition; remaining fixtures"
   ]
 }
