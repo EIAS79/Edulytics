@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-029",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:04",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 30,
+  "nextEligibleLessonOrdinal": 30,
+  "sourceCounts": {
+    "numberedBodyLocations": 198,
+    "labNumberedLocations": 16,
+    "instructionalLocations": 100,
+    "sharedGroups": 140,
+    "nativeVisualEntries": 29,
+    "sourceLearningActions": 342,
+    "printedMultipartChildren": 40,
+    "visualFunctions": 32
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "c429b1f7789586dc6b2449c2d234806ff4a4ace3",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l04-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "7ac295f7748945c78820c92f9492dbf4c2ed170cfa236e17c61a61a5acdd4b40",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PolynomialEquations.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-029-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-029-NUMBERING-85",
+      "reason": "Both selected source spans visibly label the translation and scatter items 85; 86 is not printed as a separate location. No invented missing item.",
+      "status": "VISIBLE_DUPLICATE_NUMBERING_PRESERVED",
+      "alternative": "Distinct physical source IDs Q85-shift and Q85-scatter, counted separately."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent measured source coverage",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-01T14:53:10.199836+00:00",
+    "endUtc": "2026-12-01T14:53:10.605446+00:00",
+    "timingNote": "Local integration interval only; previous visible PDF review and authoring latency not included, full elapsed time not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  }
+}
