@@ -1,0 +1,2201 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-024",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:08",
+  "title": "حل الأنظمة الخطية باستخدام قاعدة كرامر ومعكوس المصفوفات",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "status": "A_C_IN_PROGRESS",
+  "sourceBodyPages": [
+    {
+      "book": "M1",
+      "file": "01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/01.pdf",
+      "sha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+      "edition": "2026–2027",
+      "start": 315,
+      "count": 10,
+      "printedStart": 296,
+      "term": "T1",
+      "pathway": "Advanced",
+      "shaVerification": "Previously locked inventory; no new hash calculation in this turn"
+    },
+    {
+      "book": "M4",
+      "file": "01-1.pdf",
+      "location": "Grade_11/01_Student_Books/01-1.pdf",
+      "sha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+      "edition": "2025–2026",
+      "start": 315,
+      "count": 10,
+      "printedStart": 296,
+      "term": "T1",
+      "pathway": "Advanced",
+      "shaVerification": "Previously locked inventory; no new hash calculation in this turn"
+    }
+  ],
+  "sourceReview": "Both editions visually inspected pages 315–324; same visible structure and numbered tasks. No byte identity claim.",
+  "sections": [
+    {
+      "title": "النظام المربع",
+      "explanation": "اكتب النظام AX=B بحيث ترتيب الأعمدة ثابت حسب المتغيرات، والصفوف للمعادلات. عندما det A≠0 يوجد حل وحيد X=A⁻¹B."
+    },
+    {
+      "title": "قاعدة كرامر",
+      "explanation": "في نظام مربع قابل للعكس xᵢ=det(Aᵢ)/det(A)، حيث Aᵢ تنتج باستبدال العمود i بعمود الثوابت، لا الصف. اشتق النتيجة في الرتبة الثانية بالحذف."
+    },
+    {
+      "title": "المحدد الصفري",
+      "explanation": "إذا det A=0 فلا معكوس ولا قسمة بكرامر. استخدم الاختزال لتحديد هل النظام متناقض أو ذو حلول غير منتهية."
+    },
+    {
+      "title": "التحقق والنمذجة",
+      "explanation": "حدد وحدات المتغيرات والقيود الواقعية ثم تحقق بإعادة الضرب والتعويض في جميع المعادلات."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "INV2",
+      "topic": "حل نظام 2×2 بالمعكوس",
+      "prompt": "حل 3x+y=7، x+2y=4 بالمعكوس.",
+      "answer": "A⁻¹=(1/5)[2،−1؛−1،3]؛ X=(2،1).",
+      "steps": [
+        "اكتب AX=B",
+        "det A=5؛ اضرب A⁻¹B",
+        "تحقق: 3×2+1=7 و2+2×1=4."
+      ],
+      "advancedQuestions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "INV3",
+      "topic": "حل نظام 3×3 بالمعكوس",
+      "prompt": "حل x+y+z=6، x−y+z=2، x+2y−z=3.",
+      "answer": "(1،2،3).",
+      "steps": [
+        "اكتب A صفًا لكل معادلة وB عمود الثوابت.",
+        "det A=4؛ استخدم اختزال [A|I] لاستخراج المعكوس.",
+        "اضرب المعكوس في [6،2،3]ᵀ وتحقق بالتعويض."
+      ],
+      "advancedQuestions": [
+        5,
+        6,
+        7,
+        8,
+        27,
+        28,
+        29,
+        30
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "CR2",
+      "topic": "كرامر 2×2",
+      "prompt": "حل 2x+3y=7، 4x−y=7 بقاعدة كرامر.",
+      "answer": "D=−14، Dₓ=−28، Dᵧ=−14؛ (2،1).",
+      "steps": [
+        "احسب محدد المعاملات.",
+        "استبدل عمود x بالثوابت ثم عمود y؛ لا تستبدل صفًا.",
+        "اقسم كل محدد بديل على D."
+      ],
+      "advancedQuestions": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "CR3",
+      "topic": "كرامر 3×3",
+      "prompt": "حل x+y+z=9، 2x−y+z=8، x+2y−z=3.",
+      "answer": "(2،3،4).",
+      "steps": [
+        "احسب D=7؛ Dₓ=14، Dᵧ=21، D_z=28.",
+        "استبدل العمود المطابق لكل مجهول ثم اقسم على D.",
+        "تحقق من المعادلات الثلاث."
+      ],
+      "advancedQuestions": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "SING",
+      "topic": "المحدد الصفري وتصنيف النظام",
+      "prompt": "صنف x+2y=5 مع 2x+4y=10؛ ثم مع 2x+4y=11. متى لا يكون [n،3؛2،n] قابلًا للعكس؟",
+      "answer": "حلول لا نهائية؛ لا حل؛ n=±√6.",
+      "steps": [
+        "المحدد صفر في النظامين الأولين، فلا يطبق كرامر أو المعكوس.",
+        "قارن المعادلات بعد الاختزال لتحديد الاتساق.",
+        "حل n²−6=0، ولا تستنتج عدم وجود حل من انعدام المحدد فقط."
+      ],
+      "advancedQuestions": [
+        31,
+        32,
+        33,
+        34,
+        49,
+        52,
+        53
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "CONTEXT",
+      "topic": "نمذجة عددية بثلاثة مجاهيل",
+      "prompt": "ثلاث فئات من التذاكر بأسعار 2 و3 و4 دراهم؛ العدد 60، الإيراد 170، وزمن الخدمة 5 و7 و11 دقيقة لكل فئة بإجمالي 420 دقيقة. حدد الأعداد.",
+      "answer": "20،30،10.",
+      "steps": [
+        "عرّف المجهولات بوحداتها.",
+        "كوّن ثلاثة صفوف للعدد والإيراد والزمن.",
+        "حل وتحقق من 60 و170 و420؛ الأعداد غير سالبة."
+      ],
+      "advancedQuestions": [
+        9,
+        10,
+        20,
+        21,
+        26,
+        35,
+        37
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "FUEL",
+      "topic": "نموذج نظام مالي ثنائي",
+      "prompt": "اشترى سائق 30 لترًا من محطتين بسعر 3 و4 دراهم للتر، ودفع 106 دراهم. كم لترًا من كل محطة؟",
+      "answer": "14،16 لترًا.",
+      "steps": [
+        "x+y=30؛ 3x+4y=106.",
+        "D=1؛ استبدل العمودين بكرامر.",
+        "42+64=106."
+      ],
+      "advancedQuestions": [
+        19,
+        61,
+        62
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "AXM",
+      "topic": "معادلات مصفوفية متعددة الأعمدة",
+      "prompt": "A=[2،1؛1،1]، B=[7،4؛5،3]. حل AX=B.",
+      "answer": "X=[2،1؛3،2].",
+      "steps": [
+        "det A=1 ومعكوسها [1،−1؛−1،2].",
+        "اضرب A⁻¹B من اليسار.",
+        "اضرب A في X للتحقق."
+      ],
+      "advancedQuestions": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "FOUR",
+      "topic": "نظام أربعة مجاهيل من بيانات",
+      "prompt": "أعداد أربع منتجات x,y,z,w، مجموعها32، أسعارها 3،4،5،6 وإيرادها132، كميات المادة 2،3،3،5 وإجماليها94، وy=2z. أوجد الأعداد.",
+      "answer": "10،12،6،4.",
+      "steps": [
+        "اكتب أربعة صفوف للقيود.",
+        "بطرح مجموع العدد من فرق صف السعر والمادة ينتج z=6.",
+        "ثم y=12؛ x+w=14؛ 3x+6w=54؛ w=4 وx=10."
+      ],
+      "advancedQuestions": [
+        36
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "SYMINV",
+      "topic": "المعكوس الرمزي",
+      "prompt": "أوجد معكوس [eˣ،1؛0،e⁻ˣ]، ثم [t،1؛0،2] مع بيان شرطه، ثم [i،0؛1،1].",
+      "answer": "[e⁻ˣ،−1؛0،eˣ]؛ [1/t،−1/(2t)؛0،1/2] عند t≠0؛ [−i،0؛i،1].",
+      "steps": [
+        "استعمل صيغة المتممات للمصفوفة 2×2.",
+        "حدد المجال واستبعد المحدد الصفري.",
+        "تحقق بالضرب بالترتيب الصحيح."
+      ],
+      "advancedQuestions": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "SYMEQ",
+      "topic": "عزل المصفوفة المجهولة",
+      "prompt": "أعد ترتيب AX=BX−C، D=AX+BX، AX+BX=2C−X، X+C=AX−D، 3X−D=C−BX، BX=AD+AX، بافتراض وجود المعكوسات اللازمة.",
+      "answer": "(B−A)⁻¹C؛ (A+B)⁻¹D؛ (A+B+I)⁻¹2C؛ (A−I)⁻¹(C+D)؛ (3I+B)⁻¹(C+D)؛ (B−A)⁻¹AD.",
+      "steps": [
+        "اجمع الحدود ذات X في طرف واحد ثم استخرج العامل من اليسار.",
+        "استبدل العدد المضروب في X بمصفوفة الهوية المناسبة.",
+        "لا تبدل ترتيب العوامل؛ اذكر شرط قابلية المعكوس."
+      ],
+      "advancedQuestions": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "LAGRANGE",
+      "topic": "نظام بمعامل مساعد",
+      "prompt": "أوجد x,y,λ من x+λ=2، 2y+λ=3، x+y=5.",
+      "answer": "x=3، y=2، λ=−1.",
+      "steps": [
+        "اعتبر λ مجهولًا ثالثًا.",
+        "اكتب مصفوفة المعاملات بترتيب x,y,λ.",
+        "عوض للتحقق."
+      ],
+      "advancedQuestions": [
+        48
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "CUBIC",
+      "topic": "استيفاء كثير حدود تكعيبي",
+      "prompt": "أوجد معاملات f(x)=ax³+bx²+cx+d إذا مر بالنقاط (−2,−1)،(−1,4)،(1,2)،(2,7).",
+      "answer": "a=1، b=0، c=−2، d=3.",
+      "steps": [
+        "كل نقطة تولد صفًا [x³,x²,x,1]؛ حل النظام 4×4.",
+        "تحقق بإعادة حساب قيم الدالة عند النقاط الأربع.",
+        "ارسم منحنى أصليًا يمر بالنقاط."
+      ],
+      "advancedQuestions": [
+        50
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "PROOF",
+      "topic": "تبرير وشرح حدود الطرق",
+      "prompt": "برهن (A²)⁻¹=(A⁻¹)² إذا كانت A قابلة للعكس، وقارن الحذف والمعكوس وكرامر لنظام منفرد.",
+      "answer": "A²(A⁻¹)²=I وكذلك بالترتيب العكسي؛ الحذف يحدد الاتساق حتى عند انعدام المحدد؛ الطريقتان الأخريان تتطلبان معكوسًا/محددًا غير صفري.",
+      "steps": [
+        "استخدم التجميع دون تبديل العوامل.",
+        "قدم مثالًا لنظام متسق تابع ومثالًا متناقضًا.",
+        "مراجعة معلم للتبرير."
+      ],
+      "advancedQuestions": [
+        51,
+        52,
+        53
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "REVIEWMAT",
+      "topic": "مراجعة ضرب المصفوفات والصورة السلمية",
+      "prompt": "احسب AB وBA إذا A=[1،2؛0،1] وB=[3،0؛1،2]، وصنف [1،2،0|4؛0،0،1|3] من حيث الصورة السلمية والمختزلة.",
+      "answer": "AB=[5،4؛1،2]؛ BA=[3،6؛1،4]؛ الصورة سلمية ومختزلة.",
+      "steps": [
+        "اضرب صفًا في عمود.",
+        "تحقق من الأصفار حول المحاور ومن تقدم مواقعها."
+      ],
+      "advancedQuestions": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "REVIEWTRIG",
+      "topic": "مراجعة الزاوية والقطاع",
+      "prompt": "هل (8،4) داخل قطاع بين 0° و40°؟ أوجد محيط قطاع زاويته 90° ومساحته 4π.",
+      "answer": "نعم لأن arctan(1/2)≈26.565°؛ المحيط 8+2π.",
+      "steps": [
+        "احسب زاوية الشعاع من الأصل.",
+        "من المساحة πr²/4=4π تحصل على r=4؛ أضف نصفي القطر وطول القوس."
+      ],
+      "advancedQuestions": [
+        58,
+        60
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "REVIEWLOG",
+      "topic": "مراجعة تطبيق لوغاريتمي",
+      "prompt": "في النموذج M=m+5−5log₁₀d، قارن نجمًا m=2,d=10 وآخر m=5,d=100 من حيث القدر الظاهري والمطلق.",
+      "answer": "M₁=2، M₂=0؛ الأول أشد ظاهريًا والثاني أشد مطلقًا.",
+      "steps": [
+        "احسب اللوغاريتم العشري للمسافة.",
+        "القيمة العددية الأصغر تعني سطوعًا أكبر في المقياس."
+      ],
+      "advancedQuestions": [
+        59
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "REVIEWFRAC",
+      "topic": "مراجعة نظام بكسور",
+      "prompt": "حل x/2+y/3+z/6=3، x/2−y/3=0، z/2=1.",
+      "answer": "x=8/3، y=4، z=2.",
+      "steps": [
+        "اضرب المعادلات في المضاعف المشترك للمقامات.",
+        "من z=2 وx/2=y/3 نحصل على x/2+y/3=8/3، إذن x=8/3 وy=4.",
+        "تحقق: 4/3+4/3+1/3=3."
+      ],
+      "advancedQuestions": [
+        63
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "LAB",
+      "topic": "نشاط رياضي على تحويل رموز بمصفوفات",
+      "prompt": "حوّل الزوجين العدديين [2،3] و[4،1] بالمصفوفة K=[2،1؛1،1]، ثم استعدهما بالمعكوس. اشرح شرط قابلية الاسترجاع.",
+      "answer": "[7،5] و[9،5]؛ المعكوس [1،−1؛−1،2] يعيد الزوجين.",
+      "steps": [
+        "حدد اتجاه الضرب بالصفوف.",
+        "اضرب في K ثم K⁻¹؛ استعمل أعدادًا أصلية.",
+        "تحقق من توافق الأبعاد، وناقش شرط det K≠0. نشاط رياضي وليس نظام تشفير آمن."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "id": "G11-024-M1-Q1",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q2",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q3",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q4",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q5",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q6",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q7",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q8",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q9",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q10",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q11",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q12",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q13",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q14",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q15",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q16",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q17",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q18",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q19",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q20",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q21",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q22",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q23",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q24",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q25",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q26",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q27",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q28",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q29",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q30",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q31",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q32",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q33",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q34",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q35",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q36",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "FOUR"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q37",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q38",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q39",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q40",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q41",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q42",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q43",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q44",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q45",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q46",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q47",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q48",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "LAGRANGE"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q49",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q50",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CUBIC"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q51",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q52",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING",
+        "PROOF"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q53",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING",
+        "PROOF"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q54",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q55",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q56",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q57",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q58",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q59",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWLOG"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q60",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q61",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q62",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-Q63",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWFRAC"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q1",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q2",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q3",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q4",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q5",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q6",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q7",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q8",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q9",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-MID-Q16",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-MID-Q17",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-MID-Q18",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "CR2",
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-MID-Q19",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M1-MID-Q20",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q1",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q2",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q3",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q4",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q5",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q6",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q7",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q8",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q9",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q10",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q11",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q12",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q13",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q14",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q15",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q16",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q17",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q18",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q19",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q20",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q21",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q22",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q23",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q24",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q25",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q26",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q27",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q28",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q29",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q30",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q31",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q32",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q33",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q34",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q35",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q36",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "FOUR"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q37",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q38",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q39",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q40",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q41",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q42",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q43",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q44",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q45",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q46",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q47",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q48",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "LAGRANGE"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q49",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q50",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CUBIC"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q51",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q52",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING",
+        "PROOF"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q53",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING",
+        "PROOF"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q54",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q55",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q56",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q57",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q58",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q59",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWLOG"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q60",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q61",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q62",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-Q63",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWFRAC"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q1",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q2",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q3",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q4",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q5",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q6",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q7",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q8",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q9",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-MID-Q16",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-MID-Q17",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-MID-Q18",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "CR2",
+        "REVIEWMAT"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-MID-Q19",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    },
+    {
+      "id": "G11-024-M4-MID-Q20",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+    }
+  ],
+  "instructionalPages": [
+    {
+      "page": 315,
+      "functions": [
+        "prerequisite determinants and inverses",
+        "two goals",
+        "square system",
+        "AX=B",
+        "2×2 inverse",
+        "guided 1A/1B",
+        "storage motivation"
+      ]
+    },
+    {
+      "page": 316,
+      "functions": [
+        "3×3 inverse",
+        "financial model",
+        "calculator display",
+        "substitution check",
+        "guided 2",
+        "financial context"
+      ]
+    },
+    {
+      "page": 317,
+      "functions": [
+        "Cramer derivation by elimination",
+        "column replacement",
+        "general n×n rule",
+        "2×2 Cramer example",
+        "zero denominator warning"
+      ]
+    },
+    {
+      "page": 318,
+      "functions": [
+        "guided 3A–C",
+        "3×3 Cramer example",
+        "cofactor expansion",
+        "column replacement",
+        "check by substitution",
+        "guided 4A–B"
+      ]
+    },
+    {
+      "page": 319,
+      "functions": [
+        "Q1–26",
+        "food price illustration",
+        "fuel price illustration",
+        "nutrition table"
+      ]
+    },
+    {
+      "page": 320,
+      "functions": [
+        "Q27–53",
+        "menu table",
+        "triangle diagram",
+        "cubic graph",
+        "error analysis dialogue",
+        "symbolic inverse and matrix identities"
+      ]
+    },
+    {
+      "page": 321,
+      "functions": [
+        "Q54–63",
+        "angle sector graphic",
+        "stellar magnitude table",
+        "circular sector graphic",
+        "standardized review"
+      ]
+    },
+    {
+      "page": 322,
+      "functions": [
+        "matrix key activity",
+        "numeric character table",
+        "row blocks",
+        "calculator multiplication",
+        "lab Q1–4"
+      ]
+    },
+    {
+      "page": 323,
+      "functions": [
+        "inverse key activity",
+        "calculator inverse and recovered rows",
+        "lab Q5–9 including 4×4 challenge"
+      ]
+    },
+    {
+      "page": 324,
+      "functions": [
+        "midunit items 16–20 explicitly referencing lesson 5-3"
+      ]
+    }
+  ],
+  "cooldown": {
+    "prompt": "حل 2x+y=8، x−y=1 بكرامر، ثم تحقق. اشرح لماذا لا تصلح القاعدة مع صفين متناسبين.",
+    "answer": "D=−3، Dₓ=−9، Dᵧ=−6؛ x=3,y=2. عند تناسب الصفوف D=0؛ استخدم الاختزال لتحديد الاتساق.",
+    "status": "ORIGINAL_TEACHER_COOLDOWN_NOT_SOURCE_REPRODUCTION"
+  },
+  "remainingGaps": [
+    "Exact per-subpart instructional and visual ledger still requires reconciliation.",
+    "Individual contextual alternatives for Q9,10,21,26,35,37; full symbolic inverse forms and 3×3/4×4 lab variants need further authoring.",
+    "Native/canonical integration and exact method-specific skill contracts, grader wiring and written tests not completed.",
+    "Canonical pack connector returned no content; use a supported retrieval route before changing it."
+  ],
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED"
+}
