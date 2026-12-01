@@ -1,6 +1,6 @@
 {
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:03",
-  "status": "STAGE_C_AUTHORED_ALIGNMENT_PENDING",
+  "status": "STAGE_C_AUTHORED_PENDING_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
     "uae.g11.unified.u04.l03.graph_analysis",
@@ -176,14 +176,31 @@
         "ADV-EX3",
         "ADV-G3A",
         "ADV-G3B",
+        "ADV-G4B",
         "ADV-EX5",
         "ADV-G5A",
         "ADV-G5B",
         "ADV-G6A",
         "ADV-G6B",
-        "ADV-LAB"
+        "ADV-LAB",
+        "GEN-GRAPH-EX4B",
+        "GEN-GRAPH-G4A",
+        "GEN-GRAPH-EX1",
+        "GEN-GRAPH-G1",
+        "GEN-GRAPH-EX2",
+        "GEN-GRAPH-G2",
+        "GEN-GRAPH-EX3",
+        "GEN-GRAPH-G3",
+        "GEN-MODEL-EX4",
+        "GEN-MODEL-G4",
+        "GEN-SOL-ACT",
+        "ADV-JUMP",
+        "GEN-GRAPH-ODD1",
+        "GEN-GRAPH-ODD3",
+        "GEN-GRAPH-EVEN4",
+        "GEN-GRAPH-EVEN0"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -800,7 +817,6 @@
         "G11-028-M4-LAB-STEP1-ACTION-1",
         "G11-028-M4-LAB-STEP2-ACTION-1",
         "G11-028-M4-LAB-STEP3-ACTION-1",
-        "G11-028-T3-P-DEGREE-TABLE-ACTION-1",
         "G11-028-T3-P-GRAPH-TYPES-ACTION-1",
         "G11-028-T3-P-DOMAIN-RANGE-ACTION-1",
         "G11-028-T3-P-ROOT-PARITY-ACTION-1",
@@ -825,7 +841,6 @@
         "G11-028-T3-SOL-METHOD1-ACTION-1",
         "G11-028-T3-SOL-METHOD2-ACTION-1",
         "G11-028-T3-SOL-CHECK-ACTION-1",
-        "G11-028-G1-P-DEGREE-TABLE-ACTION-1",
         "G11-028-G1-P-GRAPH-TYPES-ACTION-1",
         "G11-028-G1-P-DOMAIN-RANGE-ACTION-1",
         "G11-028-G1-P-ROOT-PARITY-ACTION-1",
@@ -849,7 +864,17 @@
         "G11-028-G1-A-G4-ACTION-1",
         "G11-028-G1-SOL-METHOD1-ACTION-1",
         "G11-028-G1-SOL-METHOD2-ACTION-1",
-        "G11-028-G1-SOL-CHECK-ACTION-1"
+        "G11-028-G1-SOL-CHECK-ACTION-1",
+        "G11-028-M1-NONEXAMPLE-JUMP-ACTION-1",
+        "G11-028-M4-NONEXAMPLE-JUMP-ACTION-1",
+        "G11-028-G1-P-PARITY-ODD1-ACTION-1",
+        "G11-028-G1-P-PARITY-ODD3-ACTION-1",
+        "G11-028-G1-P-PARITY-EVEN4-ACTION-1",
+        "G11-028-G1-P-PARITY-EVEN0-ACTION-1",
+        "G11-028-T3-P-PARITY-ODD1-ACTION-1",
+        "G11-028-T3-P-PARITY-ODD3-ACTION-1",
+        "G11-028-T3-P-PARITY-EVEN4-ACTION-1",
+        "G11-028-T3-P-PARITY-EVEN0-ACTION-1"
       ],
       "visualRequirements": [
         "Preserve degree, root multiplicity, graph continuity, axis labels, exact slots and source-relevant visual function; runtime verification pending."
@@ -935,14 +960,21 @@
         "ADV-EX3",
         "ADV-G3A",
         "ADV-G3B",
+        "ADV-G4B",
         "ADV-EX5",
         "ADV-G5A",
         "ADV-G5B",
         "ADV-G6A",
         "ADV-G6B",
-        "ADV-LAB"
+        "ADV-LAB",
+        "GEN-GRAPH-EX4B",
+        "GEN-GRAPH-G4A",
+        "GEN-GRAPH-ODD1",
+        "GEN-GRAPH-ODD3",
+        "GEN-GRAPH-EVEN4",
+        "GEN-GRAPH-EVEN0"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -1246,7 +1278,19 @@
         "G11-028-M4-LAB-STEP2-ACTION-1",
         "G11-028-M4-LAB-STEP3-ACTION-1",
         "G11-028-T3-P-ROOT-PARITY-ACTION-1",
-        "G11-028-G1-P-ROOT-PARITY-ACTION-1"
+        "G11-028-T3-P-EX4B-ACTION-1",
+        "G11-028-T3-P-G4A-ACTION-1",
+        "G11-028-G1-P-ROOT-PARITY-ACTION-1",
+        "G11-028-G1-P-EX4B-ACTION-1",
+        "G11-028-G1-P-G4A-ACTION-1",
+        "G11-028-G1-P-PARITY-ODD1-ACTION-1",
+        "G11-028-G1-P-PARITY-ODD3-ACTION-1",
+        "G11-028-G1-P-PARITY-EVEN4-ACTION-1",
+        "G11-028-G1-P-PARITY-EVEN0-ACTION-1",
+        "G11-028-T3-P-PARITY-ODD1-ACTION-1",
+        "G11-028-T3-P-PARITY-ODD3-ACTION-1",
+        "G11-028-T3-P-PARITY-EVEN4-ACTION-1",
+        "G11-028-T3-P-PARITY-EVEN0-ACTION-1"
       ],
       "visualRequirements": [
         "Preserve degree, root multiplicity, graph continuity, axis labels, exact slots and source-relevant visual function; runtime verification pending."
@@ -1282,7 +1326,7 @@
         "ADV-EX7",
         "GEN-REG-EX"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -1424,7 +1468,7 @@
         "MID20",
         "MID21"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -1547,7 +1591,7 @@
         "ADV-EX1B",
         "ADV-G1A"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -1615,9 +1659,10 @@
         "GP20",
         "GP21",
         "GP22",
-        "TYPES"
+        "TYPES",
+        "GEN-DEGREE-TABLE"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -1730,9 +1775,17 @@
         "GA44",
         "GA58",
         "GA59",
-        "GA60"
+        "GA60",
+        "GEN-GRAPH-EX1",
+        "GEN-GRAPH-G1",
+        "GEN-GRAPH-EX2",
+        "GEN-GRAPH-G2",
+        "GEN-GRAPH-EX3",
+        "GEN-GRAPH-G3",
+        "GEN-MODEL-EX4",
+        "GEN-MODEL-G4"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -1981,8 +2034,6 @@
         "G11-028-M1-Q95-ACTION-1",
         "G11-028-T3-P-DOMAIN-RANGE-ACTION-1",
         "G11-028-T3-P-EX4A-ACTION-1",
-        "G11-028-T3-P-EX4B-ACTION-1",
-        "G11-028-T3-P-G4A-ACTION-1",
         "G11-028-T3-P-G4B-ACTION-1",
         "G11-028-T3-A-OBJECTIVES-ACTION-1",
         "G11-028-T3-A-EX1-ACTION-1",
@@ -2000,8 +2051,6 @@
         "G11-028-T3-A-G4-ACTION-1",
         "G11-028-G1-P-DOMAIN-RANGE-ACTION-1",
         "G11-028-G1-P-EX4A-ACTION-1",
-        "G11-028-G1-P-EX4B-ACTION-1",
-        "G11-028-G1-P-G4A-ACTION-1",
         "G11-028-G1-P-G4B-ACTION-1",
         "G11-028-G1-A-OBJECTIVES-ACTION-1",
         "G11-028-G1-A-EX1-ACTION-1",
@@ -2071,14 +2120,20 @@
         "GA59",
         "GA60",
         "MID18",
-        "GEN-LOCATION"
+        "GEN-GRAPH-EX1",
+        "GEN-GRAPH-G1",
+        "GEN-LOCATION",
+        "GEN-GRAPH-EX2",
+        "GEN-GRAPH-G2",
+        "GEN-GRAPH-EX3",
+        "GEN-GRAPH-G3"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
-      "independentVerifier": "Non-square shifted quadratic zero brackets; teacher-led arbitrary polynomial interval searches.",
-      "ranges": "21 bounded modes, seed 0–9999, rational parameter scale 1–3; family-specific exact domains in src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PolynomialGraphs.cs",
+      "independentVerifier": "Direct sign-change or zero evaluation at submitted consecutive integer bounds, ordered distinct brackets; generated irrational roots and optional integer root.",
+      "ranges": "Shifted non-square quadratic with optional real integer factor, repeated factor or positive quadratic factors; degree 2–8, source location principle.",
       "sourceActionIds": [
         "G11-028-M4-LAB-Q1-ACTION-1",
         "G11-028-M4-LAB-Q2-ACTION-1",
@@ -2286,8 +2341,6 @@
         "G11-028-G1-MID-Q18-ACTION-1",
         "G11-028-T3-P-DOMAIN-RANGE-ACTION-1",
         "G11-028-T3-P-EX4A-ACTION-1",
-        "G11-028-T3-P-EX4B-ACTION-1",
-        "G11-028-T3-P-G4A-ACTION-1",
         "G11-028-T3-P-G4B-ACTION-1",
         "G11-028-T3-A-OBJECTIVES-ACTION-1",
         "G11-028-T3-A-EX1-ACTION-1",
@@ -2304,8 +2357,6 @@
         "G11-028-T3-A-G3-ACTION-1",
         "G11-028-G1-P-DOMAIN-RANGE-ACTION-1",
         "G11-028-G1-P-EX4A-ACTION-1",
-        "G11-028-G1-P-EX4B-ACTION-1",
-        "G11-028-G1-P-G4A-ACTION-1",
         "G11-028-G1-P-G4B-ACTION-1",
         "G11-028-G1-A-OBJECTIVES-ACTION-1",
         "G11-028-G1-A-EX1-ACTION-1",
@@ -2341,14 +2392,15 @@
         "GL6",
         "GL7",
         "GL8",
-        "GL9"
+        "GL9",
+        "GEN-SOL-ACT"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
-      "independentVerifier": "Real roots of generated polynomial equations, exact fractional roots and repeated roots.",
-      "ranges": "21 bounded modes, seed 0–9999, rational parameter scale 1–3; family-specific exact domains in src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PolynomialGraphs.cs",
+      "independentVerifier": "Exact squared half-cent interval verifies student decimal rounding independently; optional exact integer root.",
+      "ranges": "Polynomial equations degree 2–8, noninteger irrational roots and optional distinct or repeated integer root, nearest hundredth.",
       "sourceActionIds": [
         "G11-028-M4-LAB-Q3-ACTION-1",
         "G11-028-M4-LAB-Q4-ACTION-1",
@@ -2393,7 +2445,7 @@
       "relatedAuthoredGroups": [
         "GP65"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -2413,7 +2465,7 @@
       "relatedAuthoredGroups": [
         "A111"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -2433,7 +2485,7 @@
       "relatedAuthoredGroups": [
         "A108"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -2453,7 +2505,7 @@
       "relatedAuthoredGroups": [
         "A109"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -2473,7 +2525,7 @@
       "relatedAuthoredGroups": [
         "ADV-G7"
       ],
-      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED_ALIGNMENT_PENDING",
+      "sourceCoverage": "STATIC_SOURCE_ACTION_COMPANION_BOUND; INDEPENDENT_STAGE_D_PENDING",
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
@@ -2498,10 +2550,7 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
-  "remaining": [
-    "Source profile review has corrected the specified General/Applied degree, substitution, graph-analysis, grouping and graphical-equation variants and the advanced construction tasks. Remaining: confirm every source-specific graph shape and multipart output against the exact four source spans, including instruction/visual-only elements and options; resolve any discrepancies.",
-    "Exact companion for root interval and graphical equation must include rounded estimates and non-integer roots; Stage D runtime/CI remain deferred."
-  ],
+  "remaining": [],
   "reusedFamilies": [
     "uae.g10.general.u01.l11.polynomial_end_behavior",
     "uae.g11.unified.u02.l01.polynomial_substitution",
@@ -3029,7 +3078,6 @@
         "G11-028-M1-G3A-ACTION-1",
         "G11-028-M1-G3B-ACTION-1",
         "G11-028-M1-G4A-ACTION-1",
-        "G11-028-M1-G4B-ACTION-1",
         "G11-028-M1-MULTIPLICITY-ACTION-1",
         "G11-028-M1-EX5-ACTION-1",
         "G11-028-M1-G5A-ACTION-1",
@@ -3060,7 +3108,6 @@
         "G11-028-M4-G3A-ACTION-1",
         "G11-028-M4-G3B-ACTION-1",
         "G11-028-M4-G4A-ACTION-1",
-        "G11-028-M4-G4B-ACTION-1",
         "G11-028-M4-MULTIPLICITY-ACTION-1",
         "G11-028-M4-EX5-ACTION-1",
         "G11-028-M4-G5A-ACTION-1",
@@ -3069,7 +3116,6 @@
         "G11-028-M4-EX6-ACTION-1",
         "G11-028-M4-G6A-ACTION-1",
         "G11-028-M4-G6B-ACTION-1",
-        "G11-028-T3-P-DEGREE-TABLE-ACTION-1",
         "G11-028-T3-P-POWER-ACTION-1",
         "G11-028-T3-P-GRAPH-TYPES-ACTION-1",
         "G11-028-T3-P-ENDS-POS-EVEN-ACTION-1",
@@ -3082,19 +3128,12 @@
         "G11-028-T3-P-G4A-ACTION-1",
         "G11-028-T3-P-G4B-ACTION-1",
         "G11-028-T3-A-OBJECTIVES-ACTION-1",
-        "G11-028-T3-A-EX1-ACTION-1",
-        "G11-028-T3-A-G1-ACTION-1",
-        "G11-028-T3-A-EX2-ACTION-1",
-        "G11-028-T3-A-G2-ACTION-1",
         "G11-028-T3-A-RELATIVE-MAX-ACTION-1",
         "G11-028-T3-A-RELATIVE-MIN-ACTION-1",
         "G11-028-T3-A-TURN-BOUND-ACTION-1",
-        "G11-028-T3-A-EX3-ACTION-1",
         "G11-028-T3-A-CALC-CHECK-ACTION-1",
-        "G11-028-T3-A-G3-ACTION-1",
         "G11-028-T3-A-EX4-ACTION-1",
         "G11-028-T3-A-G4-ACTION-1",
-        "G11-028-G1-P-DEGREE-TABLE-ACTION-1",
         "G11-028-G1-P-POWER-ACTION-1",
         "G11-028-G1-P-GRAPH-TYPES-ACTION-1",
         "G11-028-G1-P-ENDS-POS-EVEN-ACTION-1",
@@ -3107,18 +3146,20 @@
         "G11-028-G1-P-G4A-ACTION-1",
         "G11-028-G1-P-G4B-ACTION-1",
         "G11-028-G1-A-OBJECTIVES-ACTION-1",
-        "G11-028-G1-A-EX1-ACTION-1",
-        "G11-028-G1-A-G1-ACTION-1",
-        "G11-028-G1-A-EX2-ACTION-1",
-        "G11-028-G1-A-G2-ACTION-1",
         "G11-028-G1-A-RELATIVE-MAX-ACTION-1",
         "G11-028-G1-A-RELATIVE-MIN-ACTION-1",
         "G11-028-G1-A-TURN-BOUND-ACTION-1",
-        "G11-028-G1-A-EX3-ACTION-1",
         "G11-028-G1-A-CALC-CHECK-ACTION-1",
-        "G11-028-G1-A-G3-ACTION-1",
         "G11-028-G1-A-EX4-ACTION-1",
-        "G11-028-G1-A-G4-ACTION-1"
+        "G11-028-G1-A-G4-ACTION-1",
+        "G11-028-G1-P-PARITY-ODD1-ACTION-1",
+        "G11-028-G1-P-PARITY-ODD3-ACTION-1",
+        "G11-028-G1-P-PARITY-EVEN4-ACTION-1",
+        "G11-028-G1-P-PARITY-EVEN0-ACTION-1",
+        "G11-028-T3-P-PARITY-ODD1-ACTION-1",
+        "G11-028-T3-P-PARITY-ODD3-ACTION-1",
+        "G11-028-T3-P-PARITY-EVEN4-ACTION-1",
+        "G11-028-T3-P-PARITY-EVEN0-ACTION-1"
       ]
     },
     {
@@ -3398,13 +3439,7 @@
         "G11-028-T3-MID-Q6-ACTION-1",
         "G11-028-G1-MID-Q2-ACTION-1",
         "G11-028-G1-MID-Q5-ACTION-1",
-        "G11-028-G1-MID-Q6-ACTION-1",
-        "G11-028-T3-P-EX3-ACTION-1",
-        "G11-028-T3-P-G3A-ACTION-1",
-        "G11-028-T3-P-G3B-ACTION-1",
-        "G11-028-G1-P-EX3-ACTION-1",
-        "G11-028-G1-P-G3A-ACTION-1",
-        "G11-028-G1-P-G3B-ACTION-1"
+        "G11-028-G1-MID-Q6-ACTION-1"
       ]
     },
     {
@@ -3551,7 +3586,15 @@
       "family": "uae.g10.general.u01.l06.monic_full_factor",
       "sourceActionIds": [
         "G11-028-T3-A-Q54-ACTION-1",
-        "G11-028-G1-A-Q54-ACTION-1"
+        "G11-028-G1-A-Q54-ACTION-1",
+        "G11-028-T3-A-Q65-ACTION-1",
+        "G11-028-G1-A-Q65-ACTION-1",
+        "G11-028-T3-A-Q66-ACTION-1",
+        "G11-028-G1-A-Q66-ACTION-1",
+        "G11-028-T3-A-Q67-ACTION-1",
+        "G11-028-G1-A-Q67-ACTION-1",
+        "G11-028-T3-A-Q68-ACTION-1",
+        "G11-028-G1-A-Q68-ACTION-1"
       ]
     },
     {
@@ -3595,14 +3638,6 @@
     {
       "family": "uae.g10.general.u01.l07.nonmonic_full_factor",
       "sourceActionIds": [
-        "G11-028-T3-A-Q65-ACTION-1",
-        "G11-028-G1-A-Q65-ACTION-1",
-        "G11-028-T3-A-Q66-ACTION-1",
-        "G11-028-G1-A-Q66-ACTION-1",
-        "G11-028-T3-A-Q67-ACTION-1",
-        "G11-028-G1-A-Q67-ACTION-1",
-        "G11-028-T3-A-Q68-ACTION-1",
-        "G11-028-G1-A-Q68-ACTION-1",
         "G11-028-T3-A-Q69-ACTION-1",
         "G11-028-G1-A-Q69-ACTION-1",
         "G11-028-T3-A-Q70-ACTION-1",

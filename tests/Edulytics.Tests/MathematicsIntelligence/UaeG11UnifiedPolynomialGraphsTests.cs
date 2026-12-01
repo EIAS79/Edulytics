@@ -55,4 +55,22 @@ public sealed class UaeG11UnifiedPolynomialGraphsTests
         answer[0]="999999";
         Assert.False(UaeG11Unit3SystemsQuestions.Verify(f,p,string.Join(",",answer)));
     }
+
+    [Theory]
+    [InlineData("root_location")]
+    [InlineData("graphical_equation")]
+    public void SourceGraphEstimatesRejectInvalidBracketsAndRounding(string suffix)
+    {
+        string f=Prefix+suffix;
+        foreach(int mode in Enumerable.Range(0,21))
+        {
+            var p=P(mode,9028);
+            var expected=UaeG11Unit3SystemsQuestions.Solve(f,p);
+            Assert.True(UaeG11Unit3SystemsQuestions.Verify(f,p,expected));
+            var cells=expected.Split(',');
+            Assert.False(UaeG11Unit3SystemsQuestions.Verify(f,p,string.Join(",",cells.Skip(1))));
+            cells[0]="999";
+            Assert.False(UaeG11Unit3SystemsQuestions.Verify(f,p,string.Join(",",cells)));
+        }
+    }
 }

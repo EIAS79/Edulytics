@@ -70,23 +70,75 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(d.Mode%3==1)return new($"ارسم f(x)=({a})[({PfPoly([-h,1])})³−{3*r*r}({PfPoly([-h,1])})]+({k}). أدخل إحداثيي كل نقطة دوران ونوعها (1 عظمى، −1 صغرى) مرتبة من اليسار إلى اليمين؛ ست قيم.",$"{h-r},{k+2*a*r*r*r},{Math.Sign(a)},{h+r},{k-2*a*r*r*r},{-Math.Sign(a)}");
         return new($"ارسم f(x)=({a})[({PfPoly([-h,1])})²−{r*r}]²+({k}). أدخل إحداثيي كل نقطة دوران ونوعها (1 عظمى، −1 صغرى)، مرتبة من اليسار إلى اليمين؛ تسع قيم.",$"{h-r},{k},{-Math.Sign(a)},{h},{a*r*r*r*r+k},{Math.Sign(a)},{h+r},{k},{-Math.Sign(a)}");
     }
+    private sealed record PgRadicalData(long[] P,int H,int M,int? IntegerRoot,int Degree);
+    private static PgRadicalData PgRadical(PfData d)
+    {
+        int h=PfNum(d,650,-4,4),m=new[]{2,3,5,6,7,8}[d.Mode%6],mode=d.Mode%7;
+        long[] p=[h*h-m,-2*h,1];
+        int? r=null;
+        if(mode==1||mode==3||mode==4||mode==5){r=h+4+PfNum(d,651,0,2);p=PfMul(p,[-r.Value,1]);}
+        if(mode==2||mode==4||mode==6)p=PfMul(p,[1,0,1]);
+        if(mode==3)p=PfMul(p,[-r!.Value,1]);
+        if(mode==5)p=PfMul(p,[1,0,1]);
+        if(mode==6)p=PfMul(PfMul(p,[1,0,1]),[1,0,1]);
+        return new(p,h,m,r,p.Length-1);
+    }
     private static PgQuestion PgBracket(PfData d)
     {
-        int h=PfNum(d,650,-4,4),m=new[]{2,3,5,6,7,8}[d.Mode%6],n=(int)Math.Sqrt(m);
-        long[] p=[h*h-m,-2*h,1];
-        return new($"حدد زوجي العددين الصحيحين المتتاليين اللذين يقع بينهما صفرا f(x)={PfPoly(p)}. أدخل الحد الأدنى والأعلى للفترة اليسرى، ثم الحد الأدنى والأعلى للفترة اليمنى.",$"{h-n-1},{h-n},{h+n},{h+n+1}");
+        var e=PgRadical(d);int h=e.H,n=(int)Math.Sqrt(e.M);
+        string a=$"{h-n-1},{h-n},{h+n},{h+n+1}";
+        if(e.IntegerRoot is int r)a+=","+r+","+r;
+        return new($"حدد لكل صفر حقيقي لـ f(x)={PfPoly(e.P)} العددين الصحيحين المتتاليين المحيطين به. للصفر الصحيح أدخل العدد مرتين. رتب الأزواج من اليسار إلى اليمين؛ {(e.IntegerRoot.HasValue?6:4)} خانات.",a);
+    }
+    private static bool PgBracketVerify(PfData d,string[] q)
+    {
+        var e=PgRadical(d);int count=e.IntegerRoot.HasValue?3:2;
+        if(q.Length!=2*count)return false;
+        long prev=long.MinValue;
+        for(int i=0;i<count;i++)
+        {
+            if(!Rational(q[2*i],out long a,out long ad)||ad==0||a%ad!=0||!Rational(q[2*i+1],out long b,out long bd)||bd==0||b%bd!=0)return false;
+            a/=ad;b/=bd;
+            if(a is <-12 or >12||b is <-12 or >12||a<prev||b<a||b-a>1)return false;
+            // Direct polynomial evaluation verifies a zero or an open sign-change bracket.
+            long va=PgValue(e.P,a),vb=PgValue(e.P,b);
+            if(a==b){if(va!=0)return false;}else if(va==0||vb==0||Math.Sign(va)==Math.Sign(vb))return false;
+            if(i>0&&a==prev&&a==b&&Eq(q[2*i-2],a))return false;
+            prev=b;
+        }
+        // Every generated noninteger root belongs to a distinct open bracket; the optional integer root is separate.
+        return true;
+    }
+    private static long PgRoundedRadical(int m)
+    {
+        long n=(long)Math.Sqrt(10000L*m);
+        return (2*n+1)*(2*n+1)<40000L*m?n+1:n;
     }
     private static PgQuestion PgGraphEq(PfData d)
     {
-        int a=-PfNum(d,660,1,5),b=PfNum(d,661,1,4),k=PfNum(d,662,-8,8);
-        long[] p=PfMul([-a,2],[-b,1]);int mode=d.Mode%5;
-        if(mode==0||mode==2)p=PfMul(p,[0,1]);
-        if(mode>=1)p=PfMul(p,[1,0,1]);
-        if(mode>=3)p=PfMul(p,[-b,1]);
-        if(mode==4)p=PfMul(p,[1,0,1]);
-        p[0]+=k;
-        string answer=mode==0||mode==2?N(a,2)+",0,"+b:N(a,2)+","+b;
-        return new($"حل بيانيًا {PfPoly(p)}={k}. ارسم الطرفين أو الفرق، ثم أدخل الأصفار الحقيقية المختلفة مرتبة تصاعديًا؛ اقبل الكسر الدقيق أو العدد العشري المكافئ.",answer);
+        var e=PgRadical(d);int k=PfNum(d,662,-8,8);
+        var p=e.P.ToArray();p[0]+=k;
+        long x=PgRoundedRadical(e.M);
+        string a=N(100L*e.H-x,100)+","+N(100L*e.H+x,100);
+        if(e.IntegerRoot is int r)a+=","+r;
+        return new($"حل بيانيًا {PfPoly(p)}={k}. ارسم الطرفين أو الفرق، ثم أدخل جميع الحلول الحقيقية المختلفة مرتبة تصاعديًا لأقرب جزء من مئة. اكتب الأعداد العشرية.",a);
+    }
+    private static bool PgGraphEqVerify(PfData d,string[] q)
+    {
+        var e=PgRadical(d);
+        if(q.Length!=(e.IntegerRoot.HasValue?3:2))return false;
+        for(int i=0;i<2;i++)
+        {
+            if(!Rational(q[i],out long a,out long b)||b==0||a is <-10000000 or >10000000)return false;
+            BigInteger v=(BigInteger)a*100;
+            if(v%b!=0)return false;v/=b;
+            BigInteger z=i==0?100L*e.H-v:v-100L*e.H;
+            if(z<=0)return false;
+            // Independently check the exact half-cent rounding interval for sqrt(M).
+            BigInteger low=2*z-1,high=2*z+1,target=40000L*e.M;
+            if(low*low>target||high*high<=target)return false;
+        }
+        return !e.IntegerRoot.HasValue||Eq(q[2],e.IntegerRoot.Value);
     }
     private sealed record PgRegression(long[] Coeff,long[] X,long[] Y,int Degree,int Target);
     private static PgRegression PgReg(PfData d)
@@ -156,6 +208,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var q=CrParts(raw);
         if(f==PgPrefix+"regression"||f==PgPrefix+"log_regression")return PgRegressionVerify(d,q,f.EndsWith("log_regression",StringComparison.Ordinal));
         if(f==PgPrefix+"graph_analysis"||f==PgPrefix+"root_multiplicity")return PgRootVerify(d,q);
+        if(f==PgPrefix+"root_location")return PgBracketVerify(d,q);
+        if(f==PgPrefix+"graphical_equation")return PgGraphEqVerify(d,q);
         if(f==PgPrefix+"construct_polynomial")
         {
             var e=PgFactor(d);

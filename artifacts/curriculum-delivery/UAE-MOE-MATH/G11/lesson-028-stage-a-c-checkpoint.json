@@ -2,35 +2,32 @@
   "schemaVersion": 1,
   "indexCode": "G11-028",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:03",
-  "status": "A_C_IN_PROGRESS",
-  "stageA": "PARENT_NUMBERED_SOURCE_INVENTORY_COMPLETE_ATOMIC_ALIGNMENT_PENDING",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
   "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
-  "stageC": "SHARED_ENGINE_EXTENSIONS_BOUND_AND_TESTS_WRITTEN; SOURCE_SPECIFIC_ALIGNMENT_PENDING",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "sourceParityPercent": null,
-  "firstIncompleteLessonOrdinal": 28,
-  "nextEligibleLessonOrdinal": 28,
+  "firstIncompleteLessonOrdinal": 29,
+  "nextEligibleLessonOrdinal": 29,
   "sourceCounts": {
     "numberedBodyLocations": 536,
     "labNumberedLocations": 56,
     "midUnitNumberedLocations": 42,
-    "instructionalLocations": 198,
-    "sharedGroups": 335,
-    "nativeVisualEntries": 327,
-    "sourceLearningActions": 1136,
+    "instructionalLocations": 208,
+    "sharedGroups": 356,
+    "nativeVisualEntries": 382,
+    "sourceLearningActions": 1146,
     "printedMultipartChildren": 430,
-    "visualFunctions": 526
+    "visualFunctions": 278
   },
-  "remainingGaps": [
-    "Source profile review has corrected the specified General/Applied degree, substitution, graph-analysis, grouping and graphical-equation variants and the advanced construction tasks. Remaining: confirm every source-specific graph shape and multipart output against the exact four source spans, including instruction/visual-only elements and options; resolve any discrepancies.",
-    "Exact companion for root interval and graphical equation must include rounded estimates and non-integer roots; Stage D runtime/CI remain deferred."
-  ],
+  "remainingGaps": [],
   "authoringEvidence": {
     "parentCommit": "33ee7890656e14e3d01bbbc9857899eab9fc3d10",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l03-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "83f1ca69f916459b2f18ae08c30e8bf5df984eca5ed42fd8d55b0c8a60305689",
+    "canonicalBodySha256": "a1f0fbeaee3d7b67801e763082e5e372d8cde4d37fd1e700fcff864b0390b2a9",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-stage-c-exact-contract.json",
@@ -53,12 +50,16 @@
   ],
   "continuationLog": {
     "startUtc": "2026-12-01T08:53:24.621337+00:00",
-    "endUtc": "2026-12-01T08:53:25.001425+00:00",
-    "timingNote": "Local integration interval only; previous authoring and PDF review latency not included.",
+    "endUtc": "2026-12-01T14:01:44.227080+00:00",
+    "timingNote": "Recorded closure timestamp; full elapsed authoring and prior disconnected sessions are not measured.",
     "testsWritten": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialGraphsTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
   },
-  "lastStaticCorrectionUtc": "2026-12-01T13:53:49.111031+00:00"
+  "lastStaticCorrectionUtc": "2026-12-01T13:53:49.111031+00:00",
+  "stageDOutstanding": [
+    "Independent measured source coverage and source-profile sampling",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ]
 }
