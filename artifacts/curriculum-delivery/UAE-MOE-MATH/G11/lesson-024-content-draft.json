@@ -76,12 +76,12 @@
     {
       "id": "INV3",
       "topic": "حل نظام 3×3 بالمعكوس",
-      "prompt": "حل x+y+z=6، x−y+z=2، x+2y−z=3.",
+      "prompt": "حل x+y+z=6، x−y+z=2، x+2y−z=2.",
       "answer": "(1،2،3).",
       "steps": [
         "اكتب A صفًا لكل معادلة وB عمود الثوابت.",
         "det A=4؛ استخدم اختزال [A|I] لاستخراج المعكوس.",
-        "اضرب المعكوس في [6،2،3]ᵀ وتحقق بالتعويض."
+        "اضرب المعكوس في [6،2،2]ᵀ وتحقق بالتعويض."
       ],
       "advancedQuestions": [
         5,
@@ -116,7 +116,7 @@
     {
       "id": "CR3",
       "topic": "كرامر 3×3",
-      "prompt": "حل x+y+z=9، 2x−y+z=8، x+2y−z=3.",
+      "prompt": "حل x+y+z=9، 2x−y+z=5، x+2y−z=4.",
       "answer": "(2،3،4).",
       "steps": [
         "احسب D=7؛ Dₓ=14، Dᵧ=21، D_z=28.",
@@ -146,9 +146,7 @@
         32,
         33,
         34,
-        49,
-        52,
-        53
+        49
       ],
       "teacherReview": true
     },
@@ -163,13 +161,7 @@
         "حل وتحقق من 60 و170 و420؛ الأعداد غير سالبة."
       ],
       "advancedQuestions": [
-        9,
-        10,
-        20,
-        21,
-        26,
-        35,
-        37
+        20
       ],
       "teacherReview": false
     },
@@ -185,8 +177,7 @@
       ],
       "advancedQuestions": [
         19,
-        61,
-        62
+        61
       ],
       "teacherReview": false
     },
@@ -226,8 +217,8 @@
     {
       "id": "SYMINV",
       "topic": "المعكوس الرمزي",
-      "prompt": "أوجد معكوس [eˣ،1؛0،e⁻ˣ]، ثم [t،1؛0،2] مع بيان شرطه، ثم [i،0؛1،1].",
-      "answer": "[e⁻ˣ،−1؛0،eˣ]؛ [1/t،−1/(2t)؛0،1/2] عند t≠0؛ [−i،0؛i،1].",
+      "prompt": "أوجد معكوس [eˣ،1؛0،e⁻ˣ]، ثم [t،1؛0،2] مع بيان شرطه، ثم [i،0؛1،1]، ثم [3ˣ،2؛0،3⁻ˣ]، ثم [1/t،2/t؛t،3].",
+      "answer": "[e⁻ˣ،−1؛0،eˣ]؛ [1/t،−1/(2t)؛0،1/2] عند t≠0؛ [−i،0؛i،1]؛ [3⁻ˣ،−2؛0،3ˣ]؛ (t/(3−2t))[3،−2/t؛−t،1/t] عند t≠0 وt≠3/2.",
       "steps": [
         "استعمل صيغة المتممات للمصفوفة 2×2.",
         "حدد المجال واستبعد المحدد الصفري.",
@@ -244,8 +235,8 @@
     {
       "id": "SYMEQ",
       "topic": "عزل المصفوفة المجهولة",
-      "prompt": "أعد ترتيب AX=BX−C، D=AX+BX، AX+BX=2C−X، X+C=AX−D، 3X−D=C−BX، BX=AD+AX، بافتراض وجود المعكوسات اللازمة.",
-      "answer": "(B−A)⁻¹C؛ (A+B)⁻¹D؛ (A+B+I)⁻¹2C؛ (A−I)⁻¹(C+D)؛ (3I+B)⁻¹(C+D)؛ (B−A)⁻¹AD.",
+      "prompt": "اعزل X في الأنظمة المصفوفية الآتية، بافتراض وجود المعكوسات اللازمة: AX=BX+2C؛ 2D=AX+BX؛ AX+BX=3C−2X؛ X+2C=AX−D؛ 4X−D=C−BX؛ BX=2AD+AX.",
+      "answer": "(A−B)⁻¹2C؛ (A+B)⁻¹2D؛ (A+B+2I)⁻¹3C؛ (A−I)⁻¹(2C+D)؛ (4I+B)⁻¹(C+D)؛ (B−A)⁻¹2AD.",
       "steps": [
         "اجمع الحدود ذات X في طرف واحد ثم استخرج العامل من اليسار.",
         "استبدل العدد المضروب في X بمصفوفة الهوية المناسبة.",
@@ -381,6 +372,136 @@
       ],
       "advancedQuestions": [],
       "teacherReview": true
+    },
+    {
+      "id": "STORAGE",
+      "topic": "نموذج قيود الذاكرة",
+      "prompt": "ملفات تعليمية من ثلاثة أنواع بحجم 1 و2 و4 جيجابايت. العدد الكلي 10 والحجم 23 جيجابايت وعدد النوع الأول يزيد على الثالث بملف واحد. أوجد عدد كل نوع.",
+      "answer": "5،1،4.",
+      "steps": [
+        "x+y+z=10؛ x+2y+4z=23؛ x−z=1.",
+        "بالتعويض x=z+1 وy=9−2z؛ الحجم=19+z، إذن z=4، x=5، y=1.",
+        "تحقق: 5+1+4=10 و5+2+16=23."
+      ],
+      "advancedQuestions": [
+        9
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "SPORT",
+      "topic": "نظام درجات رياضية",
+      "prompt": "أحرز فريق 20 رمية ناجحة مجموع نقاطها 40؛ الرمية الحرة نقطة والرمية الثنائية نقطتان والثلاثية ثلاث. عدد الثلاثيات يساوي عدد الرميات الحرة. هل القيود تعطي حلًا وحيدًا؟ ثم أضف أن عدد الثنائيات 8.",
+      "answer": "القيود الأولى تابعة ولها حلول متعددة؛ مع 8 ثنائيات تصبح 6،8،6.",
+      "steps": [
+        "x+y+z=20، x+2y+3z=40، x=z؛ المحدد صفر.",
+        "أضف y=8 فتحصل على x+z=12.",
+        "تحقق من النقاط 6+16+18=40."
+      ],
+      "advancedQuestions": [
+        10
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "PHONE",
+      "topic": "تحديد أسعار ثلاث خدمات",
+      "prompt": "تكلفة الباقات: دقيقتان مكالمات و3 رسائل و1 وحدة بيانات تكلف 11 درهمًا؛ 1 و1 و2 تكلف 9؛ 3 و1 و1 تكلف 8. أوجد سعر كل وحدة.",
+      "answer": "1،2،3.",
+      "steps": [
+        "كوّن النظام 2x+3y+z=11، x+y+2z=9، 3x+y+z=8.",
+        "حل بالمعكوس أو كرامر.",
+        "تحقق من جميع الفواتير."
+      ],
+      "advancedQuestions": [
+        21
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "NUTRITION",
+      "topic": "نمذجة من جدول غذائي",
+      "prompt": "ثلاث وجبات صغيرة بسعرات 100،200،50 وكربوهيدرات 20،35،10 جرامًا؛ العدد 9 والسعرات 1000 والكربوهيدرات 185. أوجد الأعداد.",
+      "answer": "2،3،4.",
+      "steps": [
+        "اكتب صف العدد ثم صف السعرات ثم الكربوهيدرات.",
+        "حل النظام وتحقق: 2+3+4=9؛ 200+600+200=1000؛ 40+105+40=185."
+      ],
+      "advancedQuestions": [
+        26
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "MIX",
+      "topic": "خلط مواد بنسب مختلفة",
+      "prompt": "خلط ثلاث مواد تركيزها 20%،40%،60%، الكتلة الكلية 6 كجم، وكتلة المكوّن المطلوب 2.8 كجم؛ كتلة الثالثة تزيد على الثانية بمقدار 1 كجم. أوجد الكتل.",
+      "answer": "1،2،3.",
+      "steps": [
+        "حوّل النسب إلى كسور عشرية.",
+        "x+y+z=6؛ 0.2x+0.4y+0.6z=2.8؛ z−y=1.",
+        "تحقق من الكتلة والتركيز."
+      ],
+      "advancedQuestions": [
+        35
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "TRIANGLE",
+      "topic": "أطوال مثلث",
+      "prompt": "محيط مثلث 90 سم، الضلع الثاني يزيد على الأول 5 سم، والثالث ينقص عن الأول 5 سم. أوجد الأطوال وتحقق من متباينة المثلث.",
+      "answer": "30،35،25 سم.",
+      "steps": [
+        "x+y+z=90؛ y−x=5؛ x−z=5.",
+        "عوض في المحيط أو حل النظام.",
+        "25+30>35."
+      ],
+      "advancedQuestions": [
+        37
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "PERCENT",
+      "topic": "نظام نسب تصويت",
+      "prompt": "عدد الطلاب في مجموعتين 300، صوّت 40% من الأولى و75% من الثانية لخيار واحد بإجمالي 190 صوتًا. أوجد العدد في كل مجموعة.",
+      "answer": "100،200.",
+      "steps": [
+        "x+y=300؛ 0.4x+0.75y=190.",
+        "حل المعادلتين.",
+        "40+150=190."
+      ],
+      "advancedQuestions": [
+        62
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "LAB3",
+      "topic": "التمثيل العددي متعدد الأبعاد",
+      "prompt": "استخدم صف الأعداد [2،3،4] مع مصفوفة التحويل [1،1،0؛0،1،1؛0،0،1]. احسب ناتج التحويل ثم استعد الصف الأصلي باستخدام المعكوس.",
+      "answer": "[2،5،7]؛ المعكوس [1،−1،1؛0،1،−1؛0،0،1] يعيد [2،3،4].",
+      "steps": [
+        "تحقق أن المحدد 1.",
+        "اضرب من اليمين بالترتيب الصحيح.",
+        "اضرب الناتج في المعكوس."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
+    },
+    {
+      "id": "LAB4",
+      "topic": "الاسترجاع في أربعة أبعاد",
+      "prompt": "مصفوفة تحويل مثلثية علوية قطرها 1، وفوق القطر مباشرة 1 وباقي العناصر صفر. حوّل الصف [1،2،3،4] ثم استعده.",
+      "answer": "[1،3،5،7]؛ باسترجاع تتابعي تحصل على [1،2،3،4].",
+      "steps": [
+        "المحدد 1، لذا المعكوس موجود.",
+        "احسب المدخل الأول ثم مجموع كل مدخل والمدخل السابق.",
+        "استعد القيم تباعًا من اليسار: 1،3−1،5−2،7−3."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
     }
   ],
   "sourceLocationDraft": [
@@ -479,7 +600,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "STORAGE"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -490,7 +611,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "SPORT"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -611,7 +732,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "PHONE"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -666,7 +787,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "NUTRITION"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -765,7 +886,7 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "MIX"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -787,7 +908,7 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "TRIANGLE"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -952,7 +1073,6 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "SING",
         "PROOF"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
@@ -964,7 +1084,6 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "SING",
         "PROOF"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
@@ -1064,7 +1183,7 @@
       "printedPage": 302,
       "category": "review",
       "candidateGroups": [
-        "FUEL"
+        "PERCENT"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1119,7 +1238,7 @@
       "printedPage": 303,
       "category": "lab",
       "candidateGroups": [
-        "LAB"
+        "LAB3"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1174,7 +1293,7 @@
       "printedPage": 304,
       "category": "lab",
       "candidateGroups": [
-        "LAB"
+        "LAB4"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1329,7 +1448,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "STORAGE"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1340,7 +1459,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "SPORT"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1461,7 +1580,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "PHONE"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1516,7 +1635,7 @@
       "printedPage": 300,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "NUTRITION"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1615,7 +1734,7 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "MIX"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1637,7 +1756,7 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "CONTEXT"
+        "TRIANGLE"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1802,7 +1921,6 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "SING",
         "PROOF"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
@@ -1814,7 +1932,6 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "SING",
         "PROOF"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
@@ -1914,7 +2031,7 @@
       "printedPage": 302,
       "category": "review",
       "candidateGroups": [
-        "FUEL"
+        "PERCENT"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -1969,7 +2086,7 @@
       "printedPage": 303,
       "category": "lab",
       "candidateGroups": [
-        "LAB"
+        "LAB3"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -2024,7 +2141,7 @@
       "printedPage": 304,
       "category": "lab",
       "candidateGroups": [
-        "LAB"
+        "LAB4"
       ],
       "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
     },
@@ -2191,8 +2308,7 @@
     "status": "ORIGINAL_TEACHER_COOLDOWN_NOT_SOURCE_REPRODUCTION"
   },
   "remainingGaps": [
-    "Exact per-subpart instructional and visual ledger still requires reconciliation.",
-    "Individual contextual alternatives for Q9,10,21,26,35,37; full symbolic inverse forms and 3×3/4×4 lab variants need further authoring.",
+    "Exact per-subpart instructional and visual ledger still requires reconciliation, including source-specific variants within groups.",
     "Native/canonical integration and exact method-specific skill contracts, grader wiring and written tests not completed.",
     "Canonical pack connector returned no content; use a supported retrieval route before changing it."
   ],
