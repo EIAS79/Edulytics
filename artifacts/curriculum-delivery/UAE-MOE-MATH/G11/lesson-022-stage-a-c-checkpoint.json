@@ -5,7 +5,7 @@
   "status": "A_C_IN_PROGRESS",
   "stageA": "TWO_SOURCE_BODY_RANGES_VISUALLY_REVIEWED; 104_NUMBERED_SOURCE_LOCATIONS_DRAFTED; ATOMIC_LEDGER_PENDING",
   "stageB": "NATIVE_RICHV2_AND_CANONICAL_PACK_AUTHORED",
-  "stageC": "PENDING",
+  "stageC": "SIX_MATRIX_OPERATION_FAMILIES_AND_FIVE_REUSED_COMPANIONS_AUTHORED; WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceElementDenominatorVerified": false,
   "sourceParityPercent": null,
@@ -18,11 +18,11 @@
     "draftVisualEntries": 106,
     "nativeVisualEntries": 110
   },
-  "testsRun": "NOT_RUN",
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remainingGaps": [
-    "Atomic source ledger and Stage C actual contracts, written fixtures and teacher rubrics pending; native renderers not run."
+    "Final source ledger reconciliation and static correction of existing Q9 label; final closure pending."
   ],
   "authoringEvidence": {
     "parentCommit": "986d9c85875dcaf63df13850fdfa562d4e93df9e",
@@ -30,6 +30,12 @@
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-content-draft.json",
     "nativeBody": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l06-ar.rich-lesson-v2.json",
     "nativeBodySha256": "261e7673d817be0d14f1922861ee6bde39d49d8cd02382bef8306e4a4aec0b39",
-    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json"
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-stage-c-exact-contract.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixOperationsTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-targeted-test-fixtures.json"
+    ]
   }
 }
