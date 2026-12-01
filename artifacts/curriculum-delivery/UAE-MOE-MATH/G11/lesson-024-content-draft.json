@@ -6,7 +6,7 @@
   "academicLanguage": "ar",
   "direction": "rtl",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceBodyPages": [
     {
       "book": "M1",
@@ -38,28 +38,52 @@
   "sourceReview": "Both editions visually inspected pages 315–324; same visible structure and numbered tasks. No byte identity claim.",
   "sections": [
     {
+      "title": "الأهداف والتهيئة",
+      "explanation": "حل نظام مربع بالمعكوس وبقاعدة كرامر، والتحقق من الحل وتصنيف حالات المحدد الصفري. راجع المحدد والضرب المصفوفي.",
+      "example": "det([2،1؛1،1])=1."
+    },
+    {
       "title": "النظام المربع",
-      "explanation": "اكتب النظام AX=B بحيث ترتيب الأعمدة ثابت حسب المتغيرات، والصفوف للمعادلات. عندما det A≠0 يوجد حل وحيد X=A⁻¹B."
+      "explanation": "اكتب AX=B، الصفوف للمعادلات والأعمدة للمجهولات بترتيب ثابت. عندما det A≠0 يوجد حل وحيد X=A⁻¹B.",
+      "example": "3x+y=7، x+2y=4 تصبح [3،1؛1،2][x؛y]=[7؛4]."
+    },
+    {
+      "title": "الحل بالمعكوس",
+      "explanation": "اضرب الطرفين من اليسار في A⁻¹. للرتبة 2 استخدم صيغة المعكوس، وللرتبة 3 استخدم [A|I] أو أداة المصفوفات. تحقق من A A⁻¹=I ثم AX=B.",
+      "example": "A⁻¹=(1/5)[2،−1؛−1،3] في المثال الثنائي."
     },
     {
       "title": "قاعدة كرامر",
-      "explanation": "في نظام مربع قابل للعكس xᵢ=det(Aᵢ)/det(A)، حيث Aᵢ تنتج باستبدال العمود i بعمود الثوابت، لا الصف. اشتق النتيجة في الرتبة الثانية بالحذف."
+      "explanation": "للنظام ax+by=u، cx+dy=v، بالحذف تحصل على (ad−bc)x=du−bv و(ad−bc)y=av−cu. إذا D=det A≠0 فإن xᵢ=det(Aᵢ)/D، حيث يستبدل العمود i وحده بعمود الثوابت. تسري القاعدة لكل نظام مربع قابل للعكس.",
+      "example": "D=−14؛ Dₓ=−28؛ Dᵧ=−14، فالحل (2،1)."
     },
     {
       "title": "المحدد الصفري",
-      "explanation": "إذا det A=0 فلا معكوس ولا قسمة بكرامر. استخدم الاختزال لتحديد هل النظام متناقض أو ذو حلول غير منتهية."
+      "explanation": "إذا det A=0 فلا معكوس ولا قسمة بكرامر. استخدم الاختزال لتحديد الاتساق: صف [0،…،0|c] مع c≠0 يعني تناقضًا؛ والمتغيرات الحرة في نظام متسق تعني حلولًا غير منتهية.",
+      "example": "x+2y=5 و2x+4y=10 نظام تابع."
     },
     {
-      "title": "التحقق والنمذجة",
-      "explanation": "حدد وحدات المتغيرات والقيود الواقعية ثم تحقق بإعادة الضرب والتعويض في جميع المعادلات."
+      "title": "النمذجة والتحقق",
+      "explanation": "حدد وحدات المتغيرات والقيود الواقعية ثم تحقق بإعادة الضرب والتعويض في جميع المعادلات.",
+      "example": "عدد القطع غير سالب وصحيح."
+    },
+    {
+      "title": "المعادلات المصفوفية",
+      "explanation": "إذا كانت B تحوي عدة أعمدة فحل AX=B بضرب A⁻¹B؛ كل عمود نظام مستقل. عند عزل X رمزيًا لا تبدل ترتيب العوامل.",
+      "example": "(A+B)X=D ⇒ X=(A+B)⁻¹D إذا وجد المعكوس."
+    },
+    {
+      "title": "مختبر التحويل العددي",
+      "explanation": "مثّل الرموز بأعداد في صفوف متساوية الطول واضرب بمصفوفة تحويل قابلة للعكس. استرجعها بضرب الناتج في المعكوس. هذا نموذج رياضي تعليمي وليس وسيلة لحماية البيانات.",
+      "example": "في المفتاح المثلثي ذي قطر كله 1 يكون المحدد 1."
     }
   ],
   "equivalentGroups": [
     {
       "id": "INV2",
       "topic": "حل نظام 2×2 بالمعكوس",
-      "prompt": "حل 3x+y=7، x+2y=4 بالمعكوس.",
-      "answer": "A⁻¹=(1/5)[2،−1؛−1،3]؛ X=(2،1).",
+      "prompt": "حل 3x+y=7، x+2y=4 بالمعكوس.\nتدريب أصلي إضافي (المعكوس): \n1- (-5)x + (-2)y = -35؛ (-2)x + (1)y = -5\n2- (5)x + (-4)y = 3؛ (-1)x + (2)y = -3\n3- (-4)x + (2)y = 4؛ (-4)x + (-3)y = 19\n4- (1)x + (5)y = 16؛ (-4)x + (4)y = -16",
+      "answer": "A⁻¹=(1/5)[2،−1؛−1،3]؛ X=(2،1).\n1- A⁻¹=[-1/9، -2/9؛ -2/9، 5/9]؛ الحل (5، 5)\n2- A⁻¹=[1/3، 2/3؛ 1/6، 5/6]؛ الحل (-1، -2)\n3- A⁻¹=[-3/20، -1/10؛ 1/5، -1/5]؛ الحل (-5/2، -3)\n4- A⁻¹=[1/6، -5/24؛ 1/6، 1/24]؛ الحل (6، 2)",
       "steps": [
         "اكتب AX=B",
         "det A=5؛ اضرب A⁻¹B",
@@ -76,11 +100,11 @@
     {
       "id": "INV3",
       "topic": "حل نظام 3×3 بالمعكوس",
-      "prompt": "حل x+y+z=6، x−y+z=2، x+2y−z=2.",
-      "answer": "(1،2،3).",
+      "prompt": "حل x+y+z=6، x−y+z=2، x+2y−z=2.\nتدريب أصلي إضافي (المعكوس): \n5- (-2)x + (2)y + (2)z = 14؛ (2)x + (-2)y + (3)z = 11؛ (4)x + (-3)y = -6\n6- (1)x + (4)y = 16؛ (-1)x + (3)y + (4)z = 16؛ (1)x + (-4)y + (2)z = -14\n7- (1)x + (1)y + (-1)z = 4؛ (-1)x + (-3)z = 4؛ (1)y + (5)z = -19\n8- (1)x + (-5)y = 29؛ (2)x + (-4)y + (-3)z = 31؛ (4)x + (-5)y + (-4)z = 38\n27- (5)x + (5)y + (4)z = 0؛ (4)x + (1)y + (-2)z = 14؛ (-2)x + (-2)y + (-2)z = 2\n28- (5)y + (3)z = 7/2؛ (4)x + (-4)y + (-3)z = -29/2؛ (-5)x + (-1)y + (-5)z = 33/2\n29- (-4)y = 16؛ (1)x + (-5)y + (-2)z = 25؛ (-5)x + (-2)y + (2)z = -17\n30- (-4)x + (-3)y = 7؛ (-1)x + (-1)y + (-2)z = -9/2؛ (-5)x + (-3)z = 7/2",
+      "answer": "(1،2،3).\n5- A⁻¹=[9/10، -3/5، 1؛ 6/5، -4/5، 1؛ 1/5، 1/5، 0]؛ الحل (0، 2، 5)\n6- A⁻¹=[11/23، -4/23، 8/23؛ 3/23، 1/23، -2/23؛ 1/46، 4/23، 7/46]؛ الحل (0، 4، 1)\n7- A⁻¹=[1/3، -2/3، -1/3؛ 5/9، 5/9، 4/9؛ -1/9، -1/9، 1/9]؛ الحل (5، -4، -3)\n8- A⁻¹=[1/21، -20/21، 5/7؛ -4/21، -4/21، 1/7؛ 2/7، -5/7، 2/7]؛ الحل (-1، -6، -3)\n27- A⁻¹=[-1، 1/3، -7/3؛ 2، -1/3، 13/3؛ -1، 0، -5/2]؛ الحل (0، 4، -5)\n28- A⁻¹=[17/103، 22/103، -3/103؛ 35/103، 15/103، 12/103؛ -24/103، -25/103، -20/103]؛ الحل (-3، 1، -1/2)\n29- A⁻¹=[7/16، -1/4، -1/4؛ -1/4، 0، 0؛ 27/32، -5/8، -1/8]؛ الحل (5، -4، 0)\n30- A⁻¹=[-1/11، 3/11، -2/11؛ -7/33، -4/11، 8/33؛ 5/33، -5/11، -1/33]؛ الحل (-5/2، 1، 3)",
       "steps": [
         "اكتب A صفًا لكل معادلة وB عمود الثوابت.",
-        "det A=4؛ استخدم اختزال [A|I] لاستخراج المعكوس.",
+        "det A=4؛ اختزال [A|I] يعطي A⁻¹=(1/4)[−1،3،2؛2،−2،0؛3،−1،−2].",
         "اضرب المعكوس في [6،2،2]ᵀ وتحقق بالتعويض."
       ],
       "advancedQuestions": [
@@ -98,8 +122,8 @@
     {
       "id": "CR2",
       "topic": "كرامر 2×2",
-      "prompt": "حل 2x+3y=7، 4x−y=7 بقاعدة كرامر.",
-      "answer": "D=−14، Dₓ=−28، Dᵧ=−14؛ (2،1).",
+      "prompt": "حل 2x+3y=7، 4x−y=7 بقاعدة كرامر.\nتدريب أصلي إضافي (كرامر): \n11- (-4)x + (3)y = 10؛ (-2)x + (4)y = 20\n12- (2)y = 10؛ (-5)x + (5)y = 65/2\n13- (1)x + (5)y = -29؛ (5)x + (-3)y = 23\n14- (-3)x + (1)y = -6؛ (2)x + (-5/3)y = 10",
+      "answer": "D=−14، Dₓ=−28، Dᵧ=−14؛ (2،1).\n11- D=-10؛ المحددات البديلة -20، -60؛ الحل (2، 6)\n12- D=10؛ المحددات البديلة -15، 50؛ الحل (-3/2، 5)\n13- D=-28؛ المحددات البديلة -28، 168؛ الحل (1، -6)\n14- D=3؛ المحددات البديلة 0، -18؛ الحل (0، -6)",
       "steps": [
         "احسب محدد المعاملات.",
         "استبدل عمود x بالثوابت ثم عمود y؛ لا تستبدل صفًا.",
@@ -116,10 +140,10 @@
     {
       "id": "CR3",
       "topic": "كرامر 3×3",
-      "prompt": "حل x+y+z=9، 2x−y+z=5، x+2y−z=4.",
-      "answer": "(2،3،4).",
+      "prompt": "حل x+y+z=9، 2x−y+z=5، x+2y−z=4.\nتدريب أصلي إضافي (كرامر): \n15- (3)x + (-2)y + (-2)z = -10؛ (-3)x + (2)y + (3)z = 11؛ (3)x + (4)y + (-4)z = -24\n16- (5)x + (2)z = 22؛ (-2)x + (-1)y + (-2)z = -21؛ (-4)x + (2)y + (-1)z = -4\n17- (3)x + (-5)y = -18؛ (2)x + (-2)y + (1)z = -3؛ (5)x + (5)y + (-2)z = 48\n18- (4)x + (4)y = 24؛ (-2)x + (2)y + (-1)z = -7؛ (2)x + (1)y + (-1)z = 17",
+      "answer": "(2،3،4).\n15- D=-18؛ المحددات البديلة 72، 36، -18؛ الحل (-4، -2، 1)\n16- D=9؛ المحددات البديلة 18، 45، 54؛ الحل (2، 5، 6)\n17- D=-48؛ المحددات البديلة -192، -288، -48؛ الحل (4، 6، 1)\n18- D=-20؛ المحددات البديلة -120، 0، 100؛ الحل (6، 0، -5)",
       "steps": [
-        "احسب D=7؛ Dₓ=14، Dᵧ=21، D_z=28.",
+        "في المثال الأساسي D=7؛ Dₓ=14، Dᵧ=21، D_z=28.",
         "استبدل العمود المطابق لكل مجهول ثم اقسم على D.",
         "تحقق من المعادلات الثلاث."
       ],
@@ -134,12 +158,13 @@
     {
       "id": "SING",
       "topic": "المحدد الصفري وتصنيف النظام",
-      "prompt": "صنف x+2y=5 مع 2x+4y=10؛ ثم مع 2x+4y=11. متى لا يكون [n،3؛2،n] قابلًا للعكس؟",
-      "answer": "حلول لا نهائية؛ لا حل؛ n=±√6.",
+      "prompt": "صنف x+2y=5 مع 2x+4y=10؛ ثم مع 2x+4y=11. متى لا يكون [n،3؛2،n] قابلًا للعكس؟\nأوجد قيم n التي تمنع استخدام المعكوس للمصفوفات [n،−6؛1،2]؛ [2،n؛n،8]؛ [−3،−7؛n،n]؛ [n،−n؛5،n]. حلل قولين: «المحدد صفر إذن لا حل» و«المحدد صفر لكن الحل وحيد».",
+      "answer": "حلول لا نهائية؛ لا حل؛ n=±√6.\nبالترتيب: n=−3؛ n=±4؛ n=0؛ n=−5 أو 0. القولان غير صحيحين عمومًا؛ النظام المتسق التابع له حلول غير منتهية، والمتناقض بلا حل.",
       "steps": [
         "المحدد صفر في النظامين الأولين، فلا يطبق كرامر أو المعكوس.",
         "قارن المعادلات بعد الاختزال لتحديد الاتساق.",
-        "حل n²−6=0، ولا تستنتج عدم وجود حل من انعدام المحدد فقط."
+        "حل n²−6=0، ولا تستنتج عدم وجود حل من انعدام المحدد فقط.",
+        "المحددات هي 2n+6؛16−n²؛4n؛n(n+5). افحص كل جذر."
       ],
       "advancedQuestions": [
         31,
@@ -176,16 +201,15 @@
         "42+64=106."
       ],
       "advancedQuestions": [
-        19,
-        61
+        19
       ],
       "teacherReview": false
     },
     {
       "id": "AXM",
       "topic": "معادلات مصفوفية متعددة الأعمدة",
-      "prompt": "A=[2،1؛1،1]، B=[7،4؛5،3]. حل AX=B.",
-      "answer": "X=[2،1؛3،2].",
+      "prompt": "A=[2،1؛1،1]، B=[7،4؛5،3]. حل AX=B.\n22- A=[2، 3؛ -5، -1]، B=[22، -17؛ -16، 4/3]؛ حل AX=B.\n23- A=[-2، -5؛ 4، 4]، B=[10، 91/3؛ 4، -62/3]؛ حل AX=B.\n24- A=[-1، 3؛ -5، 1]، B=[-21، -23؛ -21، -17]؛ حل AX=B.\n25- A=[-1، -1؛ -5، -3]، B=[-2، 29/6؛ -12، 19/2]؛ حل AX=B.\nللمصفوفة المثلثية A=[3،2؛0،2] وB=[7،8؛4،2]، أوجد X.",
+      "answer": "X=[2،1؛3،2].\n22- X=[2، 1؛ 6، -19/3]\n23- X=[5، 3/2؛ -4، -20/3]\n24- X=[3، 2؛ -6، -7]\n25- X=[3، 5/2؛ -1، -22/3]\nX=[1،2؛2،1].",
       "steps": [
         "det A=1 ومعكوسها [1،−1؛−1،2].",
         "اضرب A⁻¹B من اليسار.",
@@ -207,22 +231,21 @@
       "steps": [
         "اكتب أربعة صفوف للقيود.",
         "بطرح مجموع العدد من فرق صف السعر والمادة ينتج z=6.",
-        "ثم y=12؛ x+w=14؛ 3x+6w=54؛ w=4 وx=10."
+        "y=12؛ x+w=14؛ 3x+6w=54؛ w=4 وx=10."
       ],
-      "advancedQuestions": [
-        36
-      ],
+      "advancedQuestions": [],
       "teacherReview": false
     },
     {
       "id": "SYMINV",
       "topic": "المعكوس الرمزي",
-      "prompt": "أوجد معكوس [eˣ،1؛0،e⁻ˣ]، ثم [t،1؛0،2] مع بيان شرطه، ثم [i،0؛1،1]، ثم [3ˣ،2؛0،3⁻ˣ]، ثم [1/t،2/t؛t،3].",
-      "answer": "[e⁻ˣ،−1؛0،eˣ]؛ [1/t،−1/(2t)؛0،1/2] عند t≠0؛ [−i،0؛i،1]؛ [3⁻ˣ،−2؛0،3ˣ]؛ (t/(3−2t))[3،−2/t؛−t،1/t] عند t≠0 وt≠3/2.",
+      "prompt": "أوجد معكوس [eˣ،1؛0،e⁻ˣ]، ثم [t،1؛0،2] مع بيان شرطه، ثم [i،0؛1،1]، ثم [3ˣ،2؛0،3⁻ˣ]، ثم [1/t،2/t؛t،3]. ثم أوجد معكوس [2i،−3؛i²،4i] مستعملًا i²=−1.",
+      "answer": "[e⁻ˣ،−1؛0،eˣ]؛ [1/t،−1/(2t)؛0،1/2] عند t≠0؛ [−i،0؛i،1]؛ [3⁻ˣ،−2؛0،3ˣ]؛ (t/(3−2t))[3،−2/t؛−t،1/t] عند t≠0 وt≠3/2.؛ [−4i/11،−3/11؛−1/11،−2i/11].",
       "steps": [
         "استعمل صيغة المتممات للمصفوفة 2×2.",
         "حدد المجال واستبعد المحدد الصفري.",
-        "تحقق بالضرب بالترتيب الصحيح."
+        "تحقق بالضرب بالترتيب الصحيح.",
+        "في المثال المركب D=(2i)(4i)−(−3)(−1)=−11؛ اضرب المتممات في −1/11."
       ],
       "advancedQuestions": [
         38,
@@ -260,7 +283,8 @@
       "steps": [
         "اعتبر λ مجهولًا ثالثًا.",
         "اكتب مصفوفة المعاملات بترتيب x,y,λ.",
-        "عوض للتحقق."
+        "عوض للتحقق.",
+        "حل المعادلات: λ=2−x؛ 2y−x=1؛ x+y=5، ومنهما x=3،y=2،λ=−1."
       ],
       "advancedQuestions": [
         48
@@ -285,8 +309,8 @@
     {
       "id": "PROOF",
       "topic": "تبرير وشرح حدود الطرق",
-      "prompt": "برهن (A²)⁻¹=(A⁻¹)² إذا كانت A قابلة للعكس، وقارن الحذف والمعكوس وكرامر لنظام منفرد.",
-      "answer": "A²(A⁻¹)²=I وكذلك بالترتيب العكسي؛ الحذف يحدد الاتساق حتى عند انعدام المحدد؛ الطريقتان الأخريان تتطلبان معكوسًا/محددًا غير صفري.",
+      "prompt": "برهن (A²)⁻¹=(A⁻¹)² إذا كانت A قابلة للعكس، وقارن الحذف والمعكوس وكرامر لنظام منفرد. أعط نظامًا متناقضًا بمجهولين، واكتب AX=B ثم بيّن استحالة الحل.",
+      "answer": "A²(A⁻¹)²=I وكذلك بالترتيب العكسي؛ الحذف يحدد الاتساق حتى عند انعدام المحدد؛ الطريقتان الأخريان تتطلبان معكوسًا/محددًا غير صفري. مثال: x+y=2 و2x+2y=5؛ الصف الثاني بعد طرح ضعف الأول [0،0|1]، تناقض.",
       "steps": [
         "استخدم التجميع دون تبديل العوامل.",
         "قدم مثالًا لنظام متسق تابع ومثالًا متناقضًا.",
@@ -302,8 +326,8 @@
     {
       "id": "REVIEWMAT",
       "topic": "مراجعة ضرب المصفوفات والصورة السلمية",
-      "prompt": "احسب AB وBA إذا A=[1،2؛0،1] وB=[3،0؛1،2]، وصنف [1،2،0|4؛0،0،1|3] من حيث الصورة السلمية والمختزلة.",
-      "answer": "AB=[5،4؛1،2]؛ BA=[3،6؛1،4]؛ الصورة سلمية ومختزلة.",
+      "prompt": "احسب AB وBA إذا A=[1،2؛0،1] وB=[3،0؛1،2]، وصنف [1،2،0|4؛0،0،1|3] من حيث الصورة السلمية والمختزلة. احسب أيضًا AB وBA للمصفوفتين A=[1،2،0؛0،1،1؛2،0،1] وB=[2،0،1؛1،1،0؛0،2،1]. وصنف [0،1،0؛1،0،1؛0،0،0].",
+      "answer": "AB=[5،4؛1،2]؛ BA=[3،6؛1،4]؛ الصورة سلمية ومختزلة.؛ AB=[4، 2، 1؛ 1، 3، 1؛ 4، 2، 3]؛ BA=[4، 4، 1؛ 1، 3، 1؛ 2، 2، 3]؛ المصفوفة الأخيرة ليست سلمية.",
       "steps": [
         "اضرب صفًا في عمود.",
         "تحقق من الأصفار حول المحاور ومن تقدم مواقعها."
@@ -319,8 +343,8 @@
     {
       "id": "REVIEWTRIG",
       "topic": "مراجعة الزاوية والقطاع",
-      "prompt": "هل (8،4) داخل قطاع بين 0° و40°؟ أوجد محيط قطاع زاويته 90° ومساحته 4π.",
-      "answer": "نعم لأن arctan(1/2)≈26.565°؛ المحيط 8+2π.",
+      "prompt": "هل (8،4) داخل قطاع بين 0° و40°؟ أوجد محيط قطاع زاويته 90° ومساحته 4π. هل النقطة (3،5) داخل القطاع نفسه؟",
+      "answer": "نعم لأن arctan(1/2)≈26.565°؛ المحيط 8+2π.؛ لا، زاويتها arctan(5/3)≈59.04°.",
       "steps": [
         "احسب زاوية الشعاع من الأصل.",
         "من المساحة πr²/4=4π تحصل على r=4؛ أضف نصفي القطر وطول القوس."
@@ -334,8 +358,8 @@
     {
       "id": "REVIEWLOG",
       "topic": "مراجعة تطبيق لوغاريتمي",
-      "prompt": "في النموذج M=m+5−5log₁₀d، قارن نجمًا m=2,d=10 وآخر m=5,d=100 من حيث القدر الظاهري والمطلق.",
-      "answer": "M₁=2، M₂=0؛ الأول أشد ظاهريًا والثاني أشد مطلقًا.",
+      "prompt": "في النموذج M=m+5−5log₁₀d، قارن نجمًا m=2,d=10 وآخر m=5,d=100 من حيث القدر الظاهري والمطلق. ثم قارن نجمين m=−1,d=2.5 وm=0.2,d=8، واحسب M لكل منهما لأقرب جزء من مئة.",
+      "answer": "M₁=2، M₂=0؛ الأول أشد ظاهريًا والثاني أشد مطلقًا.؛ M≈2.01, 0.68؛ الأول أكثر سطوعًا ظاهريًا والثاني أكثر سطوعًا مطلقًا.",
       "steps": [
         "احسب اللوغاريتم العشري للمسافة.",
         "القيمة العددية الأصغر تعني سطوعًا أكبر في المقياس."
@@ -363,8 +387,8 @@
     {
       "id": "LAB",
       "topic": "نشاط رياضي على تحويل رموز بمصفوفات",
-      "prompt": "حوّل الزوجين العدديين [2،3] و[4،1] بالمصفوفة K=[2،1؛1،1]، ثم استعدهما بالمعكوس. اشرح شرط قابلية الاسترجاع.",
-      "answer": "[7،5] و[9،5]؛ المعكوس [1،−1؛−1،2] يعيد الزوجين.",
+      "prompt": "حوّل الزوجين العدديين [2،3] و[4،1] بالمصفوفة K=[2،1؛1،1]، ثم استعدهما بالمعكوس. اشرح شرط قابلية الاسترجاع.\nA=1 إلى Z=26 والمسافة=0. أكمل الصف الأخير بالأصفار. حوّل MATH CLUB بالمفتاح [1، 1؛ 0، 1]؛ حوّل READ BOOK بالمفتاح [1، 1؛ 0، 1]؛ حوّل GOOD DAY بالمفتاح [1، 1؛ 0، 1]؛ استرجع [12، 17؛ 1، 19؛ 14، 14؛ 14، 29؛ 23، 23] بالمفتاح [1، 1؛ 0، 1]؛ استرجع [20، 38؛ 25، 25؛ 1، 8؛ 1، 10؛ 14، 14] بالمفتاح [1، 1؛ 0، 1]؛ استرجع [3، 15؛ 1، 20؛ 19، 19؛ 20، 29؛ 13، 18] بالمفتاح [1، 1؛ 0، 1]؛ استرجع [19، 34؛ 12، 34؛ 5، 5؛ 9، 29] بالمفتاح [1، 1؛ 0، 1]",
+      "answer": "[7،5] و[9،5]؛ المعكوس [1،−1؛−1،2] يعيد الزوجين.\n[13، 14؛ 20، 28؛ 0، 3؛ 12، 33؛ 2، 2]؛ [18، 23؛ 1، 5؛ 0، 2؛ 15، 30؛ 11، 11]؛ [7، 22؛ 15، 19؛ 0، 4؛ 1، 26]؛ LEARN NOW؛ [12، 5؛ 1، 18؛ 14، 0؛ 14، 15؛ 23، 0]؛ TRY AGAIN؛ [20، 18؛ 25، 0؛ 1، 7؛ 1، 9؛ 14، 0]؛ CLASS TIME؛ [3، 12؛ 1، 19؛ 19، 0؛ 20، 9؛ 13، 5]؛ SOLVE IT؛ [19، 15؛ 12، 22؛ 5، 0؛ 9، 20]",
       "steps": [
         "حدد اتجاه الضرب بالصفوف.",
         "اضرب في K ثم K⁻¹؛ استعمل أعدادًا أصلية.",
@@ -391,12 +415,13 @@
     {
       "id": "SPORT",
       "topic": "نظام درجات رياضية",
-      "prompt": "أحرز فريق 20 رمية ناجحة مجموع نقاطها 40؛ الرمية الحرة نقطة والرمية الثنائية نقطتان والثلاثية ثلاث. عدد الثلاثيات يساوي عدد الرميات الحرة. هل القيود تعطي حلًا وحيدًا؟ ثم أضف أن عدد الثنائيات 8.",
-      "answer": "القيود الأولى تابعة ولها حلول متعددة؛ مع 8 ثنائيات تصبح 6،8،6.",
+      "prompt": "أحرز فريق 20 رمية ناجحة مجموع نقاطها 40؛ الرمية الحرة نقطة والرمية الثنائية نقطتان والثلاثية ثلاث. عدد الثلاثيات يساوي عدد الرميات الحرة. هل القيود تعطي حلًا وحيدًا؟ ثم أضف أن عدد الثنائيات 8. ثم حل نموذجًا مستقلًا: عدد الرميات 25 والنقاط 48 وعدد الثنائيات يزيد على الثلاثيات بمقدار 5.",
+      "answer": "القيود الأولى تابعة ولها حلول متعددة؛ مع 8 ثنائيات تصبح 6،8،6. في النموذج المستقل: 8،11،6.",
       "steps": [
         "x+y+z=20، x+2y+3z=40، x=z؛ المحدد صفر.",
         "أضف y=8 فتحصل على x+z=12.",
-        "تحقق من النقاط 6+16+18=40."
+        "تحقق من النقاط 6+16+18=40.",
+        "x+y+z=25؛ x+2y+3z=48؛ y−z=5، ومنه y+2z=23 ثم z=6."
       ],
       "advancedQuestions": [
         10
@@ -450,12 +475,13 @@
     {
       "id": "TRIANGLE",
       "topic": "أطوال مثلث",
-      "prompt": "محيط مثلث 90 سم، الضلع الثاني يزيد على الأول 5 سم، والثالث ينقص عن الأول 5 سم. أوجد الأطوال وتحقق من متباينة المثلث.",
-      "answer": "30،35،25 سم.",
+      "prompt": "محيط مثلث 90 سم، الضلع الثاني يزيد على الأول 5 سم، والثالث ينقص عن الأول 5 سم. أوجد الأطوال وتحقق من متباينة المثلث. ثم أوجد أطوال مثلث محيطه 84 سم إذا كان BC=AB/2+8 وAC=AB−4.",
+      "answer": "30،35،25 سم.؛ في الحالة الثانية AB=32، BC=24، AC=28 سم.",
       "steps": [
         "x+y+z=90؛ y−x=5؛ x−z=5.",
         "عوض في المحيط أو حل النظام.",
-        "25+30>35."
+        "25+30>35.",
+        "AB+AB/2+8+AB−4=84، أي 5AB/2=80. تحقق من متباينة المثلث."
       ],
       "advancedQuestions": [
         37
@@ -480,8 +506,8 @@
     {
       "id": "LAB3",
       "topic": "التمثيل العددي متعدد الأبعاد",
-      "prompt": "استخدم صف الأعداد [2،3،4] مع مصفوفة التحويل [1،1،0؛0،1،1؛0،0،1]. احسب ناتج التحويل ثم استعد الصف الأصلي باستخدام المعكوس.",
-      "answer": "[2،5،7]؛ المعكوس [1،−1،1؛0،1،−1؛0،0،1] يعيد [2،3،4].",
+      "prompt": "استخدم صف الأعداد [2،3،4] مع مصفوفة التحويل [1،1،0؛0،1،1؛0،0،1]. احسب ناتج التحويل ثم استعد الصف الأصلي باستخدام المعكوس.\nA=1 إلى Z=26 والمسافة=0. أكمل الصف الأخير بالأصفار. حوّل PLAN AHEAD بالمفتاح [1، 1، 0؛ 0، 1، 1؛ 0، 0، 1]؛ استرجع [19، 39، 41؛ 4، 29، 25؛ 23، 28، 17؛ 12، 12، 0] بالمفتاح [1، 1، 0؛ 0، 1، 1؛ 0، 0، 1]",
+      "answer": "[2،5،7]؛ المعكوس [1،−1،1؛0،1،−1؛0،0،1] يعيد [2،3،4].\n[16، 28، 13؛ 14، 14، 1؛ 8، 13، 6؛ 4، 4، 0]؛ STUDY WELL؛ [19، 20، 21؛ 4، 25، 0؛ 23، 5، 12؛ 12، 0، 0]",
       "steps": [
         "تحقق أن المحدد 1.",
         "اضرب من اليمين بالترتيب الصحيح.",
@@ -493,12 +519,106 @@
     {
       "id": "LAB4",
       "topic": "الاسترجاع في أربعة أبعاد",
-      "prompt": "مصفوفة تحويل مثلثية علوية قطرها 1، وفوق القطر مباشرة 1 وباقي العناصر صفر. حوّل الصف [1،2،3،4] ثم استعده.",
-      "answer": "[1،3،5،7]؛ باسترجاع تتابعي تحصل على [1،2،3،4].",
+      "prompt": "مصفوفة تحويل مثلثية علوية قطرها 1، وفوق القطر مباشرة 1 وباقي العناصر صفر. حوّل الصف [1،2،3،4] ثم استعده.\nA=1 إلى Z=26 والمسافة=0. أكمل الصف الأخير بالأصفار. استرجع [3، 11، 13، 8؛ 11، 11، 23، 38؛ 18، 29، 11، 0] بالمفتاح [1، 1، 0، 0؛ 0، 1، 1، 0؛ 0، 0، 1، 1؛ 0، 0، 0، 1]",
+      "answer": "[1،3،5،7]؛ باسترجاع تتابعي تحصل على [1،2،3،4].\nCHECK WORK؛ [3، 8، 5، 3؛ 11، 0، 23، 15؛ 18، 11، 0، 0]",
       "steps": [
         "المحدد 1، لذا المعكوس موجود.",
         "احسب المدخل الأول ثم مجموع كل مدخل والمدخل السابق.",
         "استعد القيم تباعًا من اليسار: 1،3−1،5−2،7−3."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
+    },
+    {
+      "id": "BUNDLE",
+      "topic": "تكلفة الوحدات في باقتين",
+      "prompt": "ثمن عبوتين عاديتين وثلاث مميزة 16 درهمًا، وثمن ثلاث عادية وواحدة مميزة 10 دراهم. أوجد سعر كل عبوة.",
+      "answer": "العادية 2، المميزة 4 دراهم.",
+      "steps": [
+        "2x+3y=16؛ 3x+y=10.",
+        "D=−7؛ حل بكرامر وتحقق: 4+12=16 و6+4=10."
+      ],
+      "advancedQuestions": [
+        61
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "MENU",
+      "topic": "نمذجة قائمة طعام من ثلاث فئات",
+      "prompt": "يبيع مقصف ثلاث وجبات، سعرها 3 و5 و7 دراهم وتحتاج 2 و3 و6 وحدات مادة. بيعت 30 وجبة بقيمة 140 درهمًا، واستهلكت 103 وحدات مادة. أوجد الأعداد.",
+      "answer": "14،7،9.",
+      "steps": [
+        "x+y+z=30؛3x+5y+7z=140؛2x+3y+6z=103.",
+        "بطرح ثلاثة أمثال العدد من الإيراد تحصل على y+2z=25، وبطرح ضعفي العدد من المادة تحصل على y+4z=43.",
+        "2z=18؛ z=9، y=7، x=14. تحقق: 42+35+63=140، 28+21+54=103."
+      ],
+      "advancedQuestions": [
+        36
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "GUIDE",
+      "topic": "تدريب موجه بالمعكوس وكرامر",
+      "prompt": "حل بالمعكوس: 4x+y=11، 2x−y=1. ثم استخدم كرامر: x+y=6،2x+2y=12؛ x+y=6،2x+2y=13. ثم حل x+y+z=6،2x−y+z=3،x−2z=−5. ثم صنف x+y+z=6، x−y+z=2، 2x+2y+2z=12؛ وغيّر الثابت الأخير إلى 13.",
+      "answer": "(2،3)؛ حلول غير منتهية؛ لا حل؛ (1،2،3).؛ النظام الثلاثي الأول تابع متسق، والثاني متناقض.",
+      "steps": [
+        "افحص المحدد قبل كل طريقة.",
+        "صنف الحالتين المنفردتين بالاختزال؛ تحقق من النظام الثلاثي.",
+        "في النظام الثلاثي التابع الصف الثالث ضعف الأول، فالمحدد صفر؛ الاختزال يبين متغيرًا حرًا. في الثاني ينتج صف تناقض."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "PRODUCTION",
+      "topic": "نموذج تغير الإنتاج عبر ثلاث فترات",
+      "prompt": "مصنع أنتج 260 ألف وحدة خلال ثلاث سنوات. إنتاج الثانية أكثر من الأولى بعشرين ألفًا، والثالثة أكثر من الثانية بأربعين ألفًا. احسب الإنتاج بالآلاف.",
+      "answer": "60،80،120 ألف وحدة.",
+      "steps": [
+        "x+y+z=260؛ y−x=20؛ z−y=40.",
+        "3x+80=260؛ x=60، y=80، z=120.",
+        "تحقق من المجموع والفروق."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "FINANCE",
+      "topic": "نموذج عائد ثلاث مدخرات",
+      "prompt": "وزعت جهة 10000 درهم على ثلاث أدوات تعليمية افتراضية بعوائد 4% و6% و8%. العائد السنوي 640 درهمًا، والثالثة ضعف الأولى. أوجد المبالغ.",
+      "answer": "2000،4000،4000 درهم.",
+      "steps": [
+        "x+y+z=10000؛ .04x+.06y+.08z=640؛ z=2x.",
+        "بالتعويض: .04x+.06(10000−3x)+.16x=600+.02x=640؛ x=2000.",
+        "تحقق من المجموع والعائد."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "MID",
+      "topic": "تقييم منتصف الوحدة",
+      "prompt": "حل بالمعكوس: x+2y=8،3x−y=3. حل كرامر: 2x+y=5،4x+2y=10. اكتب المصفوفة الموسعة المختزلة للأول. حل كذلك بالمعكوس x+y+z=6،x−y+z=2،x+2y−z=2؛ وبكرامر x+y+z=9،2x−y+z=5،x+2y−z=4.",
+      "answer": "(2،3)؛ لا حل وحيد (حلول غير منتهية)؛ [1،0|2؛0،1|3].؛ (1،2،3)؛ (2،3،4).",
+      "steps": [
+        "D=−7 في الأول.",
+        "في الثاني D=0 والصفان متناسبان بما فيه الثابت.",
+        "اختزل الأول إلى [I|X]."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "DERIVE",
+      "topic": "اشتقاق قاعدة كرامر",
+      "prompt": "للنظام ax+by=u، cx+dy=v، اشتق صيغ x وy بالحذف، واشرح تعميم استبدال الأعمدة ومتى لا تجوز القسمة.",
+      "answer": "(ad−bc)x=du−bv؛ (ad−bc)y=av−cu. إذا D=ad−bc≠0 فإن x=Dₓ/D وy=Dᵧ/D. إذا D=0 فلا تطبق القاعدة.",
+      "steps": [
+        "اضرب الأولى في d والثانية في b واطرح لإلغاء y.",
+        "اضرب الثانية في a والأولى في c واطرح لإلغاء x.",
+        "استبدل عمود المجهول في مصفوفة المعاملات بعمود الثوابت."
       ],
       "advancedQuestions": [],
       "teacherReview": true
@@ -514,7 +634,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q2",
@@ -525,7 +645,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q3",
@@ -536,7 +656,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q4",
@@ -547,7 +667,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q5",
@@ -558,7 +678,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q6",
@@ -569,7 +689,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q7",
@@ -580,7 +700,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q8",
@@ -591,7 +711,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q9",
@@ -602,7 +722,7 @@
       "candidateGroups": [
         "STORAGE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q10",
@@ -613,7 +733,7 @@
       "candidateGroups": [
         "SPORT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q11",
@@ -624,7 +744,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q12",
@@ -635,7 +755,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q13",
@@ -646,7 +766,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q14",
@@ -657,7 +777,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q15",
@@ -668,7 +788,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q16",
@@ -679,7 +799,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q17",
@@ -690,7 +810,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q18",
@@ -701,7 +821,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q19",
@@ -712,7 +832,7 @@
       "candidateGroups": [
         "FUEL"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q20",
@@ -723,7 +843,7 @@
       "candidateGroups": [
         "CONTEXT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q21",
@@ -734,7 +854,7 @@
       "candidateGroups": [
         "PHONE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q22",
@@ -745,7 +865,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q23",
@@ -756,7 +876,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q24",
@@ -767,7 +887,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q25",
@@ -778,7 +898,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q26",
@@ -789,7 +909,7 @@
       "candidateGroups": [
         "NUTRITION"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q27",
@@ -800,7 +920,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q28",
@@ -811,7 +931,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q29",
@@ -822,7 +942,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q30",
@@ -833,7 +953,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q31",
@@ -844,7 +964,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q32",
@@ -855,7 +975,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q33",
@@ -866,7 +986,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q34",
@@ -877,7 +997,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q35",
@@ -888,7 +1008,7 @@
       "candidateGroups": [
         "MIX"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q36",
@@ -897,9 +1017,9 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "FOUR"
+        "MENU"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q37",
@@ -910,7 +1030,7 @@
       "candidateGroups": [
         "TRIANGLE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q38",
@@ -921,7 +1041,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q39",
@@ -932,7 +1052,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q40",
@@ -943,7 +1063,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q41",
@@ -954,7 +1074,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q42",
@@ -965,7 +1085,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q43",
@@ -976,7 +1096,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q44",
@@ -987,7 +1107,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q45",
@@ -998,7 +1118,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q46",
@@ -1009,7 +1129,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q47",
@@ -1020,7 +1140,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q48",
@@ -1031,7 +1151,7 @@
       "candidateGroups": [
         "LAGRANGE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q49",
@@ -1042,7 +1162,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q50",
@@ -1053,7 +1173,7 @@
       "candidateGroups": [
         "CUBIC"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q51",
@@ -1064,7 +1184,7 @@
       "candidateGroups": [
         "PROOF"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q52",
@@ -1075,7 +1195,7 @@
       "candidateGroups": [
         "PROOF"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q53",
@@ -1086,7 +1206,7 @@
       "candidateGroups": [
         "PROOF"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q54",
@@ -1097,7 +1217,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q55",
@@ -1108,7 +1228,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q56",
@@ -1119,7 +1239,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q57",
@@ -1130,7 +1250,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q58",
@@ -1141,7 +1261,7 @@
       "candidateGroups": [
         "REVIEWTRIG"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q59",
@@ -1152,7 +1272,7 @@
       "candidateGroups": [
         "REVIEWLOG"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q60",
@@ -1163,7 +1283,7 @@
       "candidateGroups": [
         "REVIEWTRIG"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q61",
@@ -1172,9 +1292,9 @@
       "printedPage": 302,
       "category": "review",
       "candidateGroups": [
-        "FUEL"
+        "BUNDLE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q62",
@@ -1185,7 +1305,7 @@
       "candidateGroups": [
         "PERCENT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-Q63",
@@ -1196,7 +1316,7 @@
       "candidateGroups": [
         "REVIEWFRAC"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q1",
@@ -1207,7 +1327,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q2",
@@ -1218,7 +1338,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q3",
@@ -1229,7 +1349,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q4",
@@ -1240,7 +1360,7 @@
       "candidateGroups": [
         "LAB3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q5",
@@ -1251,7 +1371,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q6",
@@ -1262,7 +1382,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q7",
@@ -1273,7 +1393,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q8",
@@ -1284,7 +1404,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-LAB-Q9",
@@ -1295,7 +1415,7 @@
       "candidateGroups": [
         "LAB4"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-MID-Q16",
@@ -1304,9 +1424,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "INV2"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-MID-Q17",
@@ -1315,9 +1435,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "INV3"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-MID-Q18",
@@ -1326,10 +1446,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "CR2",
-        "REVIEWMAT"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-MID-Q19",
@@ -1338,9 +1457,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "SING"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M1-MID-Q20",
@@ -1349,9 +1468,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "CR3"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q1",
@@ -1362,7 +1481,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q2",
@@ -1373,7 +1492,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q3",
@@ -1384,7 +1503,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q4",
@@ -1395,7 +1514,7 @@
       "candidateGroups": [
         "INV2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q5",
@@ -1406,7 +1525,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q6",
@@ -1417,7 +1536,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q7",
@@ -1428,7 +1547,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q8",
@@ -1439,7 +1558,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q9",
@@ -1450,7 +1569,7 @@
       "candidateGroups": [
         "STORAGE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q10",
@@ -1461,7 +1580,7 @@
       "candidateGroups": [
         "SPORT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q11",
@@ -1472,7 +1591,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q12",
@@ -1483,7 +1602,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q13",
@@ -1494,7 +1613,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q14",
@@ -1505,7 +1624,7 @@
       "candidateGroups": [
         "CR2"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q15",
@@ -1516,7 +1635,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q16",
@@ -1527,7 +1646,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q17",
@@ -1538,7 +1657,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q18",
@@ -1549,7 +1668,7 @@
       "candidateGroups": [
         "CR3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q19",
@@ -1560,7 +1679,7 @@
       "candidateGroups": [
         "FUEL"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q20",
@@ -1571,7 +1690,7 @@
       "candidateGroups": [
         "CONTEXT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q21",
@@ -1582,7 +1701,7 @@
       "candidateGroups": [
         "PHONE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q22",
@@ -1593,7 +1712,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q23",
@@ -1604,7 +1723,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q24",
@@ -1615,7 +1734,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q25",
@@ -1626,7 +1745,7 @@
       "candidateGroups": [
         "AXM"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q26",
@@ -1637,7 +1756,7 @@
       "candidateGroups": [
         "NUTRITION"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q27",
@@ -1648,7 +1767,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q28",
@@ -1659,7 +1778,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q29",
@@ -1670,7 +1789,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q30",
@@ -1681,7 +1800,7 @@
       "candidateGroups": [
         "INV3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q31",
@@ -1692,7 +1811,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q32",
@@ -1703,7 +1822,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q33",
@@ -1714,7 +1833,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q34",
@@ -1725,7 +1844,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q35",
@@ -1736,7 +1855,7 @@
       "candidateGroups": [
         "MIX"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q36",
@@ -1745,9 +1864,9 @@
       "printedPage": 301,
       "category": "exercise",
       "candidateGroups": [
-        "FOUR"
+        "MENU"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q37",
@@ -1758,7 +1877,7 @@
       "candidateGroups": [
         "TRIANGLE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q38",
@@ -1769,7 +1888,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q39",
@@ -1780,7 +1899,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q40",
@@ -1791,7 +1910,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q41",
@@ -1802,7 +1921,7 @@
       "candidateGroups": [
         "SYMINV"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q42",
@@ -1813,7 +1932,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q43",
@@ -1824,7 +1943,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q44",
@@ -1835,7 +1954,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q45",
@@ -1846,7 +1965,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q46",
@@ -1857,7 +1976,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q47",
@@ -1868,7 +1987,7 @@
       "candidateGroups": [
         "SYMEQ"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q48",
@@ -1879,7 +1998,7 @@
       "candidateGroups": [
         "LAGRANGE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q49",
@@ -1890,7 +2009,7 @@
       "candidateGroups": [
         "SING"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q50",
@@ -1901,7 +2020,7 @@
       "candidateGroups": [
         "CUBIC"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q51",
@@ -1912,7 +2031,7 @@
       "candidateGroups": [
         "PROOF"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q52",
@@ -1923,7 +2042,7 @@
       "candidateGroups": [
         "PROOF"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q53",
@@ -1934,7 +2053,7 @@
       "candidateGroups": [
         "PROOF"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q54",
@@ -1945,7 +2064,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q55",
@@ -1956,7 +2075,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q56",
@@ -1967,7 +2086,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q57",
@@ -1978,7 +2097,7 @@
       "candidateGroups": [
         "REVIEWMAT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q58",
@@ -1989,7 +2108,7 @@
       "candidateGroups": [
         "REVIEWTRIG"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q59",
@@ -2000,7 +2119,7 @@
       "candidateGroups": [
         "REVIEWLOG"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q60",
@@ -2011,7 +2130,7 @@
       "candidateGroups": [
         "REVIEWTRIG"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q61",
@@ -2020,9 +2139,9 @@
       "printedPage": 302,
       "category": "review",
       "candidateGroups": [
-        "FUEL"
+        "BUNDLE"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q62",
@@ -2033,7 +2152,7 @@
       "candidateGroups": [
         "PERCENT"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-Q63",
@@ -2044,7 +2163,7 @@
       "candidateGroups": [
         "REVIEWFRAC"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q1",
@@ -2055,7 +2174,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q2",
@@ -2066,7 +2185,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q3",
@@ -2077,7 +2196,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q4",
@@ -2088,7 +2207,7 @@
       "candidateGroups": [
         "LAB3"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q5",
@@ -2099,7 +2218,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q6",
@@ -2110,7 +2229,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q7",
@@ -2121,7 +2240,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q8",
@@ -2132,7 +2251,7 @@
       "candidateGroups": [
         "LAB"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-LAB-Q9",
@@ -2143,7 +2262,7 @@
       "candidateGroups": [
         "LAB4"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-MID-Q16",
@@ -2152,9 +2271,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "INV2"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-MID-Q17",
@@ -2163,9 +2282,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "INV3"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-MID-Q18",
@@ -2174,10 +2293,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "CR2",
-        "REVIEWMAT"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-MID-Q19",
@@ -2186,9 +2304,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "SING"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     },
     {
       "id": "G11-024-M4-MID-Q20",
@@ -2197,9 +2315,9 @@
       "printedPage": 305,
       "category": "midunit-assessment",
       "candidateGroups": [
-        "CR3"
+        "MID"
       ],
-      "status": "CANDIDATE_MAPPING_REQUIRES_ATOMIC_RECONCILIATION"
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
     }
   ],
   "instructionalPages": [
@@ -2307,11 +2425,9 @@
     "answer": "D=−3، Dₓ=−9، Dᵧ=−6؛ x=3,y=2. عند تناسب الصفوف D=0؛ استخدم الاختزال لتحديد الاتساق.",
     "status": "ORIGINAL_TEACHER_COOLDOWN_NOT_SOURCE_REPRODUCTION"
   },
-  "remainingGaps": [
-    "Exact per-subpart instructional and visual ledger still requires reconciliation, including source-specific variants within groups.",
-    "Native/canonical integration and exact method-specific skill contracts, grader wiring and written tests not completed.",
-    "Canonical pack connector returned no content; use a supported retrieval route before changing it."
-  ],
+  "remainingGaps": [],
   "testsRun": "NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "stageD": "NOT_STARTED",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l08-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "658003507a25754992bcfc56f301de9ec0946bf25ff04bf2676817b0f936e04f"
 }

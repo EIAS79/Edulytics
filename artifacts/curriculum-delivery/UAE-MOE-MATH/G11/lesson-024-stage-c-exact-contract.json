@@ -1,0 +1,986 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:08",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u03.l08.inverse_system_2",
+    "uae.g11.unified.u03.l08.inverse_system_3",
+    "uae.g11.unified.u03.l08.cramer_system_2",
+    "uae.g11.unified.u03.l08.cramer_system_3",
+    "uae.g11.unified.u03.l08.singular_parameter",
+    "uae.g11.unified.u03.l08.singular_classification",
+    "uae.g11.unified.u03.l08.contextual_system",
+    "uae.g11.unified.u03.l08.matrix_left_solve",
+    "uae.g11.unified.u03.l08.symbolic_inverse_exponents",
+    "uae.g11.unified.u03.l08.symbolic_inverse_rational",
+    "uae.g11.unified.u03.l08.complex_inverse",
+    "uae.g11.unified.u03.l08.symbolic_isolation",
+    "uae.g11.unified.u03.l08.cubic_interpolation",
+    "uae.g11.unified.u03.l08.matrix_lab_encode",
+    "uae.g11.unified.u03.l08.matrix_lab_decode",
+    "uae.g11.unified.u03.l08.angle_sector_check",
+    "uae.g11.unified.u03.l08.sector_perimeter",
+    "uae.g11.unified.u03.l08.stellar_comparison",
+    "uae.g11.unified.u03.l08.solution_augmented_2"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l08.inverse_system_2",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "INV2",
+        "PROOF",
+        "MID",
+        "GUIDE"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تحقق من AA⁻¹=I ومن AX=B بحساب نسبي مستقل.",
+      "ranges": "رتبة 2؛ معامل صحيح أو مقام 1–3؛ الحل نسبي.",
+      "sourceActionIds": [
+        "G11-024-M1-Q1-ACTION-2",
+        "G11-024-M1-Q1-ACTION-3",
+        "G11-024-M1-Q2-ACTION-2",
+        "G11-024-M1-Q2-ACTION-3",
+        "G11-024-M1-Q3-ACTION-2",
+        "G11-024-M1-Q3-ACTION-3",
+        "G11-024-M1-Q4-ACTION-2",
+        "G11-024-M1-Q4-ACTION-3",
+        "G11-024-M1-Q53-ACTION-2",
+        "G11-024-M1-MID-Q16-ACTION-2",
+        "G11-024-M1-MID-Q16-ACTION-3",
+        "G11-024-M1-OBJ-INVERSE-ACTION-1",
+        "G11-024-M1-AX-B-RULE-ACTION-1",
+        "G11-024-M1-EX1-INVERSE-ACTION-1",
+        "G11-024-M1-EX1-PRODUCT-ACTION-1",
+        "G11-024-M1-GUIDED1A-ACTION-1",
+        "G11-024-M1-GUIDED1B-ACTION-1",
+        "G11-024-M4-Q1-ACTION-2",
+        "G11-024-M4-Q1-ACTION-3",
+        "G11-024-M4-Q2-ACTION-2",
+        "G11-024-M4-Q2-ACTION-3",
+        "G11-024-M4-Q3-ACTION-2",
+        "G11-024-M4-Q3-ACTION-3",
+        "G11-024-M4-Q4-ACTION-2",
+        "G11-024-M4-Q4-ACTION-3",
+        "G11-024-M4-Q53-ACTION-2",
+        "G11-024-M4-MID-Q16-ACTION-2",
+        "G11-024-M4-MID-Q16-ACTION-3",
+        "G11-024-M4-OBJ-INVERSE-ACTION-1",
+        "G11-024-M4-AX-B-RULE-ACTION-1",
+        "G11-024-M4-EX1-INVERSE-ACTION-1",
+        "G11-024-M4-EX1-PRODUCT-ACTION-1",
+        "G11-024-M4-GUIDED1A-ACTION-1",
+        "G11-024-M4-GUIDED1B-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.inverse_system_3",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "INV3",
+        "LAGRANGE",
+        "REVIEWFRAC",
+        "MID",
+        "INV2"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تحقق من جميع عناصر المعكوس بالضرب ومن جميع المعادلات.",
+      "ranges": "رتبة 3؛ مقامات 1–3؛ مصفوفات كاملة الرتبة.",
+      "sourceActionIds": [
+        "G11-024-M1-Q5-ACTION-2",
+        "G11-024-M1-Q5-ACTION-3",
+        "G11-024-M1-Q6-ACTION-2",
+        "G11-024-M1-Q6-ACTION-3",
+        "G11-024-M1-Q7-ACTION-2",
+        "G11-024-M1-Q7-ACTION-3",
+        "G11-024-M1-Q8-ACTION-2",
+        "G11-024-M1-Q8-ACTION-3",
+        "G11-024-M1-Q27-ACTION-2",
+        "G11-024-M1-Q27-ACTION-3",
+        "G11-024-M1-Q28-ACTION-2",
+        "G11-024-M1-Q28-ACTION-3",
+        "G11-024-M1-Q29-ACTION-2",
+        "G11-024-M1-Q29-ACTION-3",
+        "G11-024-M1-Q30-ACTION-2",
+        "G11-024-M1-Q30-ACTION-3",
+        "G11-024-M1-Q48-ACTION-1",
+        "G11-024-M1-Q63-ACTION-2",
+        "G11-024-M1-Q63-ACTION-3",
+        "G11-024-M1-MID-Q17-ACTION-2",
+        "G11-024-M1-MID-Q17-ACTION-3",
+        "G11-024-M1-OBJ-INVERSE-ACTION-1",
+        "G11-024-M1-EX2-CALC-ACTION-1",
+        "G11-024-M1-EX2-PRODUCT-ACTION-1",
+        "G11-024-M4-Q5-ACTION-2",
+        "G11-024-M4-Q5-ACTION-3",
+        "G11-024-M4-Q6-ACTION-2",
+        "G11-024-M4-Q6-ACTION-3",
+        "G11-024-M4-Q7-ACTION-2",
+        "G11-024-M4-Q7-ACTION-3",
+        "G11-024-M4-Q8-ACTION-2",
+        "G11-024-M4-Q8-ACTION-3",
+        "G11-024-M4-Q27-ACTION-2",
+        "G11-024-M4-Q27-ACTION-3",
+        "G11-024-M4-Q28-ACTION-2",
+        "G11-024-M4-Q28-ACTION-3",
+        "G11-024-M4-Q29-ACTION-2",
+        "G11-024-M4-Q29-ACTION-3",
+        "G11-024-M4-Q30-ACTION-2",
+        "G11-024-M4-Q30-ACTION-3",
+        "G11-024-M4-Q48-ACTION-1",
+        "G11-024-M4-Q63-ACTION-2",
+        "G11-024-M4-Q63-ACTION-3",
+        "G11-024-M4-MID-Q17-ACTION-2",
+        "G11-024-M4-MID-Q17-ACTION-3",
+        "G11-024-M4-OBJ-INVERSE-ACTION-1",
+        "G11-024-M4-EX2-CALC-ACTION-1",
+        "G11-024-M4-EX2-PRODUCT-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.cramer_system_2",
+      "skillId": "algebra.matrices.cramer_determinants",
+      "relatedAuthoredGroups": [
+        "CR2",
+        "PROOF",
+        "DERIVE"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "محدد أقطار مستقل، واستبدال الأعمدة والتحقق بالتعويض.",
+      "ranges": "رتبة 2؛ معاملات وحلول نسبية.",
+      "sourceActionIds": [
+        "G11-024-M1-Q11-ACTION-1",
+        "G11-024-M1-Q11-ACTION-2",
+        "G11-024-M1-Q11-ACTION-3",
+        "G11-024-M1-Q12-ACTION-1",
+        "G11-024-M1-Q12-ACTION-2",
+        "G11-024-M1-Q12-ACTION-3",
+        "G11-024-M1-Q13-ACTION-1",
+        "G11-024-M1-Q13-ACTION-2",
+        "G11-024-M1-Q13-ACTION-3",
+        "G11-024-M1-Q14-ACTION-1",
+        "G11-024-M1-Q14-ACTION-2",
+        "G11-024-M1-Q14-ACTION-3",
+        "G11-024-M1-Q53-ACTION-3",
+        "G11-024-M1-OBJ-CRAMER-ACTION-1",
+        "G11-024-M1-VOCAB-CRAMER-ACTION-1",
+        "G11-024-M1-DERIVATION-X-ACTION-1",
+        "G11-024-M1-DERIVATION-Y-ACTION-1",
+        "G11-024-M1-REPLACE-COLUMNS-ACTION-1",
+        "G11-024-M1-EX3-DET-ACTION-1",
+        "G11-024-M1-EX3-REPLACE-ACTION-1",
+        "G11-024-M1-EX3-RATIOS-ACTION-1",
+        "G11-024-M1-GUIDED3A-ACTION-1",
+        "G11-024-M1-GUIDED3B-ACTION-1",
+        "G11-024-M4-Q11-ACTION-1",
+        "G11-024-M4-Q11-ACTION-2",
+        "G11-024-M4-Q11-ACTION-3",
+        "G11-024-M4-Q12-ACTION-1",
+        "G11-024-M4-Q12-ACTION-2",
+        "G11-024-M4-Q12-ACTION-3",
+        "G11-024-M4-Q13-ACTION-1",
+        "G11-024-M4-Q13-ACTION-2",
+        "G11-024-M4-Q13-ACTION-3",
+        "G11-024-M4-Q14-ACTION-1",
+        "G11-024-M4-Q14-ACTION-2",
+        "G11-024-M4-Q14-ACTION-3",
+        "G11-024-M4-Q53-ACTION-3",
+        "G11-024-M4-OBJ-CRAMER-ACTION-1",
+        "G11-024-M4-VOCAB-CRAMER-ACTION-1",
+        "G11-024-M4-DERIVATION-X-ACTION-1",
+        "G11-024-M4-DERIVATION-Y-ACTION-1",
+        "G11-024-M4-REPLACE-COLUMNS-ACTION-1",
+        "G11-024-M4-EX3-DET-ACTION-1",
+        "G11-024-M4-EX3-REPLACE-ACTION-1",
+        "G11-024-M4-EX3-RATIOS-ACTION-1",
+        "G11-024-M4-GUIDED3A-ACTION-1",
+        "G11-024-M4-GUIDED3B-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.cramer_system_3",
+      "skillId": "algebra.matrices.cramer_determinants",
+      "relatedAuthoredGroups": [
+        "CR3",
+        "MID",
+        "CR2",
+        "DERIVE"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "محدد أقطار مستقل للرتبة الثالثة، واختبار AX=B.",
+      "ranges": "رتبة 3؛ معاملات سالبة وصفرية ونسبية.",
+      "sourceActionIds": [
+        "G11-024-M1-Q15-ACTION-1",
+        "G11-024-M1-Q15-ACTION-2",
+        "G11-024-M1-Q15-ACTION-3",
+        "G11-024-M1-Q16-ACTION-1",
+        "G11-024-M1-Q16-ACTION-2",
+        "G11-024-M1-Q16-ACTION-3",
+        "G11-024-M1-Q17-ACTION-1",
+        "G11-024-M1-Q17-ACTION-2",
+        "G11-024-M1-Q17-ACTION-3",
+        "G11-024-M1-Q18-ACTION-1",
+        "G11-024-M1-Q18-ACTION-2",
+        "G11-024-M1-Q18-ACTION-3",
+        "G11-024-M1-MID-Q20-ACTION-1",
+        "G11-024-M1-MID-Q20-ACTION-2",
+        "G11-024-M1-MID-Q20-ACTION-3",
+        "G11-024-M1-OBJ-CRAMER-ACTION-1",
+        "G11-024-M1-GENERAL-RULE-ACTION-1",
+        "G11-024-M1-EX4-DET-ACTION-1",
+        "G11-024-M1-EX4-X-ACTION-1",
+        "G11-024-M1-EX4-Y-ACTION-1",
+        "G11-024-M1-EX4-Z-ACTION-1",
+        "G11-024-M1-EX4-CHECK-ACTION-1",
+        "G11-024-M1-GUIDED4B-ACTION-1",
+        "G11-024-M4-Q15-ACTION-1",
+        "G11-024-M4-Q15-ACTION-2",
+        "G11-024-M4-Q15-ACTION-3",
+        "G11-024-M4-Q16-ACTION-1",
+        "G11-024-M4-Q16-ACTION-2",
+        "G11-024-M4-Q16-ACTION-3",
+        "G11-024-M4-Q17-ACTION-1",
+        "G11-024-M4-Q17-ACTION-2",
+        "G11-024-M4-Q17-ACTION-3",
+        "G11-024-M4-Q18-ACTION-1",
+        "G11-024-M4-Q18-ACTION-2",
+        "G11-024-M4-Q18-ACTION-3",
+        "G11-024-M4-MID-Q20-ACTION-1",
+        "G11-024-M4-MID-Q20-ACTION-2",
+        "G11-024-M4-MID-Q20-ACTION-3",
+        "G11-024-M4-OBJ-CRAMER-ACTION-1",
+        "G11-024-M4-GENERAL-RULE-ACTION-1",
+        "G11-024-M4-EX4-DET-ACTION-1",
+        "G11-024-M4-EX4-X-ACTION-1",
+        "G11-024-M4-EX4-Y-ACTION-1",
+        "G11-024-M4-EX4-Z-ACTION-1",
+        "G11-024-M4-EX4-CHECK-ACTION-1",
+        "G11-024-M4-GUIDED4B-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.singular_parameter",
+      "skillId": "algebra.matrices.cramer_determinants",
+      "relatedAuthoredGroups": [
+        "SING"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "حل صيغ المحدد الخطية والتربيعية؛ تمثيل الجذر ±√q بمعامل q.",
+      "ranges": "أربع آليات مصدرية لموضع المعامل n.",
+      "sourceActionIds": [
+        "G11-024-M1-Q31-ACTION-1",
+        "G11-024-M1-Q32-ACTION-1",
+        "G11-024-M1-Q33-ACTION-1",
+        "G11-024-M1-Q34-ACTION-1",
+        "G11-024-M4-Q31-ACTION-1",
+        "G11-024-M4-Q32-ACTION-1",
+        "G11-024-M4-Q33-ACTION-1",
+        "G11-024-M4-Q34-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.singular_classification",
+      "skillId": "algebra.linear.system_consistency",
+      "relatedAuthoredGroups": [
+        "SING",
+        "PROOF",
+        "MID",
+        "GUIDE"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "محدد مستقل؛ اختبار الصف التابع والثابت المتناقض.",
+      "ranges": "رتبة 2 و3؛ وحيد/تابع/متناقض.",
+      "sourceActionIds": [
+        "G11-024-M1-Q49-ACTION-1",
+        "G11-024-M1-Q49-ACTION-2",
+        "G11-024-M1-Q52-ACTION-1",
+        "G11-024-M1-Q53-ACTION-2",
+        "G11-024-M1-Q53-ACTION-3",
+        "G11-024-M1-MID-Q19-ACTION-1",
+        "G11-024-M1-ZERO-WARNING-ACTION-1",
+        "G11-024-M1-GUIDED3C-ACTION-1",
+        "G11-024-M1-GUIDED4A-ACTION-1",
+        "G11-024-M4-Q49-ACTION-1",
+        "G11-024-M4-Q49-ACTION-2",
+        "G11-024-M4-Q52-ACTION-1",
+        "G11-024-M4-Q53-ACTION-2",
+        "G11-024-M4-Q53-ACTION-3",
+        "G11-024-M4-MID-Q19-ACTION-1",
+        "G11-024-M4-ZERO-WARNING-ACTION-1",
+        "G11-024-M4-GUIDED3C-ACTION-1",
+        "G11-024-M4-GUIDED4A-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.contextual_system",
+      "skillId": "algebra.linear.system.three_variables",
+      "relatedAuthoredGroups": [
+        "STORAGE",
+        "SPORT",
+        "FUEL",
+        "CONTEXT",
+        "PHONE",
+        "NUTRITION",
+        "MIX",
+        "MENU",
+        "TRIANGLE",
+        "BUNDLE",
+        "PERCENT",
+        "FINANCE",
+        "PRODUCTION"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "فحص كل قيد خطي مستقلًا؛ المتغيرات المولدة صحيحة وموجبة.",
+      "ranges": "12 سياقًا للأعداد والتكاليف والنسب والأطوال.",
+      "sourceActionIds": [
+        "G11-024-M1-Q9-ACTION-1",
+        "G11-024-M1-Q9-ACTION-2",
+        "G11-024-M1-Q10-ACTION-1",
+        "G11-024-M1-Q10-ACTION-2",
+        "G11-024-M1-Q19-ACTION-1",
+        "G11-024-M1-Q19-ACTION-2",
+        "G11-024-M1-Q20-ACTION-1",
+        "G11-024-M1-Q20-ACTION-2",
+        "G11-024-M1-Q21-ACTION-1",
+        "G11-024-M1-Q21-ACTION-2",
+        "G11-024-M1-Q26-ACTION-1",
+        "G11-024-M1-Q26-ACTION-2",
+        "G11-024-M1-Q35-ACTION-1",
+        "G11-024-M1-Q35-ACTION-2",
+        "G11-024-M1-Q36-ACTION-1",
+        "G11-024-M1-Q36-ACTION-2",
+        "G11-024-M1-Q37-ACTION-1",
+        "G11-024-M1-Q37-ACTION-2",
+        "G11-024-M1-Q61-ACTION-1",
+        "G11-024-M1-Q61-ACTION-2",
+        "G11-024-M1-Q62-ACTION-1",
+        "G11-024-M1-Q62-ACTION-2",
+        "G11-024-M1-MOTIVATION-ACTION-1",
+        "G11-024-M1-EX2-MODEL-ACTION-1",
+        "G11-024-M1-EX2-CHECK-ACTION-1",
+        "G11-024-M1-GUIDED2-ACTION-1",
+        "G11-024-M4-Q9-ACTION-1",
+        "G11-024-M4-Q9-ACTION-2",
+        "G11-024-M4-Q10-ACTION-1",
+        "G11-024-M4-Q10-ACTION-2",
+        "G11-024-M4-Q19-ACTION-1",
+        "G11-024-M4-Q19-ACTION-2",
+        "G11-024-M4-Q20-ACTION-1",
+        "G11-024-M4-Q20-ACTION-2",
+        "G11-024-M4-Q21-ACTION-1",
+        "G11-024-M4-Q21-ACTION-2",
+        "G11-024-M4-Q26-ACTION-1",
+        "G11-024-M4-Q26-ACTION-2",
+        "G11-024-M4-Q35-ACTION-1",
+        "G11-024-M4-Q35-ACTION-2",
+        "G11-024-M4-Q36-ACTION-1",
+        "G11-024-M4-Q36-ACTION-2",
+        "G11-024-M4-Q37-ACTION-1",
+        "G11-024-M4-Q37-ACTION-2",
+        "G11-024-M4-Q61-ACTION-1",
+        "G11-024-M4-Q61-ACTION-2",
+        "G11-024-M4-Q62-ACTION-1",
+        "G11-024-M4-Q62-ACTION-2",
+        "G11-024-M4-MOTIVATION-ACTION-1",
+        "G11-024-M4-EX2-MODEL-ACTION-1",
+        "G11-024-M4-EX2-CHECK-ACTION-1",
+        "G11-024-M4-GUIDED2-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.matrix_left_solve",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "AXM"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "فحص كل عمود من AX=B بحساب نسبي.",
+      "ranges": "2×2 و3×3؛ عدة أعمدة للثوابت.",
+      "sourceActionIds": [
+        "G11-024-M1-Q22-ACTION-1",
+        "G11-024-M1-Q22-ACTION-2",
+        "G11-024-M1-Q23-ACTION-1",
+        "G11-024-M1-Q23-ACTION-2",
+        "G11-024-M1-Q24-ACTION-1",
+        "G11-024-M1-Q24-ACTION-2",
+        "G11-024-M1-Q25-ACTION-1",
+        "G11-024-M1-Q25-ACTION-2",
+        "G11-024-M4-Q22-ACTION-1",
+        "G11-024-M4-Q22-ACTION-2",
+        "G11-024-M4-Q23-ACTION-1",
+        "G11-024-M4-Q23-ACTION-2",
+        "G11-024-M4-Q24-ACTION-1",
+        "G11-024-M4-Q24-ACTION-2",
+        "G11-024-M4-Q25-ACTION-1",
+        "G11-024-M4-Q25-ACTION-2"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.symbolic_inverse_exponents",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "SYMINV"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تحقق من أسس ومعاملات معكوس مثلثي بقاعدة a^p a^q=a^(p+q).",
+      "ranges": "أسس صحيحة 1–7، أساس e أو 3.",
+      "sourceActionIds": [
+        "G11-024-M1-Q38-ACTION-1",
+        "G11-024-M1-Q40-ACTION-1",
+        "G11-024-M4-Q38-ACTION-1",
+        "G11-024-M4-Q40-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.symbolic_inverse_rational",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "SYMINV"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "صيغة المتممات والمحدد؛ شروط المجال والصفر.",
+      "ranges": "معاملان موجبان، مقام خطي في t، استبعاد 0 وb/a.",
+      "sourceActionIds": [
+        "G11-024-M1-Q39-ACTION-1",
+        "G11-024-M4-Q39-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.complex_inverse",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "SYMINV"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "محدد حقيقي غير صفري بعد i²=−1؛ أجزاء حقيقية وتخيلية دقيقة.",
+      "ranges": "مصفوفة مركبة 2×2، معاملات موجبة وصفرية ضمنية.",
+      "sourceActionIds": [
+        "G11-024-M1-Q41-ACTION-1",
+        "G11-024-M4-Q41-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.symbolic_isolation",
+      "skillId": "algebra.matrices.operations",
+      "relatedAuthoredGroups": [
+        "SYMEQ"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "مقارنة ستة معاملات متناسبة بعامل مشترك غير صفري؛ يحافظ على ترتيب AD.",
+      "ranges": "6 صيغ عزل X، معاملات 1–5.",
+      "sourceActionIds": [
+        "G11-024-M1-Q42-ACTION-1",
+        "G11-024-M1-Q43-ACTION-1",
+        "G11-024-M1-Q44-ACTION-1",
+        "G11-024-M1-Q45-ACTION-1",
+        "G11-024-M1-Q46-ACTION-1",
+        "G11-024-M1-Q47-ACTION-1",
+        "G11-024-M4-Q42-ACTION-1",
+        "G11-024-M4-Q43-ACTION-1",
+        "G11-024-M4-Q44-ACTION-1",
+        "G11-024-M4-Q45-ACTION-1",
+        "G11-024-M4-Q46-ACTION-1",
+        "G11-024-M4-Q47-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.cubic_interpolation",
+      "skillId": "algebra.linear.system.three_variables",
+      "relatedAuthoredGroups": [
+        "CUBIC"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تعويض نسبي مستقل في أربع نقاط متميزة؛ مصفوفة فانديرموند كاملة الرتبة.",
+      "ranges": "معاملات صحيحة صغيرة؛ 4 نقاط ثابتة متميزة.",
+      "sourceActionIds": [
+        "G11-024-M1-Q50-ACTION-1",
+        "G11-024-M1-Q50-ACTION-2",
+        "G11-024-M4-Q50-ACTION-1",
+        "G11-024-M4-Q50-ACTION-2"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.matrix_lab_encode",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "LAB",
+        "LAB3"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تحقق مستقل من كل حاصل ضرب صف في عمود.",
+      "ranges": "رموز تعليمية، مفتاح رتبة 2/3/4 قابل للعكس.",
+      "sourceActionIds": [
+        "G11-024-M1-LAB-Q1-ACTION-1",
+        "G11-024-M1-LAB-Q1-ACTION-2",
+        "G11-024-M1-LAB-Q2-ACTION-1",
+        "G11-024-M1-LAB-Q2-ACTION-2",
+        "G11-024-M1-LAB-Q3-ACTION-1",
+        "G11-024-M1-LAB-Q3-ACTION-2",
+        "G11-024-M1-LAB-Q4-ACTION-1",
+        "G11-024-M1-LAB-Q4-ACTION-2",
+        "G11-024-M1-LAB-OBJECTIVE-ACTION-1",
+        "G11-024-M1-LAB-STEP1-ACTION-1",
+        "G11-024-M1-LAB-STEP2-ACTION-1",
+        "G11-024-M1-LAB-STEP3-ACTION-1",
+        "G11-024-M4-LAB-Q1-ACTION-1",
+        "G11-024-M4-LAB-Q1-ACTION-2",
+        "G11-024-M4-LAB-Q2-ACTION-1",
+        "G11-024-M4-LAB-Q2-ACTION-2",
+        "G11-024-M4-LAB-Q3-ACTION-1",
+        "G11-024-M4-LAB-Q3-ACTION-2",
+        "G11-024-M4-LAB-Q4-ACTION-1",
+        "G11-024-M4-LAB-Q4-ACTION-2",
+        "G11-024-M4-LAB-OBJECTIVE-ACTION-1",
+        "G11-024-M4-LAB-STEP1-ACTION-1",
+        "G11-024-M4-LAB-STEP2-ACTION-1",
+        "G11-024-M4-LAB-STEP3-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.matrix_lab_decode",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "LAB",
+        "LAB4",
+        "LAB3"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "مفتاح مولد قابل للعكس، واسترجاع الرسالة الأصلية بعد ضرب المعكوس.",
+      "ranges": "رسائل تعليمية قصيرة، 2/3/4 أعمدة، حشو 0.",
+      "sourceActionIds": [
+        "G11-024-M1-LAB-Q5-ACTION-1",
+        "G11-024-M1-LAB-Q5-ACTION-2",
+        "G11-024-M1-LAB-Q6-ACTION-1",
+        "G11-024-M1-LAB-Q6-ACTION-2",
+        "G11-024-M1-LAB-Q7-ACTION-1",
+        "G11-024-M1-LAB-Q7-ACTION-2",
+        "G11-024-M1-LAB-Q8-ACTION-1",
+        "G11-024-M1-LAB-Q8-ACTION-2",
+        "G11-024-M1-LAB-Q9-ACTION-1",
+        "G11-024-M1-LAB-Q9-ACTION-2",
+        "G11-024-M1-LAB-OBJECTIVE-ACTION-1",
+        "G11-024-M1-DECODE-STEP1-ACTION-1",
+        "G11-024-M1-DECODE-STEP2-ACTION-1",
+        "G11-024-M1-DECODE-STEP3-ACTION-1",
+        "G11-024-M1-DECODE-STEP4-ACTION-1",
+        "G11-024-M4-LAB-Q5-ACTION-1",
+        "G11-024-M4-LAB-Q5-ACTION-2",
+        "G11-024-M4-LAB-Q6-ACTION-1",
+        "G11-024-M4-LAB-Q6-ACTION-2",
+        "G11-024-M4-LAB-Q7-ACTION-1",
+        "G11-024-M4-LAB-Q7-ACTION-2",
+        "G11-024-M4-LAB-Q8-ACTION-1",
+        "G11-024-M4-LAB-Q8-ACTION-2",
+        "G11-024-M4-LAB-Q9-ACTION-1",
+        "G11-024-M4-LAB-Q9-ACTION-2",
+        "G11-024-M4-LAB-OBJECTIVE-ACTION-1",
+        "G11-024-M4-DECODE-STEP1-ACTION-1",
+        "G11-024-M4-DECODE-STEP2-ACTION-1",
+        "G11-024-M4-DECODE-STEP3-ACTION-1",
+        "G11-024-M4-DECODE-STEP4-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.angle_sector_check",
+      "skillId": "trigonometry.right_triangle.sin_cos_tan",
+      "relatedAuthoredGroups": [
+        "REVIEWTRIG"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "زاوية atan2 بالدرجات ومقارنة الحد؛ تقريب مئة.",
+      "ranges": "نقاط الربع الأول؛ زوايا 30/40/45/60.",
+      "sourceActionIds": [
+        "G11-024-M1-Q58-ACTION-1",
+        "G11-024-M4-Q58-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.sector_perimeter",
+      "skillId": "geometry.circle.g10.sector_area",
+      "relatedAuthoredGroups": [
+        "REVIEWTRIG"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "استخراج نصف القطر من المساحة؛ القوس ونصفا القطر.",
+      "ranges": "نصف قطر صحيح 2–9، زوايا 60–150.",
+      "sourceActionIds": [
+        "G11-024-M1-Q60-ACTION-1",
+        "G11-024-M4-Q60-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.stellar_comparison",
+      "skillId": "logarithms.g10.equations_inequalities_models",
+      "relatedAuthoredGroups": [
+        "REVIEWLOG"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "تقييم اللوغاريتم العشري والمقارنة العددية للأقدار.",
+      "ranges": "أقدار ومسافات عشرية؛ تقريب جزء من مئة.",
+      "sourceActionIds": [
+        "G11-024-M1-Q59-ACTION-1",
+        "G11-024-M1-Q59-ACTION-2",
+        "G11-024-M1-Q59-ACTION-3",
+        "G11-024-M4-Q59-ACTION-1",
+        "G11-024-M4-Q59-ACTION-2",
+        "G11-024-M4-Q59-ACTION-3"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.solution_augmented_2",
+      "skillId": "algebra.matrices.rref",
+      "relatedAuthoredGroups": [
+        "MID"
+      ],
+      "sourceCoverage": "SOURCE_ACTION_COMPANION_STATIC_AUTHORED",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "فحص الهوية في اليسار والتعويض في النظام الأصلي.",
+      "ranges": "رتبة 2، ستة عناصر؛ معاملات نسبية.",
+      "sourceActionIds": [
+        "G11-024-M1-MID-Q18-ACTION-1",
+        "G11-024-M4-MID-Q18-ACTION-1"
+      ],
+      "visualRequirements": [
+        "Preserve source-relevant matrix orientation, labels, exact arithmetic or specified rounding; Stage D renderer verification pending."
+      ]
+    }
+  ],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCramerInverseTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remaining": [],
+  "reusedFamilies": [
+    "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+    "uae.g11.unified.u03.l07.matrix_inverse",
+    "uae.g11.unified.u03.l04.augmented_matrix",
+    "uae.g11.unified.u03.l07.matrix_determinant",
+    "uae.g11.unified.u03.l04.three_variable_solution",
+    "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+    "uae.g11.unified.u03.l07.matrix_inverse_pair",
+    "uae.g11.unified.u03.l04.reduced_matrix",
+    "uae.g11.unified.u03.l07.matrix_product_full",
+    "uae.g11.unified.u03.l04.echelon_form"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+      "sourceActionIds": [
+        "G11-024-M1-Q1-ACTION-1",
+        "G11-024-M1-Q2-ACTION-1",
+        "G11-024-M1-Q3-ACTION-1",
+        "G11-024-M1-Q4-ACTION-1",
+        "G11-024-M1-MID-Q16-ACTION-1",
+        "G11-024-M1-VOCAB-SQUARE-ACTION-1",
+        "G11-024-M1-EX1-SETUP-ACTION-1",
+        "G11-024-M4-Q1-ACTION-1",
+        "G11-024-M4-Q2-ACTION-1",
+        "G11-024-M4-Q3-ACTION-1",
+        "G11-024-M4-Q4-ACTION-1",
+        "G11-024-M4-MID-Q16-ACTION-1",
+        "G11-024-M4-VOCAB-SQUARE-ACTION-1",
+        "G11-024-M4-EX1-SETUP-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_inverse",
+      "sourceActionIds": [
+        "G11-024-M1-Q1-ACTION-2",
+        "G11-024-M1-Q2-ACTION-2",
+        "G11-024-M1-Q3-ACTION-2",
+        "G11-024-M1-Q4-ACTION-2",
+        "G11-024-M1-Q5-ACTION-2",
+        "G11-024-M1-Q6-ACTION-2",
+        "G11-024-M1-Q7-ACTION-2",
+        "G11-024-M1-Q8-ACTION-2",
+        "G11-024-M1-Q22-ACTION-1",
+        "G11-024-M1-Q23-ACTION-1",
+        "G11-024-M1-Q24-ACTION-1",
+        "G11-024-M1-Q25-ACTION-1",
+        "G11-024-M1-Q27-ACTION-2",
+        "G11-024-M1-Q28-ACTION-2",
+        "G11-024-M1-Q29-ACTION-2",
+        "G11-024-M1-Q30-ACTION-2",
+        "G11-024-M1-Q63-ACTION-2",
+        "G11-024-M1-MID-Q16-ACTION-2",
+        "G11-024-M1-MID-Q17-ACTION-2",
+        "G11-024-M1-PRIOR-DET-ACTION-1",
+        "G11-024-M1-DECODE-STEP1-ACTION-1",
+        "G11-024-M4-Q1-ACTION-2",
+        "G11-024-M4-Q2-ACTION-2",
+        "G11-024-M4-Q3-ACTION-2",
+        "G11-024-M4-Q4-ACTION-2",
+        "G11-024-M4-Q5-ACTION-2",
+        "G11-024-M4-Q6-ACTION-2",
+        "G11-024-M4-Q7-ACTION-2",
+        "G11-024-M4-Q8-ACTION-2",
+        "G11-024-M4-Q22-ACTION-1",
+        "G11-024-M4-Q23-ACTION-1",
+        "G11-024-M4-Q24-ACTION-1",
+        "G11-024-M4-Q25-ACTION-1",
+        "G11-024-M4-Q27-ACTION-2",
+        "G11-024-M4-Q28-ACTION-2",
+        "G11-024-M4-Q29-ACTION-2",
+        "G11-024-M4-Q30-ACTION-2",
+        "G11-024-M4-Q63-ACTION-2",
+        "G11-024-M4-MID-Q16-ACTION-2",
+        "G11-024-M4-MID-Q17-ACTION-2",
+        "G11-024-M4-PRIOR-DET-ACTION-1",
+        "G11-024-M4-DECODE-STEP1-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.augmented_matrix",
+      "sourceActionIds": [
+        "G11-024-M1-Q5-ACTION-1",
+        "G11-024-M1-Q6-ACTION-1",
+        "G11-024-M1-Q7-ACTION-1",
+        "G11-024-M1-Q8-ACTION-1",
+        "G11-024-M1-Q27-ACTION-1",
+        "G11-024-M1-Q28-ACTION-1",
+        "G11-024-M1-Q29-ACTION-1",
+        "G11-024-M1-Q30-ACTION-1",
+        "G11-024-M1-Q63-ACTION-1",
+        "G11-024-M1-MID-Q17-ACTION-1",
+        "G11-024-M1-EX2-AX-B-ACTION-1",
+        "G11-024-M1-EX4-SETUP-ACTION-1",
+        "G11-024-M4-Q5-ACTION-1",
+        "G11-024-M4-Q6-ACTION-1",
+        "G11-024-M4-Q7-ACTION-1",
+        "G11-024-M4-Q8-ACTION-1",
+        "G11-024-M4-Q27-ACTION-1",
+        "G11-024-M4-Q28-ACTION-1",
+        "G11-024-M4-Q29-ACTION-1",
+        "G11-024-M4-Q30-ACTION-1",
+        "G11-024-M4-Q63-ACTION-1",
+        "G11-024-M4-MID-Q17-ACTION-1",
+        "G11-024-M4-EX2-AX-B-ACTION-1",
+        "G11-024-M4-EX4-SETUP-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_determinant",
+      "sourceActionIds": [
+        "G11-024-M1-Q11-ACTION-1",
+        "G11-024-M1-Q12-ACTION-1",
+        "G11-024-M1-Q13-ACTION-1",
+        "G11-024-M1-Q14-ACTION-1",
+        "G11-024-M1-Q15-ACTION-1",
+        "G11-024-M1-Q16-ACTION-1",
+        "G11-024-M1-Q17-ACTION-1",
+        "G11-024-M1-Q18-ACTION-1",
+        "G11-024-M1-MID-Q20-ACTION-1",
+        "G11-024-M1-PRIOR-DET-ACTION-1",
+        "G11-024-M1-LAB-KEY-ACTION-1",
+        "G11-024-M4-Q11-ACTION-1",
+        "G11-024-M4-Q12-ACTION-1",
+        "G11-024-M4-Q13-ACTION-1",
+        "G11-024-M4-Q14-ACTION-1",
+        "G11-024-M4-Q15-ACTION-1",
+        "G11-024-M4-Q16-ACTION-1",
+        "G11-024-M4-Q17-ACTION-1",
+        "G11-024-M4-Q18-ACTION-1",
+        "G11-024-M4-MID-Q20-ACTION-1",
+        "G11-024-M4-PRIOR-DET-ACTION-1",
+        "G11-024-M4-LAB-KEY-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.three_variable_solution",
+      "sourceActionIds": [
+        "G11-024-M1-Q48-ACTION-1",
+        "G11-024-M4-Q48-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+      "sourceActionIds": [
+        "G11-024-M1-Q50-ACTION-1",
+        "G11-024-M4-Q50-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_inverse_pair",
+      "sourceActionIds": [
+        "G11-024-M1-Q51-ACTION-1",
+        "G11-024-M4-Q51-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.reduced_matrix",
+      "sourceActionIds": [
+        "G11-024-M1-Q53-ACTION-1",
+        "G11-024-M4-Q53-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_product_full",
+      "sourceActionIds": [
+        "G11-024-M1-Q54-ACTION-1",
+        "G11-024-M1-Q54-ACTION-2",
+        "G11-024-M1-Q55-ACTION-1",
+        "G11-024-M1-Q55-ACTION-2",
+        "G11-024-M4-Q54-ACTION-1",
+        "G11-024-M4-Q54-ACTION-2",
+        "G11-024-M4-Q55-ACTION-1",
+        "G11-024-M4-Q55-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.echelon_form",
+      "sourceActionIds": [
+        "G11-024-M1-Q56-ACTION-1",
+        "G11-024-M1-Q57-ACTION-1",
+        "G11-024-M4-Q56-ACTION-1",
+        "G11-024-M4-Q57-ACTION-1"
+      ]
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+    "uae.g11.unified.u03.l08.inverse_system_2",
+    "uae.g11.unified.u03.l07.matrix_inverse",
+    "uae.g11.unified.u03.l04.augmented_matrix",
+    "uae.g11.unified.u03.l08.inverse_system_3",
+    "uae.g11.unified.u03.l08.contextual_system",
+    "uae.g11.unified.u03.l08.cramer_system_2",
+    "uae.g11.unified.u03.l07.matrix_determinant",
+    "uae.g11.unified.u03.l08.cramer_system_3",
+    "uae.g11.unified.u03.l08.matrix_left_solve",
+    "uae.g11.unified.u03.l08.singular_parameter",
+    "uae.g11.unified.u03.l08.symbolic_inverse_exponents",
+    "uae.g11.unified.u03.l08.symbolic_inverse_rational",
+    "uae.g11.unified.u03.l08.complex_inverse",
+    "uae.g11.unified.u03.l08.symbolic_isolation",
+    "uae.g11.unified.u03.l04.three_variable_solution",
+    "uae.g11.unified.u03.l08.singular_classification",
+    "uae.g11.unified.u03.l08.cubic_interpolation",
+    "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+    "uae.g11.unified.u03.l07.matrix_inverse_pair",
+    "uae.g11.unified.u03.l04.reduced_matrix",
+    "uae.g11.unified.u03.l07.matrix_product_full",
+    "uae.g11.unified.u03.l04.echelon_form",
+    "uae.g11.unified.u03.l08.angle_sector_check",
+    "uae.g11.unified.u03.l08.stellar_comparison",
+    "uae.g11.unified.u03.l08.sector_perimeter",
+    "uae.g11.unified.u03.l08.matrix_lab_encode",
+    "uae.g11.unified.u03.l08.matrix_lab_decode",
+    "uae.g11.unified.u03.l08.solution_augmented_2"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l08-ar.rich-lesson-v2.json"
+}
