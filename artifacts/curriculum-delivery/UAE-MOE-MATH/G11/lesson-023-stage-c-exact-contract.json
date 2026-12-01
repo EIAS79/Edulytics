@@ -1,0 +1,95 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:07",
+  "status": "PARTIAL_REUSE_ONLY_NOT_READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u03.l07.matrix_product_dimensions",
+    "uae.g11.unified.u03.l07.matrix_product_full",
+    "uae.g11.unified.u03.l07.matrix_determinant",
+    "uae.g11.unified.u03.l07.matrix_inverse",
+    "uae.g11.unified.u03.l07.matrix_triangle_area"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_product_dimensions",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "DIMS"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Compatibility and outer dimensions; nonconformable products rejected."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_product_full",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "PRODUCT",
+        "SPORT",
+        "WEIGHT",
+        "TABLEPRODUCT"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent column-first accumulation of every row-column dot product with exact rational denominator."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_determinant",
+      "skillId": "algebra.matrices.cramer_determinants",
+      "relatedAuthoredGroups": [
+        "DETINV",
+        "TRIANGULAR",
+        "CALCDET"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent signed diagonal expansion for 2×2 and 3×3."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_inverse",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "DETINV",
+        "GAUSSINV",
+        "IDENTITY"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact verification of A times submitted inverse against identity; singularity determined independently."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_triangle_area",
+      "skillId": "algebra.matrices.cramer_determinants",
+      "relatedAuthoredGroups": [
+        "AREA",
+        "CALCDET"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent translated-vector cross product, absolute value divided by two."
+    }
+  ],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remaining": [
+    "atomic subpart coverage and source reconciliation",
+    "full contextual and symbolic products",
+    "matrix equation and powers",
+    "polygon area",
+    "teacher rubrics and remaining fixtures"
+  ]
+}
