@@ -1,0 +1,5 @@
+# G11-028 — الدوال كثيرة الحدود وتحليل تمثيلاتها البيانية
+
+- Four approved source spans visually reviewed, newest applicable M1 edition first for Advanced, T3 for Applied; M4 and G1 supporting. 536 numbered body locations, 56 lab locations, 42 midpoint-review locations; 634 parent numbered locations total. Original Arabic groups 335 and native original visuals 311. Separate source lesson numbering retained.
+- 14 authored shared-engine extensions and 27 existing families linked; written tests, no test execution or CI. Exact parent question inventory is not evidence of full atomic source parity. Source-specific alignment remaining; lesson stays A_C_IN_PROGRESS, next eligible remains 028.
+- Teacher-only cooldown original not inspected; original alternative authored. No publisher artwork republished. Stage D not started.
