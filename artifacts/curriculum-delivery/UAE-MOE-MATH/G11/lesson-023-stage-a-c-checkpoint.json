@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-023",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:07",
+  "status": "A_C_IN_PROGRESS",
+  "stageA": "FOUR_SOURCE_RANGES_REVIEWED; NUMBERED_LOCATION_CROSSWALK_DRAFTED; ATOMIC_RECONCILIATION_PENDING",
+  "stageB": "ORIGINAL_SHARED_ARABIC_NATIVE_AND_CANONICAL_CONTENT_INTEGRATED; B_RUNTIME_UNVERIFIED",
+  "stageC": "PENDING",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": false,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 23,
+  "nextEligibleLessonOrdinal": 23,
+  "sourceCounts": {
+    "numberedBodyLocations": 322,
+    "labNumberedLocations": 36,
+    "instructionalLocations": 124,
+    "sharedGroups": 26,
+    "nativeVisualEntries": 38
+  },
+  "remainingGaps": [
+    {
+      "id": "G11-023-M1-M4-Q55-C-DEFINITION",
+      "reason": "Both Advanced editions reference C^n and C^7 in Q55(c,d), but no C matrix is defined in Q55. Original C explicitly defined in POWERS, covering the observable skill, without claiming recovery.",
+      "status": "SOURCE_DATUM_UNAVAILABLE; ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 311,
+          "printedPage": 292,
+          "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+          "sourcePdfPath": "01.pdf",
+          "selectedSourceEdition": "2026–2027",
+          "term": "T1",
+          "originalPathway": "Advanced"
+        },
+        {
+          "book": "M4",
+          "physicalPage": 311,
+          "printedPage": 292,
+          "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+          "sourcePdfPath": "01-1.pdf",
+          "selectedSourceEdition": "2025–2026",
+          "term": "T1",
+          "originalPathway": "Advanced"
+        }
+      ],
+      "alternative": "POWERS"
+    },
+    "Detailed atomic subparts/visual-function review, final static math correction, exact full product/determinant/inverse/area and other Stage C contracts, rubrics and tests."
+  ],
+  "authoringEvidence": {
+    "parentCommit": "0a738f1dd5b039ecac65f2c9cd09e4cea604fb41",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l07-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "eda7e8fdaf0c9e80a2301e34d451edb77dfbf1639caac681703532eebc2050e9",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-023-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-023-content-draft.json"
+  },
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}
