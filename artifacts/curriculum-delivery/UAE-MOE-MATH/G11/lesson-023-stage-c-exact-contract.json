@@ -12,7 +12,12 @@
     "uae.g11.unified.u03.l07.matrix_equation_exact",
     "uae.g11.unified.u03.l07.matrix_polygon_area",
     "uae.g11.unified.u03.l07.matrix_contextual_product",
-    "uae.g11.unified.u03.l07.matrix_symbolic_product"
+    "uae.g11.unified.u03.l07.matrix_symbolic_product",
+    "uae.g11.unified.u03.l07.matrix_discount_tax",
+    "uae.g11.unified.u03.l07.matrix_weighted_comparison",
+    "uae.g11.unified.u03.l07.matrix_product_unknown",
+    "uae.g11.unified.u03.l07.matrix_expression",
+    "uae.g11.unified.u03.l07.matrix_inverse_pair"
   ],
   "implementedFamilies": [
     {
@@ -150,6 +155,72 @@
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Six unisolvent evaluations for bivariate polynomial coefficients per matrix entry."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_discount_tax",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "DISCOUNT"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact per-column discounted price, fractional-percent tax and difference."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_weighted_comparison",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "SPORT",
+        "WEIGHT",
+        "PROFIT",
+        "TABLEPRODUCT",
+        "TABLEPROFIT"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent weighted sum per row, maximum and grand total."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_product_unknown",
+      "skillId": "algebra.matrices.multiply",
+      "relatedAuthoredGroups": [
+        "SYMEQ"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact substitution into two independent linear equations arising from a matrix product."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_expression",
+      "skillId": "algebra.matrices.operations",
+      "relatedAuthoredGroups": [
+        "PROPS",
+        "ALGEBRA",
+        "LAB"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent distributive expansion and shape check for mixed matrix operations."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_inverse_pair",
+      "skillId": "algebra.matrices.inverse",
+      "relatedAuthoredGroups": [
+        "IDENTITY"
+      ],
+      "sourceCoverage": "PARTIAL_GROUP_LEVEL_NOT_ATOMIC",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact two-sided identity test; distinguish noninverse candidates."
     }
   ],
   "testsWritten": [
@@ -160,8 +231,19 @@
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
-    "atomic source subpart reconciliation and visual-function coverage",
-    "contextual comparison and discounts, symbolic dimension compatibility and selected prior-skill assessment mapping",
+    "atomic source subpart and visual-function reconciliation including older edition",
+    "selected prior-skill assessment mapping; regression and symbolic product shape variants",
     "source gap disposition; remaining fixtures"
+  ],
+  "reusedFamilies": [
+    "uae.g11.unified.u03.l04.augmented_matrix",
+    "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.reduced_matrix",
+    "uae.g11.unified.u03.l06.matrix_linear_combination",
+    "uae.g11.unified.u03.l06.matrix_scalar_full",
+    "uae.g11.unified.u03.l06.matrix_equation",
+    "uae.g11.unified.u03.l06.matrix_operation_defined",
+    "uae.g11.unified.u03.l05.matrix_weighted_revenue"
   ]
 }

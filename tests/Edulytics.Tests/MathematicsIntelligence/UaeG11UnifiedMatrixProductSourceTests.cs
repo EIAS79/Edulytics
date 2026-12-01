@@ -16,7 +16,24 @@ public sealed class UaeG11UnifiedMatrixProductSourceTests
         Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_polygon_area",P(),"29/2"));
         Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_polygon_area",P(),"-29/2"));
     }
+    [Fact]
+    public void MissingSourceMechanicsGoldenCases()
+    {
+        var p=P();p["m"]=1;p["n"]=1;
+        // Seed zero produces price 240, 10% discount, and tax 6.25%.
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_discount_tax",p,"216,229.5,13.5"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_discount_tax",p,"216,229.5,13.4"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_unknown",P(),"-5,-5"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_unknown",P(),"-5,5"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_expression",P(mode:1),"غير معرف"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_expression",P(mode:1),"0,0,0,0"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_inverse_pair",P(),"1"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_inverse_pair",P(mode:1),"0"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_inverse_pair",P(mode:1),"1"));
+    }
     [Theory]
+    [InlineData("matrix_discount_tax")][InlineData("matrix_weighted_comparison")]
+    [InlineData("matrix_product_unknown")][InlineData("matrix_expression")][InlineData("matrix_inverse_pair")]
     [InlineData("matrix_power")][InlineData("matrix_equation_exact")][InlineData("matrix_polygon_area")]
     [InlineData("matrix_contextual_product")][InlineData("matrix_symbolic_product")]
     public void WrittenDeterministicGenerationAndWrongAnswer(string suffix)

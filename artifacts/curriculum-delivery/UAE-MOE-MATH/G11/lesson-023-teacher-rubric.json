@@ -93,5 +93,27 @@
     }
   ],
   "testsRun": "NOT_RUN",
-  "productionRouting": false
+  "productionRouting": false,
+  "coolDown": {
+    "source": "ORIGINAL_FIRST_PARTY_TEACHER_HANDOFF; original teacher-only activity not inspected",
+    "durationMinutes": 4,
+    "items": [
+      {
+        "prompt": "إذا كانت A من الرتبة 2×3 وB من الرتبة 3×1 فما رتبة AB؟ وهل BA معرف؟",
+        "answer": "2×1؛ BA غير معرف.",
+        "family": "uae.g11.unified.u03.l07.matrix_product_dimensions"
+      },
+      {
+        "prompt": "أوجد محدد المصفوفة [3،2]؛[1،4] ومعكوسها.",
+        "answer": "10؛ [2/5،−1/5]؛[−1/10،3/10].",
+        "family": "uae.g11.unified.u03.l07.matrix_inverse"
+      },
+      {
+        "prompt": "مثلث رؤوسه (0,0)، (6,0)، (2,4): احسب مساحته بالمحدد وفسر سبب أخذ القيمة المطلقة.",
+        "answer": "12 وحدة مربعة؛ إشارة المحدد تعتمد على ترتيب الرؤوس، لا على المساحة.",
+        "family": "uae.g11.unified.u03.l07.matrix_triangle_area",
+        "teacherReview": "التفسير"
+      }
+    ]
+  }
 }
