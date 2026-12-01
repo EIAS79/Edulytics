@@ -9,3 +9,5 @@
 - Newest Advanced pages 302–314 and general/applied pages 191–200 / 190–199 consulted from uploaded local PDFs; additional older Advanced pages 302–314 viewed as a contact sheet from the owner device. Different raster hashes do not establish exact edition identity. No claim of atomic edition parity.
 - Five additional exact assessment mechanisms implement fractional-percent discounts/tax, weighted comparisons, symbolic unknowns, mixed matrix expressions and two-sided inverse checks. Nine existing exact prior-lesson families reused instead of duplicating kernels. Original teacher cooldown authored; no teacher-only source claim.
 - Remaining atomic source reconciliation and selected review-skill gaps still prevent closure. No tests/CI executed.
+
+- Corrected only missing source functions in the existing Arabic teaching body: rectangular mixed expressions, full triangular inverses, defined lab operands, nontrivial linear and exponential regression, determinant polygon subdivisions, and five missing original review diagrams. Native/canonical source bodies kept synchronized with recomputed native lesson SHA-256. Static closure not yet asserted.
