@@ -29,6 +29,15 @@ public sealed class UaeG11UnifiedMatrixOperationsTests
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"matrix_percentage_change",P(),"3.48,2.16,0.58,0.36"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"matrix_percentage_change",P(),"3.48,2.16,0.58,0.35"));
     }
+    [Fact]
+    public void ThreeMatricesAndMultivariateCoefficients()
+    {
+        var p=P();p["rate"]=21;
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"matrix_linear_combination",p,"-315/2,189"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"matrix_linear_combination",p,"-315/2,188"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"matrix_symbolic_coefficients",p,"-33,-19,37,-22,-8,48"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"matrix_symbolic_coefficients",p,"-33,-19,37,-22,-8,47"));
+    }
     [Theory]
     [InlineData("matrix_linear_combination")][InlineData("matrix_scalar_full")][InlineData("matrix_equation")]
     [InlineData("matrix_symbolic_coefficients")][InlineData("matrix_percentage_change")][InlineData("matrix_operation_defined")]

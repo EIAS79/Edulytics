@@ -36,13 +36,13 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!OpsRead(p,out var d))throw new InvalidOperationException();
         var a=OpsMatrix(d,0,d.Cols);var b=OpsMatrix(d,1,d.OtherCols);
         var bb=OpsMatrix(d,1,d.Cols);var x=OpsMatrix(d,2,d.Cols);
-        string finish=" أدخل جميع العناصر صفًا بعد صف، مفصولة بفواصل؛ اقبل الكسور الدقيقة.";
+        string finish=" أدخل جميع العناصر صفًا بعد صف، مفصولة بفواصل؛ يمكن كتابة الكسور الدقيقة.";
         string prompt=f switch
         {
-            MatrixOpsPrefix+"matrix_linear_combination"=>$"A={OpsText(a,d.Den)} وB={OpsText(b,d.Den)}. احسب ({d.K})A+({d.L})B. إذا اختلفت الأبعاد أدخل undefined."+finish,
+            MatrixOpsPrefix+"matrix_linear_combination"=>d.Rate%2==0?$"A={OpsText(a,d.Den)} وB={OpsText(b,d.Den)}. احسب ({d.K})A+({d.L})B. إذا اختلفت الأبعاد اكتب غير معرفة."+finish:$"A={OpsText(a,d.Den)} وB={OpsText(b,d.Den)} وC={OpsText(x,d.Den)}. أوجد {d.Rate}(A+B+C). إذا اختلفت الأبعاد اكتب غير معرفة."+finish,
             MatrixOpsPrefix+"matrix_scalar_full"=>$"A={OpsText(a,1)}. أوجد ({N(d.K,d.Den)})A."+finish,
             MatrixOpsPrefix+"matrix_equation"=>$"A={OpsText(a,1)} وB={OpsText(bb,1)} وD={OpsText(OpsTarget(d,a,bb,x),1)}. أوجد X إذا كان ({d.K})A+({d.L})B+{d.Den}X=D."+finish,
-            MatrixOpsPrefix+"matrix_symbolic_coefficients"=>$"لكل مدخل a في A={OpsText(a,1)} والمدخل المناظر b في B={OpsText(bb,1)}، يمثل المدخل في M التعبير ax+b. أوجد ({d.K})M. أدخل لكل مدخل معامل x ثم الحد الثابت، صفًا بعد صف.",
+            MatrixOpsPrefix+"matrix_symbolic_coefficients"=>d.Rate%2==0?$"لكل مدخل a في A={OpsText(a,1)} والمدخل المناظر b في B={OpsText(bb,1)}، يمثل المدخل في M التعبير ax+b. أوجد ({d.K})M. أدخل لكل مدخل معامل x ثم الحد الثابت، صفًا بعد صف.":$"المعاملات a,b,c هي العناصر المتناظرة من A={OpsText(a,1)} وB={OpsText(bb,1)} وC={OpsText(x,1)}. كل عنصر من M هو ax+by+c، وكل عنصر من T هو bx+cy+a. أوجد ({d.K})M+({d.L})T. لكل مدخل اكتب معامل x ثم معامل y ثم الحد الثابت، صفًا بعد صف.",
             MatrixOpsPrefix+"matrix_percentage_change"=>$"مصفوفة أسعار بالدرهم A={OpsText(OpsPositive(d),10)}. زادت الأسعار {d.Rate}%. أوجد الأسعار الجديدة ثم مقدار الزيادة لكل سعر."+finish,
             MatrixOpsPrefix+"matrix_operation_defined"=>$"أبعاد A هي {d.Rows}×{d.Cols} وأبعاد B هي {d.Rows}×{d.OtherCols}. هل A+B وA−B و({d.K})A+({d.L})B معرّفة؟ أدخل 1 لنعم و0 للا لكل عملية بالترتيب.",
             _=>throw new InvalidOperationException()
@@ -54,10 +54,10 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!MatrixOpsSupports(f)||!OpsRead(p,out var d))throw new InvalidOperationException();
         var a=OpsMatrix(d,0,d.Cols);var b=OpsMatrix(d,1,d.Cols);
         if(f==MatrixOpsPrefix+"matrix_linear_combination")
-            return d.Cols!=d.OtherCols?"undefined":OpsRat(a.SelectMany((r,i)=>r.Select((v,j)=>(long)d.K*v+(long)d.L*b[i][j])),d.Den);
+            return d.Cols!=d.OtherCols?"غير معرفة":d.Rate%2==0?OpsRat(a.SelectMany((r,i)=>r.Select((v,j)=>(long)d.K*v+(long)d.L*b[i][j])),d.Den):OpsRat(a.SelectMany((r,i)=>r.Select((v,j)=>(long)d.Rate*(v+b[i][j]+OpsMatrix(d,2,d.Cols)[i][j]))),d.Den);
         if(f==MatrixOpsPrefix+"matrix_scalar_full")return OpsRat(a.SelectMany(r=>r.Select(v=>(long)d.K*v)),d.Den);
         if(f==MatrixOpsPrefix+"matrix_equation")return RowFlat(OpsMatrix(d,2,d.Cols).SelectMany(r=>r));
-        if(f==MatrixOpsPrefix+"matrix_symbolic_coefficients")return OpsRat(a.SelectMany((r,i)=>r.SelectMany((v,j)=>new long[]{(long)d.K*v,(long)d.K*b[i][j]})));
+        if(f==MatrixOpsPrefix+"matrix_symbolic_coefficients")return d.Rate%2==0?OpsRat(a.SelectMany((r,i)=>r.SelectMany((v,j)=>new long[]{(long)d.K*v,(long)d.K*b[i][j]}))):OpsRat(a.SelectMany((r,i)=>r.SelectMany((v,j)=>new long[]{(long)d.K*v+(long)d.L*b[i][j],(long)d.K*b[i][j]+(long)d.L*OpsMatrix(d,2,d.Cols)[i][j],(long)d.K*OpsMatrix(d,2,d.Cols)[i][j]+(long)d.L*v})));
         if(f==MatrixOpsPrefix+"matrix_operation_defined")return d.Cols==d.OtherCols?"1,1,1":"0,0,0";
         var price=OpsPositive(d).SelectMany(r=>r).ToArray();
         return OpsRat(price.Select(v=>(long)v*(100+d.Rate)).Concat(price.Select(v=>(long)v*d.Rate)),1000);
@@ -72,18 +72,23 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(f==MatrixOpsPrefix+"matrix_operation_defined")
             return q.Length==3&&q.All(v=>Eq(v,d.Cols==d.OtherCols?1:0));
         int size=d.Rows*d.Cols;
-        bool twice=f==MatrixOpsPrefix+"matrix_symbolic_coefficients"||f==MatrixOpsPrefix+"matrix_percentage_change";
-        if(q.Length!=(twice?2*size:size))return false;
+        int count=f==MatrixOpsPrefix+"matrix_symbolic_coefficients"?(d.Rate%2==0?2:3):f==MatrixOpsPrefix+"matrix_percentage_change"?2:1;
+        if(q.Length!=count*size)return false;
         var a=OpsMatrix(d,0,d.Cols);var b=OpsMatrix(d,1,d.Cols);
-        var target=OpsTarget(d,a,b,OpsMatrix(d,2,d.Cols));var price=OpsPositive(d);
+        var x=OpsMatrix(d,2,d.Cols);var target=OpsTarget(d,a,b,x);var price=OpsPositive(d);
         for(int i=0;i<d.Rows;i++)for(int j=0;j<d.Cols;j++)
         {
             int n=i*d.Cols+j, av=a[i][j],bv=b[i][j];
-            if(f==MatrixOpsPrefix+"matrix_linear_combination"&&!Eq(q[n],(long)d.K*av+(long)d.L*bv,d.Den))return false;
+            if(f==MatrixOpsPrefix+"matrix_linear_combination"&&!Eq(q[n],d.Rate%2==0?(long)d.K*av+(long)d.L*bv:(long)d.Rate*(av+bv+x[i][j]),d.Den))return false;
             if(f==MatrixOpsPrefix+"matrix_scalar_full"&&!Eq(q[n],(long)d.K*av,d.Den))return false;
             // Substitute every submitted value into the displayed equation, rather than compare to the generated X.
             if(f==MatrixOpsPrefix+"matrix_equation"&&!Eq(q[n],target[i][j]-(long)d.K*av-(long)d.L*bv,d.Den))return false;
-            if(f==MatrixOpsPrefix+"matrix_symbolic_coefficients"&&(!Eq(q[2*n],(long)d.K*av)||!Eq(q[2*n+1],(long)d.K*bv)))return false;
+            if(f==MatrixOpsPrefix+"matrix_symbolic_coefficients")
+            {
+                int cv=x[i][j];
+                if(d.Rate%2==0){if(!Eq(q[2*n],(long)d.K*av)||!Eq(q[2*n+1],(long)d.K*bv))return false;}
+                else if(!Eq(q[3*n],(long)d.K*av+(long)d.L*bv)||!Eq(q[3*n+1],(long)d.K*bv+(long)d.L*cv)||!Eq(q[3*n+2],(long)d.K*cv+(long)d.L*av))return false;
+            }
             if(f==MatrixOpsPrefix+"matrix_percentage_change"&&(!Eq(q[n],(long)price[i][j]*(100+d.Rate),1000)||!Eq(q[n+size],(long)price[i][j]*d.Rate,1000)))return false;
         }
         return true;

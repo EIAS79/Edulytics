@@ -1,6 +1,6 @@
 {
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:06",
-  "status": "STAGE_C_AUTHORED_PENDING_STATIC_SOURCE_RECONCILIATION",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
     "uae.g11.unified.u03.l06.matrix_linear_combination",
@@ -58,7 +58,7 @@
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
-      "independentVerifier": "recompute corresponding-entry linear combinations and reject unequal dimensions"
+      "independentVerifier": "Exact per-entry two-matrix combination or scaled sum of three matrices; reject unequal dimensions."
     },
     {
       "family": "uae.g11.unified.u03.l06.matrix_scalar_full",
@@ -98,7 +98,7 @@
       "answerType": "contract_defined",
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
-      "independentVerifier": "compare coefficient and constant in each entry"
+      "independentVerifier": "Exact per-entry coefficients of one or two multivariate linear expressions."
     },
     {
       "family": "uae.g11.unified.u03.l06.matrix_percentage_change",
@@ -134,5 +134,10 @@
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "productionRouting": false
+  "productionRouting": false,
+  "remaining": [],
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l06-ar.rich-lesson-v2.json",
+  "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-source-elements.json",
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json"
 }

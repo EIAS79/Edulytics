@@ -28,7 +28,7 @@
       "term": "T2"
     }
   ],
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sections": [
     {
       "title": "تحليل البيانات",
@@ -167,8 +167,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-Q2",
@@ -303,8 +308,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g10.general.u03.l05.matrix_sum_entry",
+        "uae.g10.general.u03.l05.matrix_difference_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q3",
@@ -404,8 +414,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l06.matrix_operation_defined"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q4",
@@ -552,8 +566,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g10.general.u03.l05.matrix_sum_entry",
+        "uae.g10.general.u03.l05.matrix_difference_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q5",
@@ -712,8 +731,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g10.general.u03.l05.matrix_sum_entry",
+        "uae.g10.general.u03.l05.matrix_difference_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q6",
@@ -850,8 +874,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_scalar_full",
+        "uae.g10.general.u03.l05.matrix_scalar_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q7",
@@ -998,8 +1026,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_scalar_full",
+        "uae.g10.general.u03.l05.matrix_scalar_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q8",
@@ -1146,8 +1178,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q9",
@@ -1176,7 +1211,7 @@
       ],
       "elementCategory": "practice",
       "topic": "عمليات المصفوفات",
-      "prompt": "إذا كانت A=[4، -6] ؛ [2، -3] وB=[-5، -2] ؛ [11، -8]، أوجد −7C+3A أو بيّن أن العملية غير معرّفة.",
+      "prompt": "إذا كانت A=[4، -6] ؛ [2، -3] وB=[-5، -2] ؛ [11، -8]، أوجد −7B+3A أو بيّن أن العملية غير معرّفة.",
       "answer": "[47، -4] ؛ [-71، 47]",
       "steps": [
         "أبعاد المصفوفتين 2×2.",
@@ -1294,8 +1329,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q10",
@@ -1410,8 +1448,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l06.matrix_operation_defined"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q11",
@@ -1558,8 +1600,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q12",
@@ -1649,8 +1694,14 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g10.general.u03.l05.matrix_sum_entry",
+        "uae.g10.general.u03.l05.matrix_difference_entry"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-Q13",
@@ -1759,8 +1810,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-Q14",
@@ -1907,8 +1963,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g10.general.u03.l05.matrix_sum_entry",
+        "uae.g10.general.u03.l05.matrix_difference_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q15",
@@ -2023,8 +2084,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l06.matrix_operation_defined"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q16",
@@ -2182,8 +2247,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_percentage_change"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-Q17",
@@ -2330,8 +2399,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q18",
@@ -2490,8 +2562,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q19",
@@ -2606,8 +2681,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l06.matrix_operation_defined"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q20",
@@ -2754,8 +2833,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q21",
@@ -2853,8 +2935,14 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-Q22",
@@ -3001,8 +3089,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q23",
@@ -3149,8 +3240,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q24",
@@ -3287,8 +3381,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_symbolic_coefficients"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q25",
@@ -3409,8 +3506,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_symbolic_coefficients"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q26",
@@ -3489,8 +3589,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_symbolic_coefficients"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q27",
@@ -3637,8 +3740,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q28",
@@ -3849,8 +3955,14 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-Q29",
@@ -3879,17 +3991,17 @@
       ],
       "elementCategory": "practice",
       "topic": "مقارنة أزمنة السباحة",
-      "prompt": "الأرقام القياسية بالثواني للمسافات 50،100،200،800 متر: العالمية [24.1] ؛ [52.2] ؛ [116.4] ؛ [490.3] والمحلية [24.75] ؛ [53.15] ؛ [118.1] ؛ [493.25] والأولمبية [24.1] ؛ [52.45] ؛ [117.5] ؛ [490.3]. (أ) احسب المحلية−العالمية. (ب) ماذا يمثل كل صف؟ (ج) في أي المسافات يساوي الرقم الأولمبي العالمي؟",
+      "prompt": "الأزمنة القياسية الافتراضية للمسافات 50، 100، 200، 800 متر: العالمية (24.10 ثانية؛ 52.20 ثانية؛ 1:56.40 دقيقة:ثانية؛ 8:10.30 دقيقة:ثانية)، المحلية (24.75؛ 53.15؛ 1:58.10؛ 8:13.25)، والأولمبية (24.10؛ 52.45؛ 1:57.50؛ 8:10.30)، بالوحدات نفسها لكل مسافة. (أ) وحّد الوحدات ثم احسب المحلية−العالمية في صورة مصفوفة عمود. (ب) ماذا يمثل كل صف؟ (ج) في أي المسافات يساوي الرقم الأولمبي العالمي؟",
       "answer": "[0.65] ؛ [0.95] ؛ [1.7] ؛ [2.95] ثانية؛ كل صف فرق زمن لمسافة محددة؛ 50 و800 متر.",
       "steps": [
-        "وحّد الزمن إلى ثوانٍ.",
-        "اطرح الرقم العالمي من المحلي.",
-        "قارن الرقم الأولمبي بالعالمي في المواضع المتناظرة؛ الزمن الأصغر أسرع."
+        "حوّل الدقائق والثواني إلى ثوانٍ: 1:56.40 = 60+56.40 = 116.40 ثانية؛ 8:10.30 = 490.30 ثانية. وحّد الأزمنة الباقية بالطريقة نفسها.",
+        "اطرح الزمن العالمي من المحلي لكل مسافة: 0.65، 0.95، 1.70، 2.95 ثانية.",
+        "قارن الأولمبي بالعالمي بعد توحيد الوحدات؛ الزمن الأصغر أسرع."
       ],
       "actions": [
-        "وحّد الزمن إلى ثوانٍ.",
-        "اطرح الرقم العالمي من المحلي.",
-        "قارن الرقم الأولمبي بالعالمي في المواضع المتناظرة؛ الزمن الأصغر أسرع."
+        "حوّل الدقائق والثواني إلى ثوانٍ: 1:56.40 = 60+56.40 = 116.40 ثانية؛ 8:10.30 = 490.30 ثانية. وحّد الأزمنة الباقية بالطريقة نفسها.",
+        "اطرح الزمن العالمي من المحلي لكل مسافة: 0.65، 0.95، 1.70، 2.95 ثانية.",
+        "قارن الأولمبي بالعالمي بعد توحيد الوحدات؛ الزمن الأصغر أسرع."
       ],
       "printedSubItems": [
         "a",
@@ -3953,8 +4065,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-Q30",
@@ -4134,8 +4250,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_scalar_full"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#VISUAL"
     },
     {
       "sourceElementId": "G11-022-Q31",
@@ -4180,7 +4300,9 @@
       "nativeVisuals": [],
       "assessmentScope": "CORE",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#PROOF"
     },
     {
       "sourceElementId": "G11-022-Q32",
@@ -4225,7 +4347,9 @@
       "nativeVisuals": [],
       "assessmentScope": "CORE",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#PROOF"
     },
     {
       "sourceElementId": "G11-022-Q33",
@@ -4304,8 +4428,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_equation"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q34",
@@ -4334,8 +4461,8 @@
       ],
       "elementCategory": "practice",
       "topic": "دائمًا أو أحيانًا أو أبدًا",
-      "prompt": "صنّف مع التعليل: (أ) إذا عُرّفت A+B عُرّفت A−B. (ب) إذا كانت k حقيقية فـkA وkB معرّفتان. (ج) إذا عُرّفت A−B فلا تُعرّف B−A. (د) إذا تساوى عدد عناصر A وB عُرّف جمعهما. (هـ) إذا عُرّفت kA وkB عُرّف kA+kB.",
-      "answer": "أ دائمًا، ب دائمًا، ج أبدًا، د أحيانًا، هـ أحيانًا.",
+      "prompt": "صنّف مع التعليل: (أ) إذا عُرّفت A+B عُرّفت A−B. (ب) إذا كانت k حقيقية فـkA وkB معرّفتان. (ج) إذا لم تُعرّف A−B فإن B−A لا تُعرّف أيضًا. (د) إذا تساوى عدد عناصر A وB عُرّف جمعهما. (هـ) إذا عُرّفت kA وkB عُرّف kA+kB.",
+      "answer": "أ دائمًا، ب دائمًا، ج دائمًا، د أحيانًا، هـ أحيانًا.",
       "steps": [
         "أ وج: شرط تساوي الأبعاد متماثل.",
         "ب: الضرب العددي معرف لكل مصفوفة.",
@@ -4357,8 +4484,12 @@
       ],
       "nativeVisuals": [],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_operation_defined"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#PROOF"
     },
     {
       "sourceElementId": "G11-022-Q35",
@@ -4437,8 +4568,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_equation"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#PROOF"
     },
     {
       "sourceElementId": "G11-022-Q36",
@@ -4483,7 +4618,9 @@
       "nativeVisuals": [],
       "assessmentScope": "CORE",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#PROOF"
     },
     {
       "sourceElementId": "G11-022-Q37",
@@ -4527,8 +4664,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q38",
@@ -4675,8 +4814,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g10.general.u03.l05.matrix_sum_entry",
+        "uae.g10.general.u03.l05.matrix_difference_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-Q39",
@@ -4718,8 +4862,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q40",
@@ -4761,8 +4907,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q41",
@@ -4806,8 +4954,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q42",
@@ -4851,8 +5001,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q43",
@@ -4896,8 +5048,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q44",
@@ -4926,23 +5080,27 @@
       ],
       "elementCategory": "practice",
       "topic": "برمجة خطية — ربح وتعبئة",
-      "prompt": "تحتوي كل علبة على 12 قطعة من نوعين A وB، وفيها على الأقل 3 من A و4 من B. الربح لكل A هو 0.25 درهم ولكل B هو 0.4 درهم. كم من كل نوع يعظّم الربح؟",
-      "answer": "A=3، B=9؛ الربح 4.35 درهم.",
+      "prompt": "تضم علبة بسكويت من 6 إلى 12 قطعة من نوعين A وB، وفيها على الأقل 3 قطع من كل نوع. تكلفة A هي 0.20 درهم وسعر بيعها 0.45، وتكلفة B هي 0.15 وسعر بيعها 0.55. كم من كل نوع يعظّم الربح؟",
+      "answer": "A=3، B=9؛ الربح الأقصى 4.35 درهم.",
       "steps": [
-        "x+y=12، x≥3، y≥4.",
-        "P=0.25x+0.4(12−x)=4.8−0.15x.",
-        "الأفضل أصغر x مسموح: 3؛ y=9."
+        "عرّف x,y عدد القطع: 6≤x+y≤12، x≥3، y≥3 وعددان صحيحان.",
+        "احسب الربح للوحدة من السعر ناقص التكلفة: 0.25 و0.40 درهم.",
+        "لأن الربحين موجبان نملأ 12 مكانًا. إذن P=0.25x+0.40(12−x)=4.80−0.15x.",
+        "الأفضل x=3، y=9؛ P=0.75+3.60=4.35 درهم."
       ],
       "actions": [
-        "x+y=12، x≥3، y≥4.",
-        "P=0.25x+0.4(12−x)=4.8−0.15x.",
-        "الأفضل أصغر x مسموح: 3؛ y=9."
+        "عرّف x,y عدد القطع: 6≤x+y≤12، x≥3، y≥3 وعددان صحيحان.",
+        "احسب الربح للوحدة من السعر ناقص التكلفة: 0.25 و0.40 درهم.",
+        "لأن الربحين موجبان نملأ 12 مكانًا. إذن P=0.25x+0.40(12−x)=4.80−0.15x.",
+        "الأفضل x=3، y=9؛ P=0.75+3.60=4.35 درهم."
       ],
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q45",
@@ -5037,7 +5195,9 @@
       ],
       "assessmentScope": "CUMULATIVE_REVIEW",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#VISUAL"
     },
     {
       "sourceElementId": "G11-022-Q46",
@@ -5130,7 +5290,9 @@
       ],
       "assessmentScope": "CUMULATIVE_REVIEW",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#VISUAL"
     },
     {
       "sourceElementId": "G11-022-Q47",
@@ -5223,7 +5385,9 @@
       ],
       "assessmentScope": "CUMULATIVE_REVIEW",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#VISUAL"
     },
     {
       "sourceElementId": "G11-022-Q48",
@@ -5265,8 +5429,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q49",
@@ -5306,8 +5472,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q50",
@@ -5349,8 +5517,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q51",
@@ -5392,8 +5562,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     },
     {
       "sourceElementId": "G11-022-Q52",
@@ -5435,8 +5607,10 @@
       "printedSubItems": [],
       "nativeVisuals": [],
       "assessmentScope": "CUMULATIVE_REVIEW",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#REVIEW"
     }
   ],
   "guidedExamples": [
@@ -5531,8 +5705,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-G1",
@@ -5562,18 +5741,20 @@
       "elementCategory": "instructional_example",
       "topic": "مجاميع وتفسير متوسط",
       "prompt": "تمثل A=[5.1، 5.8] ؛ [4.4، 4.7] ؛ [2.5، 2.1] ؛ [1.2، 1.4] عدد سكان أربع فئات عمرية بالملايين، ذكور وإناث. اكتب المصفوفة، احسب مجاميع الصفوف والأعمدة وفسر، وناقش معنى متوسط كل عمود أو صف.",
-      "answer": "[5.1، 5.8] ؛ [4.4، 4.7] ؛ [2.5، 2.1] ؛ [1.2، 1.4]؛ مجاميع الصفوف 10.9، 9.1، 4.6، 2.6؛ الأعمدة 13.2، 14؛ المتوسط العمودي متوسط عدد السكان للفئة العمرية، لا متوسط عمر الأشخاص.",
+      "answer": "[5.1، 5.8] ؛ [4.4، 4.7] ؛ [2.5، 2.1] ؛ [1.2، 1.4]؛ مجاميع الصفوف 10.9، 9.1، 4.6، 2.6؛ الأعمدة 13.2، 14؛ المتوسط العمودي متوسط عدد السكان للفئة العمرية، لا متوسط عمر الأشخاص. ومتوسط كل صف يمثل متوسط عدد الذكور والإناث في تلك الفئة، وهو نصف إجماليها؛ لا يمثل متوسط عمر الأفراد.",
       "steps": [
         "ثبت الفئات والأعمدة.",
         "اجمع كل صف لمعرفة إجمالي الفئة العمرية.",
         "اجمع كل عمود لمعرفة إجمالي الجنس.",
-        "لا تخلط متوسط أعداد السكان بمتوسط أعمارهم."
+        "لا تخلط متوسط أعداد السكان بمتوسط أعمارهم.",
+        "اقسم مجموع كل صف على 2 لمعرفة متوسط عدد السكان بين الجنسين في الفئة؛ واقسم مجموع كل عمود على 4 لمعرفة متوسط عدد السكان عبر الفئات العمرية."
       ],
       "actions": [
         "ثبت الفئات والأعمدة.",
         "اجمع كل صف لمعرفة إجمالي الفئة العمرية.",
         "اجمع كل عمود لمعرفة إجمالي الجنس.",
-        "لا تخلط متوسط أعداد السكان بمتوسط أعمارهم."
+        "لا تخلط متوسط أعداد السكان بمتوسط أعمارهم.",
+        "اقسم مجموع كل صف على 2 لمعرفة متوسط عدد السكان بين الجنسين في الفئة؛ واقسم مجموع كل عمود على 4 لمعرفة متوسط عدد السكان عبر الفئات العمرية."
       ],
       "printedSubItems": [
         "A",
@@ -5632,8 +5813,13 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-EX2A",
@@ -5780,8 +5966,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-EX2B",
@@ -5888,8 +6077,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l06.matrix_operation_defined"
+      ]
     },
     {
       "sourceElementId": "G11-022-EX2C",
@@ -6036,8 +6229,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-G2A",
@@ -6184,8 +6380,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-G2B",
@@ -6344,8 +6543,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-G2C",
@@ -6471,8 +6673,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination",
+        "uae.g11.unified.u03.l06.matrix_operation_defined"
+      ]
     },
     {
       "sourceElementId": "G11-022-EX3",
@@ -6593,8 +6799,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_scalar_full",
+        "uae.g10.general.u03.l05.matrix_scalar_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-G3",
@@ -6723,8 +6933,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_scalar_full",
+        "uae.g10.general.u03.l05.matrix_scalar_entry"
+      ]
     },
     {
       "sourceElementId": "G11-022-PROPS",
@@ -6769,7 +6983,9 @@
       "nativeVisuals": [],
       "assessmentScope": "CORE",
       "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#PROOF"
     },
     {
       "sourceElementId": "G11-022-EX4",
@@ -6916,8 +7132,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-G4",
@@ -7085,8 +7304,11 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "EXACT_CONTRACT_PENDING",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_CONTRACT",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ]
     },
     {
       "sourceElementId": "G11-022-EX5",
@@ -7295,8 +7517,12 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     },
     {
       "sourceElementId": "G11-022-G5",
@@ -7382,20 +7608,26 @@
         }
       ],
       "assessmentScope": "CORE",
-      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
-      "coverageStatus": "ORIGINAL_ALTERNATIVE_AUTHORED_STATIC_REVIEW_PENDING_STAGE_C"
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW",
+      "coverageStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u03.l06.matrix_linear_combination"
+      ],
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json#DATA"
     }
   ],
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "sourceReviewNotes": [
     "تمت القراءة البصرية للمصدرين G1 وT2 كامل صفحات الدرس الثماني لكل مصدر؛ 52 رقم سؤال متصل في كل منهما. البدائل مشتركة مع مواقع مستقلة لكل مصدر.",
     "أهداف الدرس: تحليل البيانات وإجراء عمليات جبرية على المصفوفات. الأسئلة 37،39–52 مراجعة مهارات غير أساسية أو تراكمية؛ Q38 جمع مصفوفات داخل تدريب معياري.",
     "تحتاج الرسوم الإحداثية في Q30 وQ45–47 إلى الربط الأصلي، وتحتاج عقود التصحيح والتقييم المستقل إلى المراجعة قبل الإغلاق.",
-    "Native RichV2 and canonical pack authored with coordinate-plane plots for Q30 and Q45–47."
+    "Native RichV2 and canonical pack authored with coordinate-plane plots for Q30 and Q45–47.",
+    "Corrected Q9 matrix label; added mixed time-unit conversion in Q29 and cost/sale profit model with variable total in Q44; retained original alternatives and existing visuals."
   ],
-  "remainingWork": [
-    "Final source ledger reconciliation and static correction of existing Q9 label; final closure pending."
-  ],
+  "remainingWork": [],
   "testsRun": "WRITTEN_NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "stageD": "NOT_STARTED",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l06-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "6ae493aa3a9d2c61b0e5d29b491cb4acb7f6758949a219f1972a22e015cfb312",
+  "nativeVisualEntries": 110
 }
