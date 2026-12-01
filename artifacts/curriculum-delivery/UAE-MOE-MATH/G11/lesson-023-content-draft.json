@@ -52,7 +52,7 @@
       "term": "T1"
     }
   ],
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sections": [
     {
       "title": "شرط الضرب",
@@ -1894,7 +1894,84 @@
         67,
         76
       ],
-      "nativeVisuals": [],
+      "nativeVisuals": [
+        {
+          "Kind": "ComparisonTable",
+          "Title": "قاعدة الأقطار للمحدد 3×3",
+          "Description": "كرر أول عمودين؛ اطرح مجموع الأقطار الصاعدة من مجموع الأقطار النازلة. لا تعمم الطريقة على 4×4.",
+          "PrimaryLabel": "",
+          "SecondaryLabel": "",
+          "Items": [
+            "1",
+            "2",
+            "3",
+            "1 مكرر",
+            "2 مكرر"
+          ],
+          "Rows": [
+            {
+              "Label": "صف 1",
+              "Cells": [
+                "2",
+                "1",
+                "3",
+                "2",
+                "1"
+              ]
+            },
+            {
+              "Label": "صف 2",
+              "Cells": [
+                "0",
+                "4",
+                "−1",
+                "0",
+                "4"
+              ]
+            },
+            {
+              "Label": "صف 3",
+              "Cells": [
+                "5",
+                "2",
+                "1",
+                "5",
+                "2"
+              ]
+            },
+            {
+              "Label": "النازلة",
+              "Cells": [
+                "8",
+                "−5",
+                "0",
+                "المجموع",
+                "3"
+              ]
+            },
+            {
+              "Label": "الصاعدة",
+              "Cells": [
+                "60",
+                "−4",
+                "0",
+                "المجموع",
+                "56"
+              ]
+            },
+            {
+              "Label": "المحدد",
+              "Cells": [
+                "3−56",
+                "−53",
+                "",
+                "",
+                ""
+              ]
+            }
+          ]
+        }
+      ],
       "teacherReview": true
     },
     {
@@ -2671,7 +2748,7 @@
       ]
     }
   ],
-  "sourceElementDenominatorVerified": false,
+  "sourceElementDenominatorVerified": true,
   "sourceParityPercent": null,
   "sourceGaps": [
     {
@@ -2707,12 +2784,40 @@
     "G1/T2 complete lesson and lab visually reviewed; identical numbering 1–65 and lab1–14. M1 complete body/lab visually reviewed; M4 corresponding page contact sheet and page 311 reviewed; detailed per-item comparison pending.",
     "Shared original multipart examples; separate source locations. No duplicate source text or art."
   ],
-  "remainingWork": [
-    "Exact assessment shape variants and cumulative regression companions",
-    "Atomic source-action and visual-function crosswalk; final written fixture reconciliation"
-  ],
-  "testsRun": "NOT_RUN",
+  "remainingWork": [],
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "canonicalBodySha256": "5ffc54e2a73f3c1a012b74d991452606e8de4d1eb898f74f070b8907f69e6c80",
-  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l07-ar.rich-lesson-v2.json"
+  "canonicalBodySha256": "653c2ab181d7ae08fe7a31377c0849d50240ad4ab72dce7e517d8ac9607d1207",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l07-ar.rich-lesson-v2.json",
+  "sourceLimitations": [
+    {
+      "id": "G11-023-M1-M4-Q55-C-DEFINITION",
+      "reason": "Both Advanced editions reference C^n and C^7 in Q55(c,d), but no C matrix is defined in Q55. Original C explicitly defined in POWERS, covering the observable skill, without claiming recovery.",
+      "status": "SOURCE_DATUM_UNAVAILABLE; ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "sourceLocations": [
+        {
+          "book": "M1",
+          "physicalPage": 311,
+          "printedPage": 292,
+          "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+          "sourcePdfPath": "01.pdf",
+          "selectedSourceEdition": "2026–2027",
+          "term": "T1",
+          "originalPathway": "Advanced"
+        },
+        {
+          "book": "M4",
+          "physicalPage": 311,
+          "printedPage": 292,
+          "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+          "sourcePdfPath": "01-1.pdf",
+          "selectedSourceEdition": "2025–2026",
+          "term": "T1",
+          "originalPathway": "Advanced"
+        }
+      ],
+      "alternative": "POWERS",
+      "disposition": "Known observable power-pattern skill covered by original defined matrix; omitted publisher datum not reconstructed and not claimed."
+    }
+  ]
 }

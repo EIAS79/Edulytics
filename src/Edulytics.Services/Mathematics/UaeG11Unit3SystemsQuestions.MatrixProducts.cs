@@ -12,13 +12,13 @@ internal static partial class UaeG11Unit3SystemsQuestions
         MatrixProductPrefix+"matrix_determinant" or MatrixProductPrefix+"matrix_inverse" or
         MatrixProductPrefix+"matrix_triangle_area";
     private sealed record ProductData(int M,int K,int P,int N,int Seed,int Den,int Mode);
-    private static bool ProductRead(IReadOnlyDictionary<string,int> p,out ProductData d)
+    private static bool ProductRead(IReadOnlyDictionary<string,int> p,out ProductData d,int maxDimension=4)
     {
         d=new(0,0,0,0,0,0,0);
         string[] keys=["m","k","p","n","seed","den","mode"];
         if(p.Count!=keys.Length||keys.Any(k=>!p.ContainsKey(k)))return false;
         d=new(p["m"],p["k"],p["p"],p["n"],p["seed"],p["den"],p["mode"]);
-        return d.M is >=1 and <=4&&d.K is >=1 and <=4&&d.P is >=1 and <=4&&d.N is >=1 and <=4
+        return d.M>=1&&d.M<=maxDimension&&d.K>=1&&d.K<=maxDimension&&d.P>=1&&d.P<=maxDimension&&d.N>=1&&d.N<=maxDimension
             &&d.Seed is >=0 and <=999&&d.Den is 1 or 2 or 3&&d.Mode is >=0 and <=3;
     }
     private static int[][] ProductMatrix(ProductData d,int rows,int cols,int salt)
@@ -61,10 +61,11 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string ProductDimensions(ProductData d)=>d.K==d.P?$"{d.M},{d.N}":"غير معرف";
     private static Item BuildMatrixProduct(string f,Random random)
     {
-        int m=random.Next(1,5),k=random.Next(1,5),n=random.Next(1,5);
-        var p=new Dictionary<string,int>{{"m",m},{"k",k},{"p",random.Next(4)==0?k%4+1:k},{"n",n},
+        int max=f==MatrixProductPrefix+"matrix_product_dimensions"?10:4;
+        int m=random.Next(1,max+1),k=random.Next(1,max+1),n=random.Next(1,max+1);
+        var p=new Dictionary<string,int>{{"m",m},{"k",k},{"p",random.Next(4)==0?k%max+1:k},{"n",n},
             {"seed",random.Next(1000)},{"den",random.Next(1,4)},{"mode",random.Next(4)}};
-        if(!ProductRead(p,out var d))throw new InvalidOperationException();
+        if(!ProductRead(p,out var d,max))throw new InvalidOperationException();
         var a=ProductMatrix(d,d.M,d.K,0);var b=ProductMatrix(d,d.P,d.N,1);var s=ProductSquare(d);
         string prompt=f switch
         {
@@ -79,7 +80,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string SolveMatrixProduct(string f,IReadOnlyDictionary<string,int> p)
     {
-        if(!MatrixProductSupports(f)||!ProductRead(p,out var d))throw new InvalidOperationException();
+        if(!MatrixProductSupports(f)||!ProductRead(p,out var d,f==MatrixProductPrefix+"matrix_product_dimensions"?10:4))throw new InvalidOperationException();
         if(f==MatrixProductPrefix+"matrix_product_dimensions")return ProductDimensions(d);
         if(f==MatrixProductPrefix+"matrix_product_full")
         {
@@ -101,7 +102,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool VerifyMatrixProduct(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
-        if(!MatrixProductSupports(f)||!ProductRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
+        if(!MatrixProductSupports(f)||!ProductRead(p,out var d,f==MatrixProductPrefix+"matrix_product_dimensions"?10:4)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         var normalized=Normalize(raw).Trim();
         bool undef=normalized is "غير معرف" or "غير معرّف" or "غير معرفة" || normalized.Equals("undefined",StringComparison.OrdinalIgnoreCase);
         var q=normalized.Trim('(',')','[',']').Split(',');

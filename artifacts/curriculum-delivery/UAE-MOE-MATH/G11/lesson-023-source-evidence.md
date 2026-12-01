@@ -11,3 +11,7 @@
 - Remaining atomic source reconciliation and selected review-skill gaps still prevent closure. No tests/CI executed.
 
 - Corrected only missing source functions in the existing Arabic teaching body: rectangular mixed expressions, full triangular inverses, defined lab operands, nontrivial linear and exponential regression, determinant polygon subdivisions, and five missing original review diagrams. Native/canonical source bodies kept synchronized with recomputed native lesson SHA-256. Static closure not yet asserted.
+
+## A–C closure
+- 610 source learning actions, 90 printed multipart children, 78 visual functions, 44 native visuals, 26 shared original teaching groups. 20 newly authored exact and 22 reused families mapped to observable source skills and teacher rubrics. Older edition used as supporting visible skill/layout crosswalk, not asserted to be numerically identical throughout.
+- Q55 missing C remains explicitly documented as a source limitation with an original equivalent. Independent source parity percentage remains unmeasured. No tests, build, CI or Stage D run. READY_FOR_STAGE_D; next G11-024.

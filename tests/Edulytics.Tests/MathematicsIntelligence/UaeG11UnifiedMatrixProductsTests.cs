@@ -11,6 +11,11 @@ public sealed class UaeG11UnifiedMatrixProductsTests
     {
         // A=[-9,-4]/2; B=[4; -8]/2. AB=-1.
         Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_full",P(),"-1"));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_full",P(),"−١"));
+        var large=P();large["m"]=6;large["k"]=5;large["p"]=5;large["n"]=8;
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_dimensions",large,"٦,٨"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_dimensions",large,"8,6"));
+        Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_full",large,"0"));
         Assert.False(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_full",P(),"1"));
         Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_dimensions",P(),"1,1"));
         Assert.True(UaeG11Unit3SystemsQuestions.Verify(Prefix+"matrix_product_dimensions",P(other:3),"غير معرف"));
