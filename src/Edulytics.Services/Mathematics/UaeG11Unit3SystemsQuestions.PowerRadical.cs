@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(ReSupports(f))return ReVerify(f,d,q);
         if(RoSupports(f))return RoVerify(f,d,q);
         if(NrSupports(f))return NrVerify(f,d,q);
         return f[PrPrefix.Length..] switch{"power_profile"=>PrPowerVerify(d,q),"radical_domain_range"=>PrRadVerify(d,q),"radical_inequality_membership"=>PrIneqVerify(d,q),"radical_interval"=>PrIntervalVerify(d,q),_=>false};
@@ -297,5 +298,83 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static PrQuestion RoGet(string f,PfData d)=>f[RoPrefix.Length..] switch{"nth_radical_normal_form"=>RoNormalQuestion(d),"radical_sum_product"=>RoSumQuestion(d),"rationalize_nth_denominator"=>RoDenQuestion(d),"rationalize_conjugate"=>RoConjQuestion(d),_=>throw new InvalidOperationException()};
     private static bool RoVerify(string f,PfData d,string[] q)=>f[RoPrefix.Length..] switch{"nth_radical_normal_form"=>RoNormalVerify(d,q),"radical_sum_product"=>RoSumVerify(d,q),"rationalize_nth_denominator"=>RoDenVerify(d,q),"rationalize_conjugate"=>RoConjVerify(d,q),_=>false};
+
+    private const string RePrefix="uae.g11.unified.u05.l04.";
+    private static bool ReSupports(string? f)=>f is not null && f.StartsWith(RePrefix,StringComparison.Ordinal) && f[RePrefix.Length..] is "rational_exponent_conversion" or "rational_exponent_laws" or "rational_power_exact" or "rational_exponent_normal_form";
+    private static (int P,int Q) ReExp(PfData d,int salt)
+    {
+        int p=PfNum(d,salt,1,9)*(d.Mode%4==0?-1:1),q=PfNum(d,salt+1,2,7);
+        return (p,q);
+    }
+    private static (long P,long Q) ReReduce(long p,long q)
+    {
+        if(q<0){p=-p;q=-q;} long g=PeGcd(p,q);return(p/g,q/g);
+    }
+    private static PrQuestion ReConversionQuestion(PfData d)
+    {
+        var(p,q)=ReExp(d,1701);var(a,b)=ReReduce(p,q);
+        string expr=d.Mode%2==0?$"x^({p}/{q})":$"{(p<0?"1/":"")}({q}√(x^{Math.Abs(p)}))";
+        return new($"حوّل {expr} حيث x>0 إلى الصيغة الأخرى. أدخل البسط الموقّع والمقام الموجب للأس النسبي المختزل (حتى في الصيغة الجذرية؛ المقام هو رتبة الجذر والبسط يحدد القوة والمقلوب).",$"{a},{b}");
+    }
+    private static bool ReConversionVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,2,out var v)||v[0]<-100||v[0]>100||v[1]<1||v[1]>100||PeGcd(v[0],v[1])!=1)return false;
+        var(a,b)=ReExp(d,1701);return v[0]*b==a*v[1];
+    }
+    private static (int P,int Q,int R,int S,int Op) ReLaw(PfData d)
+    {
+        var(p,q)=ReExp(d,1711);var(r,s)=ReExp(d,1713);
+        if(d.Mode%5==1)r=-r;return(p,q,r,s,d.Mode%3);
+    }
+    private static PrQuestion ReLawQuestion(PfData d)
+    {
+        var(p,q,r,s,op)=ReLaw(d);
+        long a=op==0?p*s+r*q:op==1?p*s-r*q:p*r,b=q*s;
+        var(n,m)=ReReduce(a,b);
+        string e=op==0?$"x^({p}/{q})·x^({r}/{s})":op==1?$"x^({p}/{q})/x^({r}/{s})":$"(x^({p}/{q}))^({r}/{s})";
+        return new($"بسّط {e} حيث x>0. أدخل الأس النهائي في خانتين: البسط الموقّع، ثم المقام الموجب بعد الاختزال.",$"{n},{m}");
+    }
+    private static bool ReLawVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,2,out var v)||v[0]<-200||v[0]>200||v[1]<1||v[1]>100||PeGcd(v[0],v[1])!=1)return false;
+        var(p,b,r,s,op)=ReLaw(d);
+        return v[0]*b*s==v[1]*(op==0?p*s+r*b:op==1?p*s-r*b:p*r);
+    }
+    private static (int B,int N,int M,int Mode) ReExact(PfData d)
+    {
+        int mode=d.Mode%3,n=mode==1?3+2*(d.Seed%2):mode==2?2:PfNum(d,1721,2,6);
+        int b=PfNum(d,1722,2,5),m=mode==2?new[]{1,3,5,-1,-3}[d.Seed%5]:PfNum(d,1723,1,5)*(d.Mode%2==0?1:-1);
+        return(b,n,m,mode);
+    }
+    private static PrQuestion ReExactQuestion(PfData d)
+    {
+        var(b,n,m,mode)=ReExact(d);long baseValue=(long)BigInteger.Pow(b,n)*(mode==0?1:-1);
+        var mag=(long)BigInteger.Pow(b,Math.Abs(m));long a=m<0?1:mag,den=m<0?mag:1;
+        string ans;
+        if(mode==2){int sign=((m%4+4)%4)==1?1:-1;ans=$"0,{N(sign*a,den)}";}
+        else {int sign=mode==1&&m%2!=0?-1:1;ans=$"{N(sign*a,den)},0";}
+        return new($"احسب ({baseValue})^({m}/{n}). استخدم الجذر الحقيقي للرتبة الفردية والجذر التربيعي الرئيسي المركب للرتبة الزوجية السالبة هنا. أدخل الجزء الحقيقي ثم معامل i كعددين نسبيين.",ans);
+    }
+    private static bool ReExactVerify(PfData d,string[] q)
+    {
+        if(q.Length!=2||!PgReadSlots(q,out var nums,out var ds)||ds.Any(x=>x<=0))return false;
+        var(b,n,m,mode)=ReExact(d);
+        var mag=BigInteger.Pow(b,Math.Abs(m));BigInteger a=m<0?1:mag,den=m<0?mag:1;
+        if(mode==2){int sign=((m%4+4)%4)==1?1:-1;return nums[0]==0&&nums[1]*den==sign*a*ds[1];}
+        int s=mode==1&&m%2!=0?-1:1;return nums[1]==0&&nums[0]*den==s*a*ds[0];
+    }
+    private static (int P,int Q) ReNormal(PfData d)=>(PfNum(d,1731,1,11),PfNum(d,1732,2,7));
+    private static PrQuestion ReNormalQuestion(PfData d)
+    {
+        var(p,q)=ReNormal(d);int k=(p+q-1)/q;var(a,b)=ReReduce(k*q-p,q);
+        return new($"بسّط x^(−{p}/{q}) حيث x>0 على صورة x^(a/b)/x^k، حيث 0≤a/b<1 مختزل وk عدد صحيح موجب. أدخل a ثم b ثم k.",$"{a},{b},{k}");
+    }
+    private static bool ReNormalVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,3,out var v)||v[0]<0||v[1]<1||v[1]>100||v[0]>=v[1]||v[2]<1||v[2]>100||PeGcd(v[0],v[1])!=1)return false;
+        var(p,b)=ReNormal(d);return (v[2]*v[1]-v[0])*b==p*v[1];
+    }
+    private static PrQuestion ReGet(string f,PfData d)=>f[RePrefix.Length..] switch{"rational_exponent_conversion"=>ReConversionQuestion(d),"rational_exponent_laws"=>ReLawQuestion(d),"rational_power_exact"=>ReExactQuestion(d),"rational_exponent_normal_form"=>ReNormalQuestion(d),_=>throw new InvalidOperationException()};
+    private static bool ReVerify(string f,PfData d,string[] q)=>f[RePrefix.Length..] switch{"rational_exponent_conversion"=>ReConversionVerify(d,q),"rational_exponent_laws"=>ReLawVerify(d,q),"rational_power_exact"=>ReExactVerify(d,q),"rational_exponent_normal_form"=>ReNormalVerify(d,q),_=>false};
 
 }
