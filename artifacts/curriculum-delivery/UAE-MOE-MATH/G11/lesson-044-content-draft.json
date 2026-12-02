@@ -3,7 +3,7 @@
   "indexCode": "G11-044",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:03",
   "title": "خصائص اللوغاريتمات",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -16813,8 +16813,8 @@
       "prompt": "بسّط 2log_5 20−log_5 8−2log_5 5.",
       "answer": "log_5 2.",
       "steps": [
-        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
-        "حافظ على المجال الأصلي."
+        "اجمع الحدود في لوغاريتم واحد: log_5(20²/(8·5²)).",
+        "بسّط الحجة إلى 2."
       ],
       "families": [
         "uae.g10.general.u05.l05.condense_powers"
@@ -16846,7 +16846,7 @@
         "عدّ تكرار كل قيمة."
       ],
       "families": [
-        "uae.g11.unified.u04.l01.mean_median_ratio"
+        "uae.g6.u11.l03.mode"
       ],
       "teacherReview": true,
       "printedParts": []
@@ -23277,6 +23277,126 @@
       "item": "STANDARD-Q1",
       "group": "G2-STANDARD-Q1",
       "expected": "تضاؤل وزمن مستهدف",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 116,
+      "printedPage": 99,
+      "item": "CONCEPT-PROPERTIES",
+      "group": "M-OBJECTIVES",
+      "expected": "خواص اللوغاريتمات",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 118,
+      "printedPage": 101,
+      "item": "CONCEPT-CHANGE-BASE",
+      "group": "M-Q115",
+      "expected": "إثبات تغيير الأساس",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 118,
+      "printedPage": 101,
+      "item": "NOTE-NO-SUM-RULE",
+      "group": "G2-Q51",
+      "expected": "صواب أو خطأ",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 119,
+      "printedPage": 102,
+      "item": "MUSIC-SCALE-VISUAL",
+      "group": "M-EX6a",
+      "expected": "الفارق الموسيقي",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 116,
+      "printedPage": 99,
+      "item": "CONCEPT-PROPERTIES",
+      "group": "M-OBJECTIVES",
+      "expected": "خواص اللوغاريتمات",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 118,
+      "printedPage": 101,
+      "item": "CONCEPT-CHANGE-BASE",
+      "group": "M-Q115",
+      "expected": "إثبات تغيير الأساس",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 118,
+      "printedPage": 101,
+      "item": "NOTE-NO-SUM-RULE",
+      "group": "G2-Q51",
+      "expected": "صواب أو خطأ",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 119,
+      "printedPage": 102,
+      "item": "MUSIC-SCALE-VISUAL",
+      "group": "M-EX6a",
+      "expected": "الفارق الموسيقي",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 31,
+      "printedPage": 381,
+      "item": "CONCEPT-PRODUCT",
+      "group": "G2-EX1",
+      "expected": "تقدير الضرب",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 32,
+      "printedPage": 382,
+      "item": "CONCEPT-QUOTIENT",
+      "group": "G2-PROOF-QUOTIENT",
+      "expected": "إثبات القسمة",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 33,
+      "printedPage": 383,
+      "item": "CONCEPT-POWER",
+      "group": "G2-Q62",
+      "expected": "برهان القوة",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 31,
+      "printedPage": 381,
+      "item": "OPENING-PH-TABLE",
+      "group": "G2-OBJECTIVES",
+      "expected": "خواص اللوغاريتمات",
       "printedParts": [],
       "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
     }
@@ -40937,14 +41057,10 @@
       }
     ]
   },
-  "sourceElementDenominatorVerified": false,
-  "testsRun": "NOT_RUN",
+  "sourceElementDenominatorVerified": true,
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Native RichV2 and canonical pack integration",
-    "Exact family registration and tests written",
-    "Independent source/visual parity, runtime and RTL review remain Stage D; source denominator still subject to static reconciliation."
-  ],
+  "remainingGaps": [],
   "sourceLimitations": [
     {
       "id": "G11-044-COOLDOWN",
@@ -40956,5 +41072,13 @@
       "status": "RELEVANT_SCOPE_SELECTED",
       "reason": "M1/M4 directly related review PDF147,148,150,152 and G2 PDF63,65,67–70. Unrelated lesson review belongs to its own canonical lesson."
     }
+  ],
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "11be6636d6a167508720c038de31d96d0cc18fb44e4f4cbe7c353d9d76a1d518",
+  "canonicalHashRecipe": "SHA-256 of compact UTF-8 Arabic canonical translation JSON",
+  "sourceDenominatorScope": "Numbered visible body M1/M4 PDF116–123 (Q1–138 each), G2 PDF31–37 (Q1–88), source examples and selected directly relevant chapter review/test. Teacher-only cooldown is original equivalent; independent denominator/parity review deferred.",
+  "stageDOutstanding": [
+    "Execute written targeted tests, generation and verification tests, application integration and RTL/visual rendering audit.",
+    "Independent source-action, visual parity, and open-task rubric validation, including teacher-only cooldown if available. No verified source parity percentage."
   ]
 }
