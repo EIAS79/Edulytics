@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,68 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(NrSupports(f))return NrVerify(f,d,q);
         return f[PrPrefix.Length..] switch{"power_profile"=>PrPowerVerify(d,q),"radical_domain_range"=>PrRadVerify(d,q),"radical_inequality_membership"=>PrIneqVerify(d,q),"radical_interval"=>PrIntervalVerify(d,q),_=>false};
     }
+    private const string NrPrefix="uae.g11.unified.u05.l02.";
+    private static bool NrSupports(string? f)=>f is not null && f.StartsWith(NrPrefix,StringComparison.Ordinal) && f[NrPrefix.Length..] is "nth_root_symbolic" or "nth_root_approximation" or "nth_root_real_count";
+    private static (int N,int C,int X,int Y,int Sign,int Outer) NrSymbolic(PfData d)
+    {
+        int n=2+d.Mode%5,c=PfNum(d,1501,2,4),x=PfNum(d,1502,1,6),y=PfNum(d,1503,1,6);
+        int s=n%2==1&&d.Mode%3==1?-1:1,outer=d.Mode%4==0?-1:1;
+        return(n,c,x,y,s,outer);
+    }
+    private static PrQuestion NrSymbolicQuestion(PfData d)
+    {
+        var(n,c,x,y,s,o)=NrSymbolic(d);long b=(long)BigInteger.Pow(c,n)*s;
+        int ax=n%2==0&&x%2==1?1:0,ay=n%2==0&&y%2==1?1:0;
+        return new($"بسّط في ℝ: {(o<0?"−":"")}{n}√({b}x^{n*x}y^{n*y}). المتغيرات حقيقية. اكتب خمس خانات: المعامل بإشارته، أس x، أس y، هل نحتاج |x| (1 نعم،0 لا)، وهل نحتاج |y| (1 نعم،0 لا).", $"{o*s*c},{x},{y},{ax},{ay}");
+    }
+    private static bool NrSymbolicVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,5,out var v)||v[0]<-10||v[0]>10||v[1]<0||v[1]>20||v[2]<0||v[2]>20)return false;
+        var(n,c,x,y,s,o)=NrSymbolic(d);long a=v[0]*o;
+        return a!=0&&(n%2==1||a>0)&&BigInteger.Pow(a,n)==s*BigInteger.Pow(c,n)&&v[1]*n==x*n&&v[2]*n==y*n&&v[3]==(n%2==0&&v[1]%2==1?1:0)&&v[4]==(n%2==0&&v[2]%2==1?1:0);
+    }
+    private static (int N,int B,int D,int Sign) NrApprox(PfData d)
+    {
+        int n=2+d.Mode%6,b=PfNum(d,1511,2,899),den=d.Mode%3==0?100:1;
+        int sign=d.Mode%2==0?1:-1;return(n,b,den,sign);
+    }
+    private static PrQuestion NrApproxQuestion(PfData d)
+    {
+        var(n,b,den,s)=NrApprox(d);
+        string expr=n%2==1&&s<0?$"{n}√(−{N(b,den)})":$"{(s<0?"−":"")}{n}√({N(b,den)})";
+        long m=(long)Math.Round(1000*Math.Pow((double)b/den,1.0/n),MidpointRounding.AwayFromZero)*s;
+        return new($"قرّب {expr} إلى ثلاث منازل عشرية. أدخل القيمة العشرية أو الكسر المكافئ.",N(m,1000));
+    }
+    private static bool NrApproxVerify(PfData d,string[] q)
+    {
+        if(q.Length!=1||!PgReadSlots(q,out var nums,out var dens)||dens[0]<=0)return false;
+        var(n,b,den,s)=NrApprox(d);BigInteger scaled=nums[0]*1000;
+        if(scaled%dens[0]!=0)return false;
+        BigInteger m=scaled/dens[0]*s;
+        if(m<=0||m>100000)return false;
+        // Exact rounding interval: lower midpoint inclusive, upper midpoint exclusive.
+        BigInteger target=b*BigInteger.Pow(2000,n);
+        return den*BigInteger.Pow(2*m-1,n)<=target&&target<den*BigInteger.Pow(2*m+1,n);
+    }
+    private static (int N,int B) NrCount(PfData d)
+    {
+        int n=2+d.Mode%6,c=PfNum(d,1521,2,4);
+        int b=d.Mode%3==0?0:(d.Mode%3==1?1:-1)*(int)BigInteger.Pow(c,n);
+        return(n,b);
+    }
+    private static PrQuestion NrCountQuestion(PfData d)
+    {
+        var(n,b)=NrCount(d);int k=b==0||n%2==1?1:b>0?2:0;
+        return new($"كم عدد الحلول الحقيقية المختلفة للمعادلة t^{n}={b}؟",N(k));
+    }
+    private static bool NrCountVerify(PfData d,string[] q)
+    {
+        var(n,b)=NrCount(d);return q.Length==1&&Eq(q[0],b==0||n%2==1?1:b>0?2:0);
+    }
+    private static PrQuestion NrGet(string f,PfData d)=>f[NrPrefix.Length..] switch{"nth_root_symbolic"=>NrSymbolicQuestion(d),"nth_root_approximation"=>NrApproxQuestion(d),"nth_root_real_count"=>NrCountQuestion(d),_=>throw new InvalidOperationException()};
+    private static bool NrVerify(string f,PfData d,string[] q)=>f[NrPrefix.Length..] switch{"nth_root_symbolic"=>NrSymbolicVerify(d,q),"nth_root_approximation"=>NrApproxVerify(d,q),"nth_root_real_count"=>NrCountVerify(d,q),_=>false};
+
 }
