@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>RfSupports(f) || RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>RsSupports(f) || RfSupports(f) || RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>RfSupports(f)?RfGet(f,d):RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>RsSupports(f)?RsGet(f,d):RfSupports(f)?RfGet(f,d):RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(RsSupports(f))return RsVerify(f,d,q);
         if(RfSupports(f))return RfVerify(f,d,q);
         if(RqSupports(f))return RqVerify(f,d,raw);
         if(ReSupports(f))return ReVerify(f,d,q);
@@ -510,6 +511,73 @@ internal static partial class UaeG11Unit3SystemsQuestions
             if(v[r+i]!=(invalid?1:0))return false;
         }
         return true;
+    }
+
+    private const string RsPrefix="uae.g11.unified.u06.l02.";
+    private static bool RsSupports(string? f)=>f is not null && f.StartsWith(RsPrefix,StringComparison.Ordinal) && f[RsPrefix.Length..] is "lcd_factor" or "sum_polynomial" or "sum_monomial" or "complex_sum";
+    private static long RsGcd(long a,long b){a=Math.Abs(a);b=Math.Abs(b);while(b!=0)(a,b)=(b,a%b);return a;}
+    private static int RsLcm(int a,int b)=>a/(int)RsGcd(a,b)*b;
+    private static long[] RsAdd(long[] a,long[] b)
+    {
+        long[] c=new long[Math.Max(a.Length,b.Length)];for(int i=0;i<c.Length;i++)c[i]=(i<a.Length?a[i]:0)+(i<b.Length?b[i]:0);return c;
+    }
+    private static string RsJoin(IEnumerable<long> a)=>string.Join(",",a);
+    private sealed record RsData(int[] Roots,int[] A,int[] B,int[] C,int U,int V,int W,int P,int Q,int R);
+    private static RsData RsMake(PfData d)
+    {
+        int[] roots=[-PfNum(d,2001,1,6),0,PfNum(d,2002,1,5)];
+        int[] a=Enumerable.Range(0,3).Select(i=>PfNum(d,2010+i,0,2)).ToArray(),b=Enumerable.Range(0,3).Select(i=>PfNum(d,2020+i,0,2)).ToArray(),c=Enumerable.Range(0,3).Select(i=>PfNum(d,2030+i,0,2)).ToArray();
+        a[0]=1+d.Mode%2;b[1]=Math.Max(1,b[1]);c[2]=Math.Max(1,c[2]);
+        return new(roots,a,b,c,PfNum(d,2040,2,6),PfNum(d,2041,2,6),PfNum(d,2042,2,6),PfNonzero(d,2043),PfNonzero(d,2044),PfNonzero(d,2045));
+    }
+    private static int[] RsMax(params int[][] a)=>Enumerable.Range(0,3).Select(i=>a.Max(v=>v[i])).ToArray();
+    private static int[] RsSub(int[] a,int[] b)=>a.Select((v,i)=>v-b[i]).ToArray();
+    private static string RsMon(int c,int[] e)=>(c==1&&e.Any(v=>v!=0)?"":c.ToString())+string.Concat(e.Select((v,i)=>v==0?"":new[]{"x","y","z"}[i]+(v==1?"":"^"+v)));
+    private static string RsBasis(RsData d)=>string.Join("، ",d.Roots.Select(r=>r==0?"x":r>0?$"(x−{r})":$"(x+{-r})"));
+    private static long[] RsPad(long[] a,int n)=>Enumerable.Range(0,n).Select(i=>i<a.Length?a[i]:0L).ToArray();
+    private static (string Prompt,long[] Slots) RsTask(string f,PfData p)
+    {
+        var d=RsMake(p);int[] a=d.A,b=d.B,c=d.C;int u=d.U,v=d.V,w=d.W;
+        bool mono=f==RsPrefix+"sum_monomial";
+        if(f==RsPrefix+"lcd_factor"||mono&&p.Mode%3==0)
+        {
+            int k=RsLcm(RsLcm(u,v),w);int[] e=RsMax(a,b,c);
+            string terms=mono?string.Join("، ",new[]{RsMon(u,a),RsMon(v,b),RsMon(w,c)}):string.Join("، ",new[]{PfPoly(RfPoly(d.Roots,a,u)),PfPoly(RfPoly(d.Roots,b,v)),PfPoly(RfPoly(d.Roots,c,w))});
+            return ($"أوجد المضاعف المشترك الأصغر ذي المعامل الرئيس الموجب لـ {terms}. أدخل المعامل ثم أسس العوامل بالترتيب {(mono?"x، y، z":RsBasis(d))}.",new[]{(long)k}.Concat(e.Select(x=>(long)x)).ToArray());
+        }
+        if(f==RsPrefix+"complex_sum")
+        {
+            int r=d.Roots[0],s=d.Roots[2],m=Math.Abs(d.P)+1,n=Math.Abs(d.Q)+1,k=Math.Abs(d.R)+1;
+            // [m/(x-r)+n/(x-s)] / [k/(x-r)-k/(x-s)]: cleared denominator constant nonzero.
+            long aa=m+n,bb=-(long)m*s-(long)n*r,dd=(long)k*(r-s);long g=RsGcd(RsGcd(aa,bb),dd);if(dd<0)g=-g;
+            return ($"بسّط [{m}/(x+{-r})+{n}/(x−{s})]/[{k}/(x+{-r})−{k}/(x−{s})]. اكتب الناتج (Ax+B)/C حيث C موجب وgcd(A,B,C)=1. أدخل A،B،C، ثم القيمتين المستبعدتين بالترتيب التصاعدي.",[aa/g,bb/g,dd/g,r,s]);
+        }
+        bool three=p.Mode%3==2;int lcd=three?RsLcm(RsLcm(u,v),w):RsLcm(u,v);int[] e0=three?RsMax(a,b,c):RsMax(a,b);
+        int[] na=RsSub(e0,a),nb=RsSub(e0,b),nc=three?RsSub(e0,c):[0,0,0];
+        string Term(int k,int z,int[] e,int i)=>$"{(k<0?"−":"+")} {Math.Abs(k)}{(i==0?"":i==1?"x":"y")}/({(mono?RsMon(z,e):PfPoly(RfPoly(d.Roots,e,z)))})";
+        if(mono)
+        {
+            // Fixed basis of the three expanded numerator monomials, including coefficients of coincident terms.
+            int[] n1=na,n2=nb.ToArray(),n3=nc.ToArray();n2[0]++;n3[1]++;
+            var es=three?new[]{n1,n2,n3}:new[]{n1,n2};long[] raw=three?new[]{(long)d.P*(lcd/u),(long)d.Q*(lcd/v),(long)d.R*(lcd/w)}:new[]{(long)d.P*(lcd/u),(long)d.Q*(lcd/v)};
+            var unique=es.Select((e,i)=>(e,i)).GroupBy(x=>string.Join(",",x.e)).ToArray();
+            long[] coeff=unique.Select(g=>g.Sum(x=>raw[x.i])).ToArray();
+            string eq=Term(d.P,u,a,0)+Term(d.Q,v,b,1)+(three?Term(d.R,w,c,2):"");
+            return ($"اجمع أو اطرح {eq} بالمقام المشترك الأصغر {RsMon(lcd,e0)} قبل الاختصار. أدخل معاملات البسط للأحاديات بالترتيب {string.Join("، ",unique.Select(g=>RsMon(1,g.First().e)))} ثم أعلام الاستبعاد للمتغيرات x،y،z (1 مستبعد،0 غير مستبعد).",coeff.Concat(e0.Select(x=>x>0?1L:0L)).ToArray());
+        }
+        long[] pa=RfPoly(d.Roots,na,d.P*(lcd/u)),pb=PfMul(RfPoly(d.Roots,nb,d.Q*(lcd/v)),[0,1]);
+        long[] num=RsAdd(pa,pb);if(three)num=RsAdd(num,RfPoly(d.Roots,nc,d.R*(lcd/w)));
+        int count=e0.Sum()+2;
+        string formula=Term(d.P,u,a,0)+Term(d.Q,v,b,1)+(three?Term(d.R,w,c,0):"");
+        return ($"بسّط {formula} باستعمال المقام المشترك الأصغر {PfPoly(RfPoly(d.Roots,e0,lcd))}. قبل الاختصار أدخل {count} معاملات البسط بدءًا من الحد الثابت وتصاعديًا في القوى (أضف أصفارًا)، ثم أعلام الاستبعاد 1 أو0 للقيم {string.Join("، ",d.Roots)}.",RsPad(num,count).Concat(e0.Select(x=>x>0?1L:0L)).ToArray());
+    }
+    private static PrQuestion RsGet(string f,PfData d)
+    {
+        var t=RsTask(f,d);return new(t.Prompt,RsJoin(t.Slots));
+    }
+    private static bool RsVerify(string f,PfData d,string[] q)
+    {
+        var t=RsTask(f,d);return PeInts(q,t.Slots.Length,out var v)&&v.SequenceEqual(t.Slots);
     }
 
 }
