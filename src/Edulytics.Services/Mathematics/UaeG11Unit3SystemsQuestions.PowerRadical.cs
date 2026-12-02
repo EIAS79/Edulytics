@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(RoSupports(f))return RoVerify(f,d,q);
         if(NrSupports(f))return NrVerify(f,d,q);
         return f[PrPrefix.Length..] switch{"power_profile"=>PrPowerVerify(d,q),"radical_domain_range"=>PrRadVerify(d,q),"radical_inequality_membership"=>PrIneqVerify(d,q),"radical_interval"=>PrIntervalVerify(d,q),_=>false};
     }
@@ -210,5 +211,91 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static PrQuestion NrGet(string f,PfData d)=>f[NrPrefix.Length..] switch{"nth_root_symbolic"=>NrSymbolicQuestion(d),"nth_root_approximation"=>NrApproxQuestion(d),"nth_root_real_count"=>NrCountQuestion(d),_=>throw new InvalidOperationException()};
     private static bool NrVerify(string f,PfData d,string[] q)=>f[NrPrefix.Length..] switch{"nth_root_symbolic"=>NrSymbolicVerify(d,q),"nth_root_approximation"=>NrApproxVerify(d,q),"nth_root_real_count"=>NrCountVerify(d,q),_=>false};
+
+    private const string RoPrefix="uae.g11.unified.u05.l03.";
+    private static bool RoSupports(string? f)=>f is not null && f.StartsWith(RoPrefix,StringComparison.Ordinal) && f[RoPrefix.Length..] is "nth_radical_normal_form" or "radical_sum_product" or "rationalize_nth_denominator" or "rationalize_conjugate";
+    private static (int N,int C,int B,int X,int Y,int Rx,int Ry) RoNormal(PfData d)
+    {
+        int n=2+d.Mode%4,c=PfNum(d,1601,2,6),b=new[]{2,3,5,7}[d.Seed%4];
+        return(n,c,b,PfNum(d,1602,0,4),PfNum(d,1603,0,4),PfNum(d,1604,0,n-1),PfNum(d,1605,0,n-1));
+    }
+    private static bool RoPowerFree(long b,int n)
+    {
+        if(b<1||b>1000000)return false;
+        for(long p=2;p<=b/p;p++)
+        {
+            int k=0;while(b%p==0){b/=p;k++;if(k>=n)return false;}
+        }
+        return true;
+    }
+    private static PrQuestion RoNormalQuestion(PfData d)
+    {
+        var(n,c,b,x,y,rx,ry)=RoNormal(d);
+        long rad=(long)BigInteger.Pow(c,n)*b;
+        return new($"بسّط الجذر من الرتبة {n} للمقدار {rad}x^{n*x+rx}y^{n*y+ry}، حيث x,y>0. اكتب ست خانات C,B,X,Y,Rx,Ry بحيث الناتج Cx^X y^Y مضروبًا في الجذر من الرتبة {n} للمقدار Bx^Rx y^Ry، في أبسط صورة.",$"{c},{b},{x},{y},{rx},{ry}");
+    }
+    private static bool RoNormalVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,6,out var v)||v[0]<1||v[0]>1000||v[2]<0||v[2]>100||v[3]<0||v[3]>100)return false;
+        var(n,c,b,x,y,rx,ry)=RoNormal(d);
+        return RoPowerFree(v[1],n)&&v[4]>=0&&v[4]<n&&v[5]>=0&&v[5]<n&&
+            BigInteger.Pow(v[0],n)*v[1]==BigInteger.Pow(c,n)*b&&n*v[2]+v[4]==n*x+rx&&n*v[3]+v[5]==n*y+ry;
+    }
+    private static (int A,int B,int C,int D,int E,int F) RoCoefficients(PfData d)
+        =>(PfNonzero(d,1611),PfNonzero(d,1612),PfNonzero(d,1613),PfNonzero(d,1614),PfNonzero(d,1615),PfNonzero(d,1616));
+    private static PrQuestion RoSumQuestion(PfData d)
+    {
+        var(a,b,c,e,f,g)=RoCoefficients(d);string rule=" اكتب معاملات 1،√2،√3،√6 بهذا الترتيب، وأدخل صفرًا للحد الغائب.";
+        if(d.Mode%2==0)
+            return new($"بسّط ({a})√8+({b})√18+({c})√12+({e})√27+({f})√24+({g})."+rule,$"{g},{2*a+3*b},{2*c+3*e},{2*f}");
+        return new($"بسّط (({a})√2+({b})√3)(({c})√2+({e})√3)."+rule,$"{2*a*c+3*b*e},0,0,{a*e+b*c}");
+    }
+    private static bool RoSumVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,4,out var v)||v.Any(x=>x<-10000||x>10000))return false;
+        var(a,b,c,e,f,g)=RoCoefficients(d);
+        // Accumulate in the independent basis {1,√2,√3,√6}; normalize each product using prime parity.
+        var z=new long[4];
+        void Add(long coeff,int rad)
+        {
+            int k=0;while(rad%4==0){coeff*=2;rad/=4;}while(rad%9==0){coeff*=3;rad/=9;}
+            if(rad%2==0)k|=1;if(rad%3==0)k|=2;z[k]+=coeff;
+        }
+        if(d.Mode%2==0){Add(a,8);Add(b,18);Add(c,12);Add(e,27);Add(f,24);Add(g,1);}
+        else foreach(var t in new[]{(a,2),(b,3)})foreach(var u in new[]{(c,2),(e,3)})Add((long)t.Item1*u.Item1,t.Item2*u.Item2);
+        return z.SequenceEqual(v);
+    }
+    private static (int N,int P,int R,int K) RoDen(PfData d)
+    {
+        int n=2+d.Mode%5,p=new[]{2,3,5}[d.Seed%3],r=PfNum(d,1621,1,n-1),k=PfNum(d,1622,1,12);
+        return(n,p,r,k);
+    }
+    private static PrQuestion RoDenQuestion(PfData d)
+    {
+        var(n,p,r,k)=RoDen(d);long b=(long)BigInteger.Pow(p,n-r),g=PeGcd(k,p);
+        return new($"أنطق مقام {k}/({n}√({BigInteger.Pow(p,r)})). اكتب ثلاث خانات A,B,C بحيث الناتج (A/C) مضروبًا في الجذر من الرتبة {n} للعدد B، مع A,C موجبين متباينين أوليًا وB خاليًا من القوى الكاملة.",$"{k/g},{b},{p/g}");
+    }
+    private static bool RoDenVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,3,out var v)||v[0]<1||v[0]>10000||v[2]<1||v[2]>10000||PeGcd(v[0],v[2])!=1)return false;
+        var(n,p,r,k)=RoDen(d);
+        return RoPowerFree(v[1],n)&&BigInteger.Pow(v[0],n)*v[1]*BigInteger.Pow(p,r)==BigInteger.Pow(v[2],n)*BigInteger.Pow(k,n);
+    }
+    private static (int A,int B,int C,int E,int D) RoConj(PfData d)
+        =>(PfNum(d,1631,-5,5),PfNum(d,1632,-5,5),PfNonzero(d,1633),PfNonzero(d,1634),new[]{2,3,5,7}[d.Mode%4]);
+    private static PrQuestion RoConjQuestion(PfData d)
+    {
+        var(a,b,c,e,r)=RoConj(d);long den=c*c-e*e*r;
+        return new($"أنطق مقام (({a})+({b})√{r})/(({c})+({e})√{r}). اكتب معاملي الناتج U,V بحيث يساوي U+V√{r}، ككسرين مختزلين أو عددين صحيحين.",$"{N(a*c-b*e*r,den)},{N(b*c-a*e,den)}");
+    }
+    private static bool RoConjVerify(PfData d,string[] q)
+    {
+        if(q.Length!=2||!PgReadSlots(q,out var nums,out var ds)||ds.Any(x=>x<=0))return false;
+        var(a,b,c,e,r)=RoConj(d);var u=nums[0]*ds[1];var v=nums[1]*ds[0];var den=ds[0]*ds[1];
+        // Re-multiply the submitted value by the original denominator and match both basis coefficients.
+        return c*u+e*r*v==a*den&&e*u+c*v==b*den;
+    }
+    private static PrQuestion RoGet(string f,PfData d)=>f[RoPrefix.Length..] switch{"nth_radical_normal_form"=>RoNormalQuestion(d),"radical_sum_product"=>RoSumQuestion(d),"rationalize_nth_denominator"=>RoDenQuestion(d),"rationalize_conjugate"=>RoConjQuestion(d),_=>throw new InvalidOperationException()};
+    private static bool RoVerify(string f,PfData d,string[] q)=>f[RoPrefix.Length..] switch{"nth_radical_normal_form"=>RoNormalVerify(d,q),"radical_sum_product"=>RoSumVerify(d,q),"rationalize_nth_denominator"=>RoDenVerify(d,q),"rationalize_conjugate"=>RoConjVerify(d,q),_=>false};
 
 }
