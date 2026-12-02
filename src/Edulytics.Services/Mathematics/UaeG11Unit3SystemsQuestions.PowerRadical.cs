@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>RsSupports(f) || RfSupports(f) || RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>RgSupports(f) || RsSupports(f) || RfSupports(f) || RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>RsSupports(f)?RsGet(f,d):RfSupports(f)?RfGet(f,d):RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>RgSupports(f)?RgGet(f,d):RsSupports(f)?RsGet(f,d):RfSupports(f)?RfGet(f,d):RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(RgSupports(f))return RgVerify(f,d,q);
         if(RsSupports(f))return RsVerify(f,d,q);
         if(RfSupports(f))return RfVerify(f,d,q);
         if(RqSupports(f))return RqVerify(f,d,raw);
@@ -579,5 +580,87 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         var t=RsTask(f,d);return PeInts(q,t.Slots.Length,out var v)&&v.SequenceEqual(t.Slots);
     }
+
+    private const string RgPrefix="uae.g11.unified.u06.l03.";
+    private static bool RgSupports(string? f)=>f is not null && f.StartsWith(RgPrefix,StringComparison.Ordinal) && f[RgPrefix.Length..] is "reciprocal_profile" or "rational_factor_features" or "rational_equation_set" or "polynomial_asymptote";
+    private static (int A,int H,int K,int T) RgRec(PfData d)=>(PfNonzero(d,2101),PfNum(d,2102,-6,6),PfNum(d,2103,-6,6),PfNum(d,2104,1,5));
+    private static PrQuestion RgRecGet(PfData d)
+    {
+        var(a,h,k,t)=RgRec(d);
+        return new($"للدالة f(x)={a}/(x−({h}))+({k})، أدخل القيمة المستبعدة من المجال، والقيمة المستبعدة من المدى، وقيمة f({h+t}) بالترتيب. القيمتان الأوليان هما إحداثيا خطي التقارب الرأسي والأفقي.",$"{h},{k},{N(a+k*t,t)}");
+    }
+    private static bool RgRecVerify(PfData d,string[] q)
+    {
+        var(a,h,k,t)=RgRec(d);
+        return q.Length==3&&Eq(q[0],h)&&Eq(q[1],k)&&Eq(q[2],a+k*t,t);
+    }
+    private static (int[] Roots,int[] P,int[] Q,int C) RgFactors(PfData d)
+    {
+        int[] r=[-PfNum(d,2111,2,6),0,PfNum(d,2112,1,5)];
+        int[] p=Enumerable.Range(0,3).Select(i=>PfNum(d,2113+i,0,2)).ToArray(),q=Enumerable.Range(0,3).Select(i=>PfNum(d,2116+i,0,2)).ToArray();
+        q[0]=1+d.Mode%2;p[0]=d.Mode%3;q[1]=0;p[1]=1;q[2]=1;p[2]=d.Mode%2;
+        return(r,p,q,PfNonzero(d,2119));
+    }
+    private static PrQuestion RgFactorGet(PfData d)
+    {
+        var(r,p,q,c)=RgFactors(d);
+        int[] flags=Enumerable.Range(0,3).Select(i=>q[i]>0?(p[i]<q[i]?2:3):p[i]>0?1:0).ToArray();
+        return new($"حلل f(x)=({PfPoly(RfPoly(r,p,c))})/({PfPoly(RfPoly(r,q,1))}). لكل قيمة بالترتيب {string.Join("، ",r)} أدخل 0 إذا كانت عادية، 1 إذا كانت صفرًا في المجال، 2 إذا كانت تقاربًا رأسيًا، 3 إذا كانت فجوة. حتى إذا كانت قيمة الصيغة المختصرة صفرًا، تبقى الفجوة غير مشمولة.",string.Join(",",flags));
+    }
+    private static bool RgFactorVerify(PfData d,string[] q)
+    {
+        var(r,p,e,c)=RgFactors(d);
+        if(!PeInts(q,3,out var v))return false;
+        for(int i=0;i<3;i++)
+        {
+            bool excluded=e[i]>0, pole=excluded&&e[i]>p[i], hole=excluded&&!pole, zero=!excluded&&p[i]>0;
+            if(v[i]!=(pole?2:hole?3:zero?1:0))return false;
+        }
+        return true;
+    }
+    private static (int H,int R,int S,int C,int Mode) RgEquation(PfData d)
+    {
+        int h=PfNum(d,2121,-5,5),r=h+PfNum(d,2122,1,4),s=h-PfNum(d,2123,1,4),c=PfNonzero(d,2124),m=d.Mode%4;
+        return(h,r,s,c,m);
+    }
+    private static PrQuestion RgEquationGet(PfData d)
+    {
+        var(h,r,s,c,m)=RgEquation(d);int[] roots=m==0?[r,s]:m==1?[h,r]:m==2?[h,h]:[r,r];
+        long[] den=[-h,1],p=RsAdd(RfPoly(roots,[1,1],1),[-(long)c*h,c]);
+        int[] solutions=roots.Where(x=>x!=h).Distinct().OrderBy(x=>x).ToArray();
+        return new($"حل ({PfPoly(p)})/(x−({h}))={c} في ℝ. أدخل عدد الحلول المختلفة ثم الحلين بالترتيب التصاعدي. ضع صفرًا لكل خانة حل لا تنطبق؛ ارفض الحل الدخيل.",$"{solutions.Length},{(solutions.Length>0?solutions[0]:0)},{(solutions.Length>1?solutions[1]:0)}");
+    }
+    private static bool RgEquationVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,3,out var v)||v[0]<0||v[0]>2)return false;
+        var(h,r,s,c,m)=RgEquation(d);long a=m==1||m==2?h:r,b=m==0?s:m==2?h:r;
+        int count=(a!=h?1:0)+(b!=h&&b!=a?1:0);
+        if(v[0]!=count||count==0&&(v[1]!=0||v[2]!=0)||count==1&&v[2]!=0||count==2&&v[1]>=v[2])return false;
+        for(int i=1;i<=count;i++){if(v[i]==h||((BigInteger)v[i]-a)*((BigInteger)v[i]-b)!=0)return false;}
+        return true;
+    }
+    private static (long[] P,long[] Q,long[] Poly) RgAsym(PfData d)
+    {
+        int h=PfNum(d,2131,-6,6),b=PfNonzero(d,2132),k=PfNonzero(d,2133),t=PfNonzero(d,2134),r=PfNonzero(d,2135);
+        long[] den=[-h,1],poly=d.Mode%4 switch{0=>[0],1=>[k],2=>[k,b],_=>[k,b,t]};
+        return(RsAdd(PfMul(den,poly),[r]),den,poly);
+    }
+    private static PrQuestion RgAsymGet(PfData d)
+    {
+        var(p,q,poly)=RgAsym(d);long[] a=RsPad(poly,3);
+        return new($"للدالة ({PfPoly(p)})/({PfPoly(q)})، أوجد كثيرة الحدود y=Ax²+Bx+C التي يقترب منها الرسم عندما |x| يكبر (قد تكون صفرًا أو ثابتًا أو خطًا). أدخل A،B،C ثم القيمة المستبعدة من المجال.",$"{a[2]},{a[1]},{a[0]},{-q[0]}");
+    }
+    private static bool RgAsymVerify(PfData d,string[] q)
+    {
+        if(!PeInts(q,4,out var v)||v.Any(x=>x< -100||x>100))return false;
+        var(p,den,poly)=RgAsym(d);
+        if(v[3]!=-den[0])return false;
+        long[] prod=PfMul(den,[v[2],v[1],v[0]]);
+        for(int i=1;i<Math.Max(p.Length,prod.Length);i++)
+            if((i<p.Length?p[i]:0)!=(i<prod.Length?prod[i]:0))return false;
+        return true;
+    }
+    private static PrQuestion RgGet(string f,PfData d)=>f[RgPrefix.Length..] switch{"reciprocal_profile"=>RgRecGet(d),"rational_factor_features"=>RgFactorGet(d),"rational_equation_set"=>RgEquationGet(d),"polynomial_asymptote"=>RgAsymGet(d),_=>throw new InvalidOperationException()};
+    private static bool RgVerify(string f,PfData d,string[] q)=>f[RgPrefix.Length..] switch{"reciprocal_profile"=>RgRecVerify(d,q),"rational_factor_features"=>RgFactorVerify(d,q),"rational_equation_set"=>RgEquationVerify(d,q),"polynomial_asymptote"=>RgAsymVerify(d,q),_=>false};
 
 }
