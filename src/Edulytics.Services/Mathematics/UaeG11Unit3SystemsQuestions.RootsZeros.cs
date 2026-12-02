@@ -7,7 +7,9 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string ZrPrefix="uae.g11.unified.u04.l06.";
-    private static bool ZrSupports(string? f)=>f is not null && f.StartsWith(ZrPrefix,StringComparison.Ordinal) && f[ZrPrefix.Length..] is "rational_candidate_set" or "all_roots_exact" or "polynomial_from_roots" or "descartes_counts";
+    private const string ZrNextPrefix="uae.g11.unified.u04.l07.";
+    private static bool ZrSupports(string? f)=>f is not null && ((f.StartsWith(ZrPrefix,StringComparison.Ordinal) && f[ZrPrefix.Length..] is "rational_candidate_set" or "all_roots_exact" or "polynomial_from_roots" or "descartes_counts") ||
+        f==ZrNextPrefix+"rational_actual_set" || f==ZrNextPrefix+"review_ordered_places");
     private sealed record ZrRoot(long A,long B,long M,long D);
     private sealed record ZrQuestion(string Prompt,string Answer);
     private static ZrRoot ZrRat(long a,long d)
@@ -191,10 +193,53 @@ internal static partial class UaeG11Unit3SystemsQuestions
         }
         return true;
     }
+    private static long[] ZrActualPoly(PfData d)
+    {
+        var p=ZrPoly(d);
+        return d.Mode%5==1?new long[]{0}.Concat(p).ToArray():p;
+    }
+    private static (long N,long D)[] ZrActualSet(long[] p)
+    {
+        int z=Array.FindIndex(p,v=>v!=0);
+        var q=p.Skip(z).ToArray();
+        var roots=ZrCandidates(q).Where(r=>PeEvalScaled(q,r.N,r.D)==0).ToList();
+        if(z>0)roots.Add((0,1));
+        return roots.OrderBy(r=>(decimal)r.N/r.D).ToArray();
+    }
+    private static ZrQuestion ZrActualQuestion(PfData d)
+    {
+        var p=ZrActualPoly(d);var roots=ZrActualSet(p);
+        return new($"أوجد جميع الأصفار النسبية الفعلية المختلفة للدالة f(x)={PfPoly(p)}. استخرج قوة x إن وجدت، ثم اختبر المرشحين. اكتب الأصفار تصاعديًا مفصولة بفواصل، أو «لا يوجد».",
+            roots.Length==0?"لا يوجد":string.Join(",",roots.Select(r=>N(r.N,r.D))));
+    }
+    private static bool ZrActualVerify(PfData d,string? raw)
+    {
+        if(string.IsNullOrWhiteSpace(raw))return false;
+        var p=ZrActualPoly(d);int count=ZrActualSet(p).Length;
+        if(count==0)return raw.Trim() is "لا يوجد" or "لا توجد" or "none";
+        var q=CrParts(raw);
+        if(q.Length!=count||!PgReadSlots(q,out var nums,out var dens))return false;
+        for(int i=0;i<q.Length;i++)
+        {
+            if(dens[i]<=0||PeEvalScaled(p,nums[i],dens[i])!=0)return false;
+            if(i>0&&nums[i]*dens[i-1]<=nums[i-1]*dens[i])return false;
+        }
+        return true;
+    }
+    private static ZrQuestion ZrPlacesQuestion(PfData d)
+    {
+        int n=PfNum(d,1280,5,12);
+        return new($"تتنافس {n} فرق؛ بكم طريقة يمكن ترتيب الفرق الثلاثة الأولى دون تكرار؟",N((long)n*(n-1)*(n-2)));
+    }
+    private static bool ZrPlacesVerify(PfData d,string[] q)
+    {
+        int n=PfNum(d,1280,5,12);
+        return q.Length==1&&Eq(q[0],(long)n*(n-1)*(n-2));
+    }
     private static ZrQuestion ZrGet(string f,PfData d)=>f[ZrPrefix.Length..] switch
     {
         "rational_candidate_set"=>ZrCandidateQuestion(d),"all_roots_exact"=>ZrAllQuestion(d),
-        "polynomial_from_roots"=>ZrConstructQuestion(d),"descartes_counts"=>ZrDescQuestion(d),_=>throw new InvalidOperationException()
+        "polynomial_from_roots"=>ZrConstructQuestion(d),"descartes_counts"=>ZrDescQuestion(d), "rational_actual_set"=>ZrActualQuestion(d),"review_ordered_places"=>ZrPlacesQuestion(d),_=>throw new InvalidOperationException()
     };
     private static Item ZrBuild(string f,Random random)
     {
@@ -209,7 +254,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool ZrVerify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
         if(!ZrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
+        if(f==ZrNextPrefix+"rational_actual_set")return ZrActualVerify(d,raw);
         var q=CrParts(raw);
-        return f[ZrPrefix.Length..] switch{"rational_candidate_set"=>ZrCandidateVerify(d,q),"all_roots_exact"=>ZrAllVerify(d,q),"polynomial_from_roots"=>ZrConstructVerify(d,q),"descartes_counts"=>ZrDescVerify(d,q),_=>false};
+        return f[ZrPrefix.Length..] switch{"review_ordered_places"=>ZrPlacesVerify(d,q),"rational_candidate_set"=>ZrCandidateVerify(d,q),"all_roots_exact"=>ZrAllVerify(d,q),"polynomial_from_roots"=>ZrConstructVerify(d,q),"descartes_counts"=>ZrDescVerify(d,q),_=>false};
     }
 }
