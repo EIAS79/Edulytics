@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-043",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:02",
+  "status": "A_C_IN_PROGRESS",
+  "stageA": "SOURCE_BODY_AND_GENERAL_REVIEW_VISUALLY_READ; ADVANCED_REVIEW_AND_MISSING_PRINTED_PROMPT_PENDING",
+  "stageB": "ORIGINAL_NATIVE_DRAFT_AUTHORED; CANONICAL_INTEGRATION_PENDING",
+  "stageC": "EXISTING_LOG_FAMILIES_IDENTIFIED; BINDINGS_AND_TESTS_PENDING",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": false,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 43,
+  "nextEligibleLessonOrdinal": 43,
+  "sourceCounts": {
+    "groups": 261,
+    "locations": 398,
+    "visuals": 73
+  },
+  "remainingGaps": [
+    "PDF21 shows a triangle diagram without readable Q69 prompt. Do not invent its intended task.",
+    "Relevant M1/M4 unit review/test and instructional figures need final item-level reconciliation."
+  ],
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-043-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Original teacher-only item not inspected; original exit tasks authored."
+    },
+    {
+      "id": "G11-043-G2-Q69",
+      "status": "SOURCE_TEXT_UNRESOLVED",
+      "reason": "PDF21 shows a triangle diagram without readable Q69 prompt. Do not invent its intended task."
+    },
+    {
+      "id": "G11-043-REVIEW",
+      "status": "PENDING_ADVANCED_UNIT_REVIEW_RECONCILIATION",
+      "reason": "Relevant M1/M4 unit review/test and instructional figures need final item-level reconciliation."
+    }
+  ],
+  "authoringEvidence": {
+    "parentCommit": "1a1cbf5bb5784c7ffe5578d7583f7ece5cbb7311",
+    "nativeDraft": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l02-ar.rich-lesson-v2.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-content-draft.json"
+  }
+}
