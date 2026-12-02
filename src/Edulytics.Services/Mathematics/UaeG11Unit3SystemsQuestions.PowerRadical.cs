@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>RfSupports(f) || RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>RfSupports(f)?RfGet(f,d):RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(RfSupports(f))return RfVerify(f,d,q);
         if(RqSupports(f))return RqVerify(f,d,raw);
         if(ReSupports(f))return ReVerify(f,d,q);
         if(RoSupports(f))return RoVerify(f,d,q);
@@ -458,5 +459,57 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static PrQuestion RqGet(string f,PfData d)=>f[RqPrefix.Length..] switch{"affine_nth_root_equation"=>RqAffineQuestion(d),"multiple_radical_equation"=>RqMultiQuestion(d),"radical_interval_complete"=>RqIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static bool RqVerify(string f,PfData d,string? raw)=>f[RqPrefix.Length..] switch{"affine_nth_root_equation"=>RqAffineVerify(d,raw),"multiple_radical_equation"=>RqMultiVerify(d,raw),"radical_interval_complete"=>RqIntervalVerify(d,CrParts(raw)),_=>false};
+
+    private const string RfPrefix="uae.g11.unified.u06.l01.";
+    private static bool RfSupports(string? f)=>f is not null && f.StartsWith(RfPrefix,StringComparison.Ordinal) && f[RfPrefix.Length..] is "factor_normal_form" or "operation_normal_form" or "monomial_normal_form";
+    private sealed record RfData(int[] Roots,int[] A,int[] B,int[] C,int[] D,int U,int V,int W,int Z,int Op,bool Mono);
+    private static RfData RfMake(string f,PfData d)
+    {
+        bool mono=f==RfPrefix+"monomial_normal_form",single=f==RfPrefix+"factor_normal_form";
+        int r=mono?3:4;
+        int[] roots=[-PfNum(d,1901,2,7),0,PfNum(d,1902,1,4),PfNum(d,1902,1,4)+PfNum(d,1903,1,4)];
+        int[] a=Enumerable.Range(0,r).Select(i=>PfNum(d,1910+i,0,2)).ToArray(),b=Enumerable.Range(0,r).Select(i=>PfNum(d,1920+i,0,2)).ToArray(),c=Enumerable.Range(0,r).Select(i=>single?0:PfNum(d,1930+i,0,2)).ToArray(),e=Enumerable.Range(0,r).Select(i=>single?0:PfNum(d,1940+i,0,2)).ToArray();
+        a[0]=1+d.Mode%2;b[0]=1;b[1]=Math.Max(1,b[1]);
+        if(!single){c[1]=Math.Max(1,c[1]);e[r-1]=Math.Max(1,e[r-1]);}
+        return new(roots,a,b,c,e,PfNonzero(d,1950),PfNum(d,1951,1,5),single?1:PfNonzero(d,1952),single?1:PfNum(d,1953,1,5),single?0:1+d.Mode%3,mono);
+    }
+    private static long[] RfPoly(int[] roots,int[] exp,int coef)
+    {
+        long[] p=[coef];for(int i=0;i<exp.Length;i++)p=PfMul(p,PfPower([-roots[i],1],exp[i]));return p;
+    }
+    private static string RfTerm(RfData d,int[] exp,int coef)
+    {
+        if(!d.Mono)return PfPoly(RfPoly(d.Roots,exp,coef));
+        string[] v=["x","y","z"];return (coef==1&&exp.Any(e=>e>0)?"":coef.ToString())+string.Concat(exp.Select((e,i)=>e==0?"":v[i]+(e==1?"":"^"+e)));
+    }
+    private static int[] RfNet(RfData d)=>d.A.Select((v,i)=>v-d.B[i]+(d.Op==0?0:d.Op==1?d.C[i]-d.D[i]:d.D[i]-d.C[i])).ToArray();
+    private static int[] RfFlags(RfData d)=>d.B.Select((v,i)=>v>0||d.Op!=0&&d.D[i]>0||d.Op>=2&&d.C[i]>0?1:0).ToArray();
+    private static (long N,long D) RfCoefficient(RfData d)=>d.Op switch{0=>(d.U,d.V),1=>((long)d.U*d.W,(long)d.V*d.Z),_=>((long)d.U*d.Z,(long)d.V*d.W)};
+    private static PrQuestion RfGet(string f,PfData p)
+    {
+        var d=RfMake(f,p);var(n,den)=RfCoefficient(d);
+        string a=$"({RfTerm(d,d.A,d.U)})/({RfTerm(d,d.B,d.V)})",b=$"({RfTerm(d,d.C,d.W)})/({RfTerm(d,d.D,d.Z)})";
+        string e=d.Op switch{0=>a,1=>$"[{a}] × [{b}]",2=>$"[{a}] ÷ [{b}]",_=>$"الكسر المركب [{a}]/[{b}]"};
+        string basis=d.Mono?"x، y، z":string.Join("، ",d.Roots.Select(r=>r==0?"x":r>0?$"(x−{r})":$"(x+{-r})"));
+        string restrictions=d.Mono?"x، y، z":string.Join("، ",d.Roots);
+        return new($"بسّط {e} على المجال الحقيقي الأصلي. أدخل المعامل النسبي المختزل، ثم الأسس الصحيحة الموقعة للعوامل بالترتيب {basis} (الأس السالب يدل على المقام)، ثم أعلام الاستبعاد 1 أو0 بالترتيب {restrictions}.",string.Join(",",new[]{N(n,den)}.Concat(RfNet(d).Select(x=>x.ToString())).Concat(RfFlags(d).Select(x=>x.ToString()))));
+    }
+    private static bool RfVerify(string f,PfData p,string[] q)
+    {
+        var d=RfMake(f,p);int r=d.A.Length;
+        if(q.Length!=1+2*r||!Rational(q[0],out long n,out long den)||den==0||n==0)return false;
+        if(!PeInts(q.Skip(1).ToArray(),2*r,out var v)||v.Take(r).Any(x=>x< -8||x>8)||v.Skip(r).Any(x=>x is not (0 or 1)))return false;
+        // Exact coefficient identity, exponent balance and original exclusions; a cancelled factor stays excluded.
+        var(c,k)=RfCoefficient(d);if((BigInteger)n*k!=(BigInteger)den*c)return false;
+        for(int i=0;i<r;i++)
+        {
+            long lhs=v[i]+d.B[i]+(d.Op==1?d.D[i]:d.Op>=2?d.C[i]:0);
+            long rhs=d.A[i]+(d.Op==1?d.C[i]:d.Op>=2?d.D[i]:0);
+            if(lhs!=rhs)return false;
+            bool invalid=d.B[i]>0||(d.Op!=0&&d.D[i]>0)||(d.Op>=2&&d.C[i]>0);
+            if(v[r+i]!=(invalid?1:0))return false;
+        }
+        return true;
+    }
 
 }
