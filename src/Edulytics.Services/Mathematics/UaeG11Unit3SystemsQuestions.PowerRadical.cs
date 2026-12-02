@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(RqSupports(f))return RqVerify(f,d,raw);
         if(ReSupports(f))return ReVerify(f,d,q);
         if(RoSupports(f))return RoVerify(f,d,q);
         if(NrSupports(f))return NrVerify(f,d,q);
@@ -376,5 +377,86 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static PrQuestion ReGet(string f,PfData d)=>f[RePrefix.Length..] switch{"rational_exponent_conversion"=>ReConversionQuestion(d),"rational_exponent_laws"=>ReLawQuestion(d),"rational_power_exact"=>ReExactQuestion(d),"rational_exponent_normal_form"=>ReNormalQuestion(d),_=>throw new InvalidOperationException()};
     private static bool ReVerify(string f,PfData d,string[] q)=>f[RePrefix.Length..] switch{"rational_exponent_conversion"=>ReConversionVerify(d,q),"rational_exponent_laws"=>ReLawVerify(d,q),"rational_power_exact"=>ReExactVerify(d,q),"rational_exponent_normal_form"=>ReNormalVerify(d,q),_=>false};
+
+    private const string RqPrefix="uae.g11.unified.u05.l05.";
+    private static bool RqSupports(string? f)=>f is not null && f.StartsWith(RqPrefix,StringComparison.Ordinal) && f[RqPrefix.Length..] is "affine_nth_root_equation" or "multiple_radical_equation" or "radical_interval_complete";
+    private static (int N,int A,int B,int C,int K,int M) RqAffine(PfData d)
+    {
+        int n=2+d.Mode%4,a=PfNum(d,1801,1,7),b=PfNum(d,1802,-9,9),c=PfNum(d,1803,1,4),m=d.Mode%5==1?-1:1;
+        int k=m*PfNum(d,1804,1,5);
+        return(n,a,b,c,k,m);
+    }
+    private static PrQuestion RqAffineQuestion(PfData d)
+    {
+        var(n,a,b,c,k,m)=RqAffine(d);long den=(long)BigInteger.Pow(c,n),num=(long)BigInteger.Pow(k,n)-b*den;
+        string ans=n%2==0&&k<0?"لا يوجد":N(num,a*den);
+        return new($"حل في الأعداد الحقيقية {c}·{n}√({a}x+({b}))={k}. أدخل الحل الدقيق ككسر أو اكتب لا يوجد.",ans);
+    }
+    private static bool RqAffineVerify(PfData d,string? raw)
+    {
+        var(n,a,b,c,k,m)=RqAffine(d);
+        if(n%2==0&&k<0)return raw?.Trim() is "لا يوجد" or "لا توجد" or "none";
+        var q=CrParts(raw);if(q.Length!=1||!PgReadSlots(q,out var nums,out var ds)||ds[0]<=0)return false;
+        return (a*nums[0]+b*ds[0])*BigInteger.Pow(c,n)==BigInteger.Pow(k,n)*ds[0];
+    }
+    private static (int H,int P,int Q,int Mode) RqMulti(PfData d)
+        =>(PfNum(d,1811,-5,7),PfNum(d,1812,1,4),PfNum(d,1813,1,4),d.Mode%4);
+    private static PrQuestion RqMultiQuestion(PfData d)
+    {
+        var(h,p,q,m)=RqMulti(d);int k=p+q;
+        return m switch
+        {
+            0=>new($"حل √(x−({h-p*p}))+√(x−({h-q*q}))={k}.",N(h)),
+            1=>new($"حل √(x−({h-p*p}))=−{p+q}−√(x−({h-q*q})).","لا يوجد"),
+            2=>new($"حل √(x−({h-p*p}))=√(2x−({2*h-p*p})).",N(h)),
+            _=>new($"حل √(x−({h-p*p}))={p+q}−√(x−({h-q*q})).",N(h))
+        };
+    }
+    private static bool RqMultiVerify(PfData d,string? raw)
+    {
+        var(h,p,q,m)=RqMulti(d);
+        if(m==1)return raw?.Trim() is "لا يوجد" or "لا توجد" or "none";
+        var cells=CrParts(raw);if(cells.Length!=1||!PgReadSlots(cells,out var ns,out var ds)||ds[0]<=0)return false;
+        BigInteger a=ns[0]-(h-p*p)*ds[0],b=m==2?2*ns[0]-(2*h-p*p)*ds[0]:ns[0]-(h-q*q)*ds[0];
+        if(a<0||b<0)return false;
+        if(m==2)return a==b;
+        BigInteger t=(p+q)*(p+q)*ds[0]-a-b;
+        return t>=0&&t*t==4*a*b;
+    }
+    private static (int A,int H,int K,int Op) RqInterval(PfData d)
+    {
+        int a=PfNum(d,1821,1,4)*(d.Mode%2==0?1:-1),h=PfNum(d,1822,-6,6),k=PfNum(d,1823,1,4);
+        if(d.Mode%7==0)k=-k;
+        if(d.Mode%7==1)k=0;
+        return(a,h,k,d.Mode%4);
+    }
+    private static (int Type,long Lo,long Hi,int Lc,int Hc) RqIntervalExpected(int a,int h,int k,int op)
+    {
+        // Type 0 empty, 1 lower ray, 2 upper ray, 3 bounded; endpoints stored with denominator |a|.
+        long e=(long)h*Math.Abs(a),t=e+(long)k*k*Math.Sign(a);
+        bool greater=op>=2,weak=op%2==1;
+        if(k<0)return greater?(a>0?(1,e,0,1,0):(2,0,e,0,1)):(0,0,0,0,0);
+        if(k==0)
+        {
+            if(greater)return a>0?(1,e,0,weak?1:0,0):(2,0,e,0,weak?1:0);
+            return weak?(3,e,e,1,1):(0,0,0,0,0);
+        }
+        if(greater)return a>0?(1,t,0,weak?1:0,0):(2,0,t,0,weak?1:0);
+        return a>0?(3,e,t,1,weak?1:0):(3,t,e,weak?1:0,1);
+    }
+    private static PrQuestion RqIntervalQuestion(PfData d)
+    {
+        var(a,h,k,op)=RqInterval(d);var(t,lo,hi,lc,hc)=RqIntervalExpected(a,h,k,op);
+        string symbol=new[]{"<","≤",">","≥"}[op];
+        return new($"حل √({a}(x−({h}))) {symbol} {k}. أدخل خمس خانات: نوع المجموعة (0 خالية،1 شعاع يمين،2 شعاع يسار،3 فترة)، الحد الأدنى، الحد الأعلى، شمول الأدنى (1 أو0)، شمول الأعلى. ضع صفرًا لكل خانة لا تنطبق؛ الحدود قد تكون كسورًا.",$"{t},{N(lo,Math.Abs(a))},{N(hi,Math.Abs(a))},{lc},{hc}");
+    }
+    private static bool RqIntervalVerify(PfData d,string[] q)
+    {
+        if(q.Length!=5||!PgReadSlots(q,out var ns,out var ds)||ds.Any(x=>x<=0))return false;
+        var(a,h,k,op)=RqInterval(d);var(t,lo,hi,lc,hc)=RqIntervalExpected(a,h,k,op);
+        return ns[0]==t*ds[0]&&ns[1]*Math.Abs(a)==lo*ds[1]&&ns[2]*Math.Abs(a)==hi*ds[2]&&ns[3]==lc*ds[3]&&ns[4]==hc*ds[4];
+    }
+    private static PrQuestion RqGet(string f,PfData d)=>f[RqPrefix.Length..] switch{"affine_nth_root_equation"=>RqAffineQuestion(d),"multiple_radical_equation"=>RqMultiQuestion(d),"radical_interval_complete"=>RqIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static bool RqVerify(string f,PfData d,string? raw)=>f[RqPrefix.Length..] switch{"affine_nth_root_equation"=>RqAffineVerify(d,raw),"multiple_radical_equation"=>RqMultiVerify(d,raw),"radical_interval_complete"=>RqIntervalVerify(d,CrParts(raw)),_=>false};
 
 }
