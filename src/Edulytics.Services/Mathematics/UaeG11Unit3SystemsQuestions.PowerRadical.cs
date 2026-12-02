@@ -7,7 +7,7 @@ namespace Edulytics.Services.Mathematics;
 internal static partial class UaeG11Unit3SystemsQuestions
 {
     private const string PrPrefix="uae.g11.unified.u05.l01.";
-    private static bool PrSupports(string? f)=>RgSupports(f) || RsSupports(f) || RfSupports(f) || RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
+    private static bool PrSupports(string? f)=>RiSupports(f) || RgSupports(f) || RsSupports(f) || RfSupports(f) || RqSupports(f) || ReSupports(f) || RoSupports(f) || NrSupports(f) || f is not null && f.StartsWith(PrPrefix,StringComparison.Ordinal) && f[PrPrefix.Length..] is "power_profile" or "radical_domain_range" or "radical_inequality_membership" or "radical_equation_set" or "radical_interval";
     private sealed record PrQuestion(string Prompt,string Answer);
     private static (int A,int P,int Q) PrPower(PfData d)
     {
@@ -131,7 +131,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var (m,h,k)=PrInt(d);long a=v[1]-h,b=v[2]-h;
         return m switch{0=>v[0]==1&&a>=0&&a==k*k&&v[2]==0,1=>v[0]==2&&v[1]==0&&b==0,2=>v[0]==3&&a==0&&b==k*k,3=>v[0]==0&&v[1]==0&&v[2]==0,4=>v[0]==2&&v[1]==0&&b==k*k*k,_=>v[0]==4&&a<0&&b>0&&a*a==(long)k*k*k*k*k*k&&b*b==(long)k*k*k*k*k*k};
     }
-    private static PrQuestion PrGet(string f,PfData d)=>RgSupports(f)?RgGet(f,d):RsSupports(f)?RsGet(f,d):RfSupports(f)?RfGet(f,d):RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
+    private static PrQuestion PrGet(string f,PfData d)=>RiSupports(f)?RiGet(f,d):RgSupports(f)?RgGet(f,d):RsSupports(f)?RsGet(f,d):RfSupports(f)?RfGet(f,d):RqSupports(f)?RqGet(f,d):ReSupports(f)?ReGet(f,d):RoSupports(f)?RoGet(f,d):NrSupports(f)?NrGet(f,d):f[PrPrefix.Length..] switch{"power_profile"=>PrPowerQuestion(d),"radical_domain_range"=>PrRadQuestion(d),"radical_inequality_membership"=>PrIneqQuestion(d),"radical_equation_set"=>PrEqQuestion(d),"radical_interval"=>PrIntervalQuestion(d),_=>throw new InvalidOperationException()};
     private static Item PrBuild(string f,Random random)
     {
         var p=new Dictionary<string,int>{{"seed",random.Next(10000)},{"mode",random.Next(21)},{"den",random.Next(1,4)}};
@@ -147,6 +147,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!PrSupports(f)||!PfRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         if(f==PrPrefix+"radical_equation_set")return PrEqVerify(d,raw);
         var q=CrParts(raw);
+        if(RiSupports(f))return RiVerify(f,d,q);
         if(RgSupports(f))return RgVerify(f,d,q);
         if(RsSupports(f))return RsVerify(f,d,q);
         if(RfSupports(f))return RfVerify(f,d,q);
@@ -662,5 +663,52 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static PrQuestion RgGet(string f,PfData d)=>f[RgPrefix.Length..] switch{"reciprocal_profile"=>RgRecGet(d),"rational_factor_features"=>RgFactorGet(d),"rational_equation_set"=>RgEquationGet(d),"polynomial_asymptote"=>RgAsymGet(d),_=>throw new InvalidOperationException()};
     private static bool RgVerify(string f,PfData d,string[] q)=>f[RgPrefix.Length..] switch{"reciprocal_profile"=>RgRecVerify(d,q),"rational_factor_features"=>RgFactorVerify(d,q),"rational_equation_set"=>RgEquationVerify(d,q),"polynomial_asymptote"=>RgAsymVerify(d,q),_=>false};
+
+    private const string RiPrefix="uae.g11.unified.u06.l04.";
+    private static bool RiSupports(string? f)=>f==RiPrefix+"nonlinear_sign_chart";
+    private sealed record RiData(int[] Roots,int[] P,int[] Q,int C,int Op,bool NoRoots);
+    private static RiData RiMake(PfData d)
+    {
+        int[] roots=[-PfNum(d,2141,1,6),0,PfNum(d,2142,1,6)];
+        int[] p=Enumerable.Range(0,3).Select(i=>PfNum(d,2150+i,0,3)).ToArray(),q=Enumerable.Range(0,3).Select(i=>d.Mode%3==0?0:PfNum(d,2160+i,0,2)).ToArray();
+        for(int i=0;i<3;i++)if(p[i]==0&&q[i]==0)p[i]=1;
+        if(d.Mode%3==1){p[1]=Math.Max(p[1],1);q[1]=1;}
+        return new(roots,p,q,PfNonzero(d,2170),d.Mode%4,d.Mode%7==6);
+    }
+    private static bool RiWanted(int sign,int op)=>op switch{0=>sign<0,1=>sign<=0,2=>sign>0,_=>sign>=0};
+    private static int RiIntervalSign(RiData d,int i)
+    {
+        int sign=Math.Sign(d.C);
+        for(int j=i;j<3;j++)if((d.P[j]+d.Q[j])%2!=0)sign=-sign;
+        return sign;
+    }
+    private static PrQuestion RiGet(string f,PfData seed)
+    {
+        var d=RiMake(seed);string symbol=new[]{"<","≤",">","≥"}[d.Op];
+        if(d.NoRoots)
+        {
+            return new($"حل {d.C}(x²+1) {symbol} 0. أدخل 1 إذا كان الحل ℝ، و0 إذا كانت مجموعة الحل خالية.",RiWanted(Math.Sign(d.C),d.Op)?"1":"0");
+        }
+        string p=PfPoly(RfPoly(d.Roots,d.P,d.C)),q=PfPoly(RfPoly(d.Roots,d.Q,1));
+        string e=d.Q.All(x=>x==0)?p:$"({p})/({q})";
+        long[] flags=Enumerable.Range(0,4).Select(i=>RiWanted(RiIntervalSign(d,i),d.Op)?1L:0L).Concat(Enumerable.Range(0,3).Select(i=>d.Q[i]==0&&d.P[i]>0&&RiWanted(0,d.Op)?1L:0L)).ToArray();
+        return new($"حل {e} {symbol} 0 في ℝ. النقاط الحرجة بالترتيب {string.Join("، ",d.Roots)}. أدخل سبع خانات 1 أو0: أولًا شمول الفترات المفتوحة الأربع من اليسار إلى اليمين، ثم شمول النقاط الحرجة الثلاث من اليسار إلى اليمين. نقطة عدم التعريف لا تشمل.",string.Join(",",flags));
+    }
+    private static bool RiVerify(string f,PfData seed,string[] slots)
+    {
+        var d=RiMake(seed);
+        if(d.NoRoots)return PeInts(slots,1,out var one)&&one[0]==(RiWanted(Math.Sign(d.C),d.Op)?1:0);
+        if(!PeInts(slots,7,out var v)||v.Any(x=>x is not (0 or 1)))return false;
+        // Independently evaluate exact doubled test coordinates in each open interval.
+        int[] t=[2*d.Roots[0]-2,d.Roots[0]+d.Roots[1],d.Roots[1]+d.Roots[2],2*d.Roots[2]+2];
+        for(int i=0;i<4;i++)
+        {
+            BigInteger n=d.C,den=1;
+            for(int j=0;j<3;j++){n*=BigInteger.Pow(t[i]-2*d.Roots[j],d.P[j]);den*=BigInteger.Pow(t[i]-2*d.Roots[j],d.Q[j]);}
+            if(den==0||v[i]!=(RiWanted(n.Sign*den.Sign,d.Op)?1:0))return false;
+        }
+        for(int i=0;i<3;i++)if(v[i]!=(d.Q[i]==0&&d.P[i]>0&&RiWanted(0,d.Op)?1:0))return false;
+        return true;
+    }
 
 }
