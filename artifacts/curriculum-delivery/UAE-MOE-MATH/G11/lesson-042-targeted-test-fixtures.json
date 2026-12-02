@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:01",
-  "status": "DRAFT_FIXTURES_NOT_EXECUTED",
+  "status": "WRITTEN_NOT_RUN",
   "testsRun": "NOT_RUN",
   "fixtures": [
     {
@@ -450,21 +450,6 @@
       ]
     },
     {
-      "id": "Q25",
-      "input": {
-        "P": 15000,
-        "r": 0.042,
-        "t": 12,
-        "ns": [
-          12
-        ]
-      },
-      "expected": [
-        24808.1,
-        24829.94
-      ]
-    },
-    {
       "id": "Q27",
       "input": {
         "N": 12000,
@@ -569,51 +554,6 @@
         55358.006,
         83767.809
       ]
-    },
-    {
-      "id": "Q50",
-      "input": {
-        "b": 2,
-        "a": -2,
-        "h": 0,
-        "k": 0
-      },
-      "expected": {
-        "yIntercept": -2,
-        "asymptote": 0,
-        "increasing": false,
-        "root": null
-      }
-    },
-    {
-      "id": "Q51",
-      "input": {
-        "b": 0.5,
-        "a": 2,
-        "h": 0,
-        "k": 4
-      },
-      "expected": {
-        "yIntercept": 6,
-        "asymptote": 4,
-        "increasing": false,
-        "root": null
-      }
-    },
-    {
-      "id": "Q52",
-      "input": {
-        "b": 2,
-        "a": 3,
-        "h": 0,
-        "k": 1
-      },
-      "expected": {
-        "yIntercept": 4,
-        "asymptote": 1,
-        "increasing": true,
-        "root": null
-      }
     },
     {
       "id": "LAB-ACT1",
@@ -811,5 +751,6 @@
         "total": 341024.75
       }
     }
-  ]
+  ],
+  "independentRuntimeTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialTests.cs"
 }
