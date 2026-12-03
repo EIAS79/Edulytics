@@ -3051,6 +3051,84 @@
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/267",
       "reviewRequired": true,
       "printedParts": []
+    },
+    {
+      "groupId": "REV-LOG-FRACTION",
+      "expected": "(0,8)",
+      "steps": [
+        "يشترط x>0.",
+        "الأساس أكبر من 1؛ ارفع 16 إلى القوة 3/4 لتحصل على 8.",
+        "المتباينة صارمة فلا يشمل الطرف 8."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/268",
+      "reviewRequired": true,
+      "printedParts": []
+    },
+    {
+      "groupId": "REV-LOG-QUAD",
+      "expected": "x=4",
+      "steps": [
+        "تساوي الحجتين يعطي x²−x−12=0.",
+        "الجذران 4 و−3؛ المجال يقتضي x>0.",
+        "بالتعويض x=4 يحقق المعادلة الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/269",
+      "reviewRequired": true,
+      "printedParts": []
+    },
+    {
+      "groupId": "REV-LOG-CHOICE",
+      "expected": "(د)",
+      "steps": [
+        "في (أ) الحل صفر، وفي (ب) الحل 3، وفي (ج) الحل 1.",
+        "في (د) المجال x>0 والتساوي يقتضي x+2=x، وهو مستحيل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/270",
+      "reviewRequired": true,
+      "printedParts": []
+    },
+    {
+      "groupId": "REV-SOUND-COMPARE",
+      "expected": "أ) 10^(−3)؛ ب) لا، النسبة 10^(−4.5) وليست 1/2؛ ج) 10log_10(3)≈4.77121.",
+      "steps": [
+        "اعكس اللوغاريتم في (أ) واضرب في I₀.",
+        "احسب نسبة الشدتين 10^(45/10−90/10).",
+        "استعمل log(3R)−log(R)=log(3)."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/271",
+      "reviewRequired": true,
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "groupId": "REV-CONTINUOUS-TIME-RATE",
+      "expected": "أ) ln(1.5)/0.05≈8.10930؛ ب) ln(1.5)/4≈0.10137 لكل سنة.",
+      "steps": [
+        "اقسم على 6000 فتحصل على النسبة 1.5.",
+        "خذ ln للطرفين ثم اعزل t أو k.",
+        "تحقق بإعادة التعويض في النموذج."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/272",
+      "reviewRequired": true,
+      "printedParts": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "groupId": "REV-LOG-EMPTY-INTERVAL",
+      "expected": "∅",
+      "steps": [
+        "الحجتان موجبتان فقط عند x>3.",
+        "بما أن الأساس 2>1 فإن 4x+1≤x−3، أي x≤−4/3.",
+        "لا تقاطع مع المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/273",
+      "reviewRequired": true,
+      "printedParts": []
     }
   ],
   "cooldown": {
@@ -3080,7 +3158,7 @@
       }
     ]
   },
-  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "testsRun": "WRITTEN_NOT_RUN",
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",
     "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",

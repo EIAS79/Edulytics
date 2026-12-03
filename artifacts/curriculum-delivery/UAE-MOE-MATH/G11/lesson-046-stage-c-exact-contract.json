@@ -6,7 +6,16 @@
     "uae.g11.unified.u07.l05.exponential_substitution_root_set",
     "uae.g11.unified.u07.l05.same_base_affine_equation",
     "uae.g11.unified.u07.l05.same_base_affine_inequality",
-    "uae.g11.unified.u07.l05.compound_exponential_interval"
+    "uae.g11.unified.u07.l05.compound_exponential_interval",
+    "uae.g11.unified.u07.l05.affine_log_equation",
+    "uae.g11.unified.u07.l05.log_power_root_set",
+    "uae.g11.unified.u07.l05.log_rational_square_root_set",
+    "uae.g11.unified.u07.l05.reciprocal_exponential_ratio",
+    "uae.g11.unified.u07.l05.log_quotient_equation",
+    "uae.g11.unified.u07.l05.log_variable_base_reciprocity",
+    "uae.g11.unified.u07.l05.logistic_capacity",
+    "uae.g11.unified.u07.l05.discrete_growth_threshold",
+    "uae.g11.unified.u07.l05.sound_multiplier_change"
   ],
   "implementedFamilies": [
     {
@@ -45,7 +54,13 @@
         "G11-046-M1-Q108-ACTION-1",
         "G11-046-M4-Q108-ACTION-1",
         "G11-046-M1-128-NOTE-ZERO-ACTION-1",
-        "G11-046-M4-128-NOTE-ZERO-ACTION-1"
+        "G11-046-M4-128-NOTE-ZERO-ACTION-1",
+        "G11-046-M1-REVIEW-Q41-ACTION-1",
+        "G11-046-M1-REVIEW-Q42-ACTION-1",
+        "G11-046-M1-TEST-Q19-ACTION-1",
+        "G11-046-M4-REVIEW-Q41-ACTION-1",
+        "G11-046-M4-REVIEW-Q42-ACTION-1",
+        "G11-046-M4-TEST-Q19-ACTION-1"
       ],
       "independentVerifier": "Enumerates positive polynomial roots; exact integer power equality for symbolic answers, exponential residual rounding bucket for decimals."
     },
@@ -79,7 +94,21 @@
         "G11-046-M1-Q7-ACTION-1",
         "G11-046-M4-Q7-ACTION-1",
         "G11-046-M1-Q8-ACTION-1",
-        "G11-046-M4-Q8-ACTION-1"
+        "G11-046-M4-Q8-ACTION-1",
+        "G11-046-M1-125-PREVIOUS-ACTION-1",
+        "G11-046-M1-125-OBJ-EXP-ACTION-1",
+        "G11-046-M1-125-KEY-EXP-ACTION-1",
+        "G11-046-M4-125-PREVIOUS-ACTION-1",
+        "G11-046-M4-125-OBJ-EXP-ACTION-1",
+        "G11-046-M4-125-KEY-EXP-ACTION-1",
+        "G11-046-M1-REVIEW-Q39-ACTION-1",
+        "G11-046-M1-REVIEW-Q40-ACTION-1",
+        "G11-046-M1-TEST-Q18-ACTION-1",
+        "G11-046-M1-REVIEW-ONE-TO-ONE-EXP-ACTION-1",
+        "G11-046-M4-REVIEW-Q39-ACTION-1",
+        "G11-046-M4-REVIEW-Q40-ACTION-1",
+        "G11-046-M4-TEST-Q18-ACTION-1",
+        "G11-046-M4-REVIEW-ONE-TO-ONE-EXP-ACTION-1"
       ],
       "independentVerifier": "Exact rational equality of affine exponents."
     },
@@ -136,6 +165,134 @@
         "G11-046-M4-Q101-ACTION-1"
       ],
       "independentVerifier": "Independent exponential residual check at both rounded endpoints, with monotonicity and open/closed endpoint checks."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.affine_log_equation",
+      "skillId": "logarithms.g10.equations_inequalities_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-E2b-ACTION-1",
+        "G11-046-M4-E2b-ACTION-1",
+        "G11-046-M1-G2B-ACTION-1",
+        "G11-046-M4-G2B-ACTION-1",
+        "G11-046-M1-Q14-ACTION-1",
+        "G11-046-M4-Q14-ACTION-1",
+        "G11-046-M1-Q15-ACTION-1",
+        "G11-046-M4-Q15-ACTION-1",
+        "G11-046-M1-Q21-ACTION-1",
+        "G11-046-M4-Q21-ACTION-1",
+        "G11-046-M1-Q76-ACTION-1",
+        "G11-046-M4-Q76-ACTION-1",
+        "G11-046-M1-Q85-ACTION-1",
+        "G11-046-M4-Q85-ACTION-1"
+      ],
+      "independentVerifier": "Exact affine argument, positive domain and rational identity."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.log_power_root_set",
+      "skillId": "logarithms.g10.equations_inequalities_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-E2c-ACTION-1",
+        "G11-046-M4-E2c-ACTION-1",
+        "G11-046-M1-G2C-ACTION-1",
+        "G11-046-M4-G2C-ACTION-1",
+        "G11-046-M1-Q20-ACTION-1",
+        "G11-046-M4-Q20-ACTION-1",
+        "G11-046-M1-Q24-ACTION-1",
+        "G11-046-M4-Q24-ACTION-1"
+      ],
+      "independentVerifier": "Complete real root set; original equation residual at each rounding bucket."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.log_rational_square_root_set",
+      "skillId": "logarithms.g10.properties_equations_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q64-ACTION-1",
+        "G11-046-M4-Q64-ACTION-1"
+      ],
+      "independentVerifier": "Both rational roots; domain and original squared rational identity."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.reciprocal_exponential_ratio",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q109-ACTION-1",
+        "G11-046-M4-Q109-ACTION-1",
+        "G11-046-M1-Q111-ACTION-1",
+        "G11-046-M4-Q111-ACTION-1"
+      ],
+      "independentVerifier": "Independent exponential residual with original nonzero denominator."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.log_quotient_equation",
+      "skillId": "logarithms.g10.properties_equations_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q110-ACTION-1",
+        "G11-046-M4-Q110-ACTION-1"
+      ],
+      "independentVerifier": "Exact polynomial identity, both positive log arguments and nonzero denominator."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.log_variable_base_reciprocity",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q90-ACTION-1",
+        "G11-046-M4-Q90-ACTION-1"
+      ],
+      "independentVerifier": "Both reciprocal solutions; positive base distinct from 1."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.logistic_capacity",
+      "skillId": "exponentials.g10.continuous_logistic_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q105-ACTION-1",
+        "G11-046-M4-Q105-ACTION-1"
+      ],
+      "independentVerifier": "Exact capacity from initial value."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.discrete_growth_threshold",
+      "skillId": "exponentials.g10.continuous_logistic_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q115-ACTION-1",
+        "G11-046-M4-Q115-ACTION-1"
+      ],
+      "independentVerifier": "Integer powers check first threshold and immediately previous period."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.sound_multiplier_change",
+      "skillId": "logarithms.g10.properties_equations_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-REVIEW-Q52-ACTION-3",
+        "G11-046-M4-REVIEW-Q52-ACTION-3"
+      ],
+      "independentVerifier": "Independent log residual for arbitrary integer intensity ratio."
     }
   ],
   "reusedFamilies": [
@@ -174,7 +331,15 @@
     "uae.g10.general.u11.l01.proportion_missing_term",
     "uae.g11.unified.u04.l03.graph_analysis",
     "uae.g11.unified.u04.l03.review_stddev",
-    "uae.g11.unified.u07.l02.signed_log_profile"
+    "uae.g11.unified.u07.l02.signed_log_profile",
+    "uae.g5.u11.l09.median_odd_five",
+    "uae.g11.unified.u03.l04.context_three_variable_solution",
+    "uae.g11.unified.u03.l07.matrix_triangle_area",
+    "uae.g10.general.u05.l05.relative_sound",
+    "uae.g10.general.u05.l06.lab_intersection",
+    "uae.g11.unified.u05.l05.affine_nth_root_equation",
+    "uae.g10.general.u05.l07.continuous_time",
+    "uae.g10.general.u05.l07.continuous_rate"
   ],
   "reusedFamilySourceActions": [
     {
@@ -189,7 +354,25 @@
         "G11-046-M1-Q32-ACTION-1",
         "G11-046-M4-Q32-ACTION-1",
         "G11-046-M1-Q37-ACTION-1",
-        "G11-046-M4-Q37-ACTION-1"
+        "G11-046-M4-Q37-ACTION-1",
+        "G11-046-M1-E4a-ACTION-1",
+        "G11-046-M4-E4a-ACTION-1",
+        "G11-046-M1-G4A-ACTION-1",
+        "G11-046-M4-G4A-ACTION-1",
+        "G11-046-M1-G4B-ACTION-1",
+        "G11-046-M4-G4B-ACTION-1",
+        "G11-046-M1-Q31-ACTION-1",
+        "G11-046-M4-Q31-ACTION-1",
+        "G11-046-M1-Q33-ACTION-1",
+        "G11-046-M4-Q33-ACTION-1",
+        "G11-046-M1-Q34-ACTION-1",
+        "G11-046-M4-Q34-ACTION-1",
+        "G11-046-M1-Q36-ACTION-1",
+        "G11-046-M4-Q36-ACTION-1",
+        "G11-046-M1-Q137-ACTION-1",
+        "G11-046-M4-Q137-ACTION-1",
+        "G11-046-M1-127-NOTE-ALT-BASE-ACTION-1",
+        "G11-046-M4-127-NOTE-ALT-BASE-ACTION-1"
       ],
       "scope": "Provisional original equivalent groups; source atomic reconciliation pending."
     },
@@ -205,7 +388,27 @@
         "G11-046-M1-Q45-ACTION-1",
         "G11-046-M4-Q45-ACTION-1",
         "G11-046-M1-Q46-ACTION-1",
-        "G11-046-M4-Q46-ACTION-1"
+        "G11-046-M4-Q46-ACTION-1",
+        "G11-046-M1-E5-ACTION-1",
+        "G11-046-M4-E5-ACTION-1",
+        "G11-046-M1-G5A-ACTION-1",
+        "G11-046-M4-G5A-ACTION-1",
+        "G11-046-M1-G5B-ACTION-1",
+        "G11-046-M4-G5B-ACTION-1",
+        "G11-046-M1-Q9-ACTION-1",
+        "G11-046-M4-Q9-ACTION-1",
+        "G11-046-M1-Q42-ACTION-1",
+        "G11-046-M4-Q42-ACTION-1",
+        "G11-046-M1-Q43-ACTION-1",
+        "G11-046-M4-Q43-ACTION-1",
+        "G11-046-M1-Q44-ACTION-1",
+        "G11-046-M4-Q44-ACTION-1",
+        "G11-046-M1-Q47-ACTION-1",
+        "G11-046-M4-Q47-ACTION-1",
+        "G11-046-M1-Q48-ACTION-1",
+        "G11-046-M4-Q48-ACTION-1",
+        "G11-046-M1-128-NOTE-QUOTIENT-ACTION-1",
+        "G11-046-M4-128-NOTE-QUOTIENT-ACTION-1"
       ],
       "scope": "Provisional original equivalent groups; source atomic reconciliation pending."
     },
@@ -229,7 +432,20 @@
         "G11-046-M1-Q18-ACTION-1",
         "G11-046-M4-Q18-ACTION-1",
         "G11-046-M1-Q19-ACTION-1",
-        "G11-046-M4-Q19-ACTION-1"
+        "G11-046-M4-Q19-ACTION-1",
+        "G11-046-G2-E1-ACTION-1",
+        "G11-046-G2-G1A-ACTION-1",
+        "G11-046-G2-G1B-ACTION-1",
+        "G11-046-G2-MID-Q9-ACTION-1",
+        "G11-046-M1-Q82-ACTION-1",
+        "G11-046-M4-Q82-ACTION-1",
+        "G11-046-M1-Q84-ACTION-1",
+        "G11-046-M4-Q84-ACTION-1",
+        "G11-046-G2-24-PREVIOUS-ACTION-1",
+        "G11-046-G2-24-OBJ-EQUATION-ACTION-1",
+        "G11-046-G2-24-VOCAB-EQUATION-ACTION-1",
+        "G11-046-G2-REVIEW-Q14-ACTION-1",
+        "G11-046-G2-REVIEW-Q15-ACTION-1"
       ],
       "scope": "Same mathematical mechanic; generated parameter bounds differ from original equivalents. Provisional source atomic reconciliation pending."
     },
@@ -243,7 +459,26 @@
         "G11-046-G2-Q24-ACTION-1",
         "G11-046-G2-Q25-ACTION-1",
         "G11-046-G2-Q26-ACTION-1",
-        "G11-046-G2-Q27-ACTION-1"
+        "G11-046-G2-Q27-ACTION-1",
+        "G11-046-G2-E3-ACTION-1",
+        "G11-046-G2-G3A-ACTION-1",
+        "G11-046-G2-G3B-ACTION-1",
+        "G11-046-G2-MID-Q11-ACTION-1",
+        "G11-046-G2-Q38-ACTION-1",
+        "G11-046-M1-LAB-Q7-ACTION-1",
+        "G11-046-M1-LAB-Q8-ACTION-1",
+        "G11-046-M1-LAB-Q9-ACTION-1",
+        "G11-046-M4-LAB-Q7-ACTION-1",
+        "G11-046-M4-LAB-Q8-ACTION-1",
+        "G11-046-M4-LAB-Q9-ACTION-1",
+        "G11-046-M1-LAB-ACT2-ACTION-1",
+        "G11-046-M4-LAB-ACT2-ACTION-1",
+        "G11-046-G2-24-OBJ-INEQUALITY-ACTION-1",
+        "G11-046-G2-24-VOCAB-INEQUALITY-ACTION-1",
+        "G11-046-G2-25-KEY-INEQ-CONSTANT-ACTION-1",
+        "G11-046-G2-REVIEW-E2-ACTION-1",
+        "G11-046-G2-REVIEW-Q16-ACTION-1",
+        "G11-046-G2-REVIEW-Q17-ACTION-1"
       ],
       "scope": "Same mathematical mechanic; generated parameter bounds differ from original equivalents. Provisional source atomic reconciliation pending."
     },
@@ -257,7 +492,17 @@
         "G11-046-G2-Q30-ACTION-1",
         "G11-046-G2-Q31-ACTION-1",
         "G11-046-G2-Q32-ACTION-1",
-        "G11-046-G2-Q33-ACTION-1"
+        "G11-046-G2-Q33-ACTION-1",
+        "G11-046-G2-E4-ACTION-1",
+        "G11-046-G2-G4-ACTION-1",
+        "G11-046-M1-LAB-Q10-ACTION-1",
+        "G11-046-M1-LAB-Q11-ACTION-1",
+        "G11-046-M4-LAB-Q10-ACTION-1",
+        "G11-046-M4-LAB-Q11-ACTION-1",
+        "G11-046-M1-LAB-ACT3-ACTION-1",
+        "G11-046-M4-LAB-ACT3-ACTION-1",
+        "G11-046-G2-26-KEY-INEQ-TWO-SIDES-ACTION-1",
+        "G11-046-G2-REVIEW-Q20-ACTION-1"
       ],
       "scope": "Same mathematical mechanic; generated parameter bounds differ from original equivalents. Provisional source atomic reconciliation pending."
     },
@@ -269,7 +514,42 @@
         "G11-046-G2-Q15-ACTION-1",
         "G11-046-G2-Q17-ACTION-1",
         "G11-046-G2-Q18-ACTION-1",
-        "G11-046-G2-Q19-ACTION-1"
+        "G11-046-G2-Q19-ACTION-1",
+        "G11-046-G2-E2-ACTION-1",
+        "G11-046-G2-G2-ACTION-1",
+        "G11-046-G2-MID-Q1-ACTION-1",
+        "G11-046-G2-MID-Q10-ACTION-1",
+        "G11-046-G2-MID-Q12-ACTION-1",
+        "G11-046-G2-Q16-ACTION-1",
+        "G11-046-M1-E3b-ACTION-1",
+        "G11-046-M4-E3b-ACTION-1",
+        "G11-046-M1-G3A-ACTION-1",
+        "G11-046-M4-G3A-ACTION-1",
+        "G11-046-M1-Q22-ACTION-1",
+        "G11-046-M4-Q22-ACTION-1",
+        "G11-046-M1-Q23-ACTION-1",
+        "G11-046-M4-Q23-ACTION-1",
+        "G11-046-M1-Q69-ACTION-1",
+        "G11-046-M4-Q69-ACTION-1",
+        "G11-046-M1-Q70-ACTION-1",
+        "G11-046-M4-Q70-ACTION-1",
+        "G11-046-M1-Q72-ACTION-1",
+        "G11-046-M4-Q72-ACTION-1",
+        "G11-046-M1-Q74-ACTION-1",
+        "G11-046-M4-Q74-ACTION-1",
+        "G11-046-M1-Q75-ACTION-1",
+        "G11-046-M4-Q75-ACTION-1",
+        "G11-046-M1-Q78-ACTION-1",
+        "G11-046-M4-Q78-ACTION-1",
+        "G11-046-G2-24-KEY-EQUALITY-ACTION-1",
+        "G11-046-G2-25-NOTE-MC-SUBSTITUTE-ACTION-1",
+        "G11-046-G2-REVIEW-E3-ACTION-1",
+        "G11-046-G2-REVIEW-Q18-ACTION-1",
+        "G11-046-G2-REVIEW-Q19-ACTION-1",
+        "G11-046-M1-TEST-Q22-ACTION-1",
+        "G11-046-M1-REVIEW-ONE-TO-ONE-LOG-ACTION-1",
+        "G11-046-M4-TEST-Q22-ACTION-1",
+        "G11-046-M4-REVIEW-ONE-TO-ONE-LOG-ACTION-1"
       ],
       "scope": "Same mathematical mechanic; generated parameter bounds differ from original equivalents. Provisional source atomic reconciliation pending."
     },
@@ -359,7 +639,8 @@
       "family": "uae.g10.general.u05.l04.rounded_amplitude_ratio",
       "sourceActionIds": [
         "G11-046-G2-Q34-ACTION-1",
-        "G11-046-G2-Q34-ACTION-2"
+        "G11-046-G2-Q34-ACTION-2",
+        "G11-046-G2-REVIEW-Q21-ACTION-1"
       ],
       "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
     },
@@ -450,7 +731,9 @@
         "G11-046-M1-126-RAISE-BOTH-ACTION-1",
         "G11-046-M1-126-NOTE-CHECK-ACTION-1",
         "G11-046-M4-126-RAISE-BOTH-ACTION-1",
-        "G11-046-M4-126-NOTE-CHECK-ACTION-1"
+        "G11-046-M4-126-NOTE-CHECK-ACTION-1",
+        "G11-046-M1-REVIEW-E5-ACTION-1",
+        "G11-046-M4-REVIEW-E5-ACTION-1"
       ],
       "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
     },
@@ -508,7 +791,15 @@
         "G11-046-M4-125-OBJ-LOG-ACTION-1",
         "G11-046-M4-126-KEY-LOG-ACTION-1",
         "G11-046-M4-126-NOTE-TERM-ACTION-1",
-        "G11-046-M4-129-NOTE-DOMAIN-ACTION-1"
+        "G11-046-M4-129-NOTE-DOMAIN-ACTION-1",
+        "G11-046-M1-REVIEW-Q43-ACTION-1",
+        "G11-046-M1-REVIEW-Q44-ACTION-1",
+        "G11-046-M1-TEST-Q20-ACTION-1",
+        "G11-046-M1-TEST-Q21-ACTION-1",
+        "G11-046-M4-REVIEW-Q43-ACTION-1",
+        "G11-046-M4-REVIEW-Q44-ACTION-1",
+        "G11-046-M4-TEST-Q20-ACTION-1",
+        "G11-046-M4-TEST-Q21-ACTION-1"
       ],
       "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
     },
@@ -708,7 +999,9 @@
         "G11-046-M1-Q122-ACTION-1",
         "G11-046-M1-Q122-ACTION-2",
         "G11-046-M4-Q122-ACTION-1",
-        "G11-046-M4-Q122-ACTION-2"
+        "G11-046-M4-Q122-ACTION-2",
+        "G11-046-M1-REVIEW-Q52-ACTION-1",
+        "G11-046-M4-REVIEW-Q52-ACTION-1"
       ],
       "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
     },
@@ -783,6 +1076,75 @@
         "G11-046-G2-Q36-ACTION-1"
       ],
       "scope": "Bounded numerical or symbolic companion statically matched to existing generator and verifier; open reasoning and representation remain independently assessed."
+    },
+    {
+      "family": "uae.g5.u11.l09.median_odd_five",
+      "sourceActionIds": [
+        "G11-046-G2-Q46-ACTION-1"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.context_three_variable_solution",
+      "sourceActionIds": [
+        "G11-046-G2-Q55-ACTION-1"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.matrix_triangle_area",
+      "sourceActionIds": [
+        "G11-046-G2-Q57-ACTION-1"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g10.general.u05.l05.relative_sound",
+      "sourceActionIds": [
+        "G11-046-M1-Q68-ACTION-2",
+        "G11-046-M1-Q68-ACTION-3",
+        "G11-046-M4-Q68-ACTION-2",
+        "G11-046-M4-Q68-ACTION-3",
+        "G11-046-M1-Q122-ACTION-3",
+        "G11-046-M4-Q122-ACTION-3"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g10.general.u05.l06.lab_intersection",
+      "sourceActionIds": [
+        "G11-046-M1-Q88-ACTION-1",
+        "G11-046-M4-Q88-ACTION-1"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g11.unified.u05.l05.affine_nth_root_equation",
+      "sourceActionIds": [
+        "G11-046-M1-Q126-ACTION-1",
+        "G11-046-M4-Q126-ACTION-1",
+        "G11-046-M1-Q127-ACTION-1",
+        "G11-046-M4-Q127-ACTION-1",
+        "G11-046-M1-Q128-ACTION-1",
+        "G11-046-M4-Q128-ACTION-1"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_time",
+      "sourceActionIds": [
+        "G11-046-M1-REVIEW-Q53-ACTION-1",
+        "G11-046-M4-REVIEW-Q53-ACTION-1"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_rate",
+      "sourceActionIds": [
+        "G11-046-M1-REVIEW-Q53-ACTION-2",
+        "G11-046-M4-REVIEW-Q53-ACTION-2"
+      ],
+      "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
     }
   ],
   "allowedQuestionFamilies": [
@@ -825,7 +1187,24 @@
     "uae.g10.general.u11.l01.proportion_missing_term",
     "uae.g11.unified.u04.l03.graph_analysis",
     "uae.g11.unified.u04.l03.review_stddev",
-    "uae.g11.unified.u07.l02.signed_log_profile"
+    "uae.g11.unified.u07.l02.signed_log_profile",
+    "uae.g11.unified.u07.l05.affine_log_equation",
+    "uae.g11.unified.u07.l05.log_power_root_set",
+    "uae.g11.unified.u07.l05.log_rational_square_root_set",
+    "uae.g11.unified.u07.l05.reciprocal_exponential_ratio",
+    "uae.g11.unified.u07.l05.log_quotient_equation",
+    "uae.g11.unified.u07.l05.log_variable_base_reciprocity",
+    "uae.g11.unified.u07.l05.logistic_capacity",
+    "uae.g11.unified.u07.l05.discrete_growth_threshold",
+    "uae.g11.unified.u07.l05.sound_multiplier_change",
+    "uae.g5.u11.l09.median_odd_five",
+    "uae.g11.unified.u03.l04.context_three_variable_solution",
+    "uae.g11.unified.u03.l07.matrix_triangle_area",
+    "uae.g10.general.u05.l05.relative_sound",
+    "uae.g10.general.u05.l06.lab_intersection",
+    "uae.g11.unified.u05.l05.affine_nth_root_equation",
+    "uae.g10.general.u05.l07.continuous_time",
+    "uae.g10.general.u05.l07.continuous_rate"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
@@ -834,14 +1213,15 @@
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs"
   ],
-  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
-    "All 31 selected body/lab/mid-quiz pages have been visually reviewed across the two advanced editions and G2; remaining source scope and annotation denominator must be reconciled, including related unit-review pages.",
-    "Exact mathematical companions now linked to 419 of 571 provisional source actions; 152 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
+    "Related unit review pages have been visually reviewed and lesson-specific items mapped; previously recorded body annotations, visual requirements and atomic denominator still require final reconciliation.",
+    "524/619 source actions have candidate exact companions; 30 explicitly teacher-reviewed open actions; 65 actions still require eligible digital/atomic assessment reconciliation. No false closure.",
     "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
   ],
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-teacher-rubric.json",

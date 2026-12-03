@@ -3,35 +3,37 @@
   "indexCode": "G11-046",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
   "status": "A_C_IN_PROGRESS",
-  "stageA": "ALL_31_SELECTED_BODY_LAB_MID_QUIZ_PAGES_VISUALLY_REVIEWED; COMPLETE_ATOMIC_SCOPE_PENDING",
-  "stageB": "268_ORIGINAL_GROUPS_30_VISUALS_NATIVE_CANONICAL_UPDATED; ORIGINAL_COOLDOWN_RETAINED; RUNTIME_UNVERIFIED",
-  "stageC": "40_FAMILIES_419_PROVISIONAL_SOURCE_ACTIONS; ADDITIONAL_TESTS_WRITTEN_NOT_RUN",
+  "stageA": "BODY_AND_RELATED_REVIEW_PAGES_VISUALLY_REVIEWED; FINAL_ATOMIC_DENOMINATOR_PENDING",
+  "stageB": "274_ORIGINAL_GROUPS_30_VISUALS_NATIVE_CANONICAL_UPDATED; ORIGINAL_COOLDOWN_RETAINED; RUNTIME_UNVERIFIED",
+  "stageC": "57_FAMILIES_524_PROVISIONAL_SOURCE_ACTIONS_30_EXPLICIT_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
-    "sourceParentAndInstructionalLocations": 494,
-    "numberedParentLocators": 369,
-    "provisionalSourceLearningActions": 571,
-    "provisionalPrintedMultipartChildren": 114,
+    "sourceParentAndInstructionalLocations": 536,
+    "numberedParentLocators": 411,
+    "provisionalSourceLearningActions": 619,
+    "provisionalPrintedMultipartChildren": 124,
     "sourceVisualCandidateLocations": 25,
     "sourceVisualLocationsWithCandidate": 24,
-    "sharedGroups": 268,
+    "sharedGroups": 274,
     "candidateVisualEntries": 30,
-    "teacherRubricItems": 268,
-    "provisionalSourceActionsWithExactCompanion": 419,
+    "teacherRubricItems": 274,
+    "provisionalSourceActionsWithExactCompanion": 524,
     "staticMathRecomputationsThisPass": 45,
     "freshReconciledAnnotationActions": 41,
     "freshVisualPagesReviewed": 31,
-    "sourceVisualExcludedOtherLesson": 1
+    "sourceVisualExcludedOtherLesson": 1,
+    "explicitTeacherReviewActions": 30,
+    "unresolvedAssessmentActions": 65
   },
   "remainingGaps": [
-    "All 31 selected body/lab/mid-quiz pages have been visually reviewed across the two advanced editions and G2; remaining source scope and annotation denominator must be reconciled, including related unit-review pages.",
-    "Exact mathematical companions now linked to 419 of 571 provisional source actions; 152 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
+    "Related unit review pages have been visually reviewed and lesson-specific items mapped; previously recorded body annotations, visual requirements and atomic denominator still require final reconciliation.",
+    "524/619 source actions have candidate exact companions; 30 explicitly teacher-reviewed open actions; 65 actions still require eligible digital/atomic assessment reconciliation. No false closure.",
     "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
   ],
   "sourceElementDenominatorVerified": false,
   "firstIncompleteLessonOrdinal": 46,
   "nextEligibleLessonOrdinal": 46,
-  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
   "productionRouting": false,
@@ -57,7 +59,7 @@
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-evidence.md",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "12ae32fcf627f3711c5d38aa76960b720df6e10b25358a94671b374232f83937",
+    "canonicalBodySha256": "17cbed8950100ad0bc7fbfda62e0152b11e05a19e62b30cf53a4dc23b11e41b9",
     "partialExactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-stage-c-exact-contract.json",
     "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
     "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.ExponentialLogEquations.cs",
@@ -73,10 +75,11 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
-      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs"
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs"
     ],
     "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
-    "latestAuthoringParent": "8d16669765dc5a20228d4a67b0525feb6d18afd7",
+    "latestAuthoringParent": "79eb98bbfb877a82179c1d096489e419c96e310a",
     "latestTestsRun": "WRITTEN_NOT_RUN",
     "sourceBodyPagesReconciledThisPass": 15,
     "sourceAlignedGroupsCorrectedThisPass": [
@@ -101,7 +104,7 @@
       "ADV-Q137",
       "ADV-Q138"
     ],
-    "canonicalBodySha256": "12ae32fcf627f3711c5d38aa76960b720df6e10b25358a94671b374232f83937",
+    "canonicalBodySha256": "17cbed8950100ad0bc7fbfda62e0152b11e05a19e62b30cf53a4dc23b11e41b9",
     "practiceRoutingReconciliation": {
       "priorAllowedFamilies": 7,
       "registeredMissingFamilies": [
@@ -116,6 +119,26 @@
       "sourceScopeUnchanged": true,
       "productionRouting": false,
       "verifiedStaticRegistryConsistency": true
+    },
+    "relatedReviewReconciliation": {
+      "newSourceParents": 42,
+      "newSourceActions": 48,
+      "newOriginalGroups": 6,
+      "newExactFamilies": [
+        "affine_log_equation",
+        "log_power_root_set",
+        "log_rational_square_root_set",
+        "reciprocal_exponential_ratio",
+        "log_quotient_equation",
+        "log_variable_base_reciprocity",
+        "logistic_capacity",
+        "discrete_growth_threshold",
+        "sound_multiplier_change"
+      ],
+      "candidateExactActions": 524,
+      "teacherReviewActions": 30,
+      "remainingAssessmentActions": 65,
+      "sourceDenominatorVerified": false
     }
   },
   "targetedBatchTestResult": {
