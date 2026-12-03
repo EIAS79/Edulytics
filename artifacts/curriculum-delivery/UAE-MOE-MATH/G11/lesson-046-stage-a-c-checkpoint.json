@@ -5,7 +5,7 @@
   "status": "A_C_IN_PROGRESS",
   "stageA": "ALL_31_SELECTED_BODY_LAB_MID_QUIZ_PAGES_VISUALLY_REVIEWED; COMPLETE_ATOMIC_SCOPE_PENDING",
   "stageB": "268_ORIGINAL_GROUPS_30_VISUALS_NATIVE_CANONICAL_UPDATED; ORIGINAL_COOLDOWN_RETAINED; RUNTIME_UNVERIFIED",
-  "stageC": "35_FAMILIES_395_PROVISIONAL_SOURCE_ACTIONS; ADDITIONAL_TESTS_WRITTEN_NOT_RUN",
+  "stageC": "40_FAMILIES_419_PROVISIONAL_SOURCE_ACTIONS; ADDITIONAL_TESTS_WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
     "sourceParentAndInstructionalLocations": 494,
@@ -17,7 +17,7 @@
     "sharedGroups": 268,
     "candidateVisualEntries": 30,
     "teacherRubricItems": 268,
-    "provisionalSourceActionsWithExactCompanion": 395,
+    "provisionalSourceActionsWithExactCompanion": 419,
     "staticMathRecomputationsThisPass": 45,
     "freshReconciledAnnotationActions": 41,
     "freshVisualPagesReviewed": 31,
@@ -25,7 +25,7 @@
   },
   "remainingGaps": [
     "All 31 selected body/lab/mid-quiz pages have been visually reviewed across the two advanced editions and G2; remaining source scope and annotation denominator must be reconciled, including related unit-review pages.",
-    "Exact mathematical companions now linked to 395 of 571 provisional source actions; 176 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
+    "Exact mathematical companions now linked to 419 of 571 provisional source actions; 152 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
     "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
   ],
   "sourceElementDenominatorVerified": false,
@@ -72,10 +72,11 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
-      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs"
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs"
     ],
     "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
-    "latestAuthoringParent": "0d60b9c7738598e7a6ce40798a0a05b02038193f",
+    "latestAuthoringParent": "8d16669765dc5a20228d4a67b0525feb6d18afd7",
     "latestTestsRun": "WRITTEN_NOT_RUN",
     "sourceBodyPagesReconciledThisPass": 15,
     "sourceAlignedGroupsCorrectedThisPass": [
@@ -100,7 +101,22 @@
       "ADV-Q137",
       "ADV-Q138"
     ],
-    "canonicalBodySha256": "12ae32fcf627f3711c5d38aa76960b720df6e10b25358a94671b374232f83937"
+    "canonicalBodySha256": "12ae32fcf627f3711c5d38aa76960b720df6e10b25358a94671b374232f83937",
+    "practiceRoutingReconciliation": {
+      "priorAllowedFamilies": 7,
+      "registeredMissingFamilies": [
+        "uae.g11.unified.u07.l05.same_base_affine_equation",
+        "uae.g11.unified.u07.l05.same_base_affine_inequality",
+        "uae.g11.unified.u07.l05.compound_exponential_interval"
+      ],
+      "currentAllowedFamilies": 40,
+      "newBoundActions": 24,
+      "totalBoundActions": 419,
+      "unboundActions": 152,
+      "sourceScopeUnchanged": true,
+      "productionRouting": false,
+      "verifiedStaticRegistryConsistency": true
+    }
   },
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",

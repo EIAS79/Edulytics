@@ -169,7 +169,12 @@
     "uae.g10.general.u05.l08.logistic_time",
     "uae.g10.general.u05.l08.logistic_limit",
     "uae.g10.general.u05.l06.sound_intensity_micro",
-    "uae.g10.general.u05.l03.convert_exponential"
+    "uae.g10.general.u05.l03.convert_exponential",
+    "uae.g10.general.u01.l11.polynomial_end_behavior",
+    "uae.g10.general.u11.l01.proportion_missing_term",
+    "uae.g11.unified.u04.l03.graph_analysis",
+    "uae.g11.unified.u04.l03.review_stddev",
+    "uae.g11.unified.u07.l02.signed_log_profile"
   ],
   "reusedFamilySourceActions": [
     {
@@ -601,7 +606,8 @@
       "family": "uae.g10.general.u05.l08.spreadsheet_balance",
       "sourceActionIds": [
         "G11-046-M1-Q10-ACTION-3",
-        "G11-046-M4-Q10-ACTION-3"
+        "G11-046-M4-Q10-ACTION-3",
+        "G11-046-G2-Q47-ACTION-1"
       ],
       "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
     },
@@ -609,7 +615,8 @@
       "family": "uae.g11.unified.u07.l02.log_domain_value",
       "sourceActionIds": [
         "G11-046-M1-Q13-ACTION-1",
-        "G11-046-M4-Q13-ACTION-1"
+        "G11-046-M4-Q13-ACTION-1",
+        "G11-046-G2-Q43-ACTION-3"
       ],
       "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
     },
@@ -724,6 +731,58 @@
         "G11-046-M4-LAB-ACT3-ACTION-1"
       ],
       "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u01.l11.polynomial_end_behavior",
+      "sourceActionIds": [
+        "G11-046-M1-Q129-ACTION-1",
+        "G11-046-M4-Q129-ACTION-1"
+      ],
+      "scope": "Bounded numerical or symbolic companion statically matched to existing generator and verifier; open reasoning and representation remain independently assessed."
+    },
+    {
+      "family": "uae.g10.general.u11.l01.proportion_missing_term",
+      "sourceActionIds": [
+        "G11-046-G2-Q45-ACTION-1"
+      ],
+      "scope": "Bounded numerical or symbolic companion statically matched to existing generator and verifier; open reasoning and representation remain independently assessed."
+    },
+    {
+      "family": "uae.g11.unified.u04.l03.graph_analysis",
+      "sourceActionIds": [
+        "G11-046-M1-Q123-ACTION-1",
+        "G11-046-M1-Q123-ACTION-2",
+        "G11-046-M4-Q123-ACTION-1",
+        "G11-046-M4-Q123-ACTION-2",
+        "G11-046-M1-Q124-ACTION-1",
+        "G11-046-M1-Q124-ACTION-2",
+        "G11-046-M4-Q124-ACTION-1",
+        "G11-046-M4-Q124-ACTION-2",
+        "G11-046-M1-Q125-ACTION-1",
+        "G11-046-M1-Q125-ACTION-2",
+        "G11-046-M4-Q125-ACTION-1",
+        "G11-046-M4-Q125-ACTION-2"
+      ],
+      "scope": "Bounded numerical or symbolic companion statically matched to existing generator and verifier; open reasoning and representation remain independently assessed."
+    },
+    {
+      "family": "uae.g11.unified.u04.l03.review_stddev",
+      "sourceActionIds": [
+        "G11-046-M1-Q132-ACTION-1",
+        "G11-046-M4-Q132-ACTION-1",
+        "G11-046-M1-Q133-ACTION-1",
+        "G11-046-M4-Q133-ACTION-1",
+        "G11-046-M1-Q134-ACTION-1",
+        "G11-046-M4-Q134-ACTION-1"
+      ],
+      "scope": "Bounded numerical or symbolic companion statically matched to existing generator and verifier; open reasoning and representation remain independently assessed."
+    },
+    {
+      "family": "uae.g11.unified.u07.l02.signed_log_profile",
+      "sourceActionIds": [
+        "G11-046-G2-Q36-ACTION-1"
+      ],
+      "scope": "Bounded numerical or symbolic companion statically matched to existing generator and verifier; open reasoning and representation remain independently assessed."
     }
   ],
   "allowedQuestionFamilies": [
@@ -761,7 +820,12 @@
     "uae.g10.general.u05.l08.logistic_time",
     "uae.g10.general.u05.l08.logistic_limit",
     "uae.g10.general.u05.l06.sound_intensity_micro",
-    "uae.g10.general.u05.l03.convert_exponential"
+    "uae.g10.general.u05.l03.convert_exponential",
+    "uae.g10.general.u01.l11.polynomial_end_behavior",
+    "uae.g10.general.u11.l01.proportion_missing_term",
+    "uae.g11.unified.u04.l03.graph_analysis",
+    "uae.g11.unified.u04.l03.review_stddev",
+    "uae.g11.unified.u07.l02.signed_log_profile"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
@@ -769,14 +833,15 @@
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs"
   ],
   "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
     "All 31 selected body/lab/mid-quiz pages have been visually reviewed across the two advanced editions and G2; remaining source scope and annotation denominator must be reconciled, including related unit-review pages.",
-    "Exact mathematical companions now linked to 395 of 571 provisional source actions; 176 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
+    "Exact mathematical companions now linked to 419 of 571 provisional source actions; 152 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
     "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
   ],
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-teacher-rubric.json",
