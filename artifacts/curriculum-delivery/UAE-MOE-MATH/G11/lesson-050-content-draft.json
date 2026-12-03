@@ -589,10 +589,12 @@
       "physicalPage": 33,
       "printedPage": 20,
       "topic": "نمذجة فيثاغورس",
-      "prompt": "في رسم شراع مثلث قائم طولا ساقيه 36 و48 سم. أوجد طول حافته المائلة.",
+      "prompt": "في رسم شراع مثلث قائم طولا ساقيه 36 و48 سم. أوجد طول حافته المائلة. اختر من (أ) 42؛ (ب) 60؛ (ج) 64؛ (د) 84.",
       "answer": "60 سم.",
       "steps": [
-        "36²+48²=3600."
+        "36²+48²=3600.",
+        "x>0.",
+        "بأخذ الجذر الموجب: x=60 سم، الخيار (ب)."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -605,7 +607,8 @@
         "b": 48,
         "c": 60,
         "unknown": "c"
-      }
+      },
+      "responseFormat": "original_multiple_choice"
     },
     {
       "id": "Q6",
@@ -2494,6 +2497,32 @@
       "printedParts": [],
       "teacherReview": true,
       "families": []
+    },
+    {
+      "id": "Q-UNNUMBERED-P33",
+      "physicalPage": 33,
+      "printedPage": 20,
+      "topic": "ثلاثية فيثاغورس",
+      "prompt": "مثلث قائم وتره 65 وساقه 60. استخدم ثلاثية فيثاغورس لإيجاد طول الساق الأخرى x.",
+      "answer": "25",
+      "steps": [
+        "اقسم الطولين المعطيين على 5: الوتر 13 والساق 12.",
+        "الثلاثية 5،12،13 لأن 5²+12²=13².",
+        "اضرب الساق الناقصة 5 في 5؛ إذن x=25.",
+        "تحقق: 25²+60²=4225=65²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ],
+      "visual": {
+        "kind": "right_triangle",
+        "a": 25,
+        "b": 60,
+        "c": 65,
+        "unknown": "a"
+      }
     }
   ],
   "sourceLocationDraft": [
@@ -3589,7 +3618,8 @@
       "printedPage": 20,
       "item": "Q15",
       "group": null,
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
     },
     {
       "book": "T1",
@@ -3597,7 +3627,8 @@
       "printedPage": 20,
       "item": "Q16",
       "group": null,
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
     },
     {
       "book": "T1",
@@ -3605,7 +3636,8 @@
       "printedPage": 20,
       "item": "Q17",
       "group": null,
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
     },
     {
       "book": "T1",
@@ -3613,7 +3645,16 @@
       "printedPage": 20,
       "item": "Q18",
       "group": null,
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+    },
+    {
+      "book": "T1",
+      "physicalPage": 33,
+      "printedPage": 20,
+      "item": "Q-UNNUMBERED-P33",
+      "group": "Q-UNNUMBERED-P33",
+      "sourceStatus": "VISIBLE_UNNUMBERED_SOURCE_ITEM_ORIGINAL_EQUIVALENT"
     }
   ],
   "sourceVisualDraft": [
@@ -4350,6 +4391,15 @@
         5,
         2
       ]
+    },
+    {
+      "group": "Q-UNNUMBERED-P33",
+      "physicalPage": 33,
+      "kind": "right_triangle",
+      "a": 25,
+      "b": 60,
+      "c": 65,
+      "unknown": "a"
     }
   ],
   "sourceElementDenominatorVerified": false,
@@ -4365,8 +4415,9 @@
   "sourceLimitations": [
     "Source PDF29 example 1b has an apparent 8²/9² transcription inconsistency; diagram indicates 9 and 11, yielding √40. PDF30 example 2 check prints 12²+8²=15² although missing leg should be 9. Original drafts use verified arithmetic.",
     "PDF27 exploration for lesson 1-2 precedes body PDF28–36; PDF37–38 extension in 3D included separately.",
-    "Real-world safety contexts replaced by abstract geometric calculations rather than practical safety claims."
+    "Real-world safety contexts replaced by abstract geometric calculations rather than practical safety claims.",
+    "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "57e55fc50cf3add813d0619c6dfa579476ad74f5ea26c48a9ec6b7dfbd9b8dd7"
+  "canonicalBodySha256": "01cccc67ef545fc99fc6e74442f23951fb1da9f252d76bf536144b8009bb3848"
 }

@@ -2992,7 +2992,8 @@
       "equivalentGroupIds": [],
       "learningActionIds": [],
       "artifactPaths": [],
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
     },
     {
       "sourceElementId": "G11-050-T1-33-Q16",
@@ -3008,7 +3009,8 @@
       "equivalentGroupIds": [],
       "learningActionIds": [],
       "artifactPaths": [],
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
     },
     {
       "sourceElementId": "G11-050-T1-33-Q17",
@@ -3024,7 +3026,8 @@
       "equivalentGroupIds": [],
       "learningActionIds": [],
       "artifactPaths": [],
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
     },
     {
       "sourceElementId": "G11-050-T1-33-Q18",
@@ -3040,7 +3043,35 @@
       "equivalentGroupIds": [],
       "learningActionIds": [],
       "artifactPaths": [],
-      "sourceStatus": "SOURCE_NUMBERING_OR_LAYOUT_GAP_NOT_VERIFIED"
+      "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
+      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+    },
+    {
+      "sourceElementId": "G11-050-T1-33-Q-UNNUMBERED-P33",
+      "sourceLocation": {
+        "book": "T1",
+        "physicalPage": 33,
+        "printedPage": 20,
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026"
+      },
+      "sourceItem": "Q-UNNUMBERED-P33",
+      "equivalentGroupIds": [
+        "Q-UNNUMBERED-P33"
+      ],
+      "printedSubItems": [],
+      "learningActionIds": [
+        "G11-050-T1-33-Q-UNNUMBERED-P33-ACTION-1"
+      ],
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/65"
+      ],
+      "digitalCompanionFamilies": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ],
+      "sourceStatus": "VISIBLE_UNNUMBERED_SOURCE_ITEM_ORIGINAL_EQUIVALENT"
     }
   ],
   "sourceLearningActions": [
@@ -6215,6 +6246,30 @@
       "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION",
       "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-050-teacher-rubric.json",
       "humanReviewRequired": true
+    },
+    {
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:02",
+      "sourceElementId": "G11-050-T1-33-Q-UNNUMBERED-P33-ACTION-1",
+      "parentSourceElementId": "G11-050-T1-33-Q-UNNUMBERED-P33",
+      "sourceLocation": {
+        "book": "T1",
+        "physicalPage": 33,
+        "printedPage": 20,
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026"
+      },
+      "printedSubItem": null,
+      "originalEquivalentGroup": "Q-UNNUMBERED-P33",
+      "expectedMathematics": "ثلاثية فيثاغورس",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
+      "digitalCompanionFamilies": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ],
+      "assessmentRoute": "PARTIAL_EXACT_COMPANION_RUNTIME_PENDING",
+      "sourceStatus": "VISIBLE_UNNUMBERED_SOURCE_ITEM_ORIGINAL_EQUIVALENT",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-050-teacher-rubric.json",
+      "humanReviewRequired": true
     }
   ],
   "sourceVisualDraft": [
@@ -6951,6 +7006,15 @@
         5,
         2
       ]
+    },
+    {
+      "group": "Q-UNNUMBERED-P33",
+      "physicalPage": 33,
+      "kind": "right_triangle",
+      "a": 25,
+      "b": 60,
+      "c": 65,
+      "unknown": "a"
     }
   ],
   "remainingGaps": [
@@ -6961,5 +7025,11 @@
     "6 authored or reused Practice families; 68 provisionally linked source actions. Not full coverage."
   ],
   "testsRun": "WRITTEN_NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "stageD": "NOT_STARTED",
+  "sourceLimitations": [
+    "Source PDF29 example 1b has an apparent 8²/9² transcription inconsistency; diagram indicates 9 and 11, yielding √40. PDF30 example 2 check prints 12²+8²=15² although missing leg should be 9. Original drafts use verified arithmetic.",
+    "PDF27 exploration for lesson 1-2 precedes body PDF28–36; PDF37–38 extension in 3D included separately.",
+    "Real-world safety contexts replaced by abstract geometric calculations rather than practical safety claims.",
+    "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+  ]
 }
