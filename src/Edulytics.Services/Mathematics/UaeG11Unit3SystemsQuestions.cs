@@ -11,7 +11,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     const string Prefix="uae.g11.unified.u03.l01.";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private sealed record Data(int A,int B,int C,int D,int E,int F,int G,int H,int I,int X,int Y,int S,int T,int Mode);
-    internal static bool Supports(string? f)=>CNLogSupports(f) || LogPropSupports(f) || LogSupports(f) || ExpSupports(f) || PrSupports(f) || ZrSupports(f) || RtSupports(f) || PeSupports(f) || PgSupports(f) || PdSupports(f) || PoSupports(f) || PfSupports(f) || CramerSupports(f) || MatrixProductTaskSupports(f) || MatrixProductSupports(f) || MatrixOpsSupports(f) || MatrixFundSupports(f) || RowSupports(f) || OptSupports(f) || InequalitySupports(f) || (f is not null && f.StartsWith(Prefix,StringComparison.Ordinal) &&
+    internal static bool Supports(string? f)=>ELSupports(f) || CNLogSupports(f) || LogPropSupports(f) || LogSupports(f) || ExpSupports(f) || PrSupports(f) || ZrSupports(f) || RtSupports(f) || PeSupports(f) || PgSupports(f) || PdSupports(f) || PoSupports(f) || PfSupports(f) || CramerSupports(f) || MatrixProductTaskSupports(f) || MatrixProductSupports(f) || MatrixOpsSupports(f) || MatrixFundSupports(f) || RowSupports(f) || OptSupports(f) || InequalitySupports(f) || (f is not null && f.StartsWith(Prefix,StringComparison.Ordinal) &&
         f[Prefix.Length..] is "system_solution" or "system_classification" or "system_approximate" or "system_membership" or "system_break_even" or "system_parameter");
     private static bool Read(IReadOnlyDictionary<string,int> p,out Data v)
     {
@@ -55,6 +55,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     };
     internal static Item Build(string f,Random random)
     {
+        if(ELSupports(f))return ELBuild(f,random);
         if(CNLogSupports(f))return CNLogBuild(f,random);
         if(LogPropSupports(f))return LogPropBuild(f,random);
         if(LogSupports(f))return LogBuild(f,random);
@@ -100,6 +101,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(ELSupports(f))return ELSolve(f,p);
         if(CNLogSupports(f))return CNLogSolve(f,p);
         if(LogPropSupports(f))return LogPropSolve(f,p);
         if(LogSupports(f))return LogSolve(f,p);
@@ -135,6 +137,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool Eq(string s,long n,long d=1)=>Rational(s,out long a,out long b)&&(BigInteger)a*d==(BigInteger)n*b;
     internal static bool Verify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
+        if(ELSupports(f))return ELVerify(f,p,raw);
         if(CNLogSupports(f))return CNLogVerify(f,p,raw);
         if(LogPropSupports(f))return LogPropVerify(f,p,raw);
         if(LogSupports(f))return LogVerify(f,p,raw);

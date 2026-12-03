@@ -655,14 +655,15 @@
       "status": "A_C_IN_PROGRESS",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
       "stageA": "VISIBLE_SOURCE_REVIEWED; PROVISIONAL_LOCATORS_AND_RECONCILIATION_PENDING",
-      "stageB": "266_ORIGINAL_GROUPS_AND_28_VISUALS_IN_RICH_V2_CANDIDATE; NATIVE_CANONICAL_INTEGRATION_PENDING",
-      "stageC": "12_REGISTRY_REUSE_CANDIDATES; EXACT_ACTION_BINDINGS_AND_NEW_FAMILIES_PENDING",
+      "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_DRAFT_INTEGRATED; SOURCE_AND_RUNTIME_VERIFICATION_PENDING",
+      "stageC": "SIX_EXISTING_FAMILIES_REUSED_ONE_SHARED_ENGINE_EXTENSION_AUTHORED_80_PROVISIONAL_SOURCE_ACTIONS_TESTS_WRITTEN_NOT_RUN",
       "sourceDenominatorVerified": false,
-      "testsRun": "NOT_RUN",
+      "testsRun": "WRITTEN_NOT_RUN",
       "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-stage-a-c-checkpoint.json",
       "draftPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-content-draft.json",
       "nativeRichV2CandidatePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-native-rich-v2-candidate.json",
-      "batchAuditPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/batch-046-050-candidate-audit.json"
+      "batchAuditPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/batch-046-050-candidate-audit.json",
+      "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json"
     },
     {
       "ordinal": 47,
@@ -1898,10 +1899,13 @@
       "sourceVisualLocationsWithCandidate": 24,
       "sharedGroups": 266,
       "candidateVisualEntries": 28,
-      "teacherRubricItems": 266
+      "teacherRubricItems": 266,
+      "provisionalSourceActionsWithExactCompanion": 80,
+      "staticMathRecomputationsThisPass": 45
     },
     "sourceElementDenominatorVerified": false,
-    "productionRouting": false
+    "productionRouting": false,
+    "testsRun": "WRITTEN_NOT_RUN"
   },
   "batch046To050": {
     "status": "A_C_IN_PROGRESS",
@@ -1926,9 +1930,11 @@
         "registryReuseCandidates": 12,
         "remainingGaps": [
           "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
-          "Candidate Rich V2 and rubric are authoring artifacts only; canonical integration, practice bindings, fixtures and written runtime tests pending.",
+          "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional source actions; remaining source reconciliation, Practice bindings and test coverage pending.",
           "Full independent static mathematical verification and visual parity reconciliation still pending."
-        ]
+        ],
+        "exactCompanionFamilies": 7,
+        "provisionalSourceActionsWithExactCompanion": 80
       },
       {
         "ordinal": 47,

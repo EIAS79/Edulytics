@@ -7888,12 +7888,12 @@
           {
             "id": "uae.g10.general.u05.l06.exponential_equation",
             "exists": true,
-            "bindingStatus": "CANDIDATE_ONLY_ENGINE_AND_SOURCE_ACTION_MATCH_PENDING"
+            "bindingStatus": "PARTIAL_PROVISIONAL_SOURCE_ACTIONS_LINKED"
           },
           {
             "id": "uae.g10.general.u05.l06.exponential_two_bases",
             "exists": true,
-            "bindingStatus": "CANDIDATE_ONLY_ENGINE_AND_SOURCE_ACTION_MATCH_PENDING"
+            "bindingStatus": "PARTIAL_PROVISIONAL_SOURCE_ACTIONS_LINKED"
           },
           {
             "id": "uae.g10.general.u05.l06.exponential_inequality",
@@ -7946,12 +7946,22 @@
             "bindingStatus": "CANDIDATE_ONLY_ENGINE_AND_SOURCE_ACTION_MATCH_PENDING"
           }
         ],
-        "gap": "General-base equations/inequalities, restrictions, multi-root and graph/source-specific representations need per-action exact verifier inspection; do not map generic family names alone.",
-        "actualBindingsAdded": 0
+        "gap": "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional source actions; remaining source reconciliation, Practice bindings and test coverage pending.",
+        "actualBindingsAdded": 80,
+        "authoredFamilies": [
+          "uae.g10.general.u05.l06.exponential_equation",
+          "uae.g10.general.u05.l06.exponential_two_bases",
+          "uae.g10.general.u05.l04.direct_rational",
+          "uae.g10.general.u05.l04.one_side_interval",
+          "uae.g10.general.u05.l04.two_sides_interval",
+          "uae.g10.general.u05.l04.quadratic_root_set",
+          "uae.g11.unified.u07.l05.exponential_substitution_root_set"
+        ],
+        "testsRun": "WRITTEN_NOT_RUN"
       },
       "remainingGaps": [
         "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
-        "Candidate Rich V2 and rubric are authoring artifacts only; canonical integration, practice bindings, fixtures and written runtime tests pending.",
+        "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional source actions; remaining source reconciliation, Practice bindings and test coverage pending.",
         "Full independent static mathematical verification and visual parity reconciliation still pending."
       ],
       "sourceLimitations": [

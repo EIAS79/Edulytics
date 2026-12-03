@@ -20,11 +20,11 @@ Fresh local device Our-CS source verification on 2026-12-03. All three SHA-256 v
 - 28 original Rich V2 graph/table candidates; 24/25 inventoried visual locations provisionally mapped. Mid-unit graph-choice review scope remains unresolved.
 - 530 provisional actions and 114 provisional multipart children; not an audited atomic denominator.
 - Distinct M1/M4 edition evidence preserved; one original authored group reused when the visible mathematical action is shared.
-- Rich V2 candidate and teacher rubric are artifacts only. No canonical/runtime registration, exact practice family binding or implementation claimed.
+- Rich V2 and canonical teaching draft integrated. Six existing exact families and one shared-engine extension linked to 80 provisional actions; 45 original-equivalent calculations independently recomputed in this pass. Tests written, not executed. Source atomic reconciliation and runtime verification remain pending.
 
 ## Remaining gaps
 - Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.
-- Candidate Rich V2 and rubric are authoring artifacts only; canonical integration, practice bindings, fixtures and written runtime tests pending.
+- Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional source actions; remaining source reconciliation, Practice bindings and test coverage pending.
 - Full independent static mathematical verification and visual parity reconciliation still pending.
 
 ## Source limitations
