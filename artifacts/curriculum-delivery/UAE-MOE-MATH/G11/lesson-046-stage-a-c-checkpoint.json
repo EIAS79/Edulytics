@@ -3,27 +3,30 @@
   "indexCode": "G11-046",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
   "status": "A_C_IN_PROGRESS",
-  "stageA": "THREE_LOCAL_PDF_HASHES_MATCHED; 31_VISIBLE_PAGES_REVIEWED; PROVISIONAL_LEDGER_PENDING_ATOMIC_RECONCILIATION",
-  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_DRAFT_INTEGRATED; SOURCE_AND_RUNTIME_VERIFICATION_PENDING",
+  "stageA": "THREE_SOURCE_HASHES_PRIOR_VERIFIED; 16_PAGES_FRESH_VISUAL_RECONCILIATION_41_ANNOTATION_ACTIONS; FULL_ATOMIC_AUDIT_PENDING",
+  "stageB": "268_ORIGINAL_GROUPS_29_VISUALS_NATIVE_CANONICAL_INTEGRATED; ORIGINAL_COOLDOWN_AUTHORED; B_RUNTIME_UNVERIFIED",
   "stageC": "SIX_EXISTING_FAMILIES_REUSED_ONE_SHARED_ENGINE_EXTENSION_AUTHORED_80_PROVISIONAL_SOURCE_ACTIONS_TESTS_WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
-    "sourceParentAndInstructionalLocations": 453,
+    "sourceParentAndInstructionalLocations": 494,
     "numberedParentLocators": 369,
-    "provisionalSourceLearningActions": 530,
+    "provisionalSourceLearningActions": 571,
     "provisionalPrintedMultipartChildren": 114,
     "sourceVisualCandidateLocations": 25,
     "sourceVisualLocationsWithCandidate": 24,
-    "sharedGroups": 266,
-    "candidateVisualEntries": 28,
-    "teacherRubricItems": 266,
+    "sharedGroups": 268,
+    "candidateVisualEntries": 29,
+    "teacherRubricItems": 268,
     "provisionalSourceActionsWithExactCompanion": 80,
-    "staticMathRecomputationsThisPass": 45
+    "staticMathRecomputationsThisPass": 45,
+    "freshReconciledAnnotationActions": 41,
+    "freshVisualPagesReviewed": 16,
+    "sourceVisualExcludedOtherLesson": 1
   },
   "remainingGaps": [
-    "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
-    "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional source actions; remaining source reconciliation, Practice bindings and test coverage pending.",
-    "Full independent static mathematical verification and visual parity reconciliation still pending."
+    "Fresh visual reconciliation covered M1/M4 PDF125-130 and G2 PDF24-26,30 opening objectives, concept boxes, study tips and graph-review exclusion; remaining body/lab multipart and unit-review scope require audit.",
+    "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional actions; remaining Practice links and representation coverage pending.",
+    "Full static mathematical verification of remaining groups and visual parity reconciliation still pending."
   ],
   "sourceElementDenominatorVerified": false,
   "firstIncompleteLessonOrdinal": 46,
@@ -38,7 +41,13 @@
     "Applied source absent in approved index.",
     "M1/M4 page appearance and exercise sequence coincide, but distinct file hashes retained and atomic equality not claimed.",
     "Unrelated mid-unit Q2–8 identified as 6-1 review, not added to current lesson; inspect other unit-review pages for lesson-specific items before closure.",
-    "Source verification timestamp in canonical pack denotes evidence commit time; exact inspection time not established."
+    "Source verification timestamp in canonical pack denotes evidence commit time; exact inspection time not established.",
+    {
+      "id": "G11-046-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Teacher-only original not inspected; three independent skill-aligned items with solutions authored."
+    },
+    "M1 and M4 have different render dimensions; six corresponding pages were independently viewed and their instructional structure reconciled. No byte or pixel equality claim."
   ],
   "authoringEvidence": {
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-content-draft.json",
@@ -48,7 +57,7 @@
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-evidence.md",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "f6c12fc7d8a34ddb1d8a217c94d346177d9fd76f5b891bf296f28cd039d396da",
+    "canonicalBodySha256": "8241e0684f5e169dfd330da883e37c9ccd8ded2e44e544e4465b99c507e0b115",
     "partialExactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-stage-c-exact-contract.json",
     "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
     "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.ExponentialLogEquations.cs",

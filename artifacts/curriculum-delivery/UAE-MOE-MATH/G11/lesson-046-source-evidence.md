@@ -35,3 +35,9 @@ Fresh local device Our-CS source verification on 2026-12-03. All three SHA-256 v
 - Unrelated mid-unit Q2–8 identified as 6-1 review, not added to current lesson; inspect other unit-review pages for lesson-specific items before closure.
 
 No tests, manual CI, Stage D, production routing, deployment or merge performed.
+
+## Follow-up visual reconciliation (2026-12-03)
+- Directly viewed M1 and M4 PDF125-130 individually, and G2 PDF24-26,30 from owner-local scans. The two advanced PDFs have different render dimensions; matching visible teaching structure is not a byte or pixel identity claim.
+- Added 41 explicit provisional instructional annotation actions and two independently authored opening-model groups (one abstract logarithmic measure, one invented classification table). No publisher artwork or real-world hazard classification reproduced.
+- Restored original multiple-choice equivalents for G2 E2, G2, Q3 and MID1; added substitution/domain verification, alternate logarithm base, quotient warning and continuous-model rate/formula explicitly. G2 PDF30 Q4 graph-choice task is labelled 6-1 and excluded from 6-2; Q2-8 are prior-lesson review, Q1 and Q9-12 retained.
+- Three original skill-aligned Cool-down items authored; teacher-only original not inspected. Native and canonical teaching drafts plus rubric synchronized; 268 groups, 29 visuals. Exact atomic denominator remains provisional; Stage D and tests not executed.

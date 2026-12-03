@@ -86,17 +86,17 @@
   "sections": [
     {
       "title": "المجال والخواص العكسية",
-      "explanation": "لكل b>0 وb≠1: b^x موجب لكل x حقيقي، وlog_b(u) معرف فقط عندما u>0. وlog_b(u)=v تكافئ u=b^v. قبل التحويل حدد مجال كل حجة مستقلة.",
+      "explanation": "لكل b>0 وb≠1: b^x موجب لكل x حقيقي، وlog_b(u) معرف فقط عندما u>0. وlog_b(u)=v تكافئ u=b^v. قبل التحويل حدد مجال كل حجة مستقلة. بنهاية الدرس تستطيع حل المعادلات الأسية واللوغاريتمية والمتباينات المرتبطة بها، باستخدام الخاصية واحد لواحد والتحويل بين الصيغتين الأسية واللوغاريتمية. المعادلة اللوغاريتمية مساواة تتضمن لوغاريتمًا؛ والمتباينة اللوغاريتمية مقارنة تتضمن لوغاريتمًا. راجع قواعد الأسس والخواص العكسية قبل الحل.",
       "example": "log_5(x−2)=2 ⇒ x−2=25 ⇒ x=27، وهو في المجال x>2."
     },
     {
       "title": "خاصية واحد لواحد والأساس المشترك",
-      "explanation": "إذا كان b>0 وb≠1، فإن b^u=b^v تكافئ u=v، وlog_b(u)=log_b(v) تكافئ u=v بشرط u,v>0.",
+      "explanation": "إذا كان b>0 وb≠1، فإن b^u=b^v تكافئ u=v، وlog_b(u)=log_b(v) تكافئ u=v بشرط u,v>0. التكافؤ في خاصية واحد لواحد يعمل في الاتجاهين. يمكن رفع الأساس إلى الطرفين أو استعمال تعريف اللوغاريتم مباشرة، مع التحقق من المجال.",
       "example": "9^(x+1)=3^(4x−2) ⇒ 2x+2=4x−2 ⇒ x=2."
     },
     {
       "title": "المعادلات الأسية ذات الأساسات المختلفة",
-      "explanation": "بعد عزل التعبير الأسي موجب القيمة، خذ لوغاريتمًا للطرفين ثم استخدم قاعدة الأس. اترك القيمة الدقيقة حتى نهاية الحساب.",
+      "explanation": "بعد عزل التعبير الأسي موجب القيمة، خذ لوغاريتمًا للطرفين ثم استخدم قاعدة الأس. اترك القيمة الدقيقة حتى نهاية الحساب. يمكن استعمال أي أساس لوغاريتمي صالح عند أخذ لوغاريتم الطرفين الموجبين؛ اختر ln عند وجود e. خارج قسمة لوغاريتمين ln(a)/ln(b) يساوي log_b(a)، وليس ln(a/b).",
       "example": "5^x=17 ⇒ x=ln(17)/ln(5)."
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "title": "المعادلات اللوغاريتمية المركبة",
-      "explanation": "حدد مجال الحجج قبل دمج اللوغاريتمات أو رفع الطرفين إلى أس. تحقق من جميع الجذور في المعادلة الأصلية؛ تساوي الحجتين لا يكفي إذا لم تكونا موجبتين.",
+      "explanation": "حدد مجال الحجج قبل دمج اللوغاريتمات أو رفع الطرفين إلى أس. تحقق من جميع الجذور في المعادلة الأصلية؛ تساوي الحجتين لا يكفي إذا لم تكونا موجبتين. في الاختيار من متعدد، افحص مجال كل خيار أولًا، ثم عوّض الخيارات الباقية في المعادلة الأصلية. جمع لوغاريتمين لا يلغي شرط إيجابية كل حجة أصلية.",
       "example": "log_3(x²−12)=log_3(x) ⇒ x=4 فقط."
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "title": "التحقق البياني والنمذجة",
-      "explanation": "تقاطع تمثيل طرفي المعادلة يحدد الحلول؛ في المتباينة اختر مناطق تحقق المقارنة داخل المجال. في N=N₀e^(kt) استنتج k=ln(N/N₀)/t، واحتفظ بوحدات الزمن وافتراضات النموذج.",
+      "explanation": "تقاطع تمثيل طرفي المعادلة يحدد الحلول؛ في المتباينة اختر مناطق تحقق المقارنة داخل المجال. في N=N₀e^(kt) استنتج k=ln(N/N₀)/t، واحتفظ بوحدات الزمن وافتراضات النموذج. للتحقق من معادلة أسية تربيعية، ارسم الفرق بين الطرفين وابحث عن أصفاره. في النمذجة المستمرة اعرض k ووحدته والنموذج e^(kt) دون تقريب وسيط.",
       "example": "N(0)=200 وN(3)=1600 ⇒ k=ln 2، وN(t)=200·2^t."
     }
   ],
@@ -154,18 +154,20 @@
     {
       "id": "G2-Q3",
       "topic": "تساوي لوغاريتمين وفحص المجال",
-      "prompt": "حل log_7(x²−18)=log_7(3x).",
+      "prompt": "حل log_7(x²−18)=log_7(3x). اختر الإجابة الصحيحة: (أ) −3؛ (ب) 3؛ (ج) 6؛ (د) −3 و6.",
       "answer": "x=6",
       "steps": [
         "المجال يتطلب x>0 وx²−18>0.",
         "ساو الحجتين: x²−3x−18=0؛ الجذران 6 و−3.",
-        "اقبل 6 فقط لأن −3 يخالف المجال."
+        "اقبل 6 فقط لأن −3 يخالف المجال.",
+        "بالتعويض x=6 نحصل على الحجتين 18 و18؛ الخيار (ج)."
       ],
       "printedParts": [],
       "teacherReview": false,
       "families": [
         "uae.g10.general.u05.l04.quadratic_root_set"
-      ]
+      ],
+      "responseFormat": "original_multiple_choice_with_domain_check"
     },
     {
       "id": "G2-Q4",
@@ -1058,28 +1060,32 @@
     {
       "id": "G2-E2",
       "topic": "تساوي لوغاريتمين وفحص المجال",
-      "prompt": "حل log_2(x²−6)=log_2(x).",
+      "prompt": "حل log_2(x²−6)=log_2(x). اختر الإجابة الصحيحة: (أ) −2؛ (ب) 2؛ (ج) 3؛ (د) −2 و3.",
       "answer": "x=3",
       "steps": [
         "x²−x−6=0؛ الجذران 3 و−2.",
-        "ارفض −2 لأن x>0."
+        "ارفض −2 لأن x>0.",
+        "عند x=3، الحجتان 3 و3؛ الخيار (ج)."
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [],
+      "responseFormat": "original_multiple_choice_with_domain_check"
     },
     {
       "id": "G2-G2",
       "topic": "تساوي لوغاريتمين وفحص المجال",
-      "prompt": "حل log_3(x²−12)=log_3(x).",
+      "prompt": "حل log_3(x²−12)=log_3(x). اختر الإجابة الصحيحة: (أ) −3؛ (ب) 3؛ (ج) −3 و4؛ (د) 4.",
       "answer": "x=4",
       "steps": [
         "x²−x−12=0؛ الجذران 4 و−3.",
-        "اقبل 4 فقط."
+        "اقبل 4 فقط.",
+        "عند x=4، الحجتان 4 و4؛ الخيار (د)."
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [],
+      "responseFormat": "original_multiple_choice_with_domain_check"
     },
     {
       "id": "G2-E3",
@@ -1146,14 +1152,16 @@
     {
       "id": "G2-MID1",
       "topic": "تساوي لوغاريتمين وفحص المجال",
-      "prompt": "حل log_5(x²+3x)=log_5(x+3).",
+      "prompt": "حل log_5(x²+3x)=log_5(x+3). اختر الإجابة الصحيحة: (أ) −3 و1؛ (ب) −3؛ (ج) 1؛ (د) لا يوجد حل.",
       "answer": "x=1",
       "steps": [
-        "(x+3)(x−1)=0؛ −3 يعطي حجة صفر."
+        "(x+3)(x−1)=0؛ −3 يعطي حجة صفر.",
+        "عند x=1 الحجتان 4 و4؛ الخيار (ج)."
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [],
+      "responseFormat": "original_multiple_choice_with_domain_check"
     },
     {
       "id": "G2-MID9",
@@ -1382,7 +1390,8 @@
       "prompt": "حل 5^x=17 إلى أقرب جزء من مئة.",
       "answer": "ln(17)/ln(5)≈1.76",
       "steps": [
-        "خذ ln للطرفين؛ x ln 5=ln 17."
+        "خذ ln للطرفين؛ x ln 5=ln 17.",
+        "بالقسمة على ln 5 نحصل على x=ln 17/ln 5=log_5(17)؛ ويمكن استخدام log العشري بدل ln لأن النسبة لا تتغير."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -1443,7 +1452,8 @@
       "answer": "(3ln 2+ln 5)/(2ln 5+ln 2)≈0.94",
       "steps": [
         "خذ ln للطرفين؛ اجمع حدود x.",
-        "نقطة تقاطع الدالتين تحقق القيمة نفسها."
+        "نقطة تقاطع الدالتين تحقق القيمة نفسها.",
+        "النسبة الناتجة من تغيير الأساس ليست لوغاريتم خارج قسمة؛ حافظ على البسط والمقام مستقلين عند الحساب."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1594,11 +1604,12 @@
     {
       "id": "ADV-E9a",
       "topic": "النمو المستمر",
-      "prompt": "زاد عدد زيارات منصة تعليمية افتراضية من 200 إلى 1600 خلال 3 أشهر. أوجد k في N=200e^(kt).",
-      "answer": "k=ln(8)/3=ln 2",
+      "prompt": "زاد عدد زيارات منصة تعليمية افتراضية من 200 إلى 1600 خلال 3 أشهر. أوجد معدل النمو المستمر k في N=200e^(kt)، واكتب النموذج الكامل.",
+      "answer": "k=ln(8)/3=ln 2≈0.69315 لكل شهر؛ N(t)=200e^(t ln 2)=200×2^t",
       "steps": [
-        "1600/200=8؛ 3k=ln 8.",
-        "N=200·2^t."
+        "1600/200=8؛ 3k=ln 8، ومن ثم k=ln 2.",
+        "المعدل المستمر k≈0.69315 لكل شهر؛ لا تخلطه مع الزيادة النسبية المتقطعة في شهر واحد.",
+        "N(t)=200e^(t ln 2)=200×2^t، حيث t بالأشهر."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -1607,10 +1618,11 @@
     {
       "id": "ADV-E9b",
       "topic": "النمو المستمر",
-      "prompt": "في النموذج N=200·2^t متى يصل العدد إلى 12800؟",
+      "prompt": "باستخدام النموذج المستمر N=200e^(t ln 2)، متى يصل العدد إلى 12800؟",
       "answer": "t=6 أشهر",
       "steps": [
-        "12800/200=64=2⁶."
+        "12800/200=64؛ e^(t ln 2)=64.",
+        "t ln 2=ln 64؛ إذن t=6 أشهر."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -1619,11 +1631,12 @@
     {
       "id": "ADV-G9",
       "topic": "الاضمحلال المستمر",
-      "prompt": "مبيعات نموذجين افتراضيين A وB هي 640 و320 في اليوم صفر و80 و80 في اليوم 3. (أ) أوجد النموذجين؛ (ب) توقع بعد 6 أيام؛ (ج) هل يتساويان ومتى؟",
-      "answer": "أ) A=640·2^(−t)، B=320·2^(−2t/3)؛ ب) 10 و20؛ ج) t=3.",
+      "prompt": "مبيعات نموذجين افتراضيين A وB هي 640 و320 في اليوم صفر و80 و80 في اليوم 3. (أ) أوجد معدلي الاضمحلال المستمرين والنموذجين؛ (ب) توقع بعد 6 أيام؛ (ج) هل يتساويان ومتى؟",
+      "answer": "أ) k_A=−ln 2 وk_B=−2ln 2/3 لكل يوم؛ A(t)=640e^(−t ln 2)، B(t)=320e^(−2t ln 2/3)؛ ب) 10 و20؛ ج) t=3 أيام.",
       "steps": [
-        "A(3)/A(0)=1/8؛ B(3)/B(0)=1/4.",
-        "عوّض t=6، وللتساوي حل 2^(1−t/3)=1."
+        "A(3)/A(0)=1/8؛ B(3)/B(0)=1/4؛ اقسم اللوغاريتم الطبيعي لكل نسبة على 3.",
+        "A=640×2^(−t)، B=320×2^(−2t/3)؛ وهما الصيغتان المكافئتان للنموذج المستمر.",
+        "عوض t=6 للحصول على 10 و20؛ وللتساوي حل 2^(1−t/3)=1، فيكون t=3."
       ],
       "printedParts": [
         "A",
@@ -3746,6 +3759,33 @@
         "المجال −1/2<x<7.",
         "2x+1>7−x ⇒ x>2.",
         "التقاطع عند x=2؛ ظلل منطقة ارتفاع المنحنى الأول."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-OPEN-MODEL",
+      "topic": "قراءة نموذج لوغاريتمي",
+      "prompt": "في نموذج قياس رياضي افتراضي R=log_10(a/T)+2، حيث a,T>0، احسب R عند a=40 وT=4، ثم أوجد a عند R=4 وT=3. هذا مثال جبري وليس مقياسًا رسميًا أو إرشادًا للسلامة.",
+      "answer": "R=3؛ a=300",
+      "steps": [
+        "40/4=10؛ log_10(10)=1؛ إذن R=3.",
+        "4−2=2؛ a/3=10²؛ إذن a=300، وهو موجب."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "G2-OPEN-CLASS",
+      "topic": "تفسير جدول تصنيف رياضي",
+      "prompt": "في نموذج تجريدي w=60log_10(d)+30، d>0، الفئة A إذا 30≤w<90، والفئة B إذا 90≤w<150، والفئة C إذا 150≤w. ما الفئة عند d=10؟ وأوجد مجال d الذي يحقق الفئة B. الفئات افتراضية وليست تصنيفًا للأعاصير أو إرشادًا للسلامة.",
+      "answer": "الفئة B؛ 10≤d<100",
+      "steps": [
+        "w(10)=60×1+30=90؛ الحد 90 داخل الفئة B.",
+        "90≤60log_10(d)+30<150؛ اقسم بعد طرح 30 لتحصل على 1≤log_10(d)<2.",
+        "الأساس 10 أكبر من 1؛ لذلك 10≤d<100، وهو ضمن d>0."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -8618,6 +8658,375 @@
       "kind": "instructional",
       "expected": "log_both_sides_inequality_algebra_graph",
       "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "PREVIOUS",
+      "group": "G2-E1",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "OBJ-EQUATION",
+      "group": "G2-E1",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "OBJ-INEQUALITY",
+      "group": "G2-E3",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "OPEN-CLASS",
+      "group": "G2-OPEN-CLASS",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "VOCAB-EQUATION",
+      "group": "G2-E1",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "VOCAB-INEQUALITY",
+      "group": "G2-E3",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "MODELING",
+      "group": "G2-OPEN-CLASS",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 24,
+      "printedPage": 374,
+      "item": "KEY-EQUALITY",
+      "group": "G2-E2",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 25,
+      "printedPage": 375,
+      "item": "NOTE-MC-SUBSTITUTE",
+      "group": "G2-E2",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 25,
+      "printedPage": 375,
+      "item": "KEY-INEQ-CONSTANT",
+      "group": "G2-E3",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 26,
+      "printedPage": 376,
+      "item": "KEY-INEQ-TWO-SIDES",
+      "group": "G2-E4",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "PREVIOUS",
+      "group": "ADV-E1a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "OBJ-EXP",
+      "group": "ADV-E1a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "OBJ-LOG",
+      "group": "ADV-E3a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "OPEN-MODEL",
+      "group": "ADV-OPEN-MODEL",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "KEY-EXP",
+      "group": "ADV-G1A",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "RAISE-BOTH",
+      "group": "ADV-E2a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "NOTE-CHECK",
+      "group": "ADV-E2a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "KEY-LOG",
+      "group": "ADV-E3a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "NOTE-TERM",
+      "group": "ADV-E3a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 127,
+      "printedPage": 110,
+      "item": "TAKE-LOG",
+      "group": "ADV-E4b",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 127,
+      "printedPage": 110,
+      "item": "NOTE-ALT-BASE",
+      "group": "ADV-E4a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 128,
+      "printedPage": 111,
+      "item": "NOTE-QUOTIENT",
+      "group": "ADV-E5",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 128,
+      "printedPage": 111,
+      "item": "NOTE-ZERO",
+      "group": "ADV-E6",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 129,
+      "printedPage": 112,
+      "item": "NOTE-DOMAIN",
+      "group": "ADV-E8",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M1",
+      "physicalPage": 130,
+      "printedPage": 113,
+      "item": "MODEL-RATE",
+      "group": "ADV-E9a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "PREVIOUS",
+      "group": "ADV-E1a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "OBJ-EXP",
+      "group": "ADV-E1a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "OBJ-LOG",
+      "group": "ADV-E3a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "OPEN-MODEL",
+      "group": "ADV-OPEN-MODEL",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 125,
+      "printedPage": 108,
+      "item": "KEY-EXP",
+      "group": "ADV-G1A",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "RAISE-BOTH",
+      "group": "ADV-E2a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "NOTE-CHECK",
+      "group": "ADV-E2a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "KEY-LOG",
+      "group": "ADV-E3a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 126,
+      "printedPage": 109,
+      "item": "NOTE-TERM",
+      "group": "ADV-E3a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 127,
+      "printedPage": 110,
+      "item": "TAKE-LOG",
+      "group": "ADV-E4b",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 127,
+      "printedPage": 110,
+      "item": "NOTE-ALT-BASE",
+      "group": "ADV-E4a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 128,
+      "printedPage": 111,
+      "item": "NOTE-QUOTIENT",
+      "group": "ADV-E5",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 128,
+      "printedPage": 111,
+      "item": "NOTE-ZERO",
+      "group": "ADV-E6",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 129,
+      "printedPage": 112,
+      "item": "NOTE-DOMAIN",
+      "group": "ADV-E8",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
+    },
+    {
+      "book": "M4",
+      "physicalPage": 130,
+      "printedPage": 113,
+      "item": "MODEL-RATE",
+      "group": "ADV-E9a",
+      "kind": "instructional_annotation",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_RECONCILED_VISUAL_PAGE_PENDING_COMPLETE_ATOMIC_AUDIT"
     }
   ],
   "sourceVisualDraft": [
@@ -8627,7 +9036,8 @@
       "description": "opening wind model table",
       "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
       "candidateVisualIndices": [
-        0
+        0,
+        28
       ]
     },
     {
@@ -8680,7 +9090,7 @@
       "book": "G2",
       "physicalPage": 30,
       "description": "mid-unit graph choices; other lesson review",
-      "status": "RELATED_REVIEW_GRAPH_EXCLUSION_PENDING_RECONCILIATION",
+      "status": "EXCLUDED_OTHER_LESSON_6_1_VERIFIED_VISUALLY",
       "candidateVisualIndices": []
     },
     {
@@ -8856,15 +9266,41 @@
       ]
     }
   ],
-  "cooldown": [],
+  "cooldown": {
+    "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+    "sourceLimitation": "Teacher-only original not inspected; independently authored equivalent.",
+    "items": [
+      {
+        "prompt": "حل 16^(x−1)=4^(x+2).",
+        "answer": "x=4",
+        "steps": [
+          "حوّل 16 إلى 4²؛ 2x−2=x+2؛ إذن x=4."
+        ]
+      },
+      {
+        "prompt": "حل log_3(x²−10)=log_3(3x).",
+        "answer": "x=5",
+        "steps": [
+          "x²−3x−10=0؛ الجذران 5 و−2؛ ارفض −2 لأن 3x يجب أن يكون موجبًا."
+        ]
+      },
+      {
+        "prompt": "حل log_(1/2)(x−1)≥−3.",
+        "answer": "(1,9]",
+        "steps": [
+          "x−1>0؛ لأن الأساس أقل من 1 تنعكس المتباينة، x−1≤8؛ إذن 1<x≤9."
+        ]
+      }
+    ]
+  },
   "sourceElementDenominatorVerified": false,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
   "remainingGaps": [
-    "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
-    "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional source actions; remaining source reconciliation, Practice bindings and test coverage pending.",
-    "Full independent static mathematical verification and visual parity reconciliation still pending."
+    "Fresh visual reconciliation covered M1/M4 PDF125-130 and G2 PDF24-26,30 opening objectives, concept boxes, study tips and graph-review exclusion; remaining body/lab multipart and unit-review scope require audit.",
+    "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional actions; remaining Practice links and representation coverage pending.",
+    "Full static mathematical verification of remaining groups and visual parity reconciliation still pending."
   ],
   "sourceLimitations": [
     "Use original mathematically equivalent wording, not transcribed textbook passages or imagery.",
@@ -8884,5 +9320,90 @@
     "advancedDraftGroups": 153,
     "authoredVisualCandidates": 28,
     "sourceVisualLocationsWithCandidate": 24
+  },
+  "freshVisualReconciliation": {
+    "books": {
+      "M1": [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "M4": [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "G2": [
+        24,
+        25,
+        26,
+        30
+      ]
+    },
+    "annotationActionIds": [
+      "G11-046-G2-24-PREVIOUS-ACTION-1",
+      "G11-046-G2-24-OBJ-EQUATION-ACTION-1",
+      "G11-046-G2-24-OBJ-INEQUALITY-ACTION-1",
+      "G11-046-G2-24-OPEN-CLASS-ACTION-1",
+      "G11-046-G2-24-VOCAB-EQUATION-ACTION-1",
+      "G11-046-G2-24-VOCAB-INEQUALITY-ACTION-1",
+      "G11-046-G2-24-MODELING-ACTION-1",
+      "G11-046-G2-24-KEY-EQUALITY-ACTION-1",
+      "G11-046-G2-25-NOTE-MC-SUBSTITUTE-ACTION-1",
+      "G11-046-G2-25-KEY-INEQ-CONSTANT-ACTION-1",
+      "G11-046-G2-26-KEY-INEQ-TWO-SIDES-ACTION-1",
+      "G11-046-M1-125-PREVIOUS-ACTION-1",
+      "G11-046-M1-125-OBJ-EXP-ACTION-1",
+      "G11-046-M1-125-OBJ-LOG-ACTION-1",
+      "G11-046-M1-125-OPEN-MODEL-ACTION-1",
+      "G11-046-M1-125-KEY-EXP-ACTION-1",
+      "G11-046-M1-126-RAISE-BOTH-ACTION-1",
+      "G11-046-M1-126-NOTE-CHECK-ACTION-1",
+      "G11-046-M1-126-KEY-LOG-ACTION-1",
+      "G11-046-M1-126-NOTE-TERM-ACTION-1",
+      "G11-046-M1-127-TAKE-LOG-ACTION-1",
+      "G11-046-M1-127-NOTE-ALT-BASE-ACTION-1",
+      "G11-046-M1-128-NOTE-QUOTIENT-ACTION-1",
+      "G11-046-M1-128-NOTE-ZERO-ACTION-1",
+      "G11-046-M1-129-NOTE-DOMAIN-ACTION-1",
+      "G11-046-M1-130-MODEL-RATE-ACTION-1",
+      "G11-046-M4-125-PREVIOUS-ACTION-1",
+      "G11-046-M4-125-OBJ-EXP-ACTION-1",
+      "G11-046-M4-125-OBJ-LOG-ACTION-1",
+      "G11-046-M4-125-OPEN-MODEL-ACTION-1",
+      "G11-046-M4-125-KEY-EXP-ACTION-1",
+      "G11-046-M4-126-RAISE-BOTH-ACTION-1",
+      "G11-046-M4-126-NOTE-CHECK-ACTION-1",
+      "G11-046-M4-126-KEY-LOG-ACTION-1",
+      "G11-046-M4-126-NOTE-TERM-ACTION-1",
+      "G11-046-M4-127-TAKE-LOG-ACTION-1",
+      "G11-046-M4-127-NOTE-ALT-BASE-ACTION-1",
+      "G11-046-M4-128-NOTE-QUOTIENT-ACTION-1",
+      "G11-046-M4-128-NOTE-ZERO-ACTION-1",
+      "G11-046-M4-129-NOTE-DOMAIN-ACTION-1",
+      "G11-046-M4-130-MODEL-RATE-ACTION-1"
+    ],
+    "correctedGroups": [
+      "ADV-E4a",
+      "ADV-E5",
+      "ADV-E9a",
+      "ADV-E9b",
+      "ADV-G9",
+      "G2-E2",
+      "G2-G2",
+      "G2-MID1",
+      "G2-Q3"
+    ],
+    "newOriginalGroups": [
+      "ADV-OPEN-MODEL",
+      "G2-OPEN-CLASS"
+    ],
+    "scope": "16 local source pages directly viewed; no claim of pixel identity or complete atomic parity."
   }
 }
