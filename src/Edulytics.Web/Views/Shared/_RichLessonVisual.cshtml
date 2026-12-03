@@ -159,11 +159,11 @@
                 }
                 @for(int j=0;j<left.Count;j++)
                 {
-                    <text x="110" y="@(LY(j)+5)" fill="currentColor" text-anchor="middle" font-size="15">@left[j]</text>
+                    <g><text x="110" y="@(LY(j)+5)" fill="currentColor" text-anchor="middle" font-size="15">@left[j]</text></g>
                 }
                 @for(int j=0;j<right.Count;j++)
                 {
-                    <text x="390" y="@(RY(j)+5)" fill="currentColor" text-anchor="middle" font-size="15">@right[j]</text>
+                    <g><text x="390" y="@(RY(j)+5)" fill="currentColor" text-anchor="middle" font-size="15">@right[j]</text></g>
                 }
             </svg>
         }
@@ -597,7 +597,7 @@
                     <path d="M25 53 L33 49 M25 53 L33 57 M595 53 L587 49 M595 53 L587 57" fill="none" stroke="currentColor"/>
                     @if(pieces.Count==0)
                     {
-                        <text x="310" y="40" text-anchor="middle" fill="currentColor" font-size="16">∅</text>
+                        <g><text x="310" y="40" text-anchor="middle" fill="currentColor" font-size="16">∅</text></g>
                     }
                     @foreach(var z in pieces)
                     {
@@ -610,7 +610,7 @@
                         else
                         {
                             <circle cx="@left" cy="53" r="6.5" stroke="#2563eb" stroke-width="2.5" fill="@(z.LC?"#2563eb":"white")"/>
-                            <text x="@left" y="79" text-anchor="middle" fill="currentColor" font-size="12">@z.LT</text>
+                            <g><text x="@left" y="79" text-anchor="middle" fill="currentColor" font-size="12">@z.LT</text></g>
                         }
                         @if(z.H is null)
                         {
@@ -619,7 +619,7 @@
                         else if(z.L!=z.H)
                         {
                             <circle cx="@right" cy="53" r="6.5" stroke="#2563eb" stroke-width="2.5" fill="@(z.HC?"#2563eb":"white")"/>
-                            <text x="@right" y="94" text-anchor="middle" fill="currentColor" font-size="12">@z.HT</text>
+                            <g><text x="@right" y="94" text-anchor="middle" fill="currentColor" font-size="12">@z.HT</text></g>
                         }
                     }
                     <text x="310" y="19" text-anchor="middle" fill="currentColor" font-size="14">@row.Label</text>
@@ -749,8 +749,8 @@
                     double xx=xmin+t*(xmax-xmin)/5,yy=ymin+t*(ymax-ymin)/5;
                     <line x1="@X(xx)" x2="@X(xx)" y1="58" y2="344" stroke="currentColor" stroke-opacity=".15"/>
                     <line x1="62" x2="582" y1="@Y(yy)" y2="@Y(yy)" stroke="currentColor" stroke-opacity=".15"/>
-                    <text x="@X(xx)" y="362" text-anchor="middle" fill="currentColor" font-size="12">@xx.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)</text>
-                    <text x="54" y="@(Y(yy)+4)" text-anchor="end" fill="currentColor" font-size="12">@yy.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)</text>
+                    <g><text x="@X(xx)" y="362" text-anchor="middle" fill="currentColor" font-size="12">@xx.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)</text></g>
+                    <g><text x="54" y="@(Y(yy)+4)" text-anchor="end" fill="currentColor" font-size="12">@yy.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)</text></g>
                 }
                 <rect x="62" y="58" width="520" height="286" stroke="currentColor" fill="none"/>
                 <g clip-path="@($"url(#{clip})")">
@@ -893,23 +893,23 @@
                     <path d="M125 205 L250 32 L375 205" fill="#dbeafe" fill-opacity=".4" stroke="#1d4ed8" stroke-width="2"/>
                     <line x1="250" y1="32" x2="250" y2="205" stroke="#334155" stroke-dasharray="6 5" stroke-width="2"/>
                     <line x1="250" y1="205" x2="375" y2="205" stroke="#0f766e" stroke-width="3"/>
-                    <text x="260" y="115" fill="currentColor" font-size="17">@Label(1)</text>
-                    <text x="300" y="198" fill="currentColor" font-size="17">@Label(0)</text>
+                    <g><text x="260" y="115" fill="currentColor" font-size="17">@Label(1)</text></g>
+                    <g><text x="300" y="198" fill="currentColor" font-size="17">@Label(0)</text></g>
                 }
                 else if (shape == "triangle")
                 {
                     <polygon points="85,210 415,210 210,40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
                     <line x1="210" y1="40" x2="210" y2="210" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
                     <path d="M210 197 H223 V210" fill="none" stroke="#334155" stroke-width="2"/>
-                    <text x="245" y="236" fill="currentColor" font-size="18">@Label(0)</text>
-                    <text x="218" y="128" fill="currentColor" font-size="18">@Label(1)</text>
+                    <g><text x="245" y="236" fill="currentColor" font-size="18">@Label(0)</text></g>
+                    <g><text x="218" y="128" fill="currentColor" font-size="18">@Label(1)</text></g>
                 }
                 else if (shape == "heron")
                 {
                     <polygon points="100,210 400,210 250,85" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
-                    <text x="240" y="236" fill="currentColor" font-size="18">@Label(0)</text>
-                    <text x="155" y="135" fill="currentColor" font-size="18">@Label(1)</text>
-                    <text x="335" y="135" fill="currentColor" font-size="18">@Label(2)</text>
+                    <g><text x="240" y="236" fill="currentColor" font-size="18">@Label(0)</text></g>
+                    <g><text x="155" y="135" fill="currentColor" font-size="18">@Label(1)</text></g>
+                    <g><text x="335" y="135" fill="currentColor" font-size="18">@Label(2)</text></g>
                 }
                 else if (shape == "cylinders")
                 {
@@ -921,40 +921,40 @@
                     <ellipse cx="384" cy="102" rx="84" ry="20" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
                     <ellipse cx="384" cy="209" rx="84" ry="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
                     <line x1="384" y1="102" x2="468" y2="102" stroke="#0f766e" stroke-width="3"/>
-                    <text x="90" y="28" fill="currentColor" font-size="16">@Label(0)</text>
-                    <text x="173" y="130" fill="currentColor" font-size="16">@Label(1)</text>
-                    <text x="362" y="82" fill="currentColor" font-size="16">@Label(2)</text>
-                    <text x="250" y="160" fill="currentColor" font-size="16">@Label(3)</text>
+                    <g><text x="90" y="28" fill="currentColor" font-size="16">@Label(0)</text></g>
+                    <g><text x="173" y="130" fill="currentColor" font-size="16">@Label(1)</text></g>
+                    <g><text x="362" y="82" fill="currentColor" font-size="16">@Label(2)</text></g>
+                    <g><text x="250" y="160" fill="currentColor" font-size="16">@Label(3)</text></g>
                 }
                 else if (shape == "real-number-sets")
                 {
                     <rect x="20" y="12" width="460" height="236" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
-                    <text x="34" y="34" fill="currentColor" font-size="16">@Label(0)</text>
+                    <g><text x="34" y="34" fill="currentColor" font-size="16">@Label(0)</text></g>
                     <rect x="45" y="43" width="280" height="186" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
-                    <text x="57" y="65" fill="#1e3a8a" font-size="16">@Label(1)</text>
+                    <g><text x="57" y="65" fill="#1e3a8a" font-size="16">@Label(1)</text></g>
                     <rect x="345" y="43" width="110" height="186" rx="8" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
-                    <text x="365" y="65" fill="#713f12" font-size="16">@Label(2)</text>
-                    <text x="383" y="139" fill="#713f12" font-size="16">√13</text>
+                    <g><text x="365" y="65" fill="#713f12" font-size="16">@Label(2)</text></g>
+                    <g><text x="383" y="139" fill="#713f12" font-size="16">√13</text></g>
                     <rect x="65" y="76" width="240" height="137" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
-                    <text x="79" y="98" fill="#14532d" font-size="16">@Label(3)</text>
-                    <text x="87" y="192" fill="#14532d" font-size="14">−19</text>
+                    <g><text x="79" y="98" fill="#14532d" font-size="16">@Label(3)</text></g>
+                    <g><text x="87" y="192" fill="#14532d" font-size="14">−19</text></g>
                     <rect x="110" y="107" width="178" height="92" rx="7" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
-                    <text x="120" y="130" fill="#581c87" font-size="16">@Label(4)</text>
-                    <text x="126" y="179" fill="#581c87" font-size="15">0</text>
+                    <g><text x="120" y="130" fill="#581c87" font-size="16">@Label(4)</text></g>
+                    <g><text x="126" y="179" fill="#581c87" font-size="15">0</text></g>
                     <rect x="163" y="140" width="110" height="48" rx="5" fill="#fff" stroke="#475569" stroke-width="2"/>
-                    <text x="174" y="159" fill="#334155" font-size="15">@Label(5)</text>
-                    <text x="220" y="177" fill="#334155" font-size="15">37</text>
-                    <text x="265" y="64" fill="#1e3a8a" font-size="14">11/6</text>
+                    <g><text x="174" y="159" fill="#334155" font-size="15">@Label(5)</text></g>
+                    <g><text x="220" y="177" fill="#334155" font-size="15">37</text></g>
+                    <g><text x="265" y="64" fill="#1e3a8a" font-size="14">11/6</text></g>
                 }
                 else if (shape == "partitioned-rectangle")
                 {
                     <rect x="60" y="42" width="270" height="144" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
                     <rect x="330" y="42" width="105" height="144" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
-                    <text x="195" y="30" text-anchor="middle" fill="currentColor" font-size="16">@Label(0)</text>
-                    <text x="382.5" y="30" text-anchor="middle" fill="currentColor" font-size="16">@Label(1)</text>
-                    <text x="15" y="115" fill="currentColor" font-size="15">@Label(2)</text>
-                    <text x="195" y="120" text-anchor="middle" fill="#1e3a8a" font-size="19">@Label(3)</text>
-                    <text x="382.5" y="120" text-anchor="middle" fill="#14532d" font-size="17">@Label(4)</text>
+                    <g><text x="195" y="30" text-anchor="middle" fill="currentColor" font-size="16">@Label(0)</text></g>
+                    <g><text x="382.5" y="30" text-anchor="middle" fill="currentColor" font-size="16">@Label(1)</text></g>
+                    <g><text x="15" y="115" fill="currentColor" font-size="15">@Label(2)</text></g>
+                    <g><text x="195" y="120" text-anchor="middle" fill="#1e3a8a" font-size="19">@Label(3)</text></g>
+                    <g><text x="382.5" y="120" text-anchor="middle" fill="#14532d" font-size="17">@Label(4)</text></g>
                 }
                 else if (shape == "scaled-number-line")
                 {
@@ -978,7 +978,7 @@
                         var sx = px.ToString("0.###", System.Globalization.CultureInfo.InvariantCulture);
                         <line x1="@sx" x2="@sx" y1="@(ly+4)" y2="126" stroke="#64748b" stroke-dasharray="3 3"/>
                         <circle cx="@sx" cy="130" r="4" fill="#1d4ed8"/>
-                        <text x="@sx" y="@ly" text-anchor="middle" fill="currentColor" font-size="14">@row.Label</text>
+                        <g><text x="@sx" y="@ly" text-anchor="middle" fill="currentColor" font-size="14">@row.Label</text></g>
                     }
                 }
                 else if (shape == "symbolic-parallelogram")
@@ -986,10 +986,10 @@
                     <line x1="22" y1="206" x2="478" y2="206" stroke="currentColor" stroke-width="1.5"/>
                     <line x1="100" y1="235" x2="100" y2="20" stroke="currentColor" stroke-width="1.5"/>
                     <polygon points="100,206 340,206 415,70 175,70" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
-                    <text x="160" y="54" text-anchor="middle" fill="currentColor" font-size="14">@Label(0)</text>
-                    <text x="415" y="54" text-anchor="middle" fill="currentColor" font-size="14">@Label(1)</text>
-                    <text x="340" y="227" text-anchor="middle" fill="currentColor" font-size="14">@Label(2)</text>
-                    <text x="85" y="227" text-anchor="end" fill="currentColor" font-size="14">@Label(3)</text>
+                    <g><text x="160" y="54" text-anchor="middle" fill="currentColor" font-size="14">@Label(0)</text></g>
+                    <g><text x="415" y="54" text-anchor="middle" fill="currentColor" font-size="14">@Label(1)</text></g>
+                    <g><text x="340" y="227" text-anchor="middle" fill="currentColor" font-size="14">@Label(2)</text></g>
+                    <g><text x="85" y="227" text-anchor="end" fill="currentColor" font-size="14">@Label(3)</text></g>
                 }
                 else if (shape == "circle-diameter")
                 {
@@ -997,17 +997,17 @@
                     <line x1="158" y1="125" x2="342" y2="125" stroke="#1d4ed8" stroke-width="3"/>
                     <line x1="250" y1="125" x2="250" y2="33" stroke="#0f766e" stroke-width="3"/>
                     <circle cx="250" cy="125" r="4" fill="#1d4ed8"/>
-                    <text x="250" y="150" text-anchor="middle" fill="#1e3a8a" font-size="16">@Label(0)</text>
-                    <text x="260" y="78" fill="#14532d" font-size="16">@Label(1)</text>
+                    <g><text x="250" y="150" text-anchor="middle" fill="#1e3a8a" font-size="16">@Label(0)</text></g>
+                    <g><text x="260" y="78" fill="#14532d" font-size="16">@Label(1)</text></g>
                 }
                 else if (shape == "equation-trapezoid")
                 {
                     <polygon points="80,210 420,210 345,48 155,48" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
                     <line x1="315" y1="48" x2="315" y2="210" stroke="#334155" stroke-width="2" stroke-dasharray="5 4"/>
                     <path d="M315 196 H329 V210" fill="none" stroke="#334155" stroke-width="2"/>
-                    <text x="250" y="34" text-anchor="middle" fill="currentColor" font-size="17">@Label(0)</text>
-                    <text x="250" y="234" text-anchor="middle" fill="currentColor" font-size="17">@Label(1)</text>
-                    <text x="326" y="134" fill="#1e3a8a" font-size="18">@Label(2)</text>
+                    <g><text x="250" y="34" text-anchor="middle" fill="currentColor" font-size="17">@Label(0)</text></g>
+                    <g><text x="250" y="234" text-anchor="middle" fill="currentColor" font-size="17">@Label(1)</text></g>
+                    <g><text x="326" y="134" fill="#1e3a8a" font-size="18">@Label(2)</text></g>
                 }
                 else if (shape == "equation-cylinder")
                 {
@@ -1018,8 +1018,8 @@
                     <line x1="250" y1="45" x2="348" y2="45" stroke="#0f766e" stroke-width="3"/>
                     <line x1="371" y1="45" x2="371" y2="211" stroke="currentColor" stroke-width="1.5"/>
                     <path d="M364 45 H378 M364 211 H378" fill="none" stroke="currentColor" stroke-width="1.5"/>
-                    <text x="294" y="36" text-anchor="middle" fill="#14532d" font-size="17">@Label(0)</text>
-                    <text x="380" y="132" fill="currentColor" font-size="17">@Label(1)</text>
+                    <g><text x="294" y="36" text-anchor="middle" fill="#14532d" font-size="17">@Label(0)</text></g>
+                    <g><text x="380" y="132" fill="currentColor" font-size="17">@Label(1)</text></g>
                 }
                 else if (shape == "equation-abs-line")
                 {
@@ -1032,8 +1032,8 @@
                         @Html.Raw(FormattableString.Invariant($"<text x=\"{tx}\" y=\"149\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\">{tick}</text>"))
                     }
                     <path d="M58 84 V72 H250 V84 M250 84 V72 H442 V84" fill="none" stroke="#0f766e" stroke-width="2.5"/>
-                    <text x="154" y="61" fill="currentColor" text-anchor="middle" font-size="16">4</text>
-                    <text x="346" y="61" fill="currentColor" text-anchor="middle" font-size="16">4</text>
+                    <g><text x="154" y="61" fill="currentColor" text-anchor="middle" font-size="16">4</text></g>
+                    <g><text x="346" y="61" fill="currentColor" text-anchor="middle" font-size="16">4</text></g>
                 }
                 else if (shape == "equation-abs-graph")
                 {
@@ -1056,9 +1056,9 @@
                     {
                         <circle cx="@(250+t*37)" cy="@(210-Math.Abs(t)*37)" r="4" fill="#0f766e"/>
                     }
-                    <text x="423" y="210" fill="currentColor" font-size="15">x</text>
-                    <text x="259" y="19" fill="currentColor" font-size="15">y</text>
-                    <text x="350" y="35" fill="currentColor" font-size="16">y=|x|</text>
+                    <g><text x="423" y="210" fill="currentColor" font-size="15">x</text></g>
+                    <g><text x="259" y="19" fill="currentColor" font-size="15">y</text></g>
+                    <g><text x="350" y="35" fill="currentColor" font-size="16">y=|x|</text></g>
                 }
                 else if (shape == "equation-inequality")
                 {
@@ -1077,8 +1077,8 @@
                     }
                     <path d="M130 130 H370 M250 30 V230" stroke="currentColor" stroke-width="1.7" fill="none"/>
                     <line x1="166" y1="230" x2="286" y2="30" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6 4"/>
-                    <text x="380" y="130" fill="currentColor" font-size="14">x</text>
-                    <text x="257" y="24" fill="currentColor" font-size="14">y</text>
+                    <g><text x="380" y="130" fill="currentColor" font-size="14">x</text></g>
+                    <g><text x="257" y="24" fill="currentColor" font-size="14">y</text></g>
                 }
                 else if (shape == "equation-transform")
                 {
@@ -1093,12 +1093,12 @@
                     <path d="M140 130 H360 M250 20 V240" stroke="currentColor" stroke-width="2" fill="none"/>
                     <polygon points="162,42 250,86 206,130" fill="#dbeafe" fill-opacity=".7" stroke="#1d4ed8" stroke-width="2.5"/>
                     <polygon points="338,86 250,130 294,174" fill="#dcfce7" fill-opacity=".7" stroke="#15803d" stroke-width="2.5"/>
-                    <text x="151" y="33" fill="currentColor" font-size="14">@Label(0)</text>
-                    <text x="257" y="78" fill="currentColor" font-size="14">@Label(1)</text>
-                    <text x="194" y="148" fill="currentColor" font-size="14">@Label(2)</text>
-                    <text x="343" y="78" fill="currentColor" font-size="14">@Label(3)</text>
-                    <text x="256" y="148" fill="currentColor" font-size="14">@Label(4)</text>
-                    <text x="300" y="189" fill="currentColor" font-size="14">@Label(5)</text>
+                    <g><text x="151" y="33" fill="currentColor" font-size="14">@Label(0)</text></g>
+                    <g><text x="257" y="78" fill="currentColor" font-size="14">@Label(1)</text></g>
+                    <g><text x="194" y="148" fill="currentColor" font-size="14">@Label(2)</text></g>
+                    <g><text x="343" y="78" fill="currentColor" font-size="14">@Label(3)</text></g>
+                    <g><text x="256" y="148" fill="currentColor" font-size="14">@Label(4)</text></g>
+                    <g><text x="300" y="189" fill="currentColor" font-size="14">@Label(5)</text></g>
                 }
                 else if (shape == "equation-shadows")
                 {
@@ -1106,18 +1106,18 @@
                     <path d="M55 195 H67 V207" fill="none" stroke="#15803d" stroke-width="2"/>
                     <polygon points="266,207 266,39 378,207" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
                     <path d="M266 195 H278 V207" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-                    <text x="47" y="163" text-anchor="end" fill="currentColor" font-size="15">@Label(0)</text>
-                    <text x="85" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(1)</text>
-                    <text x="257" y="123" text-anchor="end" fill="currentColor" font-size="15">@Label(2)</text>
-                    <text x="322" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(3)</text>
+                    <g><text x="47" y="163" text-anchor="end" fill="currentColor" font-size="15">@Label(0)</text></g>
+                    <g><text x="85" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(1)</text></g>
+                    <g><text x="257" y="123" text-anchor="end" fill="currentColor" font-size="15">@Label(2)</text></g>
+                    <g><text x="322" y="232" text-anchor="middle" fill="currentColor" font-size="15">@Label(3)</text></g>
                 }
                 else if (shape == "unit2-right-triangle")
                 {
                     <polygon points="100,210 340,210 100,30" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
                     <path d="M100 191 H119 V210" stroke="currentColor" stroke-width="1.8" fill="none"/>
-                    <text x="220" y="235" fill="currentColor" font-size="17">@Label(1)</text>
-                    <text x="84" y="120" text-anchor="end" fill="currentColor" font-size="17">@Label(0)</text>
-                    <text x="225" y="110" fill="currentColor" font-size="17">@Label(2)</text>
+                    <g><text x="220" y="235" fill="currentColor" font-size="17">@Label(1)</text></g>
+                    <g><text x="84" y="120" text-anchor="end" fill="currentColor" font-size="17">@Label(0)</text></g>
+                    <g><text x="225" y="110" fill="currentColor" font-size="17">@Label(2)</text></g>
                 }
                 else if (shape == "unit2-pendulum")
                 {
@@ -1125,47 +1125,47 @@
                     <line x1="250" y1="40" x2="250" y2="205" stroke="#64748b" stroke-dasharray="5 4"/>
                     <circle cx="310" cy="195" r="15" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
                     <path d="M250 85 Q260 84 268 81" fill="none" stroke="#2563eb" stroke-width="2"/>
-                    <text x="287" y="115" font-size="17" fill="currentColor">@Label(0)</text>
+                    <g><text x="287" y="115" font-size="17" fill="currentColor">@Label(0)</text></g>
                 }
                 else if (shape == "unit2-envelope")
                 {
                     <rect x="95" y="60" width="310" height="145" stroke="#2563eb" stroke-width="2" fill="#dbeafe"/>
                     <path d="M95 60 L250 150 L405 60 M95 205 L208 125 M405 205 L292 125" stroke="#2563eb" stroke-width="2" fill="none"/>
                     <path d="M95 230 H405 M95 224 V236 M405 224 V236 M70 60 V205 M64 60 H76 M64 205 H76" stroke="currentColor" fill="none"/>
-                    <text x="250" y="247" fill="currentColor" text-anchor="middle" font-size="17">@Label(0)</text>
-                    <text x="57" y="135" fill="currentColor" text-anchor="end" font-size="17">@Label(1)</text>
+                    <g><text x="250" y="247" fill="currentColor" text-anchor="middle" font-size="17">@Label(0)</text></g>
+                    <g><text x="57" y="135" fill="currentColor" text-anchor="end" font-size="17">@Label(1)</text></g>
                 }
                 else if (shape == "unit2-circle-area")
                 {
                     <circle cx="250" cy="135" r="90" stroke="#2563eb" stroke-width="3" fill="#dbeafe"/>
                     <line x1="250" y1="135" x2="340" y2="135" stroke="currentColor" stroke-width="2"/>
                     <circle cx="250" cy="135" r="3" fill="currentColor"/>
-                    <text x="223" y="110" fill="currentColor" font-size="18">@Label(0)</text>
-                    <text x="350" y="135" fill="#2563eb" font-size="18">@Label(1)</text>
-                    <text x="295" y="126" fill="currentColor" font-size="18">@Label(2)</text>
+                    <g><text x="223" y="110" fill="currentColor" font-size="18">@Label(0)</text></g>
+                    <g><text x="350" y="135" fill="#2563eb" font-size="18">@Label(1)</text></g>
+                    <g><text x="295" y="126" fill="currentColor" font-size="18">@Label(2)</text></g>
                 }
                 else if (shape == "compound-exterior-angle")
                 {
                     <path d="M70 208 L224 42 L360 208 L470 208 M70 208 H360" fill="none" stroke="currentColor" stroke-width="2.6"/>
                     <path d="M103 173 A48 48 0 0 1 118 208 M204 64 Q224 86 244 66 M394 208 A34 34 0 0 0 338 181" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-                    <text x="58" y="229" fill="currentColor" font-size="16">@Label(0)</text>
-                    <text x="220" y="29" fill="currentColor" font-size="16">@Label(1)</text>
-                    <text x="354" y="229" fill="currentColor" font-size="16">@Label(2)</text>
-                    <text x="469" y="229" fill="currentColor" font-size="16">@Label(3)</text>
-                    <text x="124" y="193" fill="#2563eb" font-size="16">@Label(4)</text>
-                    <text x="218" y="100" fill="#2563eb" font-size="16">@Label(5)</text>
-                    <text x="389" y="181" fill="#2563eb" font-size="16">@Label(6)</text>
+                    <g><text x="58" y="229" fill="currentColor" font-size="16">@Label(0)</text></g>
+                    <g><text x="220" y="29" fill="currentColor" font-size="16">@Label(1)</text></g>
+                    <g><text x="354" y="229" fill="currentColor" font-size="16">@Label(2)</text></g>
+                    <g><text x="469" y="229" fill="currentColor" font-size="16">@Label(3)</text></g>
+                    <g><text x="124" y="193" fill="#2563eb" font-size="16">@Label(4)</text></g>
+                    <g><text x="218" y="100" fill="#2563eb" font-size="16">@Label(5)</text></g>
+                    <g><text x="389" y="181" fill="#2563eb" font-size="16">@Label(6)</text></g>
                 }
                 else if (shape == "inequality-expanded-rectangle")
                 {
                     <rect x="85" y="35" width="320" height="180" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
                     <rect x="85" y="110" width="105" height="105" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
-                    <text x="137" y="235" text-anchor="middle" fill="currentColor" font-size="16">@Label(0)</text>
-                    <text x="70" y="164" text-anchor="end" fill="currentColor" font-size="16">@Label(0)</text>
-                    <text x="300" y="235" text-anchor="middle" fill="currentColor" font-size="16">@Label(1)</text>
-                    <text x="70" y="76" text-anchor="end" fill="currentColor" font-size="16">@Label(2)</text>
-                    <text x="245" y="25" text-anchor="middle" fill="currentColor" font-size="16">@Label(3)</text>
-                    <text x="420" y="130" fill="currentColor" font-size="16">@Label(4)</text>
+                    <g><text x="137" y="235" text-anchor="middle" fill="currentColor" font-size="16">@Label(0)</text></g>
+                    <g><text x="70" y="164" text-anchor="end" fill="currentColor" font-size="16">@Label(0)</text></g>
+                    <g><text x="300" y="235" text-anchor="middle" fill="currentColor" font-size="16">@Label(1)</text></g>
+                    <g><text x="70" y="76" text-anchor="end" fill="currentColor" font-size="16">@Label(2)</text></g>
+                    <g><text x="245" y="25" text-anchor="middle" fill="currentColor" font-size="16">@Label(3)</text></g>
+                    <g><text x="420" y="130" fill="currentColor" font-size="16">@Label(4)</text></g>
                 }
                 else if (shape == "inequality-point-classification")
                 {
@@ -1183,8 +1183,8 @@
                     }
                     <path d="M150 130 H350 M250 30 V230" stroke="currentColor" stroke-width="1.7" fill="none"/>
                     <line x1="150" y1="40" x2="350" y2="140" stroke="#1d4ed8" stroke-width="2.5"/>
-                    <text x="360" y="130" fill="currentColor" font-size="15">x</text>
-                    <text x="257" y="23" fill="currentColor" font-size="15">y</text>
+                    <g><text x="360" y="130" fill="currentColor" font-size="15">x</text></g>
+                    <g><text x="257" y="23" fill="currentColor" font-size="15">y</text></g>
                     @foreach(var row in Model.Rows)
                     {
                         if(row.Cells.Count<2 ||
@@ -1193,7 +1193,7 @@
                         var px=250+20*xx;var py=130-20*yy;
                         bool truth=2*yy>=-xx+4;
                         <circle cx="@px" cy="@py" r="4.5" fill="@(truth?"#15803d":"#b91c1c")" stroke="white" stroke-width="1"/>
-                        <text x="@(px+7)" y="@(py-6)" fill="currentColor" font-size="12">@(truth?"T":"F")</text>
+                        <g><text x="@(px+7)" y="@(py-6)" fill="currentColor" font-size="12">@(truth?"T":"F")</text></g>
                     }
                 }
                 else if (shape == "inequality-translation")
@@ -1216,8 +1216,8 @@
                         <circle cx="@px" cy="88" r="5" fill="#1d4ed8"/>
                         <circle cx="@qx" cy="184" r="5" fill="#15803d"/>
                         <line x1="@px" y1="111" x2="@qx" y2="167" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>
-                        <text x="@px" y="72" text-anchor="middle" font-size="13" fill="currentColor">@row.Label</text>
-                        <text x="@qx" y="222" text-anchor="middle" font-size="13" fill="currentColor">@row.Label</text>
+                        <g><text x="@px" y="72" text-anchor="middle" font-size="13" fill="currentColor">@row.Label</text></g>
+                        <g><text x="@qx" y="222" text-anchor="middle" font-size="13" fill="currentColor">@row.Label</text></g>
                     }
                 }
                 else if (shape == "absolute-distance-pair")
@@ -1233,11 +1233,11 @@
                     <circle cx="70" cy="155" r="5" fill="#1d4ed8"/>
                     <circle cx="250" cy="155" r="5" fill="#334155"/>
                     <circle cx="430" cy="155" r="5" fill="#1d4ed8"/>
-                    <text x="70" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(0)</text>
-                    <text x="250" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(1)</text>
-                    <text x="430" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(2)</text>
-                    <text x="160" y="76" text-anchor="middle" fill="currentColor" font-size="17">@Label(3)</text>
-                    <text x="340" y="76" text-anchor="middle" fill="currentColor" font-size="17">@Label(3)</text>
+                    <g><text x="70" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(0)</text></g>
+                    <g><text x="250" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(1)</text></g>
+                    <g><text x="430" y="188" text-anchor="middle" fill="currentColor" font-size="17">@Label(2)</text></g>
+                    <g><text x="160" y="76" text-anchor="middle" fill="currentColor" font-size="17">@Label(3)</text></g>
+                    <g><text x="340" y="76" text-anchor="middle" fill="currentColor" font-size="17">@Label(3)</text></g>
                 }
                 else if (shape == "absolute-review-prism")
                 {
@@ -1245,21 +1245,21 @@
                     <polygon points="115,75 345,75 345,215 115,215" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
                     <polygon points="345,75 410,30 410,170 345,215" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
                     <path d="M180 30 V170 H410 M180 170 L115 215" fill="none" stroke="#334155" stroke-dasharray="5 4"/>
-                    <text x="230" y="241" fill="currentColor" font-size="17" text-anchor="middle">@Label(0)</text>
-                    <text x="92" y="150" fill="currentColor" font-size="17" text-anchor="end">@Label(1)</text>
-                    <text x="381" y="211" fill="currentColor" font-size="17">@Label(2)</text>
+                    <g><text x="230" y="241" fill="currentColor" font-size="17" text-anchor="middle">@Label(0)</text></g>
+                    <g><text x="92" y="150" fill="currentColor" font-size="17" text-anchor="end">@Label(1)</text></g>
+                    <g><text x="381" y="211" fill="currentColor" font-size="17">@Label(2)</text></g>
                 }
                 else if (shape == "bisectors")
                 {
                     <polygon points="100,215 400,215 250,30" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
                     <path d="M100 215 L250 150 L400 215" fill="none" stroke="#0f766e" stroke-width="2.5"/>
                     <circle cx="250" cy="150" r="4" fill="#0f766e"/>
-                    <text x="245" y="20" fill="currentColor" font-size="17">A</text>
-                    <text x="80" y="235" fill="currentColor" font-size="17">B</text>
-                    <text x="405" y="235" fill="currentColor" font-size="17">C</text>
-                    <text x="258" y="143" fill="currentColor" font-size="17">I</text>
-                    <text x="259" y="62" fill="currentColor" font-size="17">@Label(0)</text>
-                    <text x="237" y="175" fill="currentColor" font-size="17">?</text>
+                    <g><text x="245" y="20" fill="currentColor" font-size="17">A</text></g>
+                    <g><text x="80" y="235" fill="currentColor" font-size="17">B</text></g>
+                    <g><text x="405" y="235" fill="currentColor" font-size="17">C</text></g>
+                    <g><text x="258" y="143" fill="currentColor" font-size="17">I</text></g>
+                    <g><text x="259" y="62" fill="currentColor" font-size="17">@Label(0)</text></g>
+                    <g><text x="237" y="175" fill="currentColor" font-size="17">?</text></g>
                 }
             </svg>
         </div>
