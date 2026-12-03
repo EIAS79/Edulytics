@@ -5,7 +5,7 @@
   "status": "A_C_IN_PROGRESS",
   "stageA": "BODY_AND_RELATED_REVIEW_PAGES_VISUALLY_REVIEWED; FINAL_ATOMIC_DENOMINATOR_PENDING",
   "stageB": "274_ORIGINAL_GROUPS_30_VISUALS_NATIVE_CANONICAL_UPDATED; ORIGINAL_COOLDOWN_RETAINED; RUNTIME_UNVERIFIED",
-  "stageC": "57_FAMILIES_524_PROVISIONAL_SOURCE_ACTIONS_30_EXPLICIT_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "stageC": "72_FAMILIES_580_CANDIDATE_EXACT_ACTIONS_39_TEACHER_ONLY; ALL_RECORDED_ACTIONS_ROUTED; TESTS_WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
     "sourceParentAndInstructionalLocations": 536,
@@ -17,18 +17,17 @@
     "sharedGroups": 274,
     "candidateVisualEntries": 30,
     "teacherRubricItems": 274,
-    "provisionalSourceActionsWithExactCompanion": 524,
+    "provisionalSourceActionsWithExactCompanion": 580,
     "staticMathRecomputationsThisPass": 45,
     "freshReconciledAnnotationActions": 41,
     "freshVisualPagesReviewed": 31,
     "sourceVisualExcludedOtherLesson": 1,
-    "explicitTeacherReviewActions": 30,
-    "unresolvedAssessmentActions": 65
+    "explicitTeacherReviewActions": 39,
+    "unresolvedAssessmentActions": 0
   },
   "remainingGaps": [
-    "Related unit review pages have been visually reviewed and lesson-specific items mapped; previously recorded body annotations, visual requirements and atomic denominator still require final reconciliation.",
-    "524/619 source actions have candidate exact companions; 30 explicitly teacher-reviewed open actions; 65 actions still require eligible digital/atomic assessment reconciliation. No false closure.",
-    "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
+    "All 619 recorded source actions have a candidate assessment route: 580 with exact companions and 39 teacher-only; remaining atomic source denominator and visual/Practice verification still require evidence. Runtime tests not executed.",
+    "Reconcile source inventory and visual parity against prior page evidence; write remaining source/renderer coverage tests before READY_FOR_STAGE_D."
   ],
   "sourceElementDenominatorVerified": false,
   "firstIncompleteLessonOrdinal": 46,
@@ -76,10 +75,11 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs",
-      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs"
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046RemainingAssessmentTests.cs"
     ],
     "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
-    "latestAuthoringParent": "79eb98bbfb877a82179c1d096489e419c96e310a",
+    "latestAuthoringParent": "d655887ae92b5c7b3c8740b55155f9206eef88c2",
     "latestTestsRun": "WRITTEN_NOT_RUN",
     "sourceBodyPagesReconciledThisPass": 15,
     "sourceAlignedGroupsCorrectedThisPass": [
@@ -138,6 +138,30 @@
       "candidateExactActions": 524,
       "teacherReviewActions": 30,
       "remainingAssessmentActions": 65,
+      "sourceDenominatorVerified": false
+    },
+    "remainingAssessmentReconciliation": {
+      "candidateExactActions": 580,
+      "teacherOnlyActions": 39,
+      "newExactBindings": 56,
+      "newTeacherOnlyRoutes": 9,
+      "newFamilies": [
+        "log_sign_and_base",
+        "conditional_after_removal",
+        "proportional_cylinder_height",
+        "continuous_decay_infer",
+        "mixed_exponential_crossing",
+        "log_scale_model",
+        "ph_ratio_amount",
+        "half_life_delay_fraction",
+        "cooling_ambient",
+        "signed_logistic_inversion",
+        "factored_polynomial_value",
+        "rational_absolute_end",
+        "adjacency_probability",
+        "quadratic_log_interval"
+      ],
+      "unresolvedAssessmentActions": 0,
       "sourceDenominatorVerified": false
     }
   },

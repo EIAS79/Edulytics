@@ -15,7 +15,21 @@
     "uae.g11.unified.u07.l05.log_variable_base_reciprocity",
     "uae.g11.unified.u07.l05.logistic_capacity",
     "uae.g11.unified.u07.l05.discrete_growth_threshold",
-    "uae.g11.unified.u07.l05.sound_multiplier_change"
+    "uae.g11.unified.u07.l05.sound_multiplier_change",
+    "uae.g11.unified.u07.l05.log_sign_and_base",
+    "uae.g11.unified.u07.l05.conditional_after_removal",
+    "uae.g11.unified.u07.l05.proportional_cylinder_height",
+    "uae.g11.unified.u07.l05.continuous_decay_infer",
+    "uae.g11.unified.u07.l05.mixed_exponential_crossing",
+    "uae.g11.unified.u07.l05.log_scale_model",
+    "uae.g11.unified.u07.l05.ph_ratio_amount",
+    "uae.g11.unified.u07.l05.half_life_delay_fraction",
+    "uae.g11.unified.u07.l05.cooling_ambient",
+    "uae.g11.unified.u07.l05.signed_logistic_inversion",
+    "uae.g11.unified.u07.l05.factored_polynomial_value",
+    "uae.g11.unified.u07.l05.rational_absolute_end",
+    "uae.g11.unified.u07.l05.adjacency_probability",
+    "uae.g11.unified.u07.l05.quadratic_log_interval"
   ],
   "implementedFamilies": [
     {
@@ -293,6 +307,199 @@
         "G11-046-M4-REVIEW-Q52-ACTION-3"
       ],
       "independentVerifier": "Independent log residual for arbitrary integer intensity ratio."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.log_sign_and_base",
+      "skillId": "logarithms.g10.definition_graph_inverse_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-G2-Q43-ACTION-1",
+        "G11-046-G2-Q43-ACTION-2"
+      ],
+      "independentVerifier": "Sign determined by monotonicity and argument position relative to one."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.conditional_after_removal",
+      "skillId": "probability.events.independence_conditional",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-G2-Q48-ACTION-1"
+      ],
+      "independentVerifier": "Exact conditional sample space after a specified first removal."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.proportional_cylinder_height",
+      "skillId": "geometry.solids.volume_prism_cylinder",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-G2-Q56-ACTION-1"
+      ],
+      "independentVerifier": "Positive root checked by original volume and height-radius ratio."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.continuous_decay_infer",
+      "skillId": "exponentials.g10.continuous_logistic_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-G9-ACTION-1",
+        "G11-046-M1-G9-ACTION-2",
+        "G11-046-M1-G9-ACTION-3",
+        "G11-046-M4-G9-ACTION-1",
+        "G11-046-M4-G9-ACTION-2",
+        "G11-046-M4-G9-ACTION-3"
+      ],
+      "independentVerifier": "Rate/forecast/crossing verified against original decay relations."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.mixed_exponential_crossing",
+      "skillId": "exponentials.g10.continuous_logistic_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q10-ACTION-2",
+        "G11-046-M4-Q10-ACTION-2"
+      ],
+      "independentVerifier": "Continuous and discrete growth equality checked independently by log residual."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.log_scale_model",
+      "skillId": "logarithms.g10.common_exponential_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-G2-Q20-ACTION-1",
+        "G11-046-M1-Q49-ACTION-1",
+        "G11-046-M1-Q49-ACTION-2",
+        "G11-046-M1-Q49-ACTION-3",
+        "G11-046-M4-Q49-ACTION-1",
+        "G11-046-M4-Q49-ACTION-2",
+        "G11-046-M4-Q49-ACTION-3",
+        "G11-046-M1-Q68-ACTION-1",
+        "G11-046-M4-Q68-ACTION-1",
+        "G11-046-M1-Q138-ACTION-1",
+        "G11-046-M4-Q138-ACTION-1",
+        "G11-046-G2-24-OPEN-CLASS-ACTION-1",
+        "G11-046-G2-24-MODELING-ACTION-1",
+        "G11-046-M1-125-OPEN-MODEL-ACTION-1",
+        "G11-046-M4-125-OPEN-MODEL-ACTION-1"
+      ],
+      "independentVerifier": "Exact powers, inverse scale relations and comparisons."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.ph_ratio_amount",
+      "skillId": "logarithms.g10.properties_equations_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q86-ACTION-2",
+        "G11-046-M1-Q86-ACTION-3",
+        "G11-046-M1-Q86-ACTION-4",
+        "G11-046-M4-Q86-ACTION-2",
+        "G11-046-M4-Q86-ACTION-3",
+        "G11-046-M4-Q86-ACTION-4"
+      ],
+      "independentVerifier": "Exact powers of ten and concentration-volume relationship."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.half_life_delay_fraction",
+      "skillId": "exponentials.g10.continuous_logistic_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q91-ACTION-2",
+        "G11-046-M4-Q91-ACTION-2"
+      ],
+      "independentVerifier": "Exact residual of half-life difference and remaining fraction."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.cooling_ambient",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q102-ACTION-3",
+        "G11-046-M4-Q102-ACTION-3"
+      ],
+      "independentVerifier": "Original ambient-temperature equation residual."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.signed_logistic_inversion",
+      "skillId": "exponentials.g10.continuous_logistic_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q104-ACTION-1",
+        "G11-046-M4-Q104-ACTION-1"
+      ],
+      "independentVerifier": "Original signed denominator positive and equation residual."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.factored_polynomial_value",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q123-ACTION-3",
+        "G11-046-M4-Q123-ACTION-3",
+        "G11-046-M1-Q124-ACTION-3",
+        "G11-046-M4-Q124-ACTION-3",
+        "G11-046-M1-Q125-ACTION-3",
+        "G11-046-M4-Q125-ACTION-3"
+      ],
+      "independentVerifier": "Evaluate integer factors independently at the specified argument."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.rational_absolute_end",
+      "skillId": "algebra.rational.graph_features",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q130-ACTION-1",
+        "G11-046-M4-Q130-ACTION-1",
+        "G11-046-M1-Q131-ACTION-1",
+        "G11-046-M4-Q131-ACTION-1"
+      ],
+      "independentVerifier": "Leading coefficient ratio or positive-infinity sign of absolute quadratic."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.adjacency_probability",
+      "skillId": "probability.permutations_combinations",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q135-ACTION-1",
+        "G11-046-M4-Q135-ACTION-1"
+      ],
+      "independentVerifier": "Exact block-arrangement count divided by total permutations."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.quadratic_log_interval",
+      "skillId": "logarithms.g10.equations_inequalities_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-LAB-Q12-ACTION-1",
+        "G11-046-M4-LAB-Q12-ACTION-1"
+      ],
+      "independentVerifier": "Positive arguments, unique positive boundary, correct interval direction and endpoint inclusion."
     }
   ],
   "reusedFamilies": [
@@ -339,7 +546,8 @@
     "uae.g10.general.u05.l06.lab_intersection",
     "uae.g11.unified.u05.l05.affine_nth_root_equation",
     "uae.g10.general.u05.l07.continuous_time",
-    "uae.g10.general.u05.l07.continuous_rate"
+    "uae.g10.general.u05.l07.continuous_rate",
+    "uae.g11.unified.u04.l01.monomial_exact"
   ],
   "reusedFamilySourceActions": [
     {
@@ -1145,6 +1353,15 @@
         "G11-046-M4-REVIEW-Q53-ACTION-2"
       ],
       "scope": "Bounded candidate companion for identified mathematical action; open reasoning separately assessed."
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.monomial_exact",
+      "sourceActionIds": [
+        "G11-046-G2-Q61-ACTION-1",
+        "G11-046-G2-Q62-ACTION-1",
+        "G11-046-G2-Q63-ACTION-1"
+      ],
+      "scope": "Same mathematical operation; preserve source-specific wording and teacher-only justification."
     }
   ],
   "allowedQuestionFamilies": [
@@ -1204,7 +1421,22 @@
     "uae.g10.general.u05.l06.lab_intersection",
     "uae.g11.unified.u05.l05.affine_nth_root_equation",
     "uae.g10.general.u05.l07.continuous_time",
-    "uae.g10.general.u05.l07.continuous_rate"
+    "uae.g10.general.u05.l07.continuous_rate",
+    "uae.g11.unified.u07.l05.log_sign_and_base",
+    "uae.g11.unified.u07.l05.conditional_after_removal",
+    "uae.g11.unified.u07.l05.proportional_cylinder_height",
+    "uae.g11.unified.u07.l05.continuous_decay_infer",
+    "uae.g11.unified.u07.l05.mixed_exponential_crossing",
+    "uae.g11.unified.u07.l05.log_scale_model",
+    "uae.g11.unified.u07.l05.ph_ratio_amount",
+    "uae.g11.unified.u07.l05.half_life_delay_fraction",
+    "uae.g11.unified.u07.l05.cooling_ambient",
+    "uae.g11.unified.u07.l05.signed_logistic_inversion",
+    "uae.g11.unified.u07.l05.factored_polynomial_value",
+    "uae.g11.unified.u07.l05.rational_absolute_end",
+    "uae.g11.unified.u07.l05.adjacency_probability",
+    "uae.g11.unified.u07.l05.quadratic_log_interval",
+    "uae.g11.unified.u04.l01.monomial_exact"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
@@ -1214,15 +1446,15 @@
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs",
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046RemainingAssessmentTests.cs"
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
-    "Related unit review pages have been visually reviewed and lesson-specific items mapped; previously recorded body annotations, visual requirements and atomic denominator still require final reconciliation.",
-    "524/619 source actions have candidate exact companions; 30 explicitly teacher-reviewed open actions; 65 actions still require eligible digital/atomic assessment reconciliation. No false closure.",
-    "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
+    "All 619 recorded source actions have a candidate assessment route: 580 with exact companions and 39 teacher-only; remaining atomic source denominator and visual/Practice verification still require evidence. Runtime tests not executed.",
+    "Reconcile source inventory and visual parity against prior page evidence; write remaining source/renderer coverage tests before READY_FOR_STAGE_D."
   ],
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-teacher-rubric.json",
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-elements.json",
