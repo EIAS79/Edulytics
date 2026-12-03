@@ -1571,6 +1571,2073 @@
       ],
       "teacherReview": true,
       "families": []
+    },
+    {
+      "id": "ADV-Q1",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (2^3)^x·2^(1) = 2^(1x+(7)).",
+      "answer": "x=3",
+      "steps": [
+        "اكتب الطرفين على الأساس 2.",
+        "ساوِ الأسين: 3x+(1)=1x+(7).",
+        "x=(7−(1))/(3−(1))=3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q2",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (3^2)^x·3^(-1) = 3^(1x+(5)).",
+      "answer": "x=6",
+      "steps": [
+        "اكتب الطرفين على الأساس 3.",
+        "ساوِ الأسين: 2x+(-1)=1x+(5).",
+        "x=(5−(-1))/(2−(1))=6."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q3",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (5^2)^x·5^(1) = 5^(-1x+(1)).",
+      "answer": "x=0",
+      "steps": [
+        "اكتب الطرفين على الأساس 5.",
+        "ساوِ الأسين: 2x+(1)=-1x+(1).",
+        "x=(1−(1))/(2−(-1))=0."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q4",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (4^2)^x·4^(-2) = 4^(3x+(-8)).",
+      "answer": "x=6",
+      "steps": [
+        "اكتب الطرفين على الأساس 4.",
+        "ساوِ الأسين: 2x+(-2)=3x+(-8).",
+        "x=(-8−(-2))/(2−(3))=6."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q5",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (2^-3)^x·2^(2) = 2^(1x+(-10)).",
+      "answer": "x=3",
+      "steps": [
+        "اكتب الطرفين على الأساس 2.",
+        "ساوِ الأسين: -3x+(2)=1x+(-10).",
+        "x=(-10−(2))/(-3−(1))=3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q6",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (3^1)^x·3^(4) = 3^(2x+(7)).",
+      "answer": "x=-3",
+      "steps": [
+        "اكتب الطرفين على الأساس 3.",
+        "ساوِ الأسين: 1x+(4)=2x+(7).",
+        "x=(7−(4))/(1−(2))=-3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q7",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (5^2)^x·5^(3) = 5^(-1x+(12)).",
+      "answer": "x=3",
+      "steps": [
+        "اكتب الطرفين على الأساس 5.",
+        "ساوِ الأسين: 2x+(3)=-1x+(12).",
+        "x=(12−(3))/(2−(-1))=3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q8",
+      "topic": "معادلات أسية متكافئة",
+      "prompt": "حل (2^-2)^x·2^(1) = 2^(-1x+(-3)).",
+      "answer": "x=4",
+      "steps": [
+        "اكتب الطرفين على الأساس 2.",
+        "ساوِ الأسين: -2x+(1)=-1x+(-3).",
+        "x=(-3−(1))/(-2−(-1))=4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q9",
+      "topic": "تقاطع نموذجين أسيين",
+      "prompt": "يتغير نموذجان افتراضيان وفق A(t)=12·2^t وB(t)=96·(1/2)^t. متى يتساويان؟",
+      "answer": "t=1.5",
+      "steps": [
+        "2^(2t)=8.",
+        "2t=3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q10",
+      "topic": "النمو المتقطع والمستمر",
+      "prompt": "رصيد افتراضي 1000 وحدة؛ النموذج الأول 1000(1.05)^t والثاني 1000e^(0.05t). (أ) اكتب القيم بعد 3 سنوات؛ (ب) أوجد زمن بلوغ 1500 لكل نموذج؛ (ج) قارن النموذجين عند t>0.",
+      "answer": "أ) 1157.625، 1161.83424؛ ب) 8.31039، 8.1093 سنة؛ ج) المستمر أكبر.",
+      "steps": [
+        "عوض t=3 في كل صيغة.",
+        "اعزل عامل النمو وخذ ln.",
+        "ln(1.05)<0.05، لذلك المستمر أكبر."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q11",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₃ x=4 في ℝ.",
+      "answer": "x=81",
+      "steps": [
+        "x=3⁴=81."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q12",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₅ x=−2 في ℝ.",
+      "answer": "x=1/25",
+      "steps": [
+        "x=5⁻²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q13",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₂(−x)=log₂(−4) في ℝ.",
+      "answer": "لا حل حقيقي",
+      "steps": [
+        "الطرف الأيمن غير معرف في الأعداد الحقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q14",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₂(3x−2)=4 في ℝ.",
+      "answer": "x=6",
+      "steps": [
+        "3x−2=16؛ x=6 ويحقق المجال."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q15",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₃(2x+1)=2 في ℝ.",
+      "answer": "x=4",
+      "steps": [
+        "2x+1=9."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q16",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₄ x=3/2 في ℝ.",
+      "answer": "x=8",
+      "steps": [
+        "x=4^(3/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q17",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل ln x=−3 في ℝ.",
+      "answer": "x=e⁻³",
+      "steps": [
+        "ارفع e للأسين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q18",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₉ x=1/2 في ℝ.",
+      "answer": "x=3",
+      "steps": [
+        "x=√9."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q19",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₂ x=−5 في ℝ.",
+      "answer": "x=1/32",
+      "steps": [
+        "x=2⁻⁵."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q20",
+      "topic": "معادلات لوغاريتمية",
+      "prompt": "حل log₂(x⁴)=8 في ℝ.",
+      "answer": "x=−4 أو 4",
+      "steps": [
+        "x⁴=256؛ كلا الجذرين يحقق x⁴>0."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q21",
+      "topic": "عكس نموذج",
+      "prompt": "في النموذج الرياضي المجرد y=6+2log₁₀ x، أوجد x عندما y=12.",
+      "answer": "x=1000",
+      "steps": [
+        "log₁₀ x=3.",
+        "x=10³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q22",
+      "topic": "خاصية تساوي اللوغاريتمات",
+      "prompt": "حل log₂(x²−1)=log₂ 8 مع مراعاة المجال.",
+      "answer": "x=±3",
+      "steps": [
+        "x²−1=8؛ x²=9.",
+        "تحقق من موجبية كل حجة عند الحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q23",
+      "topic": "خاصية تساوي اللوغاريتمات",
+      "prompt": "حل log₅(x²+7)=log₅ 32 مع مراعاة المجال.",
+      "answer": "x=±5",
+      "steps": [
+        "x²+7=32.",
+        "تحقق من موجبية كل حجة عند الحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q24",
+      "topic": "خاصية تساوي اللوغاريتمات",
+      "prompt": "حل log₃(x⁴−1)=log₃ 80 مع مراعاة المجال.",
+      "answer": "x=±3",
+      "steps": [
+        "x⁴=81.",
+        "تحقق من موجبية كل حجة عند الحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q25",
+      "topic": "خاصية تساوي اللوغاريتمات",
+      "prompt": "حل log₂(x+5)=log₂ x+log₂ 2 مع مراعاة المجال.",
+      "answer": "x=5",
+      "steps": [
+        "x>0؛ x+5=2x.",
+        "تحقق من موجبية كل حجة عند الحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q26",
+      "topic": "خاصية تساوي اللوغاريتمات",
+      "prompt": "حل log₃(x−1)+log₃ 2=log₃(x+3) مع مراعاة المجال.",
+      "answer": "x=5",
+      "steps": [
+        "x>1؛ 2(x−1)=x+3.",
+        "تحقق من موجبية كل حجة عند الحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q27",
+      "topic": "خاصية تساوي اللوغاريتمات",
+      "prompt": "حل log₅(x+4)−log₅ 2=log₅(x−2) مع مراعاة المجال.",
+      "answer": "x=8",
+      "steps": [
+        "x>2؛ x+4=2(x−2).",
+        "تحقق من موجبية كل حجة عند الحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q28",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 2^(3x+(0))=19، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 19/ln 2−(0))/3≈1.41598",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "3x+(0)=ln 19/ln 2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q29",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 3^(2x+(1))=23، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 23/ln 3−(1))/2≈0.92702",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "2x+(1)=ln 23/ln 3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q30",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 5^(1x+(-2))=7، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 7/ln 5−(-2))/1≈3.20906",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "1x+(-2)=ln 7/ln 5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q31",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 4^(-1x+(2))=3، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 3/ln 4−(2))/-1≈1.20752",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "-1x+(2)=ln 3/ln 4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q32",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 7^(2x+(0))=13، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 13/ln 7−(0))/2≈0.65906",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "2x+(0)=ln 13/ln 7."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q33",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 2^(-3x+(1))=5، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 5/ln 2−(1))/-3≈-0.44064",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "-3x+(1)=ln 5/ln 2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q34",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 10^(1x+(3))=26، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 26/ln 10−(3))/1≈-1.58503",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "1x+(3)=ln 26/ln 10."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q35",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل e^(2x+(-1))=9، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 9/ln e−(-1))/2≈1.59861",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "2x+(-1)=ln 9/ln e."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q36",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 3^(-2x+(2))=11، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 11/ln 3−(2))/-2≈-0.09133",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "-2x+(2)=ln 11/ln 3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q37",
+      "topic": "حل أسي باللوغاريتم",
+      "prompt": "حل 5^(3x+(-4))=12، واكتب قيمة تقريبية.",
+      "answer": "x=(ln 12/ln 5−(-4))/3≈1.84799",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للطرفين.",
+        "3x+(-4)=ln 12/ln 5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q38",
+      "topic": "نمو أسي مجرد",
+      "prompt": "تتغير كمية رياضية افتراضية وفق N(t)=40·2^t. (أ) متى تبلغ 640؟ (ب) متى تبلغ 5000؟",
+      "answer": "أ) 4؛ ب) log₂125≈6.96578.",
+      "steps": [
+        "اقسم القيمة المطلوبة على 40.",
+        "استخدم لوغاريتم الأساس 2."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q39",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 2^(1x+(1))=3^(2x+(1))، واكتب قيمة تقريبية.",
+      "answer": "x=(1ln 3−(1)ln 2)/(1ln 2−2ln 3)≈-0.26958",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(1x+(1))ln 2=(2x+(1))ln 3.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q40",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 3^(2x+(-1))=5^(1x+(2))، واكتب قيمة تقريبية.",
+      "answer": "x=(2ln 5−(-1)ln 3)/(2ln 3−1ln 5)≈7.34533",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(2x+(-1))ln 3=(1x+(2))ln 5.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q41",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 5^(1x+(3))=2^(2x+(-1))، واكتب قيمة تقريبية.",
+      "answer": "x=(-1ln 2−(3)ln 5)/(1ln 5−2ln 2)≈-24.74399",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(1x+(3))ln 5=(2x+(-1))ln 2.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q42",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 2^(-1x+(3))=7^(1x+(0))، واكتب قيمة تقريبية.",
+      "answer": "x=(0ln 7−(3)ln 2)/(-1ln 2−1ln 7)≈0.78795",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(-1x+(3))ln 2=(1x+(0))ln 7.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q43",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 4^(1x+(-2))=3^(2x+(3))، واكتب قيمة تقريبية.",
+      "answer": "x=(3ln 3−(-2)ln 4)/(1ln 4−2ln 3)≈-7.48329",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(1x+(-2))ln 4=(2x+(3))ln 3.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q44",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 3^(2x+(1))=2^(-1x+(4))، واكتب قيمة تقريبية.",
+      "answer": "x=(4ln 2−(1)ln 3)/(2ln 3−-1ln 2)≈0.57916",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(2x+(1))ln 3=(-1x+(4))ln 2.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q45",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 7^(1x+(2))=5^(1x+(-1))، واكتب قيمة تقريبية.",
+      "answer": "x=(-1ln 5−(2)ln 7)/(1ln 7−1ln 5)≈-16.34981",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(1x+(2))ln 7=(1x+(-1))ln 5.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q46",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 2^(3x+(-2))=5^(1x+(1))، واكتب قيمة تقريبية.",
+      "answer": "x=(1ln 5−(-2)ln 2)/(3ln 2−1ln 5)≈6.37385",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(3x+(-2))ln 2=(1x+(1))ln 5.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q47",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 5^(-2x+(1))=3^(1x+(2))، واكتب قيمة تقريبية.",
+      "answer": "x=(2ln 3−(1)ln 5)/(-2ln 5−1ln 3)≈-0.13614",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(-2x+(1))ln 5=(1x+(2))ln 3.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q48",
+      "topic": "أساسات مختلفة",
+      "prompt": "حل 3^(1x+(0))=7^(-1x+(2))، واكتب قيمة تقريبية.",
+      "answer": "x=(2ln 7−(0)ln 3)/(1ln 3−-1ln 7)≈1.2783",
+      "steps": [
+        "خذ ln للطرفين.",
+        "(1x+(0))ln 3=(-1x+(2))ln 7.",
+        "اجمع حدود x ثم اقسم على معامله."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q49",
+      "topic": "نموذج السطوع",
+      "prompt": "في مقياس مجرد، Δm=−2.5log₁₀(B₁/B₂). (أ) احسب فرق المقدار لنسبة سطوع 100؛ (ب) أوجد النسبة لفرق −2.5؛ (ج) رتب ثلاثة أجسام بنسب 1 و10 و100 من حيث السطوع.",
+      "answer": "أ) −5؛ ب) 10؛ ج) 100 ثم 10 ثم 1.",
+      "steps": [
+        "طبق تعريف المقياس.",
+        "اعكس اللوغاريتم بقوة للعدد 10.",
+        "السطوع الأكبر يعطي مقدارًا أصغر."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q50",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 1e^(2x)+(1)e^(1x)+(-2)=0 في ℝ.",
+      "answer": "ln(1)/1",
+      "steps": [
+        "ضع u=e^(1x)>0.",
+        "حل 1(u−(1))(u−(-2))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q51",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 1e^(2x)+(-7)e^(1x)+(10)=0 في ℝ.",
+      "answer": "ln(2)/1 أو ln(5)/1",
+      "steps": [
+        "ضع u=e^(1x)>0.",
+        "حل 1(u−(2))(u−(5))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q52",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 1e^(2x)+(6)e^(1x)+(8)=0 في ℝ.",
+      "answer": "لا حل حقيقي",
+      "steps": [
+        "ضع u=e^(1x)>0.",
+        "حل 1(u−(-2))(u−(-4))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q53",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 2e^(4x)+(4)e^(2x)+(-6)=0 في ℝ.",
+      "answer": "ln(1)/2",
+      "steps": [
+        "ضع u=e^(2x)>0.",
+        "حل 2(u−(1))(u−(-3))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q54",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 3e^(2x)+(0)e^(1x)+(-12)=0 في ℝ.",
+      "answer": "ln(2)/1",
+      "steps": [
+        "ضع u=e^(1x)>0.",
+        "حل 3(u−(2))(u−(-2))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q55",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 1e^(4x)+(-7)e^(2x)+(12)=0 في ℝ.",
+      "answer": "ln(3)/2 أو ln(4)/2",
+      "steps": [
+        "ضع u=e^(2x)>0.",
+        "حل 1(u−(3))(u−(4))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q56",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 1e^(8x)+(-1)e^(4x)+(-2)=0 في ℝ.",
+      "answer": "ln(2)/4",
+      "steps": [
+        "ضع u=e^(4x)>0.",
+        "حل 1(u−(2))(u−(-1))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q57",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 2e^(3x)+(2)+(-12)e^(−3x)=0 في ℝ.",
+      "answer": "ln(2)/3",
+      "steps": [
+        "اضرب في e^(3x)>0.",
+        "ضع u=e^(3x)>0.",
+        "حل 2(u−(2))(u−(-3))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q58",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 1e^(1x)+(-2)+(-8)e^(−1x)=0 في ℝ.",
+      "answer": "ln(4)/1",
+      "steps": [
+        "اضرب في e^(1x)>0.",
+        "ضع u=e^(1x)>0.",
+        "حل 1(u−(4))(u−(-2))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q59",
+      "topic": "تعويض أسي تربيعي",
+      "prompt": "حل 2e^(1x)+(-8)+(6)e^(−1x)=0 في ℝ.",
+      "answer": "ln(1)/1 أو ln(3)/1",
+      "steps": [
+        "اضرب في e^(1x)>0.",
+        "ضع u=e^(1x)>0.",
+        "حل 2(u−(1))(u−(3))=0.",
+        "ارفض الجذور غير الموجبة ثم اعكس اللوغاريتم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q60",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₂ x+log₂(x−2)=3 في ℝ.",
+      "answer": "x=4",
+      "steps": [
+        "x>2؛ x(x−2)=8؛ الجذران 4 و−2.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q61",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₃(x−1)+log₃(x+1)=2 في ℝ.",
+      "answer": "x=√10",
+      "steps": [
+        "x>1؛ x²−1=9.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q62",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₅(x+3)+log₅ 2=log₅ 14 في ℝ.",
+      "answer": "x=4",
+      "steps": [
+        "2(x+3)=14.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q63",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₃ x=log₃(−x²) في ℝ.",
+      "answer": "لا حل حقيقي",
+      "steps": [
+        "الحجة −x² ليست موجبة لأي x.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q64",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₂((x−1)²/(x+1)²)=2 في ℝ.",
+      "answer": "x=−3 أو −1/3",
+      "steps": [
+        "x≠±1؛ (x−1)/(x+1)=±2.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q65",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₃(x+2)−log₃(x−2)=1 في ℝ.",
+      "answer": "x=4",
+      "steps": [
+        "x>2؛ (x+2)/(x−2)=3.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q66",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₂(2x−1)−log₂(x+1)=0 في ℝ.",
+      "answer": "x=2",
+      "steps": [
+        "x>1/2؛ 2x−1=x+1.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q67",
+      "topic": "خصائص حاصل الضرب والقسمة",
+      "prompt": "حل log₅(x−2)+log₅(1−x)=1 في ℝ.",
+      "answer": "لا حل حقيقي",
+      "steps": [
+        "المجال يتطلب x>2 وx<1 معًا.",
+        "لا تقبل حلًا خارج مجال الحجج الأصلية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q68",
+      "topic": "مقياس لوغاريتمي مجرد",
+      "prompt": "في نموذج رياضي L=10log₁₀(I/I₀): (أ) أوجد I/I₀ إذا L=60؛ (ب) أوجد L عند جمع 100 كمية مستقلة متساوية، كل منها نسبتها 10⁴؛ (ج) كم فرق L بين نسبة 10⁷ ونسبة 10⁵؟",
+      "answer": "أ) 10⁶؛ ب) 60؛ ج) 20.",
+      "steps": [
+        "I/I₀=10^(L/10).",
+        "اجمع النسب أولًا؛ 100×10⁴=10⁶.",
+        "10log₁₀(10⁷/10⁵)=20."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q69",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₂(x−4)=log₂(x−1) مع فحص المجال الأصلي.",
+      "answer": "لا حل",
+      "steps": [
+        "x>4؛ المساواة تعطي −4=−1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q70",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₅(x−2)=log₅(2−x) مع فحص المجال الأصلي.",
+      "answer": "لا حل",
+      "steps": [
+        "المجال فارغ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q71",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₃ x=2−log₃(x−8) مع فحص المجال الأصلي.",
+      "answer": "x=9",
+      "steps": [
+        "x>8؛ x(x−8)=9؛ الجذران 9 و−1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q72",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₂(3x−5)=log₂(x+1) مع فحص المجال الأصلي.",
+      "answer": "x=3",
+      "steps": [
+        "x>5/3؛ 3x−5=x+1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q73",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₃(3x)−1=−log₃ x مع فحص المجال الأصلي.",
+      "answer": "x=1",
+      "steps": [
+        "x>0؛ log₃ x=−log₃ x."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q74",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₅(x−4)=log₅(2x+1) مع فحص المجال الأصلي.",
+      "answer": "لا حل",
+      "steps": [
+        "x>4؛ الجذر الجبري −5 مرفوض."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q75",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₂(123x−456)=log₂(3x+24) مع فحص المجال الأصلي.",
+      "answer": "x=4",
+      "steps": [
+        "123x−456=3x+24؛ الحجتان 36."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q76",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log_(1/2) x=log_(1/4) 16 مع فحص المجال الأصلي.",
+      "answer": "x=4",
+      "steps": [
+        "(1/4)^−2=16؛ (1/2)^−2=4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q77",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₁₀ x=2−log₁₀(10x+40) مع فحص المجال الأصلي.",
+      "answer": "x=−2+√14",
+      "steps": [
+        "x>0؛ 10x²+40x=100؛ x²+4x−10=0."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q78",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₅(x²)=log₅(5x) مع فحص المجال الأصلي.",
+      "answer": "x=5",
+      "steps": [
+        "x>0؛ x²=5x؛ استبعد الصفر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q79",
+      "topic": "الحلول الدخيلة والمجال",
+      "prompt": "حل log₂ x+log₂(5−6/x)=log₂(2x−1) مع فحص المجال الأصلي.",
+      "answer": "x=5/3",
+      "steps": [
+        "x>6/5؛ 5x−6=2x−1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q80",
+      "topic": "النمو المستمر",
+      "prompt": "كمية افتراضية تبدأ بـ80 وتصبح 160 بعد 4 وحدات زمن. (أ) أوجد النموذج A=80e^(kt)؛ (ب) متى تبلغ 640؟",
+      "answer": "أ) k=ln2/4؛ ب) t=12.",
+      "steps": [
+        "e^(4k)=2.",
+        "640/80=8=2³."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q81",
+      "topic": "الاضمحلال المستمر",
+      "prompt": "كمية افتراضية تبدأ بـ270 وتصبح 90 بعد 3 وحدات زمن. (أ) أوجد النموذج؛ (ب) متى تبلغ 10؟",
+      "answer": "أ) A=270·3^(−t/3)؛ ب) t=9.",
+      "steps": [
+        "90/270=1/3.",
+        "10/270=1/27=3⁻³."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q82",
+      "topic": "عكس اللوغاريتم",
+      "prompt": "حل log₁₀₀ x=3/2.",
+      "answer": "x=1000",
+      "steps": [
+        "أعد كتابة المعادلة في الصورة الأسية.",
+        "تحقق من أن الحجة موجبة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q83",
+      "topic": "عكس اللوغاريتم",
+      "prompt": "حل log_(e²) x=3.",
+      "answer": "x=e⁶",
+      "steps": [
+        "أعد كتابة المعادلة في الصورة الأسية.",
+        "تحقق من أن الحجة موجبة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q84",
+      "topic": "عكس اللوغاريتم",
+      "prompt": "حل log_(1/2) x=−4.",
+      "answer": "x=16",
+      "steps": [
+        "أعد كتابة المعادلة في الصورة الأسية.",
+        "تحقق من أن الحجة موجبة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q85",
+      "topic": "عكس اللوغاريتم",
+      "prompt": "حل log₃(2x−1)=4.",
+      "answer": "x=41",
+      "steps": [
+        "أعد كتابة المعادلة في الصورة الأسية.",
+        "تحقق من أن الحجة موجبة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q86",
+      "topic": "مقياس pH الرياضي",
+      "prompt": "في نموذج حسابي pH=−log₁₀ h مع h>0: (أ) أوجد h إذا pH=3؛ (ب) إذا pH=8؛ (ج) احسب نسبة h للقيمتين؛ (د) إذا تضاعفت h فما تغير pH؟",
+      "answer": "أ) 10⁻³؛ ب) 10⁻⁸؛ ج) 10⁵؛ د) ينخفض بمقدار log₁₀2≈0.30103.",
+      "steps": [
+        "h=10^(−pH).",
+        "استخدم القسمة لحساب النسبة.",
+        "−log₁₀(2h)=−log₁₀h−log₁₀2."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q87",
+      "topic": "الحل البياني",
+      "prompt": "ارسم y=x² وy=2^x في النافذة −2≤x≤5، وقدر جميع نقاط التقاطع فيها.",
+      "answer": "x≈−0.76666، 2، 4.",
+      "steps": [
+        "استخدم جدول قيم أو رسم المنحنيين.",
+        "تحقق من x=2 و4 بالتعويض، وقدر الجذر السالب.",
+        "لا تستنتج عدد الجذور من الرسم وحده خارج النافذة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q88",
+      "topic": "الحل البياني",
+      "prompt": "ارسم y=log₂ x وy=log₄ x، وحدد نقطة تقاطعهما جبريًا.",
+      "answer": "(1,0)",
+      "steps": [
+        "x>0.",
+        "ln x/ln2=ln x/(2ln2) ⇒ ln x=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q89",
+      "topic": "الحل البياني",
+      "prompt": "ارسم y=2^x وy=x·4^x على 0≤x≤2، وقدر x عند التقاطع.",
+      "answer": "x≈0.64119",
+      "steps": [
+        "x·2^x=1.",
+        "الدالة x·2^x متزايدة على x≥0، فتقاطع واحد.",
+        "استخدم تنصيف المجال أو الرسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q90",
+      "topic": "الحل البياني",
+      "prompt": "حل log_x 3=log₃ x مع x>0 وx≠1، وفسر التقاطعات.",
+      "answer": "x=3 أو 1/3",
+      "steps": [
+        "ضع u=log₃ x≠0.",
+        "1/u=u ⇒ u²=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q91",
+      "topic": "نصف العمر كنموذج مجرد",
+      "prompt": "كمية A نصف عمرها 3 وكمية B نصف عمرها 5، وكل منهما تبدأ بـ100 وحدة. (أ) اكتب الصيغتين؛ (ب) متى تبلغ كل كمية 12.5؟",
+      "answer": "أ) A=100·2^(−t/3)، B=100·2^(−t/5)؛ ب) 9 و15.",
+      "steps": [
+        "استخدم A=A₀·2^(−t/T).",
+        "12.5/100=1/8=2⁻³."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q92",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 8 < 2^(1x+(0)) < 32.",
+      "answer": "x∈(3، 5) (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على 1ln(2)؛ حافظ على الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q93",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 3 ≤ 3^(2x+(1)) < 243.",
+      "answer": "x∈[0، 2) (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على 2ln(3)؛ حافظ على الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q94",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 0.015625 < 4^(-1x+(0)) ≤ 0.25.",
+      "answer": "x∈[1، 3) (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على -1ln(4)؛ اعكس الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q95",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 0.0625 ≤ 0.5^(1x+(0)) ≤ 0.5.",
+      "answer": "x∈[1، 4] (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على 1ln(0.5)؛ اعكس الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q96",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 25 < 5^(1x+(2)) ≤ 625.",
+      "answer": "x∈(0، 2] (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على 1ln(5)؛ حافظ على الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q97",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 0.0625 ≤ 2^(-2x+(0)) < 4.",
+      "answer": "x∈(-1، 2] (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على -2ln(2)؛ اعكس الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q98",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 7 < 3^(1x+(0)) ≤ 50.",
+      "answer": "x∈(1.77124، 3.56088] (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على 1ln(3)؛ حافظ على الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q99",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 3 ≤ 10^(2x+(-1)) < 77.",
+      "answer": "x∈[0.73856، 1.44325) (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على 2ln(10)؛ حافظ على الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q100",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 0.01 < 0.25^(1x+(0)) < 0.2.",
+      "answer": "x∈(1.16096، 3.32193) (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على 1ln(0.25)؛ اعكس الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q101",
+      "topic": "متباينة أسية مركبة",
+      "prompt": "حل 2 ≤ e^(-1x+(2)) ≤ 9.",
+      "answer": "x∈[-0.19722، 1.30685] (الحدود تقريبية إن لم تكن دقيقة).",
+      "steps": [
+        "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
+        "اعزل x بقسمة المتباينة على -1ln(e)؛ اعكس الاتجاه.",
+        "انتبه إلى شمول الحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q102",
+      "topic": "نموذج درجة حرارة مجرد",
+      "prompt": "نموذج رياضي لجسم غير حي T(t)=20+60e^(−0.2t). (أ) أوجد T(0)؛ (ب) متى T=35؟ (ج) ما القيمة الحدية؟",
+      "answer": "أ) 80؛ ب) 5ln4≈6.93147؛ ج) 20.",
+      "steps": [
+        "عوض t=0.",
+        "15=60e^(−0.2t)؛ خذ ln.",
+        "e^(−0.2t)→0."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q103",
+      "topic": "النمو اللوجستي",
+      "prompt": "نموذج مجرد N(t)=100/(1+9e^(−t)). (أ) أوجد N(0)؛ (ب) متى N=50؟ (ج) ما النهاية عندما t→∞؟",
+      "answer": "أ) 10؛ ب) t=ln9؛ ج) 100.",
+      "steps": [
+        "عوض صفرًا.",
+        "50=100/(1+9e^(−t)) ⇒ 9e^(−t)=1.",
+        "المقام يقترب من 1."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q104",
+      "topic": "عكس نموذج لوجستي",
+      "prompt": "حل 40=120/(1+8e^(−t)).",
+      "answer": "t=ln4",
+      "steps": [
+        "1+8e^(−t)=3؛ e^(−t)=1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q105",
+      "topic": "عكس نموذج لوجستي",
+      "prompt": "أوجد L إذا 30=L/(1+4e^(−ln2)).",
+      "answer": "L=90",
+      "steps": [
+        "e^(−ln2)=1/2؛ المقام=3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q106",
+      "topic": "عكس نموذج لوجستي",
+      "prompt": "حل 25=100/(1+12e^(−2t)).",
+      "answer": "t=ln4/2",
+      "steps": [
+        "12e^(−2t)=3؛ e^(−2t)=1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q107",
+      "topic": "عكس نموذج لوجستي",
+      "prompt": "حل 60=180/(1+10e^(−0.5t)).",
+      "answer": "t=2ln5",
+      "steps": [
+        "10e^(−0.5t)=2؛ e^(−0.5t)=1/5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q108",
+      "topic": "تعويض أسي",
+      "prompt": "حل e^(4x)−5e^(2x)+4=0.",
+      "answer": "x=0 أو ln2",
+      "steps": [
+        "u=e^(2x)>0.",
+        "(u−1)(u−4)=0؛ x=ln u/2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q109",
+      "topic": "نسبة تعابير أسية",
+      "prompt": "حل (e^x+e^(−x))/(e^x−e^(−x))=3.",
+      "answer": "x=ln2/2",
+      "steps": [
+        "x≠0.",
+        "اضرب في e^x: (e^(2x)+1)/(e^(2x)−1)=3.",
+        "e^(2x)=2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q110",
+      "topic": "نسبة لوغاريتمات",
+      "prompt": "حل log₂ x/log₂ 4=3.",
+      "answer": "x=64",
+      "steps": [
+        "x>0 والمقام=2.",
+        "log₂ x=6."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q111",
+      "topic": "نسبة تعابير أسية",
+      "prompt": "حل (e^x−e^(−x))/(e^x+e^(−x))=1/2.",
+      "answer": "x=ln3/2",
+      "steps": [
+        "المقام موجب.",
+        "ضع u=e^(2x)؛ (u−1)/(u+1)=1/2 ⇒ u=3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q112",
+      "topic": "نموذج محدود وتمثيل بياني",
+      "prompt": "لنموذج مجرد F(t)=90/(1+8e^(−t))، t≥0: (أ) ارسم F؛ (ب) أوجد خط التقارب؛ (ج) متى تتجاوز F العدد 45؟",
+      "answer": "أ) منحنى متزايد يبدأ عند 10؛ ب) y=90؛ ج) t>ln8.",
+      "steps": [
+        "احسب F(0)=10 ثم نقاطًا إضافية.",
+        "e^(−t)→0.",
+        "90/(1+8e^(−t))>45 ⇒ 8e^(−t)<1."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q113",
+      "topic": "التفكير الناقد",
+      "prompt": "هل يمكن تحديد حد أعلى ثابت لعدد الجذور الدخيلة في كل معادلة لوغاريتمية؟ فسّر بمثال عام.",
+      "answer": "لا؛ يمكن بناء كثير حدود بأي درجة بجذور خارج المجال.",
+      "steps": [
+        "مثلًا log₂(x)=log₂(x+∏(x+k)) حيث k من 1 إلى n.",
+        "مساواة الحجج تولد n جذور سالبة، وكلها خارج x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q114",
+      "topic": "هوية لوغاريتمية",
+      "prompt": "أنشئ معادلة لوغاريتمية لها عدد غير منته من الحلول، وحدد المجال.",
+      "answer": "log₃(x²)=2log₃ x، لجميع x>0.",
+      "steps": [
+        "استخدم خاصية القوى داخل المجال المشترك."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q115",
+      "topic": "نمو مركب مجرد",
+      "prompt": "رصيد افتراضي ينمو بنسبة 1% شهريًا. أوجد أقل عدد صحيح من الأشهر ليصبح ثلاثة أمثال البداية.",
+      "answer": "111 شهرًا",
+      "steps": [
+        "(1.01)^n≥3.",
+        "n≥ln3/ln1.01؛ قرّب للأعلى."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q116",
+      "topic": "تغيير الأساس",
+      "prompt": "حل log₂ x+log₄ x+log₈ x=11.",
+      "answer": "x=64",
+      "steps": [
+        "ضع u=log₂ x.",
+        "u+u/2+u/3=11 ⇒ u=6."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q117",
+      "topic": "مجالات مختلفة",
+      "prompt": "هل log₂(x²−4)=log₂(x−2)+log₂(x+2) لكل x حيث الطرف الأيسر معرف؟",
+      "answer": "لا؛ مجال الأيسر x<−2 أو x>2، ومجال الأيمن x>2؛ التساوي على المجال المشترك فقط.",
+      "steps": [
+        "افحص حجة الطرف الأيسر وكل حجة يمينًا مستقلًا."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q118",
+      "topic": "عكس النموذج اللوجستي",
+      "prompt": "اعزل t في y=L/(1+Ae^(−kt)) حيث A,k,L>0 و0<y<L.",
+      "answer": "t=(1/k)ln(Ay/(L−y))",
+      "steps": [
+        "L/y−1=Ae^(−kt).",
+        "e^(−kt)=(L−y)/(Ay).",
+        "خذ ln ثم اضرب في −1/k."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q119",
+      "topic": "مراجعة اللوغاريتم",
+      "prompt": "أوجد log₅125 دون آلة حاسبة.",
+      "answer": "3",
+      "steps": [
+        "اكتب الحجة قوة للأساس."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q120",
+      "topic": "مراجعة اللوغاريتم",
+      "prompt": "أوجد log₂(1/16) دون آلة حاسبة.",
+      "answer": "−4",
+      "steps": [
+        "اكتب الحجة قوة للأساس."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q121",
+      "topic": "مراجعة اللوغاريتم",
+      "prompt": "أوجد log₉27 دون آلة حاسبة.",
+      "answer": "3/2",
+      "steps": [
+        "اكتب الحجة قوة للأساس."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q122",
+      "topic": "مراجعة مقياس لوغاريتمي",
+      "prompt": "في مقياس رياضي L=10log₁₀ R: (أ) أوجد L عندما R=10⁴؛ (ب) أوجد R عندما L=70؛ (ج) ما فرق L إذا زادت R عشر مرات؟",
+      "answer": "أ) 40؛ ب) 10⁷؛ ج) 10.",
+      "steps": [
+        "طبق تعريف النموذج؛ اعكسه بقوة 10."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q123",
+      "topic": "مراجعة كثيرات الحدود",
+      "prompt": "للدالة f(x)=(x+2)(x−1)²: (أ) اكتب السلوك الطرفي؛ (ب) حدد الأصفار وتعددها؛ (ج) احسب نقطتين إضافيتين؛ (د) ارسم منحنى تقريبيًا.",
+      "answer": "أ) −∞ يسارًا و+∞ يمينًا؛ ب) −2 (1)، 1 (2)؛ ج) f(0)=2، f(2)=4؛ د) يقطع عند −2 ويمس عند 1.",
+      "steps": [
+        "حدد الدرجة ومعامل الحد الرئيس.",
+        "استخرج الأصفار من العوامل وتعددها.",
+        "عوض قيمًا غير الأصفار، ثم ارسم مع مراعاة السلوك الطرفي."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q124",
+      "topic": "مراجعة كثيرات الحدود",
+      "prompt": "للدالة f(x)=−(x−3)(x+1)(x−2): (أ) اكتب السلوك الطرفي؛ (ب) حدد الأصفار وتعددها؛ (ج) احسب نقطتين إضافيتين؛ (د) ارسم منحنى تقريبيًا.",
+      "answer": "أ)  +∞ يسارًا و−∞ يمينًا؛ ب) −1،2،3 (كل منها 1)؛ ج) f(0)=−6، f(1)=−4؛ د) يقطع المحور عند كل صفر.",
+      "steps": [
+        "حدد الدرجة ومعامل الحد الرئيس.",
+        "استخرج الأصفار من العوامل وتعددها.",
+        "عوض قيمًا غير الأصفار، ثم ارسم مع مراعاة السلوك الطرفي."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q125",
+      "topic": "مراجعة كثيرات الحدود",
+      "prompt": "للدالة f(x)=(x²−1)(x−2)²: (أ) اكتب السلوك الطرفي؛ (ب) حدد الأصفار وتعددها؛ (ج) احسب نقطتين إضافيتين؛ (د) ارسم منحنى تقريبيًا.",
+      "answer": "أ) +∞ في الاتجاهين؛ ب) −1،1 (1)، 2 (2)؛ ج) f(0)=−4، f(3)=8؛ د) يقطع عند −1 و1 ويمس عند 2.",
+      "steps": [
+        "حدد الدرجة ومعامل الحد الرئيس.",
+        "استخرج الأصفار من العوامل وتعددها.",
+        "عوض قيمًا غير الأصفار، ثم ارسم مع مراعاة السلوك الطرفي."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-Q126",
+      "topic": "مراجعة المعادلات الجذرية",
+      "prompt": "حل √(x+5)=4.",
+      "answer": "x=11",
+      "steps": [
+        "x+5=16.",
+        "تحقق في الأصل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q127",
+      "topic": "مراجعة المعادلات الجذرية",
+      "prompt": "حل ∛(2x−1)=3.",
+      "answer": "x=14",
+      "steps": [
+        "2x−1=27.",
+        "تحقق في الأصل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q128",
+      "topic": "مراجعة المعادلات الجذرية",
+      "prompt": "حل √(2x+3)=x.",
+      "answer": "x=3",
+      "steps": [
+        "x≥0؛ x²−2x−3=0؛ استبعد −1.",
+        "تحقق في الأصل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q129",
+      "topic": "مراجعة السلوك الطرفي",
+      "prompt": "حدد السلوك الطرفي لـ f(x)=−3x⁵+2x².",
+      "answer": "يسارًا +∞ ويمينًا −∞",
+      "steps": [
+        "يعتمد على درجة الحد الرئيس وإشارته."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q130",
+      "topic": "مراجعة السلوك الطرفي",
+      "prompt": "حدد السلوك الطرفي لـ f(x)=2x⁶−4x.",
+      "answer": "+∞ في الاتجاهين",
+      "steps": [
+        "يعتمد على درجة الحد الرئيس وإشارته."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q131",
+      "topic": "مراجعة السلوك الطرفي",
+      "prompt": "حدد السلوك الطرفي لـ f(x)=−x⁴+7x³.",
+      "answer": "−∞ في الاتجاهين",
+      "steps": [
+        "يعتمد على درجة الحد الرئيس وإشارته."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q132",
+      "topic": "مراجعة التباين والانحراف المعياري",
+      "prompt": "احسب تباين المجتمع والانحراف المعياري للمجموعة 2، 4، 6، 8.",
+      "answer": "المتوسط=5؛ التباين=5؛ الانحراف=2.23607.",
+      "steps": [
+        "احسب المتوسط.",
+        "اجمع مربعات الفروق واقسم على عدد القيم؛ خذ الجذر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q133",
+      "topic": "مراجعة التباين والانحراف المعياري",
+      "prompt": "احسب تباين المجتمع والانحراف المعياري للمجموعة 1، 3، 5، 7، 9.",
+      "answer": "المتوسط=5؛ التباين=8؛ الانحراف=2.82843.",
+      "steps": [
+        "احسب المتوسط.",
+        "اجمع مربعات الفروق واقسم على عدد القيم؛ خذ الجذر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q134",
+      "topic": "مراجعة التباين والانحراف المعياري",
+      "prompt": "احسب تباين المجتمع والانحراف المعياري للمجموعة 4، 4، 6، 10.",
+      "answer": "المتوسط=6؛ التباين=6؛ الانحراف=2.44949.",
+      "steps": [
+        "احسب المتوسط.",
+        "اجمع مربعات الفروق واقسم على عدد القيم؛ خذ الجذر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q135",
+      "topic": "تدريب معياري: احتمال",
+      "prompt": "خمسة أشخاص في صف عشوائي. ما احتمال تجاور شخصين محددين؟",
+      "answer": "2/5",
+      "steps": [
+        "اعتبر الشخصين كتلة واحدة؛ 2·4!/5!=2/5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q136",
+      "topic": "تدريب معياري: تكافؤ",
+      "prompt": "أي معادلة أسية تكافئ log₇ x=−2؟",
+      "answer": "7⁻²=x",
+      "steps": [
+        "log_b x=y ⇔ b^y=x."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q137",
+      "topic": "تدريب معياري: تقريب",
+      "prompt": "حل 7^x=18 إلى أقرب جزء من مئة.",
+      "answer": "x≈1.49",
+      "steps": [
+        "x=ln18/ln7."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-Q138",
+      "topic": "تدريب معياري: مقياس مجرد",
+      "prompt": "إذا كان h₁=10⁻² وh₂=10⁻⁵ في نموذج pH=−log₁₀h، فما نسبة h₁/h₂؟",
+      "answer": "1000",
+      "steps": [
+        "10⁻²/10⁻⁵=10³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q1",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل 2^(3x−1)>2^5، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x>2",
+      "steps": [
+        "3x−1>5.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q2",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل 9^(x+1)≤3^8، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x≤3",
+      "steps": [
+        "3^(2x+2)≤3^8.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q3",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل (1/3)^(2x−1)>(1/3)^5، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x<3",
+      "steps": [
+        "الأساس بين صفر وواحد؛ 2x−1<5.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q4",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل 25^(x−1)≥5^(3x−5)، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x≤3",
+      "steps": [
+        "2x−2≥3x−5.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q5",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل 125^(2x+1)<25^(x+3)، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x<3/4",
+      "steps": [
+        "6x+3<2x+6.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q6",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل 100^(x−2)≥0.01^(2x+1)، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x≥1/3",
+      "steps": [
+        "10^(2x−4)≥10^(−4x−2).",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q7",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل log₂(3x−2)>2، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x>2",
+      "steps": [
+        "3x−2>4.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q8",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل log₃(x+4)≤2، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "−4<x≤5",
+      "steps": [
+        "0<x+4≤9.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q9",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل log_(1/2)(2x−1)≥−2، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "1/2<x≤5/2",
+      "steps": [
+        "0<2x−1≤4؛ اعكس الاتجاه.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q10",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل log₂(x−1)>log₂(5−x)، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "3<x<5",
+      "steps": [
+        "1<x<5؛ x−1>5−x.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q11",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل log_(1/3)(x+2)≤log_(1/3)(2x−1)، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "1/2<x≤3",
+      "steps": [
+        "x+2≥2x−1؛ المجال x>1/2.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-Q12",
+      "topic": "مختبر المتباينات",
+      "prompt": "حل log₂(x²−4)≥log₂ x، ثم مثّل مجموعة الحل على خط الأعداد.",
+      "answer": "x≥(1+√17)/2",
+      "steps": [
+        "المجال x>2؛ x²−x−4≥0.",
+        "حدد المجال؛ ثم ارسم حدود الحل مفتوحة أو مغلقة بحسب المتباينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-ACT1",
+      "topic": "مختبر: المتباينة الأسية جبريًا وبيانيًا",
+      "prompt": "حل 2^(2x)>8^(x−1)، ثم ارسم الطرفين وحدد منطقة تحققها.",
+      "answer": "x<3؛ التقاطع عند (3,64).",
+      "steps": [
+        "2x>3x−3 ⇒ x<3.",
+        "ارسم y=2^(2x) وy=8^(x−1)، وظلل حيث الأول أعلى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-ACT2",
+      "topic": "مختبر: لوغاريتم وثابت",
+      "prompt": "حل log₂(x+2)≤3 جبريًا وبيانيًا.",
+      "answer": "−2<x≤6",
+      "steps": [
+        "0<x+2≤8.",
+        "ارسم y=log₂(x+2) وy=3؛ منطقة الحل تقع يمين خط التقارب x=−2 وحتى نقطة التقاطع x=6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "ADV-LAB-ACT3",
+      "topic": "مختبر: لوغاريتمان",
+      "prompt": "حل log₃(2x+1)>log₃(7−x)، ومثّل بيانيًا.",
+      "answer": "2<x<7",
+      "steps": [
+        "المجال −1/2<x<7.",
+        "2x+1>7−x ⇒ x>2.",
+        "التقاطع عند x=2؛ ظلل منطقة ارتفاع المنحنى الأول."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
     }
   ],
   "sourceLocationDraft": [
@@ -2993,7 +5060,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3004,7 +5071,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3015,7 +5082,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3026,7 +5093,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3037,7 +5104,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3048,7 +5115,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3059,7 +5126,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3070,7 +5137,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3081,7 +5148,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3092,7 +5159,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3103,7 +5170,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3114,7 +5181,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3125,7 +5192,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3136,7 +5203,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3147,7 +5214,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3158,7 +5225,7 @@
       "kind": "body",
       "expected": "same_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3169,7 +5236,7 @@
       "kind": "body",
       "expected": "two_exponential_models",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3180,7 +5247,7 @@
       "kind": "body",
       "expected": "two_exponential_models",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3195,7 +5262,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3210,7 +5277,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3221,7 +5288,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3232,7 +5299,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3243,7 +5310,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3254,7 +5321,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3265,7 +5332,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3276,7 +5343,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3287,7 +5354,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3298,7 +5365,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3309,7 +5376,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3320,7 +5387,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3331,7 +5398,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3342,7 +5409,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3353,7 +5420,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3364,7 +5431,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3375,7 +5442,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3386,7 +5453,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3397,7 +5464,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3408,7 +5475,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3419,7 +5486,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3430,7 +5497,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3441,7 +5508,7 @@
       "kind": "body",
       "expected": "model_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3452,7 +5519,7 @@
       "kind": "body",
       "expected": "model_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3463,7 +5530,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3474,7 +5541,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3485,7 +5552,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3496,7 +5563,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3507,7 +5574,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3518,7 +5585,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3529,7 +5596,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3540,7 +5607,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3551,7 +5618,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3562,7 +5629,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3573,7 +5640,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3584,7 +5651,7 @@
       "kind": "body",
       "expected": "log_one_to_one",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3595,7 +5662,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3606,7 +5673,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3617,7 +5684,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3628,7 +5695,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3639,7 +5706,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3650,7 +5717,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3661,7 +5728,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3672,7 +5739,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3683,7 +5750,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3694,7 +5761,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3705,7 +5772,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3716,7 +5783,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3727,7 +5794,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3738,7 +5805,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3749,7 +5816,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3760,7 +5827,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3771,7 +5838,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3782,7 +5849,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3793,7 +5860,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3804,7 +5871,7 @@
       "kind": "body",
       "expected": "exponential_log_solution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3818,7 +5885,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3832,7 +5899,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3843,7 +5910,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3854,7 +5921,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3865,7 +5932,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3876,7 +5943,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3887,7 +5954,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3898,7 +5965,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3909,7 +5976,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3920,7 +5987,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3931,7 +5998,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3942,7 +6009,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3953,7 +6020,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3964,7 +6031,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3975,7 +6042,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -3986,7 +6053,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -3997,7 +6064,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4008,7 +6075,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4019,7 +6086,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4030,7 +6097,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4041,7 +6108,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4052,7 +6119,7 @@
       "kind": "body",
       "expected": "different_base_exponential",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4067,7 +6134,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4082,7 +6149,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4093,7 +6160,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4104,7 +6171,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4115,7 +6182,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4126,7 +6193,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4137,7 +6204,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4148,7 +6215,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4159,7 +6226,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4170,7 +6237,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4181,7 +6248,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4192,7 +6259,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4203,7 +6270,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4214,7 +6281,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4225,7 +6292,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4236,7 +6303,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4247,7 +6314,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4258,7 +6325,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4269,7 +6336,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4280,7 +6347,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4291,7 +6358,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4302,7 +6369,7 @@
       "kind": "body",
       "expected": "quadratic_exponential_substitution",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4313,7 +6380,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4324,7 +6391,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4335,7 +6402,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4346,7 +6413,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4357,7 +6424,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4368,7 +6435,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4379,7 +6446,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4390,7 +6457,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4401,7 +6468,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4412,7 +6479,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4423,7 +6490,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4434,7 +6501,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4445,7 +6512,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4456,7 +6523,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4467,7 +6534,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4478,7 +6545,7 @@
       "kind": "body",
       "expected": "log_products_quotients_and_domains",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4493,7 +6560,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4508,7 +6575,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4519,7 +6586,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4530,7 +6597,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4541,7 +6608,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4552,7 +6619,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4563,7 +6630,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4574,7 +6641,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4585,7 +6652,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4596,7 +6663,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4607,7 +6674,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4618,7 +6685,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4629,7 +6696,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4640,7 +6707,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4651,7 +6718,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4662,7 +6729,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4673,7 +6740,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4684,7 +6751,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4695,7 +6762,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4706,7 +6773,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4717,7 +6784,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4728,7 +6795,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4739,7 +6806,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4750,7 +6817,7 @@
       "kind": "body",
       "expected": "extraneous_log_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4764,7 +6831,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4778,7 +6845,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4792,7 +6859,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4806,7 +6873,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4817,7 +6884,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4828,7 +6895,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4839,7 +6906,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4850,7 +6917,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4861,7 +6928,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4872,7 +6939,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4883,7 +6950,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4894,7 +6961,7 @@
       "kind": "body",
       "expected": "inverse_logarithmic_equations",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4910,7 +6977,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4926,7 +6993,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4937,7 +7004,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4948,7 +7015,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4959,7 +7026,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4970,7 +7037,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -4981,7 +7048,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -4992,7 +7059,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5003,7 +7070,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5014,7 +7081,7 @@
       "kind": "body",
       "expected": "graphical_equation_solutions",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5028,7 +7095,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5042,7 +7109,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5053,7 +7120,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5064,7 +7131,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5075,7 +7142,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5086,7 +7153,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5097,7 +7164,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5108,7 +7175,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5119,7 +7186,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5130,7 +7197,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5141,7 +7208,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5152,7 +7219,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5163,7 +7230,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5174,7 +7241,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5185,7 +7252,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5196,7 +7263,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5207,7 +7274,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5218,7 +7285,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5229,7 +7296,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5240,7 +7307,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5251,7 +7318,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5262,7 +7329,7 @@
       "kind": "body",
       "expected": "compound_exponential_inequalities",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5277,7 +7344,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5292,7 +7359,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5307,7 +7374,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5322,7 +7389,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5333,7 +7400,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5344,7 +7411,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5355,7 +7422,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5366,7 +7433,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5377,7 +7444,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5388,7 +7455,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5399,7 +7466,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5410,7 +7477,7 @@
       "kind": "body",
       "expected": "logistic_equation_inversion",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5421,7 +7488,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5432,7 +7499,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5443,7 +7510,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5454,7 +7521,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5465,7 +7532,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5476,7 +7543,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5487,7 +7554,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5498,7 +7565,7 @@
       "kind": "body",
       "expected": "substitution_and_log_ratio",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5513,7 +7580,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5528,7 +7595,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5539,7 +7606,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5550,7 +7617,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5561,7 +7628,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5572,7 +7639,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5583,7 +7650,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5594,7 +7661,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5605,7 +7672,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5616,7 +7683,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5627,7 +7694,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5638,7 +7705,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5649,7 +7716,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5660,7 +7727,7 @@
       "kind": "body",
       "expected": "higher_order_reasoning",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5671,7 +7738,7 @@
       "kind": "cumulative_review",
       "expected": "logarithmic_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5682,7 +7749,7 @@
       "kind": "cumulative_review",
       "expected": "logarithmic_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5693,7 +7760,7 @@
       "kind": "cumulative_review",
       "expected": "logarithmic_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5704,7 +7771,7 @@
       "kind": "cumulative_review",
       "expected": "logarithmic_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5715,7 +7782,7 @@
       "kind": "cumulative_review",
       "expected": "logarithmic_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5726,7 +7793,7 @@
       "kind": "cumulative_review",
       "expected": "logarithmic_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5741,7 +7808,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5756,7 +7823,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5772,7 +7839,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5788,7 +7855,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5804,7 +7871,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5820,7 +7887,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5836,7 +7903,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5852,7 +7919,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5863,7 +7930,7 @@
       "kind": "cumulative_review",
       "expected": "radical_equation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5874,7 +7941,7 @@
       "kind": "cumulative_review",
       "expected": "radical_equation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5885,7 +7952,7 @@
       "kind": "cumulative_review",
       "expected": "radical_equation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5896,7 +7963,7 @@
       "kind": "cumulative_review",
       "expected": "radical_equation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5907,7 +7974,7 @@
       "kind": "cumulative_review",
       "expected": "radical_equation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5918,7 +7985,7 @@
       "kind": "cumulative_review",
       "expected": "radical_equation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5929,7 +7996,7 @@
       "kind": "cumulative_review",
       "expected": "end_behavior_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5940,7 +8007,7 @@
       "kind": "cumulative_review",
       "expected": "end_behavior_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5951,7 +8018,7 @@
       "kind": "cumulative_review",
       "expected": "end_behavior_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5962,7 +8029,7 @@
       "kind": "cumulative_review",
       "expected": "end_behavior_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5973,7 +8040,7 @@
       "kind": "cumulative_review",
       "expected": "end_behavior_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -5984,7 +8051,7 @@
       "kind": "cumulative_review",
       "expected": "end_behavior_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -5995,7 +8062,7 @@
       "kind": "cumulative_review",
       "expected": "variance_standard_deviation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6006,7 +8073,7 @@
       "kind": "cumulative_review",
       "expected": "variance_standard_deviation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6017,7 +8084,7 @@
       "kind": "cumulative_review",
       "expected": "variance_standard_deviation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6028,7 +8095,7 @@
       "kind": "cumulative_review",
       "expected": "variance_standard_deviation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6039,7 +8106,7 @@
       "kind": "cumulative_review",
       "expected": "variance_standard_deviation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6050,7 +8117,7 @@
       "kind": "cumulative_review",
       "expected": "variance_standard_deviation_review",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6061,7 +8128,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6072,7 +8139,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6083,7 +8150,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6094,7 +8161,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6105,7 +8172,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6116,7 +8183,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6127,7 +8194,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6138,7 +8205,7 @@
       "kind": "standardized_transfer",
       "expected": "standardized_transfer",
       "printedParts": [],
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6148,7 +8215,7 @@
       "group": "ADV-LAB-Q1",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6158,7 +8225,7 @@
       "group": "ADV-LAB-Q2",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6168,7 +8235,7 @@
       "group": "ADV-LAB-Q3",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6178,7 +8245,7 @@
       "group": "ADV-LAB-Q4",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6188,7 +8255,7 @@
       "group": "ADV-LAB-Q5",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6198,7 +8265,7 @@
       "group": "ADV-LAB-Q6",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6208,7 +8275,7 @@
       "group": "ADV-LAB-Q7",
       "kind": "lab",
       "expected": "log_inequality_constant",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6218,7 +8285,7 @@
       "group": "ADV-LAB-Q8",
       "kind": "lab",
       "expected": "log_inequality_constant",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6228,7 +8295,7 @@
       "group": "ADV-LAB-Q9",
       "kind": "lab",
       "expected": "log_inequality_constant",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6238,7 +8305,7 @@
       "group": "ADV-LAB-Q10",
       "kind": "lab",
       "expected": "log_inequality_both_sides",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6248,7 +8315,7 @@
       "group": "ADV-LAB-Q11",
       "kind": "lab",
       "expected": "log_inequality_both_sides",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6258,7 +8325,7 @@
       "group": "ADV-LAB-Q12",
       "kind": "lab",
       "expected": "log_inequality_both_sides",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6268,7 +8335,7 @@
       "group": "ADV-LAB-Q1",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6278,7 +8345,7 @@
       "group": "ADV-LAB-Q2",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6288,7 +8355,7 @@
       "group": "ADV-LAB-Q3",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6298,7 +8365,7 @@
       "group": "ADV-LAB-Q4",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6308,7 +8375,7 @@
       "group": "ADV-LAB-Q5",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6318,7 +8385,7 @@
       "group": "ADV-LAB-Q6",
       "kind": "lab",
       "expected": "exponential_inequality",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6328,7 +8395,7 @@
       "group": "ADV-LAB-Q7",
       "kind": "lab",
       "expected": "log_inequality_constant",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6338,7 +8405,7 @@
       "group": "ADV-LAB-Q8",
       "kind": "lab",
       "expected": "log_inequality_constant",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6348,7 +8415,7 @@
       "group": "ADV-LAB-Q9",
       "kind": "lab",
       "expected": "log_inequality_constant",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6358,7 +8425,7 @@
       "group": "ADV-LAB-Q10",
       "kind": "lab",
       "expected": "log_inequality_both_sides",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6368,7 +8435,7 @@
       "group": "ADV-LAB-Q11",
       "kind": "lab",
       "expected": "log_inequality_both_sides",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6378,7 +8445,7 @@
       "group": "ADV-LAB-Q12",
       "kind": "lab",
       "expected": "log_inequality_both_sides",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6388,7 +8455,7 @@
       "group": "ADV-LAB-ACT1",
       "kind": "instructional",
       "expected": "exponential_inequality_algebra_graph",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6398,7 +8465,7 @@
       "group": "ADV-LAB-ACT2",
       "kind": "instructional",
       "expected": "log_constant_inequality_algebra_graph",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M1",
@@ -6408,7 +8475,7 @@
       "group": "ADV-LAB-ACT3",
       "kind": "instructional",
       "expected": "log_both_sides_inequality_algebra_graph",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6418,7 +8485,7 @@
       "group": "ADV-LAB-ACT1",
       "kind": "instructional",
       "expected": "exponential_inequality_algebra_graph",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6428,7 +8495,7 @@
       "group": "ADV-LAB-ACT2",
       "kind": "instructional",
       "expected": "log_constant_inequality_algebra_graph",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
     {
       "book": "M4",
@@ -6438,7 +8505,7 @@
       "group": "ADV-LAB-ACT3",
       "kind": "instructional",
       "expected": "log_both_sides_inequality_algebra_graph",
-      "sourceStatus": "VISIBLE_LOCATOR_REVIEWED_ORIGINAL_EQUIVALENT_PENDING"
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     }
   ],
   "sourceVisualDraft": [
@@ -6599,7 +8666,6 @@
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
   "remainingGaps": [
-    "Advanced body Q1–138 and lab Q1–12 original equivalents pending; lab activities pending.",
     "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
     "No native Rich V2, canonical integration, practice bindings, teacher rubric, fixtures or written tests yet.",
     "Full static mathematical verification and independent visual reconciliation still pending."
@@ -6615,9 +8681,10 @@
     "sourceFilesFreshHashMatched": 3,
     "visiblePhysicalPagesReviewed": 31,
     "numberedParentLocators": 369,
-    "authoredOriginalGroups": 113,
-    "sourceLocatorsWithDraft": 147,
+    "authoredOriginalGroups": 266,
+    "sourceLocatorsWithDraft": 453,
     "nativeIntegrated": false,
-    "stageC": false
+    "stageC": false,
+    "advancedDraftGroups": 153
   }
 }
