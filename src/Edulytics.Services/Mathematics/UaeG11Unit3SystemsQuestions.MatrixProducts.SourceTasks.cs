@@ -264,13 +264,13 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(f==MatrixProductPrefix+"matrix_polygon_area")return q.Length==1&&Eq(q[0],TaskPolygonOracle(TaskPolygon(d)),2);
         if(f==MatrixProductPrefix+"matrix_equation_exact")
         {
-            var a=TaskEquationA(d);var x=TaskEquationX(d);int rows=x.Length,cols=x[0].Length;
-            if(q.Length!=rows*cols)return false;
+            var a=TaskEquationA(d);var x=TaskEquationX(d);int eqRows=x.Length,eqCols=x[0].Length;
+            if(q.Length!=eqRows*eqCols)return false;
             bool right=d.Mode>=2;var target=right?TaskMultiply(x,a):TaskMultiply(a,x);
-            for(int i=0;i<rows;i++)for(int j=0;j<cols;j++)
+            for(int i=0;i<eqRows;i++)for(int j=0;j<eqCols;j++)
             {
-                var values=right?Enumerable.Range(0,cols).Select(k=>q[i*cols+k]).ToArray():Enumerable.Range(0,rows).Select(k=>q[k*cols+j]).ToArray();
-                var factors=right?Enumerable.Range(0,cols).Select(k=>a[k][j]).ToArray():a[i];
+                var values=right?Enumerable.Range(0,eqCols).Select(k=>q[i*eqCols+k]).ToArray():Enumerable.Range(0,eqRows).Select(k=>q[k*eqCols+j]).ToArray();
+                var factors=right?Enumerable.Range(0,eqCols).Select(k=>a[k][j]).ToArray():a[i];
                 if(!TaskExactSum(values,factors,target[i][j],d.Den))return false;
             }
             return true;

@@ -454,9 +454,9 @@ internal static class UaeG11Unit2FunctionQuestions
         {
             var pts=InvPoints(p);
             if(parts.Length!=4)return false;
-            var a=parts[0].Split(',');
-            if(a.Length!=2*pts.Length)return false;
-            bool reversed=pts.All(z=>Enumerable.Range(0,pts.Length).Count(i=>InvEq(a[2*i],z.Y)&&InvEq(a[2*i+1],z.X))==1);
+            var slots=parts[0].Split(',');
+            if(slots.Length!=2*pts.Length)return false;
+            bool reversed=pts.All(z=>Enumerable.Range(0,pts.Length).Count(i=>InvEq(slots[2*i],z.Y)&&InvEq(slots[2*i+1],z.X))==1);
             return reversed&&SetEqual(parts[1],pts.Select(z=>z.Y))&&SetEqual(parts[2],pts.Select(z=>z.X))&&InvEq(parts[3],pts.All(z=>pts.All(t=>t.Y!=z.Y||t.X==z.X))?1:0);
         }
         // Independent source-equation constraints: do not call InvData or InvSolve.
@@ -1366,7 +1366,7 @@ internal static class UaeG11Unit2FunctionQuestions
     private static string TrSolve(string f,P p)
     {
         if(f==TrDescribe){var z=TrDescriptorData(p);return string.Join(",",Num(-z.C*z.BD,z.BN),Num(z.K),Num(z.BD,Math.Abs(z.BN)),Num(Math.Abs(z.A)),z.A<0?"1":"0",z.BN<0?"1":"0");}
-        if(f==TrProfile){var q=TrProfileData(p);return string.Join(";",q.Domain,q.Range,q.Parity,q.Zeros,q.Y);}
+        if(f==TrProfile){var profile=TrProfileData(p);return string.Join(";",profile.Domain,profile.Range,profile.Parity,profile.Zeros,profile.Y);}
         if(f==TrLab)return TrLabAnswer(p);
         if(f==TrParent)return TrParentAnswer(p);
         if(f==TrPoint){var z=TrPointData(p);return Num(z.H*z.BN+z.X*z.BD,z.BN)+","+Num(z.K+z.A*z.Y);}

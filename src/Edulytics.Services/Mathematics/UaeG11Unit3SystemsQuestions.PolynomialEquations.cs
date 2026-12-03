@@ -33,7 +33,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         int a=PfNum(d,810,1,4),b=(a+1)*(d.Mode%2==0?1:-1),g=d.Mode%3==0?1:PfNonzero(d,811);
         int x=1+(d.Mode/3)%2,y=1+(d.Mode/6)%2,gx=d.Mode%3,gy=(d.Mode/2)%3;
-        return new(a,b,g,x,y,gx,gy,[Pt((long)g*a*a*a,3*x+gx,gy),Pt((long)g*b*b*b,gx,3*y+gy)]);
+        return new(a,b,g,x,y,gx,gy,[PoMakeTerm((long)g*a*a*a,3*x+gx,gy),PoMakeTerm((long)g*b*b*b,gx,3*y+gy)]);
     }
     private static PeQuestion PeCubeQuestion(PfData d)
     {
@@ -48,18 +48,18 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(g==0||a<=0||b==0||c<=0||f<=0||PeGcd(a,b)!=1||PeGcd(PeGcd(c,dd),f)!=1)return false;
         if(v.Any(t=>Math.Abs(t)>100))return false;
         // Verify the actual submitted factor product, not equality with stored coefficients.
-        var left=new[]{Pt(a,e.X),Pt(b,0,e.Y)};
-        var right=new[]{Pt(c,2*e.X),Pt(dd,e.X,e.Y),Pt(f,0,2*e.Y)};
-        return dd*dd-4*c*f<0&&PeSame(PoMultiply(PoMultiply(left,right),[Pt(g,e.GX,e.GY)]),e.Raw);
+        var left=new[]{PoMakeTerm(a,e.X),PoMakeTerm(b,0,e.Y)};
+        var right=new[]{PoMakeTerm(c,2*e.X),PoMakeTerm(dd,e.X,e.Y),PoMakeTerm(f,0,2*e.Y)};
+        return dd*dd-4*c*f<0&&PeSame(PoMultiply(PoMultiply(left,right),[PoMakeTerm(g,e.GX,e.GY)]),e.Raw);
     }
     private sealed record PeGroupData(PoTerm[] A,PoTerm[] B,PoTerm[] Product);
     private static PeGroupData PeGroup(PfData d)
     {
         int k=PfNum(d,820,2,5),b=d.Mode%2==0?1:-1,m=1+d.Mode%2,n=1+(d.Mode/2)%2;
-        var a=new List<PoTerm>{Pt(k,m),Pt(b,0,n)};
-        var c=new List<PoTerm>{Pt(PfNonzero(d,821),0,0,1),Pt(PfNonzero(d,822),0,0,0,1)};
-        if(d.Mode%3==0||d.Mode%3==2)a.Add(Pt(PfNonzero(d,823)));
-        if(d.Mode%3==1||d.Mode%3==2)c.Add(Pt(PfNonzero(d,824)));
+        var a=new List<PoTerm>{PoMakeTerm(k,m),PoMakeTerm(b,0,n)};
+        var c=new List<PoTerm>{PoMakeTerm(PfNonzero(d,821),0,0,1),PoMakeTerm(PfNonzero(d,822),0,0,0,1)};
+        if(d.Mode%3==0||d.Mode%3==2)a.Add(PoMakeTerm(PfNonzero(d,823)));
+        if(d.Mode%3==1||d.Mode%3==2)c.Add(PoMakeTerm(PfNonzero(d,824)));
         var aa=a.ToArray();var bb=c.ToArray();return new(aa,bb,PeCollect(PoMultiply(aa,bb)));
     }
     private static string PeTemplate(PoTerm[] t,string prefix)=>"("+string.Join("+",t.Select((v,i)=>prefix+(i+1)+(PoVars(v.K).Length==0?"":"·"+PoVars(v.K))))+")";
@@ -160,15 +160,15 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         int n=new[]{2,3,4,5,6}[d.Mode%5],a=PfNum(d,860,1,3),b=PfNum(d,861,1,3);
         bool plus=n%2==1&&(d.Mode/2)%2==1;
-        PoTerm[] lhs=[Pt(PoPow(a,n),n),Pt((plus?1:-1)*PoPow(b,n),0,n)];
-        PoTerm[] first=[Pt(a,1),Pt(plus?b:-b,0,1)];
-        PoTerm[] second=Enumerable.Range(0,n).Select(i=>Pt(PoPow(a,n-1-i)*PoPow(b,i)*(plus&&i%2==1?-1:1),n-1-i,i)).ToArray();
+        PoTerm[] lhs=[PoMakeTerm(PoPow(a,n),n),PoMakeTerm((plus?1:-1)*PoPow(b,n),0,n)];
+        PoTerm[] first=[PoMakeTerm(a,1),PoMakeTerm(plus?b:-b,0,1)];
+        PoTerm[] second=Enumerable.Range(0,n).Select(i=>PoMakeTerm(PoPow(a,n-1-i)*PoPow(b,i)*(plus&&i%2==1?-1:1),n-1-i,i)).ToArray();
         // Exercise the even sixth-power sum of cubes in squared variables.
         if(n==6&&d.Mode%2==0)
         {
-            lhs=[Pt(PoPow(a,6),6),Pt(PoPow(b,6),0,6)];
-            first=[Pt(a*a,2),Pt(b*b,0,2)];
-            second=[Pt(PoPow(a,4),4),Pt(-a*a*b*b,2,2),Pt(PoPow(b,4),0,4)];
+            lhs=[PoMakeTerm(PoPow(a,6),6),PoMakeTerm(PoPow(b,6),0,6)];
+            first=[PoMakeTerm(a*a,2),PoMakeTerm(b*b,0,2)];
+            second=[PoMakeTerm(PoPow(a,4),4),PoMakeTerm(-a*a*b*b,2,2),PoMakeTerm(PoPow(b,4),0,4)];
         }
         if(d.Mode%4==0)second[0]=new PoTerm(second[0].C+1,second[0].K);
         return new(lhs,first,second,new PoKey(n,0));
@@ -314,11 +314,11 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static PeCombinedData PeCombined(PfData d)
     {
         int a=PfNum(d,900,2,5),b=PfNum(d,901,1,4);
-        PoTerm[] l=[Pt(1,1),Pt(-a)],m=[Pt(1,1),Pt(a)];
-        PoTerm[] q=[Pt(1,2),Pt(a*a)],q1=[Pt(1,2),Pt(a,1),Pt(a*a)],q2=[Pt(1,2),Pt(-a,1),Pt(a*a)];
-        PoTerm[] r=[Pt(1,1),Pt(-b)],zero=[Pt(1,1)];
-        PoTerm[] u=[Pt(1,1),Pt(-a,0,1)],v=[Pt(1,1),Pt(a,0,1)];
-        PoTerm[] uv1=[Pt(1,2),Pt(a,1,1),Pt(a*a,0,2)],uv2=[Pt(1,2),Pt(-a,1,1),Pt(a*a,0,2)];
+        PoTerm[] l=[PoMakeTerm(1,1),PoMakeTerm(-a)],m=[PoMakeTerm(1,1),PoMakeTerm(a)];
+        PoTerm[] q=[PoMakeTerm(1,2),PoMakeTerm(a*a)],q1=[PoMakeTerm(1,2),PoMakeTerm(a,1),PoMakeTerm(a*a)],q2=[PoMakeTerm(1,2),PoMakeTerm(-a,1),PoMakeTerm(a*a)];
+        PoTerm[] r=[PoMakeTerm(1,1),PoMakeTerm(-b)],zero=[PoMakeTerm(1,1)];
+        PoTerm[] u=[PoMakeTerm(1,1),PoMakeTerm(-a,0,1)],v=[PoMakeTerm(1,1),PoMakeTerm(a,0,1)];
+        PoTerm[] uv1=[PoMakeTerm(1,2),PoMakeTerm(a,1,1),PoMakeTerm(a*a,0,2)],uv2=[PoMakeTerm(1,2),PoMakeTerm(-a,1,1),PoMakeTerm(a*a,0,2)];
         PoTerm[][] factors=(d.Mode%8) switch
         {
             0=>[l,m,q],
@@ -330,7 +330,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             6=>[u,v,uv1,uv2],
             _=>[zero,zero,r,l,m]
         };
-        PoTerm[] p=[Pt(1)];foreach(var f in factors)p=PeCollect(PoMultiply(p,f));
+        PoTerm[] p=[PoMakeTerm(1)];foreach(var f in factors)p=PeCollect(PoMultiply(p,f));
         return new(factors,p);
     }
     private static PeQuestion PeCombinedQuestion(PfData d)
@@ -343,7 +343,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         var e=PeCombined(d);int k=e.Factors.Sum(f=>f.Length);
         if(!PeInts(q,k,out var v)||v.Any(t=>Math.Abs(t)>100))return false;
-        int pos=0;PoTerm[] prod=[Pt(1)];
+        int pos=0;PoTerm[] prod=[PoMakeTerm(1)];
         foreach(var f in e.Factors)
         {
             if(v[pos]!=1)return false;

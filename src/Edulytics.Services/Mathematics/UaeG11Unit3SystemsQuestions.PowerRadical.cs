@@ -643,7 +643,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static (long[] P,long[] Q,long[] Poly) RgAsym(PfData d)
     {
         int h=PfNum(d,2131,-6,6),b=PfNonzero(d,2132),k=PfNonzero(d,2133),t=PfNonzero(d,2134),r=PfNonzero(d,2135);
-        long[] den=[-h,1],poly=d.Mode%4 switch{0=>[0],1=>[k],2=>[k,b],_=>[k,b,t]};
+        long[] den=[-h,1],poly=(d.Mode%4) switch{0=>[0],1=>[k],2=>[k,b],_=>[k,b,t]};
         return(RsAdd(PfMul(den,poly),[r]),den,poly);
     }
     private static PrQuestion RgAsymGet(PfData d)
