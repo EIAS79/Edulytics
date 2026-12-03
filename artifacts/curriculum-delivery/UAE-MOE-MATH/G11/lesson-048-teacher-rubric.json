@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:07",
+  "status": "A_C_IN_PROGRESS",
+  "criteria": [
+    "Check the source-aligned method, domain or geometric assumptions, result, and units."
+  ],
+  "items": [
+    {
+      "groupId": "E1",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=0.18X+(1.09861)؛ r≈1؛ y≈3e^(0.18x)؛ y≈26.01342.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0"
+    },
+    {
+      "groupId": "G1",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=0.35X+(0.69315)؛ r≈1؛ y≈2e^(0.35x)؛ y≈133.3725.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1"
+    },
+    {
+      "groupId": "E2",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=9X+(35)؛ r≈1؛ y≈35+(9)ln x؛ x≈16.08324.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2"
+    },
+    {
+      "groupId": "G2",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=6X+(52)؛ r≈1؛ y≈52+(6)ln x؛ y≈69.97439.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3"
+    },
+    {
+      "groupId": "E3",
+      "expected": "تقريبًا y=800/(1+19e^(−(0.4)x))؛ حد النمو 800؛ y≈794.93326.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=800: ارسم ln(L/y−1) مقابل x؛ الميل ≈-0.4 والجزء المقطوع ≈2.94444.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4"
+    },
+    {
+      "groupId": "G3",
+      "expected": "تقريبًا y=1000/(1+0.04e^(−(-0.35)x))؛ يتناقص نحو صفر؛ الحد عند x→−∞ هو 1000؛ y≈115.97362.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=1000: ارسم ln(L/y−1) مقابل x؛ الميل ≈0.35 والجزء المقطوع ≈-3.21888.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5"
+    },
+    {
+      "groupId": "E4",
+      "expected": "من النماذج المقارنة: قوة ثابتة؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈152.08002.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6"
+    },
+    {
+      "groupId": "G4",
+      "expected": "من النماذج المقارنة: لوغاريتمي؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈74.53877.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7"
+    },
+    {
+      "groupId": "E5",
+      "expected": "(ln x,ln y)؛ الخط المحول ŷ=3X+(1.09861)؛ r≈1؛ y≈3x^(3)؛ y≈192.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8"
+    },
+    {
+      "groupId": "G5A",
+      "expected": "(x,√y)؛ الخط المحول ŷ=2X+(1)؛ r≈1؛ y≈(2x+(1))²؛ y≈289.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,√y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9"
+    },
+    {
+      "groupId": "G5B",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=2.4X+(4)؛ r≈1؛ y≈4+(2.4)ln x؛ y≈9.27334.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10"
+    },
+    {
+      "groupId": "E6",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=0.09X+(5.52146)؛ r≈1؛ y≈250e^(0.09x)؛ y≈614.90078.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11"
+    },
+    {
+      "groupId": "G6",
+      "expected": "(x,√y)؛ الخط المحول ŷ=4X+(0)؛ r≈1؛ y≈(4x+(0))²؛ y≈1024.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,√y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12"
+    },
+    {
+      "groupId": "Q1",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=0.55X+(1.38629)؛ r≈1؛ y≈4e^(0.55x)؛ y≈239496.76581.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13"
+    },
+    {
+      "groupId": "Q2",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=1.1X+(0.40547)؛ r≈1؛ y≈1.5e^(1.1x)؛ y≈5377368009.03847.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14"
+    },
+    {
+      "groupId": "Q3",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=-0.8X+(3.68888)؛ r≈-1؛ y≈39.99998e^(-0.8x)؛ y≈0.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15"
+    },
+    {
+      "groupId": "Q4",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=0.42X+(4.09434)؛ r≈1؛ y≈60e^(0.42x)؛ y≈6089.64199.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16"
+    },
+    {
+      "groupId": "Q5",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=-0.12X+(4.60517)؛ r≈-1؛ y≈100e^(-0.12x)؛ x≈11.55245.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17"
+    },
+    {
+      "groupId": "Q6",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=12X+(10)؛ r≈1؛ y≈10+(12)ln x؛ x≈8.0312.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18"
+    },
+    {
+      "groupId": "Q7",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=-12X+(55)؛ r≈-1؛ y≈55+(-12)ln x؛ y≈22.5034.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19"
+    },
+    {
+      "groupId": "Q8",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=-2.5X+(12)؛ r≈-1؛ y≈12+(-2.5)ln x؛ y≈5.22988.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20"
+    },
+    {
+      "groupId": "Q9",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=14X+(30)؛ r≈1؛ y≈30+(14)ln x؛ y≈67.9127.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21"
+    },
+    {
+      "groupId": "Q10",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=-80X+(900)؛ r≈-1؛ y≈900+(-80)ln x؛ y≈656.43821.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22"
+    },
+    {
+      "groupId": "Q11",
+      "expected": "تقريبًا y=150/(1+2e^(−(0.25)x))؛ حد النمو 150؛ y≈149.42309.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=150: ارسم ln(L/y−1) مقابل x؛ الميل ≈-0.25 والجزء المقطوع ≈0.69315.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23"
+    },
+    {
+      "groupId": "Q12",
+      "expected": "تقريبًا y=40/(1+9e^(−(0.4)x))؛ حد النمو 40؛ y≈39.98366.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=40: ارسم ln(L/y−1) مقابل x؛ الميل ≈-0.4 والجزء المقطوع ≈2.19722.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24"
+    },
+    {
+      "groupId": "Q13",
+      "expected": "تقريبًا y=80/(1+5e^(−(0.16)x))؛ حد النمو 80؛ y≈73.28838.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=80: ارسم ln(L/y−1) مقابل x؛ الميل ≈-0.16 والجزء المقطوع ≈1.60944.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25"
+    },
+    {
+      "groupId": "Q14",
+      "expected": "تقريبًا y=12/(1+0.6e^(−(0.5)x))؛ حد النمو 12؛ y≈11.98218.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=12: ارسم ln(L/y−1) مقابل x؛ الميل ≈-0.5 والجزء المقطوع ≈-0.51083.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26"
+    },
+    {
+      "groupId": "Q15",
+      "expected": "تقريبًا y=2.2/(1+0.5e^(−(0.09)x))؛ حد النمو 2.2؛ y≈2.17035. لا؛ الحد من النموذج وحده ولا يضمن تحقق الافتراضات.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=2.2: ارسم ln(L/y−1) مقابل x؛ الميل ≈-0.09 والجزء المقطوع ≈-0.69315.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي.",
+        "ناقش أثر البيانات والعوامل الخارجية في الاستقراء."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27"
+    },
+    {
+      "groupId": "Q16",
+      "expected": "من النماذج المقارنة: أسي؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈20.18965.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28"
+    },
+    {
+      "groupId": "Q17",
+      "expected": "من النماذج المقارنة: لوغاريتمي؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈20.66663.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29"
+    },
+    {
+      "groupId": "Q18",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=1.05X+(2.07944)؛ r≈1؛ y≈8e^(1.05x)؛ y≈290524.01806.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30"
+    },
+    {
+      "groupId": "Q19",
+      "expected": "(x,√y)؛ الخط المحول ŷ=1.5X+(1)؛ r≈1؛ y≈(1.5x+(1))²؛ y≈210.25.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,√y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31"
+    },
+    {
+      "groupId": "Q20",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=5X+(60)؛ r≈1؛ y≈60+(5)ln x؛ y≈74.45186.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32"
+    },
+    {
+      "groupId": "Q21",
+      "expected": "(ln x,ln y)؛ الخط المحول ŷ=2.1X+(1.09861)؛ r≈1؛ y≈3x^(2.1)؛ y≈377.67763.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33"
+    },
+    {
+      "groupId": "Q22",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=18X+(42)؛ r≈1؛ y≈42+(18)ln x؛ y≈65.54999.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34"
+    },
+    {
+      "groupId": "Q23",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=0.025X+(11.08214)؛ r≈1؛ y≈65000e^(0.025x)؛ y≈118437.72202.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35"
+    },
+    {
+      "groupId": "Q24",
+      "expected": "من النماذج المقارنة: أسي؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈78.66278.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36"
+    },
+    {
+      "groupId": "Q25",
+      "expected": "أسي y=2^x.",
+      "steps": [
+        "النسبة بين قيم y المتتالية ثابتة 2 عند زيادة x بمقدار 1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37"
+    },
+    {
+      "groupId": "Q26",
+      "expected": "لوجستي؛ ينمو سريعًا ثم يتباطأ قرب حد 100.",
+      "steps": [
+        "لاحظ شكل S والتقارب من حد أعلى.",
+        "تحقق من ملاءمة النموذج باستعمال البواقي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38"
+    },
+    {
+      "groupId": "Q27",
+      "expected": "من النماذج المقارنة: قوة ثابتة؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈127.22973.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39"
+    },
+    {
+      "groupId": "Q28",
+      "expected": "من النماذج المقارنة: لوغاريتمي؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈60.93062.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40"
+    },
+    {
+      "groupId": "Q29",
+      "expected": "من النماذج المقارنة: أسي؛ مجموع مربعات البواقي ≈0؛ التنبؤ ≈0.06383.",
+      "steps": [
+        "لائم كل نموذج على المجال المسموح به.",
+        "احسب البواقي على المقياس الأصلي، لا تقارن معاملات ارتباط تحويلات مختلفة وكأنها مقياس خطأ واحد.",
+        "اختر أقل خطأ وناقش صلاحية الاستقراء."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41"
+    },
+    {
+      "groupId": "Q30",
+      "expected": "تقريبًا y=3200/(1+7e^(−(0.55)x))؛ حد النمو 3200؛ y≈3148.04147. شكل S وحد أعلى؛ الاستقراء البعيد مشروط بثبات الافتراضات.",
+      "steps": [
+        "لائم نموذجًا لوجستيًا على البيانات الأصلية بأداة انحدار مناسبة؛ المعاملات هنا تحقق القيم غير المقربة.",
+        "للتحقق عند L=3200: ارسم ln(L/y−1) مقابل x؛ الميل ≈-0.55 والجزء المقطوع ≈1.94591.",
+        "استعمل النموذج المناسب للمقياس الأصلي في التنبؤ، مع ذكر أنه تقريبي."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42"
+    },
+    {
+      "groupId": "Q31",
+      "expected": "ln 0 غير معرف؛ مجال هذا النموذج x>0.",
+      "steps": [
+        "اكتب المجال قبل أي تحويل."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43"
+    },
+    {
+      "groupId": "Q32",
+      "expected": "k=ln b؛ b^x=e^(x ln b).",
+      "steps": [
+        "استعمل b=e^(ln b)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44"
+    },
+    {
+      "groupId": "Q33",
+      "expected": "لا يقطع محور x لأن y>0؛ يقطع محور y عند (0,L/(1+A)).",
+      "steps": [
+        "المقام موجب لكل x؛ عوض x=0."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45"
+    },
+    {
+      "groupId": "Q34",
+      "expected": "ln y=ln a+x ln b.",
+      "steps": [
+        "خذ ln للطرفين واستعمل خواص اللوغاريتم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46"
+    },
+    {
+      "groupId": "Q35",
+      "expected": "ln y=ln a+b ln x.",
+      "steps": [
+        "خذ ln للطرفين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47"
+    },
+    {
+      "groupId": "Q36",
+      "expected": "إزاحة رأسية إلى أعلى 3؛ خطا التقارب لـg هما y=3 وy=11.",
+      "steps": [
+        "g=f+3؛ أضف 3 إلى كل قيمة y."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48"
+    },
+    {
+      "groupId": "Q37",
+      "expected": "a=y(0)؛ b عامل النمو لكل وحدة؛ c=y(1)؛ d يحدد تغير y لكل زيادة واحدة في ln x.",
+      "steps": [
+        "عوض x=0 في الأسي وx=1 في اللوغاريتمي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49"
+    },
+    {
+      "groupId": "Q38",
+      "expected": "x=2",
+      "steps": [
+        "3x=8−x."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50"
+    },
+    {
+      "groupId": "Q39",
+      "expected": "x=5",
+      "steps": [
+        "2x+2=3x−3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51"
+    },
+    {
+      "groupId": "Q40",
+      "expected": "x=−1 أو 3",
+      "steps": [
+        "2x=x²−3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52"
+    },
+    {
+      "groupId": "Q41",
+      "expected": "x=5",
+      "steps": [
+        "المجال x>1/2؛ 2x−1=x+4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53"
+    },
+    {
+      "groupId": "Q42",
+      "expected": "x=2",
+      "steps": [
+        "x>0؛ x(x+3)=10."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54"
+    },
+    {
+      "groupId": "Q43",
+      "expected": "x=±√(7/2)",
+      "steps": [
+        "2(x²+1)=9."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55"
+    },
+    {
+      "groupId": "Q44",
+      "expected": "أ) 2log₁₀(B/A)؛ ب) 0.95424؛ ج) 1.90849.",
+      "steps": [
+        "خاصية القسمة.",
+        "عوّض النسبة."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56"
+    },
+    {
+      "groupId": "Q45",
+      "expected": "أ) y=200(1.6)^(t/5)؛ ب) 512؛ مشروط بثبات النمو.",
+      "steps": [
+        "استنتج عامل 5 سنوات من 320/200.",
+        "عوّض t=10."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57"
+    },
+    {
+      "groupId": "Q46",
+      "expected": "30i",
+      "steps": [
+        "i²=−1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58"
+    },
+    {
+      "groupId": "Q47",
+      "expected": "−18i",
+      "steps": [
+        "(3i)²=−9."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59"
+    },
+    {
+      "groupId": "Q48",
+      "expected": "i",
+      "steps": [
+        "الدورة 4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60"
+    },
+    {
+      "groupId": "Q49",
+      "expected": "8+i",
+      "steps": [
+        "وزع الحدود وi²=−1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61"
+    },
+    {
+      "groupId": "Q50",
+      "expected": "1+2i",
+      "steps": [
+        "اضرب في المرافق 2−i."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62"
+    },
+    {
+      "groupId": "Q51",
+      "expected": "3/5−6i/5",
+      "steps": [
+        "اضرب في المرافق 2−4i."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63"
+    },
+    {
+      "groupId": "Q52",
+      "expected": "ln2/10≈6.93147%.",
+      "steps": [
+        "e^(10k)=2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64"
+    },
+    {
+      "groupId": "Q53",
+      "expected": "ln y≈1.60943812+0.49999997x؛ y≈5.00000102e^(0.49999997x)؛ Δx≈1.38629446.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات.",
+        "من f(x+Δ)/f(x)=e^(mΔ)=2 استنتج Δ=ln2/m مستخدمًا الميل المحسوب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65"
+    },
+    {
+      "groupId": "Q54",
+      "expected": "أ) متزايد يبدأ عند صفر؛ ب) [0,∞) والمدى [0,40)؛ ج) دالة أسية مركبة ذات حد؛ د) v→40؛ هـ) تقترب المسافة من نمو خطي بميل 40؛ و) الميل يقترب من صفر.",
+      "steps": [
+        "عوّض قيم t وارسم المنحنى.",
+        "e^(−t²)→0؛ لذا v<40 لكل t منتهٍ.",
+        "الميل 80t e^(−t²)→0؛ معدل المسافة يقترب من 40."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66"
+    },
+    {
+      "groupId": "REVIEW-E6",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=-7X+(15)؛ r≈-1؛ y≈15+(-7)ln x؛ y≈-1.1181.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67"
+    },
+    {
+      "groupId": "REVIEW-Q45",
+      "expected": "(x,ln y)؛ الخط المحول ŷ=1.1X+(0.69315)؛ r≈1؛ y≈2e^(1.1x)؛ y≈13268.489.",
+      "steps": [
+        "احسب الإحداثيات المحولة (x,ln y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68"
+    },
+    {
+      "groupId": "REVIEW-Q46",
+      "expected": "(ln x,y)؛ الخط المحول ŷ=9X+(-2)؛ r≈1؛ y≈-2+(9)ln x؛ y≈17.77502.",
+      "steps": [
+        "احسب الإحداثيات المحولة (ln x,y) وارسمها مع النقاط الأصلية.",
+        "احسب ميل واعتراض أفضل خط بطريقة المربعات الصغرى؛ m=Σ(X−X̄)(Y−Ȳ)/Σ(X−X̄)²، c=Ȳ−mX̄.",
+        "اعكس التحويل واستخدم المعاملات كاملة الدقة في التنبؤ.",
+        "الناتج تقدير للنموذج، لا ضمانًا خارج نطاق البيانات."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69"
+    }
+  ],
+  "cooldown": [],
+  "testsRun": "NOT_RUN"
+}
