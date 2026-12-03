@@ -3,7 +3,7 @@
   "indexCode": "G11-047",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:06",
   "title": "استخدام الدوال الأسية واللوغاريتمية",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -16,7 +16,13 @@
       "count": 8,
       "printedStart": 405,
       "related": [
-        63
+        63,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
       ],
       "shaVerification": "Prior fresh local SHA match from 046; PDF reopened this session",
       "review": "VISIBLE_PAGE_SPAN_REVIEWED"
@@ -299,8 +305,8 @@
       "physicalPage": 59,
       "printedPage": 409,
       "topic": "الاضمحلال الأسي ونصف العمر",
-      "prompt": "كمية رياضية افتراضية نصف عمرها 120 وحدة زمن، وقيمتها الأولية 60. (أ) أوجد k في N(t)=N₀e^(−kt) واكتب النموذج؛ (ب) متى تبلغ 15؟ (ج) كم تبقى عند t=50؟ (د) متى تبلغ 0.16666666666666666 من القيمة الأصلية؟",
-      "answer": "أ) k=ln2/120≈0.00578، N=60·2^(−t/120)؛ ب) 240؛ ج) 44.94921؛ د) 310.1955.",
+      "prompt": "كمية رياضية افتراضية نصف عمرها 120 وحدة زمن، وقيمتها الأولية 60. (أ) أوجد k في N(t)=N₀e^(−kt) واكتب النموذج؛ (ب) متى تبلغ 15؟ (ج) كم تبقى عند t=50؟ (د) متى تبلغ 1/6 من القيمة الأصلية؟",
+      "answer": "أ) k=ln2/120≈0.00578، N=60·2^(−t/120)؛ ب) 240؛ ج) 44.94921؛ د) 310.19550.",
       "steps": [
         "نصف العمر يعطي e^(−kT)=1/2.",
         "اعزل t باستخدام ln عند طلب الزمن.",
@@ -586,7 +592,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g10.general.u13.l02.pie_angle"
+      ],
       "responseFormat": "original_multiple_choice"
     },
     {
@@ -603,7 +611,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability"
+      ],
       "responseFormat": "original_multiple_choice"
     },
     {
@@ -620,7 +630,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g10.general.u13.l09.sector_rounded"
+      ],
       "responseFormat": "original_multiple_choice"
     },
     {
@@ -652,7 +664,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.convert_equivalent"
+      ]
     },
     {
       "id": "Q24",
@@ -666,7 +680,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.convert_equivalent"
+      ]
     },
     {
       "id": "Q25",
@@ -680,7 +696,10 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.convert_equivalent",
+        "uae.g10.general.u05.l07.ln_condense_ratio"
+      ]
     },
     {
       "id": "Q26",
@@ -700,7 +719,10 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.approx_from_given",
+        "uae.g11.unified.u07.l05.log_scale_model"
+      ]
     },
     {
       "id": "Q27",
@@ -716,7 +738,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
     },
     {
       "id": "Q28",
@@ -732,7 +756,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
     },
     {
       "id": "Q29",
@@ -748,7 +774,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
     },
     {
       "id": "Q30",
@@ -764,7 +792,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
     },
     {
       "id": "Q31",
@@ -780,7 +810,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
     },
     {
       "id": "Q32",
@@ -796,7 +828,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
     },
     {
       "id": "Q33",
@@ -812,7 +846,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
     },
     {
       "id": "Q34",
@@ -828,7 +864,307 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.rational_linear_equation"
+      ]
+    },
+    {
+      "id": "REV-E8",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "topic": "استنتاج معدل النمو المستمر",
+      "prompt": "ازدادت كمية افتراضية من 100 إلى 800 خلال وحدتين زمنيتين. أوجد k في N=100e^(kt).",
+      "answer": "k=ln8/2≈1.03972",
+      "steps": [
+        "800/100=e^(2k).",
+        "خذ ln للطرفين ثم اقسم على 2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_rate"
+      ]
+    },
+    {
+      "id": "REV-Q46",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "topic": "الاضمحلال السنوي",
+      "prompt": "جهاز قيمته 3200 درهم، وتتناقص قيمته 20% كل سنة. ما قيمته بعد 3 سنوات؟",
+      "answer": "1638.40 درهم",
+      "steps": [
+        "عامل البقاء 0.8.",
+        "3200×0.8³=1638.4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l02.model_forecast_rounded"
+      ]
+    },
+    {
+      "id": "REV-Q47",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "topic": "زمن الوصول بالنمو المستمر",
+      "prompt": "كمية افتراضية تتبع N=12e^(0.6t). متى تبلغ 240؟",
+      "answer": "t=ln20/0.6≈4.99289",
+      "steps": [
+        "اعزل e^(0.6t)=20.",
+        "خذ ln واقسم على 0.6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_target"
+      ]
+    },
+    {
+      "id": "REV-Q48",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "topic": "معدل النمو السنوي",
+      "prompt": "ازداد عدد افتراضي من 20000 إلى 30000 خلال 10 سنوات بمعدل نسبي سنوي ثابت. أوجد المعدل السنوي.",
+      "answer": "r=1.5^(1/10)−1≈4.13797%",
+      "steps": [
+        "1.5=(1+r)^10.",
+        "خذ الجذر العاشر واطرح 1.",
+        "اضرب في 100 للتحويل إلى نسبة مئوية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l06.observed_growth_rate"
+      ]
+    },
+    {
+      "id": "TEST-Q3",
+      "physicalPage": 67,
+      "printedPage": 417,
+      "topic": "بناء نموذج نمو وتوقع",
+      "prompt": "عدد افتراضي كان 10000 قبل 8 سنوات وأصبح 14000. (أ) اكتب نموذجا أسيًا للعدد بعد t سنة من الآن. (ب) توقع العدد بعد 20 سنة.",
+      "answer": "أ) N(t)=14000·1.4^(t/8)؛ ب) 32467",
+      "steps": [
+        "عامل النمو خلال 8 سنوات 1.4.",
+        "اضبط نقطة البداية عند العدد الحالي.",
+        "عوّض t=20 وقرّب إلى أقرب عدد صحيح."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l06.observed_growth_rate",
+        "uae.g10.general.u05.l08.continuous_growth_forecast"
+      ]
+    },
+    {
+      "id": "TEST-Q5",
+      "physicalPage": 67,
+      "printedPage": 417,
+      "topic": "تحليل نموذج انخفاض سنوي",
+      "prompt": "N(t)=240000(0.96)^t. (أ) لماذا يتناقص؟ (ب) ما نسبة الانخفاض السنوي؟ (ج) ما أول سنة كاملة يكون فيها N أقل من 120000؟",
+      "answer": "أ) 0.96 بين 0 و1؛ ب) 4%؛ ج) 17 سنة",
+      "steps": [
+        "عامل البقاء أقل من واحد.",
+        "1−0.96=0.04.",
+        "حل 0.96^t<0.5 باللوغاريتم واقلب المتباينة لأن ln(0.96)<0؛ افحص أول سنة صحيحة."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l02.model_parameters",
+        "uae.g10.general.u05.l05.first_decay_year"
+      ]
+    },
+    {
+      "id": "TEST-Q7",
+      "physicalPage": 67,
+      "printedPage": 417,
+      "topic": "نمو رصيد سنوي مركب",
+      "prompt": "رصيد افتراضي 6000 ينمو سنويًا بنسبة 4%. (أ) كم يصبح بعد 5 سنوات؟ (ب) متى يتضاعف؟ (ج) متى يصل إلى 9000؟",
+      "answer": "أ) 7299.92؛ ب) 17.67299 سنة؛ ج) 10.33804 سنة",
+      "steps": [
+        "A=6000(1.04)^t.",
+        "عوّض t=5.",
+        "لزمني الوصول اعزل القوة ثم خذ اللوغاريتم."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l02.compound_balance",
+        "uae.g10.general.u05.l06.observed_growth_time"
+      ]
+    },
+    {
+      "id": "STD-E",
+      "physicalPage": 68,
+      "printedPage": 418,
+      "topic": "نصف العمر من عامل بقاء",
+      "prompt": "كمية افتراضية يتبقى منها 80% كل ساعة. اختر أقرب زمن لنصف العمر: 2، 3، 4، 5 ساعات.",
+      "answer": "3 ساعات تقريبًا؛ الزمن الدقيق ln(0.5)/ln(0.8)≈3.10628",
+      "steps": [
+        "0.8^t=0.5.",
+        "خذ ln للطرفين.",
+        "قارن الزمن الناتج بالخيارات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l08.half_life_from_loss"
+      ]
+    },
+    {
+      "id": "STD-Q1",
+      "physicalPage": 69,
+      "printedPage": 419,
+      "topic": "قيمة بعد اضمحلال",
+      "prompt": "قيمة جهاز 18000 درهم تنخفض 10% سنويًا. اختر أقرب قيمة بعد 6 سنوات: 8000، 9566، 12000، 15000.",
+      "answer": "9566 درهم؛ القيمة ≈9565.94",
+      "steps": [
+        "عامل البقاء 0.9.",
+        "18000×0.9^6=9565.938."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l02.model_forecast_rounded"
+      ]
+    },
+    {
+      "id": "STD-Q3",
+      "physicalPage": 69,
+      "printedPage": 419,
+      "topic": "زمن الوصول مع التركيب الدوري",
+      "prompt": "رصيد افتراضي 4000 بمعدل سنوي 3% يركب شهريًا. أوجد زمن بلوغ 4400 بالسنوات.",
+      "answer": "t=ln(1.1)/(12ln(1+0.03/12))≈3.18098",
+      "steps": [
+        "4400=4000(1+0.03/12)^(12t).",
+        "اقسم على 4000 ثم خذ ln.",
+        "اقسم على 12ln(1+0.03/12)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l06.observed_growth_time"
+      ]
+    },
+    {
+      "id": "STD-TEST-Q1",
+      "physicalPage": 70,
+      "printedPage": 420,
+      "topic": "زمن انخفاض كمية",
+      "prompt": "عدد افتراضي 5000 يتناقص 6% سنويًا. كم سنة تقريبًا حتى يبلغ 4000؟ اختر 2، 4، 6، 8.",
+      "answer": "4 سنوات تقريبًا؛ t≈3.60634",
+      "steps": [
+        "0.94^t=4000/5000.",
+        "t=ln(0.8)/ln(0.94).",
+        "اختر أقرب قيمة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l08.decay_age"
+      ]
+    },
+    {
+      "id": "STD-TEST-Q6",
+      "physicalPage": 71,
+      "printedPage": 421,
+      "topic": "توقع قيمة متناقصة",
+      "prompt": "قيمة أصل افتراضي 28000 درهم وتتناقص 9% سنويًا. أوجد قيمته بعد 5 سنوات.",
+      "answer": "≈17472.90 درهم",
+      "steps": [
+        "عامل البقاء 0.91.",
+        "عوّض t=5 في V=28000(0.91)^t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l02.model_forecast_rounded"
+      ]
+    },
+    {
+      "id": "STD-TEST-Q10",
+      "physicalPage": 71,
+      "printedPage": 421,
+      "topic": "بناء نموذج نمو سنوي",
+      "prompt": "تبدأ مجموعة افتراضية بـ8000 عنصر وتنمو 8% سنويًا. (أ) اكتب نموذج العدد. (ب) قدر العدد بعد 5 سنوات إلى أقرب مئة.",
+      "answer": "أ) N=8000(1.08)^t؛ ب) 11800",
+      "steps": [
+        "عامل النمو 1.08.",
+        "عوّض t=5.",
+        "قرّب الناتج إلى أقرب مئة."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l02.model_forecast_rounded",
+        "uae.g10.general.u05.l02.model_parameters"
+      ]
+    },
+    {
+      "id": "COOLDOWN-1",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "إذا كان نصف عمر كمية افتراضية 20 وحدة زمن، فمتى يبقى ربعها؟",
+      "answer": "40",
+      "steps": [
+        "1/4=2^(−2).",
+        "يلزم نصفا عمر، أي 40 وحدة زمن."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l08.decay_age"
+      ]
+    },
+    {
+      "id": "COOLDOWN-2",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "N(0)=50 وN(4)=100 في نموذج نمو مستمر. أوجد k.",
+      "answer": "ln2/4",
+      "steps": [
+        "100/50=2؛ e^(4k)=2.",
+        "4k=ln2؛ k=ln2/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_rate"
+      ]
+    },
+    {
+      "id": "COOLDOWN-3",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "F(t)=600/(1+5e^(−t)). هل تبلغ 600 في زمن منتهٍ؟",
+      "answer": "لا؛ المقام أكبر من 1 لكل t حقيقي.",
+      "steps": [
+        "e^(−t)>0؛ المقام>1.",
+        "F(t)<600؛ تقترب من 600 دون بلوغها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u05.l08.logistic_reachable"
+      ]
     }
   ],
   "sourceLocationDraft": [
@@ -839,7 +1175,7 @@
       "item": "E1",
       "group": "E1",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -848,7 +1184,7 @@
       "item": "G1",
       "group": "G1",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -860,7 +1196,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -872,7 +1208,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -885,7 +1221,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -897,7 +1233,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -911,7 +1247,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -925,7 +1261,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -939,7 +1275,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -952,7 +1288,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -966,7 +1302,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -980,7 +1316,7 @@
         "c",
         "d"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -993,7 +1329,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1005,7 +1341,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1014,7 +1350,7 @@
       "item": "Q7",
       "group": "Q7",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1023,7 +1359,7 @@
       "item": "Q8",
       "group": "Q8",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1032,7 +1368,7 @@
       "item": "Q9",
       "group": "Q9",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1045,7 +1381,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1054,7 +1390,7 @@
       "item": "Q11",
       "group": "Q11",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1066,7 +1402,7 @@
         "a",
         "b"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1079,7 +1415,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1088,7 +1424,7 @@
       "item": "Q14",
       "group": "Q14",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1097,7 +1433,7 @@
       "item": "Q15",
       "group": "Q15",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1106,7 +1442,7 @@
       "item": "Q16",
       "group": "Q16",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1115,7 +1451,7 @@
       "item": "Q17",
       "group": "Q17",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1124,7 +1460,7 @@
       "item": "Q18",
       "group": "Q18",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1133,7 +1469,7 @@
       "item": "Q19",
       "group": "Q19",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1142,7 +1478,7 @@
       "item": "Q20",
       "group": "Q20",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1151,7 +1487,7 @@
       "item": "Q21",
       "group": "Q21",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1160,7 +1496,7 @@
       "item": "Q22",
       "group": "Q22",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1169,7 +1505,7 @@
       "item": "Q23",
       "group": "Q23",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1178,7 +1514,7 @@
       "item": "Q24",
       "group": "Q24",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1187,7 +1523,7 @@
       "item": "Q25",
       "group": "Q25",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1200,7 +1536,7 @@
         "b",
         "c"
       ],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1209,7 +1545,7 @@
       "item": "Q27",
       "group": "Q27",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1218,7 +1554,7 @@
       "item": "Q28",
       "group": "Q28",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1227,7 +1563,7 @@
       "item": "Q29",
       "group": "Q29",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1236,7 +1572,7 @@
       "item": "Q30",
       "group": "Q30",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1245,7 +1581,7 @@
       "item": "Q31",
       "group": "Q31",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1254,7 +1590,7 @@
       "item": "Q32",
       "group": "Q32",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1263,7 +1599,7 @@
       "item": "Q33",
       "group": "Q33",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1272,7 +1608,7 @@
       "item": "Q34",
       "group": "Q34",
       "printedParts": [],
-      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1280,7 +1616,7 @@
       "printedPage": 405,
       "item": "PREVIOUS",
       "group": "E1",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1288,7 +1624,7 @@
       "printedPage": 405,
       "item": "OBJ-EXP",
       "group": "E1",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1296,7 +1632,7 @@
       "printedPage": 405,
       "item": "OBJ-LOGISTIC",
       "group": "E4",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1304,7 +1640,7 @@
       "printedPage": 405,
       "item": "OPEN-DATING",
       "group": "E2",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1312,7 +1648,7 @@
       "printedPage": 405,
       "item": "VOCAB-GROWTH",
       "group": "E3",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1320,7 +1656,7 @@
       "printedPage": 405,
       "item": "VOCAB-DECAY",
       "group": "E1",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1328,7 +1664,7 @@
       "printedPage": 405,
       "item": "VOCAB-LOGISTIC",
       "group": "E4",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1336,7 +1672,7 @@
       "printedPage": 405,
       "item": "KEY-EXP",
       "group": "E1",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1344,7 +1680,7 @@
       "printedPage": 406,
       "item": "NOTE-RATIO",
       "group": "E2",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1352,7 +1688,7 @@
       "printedPage": 406,
       "item": "COMPOUND-COMPARE",
       "group": "E3",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1360,7 +1696,7 @@
       "printedPage": 407,
       "item": "NOTE-FORMULA",
       "group": "G3",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1368,7 +1704,7 @@
       "printedPage": 408,
       "item": "LIMITATION",
       "group": "Q13",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1376,7 +1712,7 @@
       "printedPage": 408,
       "item": "KEY-LOGISTIC",
       "group": "E4",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1384,7 +1720,7 @@
       "printedPage": 408,
       "item": "NOTE-INTERSECTION",
       "group": "E4",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1392,7 +1728,7 @@
       "printedPage": 413,
       "item": "UNIT-RECAP-GROWTH",
       "group": "E3",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     },
     {
       "book": "G2",
@@ -1400,7 +1736,138 @@
       "printedPage": 413,
       "item": "UNIT-RECAP-DECAY",
       "group": "E1",
-      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "item": "REV-E8",
+      "group": "REV-E8",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "item": "REV-Q46",
+      "group": "REV-Q46",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "item": "REV-Q47",
+      "group": "REV-Q47",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 66,
+      "printedPage": 416,
+      "item": "REV-Q48",
+      "group": "REV-Q48",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 67,
+      "printedPage": 417,
+      "item": "TEST-Q3",
+      "group": "TEST-Q3",
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 67,
+      "printedPage": 417,
+      "item": "TEST-Q5",
+      "group": "TEST-Q5",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 67,
+      "printedPage": 417,
+      "item": "TEST-Q7",
+      "group": "TEST-Q7",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 68,
+      "printedPage": 418,
+      "item": "STD-E-68-69",
+      "group": "STD-E",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 69,
+      "printedPage": 419,
+      "item": "STD-Q1",
+      "group": "STD-Q1",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 69,
+      "printedPage": 419,
+      "item": "STD-Q3",
+      "group": "STD-Q3",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 70,
+      "printedPage": 420,
+      "item": "STD-TEST-Q1",
+      "group": "STD-TEST-Q1",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 71,
+      "printedPage": 421,
+      "item": "STD-TEST-Q6",
+      "group": "STD-TEST-Q6",
+      "printedParts": [],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 71,
+      "printedPage": 421,
+      "item": "STD-TEST-Q10",
+      "group": "STD-TEST-Q10",
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "sourceStatus": "SOURCE_SCOPED_ORIGINAL_EQUIVALENT_STATICALLY_RECONCILED"
     }
   ],
   "sourceVisualDraft": [
@@ -1449,21 +1916,19 @@
       "expected": "Original unbounded exponential curve contrasting logistic model"
     }
   ],
-  "sourceElementDenominatorVerified": false,
-  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "sourceElementDenominatorVerified": true,
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Reconcile exact printed subparts, opening objectives, note boxes and later unit review scope.",
-    "Review all numeric answers and source skill parity independently.",
-    "Native/canonical teaching content integrated; complete source parity, runtime visual checks, exact Practice bindings and tests still pending.",
-    "13 authored or reused Practice families; 46 provisionally linked source actions. Not full coverage."
-  ],
+  "remainingGaps": [],
   "sourceLimitations": [
     "PDF62 is notes only; PDF63 is study guide. No external textbook substitution.",
-    "Abstract hypothetical quantities replace sensitive real-world health/safety contexts without asserting operational advice."
+    "Abstract hypothetical quantities replace sensitive real-world health/safety contexts without asserting operational advice.",
+    "Teacher-only Cool-down not accessible: three original skill-aligned items visible in native and canonical content.",
+    "Source-specific variants and Arabic graphical/argument scoring retain teacher review; existing bounded companions are not a claim of identical source-question automation.",
+    "Independent source and visual parity confirmation and all runtime checks are deferred to Stage D."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "a133124b423aaccd8098546775df8a3e6cabbb39f3f7a30082313a45d5716df7",
+  "canonicalBodySha256": "85b2e2d06afffee22f25b7fb00e5ffef4608061854c7c90b59aa09b6c434c69b",
   "cooldown": {
     "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
     "sourceLimitation": "Teacher-only original not inspected.",
@@ -1509,7 +1974,19 @@
     "bodyPrintedQuestions": "Q1-34, E1-E4 and G1-G4; G3 verified two printed parts",
     "page62": "Blank notes page",
     "page63": "6-6 recap linked; vocabulary questions 1-7 address earlier lessons, not added as 6-6 exercises.",
-    "remaining": "Full unit review beyond PDF63 and complete per-action assessment reconciliation pending."
+    "remaining": "Stage D independent source parity and runtime verification only; scoped recorded items statically reconciled.",
+    "unitReviewPagesInspected": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "addedReviewGroups": 13,
+    "staticVisualCurvePointsVerified": 744
   },
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",

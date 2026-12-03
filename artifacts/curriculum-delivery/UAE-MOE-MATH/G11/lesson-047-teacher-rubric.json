@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:06",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "criteria": [
-    "Check the source-aligned method, domain or geometric assumptions, result, and units."
+    "تحقق من اختيار النموذج المناسب، صحة التعويض والتحويل اللوغاريتمي، المجال والوحدات؛ قيّم الرسم والمحاور وخط التقارب وتفسير النتيجة في الأجزاء المفتوحة."
   ],
   "items": [
     {
@@ -172,7 +172,7 @@
     },
     {
       "groupId": "Q4",
-      "expected": "أ) k=ln2/120≈0.00578، N=60·2^(−t/120)؛ ب) 240؛ ج) 44.94921؛ د) 310.1955.",
+      "expected": "أ) k=ln2/120≈0.00578، N=60·2^(−t/120)؛ ب) 240؛ ج) 44.94921؛ د) 310.19550.",
       "steps": [
         "نصف العمر يعطي e^(−kT)=1/2.",
         "اعزل t باستخدام ln عند طلب الزمن.",
@@ -548,6 +548,204 @@
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41"
+    },
+    {
+      "groupId": "REV-E8",
+      "expected": "k=ln8/2≈1.03972",
+      "steps": [
+        "800/100=e^(2k).",
+        "خذ ln للطرفين ثم اقسم على 2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42"
+    },
+    {
+      "groupId": "REV-Q46",
+      "expected": "1638.40 درهم",
+      "steps": [
+        "عامل البقاء 0.8.",
+        "3200×0.8³=1638.4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43"
+    },
+    {
+      "groupId": "REV-Q47",
+      "expected": "t=ln20/0.6≈4.99289",
+      "steps": [
+        "اعزل e^(0.6t)=20.",
+        "خذ ln واقسم على 0.6."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44"
+    },
+    {
+      "groupId": "REV-Q48",
+      "expected": "r=1.5^(1/10)−1≈4.13797%",
+      "steps": [
+        "1.5=(1+r)^10.",
+        "خذ الجذر العاشر واطرح 1.",
+        "اضرب في 100 للتحويل إلى نسبة مئوية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45"
+    },
+    {
+      "groupId": "TEST-Q3",
+      "expected": "أ) N(t)=14000·1.4^(t/8)؛ ب) 32467",
+      "steps": [
+        "عامل النمو خلال 8 سنوات 1.4.",
+        "اضبط نقطة البداية عند العدد الحالي.",
+        "عوّض t=20 وقرّب إلى أقرب عدد صحيح."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46"
+    },
+    {
+      "groupId": "TEST-Q5",
+      "expected": "أ) 0.96 بين 0 و1؛ ب) 4%؛ ج) 17 سنة",
+      "steps": [
+        "عامل البقاء أقل من واحد.",
+        "1−0.96=0.04.",
+        "حل 0.96^t<0.5 باللوغاريتم واقلب المتباينة لأن ln(0.96)<0؛ افحص أول سنة صحيحة."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47"
+    },
+    {
+      "groupId": "TEST-Q7",
+      "expected": "أ) 7299.92؛ ب) 17.67299 سنة؛ ج) 10.33804 سنة",
+      "steps": [
+        "A=6000(1.04)^t.",
+        "عوّض t=5.",
+        "لزمني الوصول اعزل القوة ثم خذ اللوغاريتم."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48"
+    },
+    {
+      "groupId": "STD-E",
+      "expected": "3 ساعات تقريبًا؛ الزمن الدقيق ln(0.5)/ln(0.8)≈3.10628",
+      "steps": [
+        "0.8^t=0.5.",
+        "خذ ln للطرفين.",
+        "قارن الزمن الناتج بالخيارات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49"
+    },
+    {
+      "groupId": "STD-Q1",
+      "expected": "9566 درهم؛ القيمة ≈9565.94",
+      "steps": [
+        "عامل البقاء 0.9.",
+        "18000×0.9^6=9565.938."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50"
+    },
+    {
+      "groupId": "STD-Q3",
+      "expected": "t=ln(1.1)/(12ln(1+0.03/12))≈3.18098",
+      "steps": [
+        "4400=4000(1+0.03/12)^(12t).",
+        "اقسم على 4000 ثم خذ ln.",
+        "اقسم على 12ln(1+0.03/12)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51"
+    },
+    {
+      "groupId": "STD-TEST-Q1",
+      "expected": "4 سنوات تقريبًا؛ t≈3.60634",
+      "steps": [
+        "0.94^t=4000/5000.",
+        "t=ln(0.8)/ln(0.94).",
+        "اختر أقرب قيمة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52"
+    },
+    {
+      "groupId": "STD-TEST-Q6",
+      "expected": "≈17472.90 درهم",
+      "steps": [
+        "عامل البقاء 0.91.",
+        "عوّض t=5 في V=28000(0.91)^t."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53"
+    },
+    {
+      "groupId": "STD-TEST-Q10",
+      "expected": "أ) N=8000(1.08)^t؛ ب) 11800",
+      "steps": [
+        "عامل النمو 1.08.",
+        "عوّض t=5.",
+        "قرّب الناتج إلى أقرب مئة."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54"
+    },
+    {
+      "groupId": "COOLDOWN-1",
+      "expected": "40",
+      "steps": [
+        "1/4=2^(−2).",
+        "يلزم نصفا عمر، أي 40 وحدة زمن."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55"
+    },
+    {
+      "groupId": "COOLDOWN-2",
+      "expected": "ln2/4",
+      "steps": [
+        "100/50=2؛ e^(4k)=2.",
+        "4k=ln2؛ k=ln2/4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56"
+    },
+    {
+      "groupId": "COOLDOWN-3",
+      "expected": "لا؛ المقام أكبر من 1 لكل t حقيقي.",
+      "steps": [
+        "e^(−t)>0؛ المقام>1.",
+        "F(t)<600؛ تقترب من 600 دون بلوغها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57"
     }
   ],
   "cooldown": {
