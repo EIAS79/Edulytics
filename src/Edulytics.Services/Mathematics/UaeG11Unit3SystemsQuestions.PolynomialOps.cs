@@ -36,7 +36,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         }
         return ss.Count==0?"0":string.Concat(ss);
     }
-    private static PoTerm Pt(long c,int x=0,int y=0,int z=0,int w=0)=>new(c,new(x,y,z,w));
+    private static PoTerm PoMakeTerm(long c,int x=0,int y=0,int z=0,int w=0)=>new(c,new(x,y,z,w));
     private static PoTerm[] PoScale(IEnumerable<PoTerm> p,long c)=>p.Select(t=>new PoTerm(t.C*c,t.K)).ToArray();
     private static PoTerm[] PoMultiply(IEnumerable<PoTerm> p,IEnumerable<PoTerm> q)=>p.SelectMany(a=>q.Select(b=>new PoTerm(a.C*b.C,a.K.Plus(b.K)))).ToArray();
     private static string PoExponents(long n,long den,PoKey k)=>string.Join(",",new[]{N(n,den)}.Concat(k.Values.Select(v=>N(Math.Max(0,v)))).Concat(k.Values.Select(v=>N(Math.Max(0,-v)))));
@@ -85,43 +85,43 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static (string Prompt,PoTerm[] Raw,int Den) PoSparse(PfData d)
     {
         int a=PfNonzero(d,350),b=PfNonzero(d,351),c=PfNonzero(d,352),e=PfNonzero(d,353),f=PfNonzero(d,354),g=PfNonzero(d,355);
-        PoTerm[] P=[Pt(a,2),Pt(b,1),Pt(c)],Q=[Pt(e,2),Pt(f,1),Pt(g)],raw;int den=1;string expr;
+        PoTerm[] P=[PoMakeTerm(a,2),PoMakeTerm(b,1),PoMakeTerm(c)],Q=[PoMakeTerm(e,2),PoMakeTerm(f,1),PoMakeTerm(g)],raw;int den=1;string expr;
         string S(PoTerm[] x,int nd=1)=>"("+PoPoly(x,nd)+")";
         switch(d.Mode%16)
         {
             case 0:expr=S(P)+"+"+S(Q);raw=P.Concat(Q).ToArray();break;
             case 1:expr=S(P)+"−"+S(Q);raw=P.Concat(PoScale(Q,-1)).ToArray();break;
             case 2:
-                P=[Pt(a,1),Pt(b,0,1)];Q=[Pt(c,1),Pt(e,0,1)];expr=S(P)+"+"+S(Q);raw=P.Concat(Q).ToArray();break;
+                P=[PoMakeTerm(a,1),PoMakeTerm(b,0,1)];Q=[PoMakeTerm(c,1),PoMakeTerm(e,0,1)];expr=S(P)+"+"+S(Q);raw=P.Concat(Q).ToArray();break;
             case 3:
-                P=[Pt(a,2)];Q=[Pt(b,1,1),Pt(c,1,2),Pt(e,2,3)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
+                P=[PoMakeTerm(a,2)];Q=[PoMakeTerm(b,1,1),PoMakeTerm(c,1,2),PoMakeTerm(e,2,3)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
             case 4:
-                P=[Pt(a,1)];Q=[Pt(b,0,1),Pt(c)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
+                P=[PoMakeTerm(a,1)];Q=[PoMakeTerm(b,0,1),PoMakeTerm(c)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
             case 5:
-                P=[Pt(a,1),Pt(b)];Q=[Pt(c,1),Pt(e)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
+                P=[PoMakeTerm(a,1),PoMakeTerm(b)];Q=[PoMakeTerm(c,1),PoMakeTerm(e)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
             case 6:
-                P=[Pt(a,1),Pt(b,0,1)];Q=[Pt(c,3),Pt(e,1,1),Pt(f,0,2)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
+                P=[PoMakeTerm(a,1),PoMakeTerm(b,0,1)];Q=[PoMakeTerm(c,3),PoMakeTerm(e,1,1),PoMakeTerm(f,0,2)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
             case 7:
-                Q=[Pt(e,3),Pt(f,1),Pt(g)];int u=PfNonzero(d,356),v=PfNonzero(d,357);expr=$"({u})"+S(P)+$"−({v})"+S(Q);raw=PoScale(P,u).Concat(PoScale(Q,-v)).ToArray();break;
+                Q=[PoMakeTerm(e,3),PoMakeTerm(f,1),PoMakeTerm(g)];int u=PfNonzero(d,356),v=PfNonzero(d,357);expr=$"({u})"+S(P)+$"−({v})"+S(Q);raw=PoScale(P,u).Concat(PoScale(Q,-v)).ToArray();break;
             case 8:
-                P=[Pt(a,1,1)];Q=[Pt(b,1),Pt(c,0,1)];
-                PoTerm[] r=[Pt(e,0,2)],t=[Pt(f,2),Pt(g)];expr=S(P)+S(Q)+"+"+S(r)+S(t);raw=PoMultiply(P,Q).Concat(PoMultiply(r,t)).ToArray();break;
+                P=[PoMakeTerm(a,1,1)];Q=[PoMakeTerm(b,1),PoMakeTerm(c,0,1)];
+                PoTerm[] r=[PoMakeTerm(e,0,2)],t=[PoMakeTerm(f,2),PoMakeTerm(g)];expr=S(P)+S(Q)+"+"+S(r)+S(t);raw=PoMultiply(P,Q).Concat(PoMultiply(r,t)).ToArray();break;
             case 9:
-                P=[Pt(a,0,0,1),Pt(b,0,0,0,1)];Q=[Pt(c,0,0,1),Pt(e,0,0,0,1)];PoTerm[] k=[Pt(f,1),Pt(g,0,1)];
+                P=[PoMakeTerm(a,0,0,1),PoMakeTerm(b,0,0,0,1)];Q=[PoMakeTerm(c,0,0,1),PoMakeTerm(e,0,0,0,1)];PoTerm[] k=[PoMakeTerm(f,1),PoMakeTerm(g,0,1)];
                 expr=S(P)+S(Q)+S(k);raw=PoMultiply(PoMultiply(P,Q),k);break;
             case 10:
-                P=[Pt(a,1),Pt(b,d.Mode%2==0?0:1,d.Mode%2==0?1:0)];if(d.Mode%2==1)P=[Pt(a,1),Pt(b)];
+                P=[PoMakeTerm(a,1),PoMakeTerm(b,d.Mode%2==0?0:1,d.Mode%2==0?1:0)];if(d.Mode%2==1)P=[PoMakeTerm(a,1),PoMakeTerm(b)];
                 expr=S(P)+"³";raw=PoMultiply(PoMultiply(P,P),P);break;
             case 11:
-                P=[Pt(a,-3,2)];Q=[Pt(b,3,1),Pt(c,2,-1),Pt(e,1,-2)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
+                P=[PoMakeTerm(a,-3,2)];Q=[PoMakeTerm(b,3,1),PoMakeTerm(c,2,-1),PoMakeTerm(e,1,-2)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
             case 12:
-                den=d.Den;P=[Pt(a,2)];Q=[Pt(b,1),Pt(c,0,1),Pt(e,1,2)];expr=S(P,den)+S(Q);raw=PoMultiply(P,Q);break;
+                den=d.Den;P=[PoMakeTerm(a,2)];Q=[PoMakeTerm(b,1),PoMakeTerm(c,0,1),PoMakeTerm(e,1,2)];expr=S(P,den)+S(Q);raw=PoMultiply(P,Q);break;
             case 13:
-                P=[Pt(a,3),Pt(b,0,1)];Q=[Pt(a,3),Pt(-b,0,1)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
+                P=[PoMakeTerm(a,3),PoMakeTerm(b,0,1)];Q=[PoMakeTerm(a,3),PoMakeTerm(-b,0,1)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
             case 14:
-                P=[Pt(a,2),Pt(b)];Q=[Pt(c,3),Pt(e)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
+                P=[PoMakeTerm(a,2),PoMakeTerm(b)];Q=[PoMakeTerm(c,3),PoMakeTerm(e)];expr=S(P)+S(Q);raw=PoMultiply(P,Q);break;
             default:
-                den=1000;P=[Pt(a*37,2),Pt(b*127,1),Pt(c*1001)];Q=[Pt(e*29,2),Pt(f*131,1),Pt(g*901)];
+                den=1000;P=[PoMakeTerm(a*37,2),PoMakeTerm(b*127,1),PoMakeTerm(c*1001)];Q=[PoMakeTerm(e*29,2),PoMakeTerm(f*131,1),PoMakeTerm(g*901)];
                 int sign=d.Mode%2==0?1:-1;expr="في نموذجين افتراضيين بالآلاف: "+S(P,den)+(sign==1?"+":"−")+S(Q,den);raw=P.Concat(PoScale(Q,sign)).ToArray();break;
         }
         return (expr,raw,den);
@@ -177,8 +177,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
         // Ensure primitive factors; the displayed leading coefficients are positive.
         int Gcd(int x,int y){x=Math.Abs(x);y=Math.Abs(y);while(y!=0){int t=x%y;x=y;y=t;}return x;}
         int h=Gcd(a,b);a/=h;b/=h;h=Gcd(c,e);c/=h;e/=h;
-        PoTerm[] p=[Pt(a,1),Pt(b,0,1)],q=[Pt(c,0,0,1),Pt(e)];
-        if(d.Mode%2==1)q=[Pt(c,1),Pt(e)];
+        PoTerm[] p=[PoMakeTerm(a,1),PoMakeTerm(b,0,1)],q=[PoMakeTerm(c,0,0,1),PoMakeTerm(e)];
+        if(d.Mode%2==1)q=[PoMakeTerm(c,1),PoMakeTerm(e)];
         var raw=PoMultiply(p,q);string rhs=d.Mode%2==0?"(Ax+By)(Cz+D)":"(Ax+By)(Cx+D)";
         return new($"حلل بالتجميع {PoPoly(raw)} إلى الصورة {rhs}. اجعل A,C موجبين والعاملين بدائيين، وأدخل A,B,C,D.",$"{a},{b},{c},{e}");
     }
