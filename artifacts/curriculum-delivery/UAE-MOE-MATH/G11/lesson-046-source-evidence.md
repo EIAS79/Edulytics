@@ -1,0 +1,37 @@
+# G11-046 local source review
+
+Status: A_C_IN_PROGRESS; not ready for Stage D.
+
+Fresh local device Our-CS source verification on 2026-12-03. All three SHA-256 values match the approved snapshot. No internet textbook substitution.
+
+| Book | File | SHA-256 | Reviewed physical PDF pages | Printed |
+|---|---|---|---|---|
+| G2 (2019–2020) | Grade_11/01_Student_Books/New folder/02-1.pdf | 30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e | 24–29; related 30 | 374–380 |
+| M1 (2026–2027) | Grade_11/01_Student_Books/New folder/01.pdf | 96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9 | 125–134; lab 135–136 | 108–117B |
+| M4 (2025–2026) | Grade_11/01_Student_Books/01-1.pdf | 53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc | 125–134; lab 135–136 | 108–117B |
+
+## Observations
+- G2, PDF 24–30: 6-2 body 24–29; mid-unit quiz 30. Body Q1–64; mid-unit lesson-specific Q1,9–12. Four examples; six guided prompts. Q36 multi-graph transforms; Q37 logarithmic intensity; Q38–44 reasoning; Q45–64 transfer/review.
+- M1, PDF 125–136: 2-4 body 125–134; graph technology lab 135–136. Q1–138; lab Q1–12; worked examples 1–9 with children and guided prompts; lab activities 1–3. Graph comparisons, models, substitution, inverse functions, domain filtering, compound inequalities.
+- M4, PDF 125–136: Same visible instructional sequence, item numbering, and lab as M1 in reviewed range; use shared original groups only after item-level reconciliation; preserve both source location IDs.
+
+## Authoring evidence
+- 453 source locators, 369 numbered locators, 266 original equivalent groups. All reviewed parent locators point to a drafted group.
+- 28 original Rich V2 graph/table candidates; 24/25 inventoried visual locations provisionally mapped. Mid-unit graph-choice review scope remains unresolved.
+- 530 provisional actions and 114 provisional multipart children; not an audited atomic denominator.
+- Distinct M1/M4 edition evidence preserved; one original authored group reused when the visible mathematical action is shared.
+- Rich V2 candidate and teacher rubric are artifacts only. No canonical/runtime registration, exact practice family binding or implementation claimed.
+
+## Remaining gaps
+- Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.
+- Candidate Rich V2 and rubric are authoring artifacts only; canonical integration, practice bindings, fixtures and written runtime tests pending.
+- Full independent static mathematical verification and visual parity reconciliation still pending.
+
+## Source limitations
+- Use original mathematically equivalent wording, not transcribed textbook passages or imagery.
+- G2 Q37 table labels and the stated decibel formula need reconciliation; draft uses the formula for a fictional example, not hearing guidance.
+- Applied source absent in approved index.
+- M1/M4 page appearance and exercise sequence coincide, but distinct file hashes retained and atomic equality not claimed.
+- Unrelated mid-unit Q2–8 identified as 6-1 review, not added to current lesson; inspect other unit-review pages for lesson-specific items before closure.
+
+No tests, manual CI, Stage D, production routing, deployment or merge performed.
