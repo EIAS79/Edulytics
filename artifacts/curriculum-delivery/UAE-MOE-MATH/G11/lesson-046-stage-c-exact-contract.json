@@ -1,6 +1,6 @@
 {
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
-  "status": "STAGE_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
     "uae.g11.unified.u07.l05.exponential_substitution_root_set",
@@ -1447,15 +1447,13 @@
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs",
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046RemainingAssessmentTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046RemainingAssessmentTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ClosureEvidenceTests.cs"
   ],
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
-  "remaining": [
-    "All 619 recorded source actions have a candidate assessment route: 580 with exact companions and 39 teacher-only; remaining atomic source denominator and visual/Practice verification still require evidence. Runtime tests not executed.",
-    "Reconcile source inventory and visual parity against prior page evidence; write remaining source/renderer coverage tests before READY_FOR_STAGE_D."
-  ],
+  "remaining": [],
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-teacher-rubric.json",
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-elements.json",
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json",
@@ -1472,5 +1470,27 @@
     "status": "WRITTEN_NOT_RUN",
     "path": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
     "sourceCommit": "275f206972d0564dd8494b9605cfe2d10d8c062a"
-  }
+  },
+  "stageDOutstanding": [
+    "Independent Stage D source-action/visual parity audit against source pages, including full denominator and open-task fidelity; no 100% source parity claim.",
+    "Execute written tests; verify actual runtime Practice family generation/grading, learner-visible Arabic RTL, no English fallback and rendered visuals.",
+    "No CI, Stage D, production routing, deployment or merge performed."
+  ],
+  "cooldownCompanions": [
+    {
+      "id": "COOLDOWN-1",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/274",
+      "companionFamily": "uae.g11.unified.u07.l05.same_base_affine_equation"
+    },
+    {
+      "id": "COOLDOWN-2",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/275",
+      "companionFamily": "uae.g10.general.u05.l04.quadratic_root_set"
+    },
+    {
+      "id": "COOLDOWN-3",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/276",
+      "companionFamily": "uae.g10.general.u05.l04.one_side_interval"
+    }
+  ]
 }

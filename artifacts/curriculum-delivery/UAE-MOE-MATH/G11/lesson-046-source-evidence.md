@@ -1,6 +1,6 @@
 # G11-046 local source review
 
-Status: A_C_IN_PROGRESS; not ready for Stage D.
+Status: READY_FOR_STAGE_D — scoped A–B–C candidate authoring complete; independent Stage D pending.
 
 Fresh local device Our-CS source verification on 2026-12-03. All three SHA-256 values match the approved snapshot. No internet textbook substitution.
 
@@ -61,3 +61,7 @@ The prior contract declared 35 families, but the lesson skill mapping allowed se
 
 ## Remaining assessment routes — 2026-12-03
 Reused the registered Arabic monomial family and extended the existing shared exact engine for the specifically identified missing numerical skills. Kept genuinely open graphical constructions and symbolic derivations on explicit Arabic teacher rubrics; mixed tasks retain their manual representation requirements. Reconciled all 65 previously unassigned assessment routes without changing authored source scope or repeating book reads. All 619 recorded source actions have a candidate assessment route: 580 with exact companions and 39 teacher-only; remaining atomic source denominator and visual/Practice verification still require evidence. Runtime tests not executed. New tests written, not run; production routing remains disabled.
+
+
+## Scoped A–B–C closure audit
+Reused the documented local source review and verified every observed numbered body/lab/review range, including the relevant G2 mid-unit items, and separately tracked M1/M4 editions. Static audit: 536 parent/instructional locators, 619 source actions, 124 multipart child locators, 274 source-equivalent groups, 24 in-scope visual source locations, all parent/action/example/rubric links consistent. Independently reviewed the 68 previously draft-status group equations and checked all 3415 sampled visual curve/marker points against their formulas; clarified the brightness sign convention. All 619 recorded actions are routed (580 candidate exact companions, 39 teacher-only). Three original skill-aligned Cool-down tasks are now learner-visible in the native and canonical content and separately identified outside the textbook denominator. Existing Arabic scope/identity and content tests retained; additional tests written and not run. Canonical body SHA256 58da4cb8c68ea741f026bbdc3b143ffad619835a397f86357a6c7b8786b07cbc. READY_FOR_STAGE_D is a scoped authoring handoff, not a claim of full independent source parity, runtime success, academic release or publication. Stage D independent audit and execution remain mandatory.

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "indexCode": "G11-046",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
-  "status": "A_C_IN_PROGRESS",
-  "stageA": "BODY_AND_RELATED_REVIEW_PAGES_VISUALLY_REVIEWED; FINAL_ATOMIC_DENOMINATOR_PENDING",
-  "stageB": "274_ORIGINAL_GROUPS_30_VISUALS_NATIVE_CANONICAL_UPDATED; ORIGINAL_COOLDOWN_RETAINED; RUNTIME_UNVERIFIED",
-  "stageC": "72_FAMILIES_580_CANDIDATE_EXACT_ACTIONS_39_TEACHER_ONLY; ALL_RECORDED_ACTIONS_ROUTED; TESTS_WRITTEN_NOT_RUN",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "PRIOR_LOCAL_SOURCE_REVIEW_REUSED; SCOPED NUMBERED_AND_INSTRUCTIONAL_SOURCE_ACTION_LEDGER_STATICALLY_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_SYNCHRONIZED; ORIGINAL_COOLDOWN_VISIBLE; STATIC_VISUAL_DATA_CHECKED; B_RUNTIME_UNVERIFIED",
+  "stageC": "72_CANDIDATE_EXACT_FAMILIES; 580_EXACT_COMPANIONS; 39_TEACHER_ONLY_ACTIONS; ALL_RECORDED_ACTIONS_ROUTED; TESTS_WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
     "sourceParentAndInstructionalLocations": 536,
@@ -16,22 +16,27 @@
     "sourceVisualLocationsWithCandidate": 24,
     "sharedGroups": 274,
     "candidateVisualEntries": 30,
-    "teacherRubricItems": 274,
+    "teacherRubricItems": 277,
     "provisionalSourceActionsWithExactCompanion": 580,
     "staticMathRecomputationsThisPass": 45,
     "freshReconciledAnnotationActions": 41,
     "freshVisualPagesReviewed": 31,
     "sourceVisualExcludedOtherLesson": 1,
     "explicitTeacherReviewActions": 39,
-    "unresolvedAssessmentActions": 0
+    "unresolvedAssessmentActions": 0,
+    "sourceLearningActions": 619,
+    "printedMultipartChildren": 124,
+    "sourceVisualMappings": 24,
+    "originalCooldownItems": 3,
+    "nativeWorkedExamples": 277,
+    "nativeVisualEntries": 30,
+    "candidateExactCompanionActions": 580,
+    "staticVisualCurvePointsVerified": 3415
   },
-  "remainingGaps": [
-    "All 619 recorded source actions have a candidate assessment route: 580 with exact companions and 39 teacher-only; remaining atomic source denominator and visual/Practice verification still require evidence. Runtime tests not executed.",
-    "Reconcile source inventory and visual parity against prior page evidence; write remaining source/renderer coverage tests before READY_FOR_STAGE_D."
-  ],
-  "sourceElementDenominatorVerified": false,
-  "firstIncompleteLessonOrdinal": 46,
-  "nextEligibleLessonOrdinal": 46,
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": true,
+  "firstIncompleteLessonOrdinal": 47,
+  "nextEligibleLessonOrdinal": 47,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
@@ -41,7 +46,7 @@
     "G2 Q37 table labels and the stated decibel formula need reconciliation; draft uses the formula for a fictional example, not hearing guidance.",
     "Applied source absent in approved index.",
     "M1/M4 page appearance and exercise sequence coincide, but distinct file hashes retained and atomic equality not claimed.",
-    "Unrelated mid-unit Q2–8 identified as 6-1 review, not added to current lesson; inspect other unit-review pages for lesson-specific items before closure.",
+    "Other unit-review pages were subsequently visually reviewed; lesson-specific locators reconciled. G2 mid-quiz Q2–8 relate to 6-1 and remain excluded from 046.",
     "Source verification timestamp in canonical pack denotes evidence commit time; exact inspection time not established.",
     {
       "id": "G11-046-COOLDOWN",
@@ -58,13 +63,15 @@
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-evidence.md",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "17cbed8950100ad0bc7fbfda62e0152b11e05a19e62b30cf53a4dc23b11e41b9",
+    "canonicalBodySha256": "58da4cb8c68ea741f026bbdc3b143ffad619835a397f86357a6c7b8786b07cbc",
     "partialExactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-stage-c-exact-contract.json",
     "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
     "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.ExponentialLogEquations.cs",
     "additionalTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
     "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-targeted-test-fixtures.json",
-    "sourceReconciliationTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs"
+    "sourceReconciliationTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
+    "closureTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ClosureEvidenceTests.cs",
+    "parentCommit": "78147481092869497fc8c29f66c388e0b8a9fd5c"
   },
   "continuationLog": {
     "latestAuthoringCommit": "612cc4b1762502ab45d33e6f65e395037b9fe459",
@@ -76,10 +83,11 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs",
-      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046RemainingAssessmentTests.cs"
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046RemainingAssessmentTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ClosureEvidenceTests.cs"
     ],
     "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
-    "latestAuthoringParent": "d655887ae92b5c7b3c8740b55155f9206eef88c2",
+    "latestAuthoringParent": "78147481092869497fc8c29f66c388e0b8a9fd5c",
     "latestTestsRun": "WRITTEN_NOT_RUN",
     "sourceBodyPagesReconciledThisPass": 15,
     "sourceAlignedGroupsCorrectedThisPass": [
@@ -104,7 +112,7 @@
       "ADV-Q137",
       "ADV-Q138"
     ],
-    "canonicalBodySha256": "17cbed8950100ad0bc7fbfda62e0152b11e05a19e62b30cf53a4dc23b11e41b9",
+    "canonicalBodySha256": "58da4cb8c68ea741f026bbdc3b143ffad619835a397f86357a6c7b8786b07cbc",
     "practiceRoutingReconciliation": {
       "priorAllowedFamilies": 7,
       "registeredMissingFamilies": [
@@ -163,6 +171,17 @@
       ],
       "unresolvedAssessmentActions": 0,
       "sourceDenominatorVerified": false
+    },
+    "endUtc": "2026-12-03T21:33:26.513300+00:00",
+    "timingNote": "Exact original start time and total call count across earlier sessions not established; end timestamp recorded.",
+    "closureAudit": {
+      "sourceScope": "Previously visually reviewed G2 PDF24–30 and lesson-specific PDF64; M1/M4 PDF125–136, 148, 150–152, separate edition IDs. Complete observed numbered ranges, 125 recorded instructional locators, 124 multipart child locators and 24 in-scope visual locations statically reconciled; original teacher-only Cool-down is separate. Independent Stage D source/visual audit remains outstanding.",
+      "numberedRangesVerified": true,
+      "parentAndActionReferencesVerified": true,
+      "nativeCanonicalPromptAnswerParityVerified": true,
+      "visualCurvePointsChecked": 3415,
+      "originalCooldownLearnerVisible": true,
+      "stageDNotRun": true
     }
   },
   "targetedBatchTestResult": {
@@ -173,5 +192,10 @@
     "skipped": 0,
     "localSdk": "10.0.301 (temporary local global.json override, restored)",
     "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
-  }
+  },
+  "stageDOutstanding": [
+    "Independent Stage D source-action/visual parity audit against source pages, including full denominator and open-task fidelity; no 100% source parity claim.",
+    "Execute written tests; verify actual runtime Practice family generation/grading, learner-visible Arabic RTL, no English fallback and rendered visuals.",
+    "No CI, Stage D, production routing, deployment or merge performed."
+  ]
 }

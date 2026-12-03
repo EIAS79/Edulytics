@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
-  "status": "DRAFT_STATIC_AUTHORED_PENDING_RECONCILIATION",
+  "status": "READY_FOR_STAGE_D",
   "criteria": [
     "تحديد مجال الحجج وصلاحية الأساس",
     "التحويلات المكافئة واستعمال الخواص",
@@ -3170,6 +3170,45 @@
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/273",
       "reviewRequired": true,
       "printedParts": []
+    },
+    {
+      "groupId": "COOLDOWN-1",
+      "expected": "x=4",
+      "steps": [
+        "حوّل 16 إلى 4².",
+        "ساوِ الأسين: 2(x−1)=x+2، ومنه x=4.",
+        "تحقق: 16³=4⁶."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/274",
+      "reviewRequired": true,
+      "printedParts": [],
+      "origin": "ORIGINAL_COOLDOWN_NOT_SOURCE_DENOMINATOR"
+    },
+    {
+      "groupId": "COOLDOWN-2",
+      "expected": "x=5",
+      "steps": [
+        "المجال يقتضي 3x>0 وx²−10>0.",
+        "حل x²−3x−10=(x−5)(x+2)=0.",
+        "اقبل x=5 فقط؛ x=−2 خارج المجال."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/275",
+      "reviewRequired": true,
+      "printedParts": [],
+      "origin": "ORIGINAL_COOLDOWN_NOT_SOURCE_DENOMINATOR"
+    },
+    {
+      "groupId": "COOLDOWN-3",
+      "expected": "(1,9]",
+      "steps": [
+        "حدد المجال x>1.",
+        "عند الأساس 1/2 تنعكس المتباينة: x−1≤(1/2)^(−3)=8.",
+        "قاطع مع المجال: 1<x≤9؛ الطرف 9 مشمول."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/276",
+      "reviewRequired": true,
+      "printedParts": [],
+      "origin": "ORIGINAL_COOLDOWN_NOT_SOURCE_DENOMINATOR"
     }
   ],
   "cooldown": {
