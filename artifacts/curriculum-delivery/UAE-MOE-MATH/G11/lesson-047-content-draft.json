@@ -1,0 +1,1222 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-047",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:06",
+  "title": "استخدام الدوال الأسية واللوغاريتمية",
+  "status": "A_C_IN_PROGRESS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G2",
+      "file": "02-1.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+      "sha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+      "edition": "2019–2020",
+      "start": 55,
+      "count": 8,
+      "printedStart": 405,
+      "related": [
+        63
+      ],
+      "shaVerification": "Prior fresh local SHA match from 046; PDF reopened this session",
+      "review": "VISIBLE_PAGE_SPAN_REVIEWED"
+    }
+  ],
+  "sections": [
+    {
+      "title": "النمو والاضمحلال المستمران",
+      "explanation": "إذا كانت القيمة الابتدائية A>0 وk>0 فإن N=Ae^(kt) نمو، وN=Ae^(−kt) اضمحلال. k بوحدة مقلوب الزمن. لا تخلط المعدل المستمر بعامل النمو لكل فترة.",
+      "example": "A=100 وk=ln2/4 ⇒ N(4)=200."
+    },
+    {
+      "title": "نصف العمر",
+      "explanation": "T=ln2/k، وN(t)=A·2^(−t/T). لإيجاد الزمن من نسبة باقية p∈(0,1] استخدم t=−ln(p)/k.",
+      "example": "إذا بقي الثمن فقد مر ثلاثة أنصاف أعمار."
+    },
+    {
+      "title": "استنتاج المعدل ومقارنة النماذج",
+      "explanation": "من نقطتين في نموذج أسي N(0)=A وN(T)=B نحصل على k=ln(B/A)/T (مع إشارته). لمقارنة نموذجين ساو بينهما وخذ ln، وافحص اتجاه المقارنة.",
+      "example": "إذا 100e^(0.1t)=200e^(0.05t)، فإن t=20ln2."
+    },
+    {
+      "title": "النمو اللوجستي",
+      "explanation": "F(t)=L/(1+ae^(−kt))، حيث L,a,k>0. يبدأ عند L/(1+a) ويقترب من L، ولا يبلغه عند زمن منتهٍ. لاستهداف Y بين البداية وL استخدم t=ln(aY/(L−Y))/k.",
+      "example": "1000/(1+4e^(−kt)) تبلغ 500 عند kt=ln4."
+    },
+    {
+      "title": "التفسير والنمذجة",
+      "explanation": "حدد وحدات المتغيرات، وافحص البيانات والمجال المعقول، ولا تساوِ التنبؤ الرياضي بقياس حقيقي أو ضمان للنتيجة.",
+      "example": "قارن بين نمو أسي غير محدود ونمو له سعة قصوى."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "topic": "نصف العمر",
+      "prompt": "كمية رياضية افتراضية نصف عمرها 1200 سنة. أوجد k واكتب قانون الاضمحلال لقيمة ابتدائية A.",
+      "answer": "k=ln2/1200≈0.00057762؛ N=Ae^(−kt).",
+      "steps": [
+        "A/2=Ae^(−1200k).",
+        "خذ ln واقسم على −1200."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "G1",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "topic": "نصف العمر",
+      "prompt": "أوجد ثابت الاضمحلال لكمية افتراضية نصف عمرها 900 سنة.",
+      "answer": "k=ln2/900≈0.00077016.",
+      "steps": [
+        "ضع N/A=1/2 ثم اعزل k."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "E2",
+      "physicalPage": 56,
+      "printedPage": 406,
+      "topic": "تقدير الزمن والنسبة",
+      "prompt": "في نموذج افتراضي نصف عمره 2000 سنة: (أ) متى تبقى 12.5%؟ (ب) كم تبقى كنسبة بعد 3000 سنة؟",
+      "answer": "أ) 6000 سنة؛ ب) 2^(−1.5)≈35.3553%.",
+      "steps": [
+        "12.5%=1/8=2⁻³.",
+        "عوّض t/T=1.5."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "G2",
+      "physicalPage": 56,
+      "printedPage": 406,
+      "topic": "تقدير الزمن والكمية",
+      "prompt": "نموذج تناقص نصف عمره 600 وحدة زمن. (أ) متى تتناقص الكمية من 48 إلى 6؟ (ب) ما نسبة الباقي بعد 1500 وحدة زمن؟",
+      "answer": "أ) 1800؛ ب) 2^(−2.5)≈17.6777%.",
+      "steps": [
+        "6/48=1/8.",
+        "النسبة=2^(−t/600)."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "E3",
+      "physicalPage": 57,
+      "printedPage": 407,
+      "topic": "النمو المستمر ومقارنة نموذجين",
+      "prompt": "كمية مجردة تبدأ عند 400 وتصل إلى 600 في 5 وحدة زمن. (أ) أوجد ثابت النمو k؛ (ب) متى تبلغ 1200؟ (ج) يبدأ نموذج آخر عند 200 وينمو وفق D(t)=200e^(0.16t). متى يتساويان، وأيهما أكبر بعد ذلك؟",
+      "answer": "أ) k=ln(600/400)/5≈0.08109؛ ب) 13.54756؛ ج) t≈8.78436؛ النموذج الثاني أكبر بعد التقاطع.",
+      "steps": [
+        "k=ln(B/A)/T.",
+        "t=ln(C/A)/k.",
+        "ساو النموذجين وخذ ln؛ قارن معدلي النمو."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "G3",
+      "physicalPage": 57,
+      "printedPage": 407,
+      "topic": "النمو المستمر ومقارنة نموذجين",
+      "prompt": "كمية مجردة تبدأ عند 200 وتصل إلى 300 في 4 وحدة زمن. (أ) أوجد ثابت النمو k؛ (ب) متى تبلغ 800؟ (ج) يبدأ نموذج آخر عند 100 وينمو وفق D(t)=100e^(0.18t). متى يتساويان، وأيهما أكبر بعد ذلك؟",
+      "answer": "أ) k=ln(300/200)/4≈0.10137؛ ب) 13.67609؛ ج) t≈8.81488؛ النموذج الثاني أكبر بعد التقاطع.",
+      "steps": [
+        "k=ln(B/A)/T.",
+        "t=ln(C/A)/k.",
+        "ساو النموذجين وخذ ln؛ قارن معدلي النمو."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "E4",
+      "physicalPage": 58,
+      "printedPage": 408,
+      "topic": "النمو اللوجستي",
+      "prompt": "للنموذج F(t)=1200/(1+5e^(−0.06t)) حيث t≥0: (أ) ارسم المنحنى؛ (ب) أوجد خط التقارب الأفقي؛ (ج) هل يصل إلى الحد الأعلى؟ (د) متى يبلغ 1000؟",
+      "answer": "أ) منحنى متزايد يبدأ عند 200؛ ب) y=1200؛ ج) لا، يقترب من 1200؛ د) t=ln(5·1000/(1200−1000))/0.06≈53.64793.",
+      "steps": [
+        "احسب قيمة البداية ونقاطًا إضافية.",
+        "e^(−kt) يتجه للصفر عند t→∞.",
+        "اعزل الأس: e^(−kt)=(L/Y−1)/a."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "G4",
+      "physicalPage": 58,
+      "printedPage": 408,
+      "topic": "النمو اللوجستي",
+      "prompt": "للنموذج F(t)=900/(1+8e^(−0.08t)) حيث t≥0: (أ) ارسم المنحنى؛ (ب) أوجد خط التقارب الأفقي؛ (ج) هل يصل إلى الحد الأعلى؟ (د) متى يبلغ 870؟",
+      "answer": "أ) منحنى متزايد يبدأ عند 100؛ ب) y=900؛ ج) لا، يقترب من 900؛ د) t=ln(8·870/(900−870))/0.08≈68.08422.",
+      "steps": [
+        "احسب قيمة البداية ونقاطًا إضافية.",
+        "e^(−kt) يتجه للصفر عند t→∞.",
+        "اعزل الأس: e^(−kt)=(L/Y−1)/a."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "topic": "الاضمحلال الأسي ونصف العمر",
+      "prompt": "كمية رياضية افتراضية نصف عمرها 80 وحدة زمن، وقيمتها الأولية 48. (أ) أوجد k في N(t)=N₀e^(−kt) واكتب النموذج؛ (ب) متى تبلغ 18؟ (ج) كم تبقى عند t=30؟ (د) متى تبلغ 0.125 من القيمة الأصلية؟",
+      "answer": "أ) k=ln2/80≈0.00866، N=48·2^(−t/80)؛ ب) 113.203؛ ج) 37.01306؛ د) 240.",
+      "steps": [
+        "نصف العمر يعطي e^(−kT)=1/2.",
+        "اعزل t باستخدام ln عند طلب الزمن.",
+        "عوّض مباشرة عند طلب الكمية."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "topic": "النمو الأسي وحدود النموذج",
+      "prompt": "في نموذج رياضي مجرد A(t)=3e^(kt) تصبح الكمية 12 عند t=8. (أ) أوجد k؛ (ب) احسب A(2)؛ (ج) هل يكفي النموذج المجرد لاتخاذ قرار في الحياة الواقعية؟",
+      "answer": "أ) k=ln4/8؛ ب) 3√2≈4.24264؛ ج) لا؛ يلزم التحقق من الافتراضات والقياسات الواقعية.",
+      "steps": [
+        "12/3=4؛ 8k=ln4.",
+        "A(2)=3·4^(2/8).",
+        "النموذج لا يحدد وحده السلامة أو صلاحية قرار عملي."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "topic": "النمو اللوجستي",
+      "prompt": "للنموذج F(t)=2500/(1+9e^(−0.04t)) حيث t≥0: (أ) ارسم المنحنى؛ (ب) أوجد خط التقارب الأفقي؛ (ج) هل يصل إلى الحد الأعلى؟ (د) متى يبلغ 2400؟",
+      "answer": "أ) منحنى متزايد يبدأ عند 250؛ ب) y=2500؛ ج) لا، يقترب من 2500؛ د) t=ln(9·2400/(2500−2400))/0.04≈134.38196.",
+      "steps": [
+        "احسب قيمة البداية ونقاطًا إضافية.",
+        "e^(−kt) يتجه للصفر عند t→∞.",
+        "اعزل الأس: e^(−kt)=(L/Y−1)/a."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "topic": "الاضمحلال الأسي ونصف العمر",
+      "prompt": "كمية رياضية افتراضية نصف عمرها 120 وحدة زمن، وقيمتها الأولية 60. (أ) أوجد k في N(t)=N₀e^(−kt) واكتب النموذج؛ (ب) متى تبلغ 15؟ (ج) كم تبقى عند t=50؟ (د) متى تبلغ 0.16666666666666666 من القيمة الأصلية؟",
+      "answer": "أ) k=ln2/120≈0.00578، N=60·2^(−t/120)؛ ب) 240؛ ج) 44.94921؛ د) 310.1955.",
+      "steps": [
+        "نصف العمر يعطي e^(−kT)=1/2.",
+        "اعزل t باستخدام ln عند طلب الزمن.",
+        "عوّض مباشرة عند طلب الكمية."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "topic": "النمو المستمر ومقارنة نموذجين",
+      "prompt": "كمية مجردة تبدأ عند 90 وتصل إلى 360 في 20 وحدة زمن. (أ) أوجد ثابت النمو k؛ (ب) متى تبلغ 900؟ (ج) يبدأ نموذج آخر عند 40 وينمو وفق D(t)=40e^(0.11t). متى يتساويان، وأيهما أكبر بعد ذلك؟",
+      "answer": "أ) k=ln(360/90)/20≈0.06931؛ ب) 33.21928؛ ج) t≈19.93178؛ النموذج الثاني أكبر بعد التقاطع.",
+      "steps": [
+        "k=ln(B/A)/T.",
+        "t=ln(C/A)/k.",
+        "ساو النموذجين وخذ ln؛ قارن معدلي النمو."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "topic": "النمو اللوجستي",
+      "prompt": "F(t)=2400/(1+11e^(−0.08t)). (أ) ارسم F عندما 0≤t≤100؛ (ب) متى يبلغ F=2300؟",
+      "answer": "أ) يبدأ عند 200 ويقترب من 2400؛ ب) ln(253)/0.08≈69.16737.",
+      "steps": [
+        "احسب قيم الجدول وارسم المنحنى.",
+        "2400/2300−1=1/23؛ e^(−0.08t)=1/253."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "عكس الاضمحلال",
+      "prompt": "بقيت 81% من كمية افتراضية نصف عمرها 500 سنة. قدر الزمن.",
+      "answer": "t=−500ln(0.81)/ln2≈152.00309 سنة.",
+      "steps": [
+        "0.81=2^(−t/500)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "نسبة الاضمحلال",
+      "prompt": "في نموذج نصف عمره 4000 سنة، ما نسبة الباقي بعد 6000 سنة؟",
+      "answer": "2^(−1.5)≈35.3553%.",
+      "steps": [
+        "عوّض t/T=1.5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "الاضمحلال",
+      "prompt": "كمية افتراضية تبدأ بـ90 ونصف عمرها 60. متى تصبح 10؟",
+      "answer": "t=60ln9/ln2≈190.1955.",
+      "steps": [
+        "10/90=1/9؛ اعزل t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "تقدير النمو",
+      "prompt": "ارتفعت قيمة مؤشر افتراضي من 500 إلى 800 خلال 6 سنوات. (أ) اكتب نموذج النمو؛ (ب) قدر القيمة بعد 20 سنة؛ (ج) متى تصبح 1500؟",
+      "answer": "أ) A=500(1.6)^(t/6)؛ ب) 2395.35533؛ ج) 14.02473 سنة.",
+      "steps": [
+        "استخرج k=ln(1.6)/6.",
+        "عوّض t=20؛ ثم اعزل t عند A=1500."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "استنتاج نصف العمر",
+      "prompt": "فقدت كمية افتراضية 20% خلال 40 سنة. أوجد نصف عمرها.",
+      "answer": "T=40ln2/(−ln0.8)≈124.25135 سنة.",
+      "steps": [
+        "النسبة الباقية 0.8، لا 0.2.",
+        "k=−ln(0.8)/40؛ T=ln2/k."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "تحديد معامل لوجستي",
+      "prompt": "F(t)=1000/(1+4e^(−kt)) وF(10)=500. (أ) أوجد k؛ (ب) متى تبلغ 800؟",
+      "answer": "أ) k=ln4/10؛ ب) t=20.",
+      "steps": [
+        "F(10)=500 ⇒ 4e^(−10k)=1.",
+        "F=800 ⇒ 4e^(−kt)=1/4؛ t=ln16/k."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "مقارنة نماذج النمو",
+      "prompt": "F(t)=20·2^(t/10)، G(t)=200/(1+9·2^(−t/10)). (أ) ارسمهما من 0 إلى 60؛ (ب) حدد نقاط التقاطع؛ (ج) أيهما يلائم كمية لها موارد محدودة؟",
+      "answer": "أ) F غير محدودة وG تقترب من 200؛ ب) t=0 فقط؛ ج) G.",
+      "steps": [
+        "ضع u=2^(t/10)≥1.",
+        "20u=200u/(u+9) ⇒ u=1.",
+        "قارن الحدين عندما t→∞."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "إنشاء نموذج",
+      "prompt": "ابتكر كمية افتراضية تنمو أو تتناقص بمعدل مستمر، ثم اكتب مسألة زمن وحلها.",
+      "answer": "مثال: A=80e^(0.2t)، تبلغ 160 عند t=5ln2.",
+      "steps": [
+        "اختر قيمة ابتدائية موجبة وثابتًا غير صفري.",
+        "اعزل الزمن باستخدام ln."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "معادلة أسية ولوجستية",
+      "prompt": "حل 20·2^t=400/(1+4·2^(−t)) حيث t≥0.",
+      "answer": "t=4",
+      "steps": [
+        "ضع u=2^t؛ 20u=400u/(u+4).",
+        "u=16؛ t=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "برهان التقارب",
+      "prompt": "أثبت أن F(t)=L/(1+Ae^(−kt)) تقترب من L دون بلوغها لكل t منتهٍ، حيث L,A,k>0.",
+      "answer": "0<F(t)<L؛ النهاية L.",
+      "steps": [
+        "A e^(−kt)>0، فالمقام أكبر من 1.",
+        "e^(−kt)→0 عند t→∞."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "مثال للنمو المحدود",
+      "prompt": "اعرض مثالًا افتراضيًا لكمية لا تستطيع تجاوز سعة ثابتة، واشرح لماذا يناسبها النموذج اللوجستي.",
+      "answer": "مثل عدد المقاعد المشغولة في قاعة ذات 200 مقعد؛ نموذج محدود بسعة 200 على المدى الطويل.",
+      "steps": [
+        "حدد قيدًا واقعيًا على الحجم.",
+        "لا تعامل نموذجًا تقريبيًا باعتباره ضمانًا."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "topic": "مقارنة استخدامات النماذج",
+      "prompt": "متى تستخدم نموذجًا أسيًا مستمرًا ومتى تستخدم نموذجًا لوجستيًا؟ وكيف تستخدم اللوغاريتم لحساب الزمن؟",
+      "answer": "الأسي لمعدل نسبي ثابت دون حد مفروض؛ اللوجستي لنمو يتباطأ قرب سعة؛ ln يعزل المتغير في الأس.",
+      "steps": [
+        "اذكر الافتراضات والمجال.",
+        "اختبر النموذج باستخدام البيانات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة المخطط الدائري",
+      "prompt": "في استطلاع افتراضي من 120 شخصًا اختار 30 فئة A. ما زاوية قطاعها؟",
+      "answer": "90°",
+      "steps": [
+        "30/120×360°=90°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة الاحتمال",
+      "prompt": "اختر كتابين دون إرجاع من 8 كتب متميزة. ما احتمال اختيار كتابين محددين؟",
+      "answer": "1/28",
+      "steps": [
+        "عدد الأزواج C(8,2)=28."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة مساحة قطاع",
+      "prompt": "دائرة نصف قطرها 10 وحدات مقسمة إلى 5 قطاعات متساوية. أوجد مساحة القطاع.",
+      "answer": "20π≈62.83",
+      "steps": [
+        "πr²/5=20π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة تفسير البيانات",
+      "prompt": "في مجموعة من 80 شخصًا مارس 20 نشاط A، ومن هؤلاء مارس 8 نشاط B أيضًا. هل نسبة ممارسي النشاطين من الجميع 40%؟",
+      "answer": "لا؛ 8/80=10%، بينما 8/20=40% نسبة شرطية.",
+      "steps": [
+        "حدد المقام المناسب لكل نسبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة التحويل",
+      "prompt": "اكتب ln y=3 في صورة أسية.",
+      "answer": "y=e³",
+      "steps": [
+        "تعريف ln."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة التحويل",
+      "prompt": "اكتب e^(3x−2)=20 في صورة لوغاريتمية.",
+      "answer": "3x−2=ln20",
+      "steps": [
+        "خذ ln للطرفين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة التحويل",
+      "prompt": "اكتب ln 4+2ln x=5 في صورة أسية مع المجال.",
+      "answer": "4x²=e⁵، x>0",
+      "steps": [
+        "ادمج اللوغاريتمات داخل المجال المشترك."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة النسب اللوغاريتمية",
+      "prompt": "مقياس مجرد M=log₁₀ R؛ (أ) ما نسبة R لفرق 1 وفرق 2؟ (ب) ما قيمة R عند M=4؟ (ج) قرب log₇ 3 باستخدام ln.",
+      "answer": "أ) 10، 100؛ ب) 10000؛ ج) 0.56458.",
+      "steps": [
+        "R=10^M؛ النسب تحددها فروق M.",
+        "قاعدة تغيير الأساس."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (6/7)x=3/14.",
+      "answer": "x=21/84≈0.25.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (9/10)x=3/5.",
+      "answer": "x=30/45≈0.66667.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (5/12)x=15/18.",
+      "answer": "x=180/90≈2.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (7/9)x=14/1.",
+      "answer": "x=126/7≈18.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (9/8)x=27/1.",
+      "answer": "x=216/9≈24.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (4/5)x=12/7.",
+      "answer": "x=60/28≈2.14286.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (3/4)x=9/10.",
+      "answer": "x=36/30≈1.2.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "topic": "مراجعة معادلات نسبية",
+      "prompt": "حل (2/5)x=6/1.",
+      "answer": "x=30/2≈15.",
+      "steps": [
+        "اضرب الطرفين في مقلوب معامل x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 56,
+      "printedPage": 406,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 56,
+      "printedPage": 406,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 57,
+      "printedPage": 407,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 57,
+      "printedPage": 407,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 58,
+      "printedPage": 408,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 58,
+      "printedPage": 408,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 59,
+      "printedPage": 409,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 60,
+      "printedPage": 410,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 61,
+      "printedPage": 411,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "page": 58,
+      "groups": [
+        "E4",
+        "G4"
+      ],
+      "expected": "logistic curves and upper asymptote"
+    },
+    {
+      "page": 60,
+      "groups": [
+        "Q13"
+      ],
+      "expected": "compare exponential and logistic curves"
+    },
+    {
+      "page": 61,
+      "groups": [
+        "Q19",
+        "Q26"
+      ],
+      "expected": "table based review"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [
+    "Reconcile exact printed subparts, opening objectives, note boxes and later unit review scope.",
+    "Original native graphs, rubric, canonical integration, practice bindings, fixtures and tests pending.",
+    "Review all numeric answers and source skill parity independently."
+  ],
+  "sourceLimitations": [
+    "PDF62 is notes only; PDF63 is study guide. No external textbook substitution.",
+    "Abstract hypothetical quantities replace sensitive real-world health/safety contexts without asserting operational advice."
+  ]
+}
