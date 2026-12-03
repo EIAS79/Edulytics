@@ -1,0 +1,121 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:07",
+  "status": "STAGE_C_IN_PROGRESS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u07.l07.model_residual_comparison",
+    "uae.g11.unified.u07.l07.nonlinear_linearized_fit"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u07.l07.model_residual_comparison",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-048-M1-140-E4-ACTION-1",
+        "G11-048-M1-146-Q27-ACTION-1",
+        "G11-048-M1-146-Q28-ACTION-1",
+        "G11-048-M1-146-Q29-ACTION-1",
+        "G11-048-M4-140-E4-ACTION-1",
+        "G11-048-M4-146-Q27-ACTION-1",
+        "G11-048-M4-146-Q28-ACTION-1",
+        "G11-048-M4-146-Q29-ACTION-1"
+      ],
+      "sourceGroups": [
+        "E4",
+        "G4",
+        "Q16",
+        "Q17",
+        "Q24",
+        "Q27",
+        "Q28",
+        "Q29"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    },
+    {
+      "family": "uae.g11.unified.u07.l07.nonlinear_linearized_fit",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-048-M1-137-E1-ACTION-1",
+        "G11-048-M1-138-E2-ACTION-1",
+        "G11-048-M1-139-E3-ACTION-1",
+        "G11-048-M1-142-E5-ACTION-1",
+        "G11-048-M1-143-E6-ACTION-1",
+        "G11-048-M1-147-Q53-ACTION-1",
+        "G11-048-M1-150-REVIEW-E6-ACTION-1",
+        "G11-048-M4-137-E1-ACTION-1",
+        "G11-048-M4-138-E2-ACTION-1",
+        "G11-048-M4-139-E3-ACTION-1",
+        "G11-048-M4-142-E5-ACTION-1",
+        "G11-048-M4-143-E6-ACTION-1",
+        "G11-048-M4-147-Q53-ACTION-1",
+        "G11-048-M4-150-REVIEW-E6-ACTION-1"
+      ],
+      "sourceGroups": [
+        "E1",
+        "G1",
+        "E2",
+        "G2",
+        "E3",
+        "G3",
+        "E5",
+        "G5A",
+        "G5B",
+        "E6",
+        "G6",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q8",
+        "Q9",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14",
+        "Q15",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22",
+        "Q23",
+        "Q30",
+        "Q53",
+        "REVIEW-E6",
+        "REVIEW-Q45",
+        "REVIEW-Q46"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    }
+  ],
+  "reusedFamilies": [],
+  "reusedFamilySourceActions": [],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u07.l07.model_residual_comparison",
+    "uae.g11.unified.u07.l07.nonlinear_linearized_fit"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs"
+  ],
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json",
+  "testsRun": "WRITTEN_NOT_RUN",
+  "remaining": [
+    "Complete per-source atomic reconciliation, source-aligned graphical/proof/interpretive mechanics and verification; runtime tests pending."
+  ]
+}

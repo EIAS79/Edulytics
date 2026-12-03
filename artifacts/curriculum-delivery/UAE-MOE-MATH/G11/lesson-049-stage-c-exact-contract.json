@@ -1,0 +1,136 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:01",
+  "status": "STAGE_C_IN_PROGRESS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u08.l01.altitude_projection_lengths",
+    "uae.g11.unified.u08.l01.geometric_mean_exact",
+    "uae.g11.unified.u08.l01.right_triangle_similarity"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u08.l01.altitude_projection_lengths",
+      "skillId": "geometry.right_triangle.geometric_mean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-20-E3-ACTION-1",
+        "G11-049-T1-21-G3A-ACTION-1",
+        "G11-049-T1-21-G3B-ACTION-1",
+        "G11-049-T1-22-Q5-ACTION-1",
+        "G11-049-T1-22-Q6-ACTION-1",
+        "G11-049-T1-23-Q18-ACTION-1",
+        "G11-049-T1-23-Q19-ACTION-1",
+        "G11-049-T1-23-Q20-ACTION-1",
+        "G11-049-T1-23-Q21-ACTION-1",
+        "G11-049-T1-23-Q22-ACTION-1",
+        "G11-049-T1-23-Q29-ACTION-1",
+        "G11-049-T1-23-Q30-ACTION-1"
+      ],
+      "sourceGroups": [
+        "E3",
+        "G3A",
+        "G3B",
+        "Q5",
+        "Q6",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22",
+        "Q29",
+        "Q30"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.geometric_mean_exact",
+      "skillId": "geometry.right_triangle.geometric_mean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-18-E1-ACTION-1",
+        "G11-049-T1-18-G1A-ACTION-1",
+        "G11-049-T1-18-G1B-ACTION-1",
+        "G11-049-T1-22-Q1-ACTION-1",
+        "G11-049-T1-22-Q2-ACTION-1",
+        "G11-049-T1-22-Q3-ACTION-1",
+        "G11-049-T1-22-Q8-ACTION-1",
+        "G11-049-T1-22-Q9-ACTION-1",
+        "G11-049-T1-22-Q10-ACTION-1",
+        "G11-049-T1-22-Q11-ACTION-1",
+        "G11-049-T1-22-Q12-ACTION-1",
+        "G11-049-T1-22-Q13-ACTION-1",
+        "G11-049-T1-23-Q26-ACTION-1",
+        "G11-049-T1-26-Q54-ACTION-1"
+      ],
+      "sourceGroups": [
+        "E1",
+        "G1A",
+        "G1B",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q8",
+        "Q9",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q26",
+        "Q54"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.right_triangle_similarity",
+      "skillId": "geometry.right_triangle.geometric_mean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-19-E2-ACTION-1",
+        "G11-049-T1-19-G2A-ACTION-1",
+        "G11-049-T1-19-G2B-ACTION-1",
+        "G11-049-T1-22-Q4-ACTION-1",
+        "G11-049-T1-22-Q14-ACTION-1",
+        "G11-049-T1-22-Q15-ACTION-1",
+        "G11-049-T1-22-Q16-ACTION-1",
+        "G11-049-T1-22-Q17-ACTION-1"
+      ],
+      "sourceGroups": [
+        "E2",
+        "G2A",
+        "G2B",
+        "Q4",
+        "Q14",
+        "Q15",
+        "Q16",
+        "Q17"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    }
+  ],
+  "reusedFamilies": [],
+  "reusedFamilySourceActions": [],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u08.l01.altitude_projection_lengths",
+    "uae.g11.unified.u08.l01.geometric_mean_exact",
+    "uae.g11.unified.u08.l01.right_triangle_similarity"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs"
+  ],
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json",
+  "testsRun": "WRITTEN_NOT_RUN",
+  "remaining": [
+    "Complete per-source atomic reconciliation, source-aligned graphical/proof/interpretive mechanics and verification; runtime tests pending."
+  ]
+}

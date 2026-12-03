@@ -141,19 +141,68 @@
         "G11-046-G2-Q19-ACTION-1"
       ],
       "scope": "Same mathematical mechanic; generated parameter bounds differ from original equivalents. Provisional source atomic reconciliation pending."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-E1-ACTION-1",
+        "G11-046-G2-24-PREVIOUS-ACTION-1",
+        "G11-046-G2-24-OBJ-EQUATION-ACTION-1",
+        "G11-046-G2-24-VOCAB-EQUATION-ACTION-1",
+        "G11-046-G2-G1A-ACTION-1",
+        "G11-046-G2-G1B-ACTION-1",
+        "G11-046-G2-MID-Q9-ACTION-1"
+      ],
+      "scope": "Same mathematical mechanic; original group may require additional teacher or visual assessment."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-E3-ACTION-1",
+        "G11-046-G2-24-OBJ-INEQUALITY-ACTION-1",
+        "G11-046-G2-24-VOCAB-INEQUALITY-ACTION-1",
+        "G11-046-G2-25-KEY-INEQ-CONSTANT-ACTION-1",
+        "G11-046-G2-G3A-ACTION-1",
+        "G11-046-G2-G3B-ACTION-1",
+        "G11-046-G2-MID-Q11-ACTION-1"
+      ],
+      "scope": "Same mathematical mechanic; original group may require additional teacher or visual assessment."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-E2-ACTION-1",
+        "G11-046-G2-24-KEY-EQUALITY-ACTION-1",
+        "G11-046-G2-25-NOTE-MC-SUBSTITUTE-ACTION-1",
+        "G11-046-G2-G2-ACTION-1",
+        "G11-046-G2-MID-Q1-ACTION-1",
+        "G11-046-G2-MID-Q10-ACTION-1",
+        "G11-046-G2-MID-Q12-ACTION-1"
+      ],
+      "scope": "Same mathematical mechanic; original group may require additional teacher or visual assessment."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-E4-ACTION-1",
+        "G11-046-G2-26-KEY-INEQ-TWO-SIDES-ACTION-1",
+        "G11-046-G2-G4-ACTION-1"
+      ],
+      "scope": "Same mathematical mechanic; original group may require additional teacher or visual assessment."
     }
   ],
   "allowedQuestionFamilies": [
-    "uae.g10.general.u05.l06.exponential_equation",
-    "uae.g10.general.u05.l06.exponential_two_bases",
     "uae.g10.general.u05.l04.direct_rational",
     "uae.g10.general.u05.l04.one_side_interval",
-    "uae.g10.general.u05.l04.two_sides_interval",
     "uae.g10.general.u05.l04.quadratic_root_set",
+    "uae.g10.general.u05.l04.two_sides_interval",
+    "uae.g10.general.u05.l06.exponential_equation",
+    "uae.g10.general.u05.l06.exponential_two_bases",
     "uae.g11.unified.u07.l05.exponential_substitution_root_set"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs"
   ],
@@ -161,7 +210,7 @@
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
-    "Remaining source actions and graphical/source-specific representations; source atomic reconciliation; runtime verification."
+    "Complete per-source atomic reconciliation, source-aligned graphical/proof/interpretive mechanics and verification; runtime tests pending."
   ],
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-teacher-rubric.json",
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-elements.json",
