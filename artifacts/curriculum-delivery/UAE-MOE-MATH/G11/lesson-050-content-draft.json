@@ -1169,10 +1169,11 @@
       "printedPage": 21,
       "topic": "برهان المتباينة 1.6",
       "prompt": "برهن: إذا c الأطول وc²<a²+b² فإن المثلث حاد الزوايا.",
-      "answer": "من قانون جيب التمام cos C=(a²+b²−c²)/(2ab)>0؛ C حادة وهي الأكبر، فجميع الزوايا حادة.",
+      "answer": "أنشئ مثلثًا قائمًا ساقاه a,b، ووتره c₀=√(a²+b²). وبما أن c أقصر من c₀، فإن عكس نظرية المفصلة يعطي أن الزاوية المحصورة بين a,b أصغر من 90°؛ وبما أن C أكبر الزوايا فكلها حادة.",
       "steps": [
-        "افترض تحقق متباينة المثلث.",
-        "يمكن أيضًا تقديم برهان هندسي بالمقارنة مع مثلث قائم بنفس الساقين؛ قانون جيب التمام برهان إضافي إذا سبق تعلمه."
+        "تحقق من وجود المثلث وأن c أطول ضلع.",
+        "أنشئ مثلثًا قائمًا بالساقين نفسيهما a,b؛ احسب وتره c₀ باستخدام فيثاغورس.",
+        "قارن c مع c₀؛ وبعكس نظرية المفصلة تكون الزاوية المقابلة لـ c أصغر من 90°؛ وبما أن C أكبر الزوايا فكلها حادة."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1184,9 +1185,11 @@
       "printedPage": 21,
       "topic": "برهان المتباينة 1.7",
       "prompt": "برهن: إذا c الأطول وc²>a²+b² فإن المثلث منفرج الزاوية.",
-      "answer": "cos C=(a²+b²−c²)/(2ab)<0؛ C منفرجة.",
+      "answer": "أنشئ مثلثًا قائمًا ساقاه a,b، ووتره c₀=√(a²+b²). وبما أن c أطول من c₀، فإن عكس نظرية المفصلة يعطي أن الزاوية المحصورة بين a,b أكبر من 90°؛ فيكون المثلث منفرجًا.",
       "steps": [
-        "تحقق من وجود المثلث؛ قارن مع الزاوية القائمة باستخدام قانون جيب التمام أو برهان هندسي مكافئ."
+        "تحقق من وجود المثلث وأن c أطول ضلع.",
+        "أنشئ مثلثًا قائمًا بالساقين نفسيهما a,b؛ احسب وتره c₀ باستخدام فيثاغورس.",
+        "قارن c مع c₀؛ وبعكس نظرية المفصلة تكون الزاوية المقابلة لـ c أكبر من 90°؛ فيكون المثلث منفرجًا."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -4230,7 +4233,7 @@
   "remainingGaps": [
     "PDF33 shows a triple exercise drawing without visible 15–18 labels; do not treat Q15–18 as verified. Reopen page at full resolution and check approved source or aliases.",
     "Review geometry source constraints and parity, exact multipart/visual actions and unit review scope.",
-    "Proof Q36/Q37 needs a geometry-only proof aligned with prior curriculum, not reliance on later cosine law.",
+    "Q36/Q37 replaced with geometry-only inverse hinge theorem argument; verify source-prescribed proof and prerequisite scope.",
     "Create native 2D and 3D diagrams, canonical content, rubric, family bindings and tests."
   ],
   "sourceLimitations": [
