@@ -3,7 +3,10 @@
   "status": "STAGE_C_IN_PROGRESS",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
-    "uae.g11.unified.u07.l05.exponential_substitution_root_set"
+    "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+    "uae.g11.unified.u07.l05.same_base_affine_equation",
+    "uae.g11.unified.u07.l05.same_base_affine_inequality",
+    "uae.g11.unified.u07.l05.compound_exponential_interval"
   ],
   "implementedFamilies": [
     {
@@ -35,6 +38,92 @@
         "G11-046-M4-Q59-ACTION-1"
       ],
       "independentVerifier": "Enumerates positive polynomial roots; exact integer power equality for symbolic answers, exponential residual rounding bucket for decimals."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.same_base_affine_equation",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-E1a-ACTION-1",
+        "G11-046-M4-E1a-ACTION-1",
+        "G11-046-M1-E1b-ACTION-1",
+        "G11-046-M4-E1b-ACTION-1",
+        "G11-046-M1-G1A-ACTION-1",
+        "G11-046-M4-G1A-ACTION-1",
+        "G11-046-M1-G1B-ACTION-1",
+        "G11-046-M4-G1B-ACTION-1",
+        "G11-046-M1-Q1-ACTION-1",
+        "G11-046-M4-Q1-ACTION-1",
+        "G11-046-M1-Q2-ACTION-1",
+        "G11-046-M4-Q2-ACTION-1",
+        "G11-046-M1-Q3-ACTION-1",
+        "G11-046-M4-Q3-ACTION-1",
+        "G11-046-M1-Q4-ACTION-1",
+        "G11-046-M4-Q4-ACTION-1",
+        "G11-046-M1-Q5-ACTION-1",
+        "G11-046-M4-Q5-ACTION-1",
+        "G11-046-M1-Q6-ACTION-1",
+        "G11-046-M4-Q6-ACTION-1",
+        "G11-046-M1-Q7-ACTION-1",
+        "G11-046-M4-Q7-ACTION-1",
+        "G11-046-M1-Q8-ACTION-1",
+        "G11-046-M4-Q8-ACTION-1"
+      ],
+      "independentVerifier": "Exact rational equality of affine exponents."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.same_base_affine_inequality",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-LAB-Q1-ACTION-1",
+        "G11-046-M1-LAB-Q2-ACTION-1",
+        "G11-046-M1-LAB-Q3-ACTION-1",
+        "G11-046-M1-LAB-Q4-ACTION-1",
+        "G11-046-M1-LAB-Q5-ACTION-1",
+        "G11-046-M1-LAB-Q6-ACTION-1",
+        "G11-046-M4-LAB-Q1-ACTION-1",
+        "G11-046-M4-LAB-Q2-ACTION-1",
+        "G11-046-M4-LAB-Q3-ACTION-1",
+        "G11-046-M4-LAB-Q4-ACTION-1",
+        "G11-046-M4-LAB-Q5-ACTION-1",
+        "G11-046-M4-LAB-Q6-ACTION-1"
+      ],
+      "independentVerifier": "Exact rational endpoint; direction uses base and exponent difference; checks inclusion and infinity. Graphical number-line representation remains separate."
+    },
+    {
+      "family": "uae.g11.unified.u07.l05.compound_exponential_interval",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-046-M1-Q92-ACTION-1",
+        "G11-046-M4-Q92-ACTION-1",
+        "G11-046-M1-Q93-ACTION-1",
+        "G11-046-M4-Q93-ACTION-1",
+        "G11-046-M1-Q94-ACTION-1",
+        "G11-046-M4-Q94-ACTION-1",
+        "G11-046-M1-Q95-ACTION-1",
+        "G11-046-M4-Q95-ACTION-1",
+        "G11-046-M1-Q96-ACTION-1",
+        "G11-046-M4-Q96-ACTION-1",
+        "G11-046-M1-Q97-ACTION-1",
+        "G11-046-M4-Q97-ACTION-1",
+        "G11-046-M1-Q98-ACTION-1",
+        "G11-046-M4-Q98-ACTION-1",
+        "G11-046-M1-Q99-ACTION-1",
+        "G11-046-M4-Q99-ACTION-1",
+        "G11-046-M1-Q100-ACTION-1",
+        "G11-046-M4-Q100-ACTION-1",
+        "G11-046-M1-Q101-ACTION-1",
+        "G11-046-M4-Q101-ACTION-1"
+      ],
+      "independentVerifier": "Independent exponential residual check at both rounded endpoints, with monotonicity and open/closed endpoint checks."
     }
   ],
   "reusedFamilies": [
@@ -198,13 +287,17 @@
     "uae.g10.general.u05.l04.two_sides_interval",
     "uae.g10.general.u05.l06.exponential_equation",
     "uae.g10.general.u05.l06.exponential_two_bases",
-    "uae.g11.unified.u07.l05.exponential_substitution_root_set"
+    "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+    "uae.g11.unified.u07.l05.same_base_affine_equation",
+    "uae.g11.unified.u07.l05.same_base_affine_inequality",
+    "uae.g11.unified.u07.l05.compound_exponential_interval"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs"
   ],
   "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
@@ -223,5 +316,10 @@
     "skipped": 0,
     "localSdk": "10.0.301 (temporary local global.json override, restored)",
     "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  },
+  "latestFamilyTests": {
+    "status": "WRITTEN_NOT_RUN",
+    "path": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
+    "sourceCommit": "275f206972d0564dd8494b9605cfe2d10d8c062a"
   }
 }
