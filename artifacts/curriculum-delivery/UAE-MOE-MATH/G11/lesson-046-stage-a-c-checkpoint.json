@@ -5,7 +5,7 @@
   "status": "A_C_IN_PROGRESS",
   "stageA": "THREE_LOCAL_PDF_HASHES_MATCHED; 31_VISIBLE_PAGES_REVIEWED; PROVISIONAL_LEDGER_PENDING_ATOMIC_RECONCILIATION",
   "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_DRAFT_INTEGRATED; SOURCE_AND_RUNTIME_VERIFICATION_PENDING",
-  "stageC": "EXACT_PRACTICE_BINDING_AND_RUNTIME_TEST_AUTHORING_PENDING",
+  "stageC": "TWO_EXISTING_SHARED_FAMILIES_PARTIALLY_BOUND; 20_PROVISIONAL_SOURCE_ACTIONS; TESTS_WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
     "sourceParentAndInstructionalLocations": 453,
@@ -20,13 +20,13 @@
   },
   "remainingGaps": [
     "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
-    "Native and canonical draft integrated; source and mathematical reconciliation, practice bindings, fixtures and written runtime tests pending.",
+    "Native and canonical content integrated; two existing practice families partially bound; remaining source reconciliation, practice bindings and test coverage pending.",
     "Full independent static mathematical verification and visual parity reconciliation still pending."
   ],
   "sourceElementDenominatorVerified": false,
   "firstIncompleteLessonOrdinal": 46,
   "nextEligibleLessonOrdinal": 46,
-  "testsRun": "NOT_RUN",
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
   "productionRouting": false,
@@ -46,11 +46,15 @@
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-evidence.md",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "f6c12fc7d8a34ddb1d8a217c94d346177d9fd76f5b891bf296f28cd039d396da"
+    "canonicalBodySha256": "f6c12fc7d8a34ddb1d8a217c94d346177d9fd76f5b891bf296f28cd039d396da",
+    "partialExactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-stage-c-exact-contract.json",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs"
   },
   "continuationLog": {
     "latestAuthoringCommit": "612cc4b1762502ab45d33e6f65e395037b9fe459",
-    "testsWritten": [],
-    "testsRun": "NOT_RUN"
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
   }
 }
