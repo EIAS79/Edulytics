@@ -25,22 +25,22 @@
   "sections": [
     {
       "title": "النمو والاضمحلال المستمران",
-      "explanation": "إذا كانت القيمة الابتدائية A>0 وk>0 فإن N=Ae^(kt) نمو، وN=Ae^(−kt) اضمحلال. k بوحدة مقلوب الزمن. لا تخلط المعدل المستمر بعامل النمو لكل فترة.",
+      "explanation": "إذا كانت القيمة الابتدائية A>0 وk>0 فإن N=Ae^(kt) نمو، وN=Ae^(−kt) اضمحلال. k بوحدة مقلوب الزمن. لا تخلط المعدل المستمر بعامل النمو لكل فترة. أهداف الدرس: استخدام اللوغاريتمات لإيجاد الزمن والمعدل في النمو والاضمحلال الأسي، وحل مسائل النمو اللوجستي. في نموذج الربح المركب المستمر A=Pe^(rt) تقابل P القيمة الابتدائية، وr معدل النمو المستمر؛ الصيغة الرياضية نفسها N=N₀e^(kt).",
       "example": "A=100 وk=ln2/4 ⇒ N(4)=200."
     },
     {
       "title": "نصف العمر",
-      "explanation": "T=ln2/k، وN(t)=A·2^(−t/T). لإيجاد الزمن من نسبة باقية p∈(0,1] استخدم t=−ln(p)/k.",
+      "explanation": "T=ln2/k، وN(t)=A·2^(−t/T). لإيجاد الزمن من نسبة باقية p∈(0,1] استخدم t=−ln(p)/k. إذا كانت المعطيات نسبة باقية بدل كمية مطلقة، اختر N₀=1 واحسب النسبة N(t) مباشرة. هذا النموذج الرياضي مثالي؛ لا يعتبر تقديرًا تاريخيًا أو قياسًا تجريبيًا دون بيانات موثوقة.",
       "example": "إذا بقي الثمن فقد مر ثلاثة أنصاف أعمار."
     },
     {
       "title": "استنتاج المعدل ومقارنة النماذج",
-      "explanation": "من نقطتين في نموذج أسي N(0)=A وN(T)=B نحصل على k=ln(B/A)/T (مع إشارته). لمقارنة نموذجين ساو بينهما وخذ ln، وافحص اتجاه المقارنة.",
+      "explanation": "من نقطتين في نموذج أسي N(0)=A وN(T)=B نحصل على k=ln(B/A)/T (مع إشارته). لمقارنة نموذجين ساو بينهما وخذ ln، وافحص اتجاه المقارنة. عند مقارنة تاريخين، اختر أصل الزمن نفسه ووحدات الزمن نفسها. تحقق من اتجاه المتباينة بعد حل زمن التقاطع.",
       "example": "إذا 100e^(0.1t)=200e^(0.05t)، فإن t=20ln2."
     },
     {
       "title": "النمو اللوجستي",
-      "explanation": "F(t)=L/(1+ae^(−kt))، حيث L,a,k>0. يبدأ عند L/(1+a) ويقترب من L، ولا يبلغه عند زمن منتهٍ. لاستهداف Y بين البداية وL استخدم t=ln(aY/(L−Y))/k.",
+      "explanation": "F(t)=L/(1+ae^(−kt))، حيث L,a,k>0. يبدأ عند L/(1+a) ويقترب من L، ولا يبلغه عند زمن منتهٍ. لاستهداف Y بين البداية وL استخدم t=ln(aY/(L−Y))/k. يمثل L سعة قصوى للنموذج، وليس قيمة تبلغها الدالة في زمن منتهٍ. لرسم زمن بلوغ هدف Y ارسم المستقيم الأفقي y=Y مع منحنى النمو وابحث عن تقاطعهما.",
       "example": "1000/(1+4e^(−kt)) تبلغ 500 عند kt=ln4."
     },
     {
@@ -154,23 +154,21 @@
       "physicalPage": 57,
       "printedPage": 407,
       "topic": "النمو المستمر ومقارنة نموذجين",
-      "prompt": "كمية مجردة تبدأ عند 200 وتصل إلى 300 في 4 وحدة زمن. (أ) أوجد ثابت النمو k؛ (ب) متى تبلغ 800؟ (ج) يبدأ نموذج آخر عند 100 وينمو وفق D(t)=100e^(0.18t). متى يتساويان، وأيهما أكبر بعد ذلك؟",
-      "answer": "أ) k=ln(300/200)/4≈0.10137؛ ب) 13.67609؛ ج) t≈8.81488؛ النموذج الثاني أكبر بعد التقاطع.",
+      "prompt": "كمية افتراضية تبدأ عند 200 وتبلغ 300 بعد 4 وحدات زمن. (أ) أوجد ثابت النمو k في A(t)=200e^(kt). (ب) يبدأ نموذج آخر عند 100 ويتبع D(t)=100e^(0.18t). متى يتجاوزه D؟",
+      "answer": "أ) k=ln(1.5)/4≈0.10137؛ ب) t>8.81488.",
       "steps": [
-        "k=ln(B/A)/T.",
-        "t=ln(C/A)/k.",
-        "ساو النموذجين وخذ ln؛ قارن معدلي النمو."
+        "k=ln(300/200)/4.",
+        "للتقاطع: 200e^(kt)=100e^(0.18t)، ومن ثم ln2=(0.18−k)t.",
+        "بما أن 0.18>k، فإن D أكبر بعد زمن التقاطع، لا عنده."
       ],
       "printedParts": [
         "a",
-        "b",
-        "c"
+        "b"
       ],
       "teacherReview": true,
       "families": [
         "uae.g10.general.u05.l08.continuous_crossing",
-        "uae.g10.general.u05.l08.continuous_growth_rate",
-        "uae.g10.general.u05.l08.continuous_growth_target"
+        "uae.g10.general.u05.l08.continuous_growth_rate"
       ]
     },
     {
@@ -479,12 +477,13 @@
       "physicalPage": 60,
       "printedPage": 410,
       "topic": "مقارنة نماذج النمو",
-      "prompt": "F(t)=20·2^(t/10)، G(t)=200/(1+9·2^(−t/10)). (أ) ارسمهما من 0 إلى 60؛ (ب) حدد نقاط التقاطع؛ (ج) أيهما يلائم كمية لها موارد محدودة؟",
-      "answer": "أ) F غير محدودة وG تقترب من 200؛ ب) t=0 فقط؛ ج) G.",
+      "prompt": "F(t)=10×2^(t/10)، G(t)=200/(1+9×2^(−t/10)). (أ) ارسم الدالتين على 0≤t≤60؛ (ب) حدد نقطة تقاطعهما وفسر معناها؛ (ج) أيهما أنسب للتنبؤ بعد 60 وحدة زمن إذا كانت الموارد محدودة؟",
+      "answer": "أ) F(0)=10، G(0)=20؛ ب) (34.59432,110)؛ ج) G، G(60)≈175.34247؛ F(60)=640.",
       "steps": [
-        "ضع u=2^(t/10)≥1.",
-        "20u=200u/(u+9) ⇒ u=1.",
-        "قارن الحدين عندما t→∞."
+        "ضع u=2^(t/10)≥1، فيكون F=10u وG=200u/(u+9).",
+        "عند التقاطع 10u=200u/(u+9)؛ بالقسمة على u الموجب ينتج u=11.",
+        "إذن t=10ln11/ln2 والقيمة المشتركة 110. قبل التقاطع G>F وبعده F>G.",
+        "عند t=60 فإن F=640 وG=12800/73≈175.34247؛ النمو المحدود G أنسب عند افتراض سعة قصوى."
       ],
       "printedParts": [
         "a",
@@ -578,56 +577,68 @@
       "physicalPage": 61,
       "printedPage": 411,
       "topic": "مراجعة المخطط الدائري",
-      "prompt": "في استطلاع افتراضي من 120 شخصًا اختار 30 فئة A. ما زاوية قطاعها؟",
+      "prompt": "في استطلاع افتراضي من 120 شخصًا اختار 30 فئة A. ما زاوية قطاعها؟ اختر من: (أ) 30°؛ (ب) 60°؛ (ج) 90°؛ (د) 120°.",
       "answer": "90°",
       "steps": [
-        "30/120×360°=90°."
+        "30/120×360°=90°.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "90°، الخيار (ج)."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [],
+      "responseFormat": "original_multiple_choice"
     },
     {
       "id": "Q20",
       "physicalPage": 61,
       "printedPage": 411,
       "topic": "مراجعة الاحتمال",
-      "prompt": "اختر كتابين دون إرجاع من 8 كتب متميزة. ما احتمال اختيار كتابين محددين؟",
+      "prompt": "اختر كتابين دون إرجاع من 8 كتب متميزة. ما احتمال اختيار كتابين محددين؟ اختر من: (أ) 1/8؛ (ب) 1/28؛ (ج) 1/56؛ (د) 1/4.",
       "answer": "1/28",
       "steps": [
-        "عدد الأزواج C(8,2)=28."
+        "عدد الأزواج C(8,2)=28.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "زوج واحد مطلوب من 28 زوجًا؛ الخيار (ب)."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [],
+      "responseFormat": "original_multiple_choice"
     },
     {
       "id": "Q21",
       "physicalPage": 61,
       "printedPage": 411,
       "topic": "مراجعة مساحة قطاع",
-      "prompt": "دائرة نصف قطرها 10 وحدات مقسمة إلى 5 قطاعات متساوية. أوجد مساحة القطاع.",
+      "prompt": "دائرة نصف قطرها 10 وحدات مقسمة إلى 5 قطاعات متساوية. أوجد مساحة القطاع. اختر أقرب مساحة: (أ) 20؛ (ب) 31.42؛ (ج) 62.83؛ (د) 314.16.",
       "answer": "20π≈62.83",
       "steps": [
-        "πr²/5=20π."
+        "πr²/5=20π.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "20π≈62.83 وحدة مربعة، الخيار (ج)."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [],
+      "responseFormat": "original_multiple_choice"
     },
     {
       "id": "Q22",
       "physicalPage": 61,
       "printedPage": 411,
       "topic": "مراجعة تفسير البيانات",
-      "prompt": "في مجموعة من 80 شخصًا مارس 20 نشاط A، ومن هؤلاء مارس 8 نشاط B أيضًا. هل نسبة ممارسي النشاطين من الجميع 40%؟",
+      "prompt": "في مجموعة من 80 شخصًا مارس 20 نشاط A، ومن هؤلاء مارس 8 نشاط B أيضًا. هل نسبة ممارسي النشاطين من الجميع 40%؟ اختر: (أ) نعم، 8/20؛ (ب) لا، 8/80؛ (ج) نعم، 20/80؛ (د) لا يمكن تحديدها.",
       "answer": "لا؛ 8/80=10%، بينما 8/20=40% نسبة شرطية.",
       "steps": [
-        "حدد المقام المناسب لكل نسبة."
+        "حدد المقام المناسب لكل نسبة.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "النسبة الكلية 10%، الخيار (ب)."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [],
+      "responseFormat": "original_multiple_choice"
     },
     {
       "id": "Q23",
@@ -676,11 +687,12 @@
       "physicalPage": 61,
       "printedPage": 411,
       "topic": "مراجعة النسب اللوغاريتمية",
-      "prompt": "مقياس مجرد M=log₁₀ R؛ (أ) ما نسبة R لفرق 1 وفرق 2؟ (ب) ما قيمة R عند M=4؟ (ج) قرب log₇ 3 باستخدام ln.",
-      "answer": "أ) 10، 100؛ ب) 10000؛ ج) 0.56458.",
+      "prompt": "في نموذج قياس افتراضي M=log₁₀R، القيم في الجدول: A:2، B:3، C:4، D:5. (أ) حدد زوجًا تكون نسبة R فيه 10 وزوجًا تكون النسبة 100. (ب) إذا زادت R بمقدار 1000 ضعفًا مقارنةً بالفئة A فما قيمة M؟ (ج) إذا كان log₅2≈0.43068 وlog₅3≈0.68261، قرب log₅(3/2) بطريقتين، وتحقق بالحاسبة.",
+      "answer": "أ) B/A=10، C/A=100 (أو أي زوج مناسب من الجدول)؛ ب) M=5؛ ج) ≈0.25193.",
       "steps": [
-        "R=10^M؛ النسب تحددها فروق M.",
-        "قاعدة تغيير الأساس."
+        "R₂/R₁=10^(M₂−M₁)؛ لذلك الفرق 1 يعطي 10 والفرق 2 يعطي 100.",
+        "الزيادة بمعامل 1000 تضيف 3 إلى M=2، فيصبح 5.",
+        "الطريقة الأولى: log₅3−log₅2≈0.68261−0.43068=0.25193؛ الثانية: log₅(3/2)=ln(1.5)/ln5≈0.25193."
       ],
       "printedParts": [
         "a",
@@ -696,9 +708,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (6/7)x=3/14.",
-      "answer": "x=21/84≈0.25.",
+      "answer": "x=1/4",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(3/14)/(6/7).",
+        "x=(3/14)*(7/6)=1/4.",
+        "(6/7)*(1/4)=3/14."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -710,9 +724,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (9/10)x=3/5.",
-      "answer": "x=30/45≈0.66667.",
+      "answer": "x=2/3",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(3/5)/(9/10).",
+        "x=(3/5)*(10/9)=2/3.",
+        "(9/10)*(2/3)=3/5."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -724,9 +740,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (5/12)x=15/18.",
-      "answer": "x=180/90≈2.",
+      "answer": "x=2",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(15/18)/(5/12).",
+        "x=(15/18)*(12/5)=2.",
+        "(5/12)*(2)=5/6."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -738,9 +756,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (7/9)x=14/1.",
-      "answer": "x=126/7≈18.",
+      "answer": "x=18",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(14/1)/(7/9).",
+        "x=(14/1)*(9/7)=18.",
+        "(7/9)*(18)=14."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -752,9 +772,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (9/8)x=27/1.",
-      "answer": "x=216/9≈24.",
+      "answer": "x=24",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(27/1)/(9/8).",
+        "x=(27/1)*(8/9)=24.",
+        "(9/8)*(24)=27."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -766,9 +788,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (4/5)x=12/7.",
-      "answer": "x=60/28≈2.14286.",
+      "answer": "x=15/7",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(12/7)/(4/5).",
+        "x=(12/7)*(5/4)=15/7.",
+        "(4/5)*(15/7)=12/7."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -780,9 +804,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (3/4)x=9/10.",
-      "answer": "x=36/30≈1.2.",
+      "answer": "x=6/5",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(9/10)/(3/4).",
+        "x=(9/10)*(4/3)=6/5.",
+        "(3/4)*(6/5)=9/10."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -794,9 +820,11 @@
       "printedPage": 411,
       "topic": "مراجعة معادلات نسبية",
       "prompt": "حل (2/5)x=6/1.",
-      "answer": "x=30/2≈15.",
+      "answer": "x=15",
       "steps": [
-        "اضرب الطرفين في مقلوب معامل x."
+        "x=(6/1)/(2/5).",
+        "x=(6/1)*(5/2)=15.",
+        "(2/5)*(15)=6."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -867,8 +895,7 @@
       "group": "G3",
       "printedParts": [
         "a",
-        "b",
-        "c"
+        "b"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
     },
@@ -1246,6 +1273,134 @@
       "group": "Q34",
       "printedParts": [],
       "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "PREVIOUS",
+      "group": "E1",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "OBJ-EXP",
+      "group": "E1",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "OBJ-LOGISTIC",
+      "group": "E4",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "OPEN-DATING",
+      "group": "E2",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "VOCAB-GROWTH",
+      "group": "E3",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "VOCAB-DECAY",
+      "group": "E1",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "VOCAB-LOGISTIC",
+      "group": "E4",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 55,
+      "printedPage": 405,
+      "item": "KEY-EXP",
+      "group": "E1",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 56,
+      "printedPage": 406,
+      "item": "NOTE-RATIO",
+      "group": "E2",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 56,
+      "printedPage": 406,
+      "item": "COMPOUND-COMPARE",
+      "group": "E3",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 57,
+      "printedPage": 407,
+      "item": "NOTE-FORMULA",
+      "group": "G3",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 58,
+      "printedPage": 408,
+      "item": "LIMITATION",
+      "group": "Q13",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 58,
+      "printedPage": 408,
+      "item": "KEY-LOGISTIC",
+      "group": "E4",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 58,
+      "printedPage": 408,
+      "item": "NOTE-INTERSECTION",
+      "group": "E4",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 63,
+      "printedPage": 413,
+      "item": "UNIT-RECAP-GROWTH",
+      "group": "E3",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 63,
+      "printedPage": 413,
+      "item": "UNIT-RECAP-DECAY",
+      "group": "E1",
+      "sourceStatus": "VISIBLE_INSTRUCTIONAL_ANNOTATION_RECONCILED"
     }
   ],
   "sourceVisualDraft": [
@@ -1271,6 +1426,27 @@
         "Q26"
       ],
       "expected": "table based review"
+    },
+    {
+      "page": 59,
+      "groups": [
+        "Q3"
+      ],
+      "expected": "Original logistic graph and target intersection"
+    },
+    {
+      "page": 59,
+      "groups": [
+        "Q6"
+      ],
+      "expected": "Original logistic graph and target intersection"
+    },
+    {
+      "page": 58,
+      "groups": [
+        "E3"
+      ],
+      "expected": "Original unbounded exponential curve contrasting logistic model"
     }
   ],
   "sourceElementDenominatorVerified": false,
@@ -1287,5 +1463,52 @@
     "Abstract hypothetical quantities replace sensitive real-world health/safety contexts without asserting operational advice."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "b61fa463041ab4a123611678ff21848753567cd89b208bf079ee9743ea8ebc8b"
+  "canonicalBodySha256": "a133124b423aaccd8098546775df8a3e6cabbb39f3f7a30082313a45d5716df7",
+  "cooldown": {
+    "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+    "sourceLimitation": "Teacher-only original not inspected.",
+    "items": [
+      {
+        "prompt": "إذا كان نصف عمر كمية افتراضية 20 وحدة زمن، فمتى يبقى ربعها؟",
+        "answer": "40",
+        "steps": [
+          "1/4=2^(−2).",
+          "يلزم نصفا عمر، أي 40 وحدة زمن."
+        ]
+      },
+      {
+        "prompt": "N(0)=50 وN(4)=100 في نموذج نمو مستمر. أوجد k.",
+        "answer": "ln2/4",
+        "steps": [
+          "100/50=2؛ e^(4k)=2.",
+          "4k=ln2؛ k=ln2/4."
+        ]
+      },
+      {
+        "prompt": "F(t)=600/(1+5e^(−t)). هل تبلغ 600 في زمن منتهٍ؟",
+        "answer": "لا؛ المقام أكبر من 1 لكل t حقيقي.",
+        "steps": [
+          "e^(−t)>0؛ المقام>1.",
+          "F(t)<600؛ تقترب من 600 دون بلوغها."
+        ]
+      }
+    ]
+  },
+  "sourceReconciliation": {
+    "freshPagesReviewed": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "bodyPrintedQuestions": "Q1-34, E1-E4 and G1-G4; G3 verified two printed parts",
+    "page62": "Blank notes page",
+    "page63": "6-6 recap linked; vocabulary questions 1-7 address earlier lessons, not added as 6-6 exercises.",
+    "remaining": "Full unit review beyond PDF63 and complete per-action assessment reconciliation pending."
+  }
 }
