@@ -9333,7 +9333,7 @@
     ]
   },
   "sourceElementDenominatorVerified": false,
-  "testsRun": "WRITTEN_NOT_RUN",
+  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
   "remainingGaps": [
@@ -9446,5 +9446,14 @@
     ],
     "scope": "16 local source pages directly viewed; no claim of pixel identity or complete atomic parity."
   },
-  "canonicalBodySha256": "a4e134f29c924cc4d54986ff9edaa0a5ee590e8c8ca87caf2da7408e8d6c95aa"
+  "canonicalBodySha256": "a4e134f29c924cc4d54986ff9edaa0a5ee590e8c8ca87caf2da7408e8d6c95aa",
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  }
 }

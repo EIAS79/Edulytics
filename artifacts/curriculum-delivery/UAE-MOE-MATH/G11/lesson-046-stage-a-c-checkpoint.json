@@ -5,7 +5,7 @@
   "status": "A_C_IN_PROGRESS",
   "stageA": "THREE_SOURCE_HASHES_PRIOR_VERIFIED; 16_PAGES_FRESH_VISUAL_RECONCILIATION_41_ANNOTATION_ACTIONS; FULL_ATOMIC_AUDIT_PENDING",
   "stageB": "268_ORIGINAL_GROUPS_29_VISUALS_NATIVE_CANONICAL_INTEGRATED; ORIGINAL_COOLDOWN_AUTHORED; B_RUNTIME_UNVERIFIED",
-  "stageC": "SIX_EXISTING_FAMILIES_REUSED_ONE_SHARED_ENGINE_EXTENSION_AUTHORED_80_PROVISIONAL_SOURCE_ACTIONS_TESTS_WRITTEN_NOT_RUN",
+  "stageC": "7_FAMILIES_104_PROVISIONAL_SOURCE_ACTIONS_TARGETED_TESTS_PASSED",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
     "sourceParentAndInstructionalLocations": 494,
@@ -17,7 +17,7 @@
     "sharedGroups": 268,
     "candidateVisualEntries": 29,
     "teacherRubricItems": 268,
-    "provisionalSourceActionsWithExactCompanion": 80,
+    "provisionalSourceActionsWithExactCompanion": 104,
     "staticMathRecomputationsThisPass": 45,
     "freshReconciledAnnotationActions": 41,
     "freshVisualPagesReviewed": 16,
@@ -31,7 +31,7 @@
   "sourceElementDenominatorVerified": false,
   "firstIncompleteLessonOrdinal": 46,
   "nextEligibleLessonOrdinal": 46,
-  "testsRun": "WRITTEN_NOT_RUN",
+  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
   "productionRouting": false,
@@ -70,6 +70,15 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs"
     ],
-    "testsRun": "WRITTEN_NOT_RUN"
+    "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE"
+  },
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
   }
 }

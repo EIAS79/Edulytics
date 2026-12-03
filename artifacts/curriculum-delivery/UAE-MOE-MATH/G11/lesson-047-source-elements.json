@@ -3764,7 +3764,7 @@
     "Native/canonical teaching content integrated; complete source parity, runtime visual checks, exact Practice bindings and tests still pending.",
     "13 authored or reused Practice families; 46 provisionally linked source actions. Not full coverage."
   ],
-  "testsRun": "WRITTEN_NOT_RUN",
+  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
   "sourceReconciliation": {
     "freshPagesReviewed": [
@@ -3782,5 +3782,14 @@
     "page62": "Blank notes page",
     "page63": "6-6 recap linked; vocabulary questions 1-7 address earlier lessons, not added as 6-6 exercises.",
     "remaining": "Full unit review beyond PDF63 and complete per-action assessment reconciliation pending."
+  },
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
   }
 }

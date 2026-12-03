@@ -7024,12 +7024,21 @@
     "Native/canonical teaching content integrated; complete source parity, runtime visual checks, exact Practice bindings and tests still pending.",
     "6 authored or reused Practice families; 68 provisionally linked source actions. Not full coverage."
   ],
-  "testsRun": "WRITTEN_NOT_RUN",
+  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
   "sourceLimitations": [
     "Source PDF29 example 1b has an apparent 8²/9² transcription inconsistency; diagram indicates 9 and 11, yielding √40. PDF30 example 2 check prints 12²+8²=15² although missing leg should be 9. Original drafts use verified arithmetic.",
     "PDF27 exploration for lesson 1-2 precedes body PDF28–36; PDF37–38 extension in 3D included separately.",
     "Real-world safety contexts replaced by abstract geometric calculations rather than practical safety claims.",
     "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
-  ]
+  ],
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  }
 }

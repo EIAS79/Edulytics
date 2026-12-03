@@ -5094,7 +5094,7 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "testsRun": "WRITTEN_NOT_RUN",
+  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
     "Reconcile individual printed instructions and visual functions; G5 source parts and review page scope; exact-model datasets are introductory substitutes pending difficulty audit.",
@@ -5109,5 +5109,14 @@
     "All tables contain synthetic data rather than source numbers; no copyrighted artwork copied."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "c21384a14ee9d3806ee5886bcfb3177fd0f80a8caf2fd03757fc4e2aa0c05f4a"
+  "canonicalBodySha256": "c21384a14ee9d3806ee5886bcfb3177fd0f80a8caf2fd03757fc4e2aa0c05f4a",
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  }
 }

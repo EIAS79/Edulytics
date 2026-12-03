@@ -9505,6 +9505,15 @@
     "Native/canonical teaching content integrated; complete source parity, runtime visual checks, exact Practice bindings and tests still pending.",
     "2 authored or reused Practice families; 22 provisionally linked source actions. Not full coverage."
   ],
-  "testsRun": "WRITTEN_NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "stageD": "NOT_STARTED",
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  }
 }
