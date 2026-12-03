@@ -35,7 +35,17 @@
         "G11-046-M1-Q58-ACTION-1",
         "G11-046-M4-Q58-ACTION-1",
         "G11-046-M1-Q59-ACTION-1",
-        "G11-046-M4-Q59-ACTION-1"
+        "G11-046-M4-Q59-ACTION-1",
+        "G11-046-M1-E6-ACTION-1",
+        "G11-046-M4-E6-ACTION-1",
+        "G11-046-M1-G6A-ACTION-1",
+        "G11-046-M4-G6A-ACTION-1",
+        "G11-046-M1-G6B-ACTION-1",
+        "G11-046-M4-G6B-ACTION-1",
+        "G11-046-M1-Q108-ACTION-1",
+        "G11-046-M4-Q108-ACTION-1",
+        "G11-046-M1-128-NOTE-ZERO-ACTION-1",
+        "G11-046-M4-128-NOTE-ZERO-ACTION-1"
       ],
       "independentVerifier": "Enumerates positive polynomial roots; exact integer power equality for symbolic answers, exponential residual rounding bucket for decimals."
     },
@@ -91,7 +101,9 @@
         "G11-046-M4-LAB-Q3-ACTION-1",
         "G11-046-M4-LAB-Q4-ACTION-1",
         "G11-046-M4-LAB-Q5-ACTION-1",
-        "G11-046-M4-LAB-Q6-ACTION-1"
+        "G11-046-M4-LAB-Q6-ACTION-1",
+        "G11-046-M1-LAB-ACT1-ACTION-1",
+        "G11-046-M4-LAB-ACT1-ACTION-1"
       ],
       "independentVerifier": "Exact rational endpoint; direction uses base and exponent difference; checks inclusion and infinity. Graphical number-line representation remains separate."
     },
@@ -132,7 +144,32 @@
     "uae.g10.general.u05.l04.direct_rational",
     "uae.g10.general.u05.l04.one_side_interval",
     "uae.g10.general.u05.l04.two_sides_interval",
-    "uae.g10.general.u05.l04.quadratic_root_set"
+    "uae.g10.general.u05.l04.quadratic_root_set",
+    "uae.g10.general.u05.l04.wind_distance",
+    "uae.g10.general.u05.l04.rounded_amplitude_ratio",
+    "uae.g10.general.u05.l04.music_key",
+    "uae.g10.general.u05.l04.sound_level",
+    "uae.g11.unified.u07.l03.mixed_base_identity",
+    "uae.g10.general.u05.l03.evaluate_rational",
+    "uae.g10.general.u02.l01.same_base_exponent",
+    "uae.g10.general.u02.l02.zero_exponent_value",
+    "uae.g10.general.u05.l07.natural_log_equation",
+    "uae.g10.general.u05.l05.property_root_set",
+    "uae.g10.general.u05.l07.natural_exponential_equation",
+    "uae.g10.general.u05.l08.continuous_growth_rate",
+    "uae.g10.general.u05.l08.continuous_growth_target",
+    "uae.g10.general.u05.l08.spreadsheet_balance",
+    "uae.g11.unified.u07.l02.log_domain_value",
+    "uae.g10.general.u05.l08.continuous_growth_forecast",
+    "uae.g10.general.u05.l05.ph_concentration",
+    "uae.g10.general.u05.l08.decay_age",
+    "uae.g10.general.u05.l07.cooling_time",
+    "uae.g10.general.u05.l07.cooling_temperature",
+    "uae.g10.general.u05.l08.logistic_value",
+    "uae.g10.general.u05.l08.logistic_time",
+    "uae.g10.general.u05.l08.logistic_limit",
+    "uae.g10.general.u05.l06.sound_intensity_micro",
+    "uae.g10.general.u05.l03.convert_exponential"
   ],
   "reusedFamilySourceActions": [
     {
@@ -278,6 +315,415 @@
         "G11-046-G2-G4-ACTION-1"
       ],
       "scope": "Same mathematical mechanic; original group may require additional teacher or visual assessment."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-Q16-ACTION-1",
+        "G11-046-M1-E3b-ACTION-1",
+        "G11-046-M4-E3b-ACTION-1",
+        "G11-046-M1-G3A-ACTION-1",
+        "G11-046-M4-G3A-ACTION-1",
+        "G11-046-M1-Q22-ACTION-1",
+        "G11-046-M4-Q22-ACTION-1",
+        "G11-046-M1-Q23-ACTION-1",
+        "G11-046-M4-Q23-ACTION-1",
+        "G11-046-M1-Q69-ACTION-1",
+        "G11-046-M4-Q69-ACTION-1",
+        "G11-046-M1-Q70-ACTION-1",
+        "G11-046-M4-Q70-ACTION-1",
+        "G11-046-M1-Q72-ACTION-1",
+        "G11-046-M4-Q72-ACTION-1",
+        "G11-046-M1-Q74-ACTION-1",
+        "G11-046-M4-Q74-ACTION-1",
+        "G11-046-M1-Q75-ACTION-1",
+        "G11-046-M4-Q75-ACTION-1",
+        "G11-046-M1-Q78-ACTION-1",
+        "G11-046-M4-Q78-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.wind_distance",
+      "sourceActionIds": [
+        "G11-046-G2-Q21-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.rounded_amplitude_ratio",
+      "sourceActionIds": [
+        "G11-046-G2-Q34-ACTION-1",
+        "G11-046-G2-Q34-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.music_key",
+      "sourceActionIds": [
+        "G11-046-G2-Q35-ACTION-1",
+        "G11-046-G2-Q35-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.sound_level",
+      "sourceActionIds": [
+        "G11-046-G2-Q37-ACTION-1",
+        "G11-046-G2-Q37-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q38-ACTION-1",
+        "G11-046-M1-LAB-Q7-ACTION-1",
+        "G11-046-M1-LAB-Q8-ACTION-1",
+        "G11-046-M1-LAB-Q9-ACTION-1",
+        "G11-046-M4-LAB-Q7-ACTION-1",
+        "G11-046-M4-LAB-Q8-ACTION-1",
+        "G11-046-M4-LAB-Q9-ACTION-1",
+        "G11-046-M1-LAB-ACT2-ACTION-1",
+        "G11-046-M4-LAB-ACT2-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g11.unified.u07.l03.mixed_base_identity",
+      "sourceActionIds": [
+        "G11-046-G2-Q39-ACTION-1",
+        "G11-046-M1-Q116-ACTION-1",
+        "G11-046-M4-Q116-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l03.evaluate_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q49-ACTION-1",
+        "G11-046-G2-Q50-ACTION-1",
+        "G11-046-G2-Q51-ACTION-1",
+        "G11-046-G2-Q52-ACTION-1",
+        "G11-046-G2-Q53-ACTION-1",
+        "G11-046-G2-Q54-ACTION-1",
+        "G11-046-M1-Q119-ACTION-1",
+        "G11-046-M4-Q119-ACTION-1",
+        "G11-046-M1-Q120-ACTION-1",
+        "G11-046-M4-Q120-ACTION-1",
+        "G11-046-M1-Q121-ACTION-1",
+        "G11-046-M4-Q121-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u02.l01.same_base_exponent",
+      "sourceActionIds": [
+        "G11-046-G2-Q59-ACTION-1",
+        "G11-046-G2-Q60-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u02.l02.zero_exponent_value",
+      "sourceActionIds": [
+        "G11-046-G2-Q64-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l07.natural_log_equation",
+      "sourceActionIds": [
+        "G11-046-M1-E2a-ACTION-1",
+        "G11-046-M4-E2a-ACTION-1",
+        "G11-046-M1-G2A-ACTION-1",
+        "G11-046-M4-G2A-ACTION-1",
+        "G11-046-M1-Q17-ACTION-1",
+        "G11-046-M4-Q17-ACTION-1",
+        "G11-046-M1-Q83-ACTION-1",
+        "G11-046-M4-Q83-ACTION-1",
+        "G11-046-M1-126-RAISE-BOTH-ACTION-1",
+        "G11-046-M1-126-NOTE-CHECK-ACTION-1",
+        "G11-046-M4-126-RAISE-BOTH-ACTION-1",
+        "G11-046-M4-126-NOTE-CHECK-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l05.property_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-E3a-ACTION-1",
+        "G11-046-M4-E3a-ACTION-1",
+        "G11-046-M1-G3B-ACTION-1",
+        "G11-046-M4-G3B-ACTION-1",
+        "G11-046-M1-E7-ACTION-1",
+        "G11-046-M4-E7-ACTION-1",
+        "G11-046-M1-G7A-ACTION-1",
+        "G11-046-M4-G7A-ACTION-1",
+        "G11-046-M1-G7B-ACTION-1",
+        "G11-046-M4-G7B-ACTION-1",
+        "G11-046-M1-E8-ACTION-1",
+        "G11-046-M4-E8-ACTION-1",
+        "G11-046-M1-G8A-ACTION-1",
+        "G11-046-M4-G8A-ACTION-1",
+        "G11-046-M1-G8B-ACTION-1",
+        "G11-046-M4-G8B-ACTION-1",
+        "G11-046-M1-Q25-ACTION-1",
+        "G11-046-M4-Q25-ACTION-1",
+        "G11-046-M1-Q26-ACTION-1",
+        "G11-046-M4-Q26-ACTION-1",
+        "G11-046-M1-Q27-ACTION-1",
+        "G11-046-M4-Q27-ACTION-1",
+        "G11-046-M1-Q60-ACTION-1",
+        "G11-046-M4-Q60-ACTION-1",
+        "G11-046-M1-Q61-ACTION-1",
+        "G11-046-M4-Q61-ACTION-1",
+        "G11-046-M1-Q62-ACTION-1",
+        "G11-046-M4-Q62-ACTION-1",
+        "G11-046-M1-Q63-ACTION-1",
+        "G11-046-M4-Q63-ACTION-1",
+        "G11-046-M1-Q65-ACTION-1",
+        "G11-046-M4-Q65-ACTION-1",
+        "G11-046-M1-Q66-ACTION-1",
+        "G11-046-M4-Q66-ACTION-1",
+        "G11-046-M1-Q67-ACTION-1",
+        "G11-046-M4-Q67-ACTION-1",
+        "G11-046-M1-Q71-ACTION-1",
+        "G11-046-M4-Q71-ACTION-1",
+        "G11-046-M1-Q73-ACTION-1",
+        "G11-046-M4-Q73-ACTION-1",
+        "G11-046-M1-Q77-ACTION-1",
+        "G11-046-M4-Q77-ACTION-1",
+        "G11-046-M1-Q79-ACTION-1",
+        "G11-046-M4-Q79-ACTION-1",
+        "G11-046-M1-125-OBJ-LOG-ACTION-1",
+        "G11-046-M1-126-KEY-LOG-ACTION-1",
+        "G11-046-M1-126-NOTE-TERM-ACTION-1",
+        "G11-046-M1-129-NOTE-DOMAIN-ACTION-1",
+        "G11-046-M4-125-OBJ-LOG-ACTION-1",
+        "G11-046-M4-126-KEY-LOG-ACTION-1",
+        "G11-046-M4-126-NOTE-TERM-ACTION-1",
+        "G11-046-M4-129-NOTE-DOMAIN-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l06.exponential_equation",
+      "sourceActionIds": [
+        "G11-046-M1-E4a-ACTION-1",
+        "G11-046-M4-E4a-ACTION-1",
+        "G11-046-M1-G4A-ACTION-1",
+        "G11-046-M4-G4A-ACTION-1",
+        "G11-046-M1-G4B-ACTION-1",
+        "G11-046-M4-G4B-ACTION-1",
+        "G11-046-M1-Q31-ACTION-1",
+        "G11-046-M4-Q31-ACTION-1",
+        "G11-046-M1-Q33-ACTION-1",
+        "G11-046-M4-Q33-ACTION-1",
+        "G11-046-M1-Q34-ACTION-1",
+        "G11-046-M4-Q34-ACTION-1",
+        "G11-046-M1-Q36-ACTION-1",
+        "G11-046-M4-Q36-ACTION-1",
+        "G11-046-M1-Q137-ACTION-1",
+        "G11-046-M4-Q137-ACTION-1",
+        "G11-046-M1-127-NOTE-ALT-BASE-ACTION-1",
+        "G11-046-M4-127-NOTE-ALT-BASE-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l07.natural_exponential_equation",
+      "sourceActionIds": [
+        "G11-046-M1-E4b-ACTION-1",
+        "G11-046-M4-E4b-ACTION-1",
+        "G11-046-M1-G4C-ACTION-1",
+        "G11-046-M4-G4C-ACTION-1",
+        "G11-046-M1-Q35-ACTION-1",
+        "G11-046-M4-Q35-ACTION-1",
+        "G11-046-M1-127-TAKE-LOG-ACTION-1",
+        "G11-046-M4-127-TAKE-LOG-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l06.exponential_two_bases",
+      "sourceActionIds": [
+        "G11-046-M1-E5-ACTION-1",
+        "G11-046-M4-E5-ACTION-1",
+        "G11-046-M1-G5A-ACTION-1",
+        "G11-046-M4-G5A-ACTION-1",
+        "G11-046-M1-G5B-ACTION-1",
+        "G11-046-M4-G5B-ACTION-1",
+        "G11-046-M1-Q9-ACTION-1",
+        "G11-046-M4-Q9-ACTION-1",
+        "G11-046-M1-Q42-ACTION-1",
+        "G11-046-M4-Q42-ACTION-1",
+        "G11-046-M1-Q43-ACTION-1",
+        "G11-046-M4-Q43-ACTION-1",
+        "G11-046-M1-Q44-ACTION-1",
+        "G11-046-M4-Q44-ACTION-1",
+        "G11-046-M1-Q47-ACTION-1",
+        "G11-046-M4-Q47-ACTION-1",
+        "G11-046-M1-Q48-ACTION-1",
+        "G11-046-M4-Q48-ACTION-1",
+        "G11-046-M1-128-NOTE-QUOTIENT-ACTION-1",
+        "G11-046-M4-128-NOTE-QUOTIENT-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.continuous_growth_rate",
+      "sourceActionIds": [
+        "G11-046-M1-E9a-ACTION-1",
+        "G11-046-M4-E9a-ACTION-1",
+        "G11-046-M1-Q80-ACTION-1",
+        "G11-046-M4-Q80-ACTION-1",
+        "G11-046-M1-Q81-ACTION-1",
+        "G11-046-M4-Q81-ACTION-1",
+        "G11-046-M1-130-MODEL-RATE-ACTION-1",
+        "G11-046-M4-130-MODEL-RATE-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.continuous_growth_target",
+      "sourceActionIds": [
+        "G11-046-M1-E9b-ACTION-1",
+        "G11-046-M4-E9b-ACTION-1",
+        "G11-046-M1-Q38-ACTION-1",
+        "G11-046-M1-Q38-ACTION-2",
+        "G11-046-M4-Q38-ACTION-1",
+        "G11-046-M4-Q38-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.spreadsheet_balance",
+      "sourceActionIds": [
+        "G11-046-M1-Q10-ACTION-3",
+        "G11-046-M4-Q10-ACTION-3"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g11.unified.u07.l02.log_domain_value",
+      "sourceActionIds": [
+        "G11-046-M1-Q13-ACTION-1",
+        "G11-046-M4-Q13-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.continuous_growth_forecast",
+      "sourceActionIds": [
+        "G11-046-M1-Q80-ACTION-2",
+        "G11-046-M4-Q80-ACTION-2",
+        "G11-046-M1-Q81-ACTION-2",
+        "G11-046-M4-Q81-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-M1-Q82-ACTION-1",
+        "G11-046-M4-Q82-ACTION-1",
+        "G11-046-M1-Q84-ACTION-1",
+        "G11-046-M4-Q84-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l05.ph_concentration",
+      "sourceActionIds": [
+        "G11-046-M1-Q86-ACTION-1",
+        "G11-046-M4-Q86-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.decay_age",
+      "sourceActionIds": [
+        "G11-046-M1-Q91-ACTION-1",
+        "G11-046-M4-Q91-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l07.cooling_time",
+      "sourceActionIds": [
+        "G11-046-M1-Q102-ACTION-1",
+        "G11-046-M4-Q102-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l07.cooling_temperature",
+      "sourceActionIds": [
+        "G11-046-M1-Q102-ACTION-2",
+        "G11-046-M4-Q102-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.logistic_value",
+      "sourceActionIds": [
+        "G11-046-M1-Q103-ACTION-1",
+        "G11-046-M4-Q103-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.logistic_time",
+      "sourceActionIds": [
+        "G11-046-M1-Q103-ACTION-3",
+        "G11-046-M4-Q103-ACTION-3",
+        "G11-046-M1-Q106-ACTION-1",
+        "G11-046-M4-Q106-ACTION-1",
+        "G11-046-M1-Q107-ACTION-1",
+        "G11-046-M4-Q107-ACTION-1",
+        "G11-046-M1-Q112-ACTION-3",
+        "G11-046-M4-Q112-ACTION-3"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l08.logistic_limit",
+      "sourceActionIds": [
+        "G11-046-M1-Q112-ACTION-2",
+        "G11-046-M4-Q112-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l06.sound_intensity_micro",
+      "sourceActionIds": [
+        "G11-046-M1-Q122-ACTION-1",
+        "G11-046-M1-Q122-ACTION-2",
+        "G11-046-M4-Q122-ACTION-1",
+        "G11-046-M4-Q122-ACTION-2"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l03.convert_exponential",
+      "sourceActionIds": [
+        "G11-046-M1-Q136-ACTION-1",
+        "G11-046-M4-Q136-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
+    },
+    {
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-M1-LAB-Q10-ACTION-1",
+        "G11-046-M1-LAB-Q11-ACTION-1",
+        "G11-046-M4-LAB-Q10-ACTION-1",
+        "G11-046-M4-LAB-Q11-ACTION-1",
+        "G11-046-M1-LAB-ACT3-ACTION-1",
+        "G11-046-M4-LAB-ACT3-ACTION-1"
+      ],
+      "scope": "Existing exact family used as mathematical companion; source-specific prompts, graphical representation, derivation and full atomic reconciliation remain in teacher rubric and native examples."
     }
   ],
   "allowedQuestionFamilies": [
@@ -290,20 +736,48 @@
     "uae.g11.unified.u07.l05.exponential_substitution_root_set",
     "uae.g11.unified.u07.l05.same_base_affine_equation",
     "uae.g11.unified.u07.l05.same_base_affine_inequality",
-    "uae.g11.unified.u07.l05.compound_exponential_interval"
+    "uae.g11.unified.u07.l05.compound_exponential_interval",
+    "uae.g10.general.u05.l04.wind_distance",
+    "uae.g10.general.u05.l04.rounded_amplitude_ratio",
+    "uae.g10.general.u05.l04.music_key",
+    "uae.g10.general.u05.l04.sound_level",
+    "uae.g11.unified.u07.l03.mixed_base_identity",
+    "uae.g10.general.u05.l03.evaluate_rational",
+    "uae.g10.general.u02.l01.same_base_exponent",
+    "uae.g10.general.u02.l02.zero_exponent_value",
+    "uae.g10.general.u05.l07.natural_log_equation",
+    "uae.g10.general.u05.l05.property_root_set",
+    "uae.g10.general.u05.l07.natural_exponential_equation",
+    "uae.g10.general.u05.l08.continuous_growth_rate",
+    "uae.g10.general.u05.l08.continuous_growth_target",
+    "uae.g10.general.u05.l08.spreadsheet_balance",
+    "uae.g11.unified.u07.l02.log_domain_value",
+    "uae.g10.general.u05.l08.continuous_growth_forecast",
+    "uae.g10.general.u05.l05.ph_concentration",
+    "uae.g10.general.u05.l08.decay_age",
+    "uae.g10.general.u05.l07.cooling_time",
+    "uae.g10.general.u05.l07.cooling_temperature",
+    "uae.g10.general.u05.l08.logistic_value",
+    "uae.g10.general.u05.l08.logistic_time",
+    "uae.g10.general.u05.l08.logistic_limit",
+    "uae.g10.general.u05.l06.sound_intensity_micro",
+    "uae.g10.general.u05.l03.convert_exponential"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
     "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs"
   ],
   "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "remaining": [
-    "Complete per-source atomic reconciliation, source-aligned graphical/proof/interpretive mechanics and verification; runtime tests pending."
+    "All 31 selected body/lab/mid-quiz pages have been visually reviewed across the two advanced editions and G2; remaining source scope and annotation denominator must be reconciled, including related unit-review pages.",
+    "Exact mathematical companions now linked to 395 of 571 provisional source actions; 176 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
+    "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
   ],
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-teacher-rubric.json",
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-elements.json",

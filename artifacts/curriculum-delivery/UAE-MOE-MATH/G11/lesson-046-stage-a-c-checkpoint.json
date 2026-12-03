@@ -3,9 +3,9 @@
   "indexCode": "G11-046",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
   "status": "A_C_IN_PROGRESS",
-  "stageA": "THREE_SOURCE_HASHES_PRIOR_VERIFIED; 16_PAGES_FRESH_VISUAL_RECONCILIATION_41_ANNOTATION_ACTIONS; FULL_ATOMIC_AUDIT_PENDING",
-  "stageB": "268_ORIGINAL_GROUPS_29_VISUALS_NATIVE_CANONICAL_INTEGRATED; ORIGINAL_COOLDOWN_AUTHORED; B_RUNTIME_UNVERIFIED",
-  "stageC": "7_FAMILIES_104_PROVISIONAL_SOURCE_ACTIONS_TARGETED_TESTS_PASSED",
+  "stageA": "ALL_31_SELECTED_BODY_LAB_MID_QUIZ_PAGES_VISUALLY_REVIEWED; COMPLETE_ATOMIC_SCOPE_PENDING",
+  "stageB": "268_ORIGINAL_GROUPS_30_VISUALS_NATIVE_CANONICAL_UPDATED; ORIGINAL_COOLDOWN_RETAINED; RUNTIME_UNVERIFIED",
+  "stageC": "35_FAMILIES_395_PROVISIONAL_SOURCE_ACTIONS; ADDITIONAL_TESTS_WRITTEN_NOT_RUN",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
     "sourceParentAndInstructionalLocations": 494,
@@ -15,18 +15,18 @@
     "sourceVisualCandidateLocations": 25,
     "sourceVisualLocationsWithCandidate": 24,
     "sharedGroups": 268,
-    "candidateVisualEntries": 29,
+    "candidateVisualEntries": 30,
     "teacherRubricItems": 268,
-    "provisionalSourceActionsWithExactCompanion": 104,
+    "provisionalSourceActionsWithExactCompanion": 395,
     "staticMathRecomputationsThisPass": 45,
     "freshReconciledAnnotationActions": 41,
-    "freshVisualPagesReviewed": 16,
+    "freshVisualPagesReviewed": 31,
     "sourceVisualExcludedOtherLesson": 1
   },
   "remainingGaps": [
-    "Fresh visual reconciliation covered M1/M4 PDF125-130 and G2 PDF24-26,30 opening objectives, concept boxes, study tips and graph-review exclusion; remaining body/lab multipart and unit-review scope require audit.",
-    "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional actions; remaining Practice links and representation coverage pending.",
-    "Full static mathematical verification of remaining groups and visual parity reconciliation still pending."
+    "All 31 selected body/lab/mid-quiz pages have been visually reviewed across the two advanced editions and G2; remaining source scope and annotation denominator must be reconciled, including related unit-review pages.",
+    "Exact mathematical companions now linked to 395 of 571 provisional source actions; 176 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
+    "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
   ],
   "sourceElementDenominatorVerified": false,
   "firstIncompleteLessonOrdinal": 46,
@@ -57,20 +57,50 @@
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-evidence.md",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "a4e134f29c924cc4d54986ff9edaa0a5ee590e8c8ca87caf2da7408e8d6c95aa",
+    "canonicalBodySha256": "12ae32fcf627f3711c5d38aa76960b720df6e10b25358a94671b374232f83937",
     "partialExactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-stage-c-exact-contract.json",
     "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
     "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.ExponentialLogEquations.cs",
     "additionalTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
-    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-targeted-test-fixtures.json"
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-targeted-test-fixtures.json",
+    "sourceReconciliationTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs"
   },
   "continuationLog": {
     "latestAuthoringCommit": "612cc4b1762502ab45d33e6f65e395037b9fe459",
     "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialLogEquationReuseTests.cs",
-      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs"
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedAffineExponentialTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs"
     ],
-    "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE"
+    "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+    "latestAuthoringParent": "0d60b9c7738598e7a6ce40798a0a05b02038193f",
+    "latestTestsRun": "WRITTEN_NOT_RUN",
+    "sourceBodyPagesReconciledThisPass": 15,
+    "sourceAlignedGroupsCorrectedThisPass": [
+      "G2-Q36",
+      "G2-Q37",
+      "G2-Q45",
+      "G2-Q46",
+      "G2-Q47",
+      "G2-Q48",
+      "G2-Q58",
+      "ADV-Q10",
+      "ADV-Q49",
+      "ADV-Q68",
+      "ADV-Q80",
+      "ADV-Q81",
+      "ADV-Q86",
+      "ADV-Q102",
+      "ADV-Q112",
+      "ADV-Q122",
+      "ADV-Q135",
+      "ADV-Q136",
+      "ADV-Q137",
+      "ADV-Q138"
+    ],
+    "canonicalBodySha256": "12ae32fcf627f3711c5d38aa76960b720df6e10b25358a94671b374232f83937"
   },
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",

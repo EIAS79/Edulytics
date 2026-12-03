@@ -688,7 +688,7 @@
         "0"
       ],
       "expectedRounded": [
-        0.0
+        0
       ],
       "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
       "parameters": [
@@ -757,7 +757,7 @@
         "0"
       ],
       "expectedRounded": [
-        0.0
+        0
       ],
       "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
       "parameters": [
@@ -906,7 +906,7 @@
         "ln(3)/1"
       ],
       "expectedRounded": [
-        0.0,
+        0,
         1.09861
       ],
       "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
@@ -923,5 +923,97 @@
       ]
     }
   ],
-  "independentRuntimeTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs"
+  "independentRuntimeTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
+  "sourceReconciliationTests": {
+    "path": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
+    "status": "WRITTEN_NOT_RUN",
+    "reusedFamilies": [
+      "uae.g10.general.u05.l04.quadratic_root_set",
+      "uae.g10.general.u05.l04.wind_distance",
+      "uae.g10.general.u05.l04.rounded_amplitude_ratio",
+      "uae.g10.general.u05.l04.music_key",
+      "uae.g10.general.u05.l04.sound_level",
+      "uae.g10.general.u05.l04.one_side_interval",
+      "uae.g11.unified.u07.l03.mixed_base_identity",
+      "uae.g10.general.u05.l03.evaluate_rational",
+      "uae.g10.general.u02.l01.same_base_exponent",
+      "uae.g10.general.u02.l02.zero_exponent_value",
+      "uae.g10.general.u05.l07.natural_log_equation",
+      "uae.g10.general.u05.l05.property_root_set",
+      "uae.g10.general.u05.l06.exponential_equation",
+      "uae.g10.general.u05.l07.natural_exponential_equation",
+      "uae.g10.general.u05.l06.exponential_two_bases",
+      "uae.g10.general.u05.l08.continuous_growth_rate",
+      "uae.g10.general.u05.l08.continuous_growth_target",
+      "uae.g10.general.u05.l08.spreadsheet_balance",
+      "uae.g11.unified.u07.l02.log_domain_value",
+      "uae.g10.general.u05.l08.continuous_growth_forecast",
+      "uae.g10.general.u05.l04.direct_rational",
+      "uae.g10.general.u05.l05.ph_concentration",
+      "uae.g10.general.u05.l08.decay_age",
+      "uae.g10.general.u05.l07.cooling_time",
+      "uae.g10.general.u05.l07.cooling_temperature",
+      "uae.g10.general.u05.l08.logistic_value",
+      "uae.g10.general.u05.l08.logistic_time",
+      "uae.g10.general.u05.l08.logistic_limit",
+      "uae.g10.general.u05.l06.sound_intensity_micro",
+      "uae.g10.general.u05.l03.convert_exponential",
+      "uae.g10.general.u05.l04.two_sides_interval"
+    ],
+    "independentMathFixtures": [
+      {
+        "group": "ADV-Q10",
+        "expected": "3.63853",
+        "oracle": "ln(1.04)/(.05-ln(1.04))"
+      },
+      {
+        "group": "ADV-Q81",
+        "expected": 1920,
+        "oracle": "120*4^(8/4)"
+      },
+      {
+        "group": "ADV-Q86",
+        "expected": 0.002,
+        "oracle": "200*10^-5"
+      },
+      {
+        "group": "ADV-Q102",
+        "expected": "32.54070",
+        "oracle": "(50-80e^-1)/(1-e^-1)"
+      },
+      {
+        "group": "ADV-Q112",
+        "expected": "6.67456",
+        "oracle": "ln(792)"
+      },
+      {
+        "group": "ADV-Q122",
+        "expected": 100,
+        "oracle": "10^7/10^5"
+      },
+      {
+        "group": "ADV-Q138",
+        "expected": 8.2,
+        "oracle": "closest to 6+log10(100)"
+      },
+      {
+        "group": "G2-Q58",
+        "expected": [
+          [
+            3,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "oracle": "x>=3,y>=3,x+2y<=25"
+      }
+    ]
+  }
 }

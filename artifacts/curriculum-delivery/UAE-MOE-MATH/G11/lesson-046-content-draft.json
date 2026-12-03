@@ -357,7 +357,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "G2-Q17",
@@ -427,7 +429,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.wind_distance"
+      ]
     },
     {
       "id": "G2-Q22",
@@ -629,7 +633,9 @@
         "b"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.rounded_amplitude_ratio"
+      ]
     },
     {
       "id": "G2-Q35",
@@ -645,16 +651,19 @@
         "b"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.music_key"
+      ]
     },
     {
       "id": "G2-Q36",
       "topic": "التحويلات والتمثيل البياني",
-      "prompt": "للدالتين f(x)=log_3(x) وg(x)=log_(1/3)(x): (أ) قارن التقارب والتقاطع؛ (ب) صف العلاقة؛ (ج) صف f(x)+3 وf(x+4) و2f(x)؛ (د) قارن f و−f؛ (هـ) اكتب إزاحة f ثلاث وحدات يسارًا ووحدتين أعلى.",
-      "answer": "أ) x=0 و(1,0)؛ ب) انعكاس حول محور x؛ ج) أعلى 3، يسار 4، تمدد رأسي بمعامل 2؛ د) انعكاس حول محور x؛ هـ) log_3(x+3)+2.",
+      "prompt": "للدالتين f(x)=log_3(x) وg(x)=log_(1/3)(x): (أ) قارن التقارب والتقاطع؛ (ب) صف العلاقة؛ (ج) ارسم f(x)+3 وf(x+4) و2f(x) وقارنها بـ f؛ (د) قارن f و−f وأوجد نقطتين لكل منهما؛ (هـ) اكتب إزاحة f ثلاث وحدات يسارًا ووحدتين أعلى.",
+      "answer": "أ) x=0 و(1,0)؛ ب) انعكاس حول محور x؛ ج) أعلى 3، يسار 4، تمدد رأسي بمعامل 2؛ د) انعكاس حول محور x؛ f: (3,1)،(9,2)؛ −f: (3,−1)،(9,−2)؛ هـ) log_3(x+3)+2.",
       "steps": [
         "استخدم log_(1/3)(x)=−log_3(x).",
-        "اختبر المجال وخط التقارب قبل وبعد الإزاحة."
+        "اختبر المجال وخط التقارب قبل وبعد الإزاحة، ثم ارسم المنحنيات الثلاثة.",
+        "عوض 3 و9 في الدالتين؛ تتبدل إشارتا الإحداثي الرأسي."
       ],
       "printedParts": [
         "a",
@@ -671,11 +680,12 @@
     {
       "id": "G2-Q37",
       "topic": "نمذجة لوغاريتمية",
-      "prompt": "في نموذج شدة صوت مجرد β=10log_10(I/10^(−12)): (أ) احسب β عندما I=10^(−4)؛ (ب) عندما I=10^(−8)؛ (ج) ماذا يحدث لـβ عند ضرب I في 100؟",
-      "answer": "أ) 80؛ ب) 40؛ ج) زيادة 20 وحدة",
+      "prompt": "في نموذج شدة صوت مجرد β=10log_10(I/10^(−12)): (أ) احسب β عندما I=10^(−4)؛ (ب) عندما I=10^(−6)؛ (ج) لماذا لا تؤدي زيادة الشدة 100 مرة إلى ضرب β في 100؟",
+      "answer": "أ) 80؛ ب) 60؛ ج) الفرق 20 وحدة فقط؛ العلاقة لوغاريتمية وليست تناسبًا مباشرًا.",
       "steps": [
         "اقسم على 10^(−12) قبل أخذ اللوغاريتم.",
-        "زيادة الشدة 100 مرة تضيف 10log_10(100)=20."
+        "β(100I)−β(I)=10log_10(100)=20.",
+        "القيم الرياضية المجردة لا تمثل إرشادًا صحيًا."
       ],
       "printedParts": [
         "a",
@@ -683,7 +693,9 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.sound_level"
+      ]
     },
     {
       "id": "G2-Q38",
@@ -696,7 +708,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.one_side_interval"
+      ]
     },
     {
       "id": "G2-Q39",
@@ -709,7 +723,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l03.mixed_base_identity"
+      ]
     },
     {
       "id": "G2-Q40",
@@ -781,10 +797,11 @@
     {
       "id": "G2-Q45",
       "topic": "تناسب",
-      "prompt": "حل 7.5/x=3/4.",
-      "answer": "x=10",
+      "prompt": "حل 7.5/x=3/4. اختر: (أ) 5.625؛ (ب) 10؛ (ج) 22.5؛ (د) 30.",
+      "answer": "10؛ الخيار (ب).",
       "steps": [
-        "اضرب تبادليًا: 30=3x."
+        "اضرب طرفي المعادلة في 4x حيث x≠0.",
+        "30=3x، ومنه x=10."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -793,10 +810,11 @@
     {
       "id": "G2-Q46",
       "topic": "إحصاء",
-      "prompt": "أوجد وسيط القيم 2.4، 5.1، 3.8، 4.7، 1.9.",
-      "answer": "3.8",
+      "prompt": "أوجد وسيط القيم 2.4، 5.1، 3.8، 4.7، 1.9. اختر: (أ) 3.58؛ (ب) 4.7؛ (ج) 3.8؛ (د) 2.4.",
+      "answer": "3.8؛ الخيار (ج).",
       "steps": [
-        "رتبها تصاعديًا وخذ القيمة الثالثة."
+        "رتب القيم: 1.9، 2.4، 3.8، 4.7، 5.1.",
+        "الوسيط القيمة الثالثة."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -805,10 +823,11 @@
     {
       "id": "G2-Q47",
       "topic": "نمو مركب افتراضي",
-      "prompt": "قيمة ابتدائية 10000 وحدة تتزايد 8% سنويًا لمدة ثلاث سنوات. احسب القيمة.",
-      "answer": "12597.12",
+      "prompt": "قيمة ابتدائية 10000 وحدة تتزايد 8% سنويًا لمدة ثلاث سنوات. اختر القيمة: (أ) 12400؛ (ب) 10800؛ (ج) 12597.12؛ (د) 11664.",
+      "answer": "12597.12؛ الخيار (ج).",
       "steps": [
-        "10000(1.08)^3=12597.12."
+        "عامل النمو السنوي 1.08.",
+        "10000×1.08³=12597.12."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -817,10 +836,11 @@
     {
       "id": "G2-Q48",
       "topic": "احتمال شرطي",
-      "prompt": "صندوق به 12 كرة: 7 زرقاء و3 حمراء و2 خضراء. أزيلت كرة زرقاء. ما احتمال سحب زرقاء ثانية دون إرجاع؟",
-      "answer": "6/11",
+      "prompt": "صندوق به 12 كرة: 7 زرقاء و3 حمراء و2 خضراء. أزيلت كرة زرقاء. ما احتمال سحب زرقاء ثانية دون إرجاع؟ اختر: (أ) 7/12؛ (ب) 6/11؛ (ج) 7/11؛ (د) 6/12.",
+      "answer": "6/11؛ الخيار (ب).",
       "steps": [
-        "تبقى 11 كرة، منها 6 زرقاء."
+        "بقيت 6 كرات زرقاء من 11 كرة.",
+        "الاحتمال الشرطي 6/11."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -836,7 +856,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "G2-Q50",
@@ -848,7 +870,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "G2-Q51",
@@ -860,7 +884,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "G2-Q52",
@@ -872,7 +898,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "G2-Q53",
@@ -884,7 +912,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "G2-Q54",
@@ -896,7 +926,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "G2-Q55",
@@ -939,11 +971,12 @@
     {
       "id": "G2-Q58",
       "topic": "نظام متباينات",
-      "prompt": "ميزانية 150 وحدة؛ علبة فيها 4 أقلام بتكلفة 6، وعلبة فيها 10 أقلام تلوين بتكلفة 12. يلزم 12 قلمًا و30 قلم تلوين على الأقل. إذا كان x عدد علب الأقلام وy عدد علب التلوين، فاكتب القيود وأعط حلًا صحيحًا.",
-      "answer": "x≥3، y≥3، 6x+12y≤150، x,y عددان صحيحان؛ مثال (3,3).",
+      "prompt": "ميزانية 150 وحدة؛ علبة فيها 4 أقلام بتكلفة 6، وعلبة فيها 10 أقلام تلوين بتكلفة 12. يلزم 12 قلمًا و30 قلم تلوين على الأقل. إذا كان x عدد علب الأقلام وy عدد علب التلوين، فاكتب القيود ومثّل المنطقة الممكنة بيانيًا وأعط حلًا صحيحًا.",
+      "answer": "x≥3، y≥3، 6x+12y≤150، x,y عددان صحيحان؛ المثلث المغلق رؤوسه (3,3)،(19,3)،(3,11)؛ مثال (3,3).",
       "steps": [
         "حوّل الحد الأدنى إلى عدد العلب.",
-        "تحقق أن تكلفة المثال 54≤150."
+        "ارسم المستقيمات x=3، y=3، x+2y=25؛ اختر المنطقة المشتركة.",
+        "تقبل فقط النقاط ذات الإحداثيين الصحيحين؛ تكلفة (3,3)=54≤150."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -959,7 +992,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u02.l01.same_base_exponent"
+      ]
     },
     {
       "id": "G2-Q60",
@@ -971,7 +1006,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u02.l01.same_base_exponent"
+      ]
     },
     {
       "id": "G2-Q61",
@@ -1019,7 +1056,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u02.l02.zero_exponent_value"
+      ]
     },
     {
       "id": "G2-E1",
@@ -1309,7 +1348,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.natural_log_equation"
+      ]
     },
     {
       "id": "ADV-E2b",
@@ -1345,7 +1386,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.natural_log_equation"
+      ]
     },
     {
       "id": "ADV-G2B",
@@ -1383,7 +1426,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-E3b",
@@ -1395,7 +1440,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-G3A",
@@ -1408,7 +1455,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-G3B",
@@ -1420,7 +1469,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-E4a",
@@ -1433,7 +1484,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-E4b",
@@ -1445,7 +1498,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.natural_exponential_equation"
+      ]
     },
     {
       "id": "ADV-G4A",
@@ -1457,7 +1512,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-G4B",
@@ -1469,7 +1526,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-G4C",
@@ -1481,7 +1540,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.natural_exponential_equation"
+      ]
     },
     {
       "id": "ADV-E5",
@@ -1495,7 +1556,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-G5A",
@@ -1507,7 +1570,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-G5B",
@@ -1519,7 +1584,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-E6",
@@ -1532,7 +1599,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l05.exponential_substitution_root_set"
+      ]
     },
     {
       "id": "ADV-G6A",
@@ -1544,7 +1613,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l05.exponential_substitution_root_set"
+      ]
     },
     {
       "id": "ADV-G6B",
@@ -1557,7 +1628,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l05.exponential_substitution_root_set"
+      ]
     },
     {
       "id": "ADV-E7",
@@ -1571,7 +1644,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-G7A",
@@ -1584,7 +1659,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-G7B",
@@ -1597,7 +1674,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-E8",
@@ -1611,7 +1690,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-G8A",
@@ -1624,7 +1705,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-G8B",
@@ -1637,7 +1720,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-E9a",
@@ -1651,7 +1736,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_rate"
+      ]
     },
     {
       "id": "ADV-E9b",
@@ -1664,7 +1751,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_target"
+      ]
     },
     {
       "id": "ADV-G9",
@@ -1823,17 +1912,19 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-Q10",
       "topic": "النمو المتقطع والمستمر",
-      "prompt": "رصيد افتراضي 1000 وحدة؛ النموذج الأول 1000(1.05)^t والثاني 1000e^(0.05t). (أ) اكتب القيم بعد 3 سنوات؛ (ب) أوجد زمن بلوغ 1500 لكل نموذج؛ (ج) قارن النموذجين عند t>0.",
-      "answer": "أ) 1157.625، 1161.83424؛ ب) 8.31039، 8.1093 سنة؛ ج) المستمر أكبر.",
+      "prompt": "حسابان افتراضيان: يبدأ A بمبلغ 1000 وينمو باستمرار 5% سنويًا؛ يبدأ B بمبلغ 1040 بعد مكافأة أولية وينمو 4% مركبًا سنويًا. (أ) اكتب النموذجين؛ (ب) احسب زمن تساوي القيم وفق تمديد النموذجين إلى الزمن الحقيقي؛ (ج) أيهما أكبر عند السنة 30؟",
+      "answer": "أ) A(t)=1000e^(0.05t)، B(t)=1040(1.04)^t؛ ب) t≈3.63853 سنة؛ ج) A≈4481.69 وB≈3373.13، فالأول أكبر.",
       "steps": [
-        "عوض t=3 في كل صيغة.",
-        "اعزل عامل النمو وخذ ln.",
-        "ln(1.05)<0.05، لذلك المستمر أكبر."
+        "المكافأة تدخل في القيمة الابتدائية لـ B.",
+        "عند التساوي e^((0.05−ln1.04)t)=1.04؛ خذ ln ثم اقسم على 0.05−ln1.04.",
+        "عوّض t=30 في النموذجين؛ التقاطع المستمر تقدير نمذجي لا تاريخ قيد فعلي."
       ],
       "printedParts": [
         "a",
@@ -1841,7 +1932,9 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.spreadsheet_balance"
+      ]
     },
     {
       "id": "ADV-Q11",
@@ -1881,7 +1974,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l02.log_domain_value"
+      ]
     },
     {
       "id": "ADV-Q14",
@@ -1931,7 +2026,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.natural_log_equation"
+      ]
     },
     {
       "id": "ADV-Q18",
@@ -1997,7 +2094,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q23",
@@ -2010,7 +2109,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q24",
@@ -2036,7 +2137,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q26",
@@ -2049,7 +2152,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q27",
@@ -2062,7 +2167,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q28",
@@ -2120,7 +2227,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-Q32",
@@ -2148,7 +2257,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-Q34",
@@ -2161,7 +2272,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-Q35",
@@ -2174,7 +2287,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.natural_exponential_equation"
+      ]
     },
     {
       "id": "ADV-Q36",
@@ -2187,7 +2302,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-Q37",
@@ -2218,7 +2335,9 @@
         "b"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_target"
+      ]
     },
     {
       "id": "ADV-Q39",
@@ -2280,7 +2399,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-Q43",
@@ -2294,7 +2415,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-Q44",
@@ -2308,7 +2431,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-Q45",
@@ -2354,7 +2479,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-Q48",
@@ -2368,17 +2495,19 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_two_bases"
+      ]
     },
     {
       "id": "ADV-Q49",
       "topic": "نموذج السطوع",
-      "prompt": "في مقياس مجرد، Δm=−2.5log₁₀(B₁/B₂). (أ) احسب فرق المقدار لنسبة سطوع 100؛ (ب) أوجد النسبة لفرق −2.5؛ (ج) رتب ثلاثة أجسام بنسب 1 و10 و100 من حيث السطوع.",
-      "answer": "أ) −5؛ ب) 10؛ ج) 100 ثم 10 ثم 1.",
+      "prompt": "في مقياس سطوع مجرد B₁/B₂=10^((m₂−m₁)/2.5). (أ) أوجد نسبة السطوع عند m₁=1 وm₂=6؛ (ب) أوجد m₁ إذا m₂=4 والنسبة 10؛ (ج) أوجد m₂ إذا m₁=0 والنسبة 1000.",
+      "answer": "أ) 100؛ ب) 1.5؛ ج) 7.5.",
       "steps": [
-        "طبق تعريف المقياس.",
-        "اعكس اللوغاريتم بقوة للعدد 10.",
-        "السطوع الأكبر يعطي مقدارًا أصغر."
+        "احسب الفرق ثم ارفع 10 إلى الفرق مقسومًا على 2.5.",
+        "m₂−m₁=2.5log₁₀(B₁/B₂).",
+        "عوض النسبة والقدر المعلوم في كل حالة."
       ],
       "printedParts": [
         "a",
@@ -2562,7 +2691,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q61",
@@ -2575,7 +2706,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q62",
@@ -2588,7 +2721,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q63",
@@ -2601,7 +2736,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q64",
@@ -2627,7 +2764,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q66",
@@ -2640,7 +2779,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q67",
@@ -2653,17 +2794,19 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q68",
       "topic": "مقياس لوغاريتمي مجرد",
-      "prompt": "في نموذج رياضي L=10log₁₀(I/I₀): (أ) أوجد I/I₀ إذا L=60؛ (ب) أوجد L عند جمع 100 كمية مستقلة متساوية، كل منها نسبتها 10⁴؛ (ج) كم فرق L بين نسبة 10⁷ ونسبة 10⁵؟",
-      "answer": "أ) 10⁶؛ ب) 60؛ ج) 20.",
+      "prompt": "في نموذج رياضي مجرد L=10log₁₀(I/I₀)، النسب للأنواع A وB وC وD هي 10⁷،10⁵،10⁴،10². (أ) أيها يبلغ L≥60؟ (ب) كم كمية من C تُجمع لتساوي شدة B؟ (ج) كم كمية من B تُجمع لتساوي شدة A؟",
+      "answer": "أ) A فقط (70)؛ ب) 10؛ ج) 100.",
       "steps": [
-        "I/I₀=10^(L/10).",
-        "اجمع النسب أولًا؛ 100×10⁴=10⁶.",
-        "10log₁₀(10⁷/10⁵)=20."
+        "احسب المستويات: 70،50،40،20.",
+        "تجمع الشدات لا مستوياتها اللوغاريتمية.",
+        "10⁵/10⁴=10، و10⁷/10⁵=100."
       ],
       "printedParts": [
         "a",
@@ -2683,7 +2826,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q70",
@@ -2695,7 +2840,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q71",
@@ -2707,7 +2854,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q72",
@@ -2719,7 +2868,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q73",
@@ -2731,7 +2882,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q74",
@@ -2743,7 +2896,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q75",
@@ -2755,7 +2910,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q76",
@@ -2779,7 +2936,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q78",
@@ -2791,7 +2950,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.quadratic_root_set"
+      ]
     },
     {
       "id": "ADV-Q79",
@@ -2803,39 +2964,47 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.property_root_set"
+      ]
     },
     {
       "id": "ADV-Q80",
       "topic": "النمو المستمر",
-      "prompt": "كمية افتراضية تبدأ بـ80 وتصبح 160 بعد 4 وحدات زمن. (أ) أوجد النموذج A=80e^(kt)؛ (ب) متى تبلغ 640؟",
-      "answer": "أ) k=ln2/4؛ ب) t=12.",
+      "prompt": "كمية افتراضية تبدأ بـ80 وتصبح 160 بعد 4 وحدات زمن. (أ) أوجد النموذج A=80e^(kt)؛ (ب) توقع قيمتها عند t=12.",
+      "answer": "أ) k=ln2/4، A(t)=80·2^(t/4)؛ ب) 640.",
       "steps": [
-        "e^(4k)=2.",
-        "640/80=8=2³."
+        "e^(4k)=2؛ خذ ln.",
+        "A(12)=80·2³=640."
       ],
       "printedParts": [
         "a",
         "b"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_rate",
+        "uae.g10.general.u05.l08.continuous_growth_forecast"
+      ]
     },
     {
       "id": "ADV-Q81",
-      "topic": "الاضمحلال المستمر",
-      "prompt": "كمية افتراضية تبدأ بـ270 وتصبح 90 بعد 3 وحدات زمن. (أ) أوجد النموذج؛ (ب) متى تبلغ 10؟",
-      "answer": "أ) A=270·3^(−t/3)؛ ب) t=9.",
+      "topic": "النمو المستمر",
+      "prompt": "كمية افتراضية تبدأ بـ120 وتصبح 480 بعد 4 وحدات زمن في نموذج نمو مستمر. (أ) أوجد النموذج A=120e^(kt)؛ (ب) توقع القيمة عند t=8.",
+      "answer": "أ) k=ln4/4، A(t)=120·4^(t/4)؛ ب) 1920.",
       "steps": [
-        "90/270=1/3.",
-        "10/270=1/27=3⁻³."
+        "480/120=4، إذن k=ln4/4.",
+        "A(8)=120·4²=1920."
       ],
       "printedParts": [
         "a",
         "b"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_rate",
+        "uae.g10.general.u05.l08.continuous_growth_forecast"
+      ]
     },
     {
       "id": "ADV-Q82",
@@ -2848,7 +3017,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.direct_rational"
+      ]
     },
     {
       "id": "ADV-Q83",
@@ -2861,7 +3032,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.natural_log_equation"
+      ]
     },
     {
       "id": "ADV-Q84",
@@ -2874,7 +3047,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.direct_rational"
+      ]
     },
     {
       "id": "ADV-Q85",
@@ -2892,12 +3067,12 @@
     {
       "id": "ADV-Q86",
       "topic": "مقياس pH الرياضي",
-      "prompt": "في نموذج حسابي pH=−log₁₀ h مع h>0: (أ) أوجد h إذا pH=3؛ (ب) إذا pH=8؛ (ج) احسب نسبة h للقيمتين؛ (د) إذا تضاعفت h فما تغير pH؟",
-      "answer": "أ) 10⁻³؛ ب) 10⁻⁸؛ ج) 10⁵؛ د) ينخفض بمقدار log₁₀2≈0.30103.",
+      "prompt": "في نموذج حسابي pH=−log₁₀ h مع h بوحدة mol/L، القيم للعَيّنات الافتراضية A وB وC وD هي 3 و8 و6 و5. (أ) أوجد h في B؛ (ب) ما نسبة h في C إلى D؟ (ج) ما نسبة h في A إلى B؟ (د) أوجد كمية المادة في 200 لتر من D.",
+      "answer": "أ) 10⁻⁸ mol/L؛ ب) 1/10؛ ج) 10⁵؛ د) 0.002 mol.",
       "steps": [
         "h=10^(−pH).",
-        "استخدم القسمة لحساب النسبة.",
-        "−log₁₀(2h)=−log₁₀h−log₁₀2."
+        "h_C/h_D=10⁻⁶/10⁻⁵=1/10؛ h_A/h_B=10⁵.",
+        "كمية المادة = التركيز × الحجم؛ 200×10⁻⁵=0.002."
       ],
       "printedParts": [
         "a",
@@ -2906,7 +3081,9 @@
         "d"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l05.ph_concentration"
+      ]
     },
     {
       "id": "ADV-Q87",
@@ -2977,7 +3154,9 @@
         "b"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.decay_age"
+      ]
     },
     {
       "id": "ADV-Q92",
@@ -3142,12 +3321,12 @@
     {
       "id": "ADV-Q102",
       "topic": "نموذج درجة حرارة مجرد",
-      "prompt": "نموذج رياضي لجسم غير حي T(t)=20+60e^(−0.2t). (أ) أوجد T(0)؛ (ب) متى T=35؟ (ج) ما القيمة الحدية؟",
-      "answer": "أ) 80؛ ب) 5ln4≈6.93147؛ ج) 20.",
+      "prompt": "نموذج رياضي لجسم غير حي T(t)=R+(80−R)e^(−0.2t)، حيث R حرارة المحيط. (أ) عند R=20، متى T=35؟ (ب) عند R=20، أوجد T(5). (ج) إذا T(5)=50، أوجد R.",
+      "answer": "أ) 5ln4≈6.93147؛ ب) 42.07277؛ ج) (50−80e⁻¹)/(1−e⁻¹)≈32.54070.",
       "steps": [
-        "عوض t=0.",
-        "15=60e^(−0.2t)؛ خذ ln.",
-        "e^(−0.2t)→0."
+        "اعزل e^(−0.2t)=15/60 ثم خذ ln.",
+        "عوّض t=5 في T(t).",
+        "50=R(1−e⁻¹)+80e⁻¹؛ حل المعادلة الخطية لـ R."
       ],
       "printedParts": [
         "a",
@@ -3155,7 +3334,10 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l07.cooling_time",
+        "uae.g10.general.u05.l07.cooling_temperature"
+      ]
     },
     {
       "id": "ADV-Q103",
@@ -3173,7 +3355,10 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.logistic_value",
+        "uae.g10.general.u05.l08.logistic_time"
+      ]
     },
     {
       "id": "ADV-Q104",
@@ -3211,7 +3396,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.logistic_time"
+      ]
     },
     {
       "id": "ADV-Q107",
@@ -3223,7 +3410,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.logistic_time"
+      ]
     },
     {
       "id": "ADV-Q108",
@@ -3236,7 +3425,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l05.exponential_substitution_root_set"
+      ]
     },
     {
       "id": "ADV-Q109",
@@ -3282,12 +3473,12 @@
     {
       "id": "ADV-Q112",
       "topic": "نموذج محدود وتمثيل بياني",
-      "prompt": "لنموذج مجرد F(t)=90/(1+8e^(−t))، t≥0: (أ) ارسم F؛ (ب) أوجد خط التقارب؛ (ج) متى تتجاوز F العدد 45؟",
-      "answer": "أ) منحنى متزايد يبدأ عند 10؛ ب) y=90؛ ج) t>ln8.",
+      "prompt": "لنموذج كفاءة مجردة F(t)=90/(1+8e^(−t)) بالمئة، t≥0: (أ) ارسم F؛ (ب) أوجد الحد الأعلى للكفاءة؛ (ج) اقترح أصغر طول عملي يحقق 99% على الأقل من ذلك الحد الأعلى وعلّل.",
+      "answer": "أ) منحنى متزايد يبدأ عند 10؛ ب) الحد الأعلى 90% لا يتحقق عند طول منتهٍ؛ ج) t≥ln792≈6.67456؛ طول عملي 6.68.",
       "steps": [
-        "احسب F(0)=10 ثم نقاطًا إضافية.",
-        "e^(−t)→0.",
-        "90/(1+8e^(−t))>45 ⇒ 8e^(−t)<1."
+        "احسب F(0)=10 ثم نقاطًا إضافية وارسم خط التقارب.",
+        "e^(−t)→0، فالقيم تقترب من 90 من أسفل.",
+        "0.99×90=89.1؛ حل F(t)≥89.1 ⇒ 8e^(−t)≤1/99 ⇒ t≥ln792."
       ],
       "printedParts": [
         "a",
@@ -3295,7 +3486,10 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l08.logistic_limit",
+        "uae.g10.general.u05.l08.logistic_time"
+      ]
     },
     {
       "id": "ADV-Q113",
@@ -3346,7 +3540,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l03.mixed_base_identity"
+      ]
     },
     {
       "id": "ADV-Q117",
@@ -3384,7 +3580,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "ADV-Q120",
@@ -3396,7 +3594,9 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "ADV-Q121",
@@ -3408,15 +3608,19 @@
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.evaluate_rational"
+      ]
     },
     {
       "id": "ADV-Q122",
       "topic": "مراجعة مقياس لوغاريتمي",
-      "prompt": "في مقياس رياضي L=10log₁₀ R: (أ) أوجد L عندما R=10⁴؛ (ب) أوجد R عندما L=70؛ (ج) ما فرق L إذا زادت R عشر مرات؟",
-      "answer": "أ) 40؛ ب) 10⁷؛ ج) 10.",
+      "prompt": "في مقياس رياضي L=10log₁₀ R: (أ) أوجد R عندما L=50؛ (ب) أوجد R عندما L=70؛ (ج) ما نسبة الشدتين في الحالتين؟",
+      "answer": "أ) 10⁵؛ ب) 10⁷؛ ج) 100.",
       "steps": [
-        "طبق تعريف النموذج؛ اعكسه بقوة 10."
+        "اعكس الصيغة: R=10^(L/10).",
+        "عوض 50 و70.",
+        "قسمة النسب: 10⁷/10⁵=100."
       ],
       "printedParts": [
         "a",
@@ -3424,7 +3628,9 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.sound_intensity_micro"
+      ]
     },
     {
       "id": "ADV-Q123",
@@ -3606,10 +3812,11 @@
     {
       "id": "ADV-Q135",
       "topic": "تدريب معياري: احتمال",
-      "prompt": "خمسة أشخاص في صف عشوائي. ما احتمال تجاور شخصين محددين؟",
-      "answer": "2/5",
+      "prompt": "خمسة أشخاص في صف عشوائي. ما احتمال تجاور شخصين محددين؟ اختر: (أ) 1/5؛ (ب) 2/5؛ (ج) 1/2؛ (د) 3/5.",
+      "answer": "2/5؛ الخيار (ب).",
       "steps": [
-        "اعتبر الشخصين كتلة واحدة؛ 2·4!/5!=2/5."
+        "اعتبر الشخصين كتلة واحدة يمكن ترتيبها بطريقتين.",
+        "عدد الحالات الملائمة 2×4!؛ جميع الحالات 5!؛ النسبة 2/5."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -3618,34 +3825,41 @@
     {
       "id": "ADV-Q136",
       "topic": "تدريب معياري: تكافؤ",
-      "prompt": "أي معادلة أسية تكافئ log₇ x=−2؟",
-      "answer": "7⁻²=x",
+      "prompt": "أي معادلة أسية تكافئ log₇ x=−2؟ اختر: (أ) x⁻²=7؛ (ب) 7ˣ=−2؛ (ج) 7⁻²=x؛ (د) x²=7.",
+      "answer": "7⁻²=x؛ الخيار (ج).",
       "steps": [
-        "log_b x=y ⇔ b^y=x."
+        "log_b(u)=v تكافئ b^v=u.",
+        "هنا b=7 وv=−2."
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l03.convert_exponential"
+      ]
     },
     {
       "id": "ADV-Q137",
       "topic": "تدريب معياري: تقريب",
-      "prompt": "حل 7^x=18 إلى أقرب جزء من مئة.",
-      "answer": "x≈1.49",
+      "prompt": "حل 7^x=18 إلى أقرب جزء من مئة. اختر: (أ) 0.67؛ (ب) 1.49؛ (ج) 2.57؛ (د) 7.18.",
+      "answer": "x≈1.49؛ الخيار (ب).",
       "steps": [
-        "x=ln18/ln7."
+        "خذ ln للطرفين: xln7=ln18.",
+        "x=ln18/ln7≈1.48536."
       ],
       "printedParts": [],
       "teacherReview": false,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l06.exponential_equation"
+      ]
     },
     {
       "id": "ADV-Q138",
       "topic": "تدريب معياري: مقياس مجرد",
-      "prompt": "إذا كان h₁=10⁻² وh₂=10⁻⁵ في نموذج pH=−log₁₀h، فما نسبة h₁/h₂؟",
-      "answer": "1000",
+      "prompt": "في نموذج حسابي مجرد p=6+log₁₀(B/C)، حيث B/C=100. أي قيمة من جدول البدائل هي الأقرب إلى p؟ (أ) 3؛ (ب) 6؛ (ج) 8.2؛ (د) 11.",
+      "answer": "p=8؛ القيمة الأقرب 8.2، الخيار (ج).",
       "steps": [
-        "10⁻²/10⁻⁵=10³."
+        "log₁₀(100)=2، ومنه p=8.",
+        "قارن الفروق المطلقة: 5،2،0.2،3."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -3752,7 +3966,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.one_side_interval"
+      ]
     },
     {
       "id": "ADV-LAB-Q8",
@@ -3765,7 +3981,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.one_side_interval"
+      ]
     },
     {
       "id": "ADV-LAB-Q9",
@@ -3778,7 +3996,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.one_side_interval"
+      ]
     },
     {
       "id": "ADV-LAB-Q10",
@@ -3791,7 +4011,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.two_sides_interval"
+      ]
     },
     {
       "id": "ADV-LAB-Q11",
@@ -3804,7 +4026,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.two_sides_interval"
+      ]
     },
     {
       "id": "ADV-LAB-Q12",
@@ -3830,7 +4054,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u07.l05.same_base_affine_inequality"
+      ]
     },
     {
       "id": "ADV-LAB-ACT2",
@@ -3843,7 +4069,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.one_side_interval"
+      ]
     },
     {
       "id": "ADV-LAB-ACT3",
@@ -3857,7 +4085,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l04.two_sides_interval"
+      ]
     },
     {
       "id": "ADV-OPEN-MODEL",
@@ -9178,7 +9408,8 @@
       "description": "Q58 budget packaging",
       "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
       "candidateVisualIndices": [
-        6
+        6,
+        29
       ]
     },
     {
@@ -9393,10 +9624,9 @@
   "stageD": "NOT_STARTED",
   "sourceParityPercent": null,
   "remainingGaps": [
-    "Fresh visual reconciliation covered M1/M4 PDF125-130 and G2 PDF24-26,30 opening objectives, concept boxes, study tips and graph-review exclusion; remaining body/lab multipart and unit-review scope require audit.",
-    "Native and canonical draft integrated; 6 existing exact families and 1 shared-engine extension linked to 80 provisional actions; remaining Practice links and representation coverage pending.",
-    "Full static mathematical verification of remaining groups and visual parity reconciliation still pending.",
-    "7 authored or reused Practice families; 104 provisionally linked source actions. Not full coverage."
+    "All 31 selected body/lab/mid-quiz pages have been visually reviewed across the two advanced editions and G2; remaining source scope and annotation denominator must be reconciled, including related unit-review pages.",
+    "Exact mathematical companions now linked to 395 of 571 provisional source actions; 176 unbound actions require appropriate assessment and representation coverage, not blanket family assignments.",
+    "Complete independent static verification of remaining groups and visual/Practice coverage; new tests written, not run."
   ],
   "sourceLimitations": [
     "Use original mathematically equivalent wording, not transcribed textbook passages or imagery.",
@@ -9409,13 +9639,36 @@
     "sourceFilesFreshHashMatched": 3,
     "visiblePhysicalPagesReviewed": 31,
     "numberedParentLocators": 369,
-    "authoredOriginalGroups": 266,
-    "sourceLocatorsWithDraft": 453,
-    "nativeIntegrated": false,
+    "authoredOriginalGroups": 268,
+    "sourceLocatorsWithDraft": 494,
+    "nativeIntegrated": true,
     "stageC": false,
     "advancedDraftGroups": 153,
-    "authoredVisualCandidates": 28,
-    "sourceVisualLocationsWithCandidate": 24
+    "authoredVisualCandidates": 30,
+    "sourceVisualLocationsWithCandidate": 24,
+    "correctedSourceAlignedGroupsThisPass": [
+      "G2-Q36",
+      "G2-Q37",
+      "G2-Q45",
+      "G2-Q46",
+      "G2-Q47",
+      "G2-Q48",
+      "G2-Q58",
+      "ADV-Q10",
+      "ADV-Q49",
+      "ADV-Q68",
+      "ADV-Q80",
+      "ADV-Q81",
+      "ADV-Q86",
+      "ADV-Q102",
+      "ADV-Q112",
+      "ADV-Q122",
+      "ADV-Q135",
+      "ADV-Q136",
+      "ADV-Q137",
+      "ADV-Q138"
+    ],
+    "linkedSourceActions": 395
   },
   "freshVisualReconciliation": {
     "books": {
@@ -9502,7 +9755,7 @@
     ],
     "scope": "16 local source pages directly viewed; no claim of pixel identity or complete atomic parity."
   },
-  "canonicalBodySha256": "a4e134f29c924cc4d54986ff9edaa0a5ee590e8c8ca87caf2da7408e8d6c95aa",
+  "canonicalBodySha256": "12ae32fcf627f3711c5d38aa76960b720df6e10b25358a94671b374232f83937",
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",
     "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
@@ -9511,5 +9764,53 @@
     "skipped": 0,
     "localSdk": "10.0.301 (temporary local global.json override, restored)",
     "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  },
+  "reconciledRemainingBodyPages": {
+    "books": {
+      "G2": [
+        27,
+        28,
+        29
+      ],
+      "M1": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "M4": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136
+      ]
+    },
+    "method": "Visual review of 15 rendered pages; M4 JPEG downsampled for transfer. Both advanced editions inspected separately. No byte identity claimed.",
+    "correctedGroups": [
+      "G2-Q36",
+      "G2-Q37",
+      "G2-Q45",
+      "G2-Q46",
+      "G2-Q47",
+      "G2-Q48",
+      "G2-Q58",
+      "ADV-Q10",
+      "ADV-Q49",
+      "ADV-Q68",
+      "ADV-Q80",
+      "ADV-Q81",
+      "ADV-Q86",
+      "ADV-Q102",
+      "ADV-Q112",
+      "ADV-Q122",
+      "ADV-Q135",
+      "ADV-Q136",
+      "ADV-Q137",
+      "ADV-Q138"
+    ]
   }
 }
