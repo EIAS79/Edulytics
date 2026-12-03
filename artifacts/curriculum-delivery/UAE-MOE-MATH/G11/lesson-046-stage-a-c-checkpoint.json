@@ -4,7 +4,7 @@
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
   "status": "A_C_IN_PROGRESS",
   "stageA": "THREE_LOCAL_PDF_HASHES_MATCHED; 31_VISIBLE_PAGES_REVIEWED; PROVISIONAL_LEDGER_PENDING_ATOMIC_RECONCILIATION",
-  "stageB": "266_ORIGINAL_GROUPS_AND_28_VISUALS_AUTHORED_IN_RICH_V2_CANDIDATE; TEACHER_RUBRIC_DRAFTED; NATIVE_CANONICAL_INTEGRATION_PENDING",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_DRAFT_INTEGRATED; SOURCE_AND_RUNTIME_VERIFICATION_PENDING",
   "stageC": "EXACT_PRACTICE_BINDING_AND_RUNTIME_TEST_AUTHORING_PENDING",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceCounts": {
@@ -20,7 +20,7 @@
   },
   "remainingGaps": [
     "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
-    "Candidate Rich V2 and rubric are authoring artifacts only; canonical integration, practice bindings, fixtures and written runtime tests pending.",
+    "Native and canonical draft integrated; source and mathematical reconciliation, practice bindings, fixtures and written runtime tests pending.",
     "Full independent static mathematical verification and visual parity reconciliation still pending."
   ],
   "sourceElementDenominatorVerified": false,
@@ -35,14 +35,18 @@
     "G2 Q37 table labels and the stated decibel formula need reconciliation; draft uses the formula for a fictional example, not hearing guidance.",
     "Applied source absent in approved index.",
     "M1/M4 page appearance and exercise sequence coincide, but distinct file hashes retained and atomic equality not claimed.",
-    "Unrelated mid-unit Q2–8 identified as 6-1 review, not added to current lesson; inspect other unit-review pages for lesson-specific items before closure."
+    "Unrelated mid-unit Q2–8 identified as 6-1 review, not added to current lesson; inspect other unit-review pages for lesson-specific items before closure.",
+    "Source verification timestamp in canonical pack denotes evidence commit time; exact inspection time not established."
   ],
   "authoringEvidence": {
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-content-draft.json",
     "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-native-rich-v2-candidate.json",
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-teacher-rubric.json",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-elements.json",
-    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-evidence.md"
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-046-source-evidence.md",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "f6c12fc7d8a34ddb1d8a217c94d346177d9fd76f5b891bf296f28cd039d396da"
   },
   "continuationLog": {
     "latestAuthoringCommit": "612cc4b1762502ab45d33e6f65e395037b9fe459",
