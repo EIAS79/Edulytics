@@ -11,7 +11,7 @@ public sealed class UaeG11Batch046To050ContentTests
     public void EmbeddedCanonicalPackAndNativeRichContentLoadThroughRuntimeContracts()
     {
         var assembly=typeof(RichLessonContentV2Registry).Assembly;
-        string resource=Assert.Single(assembly.GetManifestResourceNames().Where(n=>n.EndsWith("uae-g11-unified-ar-v2.lesson-content-pack.json",StringComparison.Ordinal)));
+        string resource=Assert.Single(assembly.GetManifestResourceNames(),n=>n.EndsWith("uae-g11-unified-ar-v2.lesson-content-pack.json",StringComparison.Ordinal));
         using var stream=assembly.GetManifestResourceStream(resource);
         Assert.NotNull(stream);
         var options=new JsonSerializerOptions{PropertyNameCaseInsensitive=true,Converters={new JsonStringEnumConverter()}};
@@ -24,8 +24,8 @@ public sealed class UaeG11Batch046To050ContentTests
         foreach(string suffix in suffixes)
         {
             string code="PED:UAE-MOE-MATH:L11:UNIFIED:"+suffix;
-            var canonical=Assert.Single(document.Lessons.Where(x=>x.LessonCode==code));
-            var translated=Assert.Single(canonical.Translations.Where(x=>x.CultureCode=="ar"));
+            var canonical=Assert.Single(document.Lessons,x=>x.LessonCode==code);
+            var translated=Assert.Single(canonical.Translations,x=>x.CultureCode=="ar");
             var rich=RichLessonContentV2Registry.Find(code,"ar");
             Assert.NotNull(rich);
             Assert.Equal(translated.Title,rich!.Title);
