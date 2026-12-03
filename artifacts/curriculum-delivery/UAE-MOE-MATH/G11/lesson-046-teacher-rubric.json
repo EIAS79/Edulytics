@@ -2233,11 +2233,11 @@
     },
     {
       "groupId": "ADV-Q87",
-      "expected": "x≈−0.76666، 2، 4.",
+      "expected": "x=1.66066, 5.69626",
       "steps": [
-        "استخدم جدول قيم أو رسم المنحنيين.",
-        "تحقق من x=2 و4 بالتعويض، وقدر الجذر السالب.",
-        "لا تستنتج عدد الجذور من الرسم وحده خارج النافذة."
+        "كل قيمة x≤0 مستبعدة لأن x³≤0 بينما 2.5^x>0.",
+        "لـ x>0، ادرس h(x)=3ln(x)−xln(2.5). تزداد حتى x=3/ln(2.5) ثم تتناقص؛ لذلك لا توجد أكثر من نقطتي تقاطع.",
+        "احصر كل صفر ثم استخدم التقريب العددي وتحقق بالتعويض في الدالتين."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/199",
       "reviewRequired": true,
@@ -2279,10 +2279,11 @@
     },
     {
       "groupId": "ADV-Q91",
-      "expected": "أ) A=100·2^(−t/3)، B=100·2^(−t/5)؛ ب) 9 و15.",
+      "expected": "أ) t_A=−3ln(R)/ln2، t_B=−5ln(R)/ln2؛ ب) R=2^(−5/2)≈0.17678.",
       "steps": [
-        "استخدم A=A₀·2^(−t/T).",
-        "12.5/100=1/8=2⁻³."
+        "من R=2^(−t/T) ينتج t=−Tln(R)/ln2.",
+        "t_B−t_A=−2ln(R)/ln2=5.",
+        "ln(R)=−5ln2/2؛ إذن R=2^(−5/2)، والنسبة ضمن المجال."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/203",
       "reviewRequired": true,
@@ -2429,11 +2430,11 @@
     },
     {
       "groupId": "ADV-Q103",
-      "expected": "أ) ≈45.08531؛ ب) t=ln9؛ ج) ln9.",
+      "expected": "أ) N(2)≈35.12144؛ ب) t=ln(4(100/N−1))؛ ج) t=ln396≈5.98141.",
       "steps": [
-        "عوض t=2.",
-        "N=50 ⇒ e^(−t)=1/9 ⇒ t=ln9.",
-        "N=90 ⇒ 9e^(−t)=1/9 ⇒ t=ln81؛ الفرق ln81−ln9=ln9."
+        "عوض t=2 في النموذج واحسب القيمة دون تقريب وسيط.",
+        "100/N−1=0.25e^t؛ ومنه t=ln(4(100/N−1))، حيث 0<N≤80 عندما t≥0.",
+        "عند N=1 نحصل على e^t=396؛ إذن t=ln396."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/215",
       "reviewRequired": true,
@@ -2445,9 +2446,11 @@
     },
     {
       "groupId": "ADV-Q104",
-      "expected": "t=ln4",
+      "expected": "x=ln(5/6)≈−0.18232",
       "steps": [
-        "1+8e^(−t)=3؛ e^(−t)=1/4."
+        "يشترط 1−e^(−x)/3≠0، أي x≠−ln3.",
+        "بالضرب في المقام: 30−10e^(−x)=18، ومنه e^(−x)=6/5.",
+        "x=−ln(6/5)=ln(5/6). بالتعويض المقام 3/5، والناتج 30."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/216",
       "reviewRequired": true,
@@ -2707,10 +2710,11 @@
     },
     {
       "groupId": "ADV-Q126",
-      "expected": "x=11",
+      "expected": "x=64",
       "steps": [
-        "x+5=16.",
-        "تحقق في الأصل."
+        "اضرب الطرفين في 4: ∛(8x)=8.",
+        "كعّب الطرفين: 8x=512.",
+        "اقسم على 8: x=64؛ بالتعويض ∛512/4=2."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/238",
       "reviewRequired": true,
@@ -2729,10 +2733,11 @@
     },
     {
       "groupId": "ADV-Q128",
-      "expected": "x=3",
+      "expected": "y=27/5",
       "steps": [
-        "x≥0؛ x²−2x−3=0؛ استبعد −1.",
-        "تحقق في الأصل."
+        "اطرح 1: ∛(5y)=3.",
+        "كعّب الطرفين: 5y=27.",
+        "اقسم على 5؛ والتحقق ∛27+1=4."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/240",
       "reviewRequired": true,
@@ -2750,9 +2755,11 @@
     },
     {
       "groupId": "ADV-Q130",
-      "expected": "+∞ في الاتجاهين",
+      "expected": "g(x)→−3/4 في الاتجاهين",
       "steps": [
-        "يعتمد على درجة الحد الرئيس وإشارته."
+        "اقسم البسط والمقام على x²: (3+2/x²)/(5/x²−4).",
+        "عندما x→±∞ تؤول الحدود التي تحتوي على 1/x² إلى صفر.",
+        "النسبة تؤول إلى −3/4؛ وهو المقارب الأفقي."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/242",
       "reviewRequired": true,
@@ -2760,9 +2767,11 @@
     },
     {
       "groupId": "ADV-Q131",
-      "expected": "−∞ في الاتجاهين",
+      "expected": "h(x)→+∞ في الاتجاهين",
       "steps": [
-        "يعتمد على درجة الحد الرئيس وإشارته."
+        "عندما |x| يكبر دون حد، فإن (x+2)² يكبر دون حد.",
+        "طرح 3 لا يغير النهاية، والتعبير يصبح موجبًا في الطرفين.",
+        "القيمة المطلقة لا تغير هذه النتيجة؛ كلا الطرفين يتجه إلى +∞."
       ],
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/243",
       "reviewRequired": true,
