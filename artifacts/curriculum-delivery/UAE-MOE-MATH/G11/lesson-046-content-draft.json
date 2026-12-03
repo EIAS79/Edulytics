@@ -877,7 +877,7 @@
     {
       "id": "G2-Q58",
       "topic": "نظام متباينات",
-      "prompt": "ميزانية 150 وحدة؛ علبة فيها 4 أقلام بتكلفة 6، وعلبة فيها 10 أقلام تلوين بتكلفة 12. يلزم 12 قلمًا و30 قلم تلوين على الأقل. اكتب القيود وأعط حلًا صحيحًا.",
+      "prompt": "ميزانية 150 وحدة؛ علبة فيها 4 أقلام بتكلفة 6، وعلبة فيها 10 أقلام تلوين بتكلفة 12. يلزم 12 قلمًا و30 قلم تلوين على الأقل. إذا كان x عدد علب الأقلام وy عدد علب التلوين، فاكتب القيود وأعط حلًا صحيحًا.",
       "answer": "x≥3، y≥3، 6x+12y≤150، x,y عددان صحيحان؛ مثال (3,3).",
       "steps": [
         "حوّل الحد الأدنى إلى عدد العلب.",
@@ -1195,10 +1195,11 @@
       "id": "ADV-E2a",
       "topic": "حل معادلة لوغاريتمية",
       "prompt": "حل ln(x)=4 بطريقتين، وقرّب إلى جزء من مئة.",
-      "answer": "e⁴≈54.6",
+      "answer": "e⁴≈54.60",
       "steps": [
-        "ارفع e للطرفين أو استخدم تعريف اللوغاريتم الطبيعي.",
-        "x>0."
+        "الطريقة الأولى: ارفع e للطرفين، e^(ln x)=e⁴ ⇒ x=e⁴.",
+        "الطريقة الثانية: حسب تعريف اللوغاريتم الطبيعي ln x=4 يكافئ x=e⁴.",
+        "المجال x>0؛ القيمة الدقيقة e⁴، والتقريب 54.60."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -1742,10 +1743,10 @@
     {
       "id": "ADV-Q13",
       "topic": "معادلات لوغاريتمية",
-      "prompt": "حل log₂(−x)=log₂(−4) في ℝ.",
+      "prompt": "حل log₂(−4)=x في ℝ.",
       "answer": "لا حل حقيقي",
       "steps": [
-        "الطرف الأيمن غير معرف في الأعداد الحقيقية."
+        "الحجة −4 غير موجبة؛ اللوغاريتم غير معرف في ℝ."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -2804,7 +2805,7 @@
       "id": "ADV-Q92",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 8 < 2^(1x+(0)) < 32.",
-      "answer": "x∈(3، 5) (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈((ln(8)/ln(2)−(0))/1، (ln(32)/ln(2)−(0))/1)؛ تقريب الحدود: 3.00000 و5.00000.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على 1ln(2)؛ حافظ على الاتجاه.",
@@ -2818,7 +2819,7 @@
       "id": "ADV-Q93",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 3 ≤ 3^(2x+(1)) < 243.",
-      "answer": "x∈[0، 2) (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈[(ln(3)/ln(3)−(1))/2، (ln(243)/ln(3)−(1))/2)؛ تقريب الحدود: 0.00000 و2.00000.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على 2ln(3)؛ حافظ على الاتجاه.",
@@ -2832,7 +2833,7 @@
       "id": "ADV-Q94",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 0.015625 < 4^(-1x+(0)) ≤ 0.25.",
-      "answer": "x∈[1، 3) (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈[(ln(0.25)/ln(4)−(0))/-1، (ln(0.015625)/ln(4)−(0))/-1)؛ تقريب الحدود: 1.00000 و3.00000.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على -1ln(4)؛ اعكس الاتجاه.",
@@ -2846,7 +2847,7 @@
       "id": "ADV-Q95",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 0.0625 ≤ 0.5^(1x+(0)) ≤ 0.5.",
-      "answer": "x∈[1، 4] (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈[(ln(0.5)/ln(0.5)−(0))/1، (ln(0.0625)/ln(0.5)−(0))/1]؛ تقريب الحدود: 1.00000 و4.00000.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على 1ln(0.5)؛ اعكس الاتجاه.",
@@ -2860,7 +2861,7 @@
       "id": "ADV-Q96",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 25 < 5^(1x+(2)) ≤ 625.",
-      "answer": "x∈(0، 2] (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈((ln(25)/ln(5)−(2))/1، (ln(625)/ln(5)−(2))/1]؛ تقريب الحدود: 0.00000 و2.00000.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على 1ln(5)؛ حافظ على الاتجاه.",
@@ -2874,7 +2875,7 @@
       "id": "ADV-Q97",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 0.0625 ≤ 2^(-2x+(0)) < 4.",
-      "answer": "x∈(-1، 2] (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈((ln(4)/ln(2)−(0))/-2، (ln(0.0625)/ln(2)−(0))/-2]؛ تقريب الحدود: -1.00000 و2.00000.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على -2ln(2)؛ اعكس الاتجاه.",
@@ -2888,7 +2889,7 @@
       "id": "ADV-Q98",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 7 < 3^(1x+(0)) ≤ 50.",
-      "answer": "x∈(1.77124، 3.56088] (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈((ln(7)/ln(3)−(0))/1، (ln(50)/ln(3)−(0))/1]؛ تقريب الحدود: 1.77124 و3.56088.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على 1ln(3)؛ حافظ على الاتجاه.",
@@ -2902,7 +2903,7 @@
       "id": "ADV-Q99",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 3 ≤ 10^(2x+(-1)) < 77.",
-      "answer": "x∈[0.73856، 1.44325) (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈[(ln(3)/ln(10)−(-1))/2، (ln(77)/ln(10)−(-1))/2)؛ تقريب الحدود: 0.73856 و1.44325.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على 2ln(10)؛ حافظ على الاتجاه.",
@@ -2916,7 +2917,7 @@
       "id": "ADV-Q100",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 0.01 < 0.25^(1x+(0)) < 0.2.",
-      "answer": "x∈(1.16096، 3.32193) (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈((ln(0.2)/ln(0.25)−(0))/1، (ln(0.01)/ln(0.25)−(0))/1)؛ تقريب الحدود: 1.16096 و3.32193.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على 1ln(0.25)؛ اعكس الاتجاه.",
@@ -2930,7 +2931,7 @@
       "id": "ADV-Q101",
       "topic": "متباينة أسية مركبة",
       "prompt": "حل 2 ≤ e^(-1x+(2)) ≤ 9.",
-      "answer": "x∈[-0.19722، 1.30685] (الحدود تقريبية إن لم تكن دقيقة).",
+      "answer": "x∈[(ln(9)/ln(e)−(2))/-1، (ln(2)/ln(e)−(2))/-1]؛ تقريب الحدود: -0.19722 و1.30685.",
       "steps": [
         "خذ اللوغاريتم الطبيعي للحدود الثلاثة.",
         "اعزل x بقسمة المتباينة على -1ln(e)؛ اعكس الاتجاه.",
@@ -2961,12 +2962,12 @@
     {
       "id": "ADV-Q103",
       "topic": "النمو اللوجستي",
-      "prompt": "نموذج مجرد N(t)=100/(1+9e^(−t)). (أ) أوجد N(0)؛ (ب) متى N=50؟ (ج) ما النهاية عندما t→∞؟",
-      "answer": "أ) 10؛ ب) t=ln9؛ ج) 100.",
+      "prompt": "نموذج رياضي مجرد N(t)=100/(1+9e^(−t)). (أ) أوجد N(2)؛ (ب) متى N=50؟ (ج) كم يلزم من الزمن حتى تزيد N من 50 إلى 90؟",
+      "answer": "أ) ≈45.08531؛ ب) t=ln9؛ ج) ln9.",
       "steps": [
-        "عوض صفرًا.",
-        "50=100/(1+9e^(−t)) ⇒ 9e^(−t)=1.",
-        "المقام يقترب من 1."
+        "عوض t=2.",
+        "N=50 ⇒ e^(−t)=1/9 ⇒ t=ln9.",
+        "N=90 ⇒ 9e^(−t)=1/9 ⇒ t=ln81؛ الفرق ln81−ln9=ln9."
       ],
       "printedParts": [
         "a",
@@ -3054,11 +3055,12 @@
     {
       "id": "ADV-Q110",
       "topic": "نسبة لوغاريتمات",
-      "prompt": "حل log₂ x/log₂ 4=3.",
-      "answer": "x=64",
+      "prompt": "حل log₂ x/log₂(x−2)=2 في ℝ.",
+      "answer": "x=4",
       "steps": [
-        "x>0 والمقام=2.",
-        "log₂ x=6."
+        "المجال x>2 وx≠3 لأن المقام لا يساوي صفرًا.",
+        "log₂ x=2log₂(x−2) ⇒ x=(x−2)².",
+        "x²−5x+4=0؛ الجذران 1 و4؛ اقبل 4 فقط."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -8513,151 +8515,235 @@
       "book": "G2",
       "physicalPage": 24,
       "description": "opening wind model table",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        0
+      ]
     },
     {
       "book": "G2",
       "physicalPage": 27,
       "description": "Q36 inverse-base log graphs and transforms",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        1,
+        2
+      ]
     },
     {
       "book": "G2",
       "physicalPage": 28,
       "description": "Q37 intensity table",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        3
+      ]
     },
     {
       "book": "G2",
       "physicalPage": 28,
       "description": "Q38 two solution critiques",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        4
+      ]
     },
     {
       "book": "G2",
       "physicalPage": 29,
       "description": "Q46 median table",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        5
+      ]
     },
     {
       "book": "G2",
       "physicalPage": 29,
       "description": "Q58 budget packaging",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        6
+      ]
     },
     {
       "book": "G2",
       "physicalPage": 30,
       "description": "mid-unit graph choices; other lesson review",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "RELATED_REVIEW_GRAPH_EXCLUSION_PENDING_RECONCILIATION",
+      "candidateVisualIndices": []
     },
     {
       "book": "M1",
       "physicalPage": 128,
       "description": "E5 graph intersection and E6 exponential zero",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        7,
+        8
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 129,
       "description": "E7 intersection of logarithms",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        9
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 130,
       "description": "E9 and guided model data tables",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        10,
+        11
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 131,
       "description": "Q49 brightness scale",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        12
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 132,
       "description": "Q68 sound intensity and Q86 pH tables",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        13,
+        14
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 133,
       "description": "Q112 bounded-model diagram",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        19
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 134,
       "description": "Q122 sound table and Q138 pH table",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        20,
+        21
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 135,
       "description": "lab activity 1 graph and shading",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        25
+      ]
     },
     {
       "book": "M1",
       "physicalPage": 136,
       "description": "lab activities 2–3 graph intersections and shading",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        26,
+        27
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 128,
       "description": "E5 graph intersection and E6 exponential zero",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        7,
+        8
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 129,
       "description": "E7 intersection of logarithms",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        9
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 130,
       "description": "E9 and guided model data tables",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        10,
+        11
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 131,
       "description": "Q49 brightness scale",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        12
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 132,
       "description": "Q68 sound intensity and Q86 pH tables",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        13,
+        14
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 133,
       "description": "Q112 bounded-model diagram",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        19
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 134,
       "description": "Q122 sound table and Q138 pH table",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        20,
+        21
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 135,
       "description": "lab activity 1 graph and shading",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        25
+      ]
     },
     {
       "book": "M4",
       "physicalPage": 136,
       "description": "lab activities 2–3 graph intersections and shading",
-      "status": "REVIEWED_VISUAL_CANDIDATE_NATIVE_AUTHORING_PENDING"
+      "status": "ORIGINAL_VISUAL_CANDIDATE_AUTHORED_PENDING_RENDER_AND_PARITY",
+      "candidateVisualIndices": [
+        26,
+        27
+      ]
     }
   ],
   "cooldown": [],
@@ -8667,8 +8753,8 @@
   "sourceParityPercent": null,
   "remainingGaps": [
     "Opening concepts, note boxes, exact printed multipart/visual action reconciliation and related unit-review scope pending.",
-    "No native Rich V2, canonical integration, practice bindings, teacher rubric, fixtures or written tests yet.",
-    "Full static mathematical verification and independent visual reconciliation still pending."
+    "Candidate Rich V2 and rubric are authoring artifacts only; canonical integration, practice bindings, fixtures and written runtime tests pending.",
+    "Full independent static mathematical verification and visual parity reconciliation still pending."
   ],
   "sourceLimitations": [
     "Use original mathematically equivalent wording, not transcribed textbook passages or imagery.",
@@ -8685,6 +8771,8 @@
     "sourceLocatorsWithDraft": 453,
     "nativeIntegrated": false,
     "stageC": false,
-    "advancedDraftGroups": 153
+    "advancedDraftGroups": 153,
+    "authoredVisualCandidates": 28,
+    "sourceVisualLocationsWithCandidate": 24
   }
 }
