@@ -486,7 +486,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string G11RtRounded(double x)=>Math.Round(x,2,MidpointRounding.AwayFromZero).ToString("0.00",CultureInfo.InvariantCulture);
     private static bool G11RtRoundMatches(string raw,double x)
     {
-        if(!decimal.TryParse(CNLogNorm(raw),NumberStyles.AllowDecimalPoint|NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out decimal v)||v<0||v>100000||v*100!=decimal.Truncate(v*100))return false;
+        if(!decimal.TryParse(CNLogNorm(raw),NumberStyles.AllowDecimalPoint|NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out decimal v)||v<-100000||v>100000||v*100!=decimal.Truncate(v*100))return false;
         return Math.Abs((double)v-Math.Round(x,2,MidpointRounding.AwayFromZero))<1e-8;
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
@@ -1185,11 +1185,11 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "review_complex_square"=>$"بسّط ({-a}+{b}i)². أدخل الجزء الحقيقي ثم معامل i.",
           "review_log_integer"=>$"أوجد log بالأساس {2+a%5} للعدد {(m%2==0?((int)Math.Pow(2+a%5,1+m/2)).ToString(CultureInfo.InvariantCulture):"1/"+((int)Math.Pow(2+a%5,1+m/2)).ToString(CultureInfo.InvariantCulture))}.",
           "axis_six_ratios"=>$"ضلع انتهاء θ يمر بالنقطة ({(m%2==0?(m%4==0?a:-a):0)},{(m%2==1?(m%4==1?b:-b):0)}). أدخل sin,cos,tan,csc,sec,cot بالترتيب، N لغير المعرّفة.",
-          "given_ratio_signed_five"=>$"إذا {G11RtNames[m]} θ={G11GtRender(ratios[m])} والربع {(q.X>0?(q.Y>0?1:4):(q.Y>0?2:3))}، أدخل النسب الخمس الأخرى بالترتيب sin,cos,tan,csc,sec,cot مع حذف المعطاة.",
+          "given_ratio_signed_five"=>$"إذا {G11RtNames[m]} θ={G11GtRender(ratios[m])} {(a%2==0?$"وsinθ{(q.Y>0?">":"<")}0 وcosθ{(q.X>0?">":"<")}0":$"والربع {(q.X>0?(q.Y>0?1:4):(q.Y>0?2:3))}")}، أدخل النسب الخمس الأخرى بالترتيب sin,cos,tan,csc,sec,cot مع حذف المعطاة.",
           "exact_general_special_ratio"=>$"أوجد {G11RtNames[m]} θ بدقة، حيث θ={(a%2==0?ang+"°":"("+GeomRatio(ang,180)+")π rad")}. أدخل N إن لم تكن معرّفة.",
           "radius_angle_coordinates"=>$"دائرة مركزها الأصل ونصف قطرها {a}، أوجد x ثم y للنقطة عند θ={u}° بدقة.",
-          "cofunction_angle"=>$"أكمل {G11RtNames[m]}({t}°) باستعمال الدالة المتممة {(m==0?"cos":m==1?"sin":m==2?"cot":m==3?"sec":m==4?"csc":"tan")}(α)، حيث α=90°−θ. أدخل α.",
-          "parity_reciprocal"=>$"النقطة ({q.X},{q.Y}) على ضلع انتهاء θ. أوجد {G11RtNames[m]}(−θ) ثم مقلوب {G11RtNames[m]}(θ) بدقة.",
+          "cofunction_angle"=>m==2?"أكمل tan45°=sin α حيث 0≤α≤90°. أدخل α.":$"أكمل {G11RtNames[m]}({t}°) باستعمال الدالة المتممة {(m==0?"cos":m==1?"sin":m==2?"cot":m==3?"sec":m==4?"csc":"tan")}(α)، حيث α=90°−θ. أدخل α.",
+          "parity_reciprocal"=>m<3?$"إذا {G11RtNames[m]}(−θ)={G11GtRender(G11GtSquares(q.X,-q.Y,q.R)[m])}، أوجد {G11RtNames[m]} θ ثم {G11RtNames[m+3]} θ بدقة.":$"إذا {G11RtNames[m]} θ={G11GtRender(ratios[m])}، أوجد {G11RtNames[m-3]} θ ثم {G11RtNames[m-3]}(−θ) بدقة.",
           "trig_context_outputs"=>m switch{
             0=>$"محور ارتفاعه {a+b} م وذراع طوله {a} م عند زاوية {u}°. أوجد الارتفاع لأقرب جزء من مائة.",
             1=>$"قطعة طولها {a} م تميل بزاوية {t+90}° من الأفقي. أوجد المسافة الأفقية الموجبة لأقرب جزء من مائة.",
@@ -1210,8 +1210,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "given_ratio_signed_five"=>string.Join(",",v.Where((_,i)=>i!=m).Select(G11GtRender)),
           "exact_general_special_ratio"=>G11GtRender(sp[m]),
           "radius_angle_coordinates"=>G11GtRender((a*a*sp[1].N,sp[1].D,sp[1].S))+","+G11GtRender((a*a*sp[0].N,sp[0].D,sp[0].S)),
-          "cofunction_angle"=>(90-t).ToString(CultureInfo.InvariantCulture),
-          "parity_reciprocal"=>G11GtRender(G11GtSquares(q.X,-q.Y,q.R)[m])+","+G11GtRender(v[(m+3)%6]),
+          "cofunction_angle"=>(m==2?90:90-t).ToString(CultureInfo.InvariantCulture),
+          "parity_reciprocal"=>m<3?G11GtRender(v[m])+","+G11GtRender(v[m+3]):G11GtRender(v[m-3])+","+G11GtRender(G11GtSquares(q.X,-q.Y,q.R)[m-3]),
           "trig_context_outputs"=>m switch{0=>G11RtRounded(a+b+a*Math.Sin(u*rad)),1=>G11RtRounded(Math.Abs(a*Math.Cos((t+90)*rad))),2=>G11RtRounded(a*b*Math.Cos(t*rad)),3=>$"{2*a+b},{b},"+Q(b,4),4=>G11RtRounded(a*a*Math.Sin(2*t*rad)/9.8),_=>G11RtRounded(2*a*Math.Cos(t*rad))},
           _=>Q(k,1)+","+Q(k,b)};
     }
@@ -1226,8 +1226,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
           case "given_ratio_signed_five":var five=v.Where((_,i)=>i!=m).ToArray();return z.Length==5&&z.Select((s,i)=>G11GtMatch(s,five[i])).All(x=>x);
           case "exact_general_special_ratio":return z.Length==1&&G11GtMatch(raw,sp[m]);
           case "radius_angle_coordinates":return z.Length==2&&G11GtMatch(z[0],(a*a*sp[1].N,sp[1].D,sp[1].S))&&G11GtMatch(z[1],(a*a*sp[0].N,sp[0].D,sp[0].S));
-          case "cofunction_angle":return z.Length==1&&E(0,90-t);
-          case "parity_reciprocal":return z.Length==2&&G11GtMatch(z[0],(v[m].N,v[m].D,m is 1 or 4?v[m].S:-v[m].S))&&G11GtMatch(z[1],v[(m+3)%6]);
+          case "cofunction_angle":return z.Length==1&&E(0,m==2?90:90-t);
+          case "parity_reciprocal":return z.Length==2&&(m<3?G11GtMatch(z[0],v[m])&&G11GtMatch(z[1],v[m+3]):G11GtMatch(z[0],v[m-3])&&G11GtMatch(z[1],(v[m-3].N,v[m-3].D,m==4?v[m-3].S:-v[m-3].S)));
           case "trig_context_outputs":
             if(m==3)return z.Length==3&&E(0,2*a+b)&&E(1,b)&&E(2,b,4);
             return z.Length==1&&G11RtRoundMatches(raw,m switch{0=>a+b+a*Math.Sin(u*Math.PI/180),1=>a*Math.Sin(t*Math.PI/180),2=>a*b*Math.Sin((90-t)*Math.PI/180),4=>a*a*2*Math.Sin(t*Math.PI/180)*Math.Cos(t*Math.PI/180)/9.8,_=>a*(Math.Cos(t*Math.PI/180)-Math.Cos((180-t)*Math.PI/180))});
@@ -1235,7 +1235,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         }
     }
 
-    private static bool G11GtMoreSupports(string? f)=>f is not null&&f.StartsWith(G11GtPrefix,StringComparison.Ordinal)&&G11GtName(f) is "projectile_model_inverse" or "periodic_model_table" or "review_sum_difference_product" or "review_nested_midpoint" or "review_fraction_operations" or "review_arithmetic_sum_formula" or "review_circle_diameter" or "review_rational_sum_domain" or "review_exponential_precision" or "review_affine_proportion";
+    private static bool G11GtMoreSupports(string? f)=>f is not null&&f.StartsWith(G11GtPrefix,StringComparison.Ordinal)&&G11GtName(f) is "projectile_model_inverse" or "periodic_model_table" or "review_sum_difference_product" or "review_nested_midpoint" or "review_fraction_operations" or "review_arithmetic_sum_formula" or "review_circle_diameter" or "review_rational_sum_domain" or "review_exponential_precision" or "review_affine_proportion" or "trig_indirect_context" or "line_through_origin_ratios" or "parameter_periodic_set" or "review_tangent_angle_ratio";
     private static string G11GtMorePrompt(string f,IReadOnlyDictionary<string,int> p)
     {
         int a=p["a"],b=p["b"],m=p["m"],t=p["t"];
@@ -1244,17 +1244,22 @@ internal static partial class UaeG11Unit3SystemsQuestions
         return G11GtName(f) switch{
           "projectile_model_inverse"=>$"في نموذج رياضي R=v²sin(2θ)/{g.ToString(CultureInfo.InvariantCulture)}. أوجد R عند v={a+10} وθ={t}°، ثم v عندما R={b} وθ={t}°، ثم الزاوية الحادة الأصغر عندما v={a+b+30} وR={b}"+round,
           "periodic_model_table"=>m switch{
-            0 or 1=>$"h(t)={b}+{a}sin(2πt/{t}). أوجد h عند الأزمنة 0، T/4، T/2، 3T/4، T، 5T/4، حيث T={t}.",
+            0=>$"h(s)={a}cos(2πs/{t}). أوجد h عند الأزمنة 0، T/4، T/2، 3T/4، T، 5T/4، حيث T={t}.",
+            1=>$"نموذج موسمي h(s)={a+b}+{a}sin(2π(s−T/4)/T)، حيث T={t}. أوجد h عند 0، T/4، T/2، 3T/4.",
             2 or 3=>$"h(t)={a+b}+{a}sin(2π(t−{t})/{4*t}). أوجد القيمة العظمى، الصغرى، أول زمن للعظمى بعد الصفر، وأول زمن للصغرى بعد الصفر.",
-            _=>$"لـ θ=0,π/6,π/4,π/3,π,2π أوجد قيم sin({b}θ) لأقرب جزء من مائة ثم معامل π لدورتها الأساسية بدقة."},
+            _=>$"عند θ={G11GtAngles[(a+b+t)%16]}°، أوجد sinθ، sin2θ، sin4θ لأقرب جزء من مائة، ثم معاملات π للدورات الأساسية الثلاث بالترتيب."},
           "review_sum_difference_product"=>$"مجموع عددين {2*a+b} والفرق بينهما {b}. أوجد حاصل ضربهما.",
-          "review_nested_midpoint"=>$"D منتصف BC وE منتصف BD وA منتصف DE. إذا AE={a}، أوجد BC.",
-          "review_fraction_operations"=>$"أي أكبر: 1+1/{a} (1)، 1−1/{a} (2)، 1×1/{a} (3)، 1÷(1/{a}) (4)؟ أدخل رقم الاختيار.",
+          "review_nested_midpoint"=>$"D منتصف BC وE منتصف BD وA منتصف DC. إذا AE={a}، أوجد BC.",
+          "review_fraction_operations"=>$"أي أصغر: 1+1/{a} (1)، 1−1/{a} (2)، 1×1/{a} (3)، 1÷(1/{a}) (4)، 1/{a}−1 (5)؟ أدخل رقم الاختيار.",
           "review_arithmetic_sum_formula"=>$"متتالية حسابية حدها الأول {a} وفرقها {2*b}. اكتب مجموع أول n حدًا بالصورة Un²+Vn؛ أدخل U ثم V.",
           "review_circle_diameter"=>$"نهايتا قطر دائرة ({a},{b}) و({-a},{b+2*t}). اكتب المعادلة (x−H)²+(y−K)²=S؛ أدخل H,K,S.",
-          "review_rational_sum_domain"=>$"بسّط 1/(x+{a})+2/((x+{a})(x−{b})). اكتبها بالصورة (x+U)/((x+{a})(x−{b}))؛ أدخل U ثم القيمتين المستبعدتين بالترتيب التصاعدي.",
+          "review_rational_sum_domain"=>G11GtRationalPrompt(a,b,t,m),
           "review_exponential_precision"=>$"حل {a}^(x+{m})={b+21} لأقرب جزء من عشرة آلاف.",
-          _=>$"حل (x+{a})/{b}=(x+{t})/{b+1} بدقة."};
+          "trig_indirect_context"=>m%4 switch{0=>$"قطعة طولها {a} م تصنع زاوية {90+t}° من الأفقي الموجب. أوجد زاوية المرجع ثم البعد الأفقي الموجب لأقرب جزء من مائة.",1=>$"هدف ارتفاعه {a} م ومسار إليه يصنع زاوية {180-t}° من الأفقي الموجب. أوجد زاوية المرجع ثم البعد الأفقي لأقرب جزء من مائة.",2=>$"مدى رشاش {a} م وزاويته {90+t}°. أوجد المسافة الأفقية إلى يساره لأقرب جزء من مائة.",_=>$"عجلة نصف قطرها {a} م وأدنى نقطة ترتفع {b} م. تبدأ من أدنى نقطة وتدور {180+t}° عكس عقارب الساعة. أوجد الارتفاع النهائي لأقرب جزء من مائة."},
+          "line_through_origin_ratios"=>G11GtLinePrompt(a,b,m),
+          "parameter_periodic_set"=>m%2==0?$"حل cos(n+({t}/180)π)=0 لكل n حقيقي. اكتب n=(U+Vk)π، k∈ℤ؛ 0≤U<V. أدخل U,V.":$"حدد متى تكون csc(n−({t}/180)π) غير معرّفة. اكتب n=(U+Vk)π، k∈ℤ؛ 0≤U<V. أدخل U,V.",
+          "review_tangent_angle_ratio"=>$"مماسان من نقطة خارجية يصنعان زاوية x°، والزاوية المركزية الصغرى بين نقطتي التماس تساوي {m+2}x°. أوجد x بدقة.",
+          _=>m<=1?$"حل (x+{a})/{b}=(x+{t})/{b+1} بدقة.":m<=3?$"حل (x+{a})/(x−{b})=({b+1})/{b} بدقة.":$"حل {a}/(x+{b})={2*a}/(x+{b+t}) بدقة."};
     }
     private static string G11GtMoreSolve(string f,IReadOnlyDictionary<string,int> p)
     {
@@ -1263,15 +1268,19 @@ internal static partial class UaeG11Unit3SystemsQuestions
         string R(double v)=>G11RtRounded(v);string Q(long n,long d)=>UaeG10TrigScalar.Rational(n,d);
         return G11GtName(f) switch{
           "projectile_model_inverse"=>string.Join(",",new[]{(a+10)*(a+10)*si/g,Math.Sqrt(b*g/si),Math.Asin(b*g/((a+b+30)*(a+b+30)))/rad/2}.Select(R)),
-          "periodic_model_table"=>m switch{0 or 1=>$"{b},{b+a},{b},{b-a},{b},{b+a}",2 or 3=>$"{2*a+b},{b},{2*t},{4*t}",_=>string.Join(",",new[]{0,30,45,60,180,360}.Select(x=>R(Math.Sin(b*x*rad))))+","+Q(2,b)},
+          "periodic_model_table"=>m switch{0=>$"{a},0,{-a},0,{a},0",1=>$"{b},{a+b},{2*a+b},{a+b}",2 or 3=>$"{2*a+b},{b},{2*t},{4*t}",_=>string.Join(",",new[]{1,2,4}.Select(k=>R(Math.Sin(k*G11GtAngles[(int)((a+b+t)%16)]*rad))))+",2,1,1/2"},
           "review_sum_difference_product"=>(a*(a+b)).ToString(CultureInfo.InvariantCulture),
-          "review_nested_midpoint"=>(8*a).ToString(CultureInfo.InvariantCulture),
-          "review_fraction_operations"=>"4",
+          "review_nested_midpoint"=>(2*a).ToString(CultureInfo.InvariantCulture),
+          "review_fraction_operations"=>"5",
           "review_arithmetic_sum_formula"=>$"{b},{a-b}",
           "review_circle_diameter"=>$"0,{b+t},{a*a+t*t}",
-          "review_rational_sum_domain"=>$"{2-b},{-a},{b}",
+          "review_rational_sum_domain"=>G11GtRationalSolve(a,b,t,m),
           "review_exponential_precision"=>(Math.Log(b+21,a)-m).ToString("F4",CultureInfo.InvariantCulture),
-          _=>Q(b*t-(b+1)*a,1)};
+          "trig_indirect_context"=>m%4 switch{0=>$"{90-t},"+R(a*Math.Sin(t*rad)),1=>$"{t},"+R(a/Math.Tan(t*rad)),2=>R(a*Math.Sin(t*rad)),_=>R(b+a+a*Math.Cos(t*rad))},
+          "line_through_origin_ratios"=>G11GtLineAnswer((int)a,(int)b,m),
+          "parameter_periodic_set"=>Q(m%2==0?90-t:t,180)+",1",
+          "review_tangent_angle_ratio"=>Q(180,m+3),
+          _=>Q(m<=1?b*t-(b+1)*a:m<=3?b*(a+b+1):t-b,1)};
     }
     private static bool G11GtMoreVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
@@ -1282,18 +1291,54 @@ internal static partial class UaeG11Unit3SystemsQuestions
         switch(G11GtName(f)){
           case "projectile_model_inverse":return z.Length==3&&R(0,(a+10)*(a+10)*si/g)&&R(1,Math.Sqrt(b*g/si))&&R(2,Math.Asin(b*g/Math.Pow(a+b+30,2))*90/Math.PI);
           case "periodic_model_table":
-            if(m<=1)return z.Length==6&&E(0,b)&&E(1,b+a)&&E(2,b)&&E(3,b-a)&&E(4,b)&&E(5,b+a);
+            if(m==0)return z.Length==6&&E(0,a)&&E(1,0)&&E(2,-a)&&E(3,0)&&E(4,a)&&E(5,0);
+            if(m==1)return z.Length==4&&E(0,b)&&E(1,a+b)&&E(2,2*a+b)&&E(3,a+b);
             if(m<=3)return z.Length==4&&E(0,2*a+b)&&E(1,b)&&E(2,2*t)&&E(3,4*t);
-            var theta=new[]{0,30,45,60,180,360};return z.Length==7&&theta.Select((x,i)=>R(i,Math.Sin(b*x*Math.PI/180))).All(x=>x)&&E(6,2,b);
+            int theta=G11GtAngles[(int)((a+b+t)%16)];return z.Length==6&&R(0,Math.Sin(theta*rad))&&R(1,Math.Sin(2*theta*rad))&&R(2,Math.Sin(4*theta*rad))&&E(3,2)&&E(4,1)&&E(5,1,2);
           case "review_sum_difference_product":return z.Length==1&&E(0,((2*a+b)*(2*a+b)-b*b)/4);
-          case "review_nested_midpoint":return z.Length==1&&E(0,2*2*2*a);
-          case "review_fraction_operations":return z.Length==1&&E(0,4);
+          case "review_nested_midpoint":return z.Length==1&&E(0,2*a);
+          case "review_fraction_operations":return z.Length==1&&E(0,5);
           case "review_arithmetic_sum_formula":return z.Length==2&&E(0,b)&&E(1,a-b);
           case "review_circle_diameter":return z.Length==3&&E(0,0)&&E(1,b+t)&&E(2,a*a+t*t);
-          case "review_rational_sum_domain":return z.Length==3&&E(0,2-b)&&E(1,-a)&&E(2,b);
+          case "review_rational_sum_domain":
+            long scale=m>=4?3:1,sign=m%2==0?1:-1;
+            long F(long x)=>(m is 2 or 3?b*x:b)*(x-t)+sign*scale*(m is 2 or 3?a:m>=4?2*x:x)*(x+a);
+            long f0=F(0),f1=F(1),fm=F(-1);
+            return z.Length==6&&E(0,(f1+fm-2*f0)/2)&&E(1,(f1-fm)/2)&&E(2,f0)&&E(3,-a-b)&&E(4,-a)&&E(5,t);
           case "review_exponential_precision":
             return z.Length==1&&double.TryParse(CNLogNorm(raw),NumberStyles.Float,CultureInfo.InvariantCulture,out double v)&&Math.Abs(v-Math.Round(Math.Log(b+21)/Math.Log(a)-m,4))<1e-8;
-          default:return z.Length==1&&E(0,b*t-(b+1)*a);
+          case "trig_indirect_context":return m%4 switch{0=>z.Length==2&&E(0,90-t)&&R(1,Math.Abs(a*Math.Cos((90+t)*rad))),1=>z.Length==2&&E(0,t)&&R(1,a*Math.Cos(t*rad)/Math.Sin(t*rad)),2=>z.Length==1&&R(0,Math.Abs(a*Math.Cos((90+t)*rad))),_=>z.Length==1&&R(0,b+a+a*Math.Sin((90+t)*rad))};
+          case "line_through_origin_ratios":var q=G11GtPoint((int)b,(int)a,m);var rr=G11GtSquares(q.X,q.Y,q.R);return z.Length==6&&z.Select((s0,i)=>G11GtMatch(s0,rr[i])).All(ok=>ok);
+          case "parameter_periodic_set":return z.Length==2&&E(0,m%2==0?90-t:t,180)&&E(1,1);
+          case "review_tangent_angle_ratio":return z.Length==1&&E(0,180,m+3);
+          default:
+            if(z.Length!=1||!LogPropParse(z[0],out long n,out long d)||d<=0)return false;
+            BigInteger X=n,D=d;
+            return m<=1?(X+a*D)*(b+1)==(X+t*D)*b:m<=3?X!=b*D&&b*(X+a*D)==(b+1)*(X-b*D):X!=-b*D&&X!=-(b+t)*D&&X+(b+t)*D==2*(X+b*D);
         }
+    }
+
+    private static string G11GtRationalPrompt(long a,long b,long t,int m)
+    {
+        long h=a+b,scale=m>=4?3:1;string s=m%2==0?"+":"−";
+        string first=m is 2 or 3?$"{b}x":b.ToString(CultureInfo.InvariantCulture),second=m is 2 or 3?a.ToString(CultureInfo.InvariantCulture):m>=4?"2x":"x";
+        return $"بسّط {first}/({scale}x²+{scale*(a+h)}x+{scale*a*h}) {s} {second}/(x²+({h-t})x−{h*t}). اكتب البسط على المقام المشترك {scale}(x+{a})(x+{h})(x−{t}) بالصورة Ux²+Vx+W دون اختزال، ثم القيم المستبعدة تصاعديًا. أدخل U,V,W والقيم الثلاث.";
+    }
+    private static string G11GtRationalSolve(long a,long b,long t,int m)
+    {
+        long scale=m>=4?3:1,s=m%2==0?1:-1;
+        long u=m is 2 or 3?b:s*scale*(m>=4?2:1),v=m is 2 or 3?-b*t+s*scale*a:b+u*a,w=m is 2 or 3?s*scale*a*a:-b*t;
+        return $"{u},{v},{w},{-a-b},{-a},{t}";
+    }
+    private static string G11GtLinePrompt(int a,int b,int m)
+    {
+        var q=G11GtPoint(b,a,m);
+        int quad=q.X>0?(q.Y>0?1:4):(q.Y>0?2:3);
+        return $"ضلع انتهاء θ على المستقيم y=({GeomRatio(q.Y,q.X)})x في الربع {quad}. أوجد sin,cos,tan,csc,sec,cot بدقة.";
+    }
+    private static string G11GtLineAnswer(int a,int b,int m)
+    {
+        var q=G11GtPoint(b,a,m);
+        return string.Join(",",G11GtSquares(q.X,q.Y,q.R).Select(G11GtRender));
     }
 }

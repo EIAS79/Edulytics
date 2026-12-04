@@ -30,6 +30,10 @@ public sealed class UaeG11Lesson057GeneralTrigTests
     [InlineData("uae.g11.unified.u09.l02.review_rational_sum_domain")]
     [InlineData("uae.g11.unified.u09.l02.review_exponential_precision")]
     [InlineData("uae.g11.unified.u09.l02.review_affine_proportion")]
+    [InlineData("uae.g11.unified.u09.l02.trig_indirect_context")]
+    [InlineData("uae.g11.unified.u09.l02.line_through_origin_ratios")]
+    [InlineData("uae.g11.unified.u09.l02.parameter_periodic_set")]
+    [InlineData("uae.g11.unified.u09.l02.review_tangent_angle_ratio")]
     public void CandidateFamiliesGenerateAndVerify(string family)
     {
         Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family),family);
@@ -68,9 +72,24 @@ public sealed class UaeG11Lesson057GeneralTrigTests
     {
         var p=new Dictionary<string,int>{{"a",3},{"b",4},{"m",0},{"t",30}};
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_sum_difference_product",p,"21"));
-        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_nested_midpoint",p,"24"));
-        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_rational_sum_domain",p,"-2,-3,4"));
-        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"review_rational_sum_domain",p,"-2,3,4"));
-        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"periodic_model_table",p,"4,7,4,1,4,7"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_nested_midpoint",p,"6"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_rational_sum_domain",p,"1,7,-120,-7,-3,30"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"review_rational_sum_domain",p,"1,7,-120,-7,3,30"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"periodic_model_table",p,"3,0,-3,0,3,0"));
+    }
+
+    [Fact]
+    public void SourceShapesAndSignedTable()
+    {
+        var p=new Dictionary<string,int>{{"a",3},{"b",4},{"m",4},{"t",30}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_fraction_operations",p,"5"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"review_fraction_operations",p,"4"));
+        // Angle index (3+4+30)%16=5 -> 120°, so the second sine is negative.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"periodic_model_table",p,"0.87,-0.87,0.87,2,1,1/2"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"periodic_model_table",p,"0.87,0.87,0.87,2,1,1/2"));
+        p["m"]=0;
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"parameter_periodic_set",p,"1/3,1"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_tangent_angle_ratio",p,"60"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_tangent_angle_ratio",p,"٦٠"));
     }
 }

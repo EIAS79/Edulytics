@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -50,38 +50,36 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "indexCode": "G11-057",
-  "stageA": "DIRECT_INDEXED_BODY_REVIEW; EXPLICIT_SOURCE_GAPS_REMAIN",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_RECONCILED_STATIC",
   "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
-  "stageC": "36_CANDIDATE_FAMILIES; 596_BOUNDED_COMPANIONS; 4_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "stageC": "39_CANDIDATE_FAMILIES; 600_BOUNDED_COMPANIONS; 8_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
   "sourceCounts": {
     "primaryBooksConfirmed": 9,
     "primaryBodySources": 2,
     "supplementaryBodySources": 2,
     "sourceParentLocationsRecorded": 566,
-    "sourceLearningActionsRecorded": 600,
-    "candidateExactCompanionActions": 596,
-    "explicitTeacherReviewActions": 4,
+    "sourceLearningActionsRecorded": 608,
+    "candidateExactCompanionActions": 600,
+    "explicitTeacherReviewActions": 8,
     "nativeWorkedExamples": 287,
-    "nativeVisualEntries": 208,
+    "nativeVisualEntries": 210,
     "instructionalConceptCrosswalkEntries": 32,
     "originalCooldownItems": 3
   },
-  "sourceScope": "Direct body review M1/M4 179–190, G3 110–116, G5 22–28. Advanced Q1–106 and general Q1–78; original signed ratios, axes, periodicity, special angles, unit circle, coordinate and context models. M1/M4 lab 191–192 belongs to graph/inverse lessons; source-specific mixed review and study guide recorded. No independent coverage certification.",
-  "firstIncompleteLessonOrdinal": 57,
-  "nextEligibleLessonOrdinal": 57,
+  "sourceScope": "Direct body review M1/M4 179–190, G3 110–116, G5 22–28. Advanced Q1–106 and general Q1–78; original signed ratios, axes, periodicity, special angles, unit circle, coordinate and context models. M1/M4 lab 191–192 belongs to graph/inverse lessons; source-specific mixed review and study guide recorded. No independent coverage certification. Direct source-specific reinspection of M1 p188–190 and G3/G5 p114–116/26–28 reconciled the identified multipart, rational factorization, parameter, sign, indirect-context and comparison differences. Mid/chapter review locators added in preceding commit. Independent Stage D source and runtime audit remains outstanding.",
+  "firstIncompleteLessonOrdinal": 58,
+  "nextEligibleLessonOrdinal": 58,
   "productionRouting": false,
   "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
   "authoringEvidence": {
@@ -92,12 +90,12 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-source-evidence.md",
-    "canonicalBodySha256": "7a457090a4752f0dcee27fd9092c2baf95d36cccf30c4cc9b6e3df6066e8b125",
+    "canonicalBodySha256": "6573d9eeb313aeb0530472c6d6a31054316e269bc03587811b721c5a2fc3baad",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson057GeneralTrigTests.cs"
     ]
   },
   "startUtc": "2026-12-04T22:03:22.360557+00:00",
-  "endUtc": "2026-12-04T22:03:22.505345+00:00",
+  "endUtc": "2026-12-04T22:23:33.274410+00:00",
   "timingNote": "Authoring script start/end only; local source reading preceded script."
 }

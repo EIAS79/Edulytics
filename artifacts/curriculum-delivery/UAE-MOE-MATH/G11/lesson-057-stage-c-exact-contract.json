@@ -1,6 +1,6 @@
 {
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
     "uae.g11.unified.u09.l02.axis_six_ratios",
@@ -22,7 +22,11 @@
     "uae.g11.unified.u09.l02.review_circle_diameter",
     "uae.g11.unified.u09.l02.review_rational_sum_domain",
     "uae.g11.unified.u09.l02.review_exponential_precision",
-    "uae.g11.unified.u09.l02.review_affine_proportion"
+    "uae.g11.unified.u09.l02.review_affine_proportion",
+    "uae.g11.unified.u09.l02.trig_indirect_context",
+    "uae.g11.unified.u09.l02.line_through_origin_ratios",
+    "uae.g11.unified.u09.l02.parameter_periodic_set",
+    "uae.g11.unified.u09.l02.review_tangent_angle_ratio"
   ],
   "implementedFamilies": [
     {
@@ -280,10 +284,6 @@
         "G11-057-M4-188-Q57-ACTION-1",
         "G11-057-M1-188-Q58-ACTION-1",
         "G11-057-M4-188-Q58-ACTION-1",
-        "G11-057-M1-189-Q79a-ACTION-1",
-        "G11-057-M4-189-Q79a-ACTION-1",
-        "G11-057-M1-189-Q79b-ACTION-1",
-        "G11-057-M4-189-Q79b-ACTION-1",
         "G11-057-G3-113-E4a-ACTION-1",
         "G11-057-G5-25-E4a-ACTION-1",
         "G11-057-G3-113-E4b-ACTION-1",
@@ -540,16 +540,8 @@
         "G11-057-G5-25-E5-ACTION-1",
         "G11-057-G3-113-G5-ACTION-1",
         "G11-057-G5-25-G5-ACTION-1",
-        "G11-057-G3-114-Q11-ACTION-1",
-        "G11-057-G5-26-Q11-ACTION-1",
-        "G11-057-G3-114-Q32-ACTION-1",
-        "G11-057-G5-26-Q32-ACTION-1",
-        "G11-057-G3-115-Q33-ACTION-1",
-        "G11-057-G5-27-Q33-ACTION-1",
         "G11-057-G3-115-Q35-ACTION-1",
         "G11-057-G5-27-Q35-ACTION-1",
-        "G11-057-G3-115-Q36-ACTION-1",
-        "G11-057-G5-27-Q36-ACTION-1",
         "G11-057-G3-165-REV-Q29-ACTION-1",
         "G11-057-G5-76-REV-Q29-ACTION-1"
       ],
@@ -583,7 +575,11 @@
       },
       "sourceActionIds": [
         "G11-057-M1-189-Q86-ACTION-1",
-        "G11-057-M4-189-Q86-ACTION-1"
+        "G11-057-M4-189-Q86-ACTION-1",
+        "G11-057-M1-189-Q78-ACTION-2",
+        "G11-057-M1-189-Q78-ACTION-3",
+        "G11-057-M4-189-Q78-ACTION-2",
+        "G11-057-M4-189-Q78-ACTION-3"
       ],
       "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
       "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
@@ -732,28 +728,20 @@
         "G11-057-M4-188-Q59-ACTION-4",
         "G11-057-M4-188-Q59-ACTION-5",
         "G11-057-M4-188-Q59-ACTION-6",
-        "G11-057-M1-189-Q66-ACTION-1",
-        "G11-057-M1-189-Q66-ACTION-2",
-        "G11-057-M1-189-Q66-ACTION-3",
-        "G11-057-M1-189-Q66-ACTION-4",
-        "G11-057-M1-189-Q66-ACTION-5",
-        "G11-057-M1-189-Q66-ACTION-6",
-        "G11-057-M4-189-Q66-ACTION-1",
-        "G11-057-M4-189-Q66-ACTION-2",
-        "G11-057-M4-189-Q66-ACTION-3",
-        "G11-057-M4-189-Q66-ACTION-4",
-        "G11-057-M4-189-Q66-ACTION-5",
-        "G11-057-M4-189-Q66-ACTION-6",
         "G11-057-M1-189-Q77-ACTION-1",
         "G11-057-M1-189-Q77-ACTION-2",
         "G11-057-M4-189-Q77-ACTION-1",
         "G11-057-M4-189-Q77-ACTION-2",
+        "G11-057-M1-189-Q66-ACTION-1",
+        "G11-057-M1-189-Q66-ACTION-2",
+        "G11-057-M1-189-Q66-ACTION-3",
+        "G11-057-M1-189-Q66-ACTION-4",
+        "G11-057-M4-189-Q66-ACTION-1",
+        "G11-057-M4-189-Q66-ACTION-2",
+        "G11-057-M4-189-Q66-ACTION-3",
+        "G11-057-M4-189-Q66-ACTION-4",
         "G11-057-M1-189-Q78-ACTION-1",
-        "G11-057-M1-189-Q78-ACTION-2",
-        "G11-057-M1-189-Q78-ACTION-3",
-        "G11-057-M4-189-Q78-ACTION-1",
-        "G11-057-M4-189-Q78-ACTION-2",
-        "G11-057-M4-189-Q78-ACTION-3"
+        "G11-057-M4-189-Q78-ACTION-1"
       ],
       "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
       "teacherReview": "Source-specific full solutions and graphs retained.",
@@ -1030,12 +1018,151 @@
       "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
       "teacherReview": "Source-specific full solutions and graphs retained.",
       "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.trig_indirect_context",
+      "skillId": "trigonometry.reference_angles_quadrants",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-115-Q33-ACTION-1",
+        "G11-057-G5-27-Q33-ACTION-1",
+        "G11-057-G3-115-Q36-ACTION-1",
+        "G11-057-G5-27-Q36-ACTION-1",
+        "G11-057-G3-114-Q11-ACTION-2",
+        "G11-057-G3-114-Q11-ACTION-3",
+        "G11-057-G5-26-Q11-ACTION-2",
+        "G11-057-G5-26-Q11-ACTION-3",
+        "G11-057-G3-114-Q32-ACTION-1",
+        "G11-057-G3-114-Q32-ACTION-2",
+        "G11-057-G5-26-Q32-ACTION-1",
+        "G11-057-G5-26-Q32-ACTION-2"
+      ],
+      "independentVerifier": "Defining mathematical relations, explicit domains and exact fractions; signed rounded numerical verification.",
+      "teacherReview": "Source-specific full response, drawings, proofs and open explanations.",
+      "visualRequirements": "Source-specific diagrams and tables."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.line_through_origin_ratios",
+      "skillId": "trigonometry.reference_angles_quadrants",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-M1-189-Q71-ACTION-1",
+        "G11-057-M4-189-Q71-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations, explicit domains and exact fractions; signed rounded numerical verification.",
+      "teacherReview": "Source-specific full response, drawings, proofs and open explanations.",
+      "visualRequirements": "Source-specific diagrams and tables."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.parameter_periodic_set",
+      "skillId": "trigonometry.periodic_unit_circle",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-M1-189-Q79a-ACTION-1",
+        "G11-057-M4-189-Q79a-ACTION-1",
+        "G11-057-M1-189-Q79b-ACTION-1",
+        "G11-057-M4-189-Q79b-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations, explicit domains and exact fractions; signed rounded numerical verification.",
+      "teacherReview": "Source-specific full response, drawings, proofs and open explanations.",
+      "visualRequirements": "Source-specific diagrams and tables."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_tangent_angle_ratio",
+      "skillId": "geometry.circle.g10.secant_angles",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-M1-190-Q103-ACTION-1",
+        "G11-057-M4-190-Q103-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations, explicit domains and exact fractions; signed rounded numerical verification.",
+      "teacherReview": "Source-specific full response, drawings, proofs and open explanations.",
+      "visualRequirements": "Source-specific diagrams and tables."
     }
   ],
   "reusedFamilies": [
     "supporting.series.geometric_sum",
     "uae.g10.general.u11.l01.proportion_missing_term",
-    "uae.g10.general.u13.l06.two_tangent_angle",
     "uae.g10.general.u14.l02.pi_coefficient_to_degree",
     "uae.g10.general.u14.l03.axis_value",
     "uae.g10.general.u14.l03.quadrant_from_signs",
@@ -1068,16 +1195,12 @@
         "G11-057-M4-190-Q91-ACTION-2",
         "G11-057-M1-190-Q102-ACTION-1",
         "G11-057-M1-190-Q102-ACTION-2",
+        "G11-057-M1-190-Q102-ACTION-3",
+        "G11-057-M1-190-Q102-ACTION-4",
         "G11-057-M4-190-Q102-ACTION-1",
-        "G11-057-M4-190-Q102-ACTION-2"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "uae.g10.general.u13.l06.two_tangent_angle",
-      "sourceActionIds": [
-        "G11-057-M1-190-Q103-ACTION-1",
-        "G11-057-M4-190-Q103-ACTION-1"
+        "G11-057-M4-190-Q102-ACTION-2",
+        "G11-057-M4-190-Q102-ACTION-3",
+        "G11-057-M4-190-Q102-ACTION-4"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -1154,10 +1277,6 @@
         "G11-057-G5-26-Q20-ACTION-1",
         "G11-057-G3-114-Q23-ACTION-1",
         "G11-057-G5-26-Q23-ACTION-1",
-        "G11-057-G3-114-Q11-ACTION-1",
-        "G11-057-G5-26-Q11-ACTION-1",
-        "G11-057-G3-114-Q32-ACTION-1",
-        "G11-057-G5-26-Q32-ACTION-1",
         "G11-057-M1-231-REV-Q25-ACTION-1",
         "G11-057-M4-231-REV-Q25-ACTION-1",
         "G11-057-M1-231-REV-Q26-ACTION-1",
@@ -1167,7 +1286,11 @@
         "G11-057-G3-132-055-Q54-ACTION-1",
         "G11-057-G5-43-055-Q54-ACTION-1",
         "G11-057-M1-234-TEST-Q9-ACTION-1",
-        "G11-057-M4-234-TEST-Q9-ACTION-1"
+        "G11-057-M4-234-TEST-Q9-ACTION-1",
+        "G11-057-G3-114-Q11-ACTION-2",
+        "G11-057-G5-26-Q11-ACTION-2",
+        "G11-057-G3-114-Q32-ACTION-1",
+        "G11-057-G5-26-Q32-ACTION-1"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -1300,8 +1423,6 @@
         "G11-057-M4-188-Q7-ACTION-1",
         "G11-057-M1-188-Q8-ACTION-1",
         "G11-057-M4-188-Q8-ACTION-1",
-        "G11-057-M1-189-Q71-ACTION-1",
-        "G11-057-M4-189-Q71-ACTION-1",
         "G11-057-G3-110-E1-ACTION-1",
         "G11-057-G5-22-E1-ACTION-1",
         "G11-057-G3-110-G1-ACTION-1",
@@ -1363,7 +1484,6 @@
   "allowedQuestionFamilies": [
     "supporting.series.geometric_sum",
     "uae.g10.general.u11.l01.proportion_missing_term",
-    "uae.g10.general.u13.l06.two_tangent_angle",
     "uae.g10.general.u14.l02.pi_coefficient_to_degree",
     "uae.g10.general.u14.l03.axis_value",
     "uae.g10.general.u14.l03.quadrant_from_signs",
@@ -1381,6 +1501,8 @@
     "uae.g11.unified.u09.l02.cofunction_angle",
     "uae.g11.unified.u09.l02.exact_general_special_ratio",
     "uae.g11.unified.u09.l02.given_ratio_signed_five",
+    "uae.g11.unified.u09.l02.line_through_origin_ratios",
+    "uae.g11.unified.u09.l02.parameter_periodic_set",
     "uae.g11.unified.u09.l02.parity_reciprocal",
     "uae.g11.unified.u09.l02.periodic_model_table",
     "uae.g11.unified.u09.l02.projectile_model_inverse",
@@ -1396,7 +1518,9 @@
     "uae.g11.unified.u09.l02.review_nested_midpoint",
     "uae.g11.unified.u09.l02.review_rational_sum_domain",
     "uae.g11.unified.u09.l02.review_sum_difference_product",
-    "uae.g11.unified.u09.l02.trig_context_outputs"
+    "uae.g11.unified.u09.l02.review_tangent_angle_ratio",
+    "uae.g11.unified.u09.l02.trig_context_outputs",
+    "uae.g11.unified.u09.l02.trig_indirect_context"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
@@ -1408,12 +1532,10 @@
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-source-elements.json",
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json",
-  "remaining": [
-    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
-  ],
+  "remaining": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ]
 }

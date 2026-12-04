@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -50,16 +50,14 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "sourceElements": [
@@ -8226,20 +8224,18 @@
         "ADV-Q66"
       ],
       "printedSubItems": [
-        "t0",
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
+        "a-Jan",
+        "a-Mar",
+        "a-Jul",
+        "a-Oct",
+        "b"
       ],
       "learningActionIds": [
         "G11-057-M1-189-Q66-ACTION-1",
         "G11-057-M1-189-Q66-ACTION-2",
         "G11-057-M1-189-Q66-ACTION-3",
         "G11-057-M1-189-Q66-ACTION-4",
-        "G11-057-M1-189-Q66-ACTION-5",
-        "G11-057-M1-189-Q66-ACTION-6"
+        "G11-057-M1-189-Q66-ACTION-5"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104"
@@ -8277,20 +8273,18 @@
         "ADV-Q66"
       ],
       "printedSubItems": [
-        "t0",
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
+        "a-Jan",
+        "a-Mar",
+        "a-Jul",
+        "a-Oct",
+        "b"
       ],
       "learningActionIds": [
         "G11-057-M4-189-Q66-ACTION-1",
         "G11-057-M4-189-Q66-ACTION-2",
         "G11-057-M4-189-Q66-ACTION-3",
         "G11-057-M4-189-Q66-ACTION-4",
-        "G11-057-M4-189-Q66-ACTION-5",
-        "G11-057-M4-189-Q66-ACTION-6"
+        "G11-057-M4-189-Q66-ACTION-5"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104"
@@ -8647,7 +8641,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+        "uae.g11.unified.u09.l02.line_through_origin_ratios"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -8686,7 +8680,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+        "uae.g11.unified.u09.l02.line_through_origin_ratios"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -9207,7 +9201,8 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
+        "uae.g11.unified.u09.l02.periodic_model_table",
+        "uae.g11.unified.u09.l02.reciprocal_periods"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -9252,7 +9247,8 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
+        "uae.g11.unified.u09.l02.periodic_model_table",
+        "uae.g11.unified.u09.l02.reciprocal_periods"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -9291,7 +9287,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -9330,7 +9326,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -9369,7 +9365,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -9408,7 +9404,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13413,16 +13409,22 @@
       "equivalentGroupIds": [
         "GEN-Q11"
       ],
-      "printedSubItems": [],
+      "printedSubItems": [
+        "a",
+        "b",
+        "c"
+      ],
       "learningActionIds": [
-        "G11-057-G3-114-Q11-ACTION-1"
+        "G11-057-G3-114-Q11-ACTION-1",
+        "G11-057-G3-114-Q11-ACTION-2",
+        "G11-057-G3-114-Q11-ACTION-3"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170"
       ],
       "digitalCompanionFamilies": [
         "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13453,16 +13455,22 @@
       "equivalentGroupIds": [
         "GEN-Q11"
       ],
-      "printedSubItems": [],
+      "printedSubItems": [
+        "a",
+        "b",
+        "c"
+      ],
       "learningActionIds": [
-        "G11-057-G5-26-Q11-ACTION-1"
+        "G11-057-G5-26-Q11-ACTION-1",
+        "G11-057-G5-26-Q11-ACTION-2",
+        "G11-057-G5-26-Q11-ACTION-3"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170"
       ],
       "digitalCompanionFamilies": [
         "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13493,16 +13501,20 @@
       "equivalentGroupIds": [
         "GEN-Q32"
       ],
-      "printedSubItems": [],
+      "printedSubItems": [
+        "a",
+        "b"
+      ],
       "learningActionIds": [
-        "G11-057-G3-114-Q32-ACTION-1"
+        "G11-057-G3-114-Q32-ACTION-1",
+        "G11-057-G3-114-Q32-ACTION-2"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171"
       ],
       "digitalCompanionFamilies": [
         "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13533,16 +13545,20 @@
       "equivalentGroupIds": [
         "GEN-Q32"
       ],
-      "printedSubItems": [],
+      "printedSubItems": [
+        "a",
+        "b"
+      ],
       "learningActionIds": [
-        "G11-057-G5-26-Q32-ACTION-1"
+        "G11-057-G5-26-Q32-ACTION-1",
+        "G11-057-G5-26-Q32-ACTION-2"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171"
       ],
       "digitalCompanionFamilies": [
         "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13581,7 +13597,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/172"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13620,7 +13636,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/172"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13827,7 +13843,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/176"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13866,7 +13882,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/176"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -16258,12 +16274,16 @@
         "ADV-Q102"
       ],
       "printedSubItems": [
-        "a",
+        "a-1",
+        "a-2",
+        "a-3",
         "b"
       ],
       "learningActionIds": [
         "G11-057-M1-190-Q102-ACTION-1",
-        "G11-057-M1-190-Q102-ACTION-2"
+        "G11-057-M1-190-Q102-ACTION-2",
+        "G11-057-M1-190-Q102-ACTION-3",
+        "G11-057-M1-190-Q102-ACTION-4"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207"
@@ -16301,12 +16321,16 @@
         "ADV-Q102"
       ],
       "printedSubItems": [
-        "a",
+        "a-1",
+        "a-2",
+        "a-3",
         "b"
       ],
       "learningActionIds": [
         "G11-057-M4-190-Q102-ACTION-1",
-        "G11-057-M4-190-Q102-ACTION-2"
+        "G11-057-M4-190-Q102-ACTION-2",
+        "G11-057-M4-190-Q102-ACTION-3",
+        "G11-057-M4-190-Q102-ACTION-4"
       ],
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207"
@@ -16351,7 +16375,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/208"
       ],
       "digitalCompanionFamilies": [
-        "uae.g10.general.u13.l06.two_tangent_angle"
+        "uae.g11.unified.u09.l02.review_tangent_angle_ratio"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -16390,7 +16414,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/208"
       ],
       "digitalCompanionFamilies": [
-        "uae.g10.general.u13.l06.two_tangent_angle"
+        "uae.g11.unified.u09.l02.review_tangent_angle_ratio"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -30108,438 +30132,6 @@
       "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
       "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q66-ACTION-1",
-      "parentSourceElementId": "G11-057-M1-189-Q66",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t0",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q66-ACTION-2",
-      "parentSourceElementId": "G11-057-M1-189-Q66",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t1",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q66-ACTION-3",
-      "parentSourceElementId": "G11-057-M1-189-Q66",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t2",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q66-ACTION-4",
-      "parentSourceElementId": "G11-057-M1-189-Q66",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t3",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q66-ACTION-5",
-      "parentSourceElementId": "G11-057-M1-189-Q66",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t4",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q66-ACTION-6",
-      "parentSourceElementId": "G11-057-M1-189-Q66",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t5",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q66-ACTION-1",
-      "parentSourceElementId": "G11-057-M4-189-Q66",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t0",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q66-ACTION-2",
-      "parentSourceElementId": "G11-057-M4-189-Q66",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t1",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q66-ACTION-3",
-      "parentSourceElementId": "G11-057-M4-189-Q66",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t2",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q66-ACTION-4",
-      "parentSourceElementId": "G11-057-M4-189-Q66",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t3",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q66-ACTION-5",
-      "parentSourceElementId": "G11-057-M4-189-Q66",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t4",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q66-ACTION-6",
-      "parentSourceElementId": "G11-057-M4-189-Q66",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "t5",
-      "originalEquivalentGroup": "ADV-Q66",
-      "expectedMathematics": "قيم نموذج جيبي دوري",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
       "sourceElementId": "G11-057-M1-189-Q67-ACTION-1",
       "parentSourceElementId": "G11-057-M1-189-Q67",
       "sourceLocation": {
@@ -30843,7 +30435,7 @@
       "expectedMathematics": "النسب الست من نقطة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+        "uae.g11.unified.u09.l02.line_through_origin_ratios"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -30879,7 +30471,7 @@
       "expectedMathematics": "النسب الست من نقطة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+        "uae.g11.unified.u09.l02.line_through_origin_ratios"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -31404,222 +30996,6 @@
       "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
       "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q78-ACTION-1",
-      "parentSourceElementId": "G11-057-M1-189-Q78",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "a",
-      "originalEquivalentGroup": "ADV-Q78",
-      "expectedMathematics": "جدول ومقارنة الدورات",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q78-ACTION-2",
-      "parentSourceElementId": "G11-057-M1-189-Q78",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "b",
-      "originalEquivalentGroup": "ADV-Q78",
-      "expectedMathematics": "جدول ومقارنة الدورات",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-189-Q78-ACTION-3",
-      "parentSourceElementId": "G11-057-M1-189-Q78",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "c",
-      "originalEquivalentGroup": "ADV-Q78",
-      "expectedMathematics": "جدول ومقارنة الدورات",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q78-ACTION-1",
-      "parentSourceElementId": "G11-057-M4-189-Q78",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "a",
-      "originalEquivalentGroup": "ADV-Q78",
-      "expectedMathematics": "جدول ومقارنة الدورات",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q78-ACTION-2",
-      "parentSourceElementId": "G11-057-M4-189-Q78",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "b",
-      "originalEquivalentGroup": "ADV-Q78",
-      "expectedMathematics": "جدول ومقارنة الدورات",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-189-Q78-ACTION-3",
-      "parentSourceElementId": "G11-057-M4-189-Q78",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 189,
-        "printedPage": 170
-      },
-      "printedSubItem": "c",
-      "originalEquivalentGroup": "ADV-Q78",
-      "expectedMathematics": "جدول ومقارنة الدورات",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
-      "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
       "sourceElementId": "G11-057-M1-189-Q79a-ACTION-1",
       "parentSourceElementId": "G11-057-M1-189-Q79a",
       "sourceLocation": {
@@ -31635,7 +31011,7 @@
       "expectedMathematics": "تحقق من قيمة أو مجال",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -31671,7 +31047,7 @@
       "expectedMathematics": "تحقق من قيمة أو مجال",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -31707,7 +31083,7 @@
       "expectedMathematics": "تحقق من قيمة أو مجال",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -31743,7 +31119,7 @@
       "expectedMathematics": "تحقق من قيمة أو مجال",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -35432,154 +34808,6 @@
       "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
       "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-G3-114-Q11-ACTION-1",
-      "parentSourceElementId": "G11-057-G3-114-Q11",
-      "sourceLocation": {
-        "book": "G3",
-        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
-        "selectedSourceEdition": "2019–2020",
-        "physicalPage": 114,
-        "printedPage": 671
-      },
-      "printedSubItem": null,
-      "originalEquivalentGroup": "GEN-Q11",
-      "expectedMathematics": "إسقاط أفقي",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "General",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-G5-26-Q11-ACTION-1",
-      "parentSourceElementId": "G11-057-G5-26-Q11",
-      "sourceLocation": {
-        "book": "G5",
-        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
-        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
-        "selectedSourceEdition": "edition pending cover review",
-        "physicalPage": 26,
-        "printedPage": 719
-      },
-      "printedSubItem": null,
-      "originalEquivalentGroup": "GEN-Q11",
-      "expectedMathematics": "إسقاط أفقي",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "General",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-G3-114-Q32-ACTION-1",
-      "parentSourceElementId": "G11-057-G3-114-Q32",
-      "sourceLocation": {
-        "book": "G3",
-        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
-        "selectedSourceEdition": "2019–2020",
-        "physicalPage": 114,
-        "printedPage": 671
-      },
-      "printedSubItem": null,
-      "originalEquivalentGroup": "GEN-Q32",
-      "expectedMathematics": "إسقاط أفقي",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "General",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-G5-26-Q32-ACTION-1",
-      "parentSourceElementId": "G11-057-G5-26-Q32",
-      "sourceLocation": {
-        "book": "G5",
-        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
-        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
-        "selectedSourceEdition": "edition pending cover review",
-        "physicalPage": 26,
-        "printedPage": 719
-      },
-      "printedSubItem": null,
-      "originalEquivalentGroup": "GEN-Q32",
-      "expectedMathematics": "إسقاط أفقي",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "General",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
       "sourceElementId": "G11-057-G3-115-Q33-ACTION-1",
       "parentSourceElementId": "G11-057-G3-115-Q33",
       "sourceLocation": {
@@ -35595,7 +34823,7 @@
       "expectedMathematics": "عرض تغطية رشاش",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/172",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -35631,7 +34859,7 @@
       "expectedMathematics": "عرض تغطية رشاش",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/172",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -35955,7 +35183,7 @@
       "expectedMathematics": "ارتفاع نقطة دوارة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/176",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -35991,7 +35219,7 @@
       "expectedMathematics": "ارتفاع نقطة دوارة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/176",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -38258,150 +37486,6 @@
       "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
       "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-190-Q102-ACTION-1",
-      "parentSourceElementId": "G11-057-M1-190-Q102",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 190,
-        "printedPage": 171
-      },
-      "printedSubItem": "a",
-      "originalEquivalentGroup": "ADV-Q102",
-      "expectedMathematics": "مسافة من سرعة وزمن",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u11.l01.proportion_missing_term"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M1-190-Q102-ACTION-2",
-      "parentSourceElementId": "G11-057-M1-190-Q102",
-      "sourceLocation": {
-        "book": "M1",
-        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
-        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
-        "selectedSourceEdition": "2026–2027",
-        "physicalPage": 190,
-        "printedPage": 171
-      },
-      "printedSubItem": "b",
-      "originalEquivalentGroup": "ADV-Q102",
-      "expectedMathematics": "مسافة من سرعة وزمن",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u11.l01.proportion_missing_term"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-190-Q102-ACTION-1",
-      "parentSourceElementId": "G11-057-M4-190-Q102",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 190,
-        "printedPage": 171
-      },
-      "printedSubItem": "a",
-      "originalEquivalentGroup": "ADV-Q102",
-      "expectedMathematics": "مسافة من سرعة وزمن",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u11.l01.proportion_missing_term"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-      "sourceElementId": "G11-057-M4-190-Q102-ACTION-2",
-      "parentSourceElementId": "G11-057-M4-190-Q102",
-      "sourceLocation": {
-        "book": "M4",
-        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
-        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
-        "selectedSourceEdition": "2025–2026",
-        "physicalPage": 190,
-        "printedPage": 171
-      },
-      "printedSubItem": "b",
-      "originalEquivalentGroup": "ADV-Q102",
-      "expectedMathematics": "مسافة من سرعة وزمن",
-      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
-      "digitalCompanionFamilies": [
-        "uae.g10.general.u11.l01.proportion_missing_term"
-      ],
-      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
-      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
-      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
-      "humanReviewRequired": true,
-      "elementCategory": "AssessmentOrWorkedAction"
-    },
-    {
-      "lessonOrdinal": 57,
-      "grade": 11,
-      "unitOrdinal": 9,
-      "sourcePathway": "Advanced",
-      "targetPathway": "Unified",
-      "sourceLanguage": "ar",
-      "curriculumFamily": "UAE_MOE_ARABIC",
-      "sourceTerm": "NOT_STATED_IN_INVENTORY",
-      "studentOrTeacher": "STUDENT",
-      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
-      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
-      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
       "sourceElementId": "G11-057-M1-190-Q103-ACTION-1",
       "parentSourceElementId": "G11-057-M1-190-Q103",
       "sourceLocation": {
@@ -38417,7 +37501,7 @@
       "expectedMathematics": "زاوية مماسين",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/208",
       "digitalCompanionFamilies": [
-        "uae.g10.general.u13.l06.two_tangent_angle"
+        "uae.g11.unified.u09.l02.review_tangent_angle_ratio"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -38453,7 +37537,7 @@
       "expectedMathematics": "زاوية مماسين",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/208",
       "digitalCompanionFamilies": [
-        "uae.g10.general.u13.l06.two_tangent_angle"
+        "uae.g11.unified.u09.l02.review_tangent_angle_ratio"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -43860,6 +42944,1226 @@
       "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
       "humanReviewRequired": true,
       "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G3-114-Q11-ACTION-1",
+      "parentSourceElementId": "G11-057-G3-114-Q11",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 114,
+        "printedPage": 671
+      },
+      "printedSubItem": "a",
+      "originalEquivalentGroup": "GEN-Q11",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "digitalCompanionFamilies": [],
+      "assessmentRoute": "TEACHER_REVIEW_EXPLICIT",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G3-114-Q11-ACTION-2",
+      "parentSourceElementId": "G11-057-G3-114-Q11",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 114,
+        "printedPage": 671
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "GEN-Q11",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u14.l03.reference_degree",
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G3-114-Q11-ACTION-3",
+      "parentSourceElementId": "G11-057-G3-114-Q11",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 114,
+        "printedPage": 671
+      },
+      "printedSubItem": "c",
+      "originalEquivalentGroup": "GEN-Q11",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G5-26-Q11-ACTION-1",
+      "parentSourceElementId": "G11-057-G5-26-Q11",
+      "sourceLocation": {
+        "book": "G5",
+        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 26,
+        "printedPage": 719
+      },
+      "printedSubItem": "a",
+      "originalEquivalentGroup": "GEN-Q11",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "digitalCompanionFamilies": [],
+      "assessmentRoute": "TEACHER_REVIEW_EXPLICIT",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G5-26-Q11-ACTION-2",
+      "parentSourceElementId": "G11-057-G5-26-Q11",
+      "sourceLocation": {
+        "book": "G5",
+        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 26,
+        "printedPage": 719
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "GEN-Q11",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u14.l03.reference_degree",
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G5-26-Q11-ACTION-3",
+      "parentSourceElementId": "G11-057-G5-26-Q11",
+      "sourceLocation": {
+        "book": "G5",
+        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 26,
+        "printedPage": 719
+      },
+      "printedSubItem": "c",
+      "originalEquivalentGroup": "GEN-Q11",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G3-114-Q32-ACTION-1",
+      "parentSourceElementId": "G11-057-G3-114-Q32",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 114,
+        "printedPage": 671
+      },
+      "printedSubItem": "a",
+      "originalEquivalentGroup": "GEN-Q32",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u14.l03.reference_degree",
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G3-114-Q32-ACTION-2",
+      "parentSourceElementId": "G11-057-G3-114-Q32",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 114,
+        "printedPage": 671
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "GEN-Q32",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G5-26-Q32-ACTION-1",
+      "parentSourceElementId": "G11-057-G5-26-Q32",
+      "sourceLocation": {
+        "book": "G5",
+        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 26,
+        "printedPage": 719
+      },
+      "printedSubItem": "a",
+      "originalEquivalentGroup": "GEN-Q32",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u14.l03.reference_degree",
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "General",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-G5-26-Q32-ACTION-2",
+      "parentSourceElementId": "G11-057-G5-26-Q32",
+      "sourceLocation": {
+        "book": "G5",
+        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 26,
+        "printedPage": 719
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "GEN-Q32",
+      "expectedMathematics": "إسقاط أفقي",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.trig_indirect_context"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q66-ACTION-1",
+      "parentSourceElementId": "G11-057-M1-189-Q66",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Jan",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q66-ACTION-2",
+      "parentSourceElementId": "G11-057-M1-189-Q66",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Mar",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q66-ACTION-3",
+      "parentSourceElementId": "G11-057-M1-189-Q66",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Jul",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q66-ACTION-4",
+      "parentSourceElementId": "G11-057-M1-189-Q66",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Oct",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q66-ACTION-5",
+      "parentSourceElementId": "G11-057-M1-189-Q66",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [],
+      "assessmentRoute": "TEACHER_REVIEW_EXPLICIT",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q66-ACTION-1",
+      "parentSourceElementId": "G11-057-M4-189-Q66",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Jan",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q66-ACTION-2",
+      "parentSourceElementId": "G11-057-M4-189-Q66",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Mar",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q66-ACTION-3",
+      "parentSourceElementId": "G11-057-M4-189-Q66",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Jul",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q66-ACTION-4",
+      "parentSourceElementId": "G11-057-M4-189-Q66",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a-Oct",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q66-ACTION-5",
+      "parentSourceElementId": "G11-057-M4-189-Q66",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "ADV-Q66",
+      "expectedMathematics": "قيم نموذج جيبي دوري",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "digitalCompanionFamilies": [],
+      "assessmentRoute": "TEACHER_REVIEW_EXPLICIT",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q78-ACTION-1",
+      "parentSourceElementId": "G11-057-M1-189-Q78",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a",
+      "originalEquivalentGroup": "ADV-Q78",
+      "expectedMathematics": "جدول ومقارنة الدورات",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q78-ACTION-2",
+      "parentSourceElementId": "G11-057-M1-189-Q78",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "ADV-Q78",
+      "expectedMathematics": "جدول ومقارنة الدورات",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.reciprocal_periods"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-189-Q78-ACTION-3",
+      "parentSourceElementId": "G11-057-M1-189-Q78",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "c",
+      "originalEquivalentGroup": "ADV-Q78",
+      "expectedMathematics": "جدول ومقارنة الدورات",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.reciprocal_periods"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q78-ACTION-1",
+      "parentSourceElementId": "G11-057-M4-189-Q78",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "a",
+      "originalEquivalentGroup": "ADV-Q78",
+      "expectedMathematics": "جدول ومقارنة الدورات",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.periodic_model_table"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q78-ACTION-2",
+      "parentSourceElementId": "G11-057-M4-189-Q78",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "ADV-Q78",
+      "expectedMathematics": "جدول ومقارنة الدورات",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.reciprocal_periods"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-189-Q78-ACTION-3",
+      "parentSourceElementId": "G11-057-M4-189-Q78",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 189,
+        "printedPage": 170
+      },
+      "printedSubItem": "c",
+      "originalEquivalentGroup": "ADV-Q78",
+      "expectedMathematics": "جدول ومقارنة الدورات",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "digitalCompanionFamilies": [
+        "uae.g11.unified.u09.l02.reciprocal_periods"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-190-Q102-ACTION-1",
+      "parentSourceElementId": "G11-057-M1-190-Q102",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "a-1",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-190-Q102-ACTION-2",
+      "parentSourceElementId": "G11-057-M1-190-Q102",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "a-2",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-190-Q102-ACTION-3",
+      "parentSourceElementId": "G11-057-M1-190-Q102",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "a-3",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M1-190-Q102-ACTION-4",
+      "parentSourceElementId": "G11-057-M1-190-Q102",
+      "sourceLocation": {
+        "book": "M1",
+        "sourcePdfSha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/01.pdf",
+        "selectedSourceEdition": "2026–2027",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-190-Q102-ACTION-1",
+      "parentSourceElementId": "G11-057-M4-190-Q102",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "a-1",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-190-Q102-ACTION-2",
+      "parentSourceElementId": "G11-057-M4-190-Q102",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "a-2",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-190-Q102-ACTION-3",
+      "parentSourceElementId": "G11-057-M4-190-Q102",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "a-3",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
+    },
+    {
+      "lessonOrdinal": 57,
+      "grade": 11,
+      "unitOrdinal": 9,
+      "sourcePathway": "Advanced",
+      "targetPathway": "Unified",
+      "sourceLanguage": "ar",
+      "curriculumFamily": "UAE_MOE_ARABIC",
+      "sourceTerm": "NOT_STATED_IN_INVENTORY",
+      "studentOrTeacher": "STUDENT",
+      "rightsStatus": "ORIGINAL_EDULYTICS_EQUIVALENT_NO_PUBLISHER_ART",
+      "coverageType": "ORIGINAL_SKILL_EQUIVALENT",
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceElementId": "G11-057-M4-190-Q102-ACTION-4",
+      "parentSourceElementId": "G11-057-M4-190-Q102",
+      "sourceLocation": {
+        "book": "M4",
+        "sourcePdfSha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+        "sourcePdfPath": "Grade_11/01_Student_Books/01-1.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 190,
+        "printedPage": 171
+      },
+      "printedSubItem": "b",
+      "originalEquivalentGroup": "ADV-Q102",
+      "expectedMathematics": "مسافة من سرعة وزمن",
+      "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "digitalCompanionFamilies": [
+        "uae.g10.general.u11.l01.proportion_missing_term"
+      ],
+      "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
+      "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
+      "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "humanReviewRequired": true,
+      "elementCategory": "AssessmentOrWorkedAction"
     }
   ],
   "externalEquivalentGroups": {},
@@ -44579,6 +44883,13 @@
       ]
     },
     {
+      "group": "ADV-Q78",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/209"
+      ]
+    },
+    {
       "group": "ADV-Q8",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
@@ -45185,6 +45496,13 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/128"
+      ]
+    },
+    {
+      "group": "GEN-Q53",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/208"
       ]
     },
     {
@@ -46002,7 +46320,7 @@
     ],
     "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
   },
-  "sourceDenominatorScope": "Direct body review M1/M4 179–190, G3 110–116, G5 22–28. Advanced Q1–106 and general Q1–78; original signed ratios, axes, periodicity, special angles, unit circle, coordinate and context models. M1/M4 lab 191–192 belongs to graph/inverse lessons; source-specific mixed review and study guide recorded. No independent coverage certification.",
+  "sourceDenominatorScope": "Direct body review M1/M4 179–190, G3 110–116, G5 22–28. Advanced Q1–106 and general Q1–78; original signed ratios, axes, periodicity, special angles, unit circle, coordinate and context models. M1/M4 lab 191–192 belongs to graph/inverse lessons; source-specific mixed review and study guide recorded. No independent coverage certification. Direct source-specific reinspection of M1 p188–190 and G3/G5 p114–116/26–28 reconciled the identified multipart, rational factorization, parameter, sign, indirect-context and comparison differences. Mid/chapter review locators added in preceding commit. Independent Stage D source and runtime audit remains outstanding.",
   "relatedUnitReviewScope": [
     {
       "book": "M1/M4",

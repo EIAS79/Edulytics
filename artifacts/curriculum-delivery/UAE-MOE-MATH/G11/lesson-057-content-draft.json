@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -50,16 +50,14 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "indexCode": "G11-057",
@@ -1319,11 +1317,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا tan θ=5/3 وضلع الانتهاء في الربع 1، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا tan θ=5/3 وsinθ>0 وcosθ>0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "sin=5√34/34؛ cos=3√34/34؛ csc=√34/5؛ sec=√34/3؛ cot=3/5",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1336,11 +1334,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا csc θ=13/5 وضلع الانتهاء في الربع 2، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا csc θ=13/5 وsinθ>0 وcosθ<0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "sin=5/13؛ cos=−12/13؛ tan=−5/12؛ sec=−13/12؛ cot=−12/5",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1353,11 +1351,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا sin θ=−15/17 وضلع الانتهاء في الربع 4، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا sin θ=−15/17 وsinθ<0 وcosθ>0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "cos=8/17؛ tan=−15/8؛ csc=−17/15؛ sec=17/8؛ cot=−8/15",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1370,11 +1368,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا cos θ=−7/25 وضلع الانتهاء في الربع 3، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا cos θ=−7/25 وsinθ<0 وcosθ<0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "sin=−24/25؛ tan=24/7؛ csc=−25/24؛ sec=−25/7؛ cot=7/24",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1387,11 +1385,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا sec θ=√34/3 وضلع الانتهاء في الربع 4، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا sec θ=√34/3 وsinθ<0 وcosθ>0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "sin=−5√34/34؛ cos=3√34/34؛ tan=−5/3؛ csc=−√34/5؛ cot=−3/5",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1404,11 +1402,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا cot θ=1 وضلع الانتهاء في الربع 3، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا cot θ=1 وsinθ<0 وcosθ<0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "sin=−√2/2؛ cos=−√2/2؛ tan=1؛ csc=−√2؛ sec=−√2",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1421,11 +1419,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا tan θ=−1 وضلع الانتهاء في الربع 4، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا tan θ=−1 وsinθ<0 وcosθ>0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "sin=−√2/2؛ cos=√2/2؛ csc=−√2؛ sec=√2؛ cot=−1",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1438,11 +1436,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا cos θ=−8/17 وضلع الانتهاء في الربع 2، أوجد النسب الخمس الباقية بدقة.",
+      "prompt": "إذا cos θ=−8/17 وsinθ>0 وcosθ<0، أوجد النسب الخمس الباقية بدقة.",
       "answer": "sin=15/17؛ tan=−15/8؛ csc=17/15؛ sec=−17/8؛ cot=−8/15",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "استنتج الربع من إشارتي sin وcos.",
+        "اختر أطوالًا متناسبة مع النسبة المعطاة واستعمل r²=x²+y²، ثم المقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1761,11 +1759,11 @@
       "physicalPage": 188,
       "printedPage": 169,
       "topic": "قيم نموذج جيبي دوري",
-      "prompt": "h(t)=0+24sin(2πt/2). أوجد h(t) عند t=[0, 0.5, 1, 1.5, 2, 2.5] لأقرب عُشر.",
-      "answer": "0.0؛ 24.0؛ 0.0؛ -24.0؛ 0.0؛ 24.0",
+      "prompt": "زاوية تأرجح نموذج لعبة تعطى بالعلاقة θ(t)=24cos(πt)، حيث t بالثواني وθ بالدرجات. أوجد θ عند الأزمنة 0،0.5،1،1.5،2،2.5.",
+      "answer": "24؛ 0؛ -24؛ 0؛ 24؛ 0 درجة بالترتيب.",
       "steps": [
-        "عوّض كل زمن بالراديان.",
-        "استعمل دورية الجيب."
+        "عوّض الزمن في جيب التمام بالراديان.",
+        "استعمل دورة 2 ثانية واحفظ إشارة القياس."
       ],
       "printedParts": [
         "t0",
@@ -1801,10 +1799,10 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "هوية التتام",
-      "prompt": "أكمل tan(30°)=cot(α)، باستخدام α=90°−θ.",
-      "answer": "α=60°.",
+      "prompt": "أكمل tan(π/4)=sin α حيث 0≤α≤π/2.",
+      "answer": "α=π/2.",
       "steps": [
-        "استعمل هوية الدوال المتممة، مع احترام المجال."
+        "tan(π/4)=1؛ sin(π/2)=1."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1881,19 +1879,18 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "قيم نموذج جيبي دوري",
-      "prompt": "h(t)=70+35sin(2πt/12). أوجد h(t) عند t=[2, 4, 6, 8, 10, 12] لأقرب عُشر.",
-      "answer": "100.3؛ 100.3؛ 70.0؛ 39.7؛ 39.7؛ 70.0",
+      "prompt": "يمثل y=70+35sin(π(t−4)/6) المبيعات الشهرية بالآلاف، حيث t=1 يناير. (أ) قدر المبيعات في يناير ومارس ويوليو وأكتوبر. (ب) اشرح لماذا قد يلائم نموذج جيبي المبيعات الموسمية.",
+      "answer": "أ: 35.0، 52.5، 105.0، 70.0 ألفًا؛ ب: تتكرر المواسم سنويًا تقريبًا، والنموذج له دورة 12 شهرًا.",
       "steps": [
-        "عوّض كل زمن بالراديان.",
-        "استعمل دورية الجيب."
+        "عوّض الأشهر 1،3،7،10.",
+        "خط الوسط 70 والسعة 35 والدورة 12 شهرًا؛ التفسير يتطلب نمطًا موسميًا."
       ],
       "printedParts": [
-        "t0",
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
+        "a-Jan",
+        "a-Mar",
+        "a-Jul",
+        "a-Oct",
+        "b"
       ],
       "teacherReview": true,
       "families": [
@@ -1905,11 +1902,11 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تماثل ومقلوب",
-      "prompt": "النقطة (12,5) على ضلع انتهاء θ. أوجد cos(−θ) ومقلوب cos(θ) إن كان معرّفًا.",
-      "answer": "12/13؛ 13/12.",
+      "prompt": "إذا cos(−θ)=5/13، فأوجد cosθ وsecθ.",
+      "answer": "5/13، 13/5.",
       "steps": [
-        "cos وsec زوجيتان، والدوال الأربع الأخرى فردية.",
-        "المقلوب يتطلب نسبة غير صفرية."
+        "استعمل زوجية cos وفردية sin والمقلوبات.",
+        "تحقق من المجال وعدم القسمة على صفر."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1922,11 +1919,11 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تماثل ومقلوب",
-      "prompt": "النقطة (8,-15) على ضلع انتهاء θ. أوجد sin(−θ) ومقلوب sin(θ) إن كان معرّفًا.",
-      "answer": "15/17؛ −17/15.",
+      "prompt": "إذا sin(−θ)=3/5، فأوجد sinθ وcscθ.",
+      "answer": "−3/5، −5/3.",
       "steps": [
-        "cos وsec زوجيتان، والدوال الأربع الأخرى فردية.",
-        "المقلوب يتطلب نسبة غير صفرية."
+        "استعمل زوجية cos وفردية sin والمقلوبات.",
+        "تحقق من المجال وعدم القسمة على صفر."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1939,11 +1936,11 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تماثل ومقلوب",
-      "prompt": "النقطة (5,12) على ضلع انتهاء θ. أوجد sec(−θ) ومقلوب sec(θ) إن كان معرّفًا.",
-      "answer": "13/5؛ 5/13.",
+      "prompt": "إذا secθ=13/12، فأوجد cosθ وcos(−θ).",
+      "answer": "12/13، 12/13.",
       "steps": [
-        "cos وsec زوجيتان، والدوال الأربع الأخرى فردية.",
-        "المقلوب يتطلب نسبة غير صفرية."
+        "استعمل زوجية cos وفردية sin والمقلوبات.",
+        "تحقق من المجال وعدم القسمة على صفر."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1956,11 +1953,11 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تماثل ومقلوب",
-      "prompt": "النقطة (-5,12) على ضلع انتهاء θ. أوجد csc(−θ) ومقلوب csc(θ) إن كان معرّفًا.",
-      "answer": "−13/12؛ 12/13.",
+      "prompt": "إذا cscθ=17/8، فأوجد sinθ وsin(−θ).",
+      "answer": "8/17، −8/17.",
       "steps": [
-        "cos وsec زوجيتان، والدوال الأربع الأخرى فردية.",
-        "المقلوب يتطلب نسبة غير صفرية."
+        "استعمل زوجية cos وفردية sin والمقلوبات.",
+        "تحقق من المجال وعدم القسمة على صفر."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1973,16 +1970,16 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "النسب الست من نقطة",
-      "prompt": "ضلع انتهاء θ يمر بالنقطة (-3,-9)؛ أوجد النسب الست بالترتيب sin,cos,tan,csc,sec,cot بدقة.",
+      "prompt": "ضلع انتهاء زاوية θ يقع على المستقيم y=3x في الربع الثالث. أوجد النسب الست بدقة.",
       "answer": "sin=−3√10/10؛ cos=−√10/10؛ tan=3؛ csc=−√10/3؛ sec=−√10؛ cot=1/3",
       "steps": [
-        "r=√(-3²+-9²)=√90.",
-        "استعمل تعريفات النسب مع الإشارة، واكتب غير معرّفة إذا كان المقام صفرًا."
+        "اختر نقطة تحقق المعادلة في الربع الثالث، مثل (−1,−3).",
+        "r=√10؛ استعمل تعريفات النسب والمقلوبات."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+        "uae.g11.unified.u09.l02.line_through_origin_ratios"
       ]
     },
     {
@@ -2094,11 +2091,12 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "جدول ومقارنة الدورات",
-      "prompt": "لـ θ=0,π/6,π/4,π/3,π,2π احسب sin θ وsin2θ وsin4θ لأقرب جزء من مائة، ثم قارن الدورات.",
-      "answer": "0.00، 0.50، 0.71، 0.87، 0.00، 0.00؛ 0.00، 0.87، 1.00، 0.87، 0.00، 0.00؛ 0.00، 0.87، 0.00، -0.87، 0.00، 0.00؛ الدورات 2π،π،π/2.",
+      "prompt": "(أ) أكمل جدول sinθ وsin2θ وsin4θ عند الزوايا القياسية الست عشرة في دورة دائرة الوحدة (0° إلى 330°)، لأقرب جزء من مائة. (ب) حدد الدورة الأساسية لكل دالة. (ج) استنتج دورة sin(nθ) عندما n≠0.",
+      "answer": "0°: 0.00, 0.00, 0.00؛ 30°: 0.50, 0.87, 0.87؛ 45°: 0.71, 1.00, 0.00؛ 60°: 0.87, 0.87, -0.87؛ 90°: 1.00, 0.00, 0.00؛ 120°: 0.87, -0.87, 0.87؛ 135°: 0.71, -1.00, 0.00؛ 150°: 0.50, -0.87, -0.87؛ 180°: 0.00, 0.00, 0.00؛ 210°: -0.50, 0.87, 0.87؛ 225°: -0.71, 1.00, 0.00؛ 240°: -0.87, 0.87, -0.87؛ 270°: -1.00, 0.00, 0.00؛ 300°: -0.87, -0.87, 0.87؛ 315°: -0.71, -1.00, 0.00؛ 330°: -0.50, -0.87, -0.87؛ ب: 2π،π،π/2؛ ج: 2π/|n|.",
       "steps": [
-        "عوّض θ ثم 2θ و4θ.",
-        "دورة sin(kθ)=2π/|k|."
+        "اختزل θ،2θ،4θ بالدورية واحسب الجيب.",
+        "أول دورة كاملة للدالة sin(kθ) هي 2π/|k|.",
+        "النتيجة العامة تتطلب n≠0."
       ],
       "printedParts": [
         "a",
@@ -2107,7 +2105,8 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.periodic_model_table"
+        "uae.g11.unified.u09.l02.periodic_model_table",
+        "uae.g11.unified.u09.l02.reciprocal_periods"
       ]
     },
     {
@@ -2115,15 +2114,16 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تحقق من قيمة أو مجال",
-      "prompt": "أثبت cos(5π/2)=0.",
-      "answer": "cos(5π/2)=cos(π/2)=0.",
+      "prompt": "أوجد جميع n∈ℝ التي تحقق cos(n+π/3)=0.",
+      "answer": "n=π/6+kπ، k∈ℤ.",
       "steps": [
-        "اختزل بالدورية؛ افحص المقام."
+        "cos u=0 عند u=π/2+kπ.",
+        "اطرح π/3."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ]
     },
     {
@@ -2131,15 +2131,16 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تحقق من قيمة أو مجال",
-      "prompt": "فسّر لماذا csc(3π) غير معرّفة.",
-      "answer": "sin(3π)=0، فلا يجوز أخذ مقلوبه.",
+      "prompt": "أوجد جميع n∈ℝ التي تكون عندها csc(n−π/3) غير معرّفة.",
+      "answer": "n=π/3+kπ، k∈ℤ.",
       "steps": [
-        "اختزل بالدورية؛ افحص المقام."
+        "csc u غير معرّفة إذا sin u=0، أي u=kπ.",
+        "أضف π/3."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+        "uae.g11.unified.u09.l02.parameter_periodic_set"
       ]
     },
     {
@@ -2147,10 +2148,11 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تحليل عبارة",
-      "prompt": "هل يمكن أن يكون cos θ=0.6 وsec θ=0.6؟ برر.",
-      "answer": "لا؛ sec θ=1/cos θ=5/3.",
+      "prompt": "إذا cosθ=3/5، فهل secθ−cos(−θ)=1؟ برر.",
+      "answer": "لا؛ 5/3−3/5=16/15≠1.",
       "steps": [
-        "استعمل هوية المقلوب."
+        "cos(−θ)=cosθ؛ secθ=1/cosθ.",
+        "اطرح الكسرين وقارن."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -2163,10 +2165,11 @@
       "physicalPage": 189,
       "printedPage": 170,
       "topic": "تحليل الفردية",
-      "prompt": "هل tan θ=−tan(−θ) صحيحة حيث تعرف الدالتان؟",
-      "answer": "نعم؛ sin فردية وcos زوجية.",
+      "prompt": "يقول طالب إن tan(−θ) عدد سالب دائمًا لأن tan(−θ)=−tanθ. هل استنتاجه صحيح؟",
+      "answer": "لا. مثال θ=135°؛ tanθ=−1 وtan(−135°)=1.",
       "steps": [
-        "قسّم sin(−θ) على cos(−θ)."
+        "فردية الظل تعكس الإشارة ولا تفرض أنها سالبة دائمًا.",
+        "الهوية صحيحة حيث الدالة معرّفة."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3005,17 +3008,21 @@
       "physicalPage": 114,
       "printedPage": 671,
       "topic": "إسقاط أفقي",
-      "prompt": "شاشة حاسوب مائلة. طول القطعة 16 وزاويتها من الأفقي الموجب 130°. أوجد زاوية المرجع والمسافة الأفقية الموجبة لأقرب عُشر.",
-      "answer": "50°؛ 10.3.",
+      "prompt": "شاشة طولها 16 سم تصنع زاوية 130° مع الاتجاه الأفقي الموجب. (أ) أعد رسمها في الوضع القياسي. (ب) أوجد زاوية المرجع واكتب النسبة التي تعطي بعدها الأفقي d. (ج) احسب d لأقرب عُشر.",
+      "answer": "أ: الضلع في الربع الثاني؛ ب: 50° وcos50°=d/16؛ ج: d≈10.3 سم.",
       "steps": [
-        "زاوية المرجع هي الحادة مع محور x.",
-        "المسافة الأفقية=|r cosθ|."
+        "زاوية المرجع 180°−130°=50°.",
+        "المسافة الأفقية الموجبة هي طول الضلع المجاور، d=16cos50°."
       ],
-      "printedParts": [],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
       "teacherReview": true,
       "families": [
         "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ]
     },
     {
@@ -3023,17 +3030,20 @@
       "physicalPage": 114,
       "printedPage": 671,
       "topic": "إسقاط أفقي",
-      "prompt": "مسار مائل لكرة نحو هدف. طول القطعة 8 وزاويتها من الأفقي الموجب 150°. أوجد زاوية المرجع والمسافة الأفقية الموجبة لأقرب عُشر.",
-      "answer": "30°؛ 6.9.",
+      "prompt": "يمر مسار كرة نحو هدف بزاوية 155° من الاتجاه الأفقي الموجب، ونقطة الوصول على ارتفاع 2.4 م. (أ) أوجد زاوية المرجع واكتب علاقة مثلثية للبعد الأفقي x. (ب) احسب x لأقرب عُشر.",
+      "answer": "أ:25°، tan25°=2.4/x؛ ب: x≈5.1 م.",
       "steps": [
-        "زاوية المرجع هي الحادة مع محور x.",
-        "المسافة الأفقية=|r cosθ|."
+        "المرجع=180°−155°.",
+        "tan25°=المقابل/المجاور؛ اعزل x."
       ],
-      "printedParts": [],
+      "printedParts": [
+        "a",
+        "b"
+      ],
       "teacherReview": true,
       "families": [
         "uae.g10.general.u14.l03.reference_degree",
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ]
     },
     {
@@ -3041,16 +3051,16 @@
       "physicalPage": 115,
       "printedPage": 672,
       "topic": "عرض تغطية رشاش",
-      "prompt": "رشاش يصل إلى 4 م. شعاعا حدّي الرش عند 40° و140° من الأفقي الموجب. أوجد فرق الإحداثيين الأفقيين لأقرب عُشر.",
-      "answer": "6.1 م.",
+      "prompt": "آلة رش يبلغ مدى شعاعها 4 م. عندما يصل الشعاع إلى زاوية 140° من الأفقي الموجب، ما المسافة الأفقية التي يصل إليها الماء إلى يسار الآلة لأقرب عُشر؟",
+      "answer": "3.1 م.",
       "steps": [
-        "استعمل x=r cosθ لكل شعاع.",
-        "اطرح الإحداثي الأصغر من الأكبر."
+        "الإحداثي الأفقي=4cos140°<0.",
+        "المسافة إلى اليسار هي مقدار الإحداثي، أي |4cos140°|."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ]
     },
     {
@@ -3118,16 +3128,17 @@
       "physicalPage": 115,
       "printedPage": 672,
       "topic": "ارتفاع نقطة دوارة",
-      "prompt": "محور دوّار ارتفاعه 24 م، وطول الذراع 18 م، وزاويته من الأفقي الموجب 202.5°. أوجد الارتفاع عن الأرض لأقرب عُشر متر.",
-      "answer": "17.1 م.",
+      "prompt": "عجلة مشاهدة نصف قطرها 18 م وأدنى مقعد فيها يرتفع 6 م عن الأرض. يبدأ راكب من أدنى نقطة وتدور العجلة 202.5° عكس عقارب الساعة. أوجد ارتفاعه النهائي لأقرب عُشر.",
+      "answer": "40.6 م.",
       "steps": [
-        "الارتفاع الموقع عن المحور r sinθ.",
-        "أضف ارتفاع المحور عن الأرض."
+        "ارتفاع المركز=6+18=24.",
+        "الزاوية القياسية النهائية −90°+202.5°=112.5°.",
+        "h=24+18sin112.5°."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.trig_indirect_context"
       ]
     },
     {
@@ -3152,11 +3163,11 @@
       "physicalPage": 115,
       "printedPage": 672,
       "topic": "النسب الخمس الأخرى",
-      "prompt": "إذا tan θ=2/3 وضلع الانتهاء في الربع 3، أوجد النسب الخمس الباقية بدقة.",
-      "answer": "sin=−2√13/13؛ cos=−3√13/13؛ csc=−√13/2؛ sec=−√13/3؛ cot=3/2",
+      "prompt": "إذا tanθ=−2/3 وكان ضلع الانتهاء في الربع الرابع، أوجد النسب الخمس الأخرى بدقة.",
+      "answer": "sin=−2√13/13؛ cos=3√13/13؛ csc=−√13/2؛ sec=√13/3؛ cot=−3/2",
       "steps": [
-        "استعمل النسبة المعطاة لتحديد أطوال متناسبة.",
-        "احسب r من فيثاغورس؛ اختر الإشارات من الربع ثم المقلوبات."
+        "اختر x=3 وy=−2، فيكون r=√13.",
+        "استعمل تعريفات النسب وإشارات الربع الرابع."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3338,10 +3349,11 @@
       "physicalPage": 115,
       "printedPage": 672,
       "topic": "مجال ظل الزاوية",
-      "prompt": "فسر لماذا tan90° غير معرّفة باستعمال sin وcos.",
-      "answer": "sin90°=1 وcos90°=0، والقسمة على صفر غير معرّفة.",
+      "prompt": "استعمل sin وcos لتفسير لماذا cot180° غير معرّفة.",
+      "answer": "cos180°=−1، sin180°=0؛ لذلك cot180°=cos180°/sin180° غير معرّفة.",
       "steps": [
-        "tan=sin/cos."
+        "اكتب تعريف cot من sin وcos.",
+        "لا يجوز القسمة على صفر."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3354,10 +3366,10 @@
       "physicalPage": 115,
       "printedPage": 672,
       "topic": "إنشاء زاوية بإشارتين",
-      "prompt": "أعط زاوية موجبة تكون sinθ<0 وcosθ>0.",
-      "answer": "مثال 330°؛ الربع الرابع.",
+      "prompt": "أعط زاوية سالبة تكون sinθ>0 وcosθ<0، وفسّر.",
+      "answer": "مثال θ=−240°، المشتركة في ضلع الانتهاء مع 120° في الربع الثاني.",
       "steps": [
-        "اختر زاوية في الربع الرابع."
+        "اختر زاوية في الربع الثاني ثم اطرح دورة كاملة."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3566,10 +3578,11 @@
       "physicalPage": 190,
       "printedPage": 171,
       "topic": "الأصفار النسبية",
-      "prompt": "كثيرة الحدود معاملاتها من الأعلى إلى الثابت [1, 1, -7, -1, 6]. اذكر الأصفار النسبية المحتملة ثم الفعلية.",
-      "answer": "المحتملة: -6, -3, -2, -1, 1, 2, 3, 6؛ الفعلية: -3, -1, 1, 2",
+      "prompt": "اذكر الأصفار النسبية المحتملة والفعلية للدالة f(x)=x⁴+x²+1.",
+      "answer": "المحتملة ±1؛ لا توجد أصفار نسبية فعلية.",
       "steps": [
-        "نظرية الصفر النسبي؛ اختبر المرشحين."
+        "نظرية الصفر النسبي تعطي ±1.",
+        "f(1)=f(−1)=3؛ لا يحقق أي مرشح المعادلة."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3600,10 +3613,12 @@
       "physicalPage": 190,
       "printedPage": 171,
       "topic": "الأصفار النسبية",
-      "prompt": "كثيرة الحدود معاملاتها من الأعلى إلى الثابت [2, 3, -12, -7, 6]. اذكر الأصفار النسبية المحتملة ثم الفعلية.",
-      "answer": "المحتملة: -6, -3, -2, -3/2, -1, -1/2, 1/2, 1, 3/2, 2, 3, 6؛ الفعلية: -3, -1, 1/2, 2",
+      "prompt": "اذكر الأصفار النسبية المحتملة والفعلية للدالة f(x)=2x⁴+3x³+3x−2.",
+      "answer": "المحتملة ±1/2، ±1، ±2؛ الفعلية −2، 1/2.",
       "steps": [
-        "نظرية الصفر النسبي؛ اختبر المرشحين."
+        "طبق نظرية الصفر النسبي.",
+        "f(x)=(2x−1)(x+2)(x²+1).",
+        "لا يعطي العامل x²+1 صفرًا نسبيًا."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3634,13 +3649,16 @@
       "physicalPage": 190,
       "printedPage": 171,
       "topic": "مسافة من سرعة وزمن",
-      "prompt": "إشارة تسير بسرعة 300000 كم/ث. (أ) أوجد المسافة خلال 0.06 ثانية. (ب) أوجد الزمن لمسافة 24000 كم.",
-      "answer": "أ:18000 كم؛ ب:0.08 ثانية.",
+      "prompt": "تتحرك إشارة بسرعة ثابتة 300000 كم/ث. (أ) احسب المسافة بعد 0.06 و0.2 و0.05 ثانية. (ب) احسب الزمن اللازم لمسافة 24000 كم.",
+      "answer": "أ:18000،60000،15000 كم بالترتيب؛ ب:0.08 ثانية.",
       "steps": [
-        "d=vt؛ t=d/v."
+        "d=vt لكل زمن.",
+        "t=d/v=24000/300000."
       ],
       "printedParts": [
-        "a",
+        "a-1",
+        "a-2",
+        "a-3",
         "b"
       ],
       "teacherReview": true,
@@ -3653,15 +3671,16 @@
       "physicalPage": 190,
       "printedPage": 171,
       "topic": "زاوية مماسين",
-      "prompt": "مماسان لدائرة من نقطة خارجية يصنعان زاوية 35°. أوجد الزاوية المركزية الصغرى بين نقطتي التماس.",
-      "answer": "145°.",
+      "prompt": "مماسان لدائرة من نقطة خارجية يصنعان زاوية x°، والزاوية المركزية الصغرى بين نقطتي التماس قياسها 4x°. أوجد x.",
+      "answer": "36°.",
       "steps": [
-        "نصفا القطر عموديان على المماسين؛ مجموع زوايا الرباعي 360°."
+        "نصفا القطر عموديان على المماسين.",
+        "x+4x=180° ⇒ x=36°."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u13.l06.two_tangent_angle"
+        "uae.g11.unified.u09.l02.review_tangent_angle_ratio"
       ]
     },
     {
@@ -3733,10 +3752,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "منتصف متكرر",
-      "prompt": "D منتصف BC، وE منتصف BD، وA منتصف DE. إذا AE=5 فأوجد BC.",
-      "answer": "40.",
+      "prompt": "D منتصف BC، وE منتصف BD، وA منتصف DC. إذا AE=10، فأوجد BC.",
+      "answer": "BC=20.",
       "steps": [
-        "AE=DE/2=BD/4=BC/8."
+        "إذا كان BC=L، فـE تبعد L/4 عن B وA تبعد 3L/4 عن B.",
+        "AE=L/2=10، إذن L=20."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3765,10 +3785,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "مقارنة قيم",
-      "prompt": "أي أكبر: 1+1/3، 1−1/3، 1×1/3، 1÷(1/3)؟",
-      "answer": "1÷(1/3)=3.",
+      "prompt": "أي التعبيرات الآتية أصغر: 1+1/3، 1−1/3، 1÷(1/3)، 1×1/3، 1/3−1؟",
+      "answer": "1/3−1=−2/3.",
       "steps": [
-        "احسب كل قيمة ثم قارن."
+        "احسب القيم الخمس: 4/3، 2/3، 3، 1/3، −2/3.",
+        "السالب أصغر من القيم الموجبة."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3877,10 +3898,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "متتالية عدد كلي في صفوف",
-      "prompt": "في بناء مكوّن من n صفوف، أعداد القطع من الأعلى 6،8،10،… . اكتب عدد القطع الكلي بدلالة n.",
-      "answer": "n(n+5)=n²+5n.",
+      "prompt": "في بناء متدرج، الصف الأول 6 قطع، ويزيد كل صف قطعتين عن الذي فوقه. أثبت أن مجموع قطع n صفوف من الأعلى هو n²+5n.",
+      "answer": "Sₙ=n²+5n.",
       "steps": [
-        "S=n(2a+(n−1)d)/2."
+        "الحد الأخير 6+2(n−1)=2n+4.",
+        "Sₙ=n(6+2n+4)/2=n(n+5)."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3957,10 +3979,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "جمع أو طرح تعبيرات نسبية",
-      "prompt": "بسّط 1/(x+2)+2/((x+2)(x−5)) وحدد القيم المستبعدة.",
-      "answer": "(x−5+2)/((x+2)(x−5))؛ x≠−2,5.",
+      "prompt": "بسّط 5/(x²+7x+12)+x/(x²−2x−15)، وحدد المجال.",
+      "answer": "(x²+9x−25)/((x+3)(x+4)(x−5))؛ x≠−4,−3,5.",
       "steps": [
-        "المقام المشترك حاصل ضرب العاملين؛ اجمع البسطين."
+        "حلل المقامين: (x+3)(x+4)، (x+3)(x−5).",
+        "البسط المشترك 5(x−5)+x(x+4)=x²+9x−25."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3973,10 +3996,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "جمع أو طرح تعبيرات نسبية",
-      "prompt": "بسّط 1/(x+3)+2/((x+3)(x−7)) وحدد القيم المستبعدة.",
-      "answer": "(x−7+2)/((x+3)(x−7))؛ x≠−3,7.",
+      "prompt": "بسّط 2x/(x²+9x−22)−5/(x²+7x−18)، وحدد المجال.",
+      "answer": "(2x²+13x−55)/((x−2)(x+11)(x+9))؛ x≠−11,−9,2.",
       "steps": [
-        "المقام المشترك حاصل ضرب العاملين؛ اجمع البسطين."
+        "حلل: (x−2)(x+11)، (x−2)(x+9).",
+        "البسط 2x(x+9)−5(x+11)=2x²+13x−55."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3989,10 +4013,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "جمع أو طرح تعبيرات نسبية",
-      "prompt": "بسّط 1/(x+4)+2/((x+4)(x−9)) وحدد القيم المستبعدة.",
-      "answer": "(x−9+2)/((x+4)(x−9))؛ x≠−4,9.",
+      "prompt": "بسّط 4/(3x²+15x)+2x/(x²−x−30)، وحدد المجال.",
+      "answer": "(6x²+4x−24)/(3x(x+5)(x−6))؛ x≠−5,0,6.",
       "steps": [
-        "المقام المشترك حاصل ضرب العاملين؛ اجمع البسطين."
+        "حلل المقامين: 3x(x+5)، (x+5)(x−6).",
+        "البسط 4(x−6)+6x²=6x²+4x−24."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -4117,10 +4142,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "معادلة نسبية خطية",
-      "prompt": "حل (x+3)/1=(x+5)/2.",
-      "answer": "-1",
+      "prompt": "حل (x+3)/(x−2)=7/4.",
+      "answer": "x=26/3؛ x≠2.",
       "steps": [
-        "اضرب تبادليًا ثم اعزل x."
+        "المجال x≠2.",
+        "4(x+3)=7(x−2) ⇒ 3x=26؛ الحل صالح."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -4133,10 +4159,11 @@
       "physicalPage": 116,
       "printedPage": 673,
       "topic": "معادلة نسبية خطية",
-      "prompt": "حل (x+4)/2=(x+7)/3.",
-      "answer": "2",
+      "prompt": "حل 4/(x+5)=12/(2x+17).",
+      "answer": "x=2؛ x≠−5,−17/2.",
       "steps": [
-        "اضرب تبادليًا ثم اعزل x."
+        "استبعد أصفار المقامين.",
+        "4(2x+17)=12(x+5) ⇒ 8x+68=12x+60 ⇒ x=2."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -6643,12 +6670,11 @@
       "item": "Q66",
       "group": "ADV-Q66",
       "printedParts": [
-        "t0",
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
+        "a-Jan",
+        "a-Mar",
+        "a-Jul",
+        "a-Oct",
+        "b"
       ]
     },
     {
@@ -6658,12 +6684,11 @@
       "item": "Q66",
       "group": "ADV-Q66",
       "printedParts": [
-        "t0",
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
+        "a-Jan",
+        "a-Mar",
+        "a-Jul",
+        "a-Oct",
+        "b"
       ]
     },
     {
@@ -7726,7 +7751,11 @@
       "printedPage": 671,
       "item": "Q11",
       "group": "GEN-Q11",
-      "printedParts": []
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ]
     },
     {
       "book": "G5",
@@ -7734,7 +7763,11 @@
       "printedPage": 719,
       "item": "Q11",
       "group": "GEN-Q11",
-      "printedParts": []
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ]
     },
     {
       "book": "G3",
@@ -7742,7 +7775,10 @@
       "printedPage": 671,
       "item": "Q32",
       "group": "GEN-Q32",
-      "printedParts": []
+      "printedParts": [
+        "a",
+        "b"
+      ]
     },
     {
       "book": "G5",
@@ -7750,7 +7786,10 @@
       "printedPage": 719,
       "item": "Q32",
       "group": "GEN-Q32",
-      "printedParts": []
+      "printedParts": [
+        "a",
+        "b"
+      ]
     },
     {
       "book": "G3",
@@ -8317,7 +8356,9 @@
       "item": "Q102",
       "group": "ADV-Q102",
       "printedParts": [
-        "a",
+        "a-1",
+        "a-2",
+        "a-3",
         "b"
       ]
     },
@@ -8328,7 +8369,9 @@
       "item": "Q102",
       "group": "ADV-Q102",
       "printedParts": [
-        "a",
+        "a-1",
+        "a-2",
+        "a-3",
         "b"
       ]
     },
@@ -10265,6 +10308,13 @@
       ]
     },
     {
+      "group": "ADV-Q78",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/209"
+      ]
+    },
+    {
       "group": "ADV-Q8",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
@@ -10871,6 +10921,13 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/128"
+      ]
+    },
+    {
+      "group": "GEN-Q53",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/208"
       ]
     },
     {
@@ -11691,12 +11748,11 @@
   },
   "sourceLimitations": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
-    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.",
-    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "7a457090a4752f0dcee27fd9092c2baf95d36cccf30c4cc9b6e3df6066e8b125",
+  "canonicalBodySha256": "6573d9eeb313aeb0530472c6d6a31054316e269bc03587811b721c5a2fc3baad",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [
