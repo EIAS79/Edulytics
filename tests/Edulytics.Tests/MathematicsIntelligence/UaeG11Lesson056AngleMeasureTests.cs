@@ -25,6 +25,9 @@ public sealed class UaeG11Lesson056AngleMeasureTests
     [InlineData("uae.g11.unified.u09.l01.review_reciprocal_trig")]
     [InlineData("uae.g11.unified.u09.l01.review_exponential_rate")]
     [InlineData("uae.g11.unified.u09.l01.vertical_line")]
+    [InlineData("uae.g11.unified.u09.l01.arc_sector_composite")]
+    [InlineData("uae.g11.unified.u09.l01.motion_time_composite")]
+    [InlineData("uae.g11.unified.u09.l01.angle_turn_outputs")]
     public void CandidateFamiliesGenerateAndVerify(string family)
     {
         Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family),family);
@@ -58,5 +61,17 @@ public sealed class UaeG11Lesson056AngleMeasureTests
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"coterminal_pair",p,"270,-90"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"coterminal_pair",p,"-90,270"));
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"complement_supplement",p,"60,150"));
+    }
+
+    [Fact]
+    public void CompoundAndBoundaryGoldenCases()
+    {
+        var p=new Dictionary<string,int>{{"a",6},{"b",4},{"m",0},{"t",30}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"arc_sector_composite",p,"43/3"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"arc_sector_composite",p,"43"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"motion_time_composite",p,"960"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_cancel_quadratic_linear",p,"3/2"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_reciprocal_trig",p,"2/3"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"radian_complement_supplement",p,"N,N"));
     }
 }

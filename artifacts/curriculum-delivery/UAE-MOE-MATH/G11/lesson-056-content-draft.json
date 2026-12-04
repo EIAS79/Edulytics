@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:01",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -50,16 +50,14 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Additional bounded modes implemented for quadrant axes, signed radian complements, compound sectors, motion, cancellation equations, inflation, reciprocal ratios, exponential rates, vertical lines. Remaining: source-by-source output equivalence for all compound modes and independent source denominator / visual reconciliation; no claim of closure."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "indexCode": "G11-056",
@@ -529,7 +527,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ]
     },
     {
@@ -988,7 +986,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ]
     },
     {
@@ -1273,7 +1271,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ]
     },
     {
@@ -1408,7 +1406,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ]
     },
     {
@@ -1526,7 +1524,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ]
     },
     {
@@ -1646,7 +1644,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ]
     },
     {
@@ -1678,7 +1676,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ]
     },
     {
@@ -1698,7 +1696,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ]
     },
     {
@@ -1783,7 +1781,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ]
     },
     {
@@ -1816,7 +1814,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ]
     },
     {
@@ -2781,7 +2779,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ]
     },
     {
@@ -2994,7 +2992,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ]
     },
     {
@@ -3026,7 +3024,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u14.l02.degree_to_pi_coefficient"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ]
     },
     {
@@ -3096,7 +3094,7 @@
       "printedPage": 666,
       "topic": "مساحات عند تغيير الزاوية",
       "prompt": "متوازي أضلاع ضلعاه 11 و16. احسب المساحة عند الزاوية المحصورة (أ) 40°، (ب) نصفها، (ج) ضعفها لأقرب عُشر.",
-      "answer": "113.13؛ 60.20؛ 173.33",
+      "answer": "113.1؛ 60.2؛ 173.3",
       "steps": [
         "A=ab sinθ؛ احسب لكل زاوية."
       ],
@@ -3117,7 +3115,7 @@
       "printedPage": 666,
       "topic": "مساحات عند تغيير الزاوية",
       "prompt": "متوازي أضلاع ضلعاه 6 و10. احسب المساحة عند الزاوية المحصورة (أ) 35°، (ب) نصفها، (ج) ضعفها لأقرب عُشر.",
-      "answer": "34.41؛ 18.04؛ 56.38",
+      "answer": "34.4؛ 18.0؛ 56.4",
       "steps": [
         "A=ab sinθ؛ احسب لكل زاوية."
       ],
@@ -3138,7 +3136,7 @@
       "printedPage": 666,
       "topic": "مساحات عند تغيير الزاوية",
       "prompt": "متوازي أضلاع ضلعاه 110 و210. احسب المساحة عند الزاوية المحصورة (أ) 70°، (ب) نصفها، (ج) ضعفها لأقرب عُشر.",
-      "answer": "21706.90؛ 13249.62؛ 14848.39",
+      "answer": "21706.9؛ 13249.6؛ 14848.4",
       "steps": [
         "A=ab sinθ؛ احسب لكل زاوية."
       ],
@@ -3663,8 +3661,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ]
     },
     {
@@ -10154,13 +10151,11 @@
   },
   "sourceLimitations": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
-    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.",
-    "Review of precise digital companion output modes for G3/G5 Q54 (single linear equation), inflation Q64/Q62, advanced Q84 continuous exponential regression, Q98 reciprocal ratio and sector/clock multipart boundary cases; some generated modes are supporting but not yet equivalent in all requested outputs.",
-    "Independent audit of mixed-review source parity, including original exact values and diagram mapping, remains unresolved in A–C."
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "1681fb446a677092015a694ecb329c89bfcd04c80a546e61050ed19f0d888778",
+  "canonicalBodySha256": "ee6347399a476dc42c05f8140767db33f718d55a91763ffdd6b9a8fe9b198384",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [

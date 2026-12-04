@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:01",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -50,16 +50,14 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Additional bounded modes implemented for quadrant axes, signed radian complements, compound sectors, motion, cancellation equations, inflation, reciprocal ratios, exponential rates, vertical lines. Remaining: source-by-source output equivalence for all compound modes and independent source denominator / visual reconciliation; no claim of closure."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Independent source denominator, mathematical equivalence and runtime verification remain Stage D; no certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "sourceElements": [
@@ -2047,7 +2045,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -2086,7 +2084,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -4231,7 +4229,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -4270,7 +4268,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -5527,7 +5525,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -5574,7 +5572,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -6159,7 +6157,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -6198,7 +6196,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -6721,7 +6719,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -6760,7 +6758,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7283,7 +7281,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7322,7 +7320,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7439,7 +7437,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7478,7 +7476,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7521,7 +7519,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7564,7 +7562,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7921,7 +7919,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -7966,7 +7964,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -8079,7 +8077,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -8118,7 +8116,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -12597,7 +12595,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -12642,7 +12640,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13581,7 +13579,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13620,7 +13618,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13737,7 +13735,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/173"
       ],
       "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l02.degree_to_pi_coefficient"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -13776,7 +13774,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/173"
       ],
       "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l02.degree_to_pi_coefficient"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -16741,8 +16739,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -16787,8 +16784,7 @@
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211"
       ],
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
       "elementCategory": "WorkedExampleOrAssessmentOrLab"
@@ -21769,7 +21765,7 @@
       "expectedMathematics": "مساحة قطاع حلقي",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -21805,7 +21801,7 @@
       "expectedMathematics": "مساحة قطاع حلقي",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -23785,7 +23781,7 @@
       "expectedMathematics": "دوران عجلة مقسمة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -23821,7 +23817,7 @@
       "expectedMathematics": "دوران عجلة مقسمة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25441,7 +25437,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25477,7 +25473,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25513,7 +25509,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25549,7 +25545,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25585,7 +25581,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25621,7 +25617,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25657,7 +25653,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -25693,7 +25689,7 @@
       "expectedMathematics": "سرعات عقارب الساعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -26233,7 +26229,7 @@
       "expectedMathematics": "مساحة دائرية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -26269,7 +26265,7 @@
       "expectedMathematics": "مساحة دائرية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -26953,7 +26949,7 @@
       "expectedMathematics": "مسافة على خط طول واحد",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -26989,7 +26985,7 @@
       "expectedMathematics": "مسافة على خط طول واحد",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27601,7 +27597,7 @@
       "expectedMathematics": "اختيار بكرة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27637,7 +27633,7 @@
       "expectedMathematics": "اختيار بكرة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27745,7 +27741,7 @@
       "expectedMathematics": "مساحة منطقة مركبة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27781,7 +27777,7 @@
       "expectedMathematics": "مساحة منطقة مركبة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27817,7 +27813,7 @@
       "expectedMathematics": "معايرة عداد سرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27853,7 +27849,7 @@
       "expectedMathematics": "معايرة عداد سرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27889,7 +27885,7 @@
       "expectedMathematics": "معايرة عداد سرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -27925,7 +27921,7 @@
       "expectedMathematics": "معايرة عداد سرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28249,7 +28245,7 @@
       "expectedMathematics": "تأثير حجم عجلة في السرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28285,7 +28281,7 @@
       "expectedMathematics": "تأثير حجم عجلة في السرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28321,7 +28317,7 @@
       "expectedMathematics": "تأثير حجم عجلة في السرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28357,7 +28353,7 @@
       "expectedMathematics": "تأثير حجم عجلة في السرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28393,7 +28389,7 @@
       "expectedMathematics": "تأثير حجم عجلة في السرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28429,7 +28425,7 @@
       "expectedMathematics": "تأثير حجم عجلة في السرعة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28533,7 +28529,7 @@
       "expectedMathematics": "قوسان متحدا المركز",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -28569,7 +28565,7 @@
       "expectedMathematics": "قوسان متحدا المركز",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.compound_arc_sector"
+        "uae.g11.unified.u09.l01.arc_sector_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -32761,7 +32757,7 @@
       "expectedMathematics": "زاوية ساعة شمسية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -32797,7 +32793,7 @@
       "expectedMathematics": "زاوية ساعة شمسية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -32833,7 +32829,7 @@
       "expectedMathematics": "زاوية ساعة شمسية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -32869,7 +32865,7 @@
       "expectedMathematics": "زاوية ساعة شمسية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -32905,7 +32901,7 @@
       "expectedMathematics": "زاوية ساعة شمسية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -32941,7 +32937,7 @@
       "expectedMathematics": "زاوية ساعة شمسية",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.clock_and_motion_context"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -34257,7 +34253,7 @@
       "expectedMathematics": "نقد صيغة زاوية مشتركة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -34293,7 +34289,7 @@
       "expectedMathematics": "نقد صيغة زاوية مشتركة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.coterminal_pair"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -34401,7 +34397,7 @@
       "expectedMathematics": "كسر دورة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/173",
       "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l02.degree_to_pi_coefficient"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -34437,7 +34433,7 @@
       "expectedMathematics": "كسر دورة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/173",
       "digitalCompanionFamilies": [
-        "uae.g10.general.u14.l02.degree_to_pi_coefficient"
+        "uae.g11.unified.u09.l01.angle_turn_outputs"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -37579,8 +37575,7 @@
       "expectedMathematics": "دوران عجلة مشاهدة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -37616,8 +37611,7 @@
       "expectedMathematics": "دوران عجلة مشاهدة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -37653,8 +37647,7 @@
       "expectedMathematics": "دوران عجلة مشاهدة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -37690,8 +37683,7 @@
       "expectedMathematics": "دوران عجلة مشاهدة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -37727,8 +37719,7 @@
       "expectedMathematics": "دوران عجلة مشاهدة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
@@ -37764,8 +37755,7 @@
       "expectedMathematics": "دوران عجلة مشاهدة",
       "edulyticsArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
       "digitalCompanionFamilies": [
-        "uae.g11.unified.u09.l01.angular_linear_motion",
-        "uae.g11.unified.u09.l01.arc_sector_outputs"
+        "uae.g11.unified.u09.l01.motion_time_composite"
       ],
       "assessmentRoute": "CANDIDATE_BOUNDED_COMPANION_WITH_SOURCE_SPECIFIC_RUBRIC_PENDING_D",
       "sourceStatus": "ORIGINAL_EQUIVALENT_SCOPED_STATIC_RECONCILED_PENDING_D",
