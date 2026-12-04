@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11IvSupports(f))return G11IvPrompt(f,p);
         if(G11StSupports(f))return G11StPrompt(f,p);
         if(G11OgSupports(f))return G11OgPrompt(f,p);
         if(G11SgSupports(f))return G11SgPrompt(f,p);
@@ -523,6 +524,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11IvSupports(f))return G11IvSolve(f,p);
         if(G11StSupports(f))return G11StSolve(f,p);
         if(G11OgSupports(f))return G11OgSolve(f,p);
         if(G11SgSupports(f))return G11SgSolve(f,p);
@@ -549,6 +551,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11IvSupports(f))return G11IvVerify(f,p,raw);
         if(G11StSupports(f))return G11StVerify(f,p,raw);
         if(G11OgSupports(f))return G11OgVerify(f,p,raw);
         if(G11SgSupports(f))return G11SgVerify(f,p,raw);
@@ -1605,5 +1608,99 @@ internal static partial class UaeG11Unit3SystemsQuestions
             double arg=Math.PI*(m<3?m+1:m-2)/2.0;
             return E(3,t+a*(long)Math.Round(m<3?Math.Sin(arg):Math.Cos(arg)));
         }
+    }
+
+    private const string G11IvPrefix="uae.g11.unified.u09.l07.";
+    private static bool G11IvSupports(string? f)=>f is not null&&f.StartsWith(G11IvPrefix,StringComparison.Ordinal)&&f[G11IvPrefix.Length..] is "principal_exact_pair" or "principal_composition" or "cross_inverse_composition" or "symbolic_inverse_composition" or "inverse_graph_profile" or "viewing_angle_context" or "reciprocal_solution_set" or "inverse_identity" or "inverse_compound_angle" or "review_score_threshold" or "composition_domain_range";
+    private static string G11IvName(string f)=>f[G11IvPrefix.Length..];
+    private static readonly string[] G11IvNames=["arcsin","arccos","arctan"];
+    private static readonly string[] G11IvPlain=["sin","cos","tan"];
+    private static int G11IvAngle(int fn,int idx)=>fn==0?new[]{-90,-60,-45,-30,0,30,45,60,90}[idx%9]:fn==1?new[]{0,30,45,60,90,120,135,150,180}[idx%9]:new[]{-60,-45,-30,0,30,45,60}[idx%7];
+    private static int G11IvFold(int fn,int ang){int u=(ang%360+360)%360;return fn==0?(u<=90?u:u<=270?180-u:u-360):fn==1?(u<=180?u:360-u):((u+90)%180)-90;}
+    private static readonly string[] G11IvSymbol=["tan(arccos x)","csc(arccos x)","sin(arccos x)","cos(arcsin x)","csc(arcsin x)","sec(arcsin x)","cot(arccos x)","cot(arcsin x)","tan(arcsin x)"];
+    // Codes 1=1, 2=x, 3=sqrt(1-x²). Domains 1=[-1,1],2=(-1,1),3=[-1,1]\{0}.
+    private static (int N,int D,int R) G11IvSymbolAnswer(int j)=>j switch{0=>(3,2,3),1=>(1,3,2),2 or 3=>(3,1,1),4=>(1,2,3),5=>(1,3,2),6 or 8=>(2,3,2),_=>(3,2,3)};
+    private static int[] G11IvRoots(int m)=>m switch{0=>[90],1=>[0,360],2=>[180],3=>[],4=>[135,315],_=>[120,240]};
+    private static string G11IvPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],j=m%3,angle=G11IvAngle(j,a+b+t),u=G11GtAngles[(a+t)%16]+360*(m-2),sign=m%2==0?1:-1,h=m-2,k=b%5-2;
+        var q=G11GtPoint(a,b,m);var x=G11GtSquares(q.X,q.Y,q.R);var sp=G11GtSpecial(angle);string name=G11IvNames[j];
+        string arg=a%5==0&&j<2?"3/2":G11GtRender(sp[j]);
+        string expr=m switch{0=>$"sin(arctan({GeomRatio(q.Y,Math.Abs(q.X))}))",1=>$"cos(arctan({GeomRatio(q.Y,Math.Abs(q.X))}))",2=>$"cos(arcsin({G11GtRender(x[0])}))",3=>$"sin(arccos({G11GtRender(x[1])}))",4=>$"tan(arcsin({G11GtRender(x[0])}))",_=>$"cot(arccos({G11GtRender(x[1])}))"};
+        return G11IvName(f) switch{
+          "principal_exact_pair"=>$"أوجد {name}({arg})؛ أدخل القياس بالدرجات ثم معامل π بالراديان، أو N وحدها إذا غير معرّفة.",
+          "principal_composition"=>$"أوجد {name}({G11IvPlain[j]}({u}°))؛ أدخل الدرجات ثم معامل π، أو N وحدها إذا غير معرّفة.",
+          "cross_inverse_composition"=>$"أوجد {expr} بدقة.",
+          "symbolic_inverse_composition"=>$"بسّط {G11IvSymbol[(a+b+t)%9]} جبريًا بالصورة P/Q. رموز P,Q: 1=1، 2=x، 3=√(1−x²). رمز المجال: 1=[−1,1]، 2=(−1,1)، 3=[−1,1] عدا0. أدخل رموز البسط والمقام والمجال.",
+          "inverse_graph_profile"=>j<2?$"للدالة y={name}({a}(x−({h})))+({k})π، أدخل طرفي المجال ثم معاملي π لطرفي المدى بالترتيب.":$"للدالة y=arctan({a}(x−({h})))+({k})π، أدخل إحداثي x عند y={k}π، ثم معاملي π لخطي التقارب الأفقي.",
+          "inverse_identity"=>$"أوجد {G11IvPlain[j]}({name}({(m%2==0?a:-a)}/{a+b})) بدقة.",
+          "inverse_compound_angle"=>G11IvCompoundPrompt(a,b,m,t),
+          "review_score_threshold"=>$"اختباران متساويا الوزن من {a+b+20} سؤالًا لكل منهما. أجاب طالب عن {a+b} سؤالًا صحيحًا في الأول. كم سؤالًا صحيحًا يحتاج في الثاني ليصل مجموع الصحيح إلى {2*(a+b)+10} على الأقل؟",
+          "composition_domain_range"=>$"حدد مجال ومدى y={new[]{"cos(arctan x)","sin(arccos x)","arctan(sin x)","arcsin(cos x)","cos(arcsin x)","tan(arccos x)"}[m]}. رمز المجال: 1=ℝ،2=[−1,1]،3=[−1,1] عدا0. رمز المدى: 1=(0,1]،2=[0,1]،3=[−π/4,π/4]،4=[−π/2,π/2]،5=ℝ. أدخل رمزي المجال والمدى.",
+          "viewing_angle_context"=>$"أسفل شاشة على ارتفاع {a} وأعلاها {a+b} فوق مستوى العين. احسب المسافة الأفقية التي تعطي أكبر زاوية رؤية، ثم الزاوية بالدرجات، كلاهما لأقرب جزء من مائة.",
+          _=>$"حل {new[]{"csc θ=1","sec θ=1","sec θ=−1","csc θ=1/3","cot θ=−1","sec θ=−2"}[m]} في [0,2π]. أدخل عدد الحلول ثم معاملات π لجميع الحلول مرتبة، أو 0 إن لم يوجد حل."};
+    }
+    private static (long N,long D,long S) G11IvCross(int a,int b,int m)
+    {
+        var q=G11GtPoint(a,b,m);long xx=q.X*q.X,yy=q.Y*q.Y,rr=q.R;
+        return m switch{0=>(yy,rr,q.Y),1=>(xx,rr,1),2=>(xx,rr,1),3=>(yy,rr,1),4=>(yy,xx,q.Y),_=>(xx,yy,q.X)};
+    }
+    private static string G11IvSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],j=m%3,angle=G11IvAngle(j,a+b+t),u=G11GtAngles[(a+t)%16]+360*(m-2),h=m-2,k=b%5-2;
+        string Q(long n,long d)=>UaeG10TrigScalar.Rational(n,d);int v=G11IvFold(j,u);var s=G11IvSymbolAnswer((a+b+t)%9);
+        double d0=Math.Sqrt(a*(a+b));var roots=G11IvRoots(m);
+        return G11IvName(f) switch{
+          "principal_exact_pair"=>a%5==0&&j<2?"N":$"{angle},{Q(angle,180)}",
+          "principal_composition"=>j==2&&(u%180+180)%180==90?"N":$"{v},{Q(v,180)}",
+          "cross_inverse_composition"=>G11GtRender(G11IvCross(a,b,m)),
+          "symbolic_inverse_composition"=>$"{s.N},{s.D},{s.R}",
+          "inverse_graph_profile"=>j==0?$"{Q(h*a-1,a)},{Q(h*a+1,a)},{Q(2*k-1,2)},{Q(2*k+1,2)}":j==1?$"{Q(h*a-1,a)},{Q(h*a+1,a)},{k},{k+1}":$"{h},{Q(2*k-1,2)},{Q(2*k+1,2)}",
+          "inverse_identity"=>Q(m%2==0?a:-a,a+b),
+          "inverse_compound_angle"=>G11IvCompoundAnswer(a,b,m,t),
+          "review_score_threshold"=>(a+b+10).ToString(CultureInfo.InvariantCulture),
+          "composition_domain_range"=>new[]{"1,1","2,2","1,3","1,4","2,2","3,5"}[m],
+          "viewing_angle_context"=>G11RtRounded(d0)+","+G11RtRounded((Math.Atan((a+b)/d0)-Math.Atan(a/d0))*180/Math.PI),
+          _=>roots.Length.ToString(CultureInfo.InvariantCulture)+(roots.Length==0?"":","+string.Join(",",roots.Select(r=>Q(r,180))))};
+    }
+    private static bool G11IvVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],j=m%3,angle=G11IvAngle(j,a+b+t),u=G11GtAngles[(a+t)%16]+360*(m-2),h=m-2,k=b%5-2;var z=G11RtSlots(raw);
+        bool E(int i,long n,long d=1)=>i<z.Length&&UaeG10TrigScalar.Matches(n,d,z[i]);
+        bool N()=>z.Length==1&&z[0].Trim().Equals("N",StringComparison.OrdinalIgnoreCase);
+        switch(G11IvName(f)){
+          case "principal_exact_pair":return a%5==0&&j<2?N():z.Length==2&&E(0,angle)&&E(1,angle,180);
+          case "principal_composition":
+            if(j==2&&(u%180+180)%180==90)return N();
+            double r=u*Math.PI/180,rad=j==0?Math.Asin(Math.Sin(r)):j==1?Math.Acos(Math.Cos(r)):Math.Atan(Math.Tan(r));
+            int deg=(int)Math.Round(rad*180/Math.PI);return z.Length==2&&E(0,deg)&&E(1,deg,180);
+          case "cross_inverse_composition":return z.Length==1&&G11GtMatch(z[0],G11IvCross(a,b,m));
+          case "symbolic_inverse_composition":var s=G11IvSymbolAnswer((a+b+t)%9);return z.Length==3&&E(0,s.N)&&E(1,s.D)&&E(2,s.R);
+          case "inverse_graph_profile":return j==2?z.Length==3&&E(0,h)&&E(1,2*k-1,2)&&E(2,2*k+1,2):z.Length==4&&E(0,h*a-1,a)&&E(1,h*a+1,a)&&(j==0?E(2,2*k-1,2)&&E(3,2*k+1,2):E(2,k)&&E(3,k+1));
+          case "inverse_identity":return z.Length==1&&E(0,m%2==0?a:-a,a+b);
+          case "inverse_compound_angle":return G11IvCompoundCheck(a,b,m,t,z);
+          case "review_score_threshold":return z.Length==1&&E(0,2*(a+b)+10-(a+b));
+          case "composition_domain_range":return z.Length==2&&E(0,new[]{1,2,1,1,2,3}[m])&&E(1,new[]{1,2,3,4,2,5}[m]);
+          case "viewing_angle_context":double d=Math.Sqrt(a*(a+b));return z.Length==2&&G11RtRoundMatches(z[0],d)&&G11RtRoundMatches(z[1],Math.Atan(b*d/(d*d+a*(a+b)))*180/Math.PI);
+          default:var roots=G11IvRoots(m);return z.Length==roots.Length+1&&E(0,roots.Length)&&roots.Select((v,i)=>E(i+1,v,180)).All(ok=>ok);
+        }
+    }
+
+    private static string G11IvCompoundPrompt(int a,int b,int m,int t)
+    {
+        int sg=t%2==0?1:-1,ss=a%2==0?1:-1;
+        string n=m%2==0?"sin":"cos";
+        return $"أوجد {n}(arctan({sg})+arcsin({ss}/2)) بدقة بالصورة U√2+V√6. أدخل U,V.";
+    }
+    private static string G11IvCompoundAnswer(int a,int b,int m,int t)
+    {
+        int sg=t%2==0?1:-1,ss=a%2==0?1:-1;
+        return m%2==0?UaeG10TrigScalar.Rational(ss,4)+","+UaeG10TrigScalar.Rational(sg,4):UaeG10TrigScalar.Rational(-sg*ss,4)+",1/4";
+    }
+    private static bool G11IvCompoundCheck(int a,int b,int m,int t,string[] z)
+    {
+        if(z.Length!=2||!LogPropParse(z[0],out long n0,out long d0)||!LogPropParse(z[1],out long n1,out long d1)||d0<=0||d1<=0)return false;
+        int sg=t%2==0?1:-1,ss=a%2==0?1:-1;
+        return m%2==0?UaeG10TrigScalar.Matches(ss,4,z[0])&&UaeG10TrigScalar.Matches(sg,4,z[1]):UaeG10TrigScalar.Matches(-sg*ss,4,z[0])&&UaeG10TrigScalar.Matches(1,4,z[1]);
     }
 }
