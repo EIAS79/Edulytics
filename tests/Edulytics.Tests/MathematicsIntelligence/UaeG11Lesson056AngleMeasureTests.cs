@@ -16,6 +16,15 @@ public sealed class UaeG11Lesson056AngleMeasureTests
     [InlineData("uae.g11.unified.u09.l01.complement_supplement")]
     [InlineData("uae.g11.unified.u09.l01.review_normal_manufacturing")]
 
+    [InlineData("uae.g11.unified.u09.l01.quadrant_axes")]
+    [InlineData("uae.g11.unified.u09.l01.radian_complement_supplement")]
+    [InlineData("uae.g11.unified.u09.l01.compound_arc_sector")]
+    [InlineData("uae.g11.unified.u09.l01.clock_and_motion_context")]
+    [InlineData("uae.g11.unified.u09.l01.review_cancel_quadratic_linear")]
+    [InlineData("uae.g11.unified.u09.l01.review_growth_cost")]
+    [InlineData("uae.g11.unified.u09.l01.review_reciprocal_trig")]
+    [InlineData("uae.g11.unified.u09.l01.review_exponential_rate")]
+    [InlineData("uae.g11.unified.u09.l01.vertical_line")]
     public void CandidateFamiliesGenerateAndVerify(string family)
     {
         Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family),family);
