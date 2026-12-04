@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair;
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11ElSupports(f))return G11ElPrompt(f,p);
         if(G11RtExtra(f))return G11RtExtraPrompt(f,p);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
         if(f==G11RtSix)
@@ -510,6 +511,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11ElSupports(f))return G11ElSolve(f,p);
         if(G11RtExtra(f))return G11RtExtraSolve(f,p);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
         if(f==G11RtSix)return string.Join(",",G11RtRatioSquares(a*a,b*b*(m%2==0?1:2)).Select(r=>GeomRadical(r.N,r.D)));
@@ -523,6 +525,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11ElSupports(f))return G11ElVerify(f,p,raw);
         if(G11RtExtra(f))return G11RtExtraVerify(f,p,raw);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
         if(f==G11RtSix)
@@ -766,5 +769,52 @@ internal static partial class UaeG11Unit3SystemsQuestions
         double total=b*(2*a+2*Math.Sqrt(a*a+(a*s/c)*(a*s/c)))/100;
         double[] expected=m switch{0=>[total,Math.Ceiling(total-1e-10),6*Math.Ceiling(total-1e-10)],1=>[a*c*c/(s*s),Math.Sqrt(a*a+(a*c/s)*(a*c/s))],3=>[a*a*c/s],4=>[a*(v-u),Math.Sqrt(a*a+(a*v)*(a*v))-Math.Sqrt(a*a+(a*u)*(a*u))],_=>[Math.Sqrt(a*a+(a*v)*(a*v)),a*(v-u)]};
         return slots.Length==expected.Length&&slots.Select((v0,i)=>G11RtRoundMatches(v0,expected[i])).All(v0=>v0);
+    }
+
+    private const string G11ElSight="uae.g11.unified.u08.l05.line_of_sight_context",G11ElCentroid="uae.g11.unified.u08.l05.centroid_coordinates_exact";
+    private static bool G11ElSupports(string? f)=>f is G11ElSight or G11ElCentroid;
+    private static string G11ElPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],lo=20+t%20,hi=lo+15;
+        if(f==G11ElCentroid)return $"مثلث رؤوسه ({a-10},{b-10})، ({a-7},{b-10})، ({a+m-13},{b-10+t%7+1}). أوجد إحداثيي مركز المثلث بدقة، مفصولين بفاصلة.";
+        string eye=(b/10.0).ToString("F1",CultureInfo.InvariantCulture),round=" قرّب القيم لأقرب جزء من مائة، وافصل المطلوبات بفاصلة.";
+        return m switch{
+            0=>$"ارتفاع برج {a+5} م، عين الراصد على ارتفاع {eye} م، زاوية ارتفاع القمة {t}°. أوجد البعد الأفقي."+round,
+            1=>$"موضعان على الجهة نفسها من هدف رأسي، بينهما {a} م، زاويتا الارتفاع من الأبعد {lo}° والأقرب {hi}°، وارتفاع العين {eye} م. أوجد {(t%2==0?"ارتفاع الهدف عن الأرض":"طول خط النظر من الموضع الأبعد")}."+round,
+            2=>$"مسار مستقيم يصنع زاوية {t}° مع الأرض، يبعد عن حاجز ارتفاعه {b} م مسافة أفقية {a} م. أوجد ارتفاع المسار عند الحاجز ثم قارن الارتفاع بارتفاع الحاجز باستخدام < أو = أو >."+round,
+            3=>$"فنارتان بين قاعدتيهما {2*(a+b)} م، ارتفاعاهما {a} و{b} م، وزاويتا انخفاض شعاعيهما {lo}° و{hi}° باتجاه الأخرى. أوجد بعد نقطتي التقاطع عن قاعدة كل منهما، ثم رقم الشعاع الأقرب إلى منتصف المسافة (1 أو 2 أو 0 للتساوي)."+round,
+            4=>$"هدف مركزه على ارتفاع 3 م، يبعد أفقيًا {a+b+3} م عن نقطتي رصد ارتفاعهما {((3+a/10.0).ToString("F1",CultureInfo.InvariantCulture))} و{((3-b/10.0).ToString("F1",CultureInfo.InvariantCulture))} م. أوجد زاوية الانخفاض من الأولى ثم الارتفاع من الثانية بالدرجات."+round,
+            _=>$"عامل على عمود ارتفاعه {a} م، وزميل على الأرض على بعد {b} م إلى يساره، وشاحنة إلى يمينه. زاوية الارتفاع من الشاحنة {t}°. أوجد المسافة بين الزميل والشاحنة."+round};
+    }
+    private static string G11ElPromptSign(double v)=>Math.Abs(v)<1e-10?"=":v<0?"<":">";
+    private static string G11ElSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];double u=t*Math.PI/180,lo=(20+t%20)*Math.PI/180,hi=(35+t%20)*Math.PI/180;
+        if(f==G11ElCentroid)return GeomRatio(3*a+m-30,3)+","+GeomRatio(3*b-30+t%7+1,3);
+        double x=a*Math.Tan(lo)/(Math.Tan(hi)-Math.Tan(lo)),h=x*Math.Tan(hi),d1=a/Math.Tan(lo),d2=b/Math.Tan(hi);
+        return m switch{
+            0=>G11RtRounded((a+5-b/10.0)/Math.Tan(u)),
+            1=>G11RtRounded(t%2==0?h+b/10.0:(x+a)/Math.Cos(lo)),
+            2=>G11RtRounded(a*Math.Tan(u))+","+G11ElPromptSign(a*Math.Tan(u)-b),
+            3=>G11RtRounded(d1)+","+G11RtRounded(d2)+","+(Math.Abs(Math.Abs(d1-a-b)-Math.Abs(d2-a-b))<1e-10?"0":Math.Abs(d1-a-b)<Math.Abs(d2-a-b)?"1":"2"),
+            4=>G11RtRounded(Math.Atan2(a/10.0,a+b+3)*180/Math.PI)+","+G11RtRounded(Math.Atan2(b/10.0,a+b+3)*180/Math.PI),
+            _=>G11RtRounded(b+a/Math.Tan(u))};
+    }
+    private static bool G11ElVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];var z=G11RtSlots(raw);
+        if(f==G11ElCentroid)
+        {
+            if(z.Length!=2||!LogPropParse(z[0],out long x,out long dx)||!LogPropParse(z[1],out long y,out long dy)||dx<=0||dy<=0)return false;
+            return (BigInteger)3*x==(BigInteger)(3*a+m-30)*dx&&(BigInteger)3*y==(BigInteger)(3*b-30+t%7+1)*dy;
+        }
+        double u=t*Math.PI/180,lo=(20+t%20)*Math.PI/180,hi=(35+t%20)*Math.PI/180;
+        double l=Math.Sin(lo)/Math.Cos(lo),r=Math.Sin(hi)/Math.Cos(hi),v=Math.Sin(u)/Math.Cos(u);
+        if(m==0)return G11RtRoundMatches(raw,(a+5-b/10.0)/v);
+        if(m==1){double h=a*l*r/(r-l);return G11RtRoundMatches(raw,t%2==0?h+b/10.0:h/Math.Sin(lo));}
+        if(m==2)return z.Length==2&&G11RtRoundMatches(z[0],a*v)&&z[1]==G11ElPromptSign(a*v-b);
+        if(m==3){double d=a/l,e=b/r,da=Math.Abs(d-a-b),db=Math.Abs(e-a-b);return z.Length==3&&G11RtRoundMatches(z[0],d)&&G11RtRoundMatches(z[1],e)&&z[2]==(Math.Abs(da-db)<1e-10?"0":da<db?"1":"2");}
+        if(m==4)return z.Length==2&&G11RtRoundMatches(z[0],Math.Atan((a/10.0)/(a+b+3))*180/Math.PI)&&G11RtRoundMatches(z[1],Math.Atan((b/10.0)/(a+b+3))*180/Math.PI);
+        return G11RtRoundMatches(raw,b+a*Math.Cos(u)/Math.Sin(u));
     }
 }
