@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PdSupports(f))return G11PdPrompt(f,p);
         if(G11GtMoreSupports(f))return G11GtMorePrompt(f,p);
         if(G11GtSupports(f))return G11GtPrompt(f,p);
         if(G11AmFinalSupports(f))return G11AmFinalPrompt(f,p);
@@ -519,6 +520,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PdSupports(f))return G11PdSolve(f,p);
         if(G11GtMoreSupports(f))return G11GtMoreSolve(f,p);
         if(G11GtSupports(f))return G11GtSolve(f,p);
         if(G11AmFinalSupports(f))return G11AmFinalSolve(f,p);
@@ -541,6 +543,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11PdSupports(f))return G11PdVerify(f,p,raw);
         if(G11GtMoreSupports(f))return G11GtMoreVerify(f,p,raw);
         if(G11GtSupports(f))return G11GtVerify(f,p,raw);
         if(G11AmFinalSupports(f))return G11AmFinalVerify(f,p,raw);
@@ -1340,5 +1343,78 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         var q=G11GtPoint(b,a,m);
         return string.Join(",",G11GtSquares(q.X,q.Y,q.R).Select(G11GtRender));
+    }
+
+    private const string G11PdPrefix="uae.g11.unified.u09.l03.";
+    private static bool G11PdSupports(string? f)=>f is not null&&f.StartsWith(G11PdPrefix,StringComparison.Ordinal)&&f[G11PdPrefix.Length..] is "unit_circle_pair" or "period_from_rate" or "exact_sin_cos_combination" or "unit_circle_inverse_angle" or "review_binomial_probability" or "review_distinct_mean_max" or "review_nonlinear_system" or "review_absolute_complex_fraction";
+    private static string G11PdName(string f)=>f[G11PdPrefix.Length..];
+    private static long G11PdPow(long a,int n){long r=1;for(int i=0;i<n;i++)r*=a;return r;}
+    private static long G11PdChoose(int n,int k){long r=1;for(int i=1;i<=k;i++)r=r*(n-i+1)/i;return r;}
+    private static string G11PdPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],u=G11GtAngles[(a+b+t)%16],n=4+t%5,k=1+b%(n-1),c=2*b-1;
+        var q=G11GtPoint(a,b,m);var x=G11GtSquares(q.X,q.Y,q.R);var sp=G11GtSpecial(u);
+        string expr=m switch{0=>$"{a}cos45°−{b}cos30°",1=>t%2==0?$"{a}sin30°sin60°":$"{a}cos45°cos210°",2=>$"{a}sin240°−{b}cos330°",3=>t%2==0?$"cos(−120°)+({a}/{b})sin540°":"cos270°·sin270°",4=>$"{a}(sin45°)²+{b}(cos45°)²",_=>$"{a}cos30°cos150°/sin315°"};
+        return G11PdName(f) switch{
+          "unit_circle_pair"=>$"النقطة P=({G11GtRender(x[1])},{G11GtRender(x[0])}) على دائرة الوحدة. أوجد cosθ ثم sinθ بدقة.",
+          "period_from_rate"=>m%3 switch{0=>$"عجلة تدور {a} دورة/ثانية. أوجد الفترة بالثواني بدقة.",1=>$"عجلة تدور {a} دورة/دقيقة. أوجد الفترة بالثواني بدقة.",_=>$"أرجوحة تستغرق {b}/2 ثانية من أعلى نقطة عند أحد الطرفين إلى أدنى نقطة. أوجد زمن الذهاب والعودة إلى الطرف نفسه، ثم فترة الارتفاع بالثواني."},
+          "exact_sin_cos_combination"=>$"أوجد القيمة الدقيقة لـ {expr} بالصورة U+V√2+W√3+Z√6. أدخل U,V,W,Z بالترتيب (أصفار عند غياب الحدود).",
+          "unit_circle_inverse_angle"=>$"النقطة P=({G11GtRender(sp[1])},{G11GtRender(sp[0])}) على دائرة الوحدة. أوجد θ بالدرجات في {(m%2==0?"[0,360)":"[-360,0)")}.",
+          "review_binomial_probability"=>m%3 switch{0=>$"عدد المحاولات المستقلة {n} واحتمال النجاح {a}/{a+b}. أوجد احتمال فشل {k} محاولات بالضبط، في صورة كسر دقيق.",1=>$"عدد المحاولات المستقلة {n} واحتمال النجاح {a}/{a+b}. أوجد احتمال {k} نجاحات على الأقل، في صورة كسر دقيق.",_=>$"عدد المحاولات {n} واحتمال النجاح {a}/{a+b}. أوجد العدد المتوقع للنجاحات بدقة."},
+          "review_distinct_mean_max"=>$"متوسط ثلاثة أعداد صحيحة موجبة مختلفة {a+b}. أوجد أكبر قيمة ممكنة لأحدها.",
+          "review_nonlinear_system"=>m%2==0?$"حل النظام y=x+{t} وy=x²+({a-b+1})x+({t-a*b}). أدخل x,y لكل حل بالترتيب التصاعدي لـ x.":$"حل {c}x+y²={c*b} و{c}x²+y²={c*b*b}. أدخل x,y لكل حل مرتبًا حسب x ثم y.",
+          _=>$"بسّط {a+t}/|{t}−{t*a+(m%2==0?b:-b)}/{a}| بدقة."};
+    }
+    private static string G11PdSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],u=G11GtAngles[(a+b+t)%16],n=4+t%5,k=1+b%(n-1),c=2*b-1;
+        var q=G11GtPoint(a,b,m);var x=G11GtSquares(q.X,q.Y,q.R);string Q(long v,long w)=>UaeG10TrigScalar.Rational(v,w);
+        long Weight(int i)=>G11PdChoose(n,i)*G11PdPow(a,i)*G11PdPow(b,n-i);
+        return G11PdName(f) switch{
+          "unit_circle_pair"=>G11GtRender(x[1])+","+G11GtRender(x[0]),
+          "period_from_rate"=>m%3 switch{0=>Q(1,a),1=>Q(60,a),_=>$"{2*b},{b}"},
+          "exact_sin_cos_combination"=>m switch{0=>"0,"+Q(a,2)+","+Q(-b,2)+",0",1=>t%2==0?"0,0,"+Q(a,4)+",0":"0,0,0,"+Q(-a,4),2=>"0,0,"+Q(-a-b,2)+",0",3=>t%2==0?"-1/2,0,0,0":"0,0,0,0",4=>Q(a+b,2)+",0,0,0",_=>"0,"+Q(3*a,4)+",0,0"},
+          "unit_circle_inverse_angle"=>(m%2==0?u:u-360).ToString(CultureInfo.InvariantCulture),
+          "review_binomial_probability"=>m%3 switch{0=>Q(Weight(n-k),G11PdPow(a+b,n)),1=>Q(Enumerable.Range(k,n-k+1).Sum(Weight),G11PdPow(a+b,n)),_=>Q(n*a,a+b)},
+          "review_distinct_mean_max"=>(3*(a+b)-3).ToString(CultureInfo.InvariantCulture),
+          "review_nonlinear_system"=>m%2==0?$"{-a},{t-a},{b},{t+b}":$"{1-b},{-c},{1-b},{c},{b},0",
+          _=>Q((a+t)*a,b)};
+    }
+    private static bool G11PdVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],u=G11GtAngles[(a+b+t)%16],n=4+t%5,k=1+b%(n-1),c=2*b-1;
+        var q=G11GtPoint(a,b,m);var x=G11GtSquares(q.X,q.Y,q.R);var z=G11RtSlots(raw);
+        bool E(int i,long v,long w=1)=>i<z.Length&&UaeG10TrigScalar.Matches(v,w,z[i]);
+        switch(G11PdName(f)){
+          case "unit_circle_pair":return z.Length==2&&G11GtMatch(z[0],x[1])&&G11GtMatch(z[1],x[0]);
+          case "period_from_rate":return m%3 switch{0=>z.Length==1&&E(0,1,a),1=>z.Length==1&&E(0,60,a),_=>z.Length==2&&E(0,4*b,2)&&E(1,2*b,2)};
+          case "exact_sin_cos_combination":
+            if(z.Length!=4)return false;
+            return m switch{0=>E(0,0)&&E(1,a,2)&&E(2,-b,2)&&E(3,0),1=>E(0,0)&&E(1,0)&&(t%2==0?E(2,a,4)&&E(3,0):E(2,0)&&E(3,-a,4)),2=>E(0,0)&&E(1,0)&&E(2,-(a+b),2)&&E(3,0),3=>E(0,t%2==0?-1:0,2)&&E(1,0)&&E(2,0)&&E(3,0),4=>E(0,a+b,2)&&E(1,0)&&E(2,0)&&E(3,0),_=>E(0,0)&&E(1,3*a,4)&&E(2,0)&&E(3,0)};
+          case "unit_circle_inverse_angle":
+            if(z.Length!=1||!LogPropParse(z[0],out long an,out long ad)||ad<=0||an%ad!=0)return false;
+            double v=an/(double)ad,rad=Math.PI/180;
+            return (m%2==0?v>=0&&v<360:v>=-360&&v<0)&&Math.Abs(Math.Sin(v*rad)-Math.Sin(u*rad))<1e-10&&Math.Abs(Math.Cos(v*rad)-Math.Cos(u*rad))<1e-10;
+          case "review_binomial_probability":
+            if(z.Length!=1)return false;
+            // Independent weighted Pascal recurrence, not a call to the answer generator.
+            long[] w=new long[n+1];w[0]=1;
+            for(int j=1;j<=n;j++)for(int i=j;i>=0;i--)w[i]=(i>0?w[i-1]*a:0)+w[i]*b;
+            long total=w.Sum();
+            return m%3 switch{0=>E(0,w[n-k],total),1=>E(0,w.Skip(k).Sum(),total),_=>E(0,w.Select((z0,i)=>z0*i).Sum(),total)};
+          case "review_distinct_mean_max":return z.Length==1&&E(0,3L*(a+b)-1-2);
+          case "review_nonlinear_system":
+            if(z.Length!=(m%2==0?4:6))return false;
+            long[] vs=new long[z.Length];
+            for(int j=0;j<z.Length;j++){if(!LogPropParse(z[j],out long vn,out long vd)||vd<=0||vn%vd!=0)return false;vs[j]=vn/vd;if(vs[j] is <-100000 or >100000)return false;}
+            for(int j=0;j<vs.Length;j+=2){
+                long xx=vs[j],yy=vs[j+1];
+                if(j>0&&(xx<vs[j-2]||xx==vs[j-2]&&yy<=vs[j-1]))return false;
+                if(m%2==0){if(yy!=xx+t||yy!=xx*xx+(a-b+1)*xx+t-a*b)return false;}
+                else if(c*xx+yy*yy!=c*b||c*xx*xx+yy*yy!=c*b*b)return false;
+            }
+            return true;
+          default:return z.Length==1&&E(0,(a+t)*a,Math.Abs(t*a-(t*a+(m%2==0?b:-b))));
+        }
     }
 }
