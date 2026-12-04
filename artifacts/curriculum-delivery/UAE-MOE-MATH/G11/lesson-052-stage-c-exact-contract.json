@@ -21,7 +21,11 @@
     "uae.g11.unified.u08.l04.symbolic_right_triangle_system",
     "uae.g11.unified.u08.l04.midpoint_two_angles",
     "uae.g11.unified.u08.l04.extreme_acute_ratio",
-    "uae.g11.unified.u08.l04.vertical_observation"
+    "uae.g11.unified.u08.l04.vertical_observation",
+    "uae.g11.unified.u08.l04.right_triangle_context_outputs",
+    "uae.g11.unified.u08.l04.special_triangle_algebra",
+    "uae.g11.unified.u08.l04.six_ratios_missing_side",
+    "uae.g11.unified.u08.l04.two_selected_ratios"
   ],
   "implementedFamilies": [
     {
@@ -35,8 +39,6 @@
         "G11-052-M4-229-VOC-Q2-ACTION-1",
         "G11-052-G3-163-VOC-Q5-ACTION-1",
         "G11-052-G5-74-VOC-Q5-ACTION-1",
-        "G11-052-T1-59-RECIP-LAB-ACTION-2",
-        "G11-052-T1-59-RECIP-LAB-ACTION-3",
         "G11-052-T1-59-RECIP-Q1-ACTION-1",
         "G11-052-T1-59-RECIP-Q1-ACTION-2",
         "G11-052-T1-59-RECIP-Q1-ACTION-3",
@@ -79,18 +81,6 @@
         "G11-052-M1-164-Q6-ACTION-4",
         "G11-052-M1-164-Q6-ACTION-5",
         "G11-052-M1-164-Q6-ACTION-6",
-        "G11-052-M1-164-Q7-ACTION-1",
-        "G11-052-M1-164-Q7-ACTION-2",
-        "G11-052-M1-164-Q7-ACTION-3",
-        "G11-052-M1-164-Q7-ACTION-4",
-        "G11-052-M1-164-Q7-ACTION-5",
-        "G11-052-M1-164-Q7-ACTION-6",
-        "G11-052-M1-164-Q8-ACTION-1",
-        "G11-052-M1-164-Q8-ACTION-2",
-        "G11-052-M1-164-Q8-ACTION-3",
-        "G11-052-M1-164-Q8-ACTION-4",
-        "G11-052-M1-164-Q8-ACTION-5",
-        "G11-052-M1-164-Q8-ACTION-6",
         "G11-052-M4-164-Q1-ACTION-1",
         "G11-052-M4-164-Q1-ACTION-2",
         "G11-052-M4-164-Q1-ACTION-3",
@@ -127,18 +117,6 @@
         "G11-052-M4-164-Q6-ACTION-4",
         "G11-052-M4-164-Q6-ACTION-5",
         "G11-052-M4-164-Q6-ACTION-6",
-        "G11-052-M4-164-Q7-ACTION-1",
-        "G11-052-M4-164-Q7-ACTION-2",
-        "G11-052-M4-164-Q7-ACTION-3",
-        "G11-052-M4-164-Q7-ACTION-4",
-        "G11-052-M4-164-Q7-ACTION-5",
-        "G11-052-M4-164-Q7-ACTION-6",
-        "G11-052-M4-164-Q8-ACTION-1",
-        "G11-052-M4-164-Q8-ACTION-2",
-        "G11-052-M4-164-Q8-ACTION-3",
-        "G11-052-M4-164-Q8-ACTION-4",
-        "G11-052-M4-164-Q8-ACTION-5",
-        "G11-052-M4-164-Q8-ACTION-6",
         "G11-052-M1-230-STUDY-Q11-ACTION-1",
         "G11-052-M1-230-STUDY-Q11-ACTION-2",
         "G11-052-M1-230-STUDY-Q11-ACTION-3",
@@ -171,18 +149,6 @@
         "G11-052-G3-93-G1-ACTION-4",
         "G11-052-G3-93-G1-ACTION-5",
         "G11-052-G3-93-G1-ACTION-6",
-        "G11-052-G3-98-Q1-ACTION-1",
-        "G11-052-G3-98-Q1-ACTION-2",
-        "G11-052-G3-98-Q1-ACTION-3",
-        "G11-052-G3-98-Q1-ACTION-4",
-        "G11-052-G3-98-Q1-ACTION-5",
-        "G11-052-G3-98-Q1-ACTION-6",
-        "G11-052-G3-98-Q2-ACTION-1",
-        "G11-052-G3-98-Q2-ACTION-2",
-        "G11-052-G3-98-Q2-ACTION-3",
-        "G11-052-G3-98-Q2-ACTION-4",
-        "G11-052-G3-98-Q2-ACTION-5",
-        "G11-052-G3-98-Q2-ACTION-6",
         "G11-052-G3-98-Q13-ACTION-1",
         "G11-052-G3-98-Q13-ACTION-2",
         "G11-052-G3-98-Q13-ACTION-3",
@@ -195,18 +161,6 @@
         "G11-052-G3-98-Q14-ACTION-4",
         "G11-052-G3-98-Q14-ACTION-5",
         "G11-052-G3-98-Q14-ACTION-6",
-        "G11-052-G3-98-Q15-ACTION-1",
-        "G11-052-G3-98-Q15-ACTION-2",
-        "G11-052-G3-98-Q15-ACTION-3",
-        "G11-052-G3-98-Q15-ACTION-4",
-        "G11-052-G3-98-Q15-ACTION-5",
-        "G11-052-G3-98-Q15-ACTION-6",
-        "G11-052-G3-98-Q16-ACTION-1",
-        "G11-052-G3-98-Q16-ACTION-2",
-        "G11-052-G3-98-Q16-ACTION-3",
-        "G11-052-G3-98-Q16-ACTION-4",
-        "G11-052-G3-98-Q16-ACTION-5",
-        "G11-052-G3-98-Q16-ACTION-6",
         "G11-052-G5-5-E1-ACTION-1",
         "G11-052-G5-5-E1-ACTION-2",
         "G11-052-G5-5-E1-ACTION-3",
@@ -219,18 +173,6 @@
         "G11-052-G5-5-G1-ACTION-4",
         "G11-052-G5-5-G1-ACTION-5",
         "G11-052-G5-5-G1-ACTION-6",
-        "G11-052-G5-10-Q1-ACTION-1",
-        "G11-052-G5-10-Q1-ACTION-2",
-        "G11-052-G5-10-Q1-ACTION-3",
-        "G11-052-G5-10-Q1-ACTION-4",
-        "G11-052-G5-10-Q1-ACTION-5",
-        "G11-052-G5-10-Q1-ACTION-6",
-        "G11-052-G5-10-Q2-ACTION-1",
-        "G11-052-G5-10-Q2-ACTION-2",
-        "G11-052-G5-10-Q2-ACTION-3",
-        "G11-052-G5-10-Q2-ACTION-4",
-        "G11-052-G5-10-Q2-ACTION-5",
-        "G11-052-G5-10-Q2-ACTION-6",
         "G11-052-G5-10-Q13-ACTION-1",
         "G11-052-G5-10-Q13-ACTION-2",
         "G11-052-G5-10-Q13-ACTION-3",
@@ -243,18 +185,6 @@
         "G11-052-G5-10-Q14-ACTION-4",
         "G11-052-G5-10-Q14-ACTION-5",
         "G11-052-G5-10-Q14-ACTION-6",
-        "G11-052-G5-10-Q15-ACTION-1",
-        "G11-052-G5-10-Q15-ACTION-2",
-        "G11-052-G5-10-Q15-ACTION-3",
-        "G11-052-G5-10-Q15-ACTION-4",
-        "G11-052-G5-10-Q15-ACTION-5",
-        "G11-052-G5-10-Q15-ACTION-6",
-        "G11-052-G5-10-Q16-ACTION-1",
-        "G11-052-G5-10-Q16-ACTION-2",
-        "G11-052-G5-10-Q16-ACTION-3",
-        "G11-052-G5-10-Q16-ACTION-4",
-        "G11-052-G5-10-Q16-ACTION-5",
-        "G11-052-G5-10-Q16-ACTION-6",
         "G11-052-M1-158-E1-ACTION-1",
         "G11-052-M1-158-E1-ACTION-2",
         "G11-052-M1-158-E1-ACTION-3",
@@ -292,7 +222,27 @@
         "G11-052-M4-158-G1B-ACTION-5",
         "G11-052-M4-158-G1B-ACTION-6"
       ],
-      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation."
+      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
@@ -315,8 +265,6 @@
         "G11-052-T1-55-Q33-ACTION-1",
         "G11-052-T1-55-Q34-ACTION-1",
         "G11-052-T1-55-Q35-ACTION-1",
-        "G11-052-T1-56-Q50-ACTION-1",
-        "G11-052-T1-56-Q50-ACTION-2",
         "G11-052-M1-159-E3-ACTION-1",
         "G11-052-M1-159-G3A-ACTION-1",
         "G11-052-M1-159-G3B-ACTION-1",
@@ -456,16 +404,38 @@
         "G11-052-M4-234-Q2-ACTION-6",
         "G11-052-M1-164-Q28-ACTION-2",
         "G11-052-M1-164-Q29-ACTION-2",
+        "G11-052-M1-165-Q41-ACTION-1",
         "G11-052-M1-165-Q41-ACTION-2",
         "G11-052-M1-165-Q42-ACTION-2",
         "G11-052-M4-164-Q28-ACTION-2",
         "G11-052-M4-164-Q29-ACTION-2",
+        "G11-052-M4-165-Q41-ACTION-1",
         "G11-052-M4-165-Q41-ACTION-2",
         "G11-052-M4-165-Q42-ACTION-2",
         "G11-052-M1-233-Q75-ACTION-1",
         "G11-052-M4-233-Q75-ACTION-1"
       ],
-      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation."
+      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.solve_right_triangle_rounded",
@@ -474,11 +444,72 @@
       "renderer": "StructuredEntry",
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "sourceActionIds": [
+        "G11-052-G3-164-REV-Q10-ACTION-1",
+        "G11-052-G5-75-REV-Q10-ACTION-1",
         "G11-052-T1-53-E5-ACTION-1",
         "G11-052-T1-53-E5-ACTION-2",
-        "G11-052-T1-53-E5-ACTION-3"
+        "G11-052-T1-53-E5-ACTION-3",
+        "G11-052-T1-53-G5B-ACTION-1",
+        "G11-052-T1-53-G5B-ACTION-2",
+        "G11-052-T1-53-G5B-ACTION-3",
+        "G11-052-T1-56-Q43-ACTION-1",
+        "G11-052-T1-56-Q43-ACTION-2",
+        "G11-052-T1-56-Q43-ACTION-3",
+        "G11-052-T1-60-MID-Q21-ACTION-1",
+        "G11-052-T1-60-MID-Q21-ACTION-2",
+        "G11-052-T1-60-MID-Q21-ACTION-3",
+        "G11-052-M1-163-E8b-ACTION-1",
+        "G11-052-M1-163-E8b-ACTION-2",
+        "G11-052-M1-163-E8b-ACTION-3",
+        "G11-052-M1-165-Q49-ACTION-1",
+        "G11-052-M1-165-Q49-ACTION-2",
+        "G11-052-M1-165-Q49-ACTION-3",
+        "G11-052-M1-165-Q51-ACTION-1",
+        "G11-052-M1-165-Q51-ACTION-2",
+        "G11-052-M1-165-Q51-ACTION-3",
+        "G11-052-M1-165-Q53-ACTION-1",
+        "G11-052-M1-165-Q53-ACTION-2",
+        "G11-052-M1-165-Q53-ACTION-3",
+        "G11-052-M1-165-Q54-ACTION-1",
+        "G11-052-M1-165-Q54-ACTION-2",
+        "G11-052-M1-165-Q54-ACTION-3",
+        "G11-052-M4-163-E8b-ACTION-1",
+        "G11-052-M4-163-E8b-ACTION-2",
+        "G11-052-M4-163-E8b-ACTION-3",
+        "G11-052-M4-165-Q49-ACTION-1",
+        "G11-052-M4-165-Q49-ACTION-2",
+        "G11-052-M4-165-Q49-ACTION-3",
+        "G11-052-M4-165-Q51-ACTION-1",
+        "G11-052-M4-165-Q51-ACTION-2",
+        "G11-052-M4-165-Q51-ACTION-3",
+        "G11-052-M4-165-Q53-ACTION-1",
+        "G11-052-M4-165-Q53-ACTION-2",
+        "G11-052-M4-165-Q53-ACTION-3",
+        "G11-052-M4-165-Q54-ACTION-1",
+        "G11-052-M4-165-Q54-ACTION-2",
+        "G11-052-M4-165-Q54-ACTION-3"
       ],
-      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation."
+      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.special_angle_six_exact",
@@ -519,7 +550,27 @@
         "G11-052-T1-59-RECIP-Q1-ACTION-5",
         "G11-052-T1-59-RECIP-Q1-ACTION-6"
       ],
-      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation."
+      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.inverse_angle_rounded",
@@ -662,7 +713,27 @@
         "G11-052-M4-165-Q55-ACTION-2",
         "G11-052-M4-165-Q56-ACTION-2"
       ],
-      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation."
+      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.right_triangle_area_perimeter_rounded",
@@ -676,7 +747,27 @@
         "G11-052-T1-56-Q52-ACTION-1",
         "G11-052-T1-56-Q52-ACTION-2"
       ],
-      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation."
+      "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.two_angle_triples",
@@ -735,8 +826,30 @@
         "G11-052-T1-54-Q21-ACTION-3",
         "G11-052-T1-54-Q21-ACTION-4",
         "G11-052-T1-54-Q21-ACTION-5",
-        "G11-052-T1-54-Q21-ACTION-6"
-      ]
+        "G11-052-T1-54-Q21-ACTION-6",
+        "G11-052-T1-59-RECIP-LAB-ACTION-2",
+        "G11-052-T1-59-RECIP-LAB-ACTION-3"
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.remaining_five_ratios",
@@ -746,8 +859,6 @@
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Exact squared ratio / algebraic comparison or separate equivalent trigonometric formula; fixed precision.",
       "sourceActionIds": [
-        "G11-052-T1-59-RECIP-Q2-ACTION-1",
-        "G11-052-T1-59-RECIP-Q2-ACTION-2",
         "G11-052-M1-164-Q9-ACTION-1",
         "G11-052-M1-164-Q9-ACTION-2",
         "G11-052-M1-164-Q9-ACTION-3",
@@ -948,7 +1059,27 @@
         "G11-052-M4-158-G2-ACTION-3",
         "G11-052-M4-158-G2-ACTION-4",
         "G11-052-M4-158-G2-ACTION-5"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.six_ratios_rounded",
@@ -964,7 +1095,27 @@
         "G11-052-T1-59-RECIP-Q3-ACTION-4",
         "G11-052-T1-59-RECIP-Q3-ACTION-5",
         "G11-052-T1-59-RECIP-Q3-ACTION-6"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded",
@@ -1005,7 +1156,27 @@
         "G11-052-T1-73-REVIEW-Q13-ACTION-1",
         "G11-052-T1-68-REVIEW-Q33-ACTION-1",
         "G11-052-T1-68-REVIEW-Q33-ACTION-2"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.special_angle_from_ratio",
@@ -1027,7 +1198,27 @@
         "G11-052-M4-166-Q66-ACTION-1",
         "G11-052-M4-166-Q67-ACTION-1",
         "G11-052-M4-166-Q68-ACTION-1"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.special_ratio_comparison",
@@ -1049,7 +1240,27 @@
         "G11-052-M4-166-Q78-ACTION-1",
         "G11-052-M4-166-Q79-ACTION-1",
         "G11-052-M4-166-Q80-ACTION-1"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.compound_right_triangle",
@@ -1059,7 +1270,6 @@
       "grader": "ExactSkillContractQuestionEngine.Verify",
       "independentVerifier": "Exact squared ratio / algebraic comparison or separate equivalent trigonometric formula; fixed precision.",
       "sourceActionIds": [
-        "G11-052-T1-56-Q56-ACTION-1",
         "G11-052-M1-162-E7-ACTION-1",
         "G11-052-M1-162-G7-ACTION-1",
         "G11-052-M1-165-Q43-ACTION-1",
@@ -1090,7 +1300,27 @@
         "G11-052-G5-12-Q49-ACTION-2",
         "G11-052-M1-165-Q45-ACTION-2",
         "G11-052-M4-165-Q45-ACTION-2"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.solve_from_varied_givens",
@@ -1108,8 +1338,6 @@
         "G11-052-G5-75-REV-Q8-ACTION-1",
         "G11-052-G3-164-REV-Q9-ACTION-1",
         "G11-052-G5-75-REV-Q9-ACTION-1",
-        "G11-052-G3-164-REV-Q10-ACTION-1",
-        "G11-052-G5-75-REV-Q10-ACTION-1",
         "G11-052-G3-164-REV-Q11-ACTION-1",
         "G11-052-G5-75-REV-Q11-ACTION-1",
         "G11-052-G3-164-REV-Q12-ACTION-1",
@@ -1129,9 +1357,6 @@
         "G11-052-T1-53-G5A-ACTION-1",
         "G11-052-T1-53-G5A-ACTION-2",
         "G11-052-T1-53-G5A-ACTION-3",
-        "G11-052-T1-53-G5B-ACTION-1",
-        "G11-052-T1-53-G5B-ACTION-2",
-        "G11-052-T1-53-G5B-ACTION-3",
         "G11-052-T1-53-G5C-ACTION-1",
         "G11-052-T1-53-G5C-ACTION-2",
         "G11-052-T1-53-G5C-ACTION-3",
@@ -1141,9 +1366,6 @@
         "G11-052-T1-56-Q42-ACTION-1",
         "G11-052-T1-56-Q42-ACTION-2",
         "G11-052-T1-56-Q42-ACTION-3",
-        "G11-052-T1-56-Q43-ACTION-1",
-        "G11-052-T1-56-Q43-ACTION-2",
-        "G11-052-T1-56-Q43-ACTION-3",
         "G11-052-T1-56-Q44-ACTION-1",
         "G11-052-T1-56-Q44-ACTION-2",
         "G11-052-T1-56-Q44-ACTION-3",
@@ -1152,9 +1374,6 @@
         "G11-052-T1-56-Q45-ACTION-3",
         "G11-052-T1-57-Q57-ACTION-1",
         "G11-052-T1-57-Q57-ACTION-2",
-        "G11-052-T1-60-MID-Q21-ACTION-1",
-        "G11-052-T1-60-MID-Q21-ACTION-2",
-        "G11-052-T1-60-MID-Q21-ACTION-3",
         "G11-052-T1-71-REVIEW-Q33-ACTION-1",
         "G11-052-T1-71-REVIEW-Q33-ACTION-2",
         "G11-052-G3-99-Q37-ACTION-1",
@@ -1198,9 +1417,6 @@
         "G11-052-M1-163-E8a-ACTION-1",
         "G11-052-M1-163-E8a-ACTION-2",
         "G11-052-M1-163-E8a-ACTION-3",
-        "G11-052-M1-163-E8b-ACTION-1",
-        "G11-052-M1-163-E8b-ACTION-2",
-        "G11-052-M1-163-E8b-ACTION-3",
         "G11-052-M1-163-G8A-ACTION-1",
         "G11-052-M1-163-G8A-ACTION-2",
         "G11-052-M1-163-G8A-ACTION-3",
@@ -1213,30 +1429,15 @@
         "G11-052-M1-165-Q48-ACTION-1",
         "G11-052-M1-165-Q48-ACTION-2",
         "G11-052-M1-165-Q48-ACTION-3",
-        "G11-052-M1-165-Q49-ACTION-1",
-        "G11-052-M1-165-Q49-ACTION-2",
-        "G11-052-M1-165-Q49-ACTION-3",
         "G11-052-M1-165-Q50-ACTION-1",
         "G11-052-M1-165-Q50-ACTION-2",
         "G11-052-M1-165-Q50-ACTION-3",
-        "G11-052-M1-165-Q51-ACTION-1",
-        "G11-052-M1-165-Q51-ACTION-2",
-        "G11-052-M1-165-Q51-ACTION-3",
         "G11-052-M1-165-Q52-ACTION-1",
         "G11-052-M1-165-Q52-ACTION-2",
         "G11-052-M1-165-Q52-ACTION-3",
-        "G11-052-M1-165-Q53-ACTION-1",
-        "G11-052-M1-165-Q53-ACTION-2",
-        "G11-052-M1-165-Q53-ACTION-3",
-        "G11-052-M1-165-Q54-ACTION-1",
-        "G11-052-M1-165-Q54-ACTION-2",
-        "G11-052-M1-165-Q54-ACTION-3",
         "G11-052-M4-163-E8a-ACTION-1",
         "G11-052-M4-163-E8a-ACTION-2",
         "G11-052-M4-163-E8a-ACTION-3",
-        "G11-052-M4-163-E8b-ACTION-1",
-        "G11-052-M4-163-E8b-ACTION-2",
-        "G11-052-M4-163-E8b-ACTION-3",
         "G11-052-M4-163-G8A-ACTION-1",
         "G11-052-M4-163-G8A-ACTION-2",
         "G11-052-M4-163-G8A-ACTION-3",
@@ -1249,25 +1450,33 @@
         "G11-052-M4-165-Q48-ACTION-1",
         "G11-052-M4-165-Q48-ACTION-2",
         "G11-052-M4-165-Q48-ACTION-3",
-        "G11-052-M4-165-Q49-ACTION-1",
-        "G11-052-M4-165-Q49-ACTION-2",
-        "G11-052-M4-165-Q49-ACTION-3",
         "G11-052-M4-165-Q50-ACTION-1",
         "G11-052-M4-165-Q50-ACTION-2",
         "G11-052-M4-165-Q50-ACTION-3",
-        "G11-052-M4-165-Q51-ACTION-1",
-        "G11-052-M4-165-Q51-ACTION-2",
-        "G11-052-M4-165-Q51-ACTION-3",
         "G11-052-M4-165-Q52-ACTION-1",
         "G11-052-M4-165-Q52-ACTION-2",
-        "G11-052-M4-165-Q52-ACTION-3",
-        "G11-052-M4-165-Q53-ACTION-1",
-        "G11-052-M4-165-Q53-ACTION-2",
-        "G11-052-M4-165-Q53-ACTION-3",
-        "G11-052-M4-165-Q54-ACTION-1",
-        "G11-052-M4-165-Q54-ACTION-2",
-        "G11-052-M4-165-Q54-ACTION-3"
-      ]
+        "G11-052-M4-165-Q52-ACTION-3"
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.isosceles_area_perimeter",
@@ -1279,7 +1488,27 @@
       "sourceActionIds": [
         "G11-052-T1-56-Q53-ACTION-1",
         "G11-052-T1-56-Q53-ACTION-2"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.symbolic_right_triangle_system",
@@ -1290,7 +1519,27 @@
       "independentVerifier": "Defining equations checked independently of generated value; exact roots/ratios or rounded values.",
       "sourceActionIds": [
         "G11-052-T1-57-Q62-ACTION-1"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.midpoint_two_angles",
@@ -1302,7 +1551,27 @@
       "sourceActionIds": [
         "G11-052-T1-57-Q58-ACTION-1",
         "G11-052-T1-57-Q58-ACTION-2"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.extreme_acute_ratio",
@@ -1318,7 +1587,27 @@
         "G11-052-M1-166-Q73-ACTION-1",
         "G11-052-M4-166-Q72-ACTION-1",
         "G11-052-M4-166-Q73-ACTION-1"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     },
     {
       "family": "uae.g11.unified.u08.l04.vertical_observation",
@@ -1332,7 +1621,231 @@
         "G11-052-M1-166-Q71-ACTION-1",
         "G11-052-M4-165-Q44-ACTION-1",
         "G11-052-M4-166-Q71-ACTION-1"
-      ]
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.right_triangle_context_outputs",
+      "skillId": "trigonometry.right_triangle.sin_cos_tan",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Defining trigonometric identities or algebraic equations, independent arithmetic.",
+      "sourceActionIds": [
+        "G11-052-T1-56-Q50-ACTION-1",
+        "G11-052-T1-56-Q50-ACTION-2",
+        "G11-052-T1-56-Q56-ACTION-1",
+        "G11-052-T1-58-Q69-ACTION-1",
+        "G11-052-T1-57-Q59-ACTION-1",
+        "G11-052-T1-57-Q59-ACTION-2"
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.special_triangle_algebra",
+      "skillId": "geometry.right_triangle.special_30_60_90",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Defining trigonometric identities or algebraic equations, independent arithmetic.",
+      "sourceActionIds": [
+        "G11-052-M1-166-Q69-ACTION-1",
+        "G11-052-M1-166-Q70-ACTION-1",
+        "G11-052-M4-166-Q69-ACTION-1",
+        "G11-052-M4-166-Q70-ACTION-1"
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.six_ratios_missing_side",
+      "skillId": "trigonometry.right_triangle.sin_cos_tan",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Defining trigonometric identities or algebraic equations, independent arithmetic.",
+      "sourceActionIds": [
+        "G11-052-M1-164-Q7-ACTION-1",
+        "G11-052-M1-164-Q7-ACTION-2",
+        "G11-052-M1-164-Q7-ACTION-3",
+        "G11-052-M1-164-Q7-ACTION-4",
+        "G11-052-M1-164-Q7-ACTION-5",
+        "G11-052-M1-164-Q7-ACTION-6",
+        "G11-052-M1-164-Q8-ACTION-1",
+        "G11-052-M1-164-Q8-ACTION-2",
+        "G11-052-M1-164-Q8-ACTION-3",
+        "G11-052-M1-164-Q8-ACTION-4",
+        "G11-052-M1-164-Q8-ACTION-5",
+        "G11-052-M1-164-Q8-ACTION-6",
+        "G11-052-M4-164-Q7-ACTION-1",
+        "G11-052-M4-164-Q7-ACTION-2",
+        "G11-052-M4-164-Q7-ACTION-3",
+        "G11-052-M4-164-Q7-ACTION-4",
+        "G11-052-M4-164-Q7-ACTION-5",
+        "G11-052-M4-164-Q7-ACTION-6",
+        "G11-052-M4-164-Q8-ACTION-1",
+        "G11-052-M4-164-Q8-ACTION-2",
+        "G11-052-M4-164-Q8-ACTION-3",
+        "G11-052-M4-164-Q8-ACTION-4",
+        "G11-052-M4-164-Q8-ACTION-5",
+        "G11-052-M4-164-Q8-ACTION-6",
+        "G11-052-G3-98-Q1-ACTION-1",
+        "G11-052-G3-98-Q1-ACTION-2",
+        "G11-052-G3-98-Q1-ACTION-3",
+        "G11-052-G3-98-Q1-ACTION-4",
+        "G11-052-G3-98-Q1-ACTION-5",
+        "G11-052-G3-98-Q1-ACTION-6",
+        "G11-052-G3-98-Q2-ACTION-1",
+        "G11-052-G3-98-Q2-ACTION-2",
+        "G11-052-G3-98-Q2-ACTION-3",
+        "G11-052-G3-98-Q2-ACTION-4",
+        "G11-052-G3-98-Q2-ACTION-5",
+        "G11-052-G3-98-Q2-ACTION-6",
+        "G11-052-G3-98-Q15-ACTION-1",
+        "G11-052-G3-98-Q15-ACTION-2",
+        "G11-052-G3-98-Q15-ACTION-3",
+        "G11-052-G3-98-Q15-ACTION-4",
+        "G11-052-G3-98-Q15-ACTION-5",
+        "G11-052-G3-98-Q15-ACTION-6",
+        "G11-052-G3-98-Q16-ACTION-1",
+        "G11-052-G3-98-Q16-ACTION-2",
+        "G11-052-G3-98-Q16-ACTION-3",
+        "G11-052-G3-98-Q16-ACTION-4",
+        "G11-052-G3-98-Q16-ACTION-5",
+        "G11-052-G3-98-Q16-ACTION-6",
+        "G11-052-G5-10-Q1-ACTION-1",
+        "G11-052-G5-10-Q1-ACTION-2",
+        "G11-052-G5-10-Q1-ACTION-3",
+        "G11-052-G5-10-Q1-ACTION-4",
+        "G11-052-G5-10-Q1-ACTION-5",
+        "G11-052-G5-10-Q1-ACTION-6",
+        "G11-052-G5-10-Q2-ACTION-1",
+        "G11-052-G5-10-Q2-ACTION-2",
+        "G11-052-G5-10-Q2-ACTION-3",
+        "G11-052-G5-10-Q2-ACTION-4",
+        "G11-052-G5-10-Q2-ACTION-5",
+        "G11-052-G5-10-Q2-ACTION-6",
+        "G11-052-G5-10-Q15-ACTION-1",
+        "G11-052-G5-10-Q15-ACTION-2",
+        "G11-052-G5-10-Q15-ACTION-3",
+        "G11-052-G5-10-Q15-ACTION-4",
+        "G11-052-G5-10-Q15-ACTION-5",
+        "G11-052-G5-10-Q15-ACTION-6",
+        "G11-052-G5-10-Q16-ACTION-1",
+        "G11-052-G5-10-Q16-ACTION-2",
+        "G11-052-G5-10-Q16-ACTION-3",
+        "G11-052-G5-10-Q16-ACTION-4",
+        "G11-052-G5-10-Q16-ACTION-5",
+        "G11-052-G5-10-Q16-ACTION-6"
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.two_selected_ratios",
+      "skillId": "trigonometry.right_triangle.sin_cos_tan",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Defining trigonometric identities or algebraic equations, independent arithmetic.",
+      "sourceActionIds": [
+        "G11-052-T1-59-RECIP-Q2-ACTION-1",
+        "G11-052-T1-59-RECIP-Q2-ACTION-2"
+      ],
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing; generated numerical task explicitly names opposite/adjacent/hypotenuse; free construction assessed with Arabic rubric.",
+      "teacherReview": "Source-specific teacher rubric remains mandatory for open construction, explanation and full multi-step source tasks."
     }
   ],
   "reusedFamilies": [
@@ -1356,14 +1869,14 @@
         "G11-052-T1-58-Q81-ACTION-1",
         "G11-052-T1-58-Q81-ACTION-2"
       ],
-      "scope": "Bounded skill companion, not complete source-specific solution."
+      "scope": "Supporting exact skill; source-specific rubric assesses multi-step response."
     },
     {
       "family": "uae.g10.general.u14.l10.cofunction_angle_degrees",
       "sourceActionIds": [
         "G11-052-T1-57-Q64-ACTION-1"
       ],
-      "scope": "Bounded skill companion, not complete source-specific solution."
+      "scope": "Supporting exact skill; source-specific rubric assesses multi-step response."
     },
     {
       "family": "uae.g10.general.u14.l16.triangle_classification",
@@ -1375,7 +1888,7 @@
         "G11-052-T1-58-Q77-ACTION-1",
         "G11-052-T1-58-Q78-ACTION-1"
       ],
-      "scope": "Bounded skill companion, not complete source-specific solution."
+      "scope": "Supporting exact skill; source-specific rubric assesses multi-step response."
     },
     {
       "family": "uae.g11.unified.u08.l02.exact_fractional_length",
@@ -1385,20 +1898,17 @@
         "G11-052-G3-101-Q61-ACTION-1",
         "G11-052-G5-13-Q61-ACTION-1"
       ],
-      "scope": "Bounded skill companion, not complete source-specific solution."
+      "scope": "Supporting exact skill; source-specific rubric assesses multi-step response."
     },
     {
       "family": "uae.g11.unified.u08.l03.special_triangle_exact_lengths",
       "sourceActionIds": [
-        "G11-052-T1-58-Q69-ACTION-1",
         "G11-052-G3-95-G3B-ACTION-1",
         "G11-052-G5-7-G3B-ACTION-1",
         "G11-052-M1-167-Q102-ACTION-1",
         "G11-052-M4-167-Q102-ACTION-1",
         "G11-052-M1-167-Q105-ACTION-1",
         "G11-052-M4-167-Q105-ACTION-1",
-        "G11-052-T1-57-Q59-ACTION-1",
-        "G11-052-T1-57-Q59-ACTION-2",
         "G11-052-T1-58-Q70-ACTION-1",
         "G11-052-T1-58-Q70-ACTION-2",
         "G11-052-T1-58-Q71-ACTION-1",
@@ -1406,7 +1916,7 @@
         "G11-052-T1-58-Q72-ACTION-1",
         "G11-052-T1-58-Q72-ACTION-2"
       ],
-      "scope": "Bounded skill companion, not complete source-specific solution."
+      "scope": "Supporting exact skill; source-specific rubric assesses multi-step response."
     }
   ],
   "allowedQuestionFamilies": [
@@ -1423,21 +1933,27 @@
     "uae.g11.unified.u08.l04.midpoint_two_angles",
     "uae.g11.unified.u08.l04.remaining_five_ratios",
     "uae.g11.unified.u08.l04.right_triangle_area_perimeter_rounded",
+    "uae.g11.unified.u08.l04.right_triangle_context_outputs",
     "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded",
     "uae.g11.unified.u08.l04.six_ratios_exact",
+    "uae.g11.unified.u08.l04.six_ratios_missing_side",
     "uae.g11.unified.u08.l04.six_ratios_rounded",
     "uae.g11.unified.u08.l04.solve_from_varied_givens",
     "uae.g11.unified.u08.l04.solve_right_triangle_rounded",
     "uae.g11.unified.u08.l04.special_angle_from_ratio",
     "uae.g11.unified.u08.l04.special_angle_six_exact",
     "uae.g11.unified.u08.l04.special_ratio_comparison",
+    "uae.g11.unified.u08.l04.special_triangle_algebra",
     "uae.g11.unified.u08.l04.symbolic_right_triangle_system",
     "uae.g11.unified.u08.l04.two_angle_triples",
+    "uae.g11.unified.u08.l04.two_selected_ratios",
     "uae.g11.unified.u08.l04.vertical_observation"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052ContentTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ContentTests.cs"
   ],
   "stageD": "NOT_STARTED",
   "productionRouting": false,
@@ -1446,7 +1962,8 @@
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json",
   "testsRun": "WRITTEN_NOT_RUN",
   "remaining": [
-    "Review remaining body-source visual/task equivalence at item level and confirm cross-lesson ownership of related applications and cumulative-review tasks.",
-    "Some source actions still use bounded numerical companions, not the full source-specific response format. Need final exact-family audit and Arabic/Western digit, pathway/fallback and visual-alignment written fixtures."
+    "Independent reconciliation of remaining related unit-review ownership and source-task exactness across five editions is not established by the current static crosswalk.",
+    "G5 edition/term not established by cover evidence; source body and location are identified.",
+    "Runtime and Stage D tests written but not run."
   ]
 }

@@ -66,8 +66,9 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
-    "Review remaining body-source visual/task equivalence at item level and confirm cross-lesson ownership of related applications and cumulative-review tasks.",
-    "Some source actions still use bounded numerical companions, not the full source-specific response format. Need final exact-family audit and Arabic/Western digit, pathway/fallback and visual-alignment written fixtures."
+    "Independent reconciliation of remaining related unit-review ownership and source-task exactness across five editions is not established by the current static crosswalk.",
+    "G5 edition/term not established by cover evidence; source body and location are identified.",
+    "Runtime and Stage D tests written but not run."
   ],
   "indexCode": "G11-052",
   "title": "النسب المثلثية في المثلثات قائمة الزوايا",
@@ -411,11 +412,11 @@
       "physicalPage": 53,
       "printedPage": 40,
       "topic": "حل مثلث قائم من ضلعين",
-      "prompt": "مثلث قائم ساقاه a=8 وb=15؛ أوجد الوتر لأقرب جزء من عشرة والزاويتين الحادتين لأقرب درجة.",
-      "answer": "17.0؛ 28°؛ 62°",
+      "prompt": "مثلث قائم وتره 13 وساقه المقابلة للزاوية A طولها 5. أوجد الساق الأخرى لأقرب عُشر والزاويتين الحادتين لأقرب درجة.",
+      "answer": "12.0؛ A=23°؛ الزاوية الأخرى=67°.",
       "steps": [
-        "c=√(a²+b²).",
-        "θ=arctan(a/b)، والزاوية الأخرى 90°−θ."
+        "احسب الساق الأخرى من فيثاغورس.",
+        "A=arcsin(a/c)؛ الزاوية الأخرى=90°−A."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -438,7 +439,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -641,12 +642,11 @@
       "physicalPage": 54,
       "printedPage": 41,
       "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
-      "prompt": "زاوية حادة 24°، طول الوتر=1.3. أوجد المقابل لأقرب جزء من مائة.",
-      "answer": "0.53",
+      "prompt": "لوح منحدر للتزلج طوله 1.4 م يصنع زاوية 24° مع الأفقي. أوجد ارتفاع أعلى نقطة لأقرب عُشر متر.",
+      "answer": "0.6 م.",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 24° واعزل الضلع المطلوب.",
-        "الطول المطلوب=0.53؛ قرّب في النهاية."
+        "اللوح وتر المثلث؛ الارتفاع مقابل الزاوية.",
+        "h=1.4sin24°."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -711,11 +711,11 @@
       "physicalPage": 54,
       "printedPage": 41,
       "topic": "حل مثلث قائم من ضلعين",
-      "prompt": "مثلث قائم ساقاه a=9 وb=12؛ أوجد الوتر لأقرب جزء من عشرة والزاويتين الحادتين لأقرب درجة.",
-      "answer": "15.0؛ 37°؛ 53°",
+      "prompt": "مثلث قائم وتره 17 وساقه المقابلة للزاوية A طولها 8. أوجد الساق الأخرى لأقرب عُشر والزاويتين الحادتين لأقرب درجة.",
+      "answer": "15.0؛ A=28°؛ الزاوية الأخرى=62°.",
       "steps": [
-        "c=√(a²+b²).",
-        "θ=arctan(a/b)، والزاوية الأخرى 90°−θ."
+        "احسب الساق الأخرى من فيثاغورس.",
+        "A=arcsin(a/c)؛ الزاوية الأخرى=90°−A."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1110,8 +1110,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "في مثلث قائم، sin θ=11/25. أوجد θ لأقرب عُشر درجة.",
-      "answer": "26.1°",
+      "prompt": "في مثلث قائم، cos θ=11/25. أوجد θ لأقرب عُشر درجة.",
+      "answer": "63.9°",
       "steps": [
         "استعمل معكوس النسبة في وضع الدرجات."
       ],
@@ -1127,8 +1127,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "في مثلث قائم، cos θ=22/29. أوجد θ لأقرب عُشر درجة.",
-      "answer": "40.7°",
+      "prompt": "في مثلث قائم، sin θ=18/30. أوجد θ لأقرب عُشر درجة.",
+      "answer": "36.9°",
       "steps": [
         "استعمل معكوس النسبة في وضع الدرجات."
       ],
@@ -1144,8 +1144,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "في مثلث قائم، cos θ=15/33. أوجد θ لأقرب عُشر درجة.",
-      "answer": "63.0°",
+      "prompt": "في مثلث قائم، sin θ=15/33. أوجد θ لأقرب عُشر درجة.",
+      "answer": "27.0°",
       "steps": [
         "استعمل معكوس النسبة في وضع الدرجات."
       ],
@@ -1161,8 +1161,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "في مثلث قائم، sin θ=7/16. أوجد θ لأقرب عُشر درجة.",
-      "answer": "25.9°",
+      "prompt": "في مثلث قائم، cos θ=7/16. أوجد θ لأقرب عُشر درجة.",
+      "answer": "64.1°",
       "steps": [
         "استعمل معكوس النسبة في وضع الدرجات."
       ],
@@ -1195,10 +1195,11 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "حل مثلث قائم",
-      "prompt": "مثلث قائم وتره 19 وزاويته الحادة θ=34°. أوجد المقابل والمجاور لأقرب جزء من عشرة والزاوية الحادة الأخرى.",
-      "answer": "10.6؛ 15.8؛ 56°",
+      "prompt": "مثلث قائم زاويته الحادة 34° وطول المقابل=11. أوجد الضلعين الباقيين لأقرب عُشر والزاوية الحادة الأخرى لأقرب درجة.",
+      "answer": "المجاور=16.3؛ الوتر=19.7؛ الزاوية الأخرى 56°.",
       "steps": [
-        "a=19sin34°، b=19cos34°.",
+        "حدد الوتر ثم استعمل النسبة المناسبة للضلع المعلوم.",
+        "أوجد الضلع الآخر دون تقريب وسيط.",
         "الزاويتان الحادتان متتامتان."
       ],
       "printedParts": [],
@@ -1222,7 +1223,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -1231,11 +1232,11 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "حل مثلث قائم من ضلعين",
-      "prompt": "مثلث قائم ساقاه a=9 وb=24؛ أوجد الوتر لأقرب جزء من عشرة والزاويتين الحادتين لأقرب درجة.",
-      "answer": "25.6؛ 21°؛ 69°",
+      "prompt": "مثلث قائم وتره 17 وساقه المقابلة للزاوية A طولها 8. أوجد الساق الأخرى لأقرب عُشر والزاويتين الحادتين لأقرب درجة.",
+      "answer": "15.0؛ A=28°؛ الزاوية الأخرى=62°.",
       "steps": [
-        "c=√(a²+b²).",
-        "θ=arctan(a/b)، والزاوية الأخرى 90°−θ."
+        "احسب الساق الأخرى من فيثاغورس.",
+        "A=arcsin(a/c)؛ الزاوية الأخرى=90°−A."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1249,11 +1250,11 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "حل مثلث قائم من ضلعين",
-      "prompt": "مثلث قائم ساقاه a=21 وb=28؛ أوجد الوتر لأقرب جزء من عشرة والزاويتين الحادتين لأقرب درجة.",
-      "answer": "35.0؛ 37°؛ 53°",
+      "prompt": "مثلث قائم وتره 25 وساقه المقابلة للزاوية A طولها 15. أوجد الساق الأخرى لأقرب عُشر والزاويتين الحادتين لأقرب درجة.",
+      "answer": "20.0؛ A=37°؛ الزاوية الأخرى=53°.",
       "steps": [
-        "c=√(a²+b²).",
-        "θ=arctan(a/b)، والزاوية الأخرى 90°−θ."
+        "احسب الساق الأخرى من فيثاغورس.",
+        "A=arcsin(a/c)؛ الزاوية الأخرى=90°−A."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1338,11 +1339,12 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "تكلفة محيط مثلث",
-      "prompt": "18 راية مثلثة متساوية الساقين، قاعدتها 8 سم وزاويتا القاعدة 65°. يباع الشريط بطول 2.5 م مقابل 6 دراهم. ما عدد اللفائف والتكلفة؟",
-      "answer": "2 لفافتان؛ 12 درهمًا.",
+      "prompt": "18 راية مثلثة متساوية الساقين، قاعدتها 8 سم وزاويتا القاعدة 65°. (أ) أوجد طول الشريط الكلي حول حواف الرايات بالمتر لأقرب جزء من مائة. (ب) إذا بيع الشريط في لفائف طولها 2.5 م بسعر 6 دراهم للفة، فأوجد التكلفة مع شراء لفائف كاملة.",
+      "answer": "الطول 4.85 م؛ اللفائف 2؛ التكلفة 12 درهمًا.",
       "steps": [
         "كل ساق 4/cos65° سم؛ المحيط 8+8/cos65°.",
-        "اضرب في 18 وحول السنتيمترات إلى الأمتار، ثم قرب عدد اللفائف إلى الأعلى."
+        "اضرب المحيط في 18 واقسم على 100 لتحويله إلى متر.",
+        "اقسم الطول غير المقرب على 2.5 وقرّب العدد إلى الأعلى ثم اضرب في 6."
       ],
       "printedParts": [
         "a",
@@ -1350,7 +1352,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.right_triangle_context_outputs"
       ]
     },
     {
@@ -1359,11 +1361,11 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "مساحة ومحيط مثلث قائم",
-      "prompt": "مثلث قائم زاويته 52° والمجاور 7 سم. أوجد المحيط والمساحة لأقرب جزء من مائة.",
-      "answer": "P=27.33 سم؛ A=31.36 سم².",
+      "prompt": "مثلث قائم زاويته الحادة 52° والمقابل لها 7 سم. أوجد المحيط والمساحة لأقرب جزء من مائة.",
+      "answer": "P=21.35 سم؛ A=19.14 سم².",
       "steps": [
-        "استعمل الظل لإيجاد الساق والجيب أو جيب التمام للوتر.",
-        "اجمع الأضلاع؛ المساحة نصف حاصل ضرب الساقين."
+        "b=7/tan52°، c=7/sin52°.",
+        "P=a+b+c؛ A=ab/2."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1449,17 +1451,17 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "مساحة مستطيل",
-      "prompt": "عرض ملعب مستطيل 240 خطوة، وطول خطوة الشخص 0.75 م. قطر الملعب يصنع 40° مع العرض. أوجد مساحة الملعب لأقرب جزء من مائة متر مربع.",
-      "answer": "27186.83 م².",
+      "prompt": "عرض ملعب مستطيل 240 خطوة، وطول خطوة الشخص 0.75 م. قطر الملعب يصنع زاوية 40° مع ضلعه الطولي. أوجد مساحته لأقرب جزء من مائة متر مربع.",
+      "answer": "38612.82 م².",
       "steps": [
         "العرض=240×0.75=180 م.",
-        "الطول=180tan40°.",
+        "tan40°=العرض/الطول؛ الطول=180/tan40°.",
         "المساحة حاصل ضرب العرض في الطول."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.compound_right_triangle"
+        "uae.g11.unified.u08.l04.right_triangle_context_outputs"
       ]
     },
     {
@@ -1503,16 +1505,17 @@
       "physicalPage": 57,
       "printedPage": 44,
       "topic": "مثلثان بارتفاع مشترك",
-      "prompt": "مثلث ABC قائم عند C، وCD ارتفاع على الوتر AB. AD=9 و∠B=45°. أوجد DB وطول AC لأقرب عُشر.",
-      "answer": "DB=9؛ AC≈12.7.",
+      "prompt": "مثلث ABC قائم عند C، وCD ارتفاع على الوتر AB. إذا AD=9 وقياس ∠B=40°، أوجد DB=x وAC=y لأقرب عُشر.",
+      "answer": "x=12.8؛ y=14.0.",
       "steps": [
-        "المثلث BCD قائم متساوي الساقين، CD=DB.",
-        "CD²=AD·DB ⇒ DB=9؛ AC=√162."
+        "CD²=AD·DB، وtan B=CD/DB.",
+        "من DB²tan²40°=9DB ينتج DB=9/tan²40°.",
+        "CD=9/tan40° ثم AC=√(9²+CD²)."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l03.special_triangle_exact_lengths"
+        "uae.g11.unified.u08.l04.right_triangle_context_outputs"
       ]
     },
     {
@@ -1679,16 +1682,16 @@
       "physicalPage": 58,
       "printedPage": 45,
       "topic": "مساحة مثلث خاص",
-      "prompt": "مساحة مثلث قائم زاويته 30° تساوي 36√3 سم². أوجد طول ساقه الأقصر.",
-      "answer": "6√2 سم.",
+      "prompt": "مساحة مثلث قائم تساوي 216 سم²، وطول إحدى ساقيه 24 سم. أوجد طول الوتر. اختر: 18،24،30،36.",
+      "answer": "30 سم.",
       "steps": [
-        "إذا القصيرة s فالطويلة s√3؛ A=s²√3/2.",
-        "s²=72، خذ الجذر الموجب."
+        "الساق الأخرى=2×216/24=18.",
+        "الوتر=√(18²+24²)=30."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l03.special_triangle_exact_lengths"
+        "uae.g11.unified.u08.l04.right_triangle_context_outputs"
       ]
     },
     {
@@ -2049,7 +2052,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.remaining_five_ratios"
+        "uae.g11.unified.u08.l04.two_selected_ratios"
       ]
     },
     {
@@ -2152,7 +2155,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -2504,7 +2507,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -2664,17 +2667,16 @@
       "physicalPage": 164,
       "printedPage": 145,
       "topic": "النسب المثلثية الدقيقة",
-      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 6، المجاور 8 والوتر 10. أوجد sin θ، cos θ، tan θ، csc θ، sec θ، cot θ بدقة.",
+      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 6 والوتر 10. احسب الضلع الثالث ثم النسب الست بدقة.",
       "answer": "sin θ=3/5؛ cos θ=4/5؛ tan θ=3/4؛ csc θ=5/3؛ sec θ=5/4؛ cot θ=4/3",
       "steps": [
-        "المقابل=6 والمجاور=8 والوتر=10 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "من فيثاغورس: المقابل=6، المجاور=8، الوتر=10.",
+        "اكتب النسب الست بالتعريف، وبسّط الجذور."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.six_ratios_missing_side"
       ]
     },
     {
@@ -2683,17 +2685,16 @@
       "physicalPage": 164,
       "printedPage": 145,
       "topic": "النسب المثلثية الدقيقة",
-      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 8، المجاور 32 والوتر 8√17. أوجد sin θ، cos θ، tan θ، csc θ، sec θ، cot θ بدقة.",
-      "answer": "sin θ=√17/17؛ cos θ=4√17/17؛ tan θ=1/4؛ csc θ=√17؛ sec θ=√17/4؛ cot θ=4",
+      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 9 والمجاور 12. احسب الضلع الثالث ثم النسب الست بدقة.",
+      "answer": "sin θ=3/5؛ cos θ=4/5؛ tan θ=3/4؛ csc θ=5/3؛ sec θ=5/4؛ cot θ=4/3",
       "steps": [
-        "المقابل=8 والمجاور=32 والوتر=8√17 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "من فيثاغورس: المقابل=9، المجاور=12، الوتر=15.",
+        "اكتب النسب الست بالتعريف، وبسّط الجذور."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.six_ratios_missing_side"
       ]
     },
     {
@@ -3294,11 +3295,11 @@
       "physicalPage": 165,
       "printedPage": 146,
       "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
-      "prompt": "مسار مائل طوله 120 م يصنع زاوية 55° مع الأفقي. أوجد فرق الارتفاع لأقرب عُشر متر.",
-      "answer": "98.3 م.",
+      "prompt": "يبلغ فرق ارتفاع قطار ترفيهي عن القاعدة 110 قدمًا، وزاوية ارتفاع المسار 55°. ارسم مثلثًا قائمًا يمثل الحالة وأوجد طول الجزء المائل لأقرب عُشر قدم.",
+      "answer": "134.3 قدم.",
       "steps": [
-        "الطول المائل وتر؛ الارتفاع مقابل الزاوية.",
-        "h=L sinθ."
+        "الفرق الرأسي مقابل 55°؛ طول المسار وتر.",
+        "L=110/sin55°."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3448,7 +3449,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -3484,7 +3485,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -3520,7 +3521,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -3538,7 +3539,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     },
     {
@@ -3793,15 +3794,17 @@
       "physicalPage": 166,
       "printedPage": 147,
       "topic": "معادلة من مثلث خاص",
-      "prompt": "في مثلث 30°–60°–90°، الوتر 4x−2 والساق الطويلة (3x−4)√3. أوجد x.",
+      "prompt": "في مثلث 30°–60°–90°، الوتر 4x−2 والساق الطويلة (3x−4)√3. أوجد x دون حاسبة.",
       "answer": "x=3.",
       "steps": [
-        "الوتر ضعف القصيرة؛ الطويلة = (الوتر/2)√3.",
+        "الساق الطويلة=الوتر×√3/2.",
         "3x−4=2x−1 ⇒ x=3؛ الأطوال موجبة."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l04.special_triangle_algebra"
+      ]
     },
     {
       "id": "M1-Q70",
@@ -3809,15 +3812,18 @@
       "physicalPage": 166,
       "printedPage": 147,
       "topic": "معادلة ساقين متساويتين",
-      "prompt": "في مثلث قائم 45°–45°–90° ساقاه 5x−1 وx²+3. أوجد جميع القيم المقبولة.",
-      "answer": "x=1 أو 4.",
+      "prompt": "في مثلث قائم 45°–45°–90° ساقاه 8x−7 وx²+9. أوجد جميع القيم الممكنة لـx.",
+      "answer": "x=4.",
       "steps": [
-        "ساو الساقين: x²−5x+4=0.",
-        "حلل (x−1)(x−4)=0؛ كلاهما يعطي طولًا موجبًا."
+        "الساقان متساويتان؛ x²+9=8x−7.",
+        "x²−8x+16=(x−4)²=0.",
+        "x=4؛ الساقان 25."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l04.special_triangle_algebra"
+      ]
     },
     {
       "id": "M1-Q71",
@@ -4086,12 +4092,12 @@
       "physicalPage": 166,
       "printedPage": 147,
       "topic": "محيط بدلالة زاوية",
-      "prompt": "مثلث مختلف الأضلاع، الضلعان المحيطان بالزاوية θ هما a=5 وb=8، و0°<θ<90°. اكتب محيطه بدلالة θ باستعمال إسقاط عمودي وفيثاغورس. لماذا لا تكفي الزاوية وحدها دون أطوال؟",
-      "answer": "P=13+√(89−80cosθ). الزاوية تحدد الشكل النسبي لا المقياس.",
+      "prompt": "مثلث مختلف الأضلاع، الضلعان المحيطان بالزاوية الحادة θ هما a وb. عبّر عن محيطه بدلالة a وb وθ باستعمال إسقاط عمودي وفيثاغورس.",
+      "answer": "P=a+b+√(a²+b²−2ab cosθ).",
       "steps": [
-        "اسقط الرأس على القاعدة؛ الارتفاع 5sinθ والإسقاط 5cosθ.",
-        "الضلع الثالث √((8−5cosθ)²+(5sinθ)²)=√(89−80cosθ).",
-        "اجمع الأضلاع، واستعمل sin²θ+cos²θ=1."
+        "الإسقاط الأفقي a cosθ والارتفاع a sinθ.",
+        "الضلع الثالث=√((b−a cosθ)²+(a sinθ)²).",
+        "استعمل sin²θ+cos²θ=1 ثم اجمع الأضلاع."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -4646,12 +4652,10 @@
       "physicalPage": null,
       "printedPage": null,
       "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
-      "prompt": "زاوية حادة 12°، طول المجاور=48. أوجد المقابل لأقرب جزء من عشرة.",
-      "answer": "10.2",
+      "prompt": "طائرة تحلّق على ارتفاع معلوم ثم ترتفع بزاوية 12° مع الأفقي وتقطع امتدادًا أفقيًا 48 م. أوجد التغير الرأسي في ارتفاعها لأقرب عُشر.",
+      "answer": "10.2 م.",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 12° واعزل الضلع المطلوب.",
-        "الطول المطلوب=10.2؛ قرّب في النهاية."
+        "فرق الارتفاع هو المقابل للزاوية؛ Δh=d tanθ."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -4665,12 +4669,10 @@
       "physicalPage": null,
       "printedPage": null,
       "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
-      "prompt": "زاوية حادة 23°، طول المجاور=20. أوجد المقابل لأقرب جزء من عشرة.",
-      "answer": "8.5",
+      "prompt": "طائرة شراعية تصعد بزاوية 23° مع الأفقي وتقطع امتدادًا أفقيًا 20 م. أوجد التغير الرأسي في ارتفاعها لأقرب عُشر.",
+      "answer": "8.5 م.",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 23° واعزل الضلع المطلوب.",
-        "الطول المطلوب=8.5؛ قرّب في النهاية."
+        "فرق الارتفاع هو المقابل للزاوية؛ Δh=d tanθ."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -8278,7 +8280,7 @@
       "physicalPage": 94,
       "printedPage": 651,
       "item": "E2",
-      "group": "M1-E2",
+      "group": "M1-G2",
       "printedParts": [],
       "requestedOutputs": [
         "remaining ratio 1",
@@ -8425,7 +8427,7 @@
       "physicalPage": 98,
       "printedPage": 655,
       "item": "Q1",
-      "group": "M1-Q1",
+      "group": "M1-Q8",
       "printedParts": [],
       "requestedOutputs": [
         "sin",
@@ -8441,7 +8443,7 @@
       "physicalPage": 98,
       "printedPage": 655,
       "item": "Q2",
-      "group": "M1-Q3",
+      "group": "M1-Q7",
       "printedParts": [],
       "requestedOutputs": [
         "sin",
@@ -8541,7 +8543,7 @@
       "physicalPage": 98,
       "printedPage": 655,
       "item": "Q11",
-      "group": "GEN-Q11",
+      "group": "M1-Q27",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -8550,7 +8552,7 @@
       "physicalPage": 98,
       "printedPage": 655,
       "item": "Q12",
-      "group": "GEN-Q12",
+      "group": "M1-Q39",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -8591,7 +8593,7 @@
       "physicalPage": 98,
       "printedPage": 655,
       "item": "Q15",
-      "group": "M1-Q6",
+      "group": "M1-Q7",
       "printedParts": [],
       "requestedOutputs": [
         "sin",
@@ -8737,7 +8739,7 @@
       "physicalPage": 99,
       "printedPage": 656,
       "item": "Q27",
-      "group": "GEN-Q27",
+      "group": "M1-Q39",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -8746,7 +8748,7 @@
       "physicalPage": 99,
       "printedPage": 656,
       "item": "Q28",
-      "group": "GEN-Q28",
+      "group": "M1-Q29",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -10338,7 +10340,7 @@
       "physicalPage": 6,
       "printedPage": 699,
       "item": "E2",
-      "group": "M1-E2",
+      "group": "M1-G2",
       "printedParts": [],
       "requestedOutputs": [
         "remaining ratio 1",
@@ -10485,7 +10487,7 @@
       "physicalPage": 10,
       "printedPage": 703,
       "item": "Q1",
-      "group": "M1-Q1",
+      "group": "M1-Q8",
       "printedParts": [],
       "requestedOutputs": [
         "sin",
@@ -10501,7 +10503,7 @@
       "physicalPage": 10,
       "printedPage": 703,
       "item": "Q2",
-      "group": "M1-Q3",
+      "group": "M1-Q7",
       "printedParts": [],
       "requestedOutputs": [
         "sin",
@@ -10601,7 +10603,7 @@
       "physicalPage": 10,
       "printedPage": 703,
       "item": "Q11",
-      "group": "GEN-Q11",
+      "group": "M1-Q27",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -10610,7 +10612,7 @@
       "physicalPage": 10,
       "printedPage": 703,
       "item": "Q12",
-      "group": "GEN-Q12",
+      "group": "M1-Q39",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -10651,7 +10653,7 @@
       "physicalPage": 10,
       "printedPage": 703,
       "item": "Q15",
-      "group": "M1-Q6",
+      "group": "M1-Q7",
       "printedParts": [],
       "requestedOutputs": [
         "sin",
@@ -10797,7 +10799,7 @@
       "physicalPage": 11,
       "printedPage": 704,
       "item": "Q27",
-      "group": "GEN-Q27",
+      "group": "M1-Q39",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -10806,7 +10808,7 @@
       "physicalPage": 11,
       "printedPage": 704,
       "item": "Q28",
-      "group": "GEN-Q28",
+      "group": "M1-Q29",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -12048,819 +12050,819 @@
       "group": "ADV-REVIEW-Q102",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/131"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/101"
       ]
     },
     {
       "group": "ADV-REVIEW-Q103",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/132"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/102"
       ]
     },
     {
       "group": "ADV-REVIEW-Q104",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/133"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/103"
       ]
     },
     {
       "group": "ADV-REVIEW-Q105",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/134"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/104"
       ]
     },
     {
       "group": "ADV-STUDY-Q11",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/119"
       ]
     },
     {
       "group": "ADV-STUDY-Q12",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/150"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/120"
       ]
     },
     {
       "group": "ADV-STUDY-Q13",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/121"
       ]
     },
     {
       "group": "ADV-STUDY-Q14",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/122"
       ]
     },
     {
       "group": "ADV-STUDY-Q75",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/177"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/147"
       ]
     },
     {
       "group": "ADV-TEST-Q1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/153"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/123"
       ]
     },
     {
       "group": "ADV-TEST-Q2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/154"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/124"
       ]
     },
     {
       "group": "CONCEPT-ELEVATION",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/181"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
       ]
     },
     {
       "group": "CONCEPT-RATIOS",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/182"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
       ]
     },
     {
       "group": "CONCEPT-SIMILAR",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/180"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/150"
       ]
     },
     {
       "group": "CONCEPT-SPECIAL",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/179"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
       ]
     },
     {
       "group": "COOLDOWN-1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/87"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/68"
       ]
     },
     {
       "group": "COOLDOWN-2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/88"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/69"
       ]
     },
     {
       "group": "COOLDOWN-3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/89"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/70"
       ]
     },
     {
       "group": "GEN-E3-SPECIAL",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/174"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/144"
       ]
     },
     {
       "group": "GEN-G3A-SPECIAL",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/175"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/145"
       ]
     },
     {
       "group": "GEN-G3B-SPECIAL",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/176"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/146"
       ]
     },
     {
       "group": "GEN-Q11",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/107"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/80"
       ]
     },
     {
       "group": "GEN-Q12",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/108"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/81"
       ]
     },
     {
       "group": "GEN-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/103"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/76"
       ]
     },
     {
       "group": "GEN-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/104"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/77"
       ]
     },
     {
       "group": "GEN-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/105"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/78"
       ]
     },
     {
       "group": "GEN-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/106"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/79"
       ]
     },
     {
       "group": "GEN-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/109"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/82"
       ]
     },
     {
       "group": "GEN-Q22",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/110"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/83"
       ]
     },
     {
       "group": "GEN-Q23",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/111"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/84"
       ]
     },
     {
       "group": "GEN-Q24",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/112"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/85"
       ]
     },
     {
       "group": "GEN-Q25",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/113"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/86"
       ]
     },
     {
       "group": "GEN-Q26",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/114"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/87"
       ]
     },
     {
       "group": "GEN-Q27",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/115"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/88"
       ]
     },
     {
       "group": "GEN-Q28",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/116"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/89"
       ]
     },
     {
       "group": "GEN-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/101"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/74"
       ]
     },
     {
       "group": "GEN-Q35",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/117"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/169"
       ]
     },
     {
       "group": "GEN-Q36",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/118"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/170"
       ]
     },
     {
       "group": "GEN-Q37",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/135"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/105"
       ]
     },
     {
       "group": "GEN-Q38",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/136"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/106"
       ]
     },
     {
       "group": "GEN-Q39",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/137"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/107"
       ]
     },
     {
       "group": "GEN-Q4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/102"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/75"
       ]
     },
     {
       "group": "GEN-Q50",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/138"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/108"
       ]
     },
     {
       "group": "GEN-Q51",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/139"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/109"
       ]
     },
     {
       "group": "GEN-Q52",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/140"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/110"
       ]
     },
     {
       "group": "GEN-Q53",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/141"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/111"
       ]
     },
     {
       "group": "GEN-REV-Q12-SIN",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/178"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/148"
       ]
     },
     {
       "group": "GEN-REVIEW-Q61",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/142"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/112"
       ]
     },
     {
       "group": "M1-E1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
       ]
     },
     {
       "group": "M1-E2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
       ]
     },
     {
       "group": "M1-E3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/50"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
       ]
     },
     {
       "group": "M1-E4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/53"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
       ]
     },
     {
       "group": "M1-E8a",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/158"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/128"
       ]
     },
     {
       "group": "M1-E8b",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/56"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
       ]
     },
     {
       "group": "M1-G1A",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
       ]
     },
     {
       "group": "M1-G1B",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
       ]
     },
     {
       "group": "M1-G2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
       ]
     },
     {
       "group": "M1-G3A",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/51"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
       ]
     },
     {
       "group": "M1-G3B",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/52"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
       ]
     },
     {
       "group": "M1-G4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/54"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
       ]
     },
     {
       "group": "M1-G6",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/55"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
       ]
     },
     {
       "group": "M1-G8A",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/159"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/129"
       ]
     },
     {
       "group": "M1-G8B",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/160"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/130"
       ]
     },
     {
       "group": "M1-Q1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/57"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
       ]
     },
     {
       "group": "M1-Q10",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/66"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
       ]
     },
     {
       "group": "M1-Q11",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/67"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
       ]
     },
     {
       "group": "M1-Q12",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/68"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
       ]
     },
     {
       "group": "M1-Q13",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/69"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/50"
       ]
     },
     {
       "group": "M1-Q14",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/70"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/51"
       ]
     },
     {
       "group": "M1-Q15",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/71"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/52"
       ]
     },
     {
       "group": "M1-Q16",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/72"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/53"
       ]
     },
     {
       "group": "M1-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/73"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/54"
       ]
     },
     {
       "group": "M1-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/74"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/55"
       ]
     },
     {
       "group": "M1-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/75"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/56"
       ]
     },
     {
       "group": "M1-Q2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/58"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
       ]
     },
     {
       "group": "M1-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/76"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/57"
       ]
     },
     {
       "group": "M1-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/77"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/58"
       ]
     },
     {
       "group": "M1-Q22",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/78"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/59"
       ]
     },
     {
       "group": "M1-Q23",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/79"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/60"
       ]
     },
     {
       "group": "M1-Q24",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/80"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/61"
       ]
     },
     {
       "group": "M1-Q25",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/81"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/62"
       ]
     },
     {
       "group": "M1-Q26",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/82"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
       ]
     },
     {
       "group": "M1-Q27",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/119"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/90"
       ]
     },
     {
       "group": "M1-Q28",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/120"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/91"
       ]
     },
     {
       "group": "M1-Q29",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/121"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/92"
       ]
     },
     {
       "group": "M1-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/59"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
       ]
     },
     {
       "group": "M1-Q30",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/122"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/93"
       ]
     },
     {
       "group": "M1-Q39",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/123"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/94"
       ]
     },
     {
       "group": "M1-Q4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/60"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
       ]
     },
     {
       "group": "M1-Q40",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/125"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/95"
       ]
     },
     {
       "group": "M1-Q41",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/124"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/168"
       ]
     },
     {
       "group": "M1-Q42",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/126"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/96"
       ]
     },
     {
       "group": "M1-Q43",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/127"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/97"
       ]
     },
     {
       "group": "M1-Q44",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/165"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/135"
       ]
     },
     {
       "group": "M1-Q45",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/128"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/98"
       ]
     },
     {
       "group": "M1-Q46",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/129"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/99"
       ]
     },
     {
       "group": "M1-Q47",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/161"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/131"
       ]
     },
     {
       "group": "M1-Q48",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/162"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/132"
       ]
     },
     {
       "group": "M1-Q49",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/83"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/64"
       ]
     },
     {
       "group": "M1-Q5",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/61"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
       ]
     },
     {
       "group": "M1-Q50",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/163"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/133"
       ]
     },
     {
       "group": "M1-Q51",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/84"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/65"
       ]
     },
     {
       "group": "M1-Q52",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/164"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/134"
       ]
     },
     {
       "group": "M1-Q53",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/85"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/66"
       ]
     },
     {
       "group": "M1-Q54",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/86"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/67"
       ]
     },
     {
       "group": "M1-Q55",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/166"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/136"
       ]
     },
     {
       "group": "M1-Q56",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/167"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/137"
       ]
     },
     {
       "group": "M1-Q6",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/62"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
       ]
     },
     {
       "group": "M1-Q7",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/166"
       ]
     },
     {
       "group": "M1-Q71",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/130"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/100"
       ]
     },
     {
       "group": "M1-Q72",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/170"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/140"
       ]
     },
     {
       "group": "M1-Q73",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/171"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/141"
       ]
     },
     {
       "group": "M1-Q8",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/64"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/167"
       ]
     },
     {
       "group": "M1-Q82",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/168"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/138"
       ]
     },
     {
       "group": "M1-Q86",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/169"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/139"
       ]
     },
     {
       "group": "M1-Q9",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/65"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
       ]
     },
     {
       "group": "T1-E1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/90"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/177"
       ]
     },
     {
@@ -12881,7 +12883,7 @@
       "group": "T1-G1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/91"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/178"
       ]
     },
     {
@@ -12909,21 +12911,21 @@
       "group": "T1-G5A",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/155"
       ]
     },
     {
       "group": "T1-G5B",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
       ]
     },
     {
       "group": "T1-G5C",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/143"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/113"
       ]
     },
     {
@@ -12944,387 +12946,527 @@
       "group": "T1-MID-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/185"
       ]
     },
     {
       "group": "T1-MID-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/186"
       ]
     },
     {
       "group": "T1-MID-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/187"
       ]
     },
     {
       "group": "T1-MID-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/188"
       ]
     },
     {
       "group": "T1-MID-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
       ]
     },
     {
       "group": "T1-Q1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/171"
       ]
     },
     {
       "group": "T1-Q10",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
       ]
     },
     {
       "group": "T1-Q11",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/160"
       ]
     },
     {
       "group": "T1-Q15",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/156"
       ]
     },
     {
       "group": "T1-Q16",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/92"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/179"
       ]
     },
     {
       "group": "T1-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/93"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/180"
       ]
     },
     {
       "group": "T1-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/94"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/181"
       ]
     },
     {
       "group": "T1-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/95"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/182"
       ]
     },
     {
       "group": "T1-Q2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/172"
       ]
     },
     {
       "group": "T1-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/96"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/183"
       ]
     },
     {
       "group": "T1-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/97"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/184"
       ]
     },
     {
       "group": "T1-Q28",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
       ]
     },
     {
       "group": "T1-Q29",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
       ]
     },
     {
       "group": "T1-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/173"
       ]
     },
     {
       "group": "T1-Q30",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
       ]
     },
     {
       "group": "T1-Q31",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
       ]
     },
     {
       "group": "T1-Q32",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
       ]
     },
     {
       "group": "T1-Q33",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
       ]
     },
     {
       "group": "T1-Q34",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/98"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/71"
       ]
     },
     {
       "group": "T1-Q35",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/99"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/72"
       ]
     },
     {
       "group": "T1-Q4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/174"
       ]
     },
     {
       "group": "T1-Q42",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/157"
       ]
     },
     {
       "group": "T1-Q43",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
       ]
     },
     {
       "group": "T1-Q44",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/158"
       ]
     },
     {
       "group": "T1-Q45",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/159"
       ]
     },
     {
       "group": "T1-Q46",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/144"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/114"
       ]
     },
     {
       "group": "T1-Q47",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
       ]
     },
     {
       "group": "T1-Q48",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
       ]
     },
     {
       "group": "T1-Q49",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
       ]
     },
     {
       "group": "T1-Q5",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/175"
+      ]
+    },
+    {
+      "group": "T1-Q50",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/161"
       ]
     },
     {
       "group": "T1-Q51",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/162"
       ]
     },
     {
       "group": "T1-Q52",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
       ]
     },
     {
       "group": "T1-Q53",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/100"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/73"
       ]
     },
     {
       "group": "T1-Q54",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/172"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/142"
       ]
     },
     {
       "group": "T1-Q55",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/173"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/143"
+      ]
+    },
+    {
+      "group": "T1-Q56",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/163"
+      ]
+    },
+    {
+      "group": "T1-Q59",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/164"
       ]
     },
     {
       "group": "T1-Q6",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/176"
       ]
     },
     {
       "group": "T1-Q62",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/145"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/115"
       ]
     },
     {
       "group": "T1-Q66",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "T1-Q69",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/165"
       ]
     },
     {
       "group": "T1-Q70",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/146"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/116"
       ]
     },
     {
       "group": "T1-Q71",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/147"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/117"
       ]
     },
     {
       "group": "T1-Q72",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/148"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/118"
       ]
     },
     {
       "group": "T1-Q8",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
       ]
     },
     {
       "group": "T1-Q9",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
       ]
     },
     {
       "group": "T1-RECIP-LAB",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/36",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/183",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/184"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/23",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/153",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/154"
       ]
     },
     {
       "group": "T1-RECIP-Q1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
       ]
     },
     {
       "group": "T1-RECIP-Q2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
       ]
     },
     {
       "group": "T1-RECIP-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
       ]
     },
     {
       "group": "T1-REV-Q31",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/155"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/125"
       ]
     },
     {
       "group": "T1-REV-Q32",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/156"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/126"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-68-Q32",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/189"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-68-Q33",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/190"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-68-Q34",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/191"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-68-Q35",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/192"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-68-Q36",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/193"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-68-Q37",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/194"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-71-Q25",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/195"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-71-Q26",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/196"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-71-Q27",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/197"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-71-Q28",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/198"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-71-Q29",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/199"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-71-Q30",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/200"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-73-Q10",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/201"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-73-Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/202"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-73-Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/203"
+      ]
+    },
+    {
+      "group": "T1-REVIEW-73-Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/204"
       ]
     },
     {
       "group": "T1-STD-Q4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/157"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/127"
       ]
     }
   ],
@@ -13336,7 +13478,7 @@
     "Reconcile all printed subparts, visual correspondence, rounding targets and family routing. Run no .NET tests during A–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "e54a553c1ec14ca46fc9a954e0b872700005694e95bf66099c3a4d55aeae9093",
+  "canonicalBodySha256": "ce56512db0eb71959e962a90885fad7ca5c24f5a22e7922586c4457000cbeec3",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [
@@ -13655,7 +13797,7 @@
       "expectedMathematics": "أهداف ومفردات وتعريفات النسب الثلاث",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/182"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
       ],
       "supportingVisualGroup": "CONCEPT-RATIOS",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13674,7 +13816,7 @@
       "expectedMathematics": "تشابه المثلثات",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/180"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/150"
       ],
       "supportingVisualGroup": "CONCEPT-SIMILAR",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13693,7 +13835,7 @@
       "expectedMathematics": "القيم الخاصة",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/179"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
       ],
       "supportingVisualGroup": "CONCEPT-SPECIAL",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13767,9 +13909,9 @@
       "expectedMathematics": "المقلوبات والجدول",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/36",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/183",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/184"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/23",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/153",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/154"
       ],
       "supportingVisualGroup": "T1-RECIP-LAB",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13806,7 +13948,7 @@
       "expectedMathematics": "أهداف ومفردات والنسب الست والمقلوبات وعلاقات القسمة",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/182"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
       ],
       "supportingVisualGroup": "CONCEPT-RATIOS",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13825,7 +13967,7 @@
       "expectedMathematics": "تشابه المثلثات وإكمال النسب الخمس",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/180"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/150"
       ],
       "supportingVisualGroup": "CONCEPT-SIMILAR",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13844,7 +13986,7 @@
       "expectedMathematics": "جدول الزوايا الخاصة وحل الضلع",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/179"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
       ],
       "supportingVisualGroup": "CONCEPT-SPECIAL",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13881,7 +14023,7 @@
       "expectedMathematics": "زاويتا ارتفاع وانخفاض",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/181"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
       ],
       "supportingVisualGroup": "CONCEPT-ELEVATION",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13900,7 +14042,7 @@
       "expectedMathematics": "زاويتا نظر وقياس غير مباشر",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/165"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/135"
       ],
       "supportingVisualGroup": "M1-Q44",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13937,7 +14079,7 @@
       "expectedMathematics": "الإحداثيات والهوية",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/168"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/138"
       ],
       "supportingVisualGroup": "M1-Q82",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13974,7 +14116,7 @@
       "expectedMathematics": "أهداف ومفردات والنسب الست والمقلوبات وعلاقات القسمة",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/182"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
       ],
       "supportingVisualGroup": "CONCEPT-RATIOS",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -13993,7 +14135,7 @@
       "expectedMathematics": "تشابه المثلثات وإكمال النسب الخمس",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/180"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/150"
       ],
       "supportingVisualGroup": "CONCEPT-SIMILAR",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14012,7 +14154,7 @@
       "expectedMathematics": "جدول الزوايا الخاصة وحل الضلع",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/179"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
       ],
       "supportingVisualGroup": "CONCEPT-SPECIAL",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14049,7 +14191,7 @@
       "expectedMathematics": "زاويتا ارتفاع وانخفاض",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/181"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
       ],
       "supportingVisualGroup": "CONCEPT-ELEVATION",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14068,7 +14210,7 @@
       "expectedMathematics": "زاويتا نظر وقياس غير مباشر",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/165"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/135"
       ],
       "supportingVisualGroup": "M1-Q44",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14105,7 +14247,7 @@
       "expectedMathematics": "الإحداثيات والهوية",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/168"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/138"
       ],
       "supportingVisualGroup": "M1-Q82",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14142,7 +14284,7 @@
       "expectedMathematics": "أهداف ومفردات والنسب الست",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/182"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
       ],
       "supportingVisualGroup": "CONCEPT-RATIOS",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14161,7 +14303,7 @@
       "expectedMathematics": "المقلوبات والنسب الخمس والقيم الخاصة",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/179"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
       ],
       "supportingVisualGroup": "CONCEPT-SPECIAL",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14216,7 +14358,7 @@
       "expectedMathematics": "الارتفاع والانخفاض",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/181"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
       ],
       "supportingVisualGroup": "CONCEPT-ELEVATION",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14271,7 +14413,7 @@
       "expectedMathematics": "أهداف ومفردات والنسب الست",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/182"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
       ],
       "supportingVisualGroup": "CONCEPT-RATIOS",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14290,7 +14432,7 @@
       "expectedMathematics": "المقلوبات والنسب الخمس والقيم الخاصة",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/179"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
       ],
       "supportingVisualGroup": "CONCEPT-SPECIAL",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
@@ -14345,7 +14487,7 @@
       "expectedMathematics": "الارتفاع والانخفاض",
       "artifactPaths": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6",
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/181"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
       ],
       "supportingVisualGroup": "CONCEPT-ELEVATION",
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",

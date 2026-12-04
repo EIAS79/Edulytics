@@ -66,27 +66,28 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
-    "Review remaining body-source visual/task equivalence at item level and confirm cross-lesson ownership of related applications and cumulative-review tasks.",
-    "Some source actions still use bounded numerical companions, not the full source-specific response format. Need final exact-family audit and Arabic/Western digit, pathway/fallback and visual-alignment written fixtures."
+    "Independent reconciliation of remaining related unit-review ownership and source-task exactness across five editions is not established by the current static crosswalk.",
+    "G5 edition/term not established by cover evidence; source body and location are identified.",
+    "Runtime and Stage D tests written but not run."
   ],
   "indexCode": "G11-052",
-  "stageA": "BODY_NUMBERED_CORE_EXERCISES_RECORDED; CONCEPT_CROSSWALK_ADDED; FINAL_ITEM_AUDIT_PENDING",
-  "stageB": "TARGETED_GENERAL_ADVANCED_RESPONSE_MODE_AND_VISUAL_REPAIRS; NATIVE_CANONICAL_SYNC",
-  "stageC": "24_CANDIDATE_FAMILIES; 1145_BOUND; 72_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "stageA": "BODY_CORE_EXERCISE_AND_CONCEPT_CROSSWALK_STATIC_REVIEWED; INDEPENDENT_DENOMINATOR_NOT_ESTABLISHED",
+  "stageB": "TARGETED_SOURCE_RESPONSE_AND_GEOMETRY_CORRECTIONS; NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "28_CANDIDATE_FAMILIES; 1151_BOUND; 66_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
   "sourceCounts": {
     "primaryBooksConfirmed": 9,
     "primaryBodySources": 3,
     "supplementaryBodySources": 2,
     "sourceParentLocationsRecorded": 576,
     "sourceLearningActionsRecorded": 1217,
-    "candidateExactCompanionActions": 1145,
-    "explicitTeacherReviewActions": 72,
+    "candidateExactCompanionActions": 1151,
+    "explicitTeacherReviewActions": 66,
     "nativeWorkedExamples": 316,
-    "nativeVisualEntries": 185,
+    "nativeVisualEntries": 205,
     "instructionalConceptCrosswalkEntries": 41,
     "originalCooldownItems": 3
   },
-  "sourceScope": "Nine primary PDFs confirmed, five applicable body editions; all numbered core body exercises recorded for T1 1–87, M1/M4 1–91, G3/G5 1–57. Related unit guides/tests and comprehensive review crosswalk recorded. Corrected general/advanced response modes, multipart tasks and original conceptual diagrams. Source denominator remains provisional pending final item-level audit.",
+  "sourceScope": "Nine primary PDFs confirmed, five applicable source ranges. Prior body and review evidence reused; T1 53–60 re-inspected for concrete response-mode defects; source-specific fixes applied. All numbered core exercises have recorded original equivalents; no claim of independent complete source denominator.",
   "firstIncompleteLessonOrdinal": 52,
   "nextEligibleLessonOrdinal": 52,
   "productionRouting": false,
@@ -96,9 +97,11 @@
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-source-elements.json",
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-stage-c-exact-contract.json",
-    "canonicalBodySha256": "e54a553c1ec14ca46fc9a954e0b872700005694e95bf66099c3a4d55aeae9093",
+    "canonicalBodySha256": "ce56512db0eb71959e962a90885fad7ca5c24f5a22e7922586c4457000cbeec3",
     "tests": [
-      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs"
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052ContentTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ContentTests.cs"
     ]
   },
   "startUtc": "2026-12-04T06:34:07.222067+00:00",

@@ -19,8 +19,10 @@ public sealed class UaeG11Batch046To050ContentTests
         CanonicalLessonContentPackContract.Validate(document);
         CanonicalLessonContentMaterializer.Materialize(document);
         string[] suffixes=["07:05","07:06","07:07","08:01","08:02"];
-        Assert.Equal(50,document.Lessons.Count);
-        Assert.Equal(50,document.Lessons.Select(v=>v.LessonCode).Distinct().Count());
+        Assert.InRange(document.Lessons.Count,50,130);
+        Assert.Equal(document.Lessons.Count,document.Lessons.Select(v=>v.LessonCode).Distinct().Count());
+        var blueprint=Assert.Single(PedagogicalLessonBlueprintRegistry.LoadEmbeddedDocuments(),x=>x.PackCode=="UAE-MOE-MATH"&&x.LogicalLevel==11);
+        Assert.Equal(blueprint.Lessons.OrderBy(x=>x.SortOrder).Take(document.Lessons.Count).Select(x=>x.LessonCode).OrderBy(x=>x),document.Lessons.Select(x=>x.LessonCode).OrderBy(x=>x));
         foreach(string suffix in suffixes)
         {
             string code="PED:UAE-MOE-MATH:L11:UNIFIED:"+suffix;

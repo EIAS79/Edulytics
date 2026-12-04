@@ -23,11 +23,16 @@ public sealed class UaeG11Lesson052RightTriangleTrigTests
     [InlineData("uae.g11.unified.u08.l04.midpoint_two_angles")]
     [InlineData("uae.g11.unified.u08.l04.extreme_acute_ratio")]
     [InlineData("uae.g11.unified.u08.l04.vertical_observation")]
+    [InlineData("uae.g11.unified.u08.l04.right_triangle_context_outputs")]
+    [InlineData("uae.g11.unified.u08.l04.special_triangle_algebra")]
+    [InlineData("uae.g11.unified.u08.l04.six_ratios_missing_side")]
+    [InlineData("uae.g11.unified.u08.l04.two_selected_ratios")]
     public void CandidateFamiliesGenerateAndVerify(string family)
     {
         const string lesson="PED:UAE-MOE-MATH:L11:UNIFIED:08:04";
         Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family),family);
-        Assert.True(LessonPracticeInteractionRegistry.TryResolve(family,out _),family);
+        Assert.True(LessonPracticeInteractionRegistry.TryResolve(family,out var interaction),family);
+        Assert.Equal(LessonPracticeInteractionKind.StructuredEntry,interaction!.InteractionKind);
         var engine=new ExactSkillContractQuestionEngine();
         var questions=engine.Generate(lesson,lesson,[family],ExactSkillQuestionDifficulty.Standard,8,52001,[]);
         Assert.NotEmpty(questions);
@@ -35,6 +40,8 @@ public sealed class UaeG11Lesson052RightTriangleTrigTests
         {
             Assert.True(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,q.CorrectAnswer));
             Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"invalid"));
+            Assert.False(ExactSkillContractQuestionEngine.Verify(family,new Dictionary<string,int>(),q.CorrectAnswer));
+            Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,""));
             Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"-1"));
         }
     }
@@ -68,5 +75,25 @@ public sealed class UaeG11Lesson052RightTriangleTrigTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"extreme_acute_ratio",p,"3/5"));
         p["m"]=1;
         Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"extreme_acute_ratio",p,"4/3"));
+    }
+
+    [Fact]
+    public void SourceContextAndDigitFixtures()
+    {
+        const string prefix="uae.g11.unified.u08.l04.";
+        var p=new Dictionary<string,int>{{"a",3},{"b",4},{"m",2},{"t",30}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"right_triangle_context_outputs",p,"15"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"right_triangle_context_outputs",p,"١٥"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"right_triangle_context_outputs",p,"12"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"six_ratios_missing_side",p,"3/5,4/5,3/4,5/3,5/4,4/3"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"six_ratios_missing_side",p,"٣/٥,٤/٥,٣/٤,٥/٣,٥/٤,٤/٣"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"two_selected_ratios",p,"4/3,3/5"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"two_selected_ratios",p,"3/4,3/5"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"special_triangle_algebra",p,"3"));
+        p["m"]=3;
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"special_triangle_algebra",p,"3"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"special_triangle_algebra",p,"-3"));
+        p["a"]=1;
+        Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"special_triangle_algebra",p,"1"));
     }
 }
