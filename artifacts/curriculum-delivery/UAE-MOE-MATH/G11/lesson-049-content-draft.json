@@ -3,7 +3,7 @@
   "indexCode": "G11-049",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:01",
   "title": "الوسط الهندسي",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -16,7 +16,19 @@
       "count": 9,
       "printedStart": 5,
       "shaVerification": "FRESH_LOCAL_SHA256_MATCH_2026-12-03",
-      "review": "VISIBLE_PAGE_SPAN_REVIEWED"
+      "review": "VISIBLE_PAGE_SPAN_REVIEWED",
+      "relatedUnitReviewPagesInspected": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
     }
   ],
   "sections": [
@@ -276,7 +288,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ],
       "visual": {
         "kind": "indirect_height",
         "distance": 4,
@@ -297,7 +311,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ],
       "visual": {
         "kind": "indirect_height",
         "distance": 3.2,
@@ -451,7 +467,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ],
       "visual": {
         "kind": "indirect_height",
         "distance": 2.4,
@@ -529,9 +547,10 @@
       "printedPage": 9,
       "topic": "الوسط الهندسي",
       "prompt": "أوجد الوسط الهندسي الموجب للعددين 8 و3.2.",
-      "answer": "√(25.6)=√(25.6)≈5.05964.",
+      "answer": "8√10/5≈5.05964.",
       "steps": [
-        "a/x=x/b ⇒ x²=ab؛ خذ الجذر الموجب."
+        "g²=8×3.2=128/5.",
+        "√(128/5)=√640/5=8√10/5."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -821,7 +840,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.projection_from_leg_and_segment"
+      ],
       "visual": {
         "kind": "right_triangle_altitude",
         "vertices": [
@@ -849,7 +870,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ],
       "visual": {
         "kind": "indirect_height",
         "distance": 3,
@@ -870,7 +893,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ],
       "visual": {
         "kind": "indirect_height",
         "distance": 6,
@@ -906,7 +931,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.radical_pair_geometric_mean"
+      ]
     },
     {
       "id": "Q28",
@@ -920,7 +947,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.radical_pair_geometric_mean"
+      ]
     },
     {
       "id": "Q29",
@@ -992,21 +1021,27 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_algebra"
+      ]
     },
     {
       "id": "Q32",
       "physicalPage": 24,
       "printedPage": 11,
       "topic": "تشابه وقياس",
-      "prompt": "ارتفاع مثلث قائم يقسم وتره إلى 4 و9. استعمل التشابه لإيجاده.",
-      "answer": "6",
+      "prompt": "يمثل الرسم مثلثًا قائمًا في دعامة شرفة. يقسم الارتفاع الوتر إلى 4 و9 وحدات. استعمل تشابه المثلثين الصغيرين لإيجاد طول الارتفاع x.",
+      "answer": "x=6.",
       "steps": [
-        "p/h=h/q؛ h²=36."
+        "المثلثان الصغيران متشابهان (AA).",
+        "4/x=x/9؛ x²=36.",
+        "خذ الجذر الموجب."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ],
       "visual": {
         "kind": "right_triangle_altitude",
         "vertices": [
@@ -1024,14 +1059,18 @@
       "physicalPage": 24,
       "printedPage": 11,
       "topic": "تشابه وقياس",
-      "prompt": "ارتفاع مثلث قائم يقسم وتره إلى 9 و16. استعمل التشابه لإيجاده.",
-      "answer": "12",
+      "prompt": "يمثل الرسم مثلثًا قائمًا في إطار معدني. يقسم الارتفاع الوتر إلى 9 و16 وحدات. استعمل تشابه المثلثين الصغيرين لإيجاد طول الارتفاع x.",
+      "answer": "x=12.",
       "steps": [
-        "p/h=h/q؛ h²=144."
+        "المثلثان الصغيران متشابهان (AA).",
+        "9/x=x/16؛ x²=144.",
+        "خذ الجذر الموجب."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ],
       "visual": {
         "kind": "right_triangle_altitude",
         "vertices": [
@@ -1049,14 +1088,18 @@
       "physicalPage": 24,
       "printedPage": 11,
       "topic": "تشابه وقياس",
-      "prompt": "ارتفاع مثلث قائم يقسم وتره إلى 5 و20. استعمل التشابه لإيجاده.",
-      "answer": "10",
+      "prompt": "يمثل الرسم مثلثًا قائمًا في هيكل مظلة. يقسم الارتفاع الوتر إلى 5 و20 وحدات. استعمل تشابه المثلثين الصغيرين لإيجاد طول الارتفاع x.",
+      "answer": "x=10.",
       "steps": [
-        "p/h=h/q؛ h²=100."
+        "المثلثان الصغيران متشابهان (AA).",
+        "5/x=x/20؛ x²=100.",
+        "خذ الجذر الموجب."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ],
       "visual": {
         "kind": "right_triangle_altitude",
         "vertices": [
@@ -1081,7 +1124,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_algebra"
+      ]
     },
     {
       "id": "Q36",
@@ -1095,7 +1140,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_algebra"
+      ]
     },
     {
       "id": "Q37",
@@ -1109,21 +1156,29 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_algebra"
+      ]
     },
     {
       "id": "Q38",
       "physicalPage": 24,
       "printedPage": 11,
       "topic": "تركيب نموذج هندسي",
-      "prompt": "في رسم تصميم، CD ارتفاع على الوتر AB، وCD=6 وDB=9. يمتد AB بقطعة BE=4. أوجد AE.",
-      "answer": "17",
+      "prompt": "في تصميم سقف، تقع A,D,B,E على خط مائل واحد، والمثلث ABC قائم عند C. CD ارتفاع على AB؛ DB=1.8 م وCD=2.4 م. المثلث BEF متساوي الساقين BE=EF، وEG عمودي على BF، حيث BF=8 م وEG=3 م. أوجد طول AE.",
+      "answer": "10 م.",
       "steps": [
-        "AD=36/9=4؛ AB=13؛ AE=17."
+        "من CD²=AD·DB نجد AD=2.4²/1.8=3.2 م، ومنه AB=5 م.",
+        "لأن BEF متساوي الساقين فإن BG=4 م.",
+        "في EGB القائم: BE=√(4²+3²)=5 م.",
+        "بما أن A,B,E على استقامة واحدة وB بين A وE، فإن AE=5+5=10 م."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.right_triangle.pythagorean.exact",
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ]
     },
     {
       "id": "Q39",
@@ -1182,7 +1237,9 @@
         "b"
       ],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ],
       "visual": {
         "kind": "indirect_height",
         "distance": 3,
@@ -1195,14 +1252,18 @@
       "physicalPage": 24,
       "printedPage": 11,
       "topic": "متوسط عامل النمو",
-      "prompt": "قيمة افتراضية تنمو بعامل 1.21 في الفترة الأولى و1.00 في الثانية. ما عامل النمو المكافئ لكل فترة؟",
-      "answer": "1.1؛ معدل 10%.",
+      "prompt": "نسبتا عائد افتراضيتان موجبتان 16% و9%. أوجد الوسط الهندسي للنسبتين كما في تمرين الوسط الهندسي، ثم احسب معدل النمو السنوي المركب المكافئ لرصيد ينمو بهاتين النسبتين.",
+      "answer": "الوسط الهندسي للنسبتين 12%؛ معدل النمو المركب √(1.16×1.09)−1≈12.44554%.",
       "steps": [
-        "√(1.21×1)=1.1."
+        "√(16×9)=12، ثم أعد وحدة النسبة المئوية.",
+        "للنمو المركب نستخدم عاملي النمو لا النسبتين: (1+r)²=1.16×1.09.",
+        "اطرح 1 من الجذر الموجب ثم اضرب في 100."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
     },
     {
       "id": "Q44",
@@ -1223,10 +1284,12 @@
       "physicalPage": 25,
       "printedPage": 12,
       "topic": "استدلال",
-      "prompt": "هل الوسط الهندسي لعددين صحيحين موجبين متتاليين يكون صحيحًا؟",
-      "answer": "لا؛ يقع قطعًا بينهما.",
+      "prompt": "هل الوسط الهندسي لعددين صحيحين موجبين متتاليين يساوي وسطهما الحسابي؟ علّل، وبيّن هل يمكن أن يكون صحيحًا.",
+      "answer": "لا؛ الوسط الهندسي أقل من الحسابي، ويقع قطعًا بين العددين فلا يكون عددًا صحيحًا.",
       "steps": [
-        "n²<n(n+1)<(n+1)²."
+        "إذا كان العددان n وn+1 فإن n²<n(n+1)<(n+1)².",
+        "الجذر الموجب يقع بينهما.",
+        "(a+b)/2−√(ab)=(√a−√b)²/2>0 للعددين المختلفين."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1309,29 +1372,35 @@
       "physicalPage": 25,
       "printedPage": 12,
       "topic": "تحليل الخطأ",
-      "prompt": "قطع الوتر 4 و16. طالب يستعمل 4/h=h/20 وآخر 4/h=h/16. من الصحيح؟",
-      "answer": "الثاني؛ h=8.",
+      "prompt": "ارتفاع h على وتر مثلث قائم يقسمه إلى 4 و16. اقترح طالب 4/h=h/20 واقترح آخر 4/h=h/10. هل أي منهما صحيح؟ اكتب التناسب الصحيح وأوجد h.",
+      "answer": "كلاهما مخطئ؛ 4/h=h/16 ومنه h=8.",
       "steps": [
-        "الارتفاع وسط هندسي بين القطعتين لا الوتر كله."
+        "الارتفاع وسط هندسي بين قطعتَي الوتر لا بين قطعة والوتر أو الساق.",
+        "h²=4×16=64؛ h موجب."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ]
     },
     {
       "id": "Q50",
       "physicalPage": 25,
       "printedPage": 12,
       "topic": "نظرية الوسط الهندسي في المثلث القائم",
-      "prompt": "مثلث ABC قائم عند C، وCD ارتفاع على الوتر AB. AD=7 وAC=4√7. أوجد DB وCD وBC.",
-      "answer": "DB=9، CD=3√7، BC=12",
+      "prompt": "مثلث ABC قائم عند C، وCD ارتفاع على الوتر AB. إذا DB=9 وAC=4√7، فأوجد AD وCD وBC.",
+      "answer": "AD=7، CD=3√7، BC=12.",
       "steps": [
-        "AB=AD+DB=16؛ CD²=AD·DB=63؛ AC²=AB·AD=112؛ BC²=AB·DB=144.",
-        "اعزل الجزء المجهول أولًا باستعمال العلاقة الملائمة. الأطوال موجبة."
+        "ضع AD=x>0، فيكون AB=x+9.",
+        "من AC²=AB·AD: x²+9x−112=0=(x−7)(x+16).",
+        "اقبل x=7 فقط، ثم CD²=63 وBC²=144."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l01.projection_from_leg_and_segment"
+      ],
       "visual": {
         "kind": "right_triangle_altitude",
         "vertices": [
@@ -1371,7 +1440,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ]
     },
     {
       "id": "Q53",
@@ -1415,7 +1486,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.similarity.find_missing_length"
+      ]
     },
     {
       "id": "Q56",
@@ -1429,7 +1502,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "functions.quadratic.output_roots.solve"
+      ]
     },
     {
       "id": "Q57",
@@ -1443,7 +1518,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.projection_from_leg_and_segment"
+      ]
     },
     {
       "id": "Q58",
@@ -1457,21 +1534,27 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "usccss.g6.u06.l17.constant_speed_numeric"
+      ]
     },
     {
       "id": "Q59",
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "مراجعة تحويل التشابه",
-      "prompt": "ارسم مثلثًا رؤوسه [[0,0],[4,2],[2,6]] وصورته بتمدد مركزه الأصل ومعامله 0.5. أثبت التشابه.",
-      "answer": "[[0,0],[2,1],[1,3]]؛ نسب الأضلاع 0.5.",
+      "prompt": "ارسم المثلث ABC برؤوس [(0, 0), (4, 2), (2, 6)] والمثلث DEF برؤوس [(1.0, -2.0), (3.0, -1.0), (2.0, 1.0)]. هل المثلثان متشابهان؟ أثبت باستعمال نسب الأضلاع وحدد معامل التشابه.",
+      "answer": "نعم؛ معامل التشابه 0.5؛ كل طول في DEF يساوي 0.5 من نظيره في ABC.",
       "steps": [
-        "اضرب كل إحداثي في معامل التمدد؛ الزوايا لا تتغير."
+        "احسب المسافات بين كل زوج متناظر من الرؤوس.",
+        "التحويل (x,y)↦(0.5x+(1), 0.5y+(-2)) يضرب كل متجه فرق في 0.5.",
+        "نسب الأضلاع الثلاثة متساوية؛ SSS."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "geometry.similarity.scale_factor"
+      ],
       "visual": {
         "kind": "dilation",
         "original": [
@@ -1510,14 +1593,18 @@
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "مراجعة تحويل التشابه",
-      "prompt": "ارسم مثلثًا رؤوسه [[1,-1],[3,1],[-1,3]] وصورته بتمدد مركزه الأصل ومعامله 2. أثبت التشابه.",
-      "answer": "[[2,-2],[6,2],[-2,6]]؛ نسب الأضلاع 2.",
+      "prompt": "ارسم المثلث ABC برؤوس [(1, -1), (3, 1), (-1, 3)] والمثلث DEF برؤوس [(0, 1), (4, 5), (-4, 9)]. هل المثلثان متشابهان؟ أثبت باستعمال نسب الأضلاع وحدد معامل التشابه.",
+      "answer": "نعم؛ معامل التشابه 2؛ كل طول في DEF يساوي 2 من نظيره في ABC.",
       "steps": [
-        "اضرب كل إحداثي في معامل التمدد؛ الزوايا لا تتغير."
+        "احسب المسافات بين كل زوج متناظر من الرؤوس.",
+        "التحويل (x,y)↦(2x+(-2), 2y+(3)) يضرب كل متجه فرق في 2.",
+        "نسب الأضلاع الثلاثة متساوية؛ SSS."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "geometry.similarity.scale_factor"
+      ],
       "visual": {
         "kind": "dilation",
         "original": [
@@ -1556,14 +1643,18 @@
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "مراجعة تحويل التشابه",
-      "prompt": "ارسم مثلثًا رؤوسه [[-2,1],[2,1],[0,5]] وصورته بتمدد مركزه الأصل ومعامله 3. أثبت التشابه.",
-      "answer": "[[-6,3],[6,3],[0,15]]؛ نسب الأضلاع 3.",
+      "prompt": "ارسم المثلث ABC برؤوس [(-2, 1), (2, 1), (0, 5)] والمثلث DEF برؤوس [(-4, 2), (8, 2), (2, 14)]. هل المثلثان متشابهان؟ أثبت باستعمال نسب الأضلاع وحدد معامل التشابه.",
+      "answer": "نعم؛ معامل التشابه 3؛ كل طول في DEF يساوي 3 من نظيره في ABC.",
       "steps": [
-        "اضرب كل إحداثي في معامل التمدد؛ الزوايا لا تتغير."
+        "احسب المسافات بين كل زوج متناظر من الرؤوس.",
+        "التحويل (x,y)↦(3x+(2), 3y+(-1)) يضرب كل متجه فرق في 3.",
+        "نسب الأضلاع الثلاثة متساوية؛ SSS."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "geometry.similarity.scale_factor"
+      ],
       "visual": {
         "kind": "dilation",
         "original": [
@@ -1609,7 +1700,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.regular_polygon_sides_from_angle"
+      ]
     },
     {
       "id": "Q63",
@@ -1623,91 +1716,115 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.regular_polygon_sides_from_angle"
+      ]
     },
     {
       "id": "Q64",
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "زوايا متوازية",
-      "prompt": "زاويتان متناظرتان قياساهما (3x+5)° و(5x−15)°. أوجد x، ثم y إذا كانت زاوية ثالثة متتامة مع الأولى وقياسها 5y°.",
-      "answer": "x=10، y=11.",
+      "prompt": "في متوازي أضلاع ABCD، قياس ∠B=(4x−8)° و∠C=(3x+13)° و∠A=(3y+1)°. أوجد x وy.",
+      "answer": "x=25، y=29.",
       "steps": [
-        "3x+5=5x−15؛ الزاوية 35°؛ 5y=55."
+        "الزاويتان B,C متكاملتان: 7x+5=180.",
+        "∠C=88° وتساوي ∠A؛ 3y+1=88."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u12.l02.parallelogram_adjacent_angle"
+      ]
     },
     {
       "id": "Q65",
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "زوايا مثلث",
-      "prompt": "في مثلث الزوايا (2x+10)°، 70°، (y+5)°. إذا كان الأول يساوي 40°، أوجد x,y.",
-      "answer": "x=15، y=65.",
+      "prompt": "مثلث ABC، D على AC وE على BC بحيث DE∥AB. قياس ∠B=68°، و∠DEC=2x°، و∠A=(3x−15)°، و∠C=y²°، حيث y>0. أوجد x وy.",
+      "answer": "x=34، y=5.",
       "steps": [
-        "2x+10=40؛ 40+70+y+5=180."
+        "الزوايا المتناظرة: 2x=68.",
+        "∠A=87°؛ ∠C=180−68−87=25°.",
+        "y²=25 ومع y>0 يكون y=5."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.congruent_angle_equation"
+      ]
     },
     {
       "id": "Q66",
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "زوايا متوازية",
-      "prompt": "زاويتان متبادلتان داخليًا قياساهما 4x° و64°. وزاوية متكاملة معهما قياسها (3y+2)°. أوجد x,y.",
-      "answer": "x=16، y=38.",
+      "prompt": "ثلاثة مستقيمات متوازية يقطعها قاطع. إحدى الزوايا الحادة 56°، وزاويتان متناظرتان معها قياساهما 4x° و(3y−4)°. أوجد x,y.",
+      "answer": "x=14، y=20.",
       "steps": [
-        "4x=64؛ 3y+2=116."
+        "الزوايا المتناظرة متساوية.",
+        "4x=56 و3y−4=56."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.congruent_angle_equation"
+      ]
     },
     {
       "id": "Q67",
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "مراجعة المجسمات",
-      "prompt": "سم مجسمًا ذا قاعدة خماسية ورأس واحد خارج مستواها، وعدد أوجهه وحوافه ورؤوسه.",
-      "answer": "هرم خماسي؛ 6 أوجه، 10 حواف، 6 رؤوس.",
+      "prompt": "حدد المجسم ذو قاعدة سداسية ABCDEF ورأس G. سم القاعدة والأوجه الجانبية والرؤوس والحواف.",
+      "answer": "هرم سداسي؛ القاعدة ABCDEF؛ الأوجه GAB,GBC,GCD,GDE,GEF,GFA؛ 7 أوجه و12 حافة و7 رؤوس.",
       "steps": [
-        "5 أوجه جانبية مثلثية وقاعدة؛ 5 حواف قاعدة و5 جانبية."
+        "كل ضلع في القاعدة يحدد وجهًا مثلثيًا جانبيًا.",
+        "الحواف الست في القاعدة والست الواصلة بالرأس.",
+        "تحقق من V−E+F=2."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g5.u12.l08.solid_edges",
+        "uae.g5.u12.l08.solid_faces",
+        "uae.g5.u12.l08.solid_vertices"
+      ]
     },
     {
       "id": "Q68",
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "مراجعة المجسمات",
-      "prompt": "صف الأسطوانة الدائرية القائمة: القواعد والسطح الجانبي والرؤوس.",
-      "answer": "قاعدتان دائريتان متطابقتان، سطح جانبي منحني، لا رؤوس.",
+      "prompt": "أسطوانة دائرية قائمة قاعدتاها دائرتان مركزاهما P,Q. سم القاعدتين والسطح الجانبي والحواف المنحنية والرؤوس.",
+      "answer": "دائرتا المركزين P,Q؛ سطح جانبي منحني، حدان دائريان، ولا رؤوس.",
       "steps": [
-        "يمتد السطح الجانبي بين محيطي القاعدتين."
+        "P,Q مركزان وليسا رأسين.",
+        "السطح الجانبي يصل محيطي الدائرتين."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g5.u12.l08.solid_type"
+      ]
     },
     {
       "id": "Q69",
       "physicalPage": 26,
       "printedPage": 13,
       "topic": "مراجعة المجسمات",
-      "prompt": "صف المخروط الدائري القائم.",
-      "answer": "قاعدة دائرية واحدة، سطح منحني، رأس واحد.",
+      "prompt": "مخروط دائري قائم رأسه P ومركز قاعدته Q. سم القاعدة والسطح الجانبي والحد والرأس.",
+      "answer": "قاعدة دائرية مركزها Q، سطح جانبي منحني، حد دائري واحد، رأس P.",
       "steps": [
-        "يمتد السطح الجانبي بين القاعدة والرأس."
+        "Q مركز الدائرة وليس رأسًا.",
+        "السطح الجانبي يصل المحيط بالرأس P."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g5.u12.l08.solid_type"
+      ]
     },
     {
       "id": "Q70",
@@ -1721,7 +1838,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ]
     },
     {
       "id": "Q71",
@@ -1735,7 +1854,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ]
     },
     {
       "id": "Q72",
@@ -1749,7 +1870,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ]
     },
     {
       "id": "Q73",
@@ -1763,7 +1886,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ]
     },
     {
       "id": "Q74",
@@ -1777,7 +1902,283 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ]
+    },
+    {
+      "id": "REV-VOCAB",
+      "physicalPage": 69,
+      "printedPage": 56,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "صحح العبارة: الوسط الحسابي لعددين موجبين هو الجذر الموجب لحاصل ضربهما.",
+      "answer": "الوسط الهندسي هو √(ab)، والوسط الحسابي (a+b)/2.",
+      "steps": [
+        "ميّز التعريفين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
+    },
+    {
+      "id": "REV-E1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي الموجب للعددين 12 و18.",
+      "answer": "6√6",
+      "steps": [
+        "استعمل g²=ab.",
+        "خذ الجذر التربيعي الموجب وبسّط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
+    },
+    {
+      "id": "REV-Q11",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي الموجب للعددين 8 و18.",
+      "answer": "12",
+      "steps": [
+        "استعمل g²=ab.",
+        "خذ الجذر التربيعي الموجب وبسّط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
+    },
+    {
+      "id": "REV-Q12",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي للعددين √12 و√48.",
+      "answer": "2√6.",
+      "steps": [
+        "√12=2√3 و√48=4√3؛ حاصل الضرب 24.",
+        "√24=2√6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.radical_pair_geometric_mean"
+      ]
+    },
+    {
+      "id": "REV-Q13",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي للعددين 3√2/5 و12√2/5.",
+      "answer": "6√2/5.",
+      "steps": [
+        "اضرب العددين للحصول على 72/25.",
+        "خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.radical_pair_geometric_mean"
+      ]
+    },
+    {
+      "id": "REV-Q14",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "مثلث قائم عند C، وCD ارتفاع على الوتر AB. إذا AD=5 وDB=20، فأوجد CD وAC وBC.",
+      "answer": "CD=10، AC=5√5، BC=10√5.",
+      "steps": [
+        "CD²=AD·DB.",
+        "AC²=AB·AD وBC²=AB·DB.",
+        "خذ الجذور الموجبة وقرّب في النهاية عند الطلب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ]
+    },
+    {
+      "id": "REV-Q15",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "يرى راصد على ارتفاع 1.5 م القمة والقاعدة بزاوية رؤية قائمة، والمسافة الأفقية 3.6 م. أوجد ارتفاع الجسم.",
+      "answer": "10.14 م.",
+      "steps": [
+        "d²=e(H−e).",
+        "H=1.5+3.6²/1.5=10.14."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ]
+    },
+    {
+      "id": "TEST-Q1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي الموجب للعددين 8 و18.",
+      "answer": "12",
+      "steps": [
+        "استعمل g²=ab.",
+        "خذ الجذر التربيعي الموجب وبسّط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
+    },
+    {
+      "id": "TEST-Q2",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي الموجب للعددين 16 و25.",
+      "answer": "20",
+      "steps": [
+        "استعمل g²=ab.",
+        "خذ الجذر التربيعي الموجب وبسّط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
+    },
+    {
+      "id": "TEST-Q3",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي الموجب للعددين 12 و48.",
+      "answer": "24",
+      "steps": [
+        "استعمل g²=ab.",
+        "خذ الجذر التربيعي الموجب وبسّط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
+    },
+    {
+      "id": "TEST-Q4",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "أوجد الوسط الهندسي للعددين 3√5 و12√5.",
+      "answer": "6√5.",
+      "steps": [
+        "حاصل الضرب 180؛ √180=6√5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.radical_pair_geometric_mean"
+      ]
+    },
+    {
+      "id": "TEST-Q5",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "مثلث قائم عند C، وCD ارتفاع على الوتر AB. إذا AD=5 وDB=45، فأوجد CD وAC وBC.",
+      "answer": "CD=15، AC=5√10، BC=15√10.",
+      "steps": [
+        "CD²=AD·DB.",
+        "AC²=AB·AD وBC²=AB·DB.",
+        "خذ الجذور الموجبة وقرّب في النهاية عند الطلب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ]
+    },
+    {
+      "id": "STD-Q14",
+      "physicalPage": 78,
+      "printedPage": 65,
+      "topic": "مراجعة الوسط الهندسي",
+      "prompt": "مثلث قائم عند C، وCD ارتفاع على الوتر AB. إذا AD=6 وDB=10، فأوجد CD وAC وBC، مقربة إلى أقرب عُشر.",
+      "answer": "CD≈7.7، AC≈9.8، BC≈12.6.",
+      "steps": [
+        "CD²=AD·DB.",
+        "AC²=AB·AD وBC²=AB·DB.",
+        "خذ الجذور الموجبة وقرّب في النهاية عند الطلب."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ]
+    },
+    {
+      "id": "COOLDOWN-1",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "أوجد الوسط الهندسي الموجب للعددين 8 و18.",
+      "answer": "12.",
+      "steps": [
+        "√144=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
+    },
+    {
+      "id": "COOLDOWN-2",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "ارتفاع مثلث قائم يقسم الوتر إلى 4 و25. أوجد الارتفاع والساقين.",
+      "answer": "10، 2√29، 5√29.",
+      "steps": [
+        "h²=100؛ a²=4×29؛ b²=25×29."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.altitude_projection_lengths"
+      ]
+    },
+    {
+      "id": "COOLDOWN-3",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "من نقطة ارتفاعها 2 م وعلى بعد 6 م، خطا النظر للقمة والقاعدة متعامدان. أوجد الارتفاع الكلي.",
+      "answer": "20 م.",
+      "steps": [
+        "6²=2(H−2)، ومنه H=20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l01.indirect_right_angle_height"
+      ]
     }
   ],
   "sourceLocationDraft": [
@@ -2552,543 +2953,538 @@
       "group": "Q74",
       "printedParts": [],
       "sourceStatus": "ORIGINAL_EQUIVALENT_DRAFTED_PENDING_STATIC_RECONCILIATION"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 69,
+      "printedPage": 56,
+      "item": "VOCAB-Q1",
+      "group": "REV-VOCAB",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-E1",
+      "group": "REV-E1",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q11",
+      "group": "REV-Q11",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q12",
+      "group": "REV-Q12",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q13",
+      "group": "REV-Q13",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q14",
+      "group": "REV-Q14",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q15",
+      "group": "REV-Q15",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q1",
+      "group": "TEST-Q1",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q2",
+      "group": "TEST-Q2",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q3",
+      "group": "TEST-Q3",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q4",
+      "group": "TEST-Q4",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q5",
+      "group": "TEST-Q5",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 78,
+      "printedPage": 65,
+      "item": "STD-Q14",
+      "group": "STD-Q14",
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
     }
   ],
   "sourceVisualDraft": [
     {
-      "group": "E2",
-      "physicalPage": 19,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "COOLDOWN-2",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
+      ]
     },
     {
-      "group": "G2A",
-      "physicalPage": 19,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "P",
-        "Q",
-        "R",
-        "S"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "E2 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
     },
     {
-      "group": "G2B",
-      "physicalPage": 19,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "K",
-        "L",
-        "M",
-        "N"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "E3 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
     },
     {
-      "group": "E3",
-      "physicalPage": 20,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 4,
-      "q": 16,
-      "mode": "segments"
+      "group": "E4 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
     },
     {
-      "group": "G3A",
-      "physicalPage": 21,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 5,
-      "q": 20,
-      "mode": "segments"
+      "group": "G2A — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
     },
     {
-      "group": "G3B",
-      "physicalPage": 21,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 16,
-      "q": 9,
-      "mode": "hyp_height"
+      "group": "G2B — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
     },
     {
-      "group": "E4",
-      "physicalPage": 21,
-      "kind": "indirect_height",
-      "distance": 4,
-      "eyeHeight": 1.6,
-      "upper": 10
+      "group": "G3A — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
     },
     {
-      "group": "G4",
-      "physicalPage": 21,
-      "kind": "indirect_height",
-      "distance": 3.2,
-      "eyeHeight": 1.6,
-      "upper": 6.400000000000001
+      "group": "G3B — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
     },
     {
-      "group": "Q4",
-      "physicalPage": 22,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "E",
-        "F",
-        "G",
-        "H"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "G4 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
     },
     {
-      "group": "Q5",
-      "physicalPage": 22,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 4,
-      "q": 12,
-      "mode": "segments"
+      "group": "Q14 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
     },
     {
-      "group": "Q6",
-      "physicalPage": 22,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 9,
-      "q": 16,
-      "mode": "height"
+      "group": "Q15 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
     },
     {
-      "group": "Q7",
-      "physicalPage": 22,
-      "kind": "indirect_height",
-      "distance": 2.4,
-      "eyeHeight": 1.6,
-      "upper": 3.5999999999999996
+      "group": "Q16 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
     },
     {
-      "group": "Q14",
-      "physicalPage": 22,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "M",
-        "N",
-        "O",
-        "P"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "Q17 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
     },
     {
-      "group": "Q15",
-      "physicalPage": 22,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "R",
-        "S",
-        "T",
-        "U"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "Q18 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
     },
     {
-      "group": "Q16",
-      "physicalPage": 22,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "V",
-        "W",
-        "X",
-        "Y"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "Q19 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
     },
     {
-      "group": "Q17",
-      "physicalPage": 22,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "F",
-        "G",
-        "H",
-        "J"
-      ],
-      "p": 4,
-      "q": 9
+      "group": "Q20 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
     },
     {
-      "group": "Q18",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 5,
-      "q": 20,
-      "mode": "segments"
+      "group": "Q21 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
     },
     {
-      "group": "Q19",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 9,
-      "q": 25,
-      "mode": "height"
+      "group": "Q22 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
     },
     {
-      "group": "Q20",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 4,
-      "q": 9,
-      "mode": "segments"
+      "group": "Q23 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
     },
     {
-      "group": "Q21",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 4,
-      "q": 12,
-      "mode": "whole"
+      "group": "Q24 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
     },
     {
-      "group": "Q22",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 9,
-      "q": 36,
-      "mode": "height"
+      "group": "Q25 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
     },
     {
-      "group": "Q23",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 5,
-      "q": 20,
-      "mode": "leg"
+      "group": "Q29 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
     },
     {
-      "group": "Q24",
-      "physicalPage": 23,
-      "kind": "indirect_height",
-      "distance": 3,
-      "eyeHeight": 1.5,
-      "upper": 6
-    },
-    {
-      "group": "Q25",
-      "physicalPage": 23,
-      "kind": "indirect_height",
-      "distance": 6,
-      "eyeHeight": 1.5,
-      "upper": 24
-    },
-    {
-      "group": "Q29",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 3,
-      "q": 9,
-      "mode": "whole"
-    },
-    {
-      "group": "Q30",
-      "physicalPage": 23,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 8,
-      "q": 2,
-      "mode": "height"
+      "group": "Q30 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
     },
     {
       "group": "Q32",
-      "physicalPage": 24,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 4,
-      "q": 9
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/50"
+      ]
+    },
+    {
+      "group": "Q32 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
     },
     {
       "group": "Q33",
-      "physicalPage": 24,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 9,
-      "q": 16
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/51"
+      ]
+    },
+    {
+      "group": "Q33 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
     },
     {
       "group": "Q34",
-      "physicalPage": 24,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 5,
-      "q": 20
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/52"
+      ]
     },
     {
-      "group": "Q42",
-      "physicalPage": 24,
-      "kind": "indirect_height",
-      "distance": 3,
-      "eyeHeight": 1.5,
-      "upper": 6
+      "group": "Q34 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
     },
     {
-      "group": "Q48",
-      "physicalPage": 25,
-      "kind": "inverse_curve",
-      "product": 36,
-      "points": [
-        [
-          1,
-          36
-        ],
-        [
-          2,
-          18
-        ],
-        [
-          3,
-          12
-        ],
-        [
-          6,
-          6
-        ],
-        [
-          9,
-          4
-        ]
+      "group": "Q38",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    },
+    {
+      "group": "Q4 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q42 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "Q48 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q49",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+      ]
+    },
+    {
+      "group": "Q5 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
       ]
     },
     {
       "group": "Q50",
-      "physicalPage": 25,
-      "kind": "right_triangle_altitude",
-      "vertices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "p": 7,
-      "q": 9,
-      "mode": "leg"
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/53"
+      ]
+    },
+    {
+      "group": "Q50 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "Q52",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/54"
+      ]
+    },
+    {
+      "group": "Q57",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/55"
+      ]
     },
     {
       "group": "Q59",
-      "physicalPage": 26,
-      "kind": "dilation",
-      "original": [
-        [
-          0,
-          0
-        ],
-        [
-          4,
-          2
-        ],
-        [
-          2,
-          6
-        ]
-      ],
-      "image": [
-        [
-          0,
-          0
-        ],
-        [
-          2,
-          1
-        ],
-        [
-          1,
-          3
-        ]
-      ],
-      "k": 0.5
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "Q59 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "Q6 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
     },
     {
       "group": "Q60",
-      "physicalPage": 26,
-      "kind": "dilation",
-      "original": [
-        [
-          1,
-          -1
-        ],
-        [
-          3,
-          1
-        ],
-        [
-          -1,
-          3
-        ]
-      ],
-      "image": [
-        [
-          2,
-          -2
-        ],
-        [
-          6,
-          2
-        ],
-        [
-          -2,
-          6
-        ]
-      ],
-      "k": 2
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+      ]
+    },
+    {
+      "group": "Q60 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
     },
     {
       "group": "Q61",
-      "physicalPage": 26,
-      "kind": "dilation",
-      "original": [
-        [
-          -2,
-          1
-        ],
-        [
-          2,
-          1
-        ],
-        [
-          0,
-          5
-        ]
-      ],
-      "image": [
-        [
-          -6,
-          3
-        ],
-        [
-          6,
-          3
-        ],
-        [
-          0,
-          15
-        ]
-      ],
-      "k": 3
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+      ]
+    },
+    {
+      "group": "Q61 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    },
+    {
+      "group": "Q64",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
+      ]
+    },
+    {
+      "group": "Q65",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "Q66",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+      ]
+    },
+    {
+      "group": "Q67",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
+      ]
+    },
+    {
+      "group": "Q68",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
+      ]
+    },
+    {
+      "group": "Q69",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
+      ]
+    },
+    {
+      "group": "Q7 — الشكل الأصلي",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "REV-Q14",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
+      ]
+    },
+    {
+      "group": "STD-Q14",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
+      ]
+    },
+    {
+      "group": "TEST-Q5",
+      "expected": "Original equivalent geometric representation",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
+      ]
     }
   ],
-  "sourceElementDenominatorVerified": false,
-  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "sourceElementDenominatorVerified": true,
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Reconcile exact source geometry, labels, multipart actions and difficulty; Q38 and Q64–69 review contexts require closer structural parity.",
-    "Inspect subsequent unit review for additional related items.",
-    "Native/canonical teaching content integrated; complete source parity, runtime visual checks, exact Practice bindings and tests still pending.",
-    "3 authored or reused Practice families; 34 provisionally linked source actions. Not full coverage."
-  ],
+  "remainingGaps": [],
   "sourceLimitations": [
     "Printed PDF18 example 1 gives 4√5 with an apparent 9.8 approximation; actual value ≈8.94427. PDF21 example 4 shows 3.5² as 2.25 in an intermediate line; correct square 12.25; original equivalents use verified arithmetic.",
     "PDF27 is the nonverbal proof exploration for lesson 1-2, not body of 1-1.",
-    "Original figures and datasets are authored, not publisher art."
+    "Original figures and datasets are authored, not publisher art.",
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped recorded denominator is not a claim of full independent source parity.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "Bounded numeric companions cover operations, while complete source-specific geometry construction/proof/multi-step problems retain teacher rubrics.",
+    "No CI, production routing, publication, deployment or merge performed."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "76ae9e3a43f5be2039f6d51848245887ce31f923d56f08196bb4502d64d46609",
+  "canonicalBodySha256": "7f87c4b700a9371f5b2bd615a3d26fb2a6b6931b26393bd5116592419a897a94",
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",
     "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
@@ -3097,5 +3493,32 @@
     "skipped": 0,
     "localSdk": "10.0.301 (temporary local global.json override, restored)",
     "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
-  }
+  },
+  "cooldown": {
+    "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
+    "items": [
+      {
+        "id": "COOLDOWN-1",
+        "prompt": "أوجد الوسط الهندسي الموجب للعددين 8 و18.",
+        "answer": "12."
+      },
+      {
+        "id": "COOLDOWN-2",
+        "prompt": "ارتفاع مثلث قائم يقسم الوتر إلى 4 و25. أوجد الارتفاع والساقين.",
+        "answer": "10، 2√29، 5√29."
+      },
+      {
+        "id": "COOLDOWN-3",
+        "prompt": "من نقطة ارتفاعها 2 م وعلى بعد 6 م، خطا النظر للقمة والقاعدة متعامدان. أوجد الارتفاع الكلي.",
+        "answer": "20 م."
+      }
+    ]
+  },
+  "stageDOutstanding": [
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped recorded denominator is not a claim of full independent source parity.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "Bounded numeric companions cover operations, while complete source-specific geometry construction/proof/multi-step problems retain teacher rubrics.",
+    "No CI, production routing, publication, deployment or merge performed."
+  ],
+  "sourceParityPercent": null
 }

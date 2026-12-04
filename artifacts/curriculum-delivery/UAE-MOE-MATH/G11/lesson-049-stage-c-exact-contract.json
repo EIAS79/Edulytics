@@ -1,11 +1,16 @@
 {
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:01",
-  "status": "STAGE_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
     "uae.g11.unified.u08.l01.altitude_projection_lengths",
     "uae.g11.unified.u08.l01.geometric_mean_exact",
-    "uae.g11.unified.u08.l01.right_triangle_similarity"
+    "uae.g11.unified.u08.l01.right_triangle_similarity",
+    "uae.g11.unified.u08.l01.indirect_right_angle_height",
+    "uae.g11.unified.u08.l01.projection_from_leg_and_segment",
+    "uae.g11.unified.u08.l01.geometric_mean_algebra",
+    "uae.g11.unified.u08.l01.radical_pair_geometric_mean",
+    "uae.g11.unified.u08.l01.regular_polygon_sides_from_angle"
   ],
   "implementedFamilies": [
     {
@@ -26,7 +31,18 @@
         "G11-049-T1-23-Q21-ACTION-1",
         "G11-049-T1-23-Q22-ACTION-1",
         "G11-049-T1-23-Q29-ACTION-1",
-        "G11-049-T1-23-Q30-ACTION-1"
+        "G11-049-T1-23-Q30-ACTION-1",
+        "G11-049-T1-24-Q32-ACTION-1",
+        "G11-049-T1-24-Q33-ACTION-1",
+        "G11-049-T1-24-Q34-ACTION-1",
+        "G11-049-T1-24-Q38-ACTION-1",
+        "G11-049-T1-25-Q49-ACTION-1",
+        "G11-049-T1-25-Q52-ACTION-1",
+        "G11-049-T1-70-REV-Q14-ACTION-1",
+        "G11-049-T1-73-TEST-Q5-ACTION-1",
+        "G11-049-T1-78-STD-Q14-ACTION-1",
+        "G11-049-T1-78-STD-Q14-ACTION-2",
+        "G11-049-T1-78-STD-Q14-ACTION-3"
       ],
       "sourceGroups": [
         "E3",
@@ -64,7 +80,14 @@
         "G11-049-T1-22-Q12-ACTION-1",
         "G11-049-T1-22-Q13-ACTION-1",
         "G11-049-T1-23-Q26-ACTION-1",
-        "G11-049-T1-26-Q54-ACTION-1"
+        "G11-049-T1-24-Q43-ACTION-1",
+        "G11-049-T1-26-Q54-ACTION-1",
+        "G11-049-T1-69-VOCAB-Q1-ACTION-1",
+        "G11-049-T1-70-REV-E1-ACTION-1",
+        "G11-049-T1-70-REV-Q11-ACTION-1",
+        "G11-049-T1-73-TEST-Q1-ACTION-1",
+        "G11-049-T1-73-TEST-Q2-ACTION-1",
+        "G11-049-T1-73-TEST-Q3-ACTION-1"
       ],
       "sourceGroups": [
         "E1",
@@ -111,28 +134,221 @@
         "Q17"
       ],
       "scope": "Companion; exact printed subpart and runtime verification pending."
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.indirect_right_angle_height",
+      "skillId": "geometry.right_triangle.geometric_mean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-21-E4-ACTION-1",
+        "G11-049-T1-21-G4-ACTION-1",
+        "G11-049-T1-22-Q7-ACTION-1",
+        "G11-049-T1-23-Q24-ACTION-1",
+        "G11-049-T1-23-Q25-ACTION-1",
+        "G11-049-T1-24-Q42-ACTION-2",
+        "G11-049-T1-70-REV-Q15-ACTION-1"
+      ],
+      "independentVerifier": "sight geometry exact height/distance"
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.projection_from_leg_and_segment",
+      "skillId": "geometry.right_triangle.geometric_mean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-23-Q23-ACTION-1",
+        "G11-049-T1-25-Q50-ACTION-1",
+        "G11-049-T1-26-Q57-ACTION-1"
+      ],
+      "independentVerifier": "given leg and projection, other projection and lengths"
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.geometric_mean_algebra",
+      "skillId": "geometry.right_triangle.geometric_mean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-23-Q31-ACTION-1",
+        "G11-049-T1-24-Q35-ACTION-1",
+        "G11-049-T1-24-Q36-ACTION-1",
+        "G11-049-T1-24-Q37-ACTION-1"
+      ],
+      "independentVerifier": "inverse geometric mean and variable projection algebra"
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.radical_pair_geometric_mean",
+      "skillId": "geometry.right_triangle.geometric_mean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-23-Q27-ACTION-1",
+        "G11-049-T1-23-Q28-ACTION-1",
+        "G11-049-T1-70-REV-Q12-ACTION-1",
+        "G11-049-T1-70-REV-Q13-ACTION-1",
+        "G11-049-T1-73-TEST-Q4-ACTION-1"
+      ],
+      "independentVerifier": "positive geometric mean of two scaled radicals"
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.regular_polygon_sides_from_angle",
+      "skillId": "geometry.polygons.angle_sum",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q62-ACTION-1",
+        "G11-049-T1-26-Q63-ACTION-1"
+      ],
+      "independentVerifier": "Verify n≥3 and n(180−interior)=360."
     }
   ],
-  "reusedFamilies": [],
-  "reusedFamilySourceActions": [],
+  "reusedFamilies": [
+    "functions.quadratic.output_roots.solve",
+    "geometry.right_triangle.pythagorean.exact",
+    "geometry.similarity.find_missing_length",
+    "geometry.similarity.scale_factor",
+    "uae.g10.general.u12.l02.parallelogram_adjacent_angle",
+    "uae.g10.general.u18.l02.congruent_angle_equation",
+    "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+    "uae.g5.u12.l08.solid_edges",
+    "uae.g5.u12.l08.solid_faces",
+    "uae.g5.u12.l08.solid_type",
+    "uae.g5.u12.l08.solid_vertices",
+    "usccss.g6.u06.l17.constant_speed_numeric"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "functions.quadratic.output_roots.solve",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q56-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "geometry.right_triangle.pythagorean.exact",
+      "sourceActionIds": [
+        "G11-049-T1-24-Q38-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "geometry.similarity.find_missing_length",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q55-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "geometry.similarity.scale_factor",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q59-ACTION-1",
+        "G11-049-T1-26-Q60-ACTION-1",
+        "G11-049-T1-26-Q61-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u12.l02.parallelogram_adjacent_angle",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q64-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u18.l02.congruent_angle_equation",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q65-ACTION-1",
+        "G11-049-T1-26-Q66-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q70-ACTION-1",
+        "G11-049-T1-26-Q71-ACTION-1",
+        "G11-049-T1-26-Q72-ACTION-1",
+        "G11-049-T1-26-Q73-ACTION-1",
+        "G11-049-T1-26-Q74-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "uae.g5.u12.l08.solid_edges",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q67-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "uae.g5.u12.l08.solid_faces",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q67-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "uae.g5.u12.l08.solid_type",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q68-ACTION-1",
+        "G11-049-T1-26-Q69-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "uae.g5.u12.l08.solid_vertices",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q67-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    },
+    {
+      "family": "usccss.g6.u06.l17.constant_speed_numeric",
+      "sourceActionIds": [
+        "G11-049-T1-26-Q58-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, multi-step geometry and proofs retain teacher rubric."
+    }
+  ],
   "allowedQuestionFamilies": [
+    "functions.quadratic.output_roots.solve",
+    "geometry.right_triangle.pythagorean.exact",
+    "geometry.similarity.find_missing_length",
+    "geometry.similarity.scale_factor",
+    "uae.g10.general.u12.l02.parallelogram_adjacent_angle",
+    "uae.g10.general.u18.l02.congruent_angle_equation",
+    "uae.g11.unified.u05.l03.rationalize_nth_denominator",
     "uae.g11.unified.u08.l01.altitude_projection_lengths",
+    "uae.g11.unified.u08.l01.geometric_mean_algebra",
     "uae.g11.unified.u08.l01.geometric_mean_exact",
-    "uae.g11.unified.u08.l01.right_triangle_similarity"
+    "uae.g11.unified.u08.l01.indirect_right_angle_height",
+    "uae.g11.unified.u08.l01.projection_from_leg_and_segment",
+    "uae.g11.unified.u08.l01.radical_pair_geometric_mean",
+    "uae.g11.unified.u08.l01.regular_polygon_sides_from_angle",
+    "uae.g11.unified.u08.l01.right_triangle_similarity",
+    "uae.g5.u12.l08.solid_edges",
+    "uae.g5.u12.l08.solid_faces",
+    "uae.g5.u12.l08.solid_type",
+    "uae.g5.u12.l08.solid_vertices",
+    "usccss.g6.u06.l17.constant_speed_numeric"
   ],
   "forbiddenQuestionFamilies": [],
   "testsWritten": [
-    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs"
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson049GeometryRepairTests.cs"
   ],
   "stageD": "NOT_STARTED",
   "productionRouting": false,
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-teacher-rubric.json",
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-source-elements.json",
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json",
-  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
-  "remaining": [
-    "Complete per-source atomic reconciliation, source-aligned graphical/proof/interpretive mechanics and verification; runtime tests pending."
-  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "remaining": [],
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",
     "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
@@ -141,5 +357,11 @@
     "skipped": 0,
     "localSdk": "10.0.301 (temporary local global.json override, restored)",
     "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
-  }
+  },
+  "stageDOutstanding": [
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped recorded denominator is not a claim of full independent source parity.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "Bounded numeric companions cover operations, while complete source-specific geometry construction/proof/multi-step problems retain teacher rubrics.",
+    "No CI, production routing, publication, deployment or merge performed."
+  ]
 }

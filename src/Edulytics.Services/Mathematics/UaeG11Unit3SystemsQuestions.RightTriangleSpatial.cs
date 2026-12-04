@@ -15,14 +15,16 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private const string PyDistance=PyPrefix+"distance_3d";
     private const string PyMidpoint=PyPrefix+"midpoint_3d";
     private const string PyBox=PyPrefix+"box_vertices_3d";
-    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox;
+    private const string GmSight=GmPrefix+"indirect_right_angle_height",GmLeg=GmPrefix+"projection_from_leg_and_segment",GmAlgebra=GmPrefix+"geometric_mean_algebra",GmRadPair=GmPrefix+"radical_pair_geometric_mean",GmPolySides=GmPrefix+"regular_polygon_sides_from_angle";
+    private static bool GmExtra(string? f)=>f is GmSight or GmLeg or GmAlgebra or GmRadPair or GmPolySides;
+    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox || GmExtra(f);
     private static bool GeomValid(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomSupports(f))return false;
-        if(f==GmExact||f==GmAltitude)
+        if(f==GmExact||f==GmAltitude||GmExtra(f))
             return p.Count==4 && new[]{"a","b","scale","mode"}.All(p.ContainsKey)
                 && p["a"] is >=1 and <=30 && p["b"] is >=1 and <=30
-                && p["scale"] is 1 or 2 or 5 or 10 && p["mode"] is >=0 and <=2;
+                && p["scale"] is 1 or 2 or 5 or 10 && p["mode"]>=0 && p["mode"]<=(f==GmAlgebra?3:2);
         if(f==GmSimilarity)return p.Count==1&&p.TryGetValue("offset",out int o)&&o is >=0 and <=22;
         return p.Count==6&&new[]{"ax","ay","az","bx","by","bz"}.All(k=>p.TryGetValue(k,out int n)&&n is >=-15 and <=15)
             && (f!=PyBox || (p["ax"]!=p["bx"]&&p["ay"]!=p["by"]&&p["az"]!=p["bz"]));
@@ -70,6 +72,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
         const string exact=" \u0627\u0643\u062a\u0628 \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 (\u0639\u062f\u062f \u0623\u0648 \u0643\u0633\u0631 \u0623\u0648 \u062c\u0630\u0631 \u0645\u062b\u0644 2\u221a3/5)\u060c \u062f\u0648\u0646 \u062a\u0642\u0631\u064a\u0628.";
+        if(GmExtra(f))return GmExtraPrompt(f,p)+exact;
         if(f==GmExact)
             return $"\u0623\u0648\u062c\u062f \u0627\u0644\u0648\u0633\u0637 \u0627\u0644\u0647\u0646\u062f\u0633\u064a \u0627\u0644\u0645\u0648\u062c\u0628 \u0644\u0644\u0639\u062f\u062f\u064a\u0646 {GeomRatio(p["a"],p["scale"])} \u0648{GeomRatio(p["b"],p["scale"])}."+exact;
         if(f==GmAltitude)
@@ -95,8 +98,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static Item GeomBuild(string f,Random random)
     {
         Dictionary<string,int> p;
-        if(f==GmExact||f==GmAltitude)
-            p=new(){{"a",random.Next(1,31)},{"b",random.Next(1,31)},{"scale",new[]{1,2,5,10}[random.Next(4)]},{"mode",random.Next(3)}};
+        if(f==GmExact||f==GmAltitude||GmExtra(f))
+            p=new(){{"a",random.Next(1,31)},{"b",random.Next(1,31)},{"scale",new[]{1,2,5,10}[random.Next(4)]},{"mode",random.Next(f==GmAlgebra?4:3)}};
         else if(f==GmSimilarity)p=new(){{"offset",random.Next(23)}};
         else
         {
@@ -109,6 +112,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomSolve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomValid(f,p))throw new InvalidOperationException("Invalid bounded geometry parameters.");
+        if(GmExtra(f))return GmExtraSolve(f,p);
         if(f==GmExact||f==GmAltitude)
         {
             long a=p["a"],b=p["b"],s=p["scale"];
@@ -129,6 +133,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool GeomVerify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
         if(!GeomValid(f,p)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
+        if(GmExtra(f))return GmExtraVerify(f,p,raw);
         if(f==GmExact||f==GmAltitude)
         {
             long a=p["a"],b=p["b"],s=p["scale"];
@@ -176,5 +181,59 @@ internal static partial class UaeG11Unit3SystemsQuestions
               ||(x!=p["ax"]&&x!=p["bx"])||(y!=p["ay"]&&y!=p["by"])||(w!=p["az"]&&w!=p["bz"])||!seen.Add((x,y,w)))return false;
         }
         return true;
+    }
+
+    private static string GmExtraPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        long a=p["a"],b=p["b"],s=p["scale"]; int mode=p["mode"];
+        if(f==GmSight)
+            return mode==0?$"راصد على ارتفاع {GeomRatio(a,s)} م وعلى بعد أفقي {GeomRatio(b,s)} م من جسم رأسي. خطا الرؤية إلى القمة والقاعدة متعامدان. أوجد الارتفاع الكلي.":
+            $"جزآ الوتر الرأسي فوق مستوى الرصد وتحته هما {GeomRatio(a,s)} و{GeomRatio(b,s)} م. خطا الرؤية متعامدان. أوجد المسافة الأفقية.";
+        if(f==GmPolySides)
+            return $"قياس الزاوية الداخلية لمضلع منتظم {180-360/GmPolygonN(b)}°. أوجد عدد أضلاعه.";
+        if(f==GmLeg)
+            return mode switch {0=>$"مثلث ABC قائم عند C، وCD عمودي على AB. AD={GeomRatio(a,s)} وAC={GeomRadical(a*(a+b),s*s)}. أوجد DB ثم CD ثم BC، مفصولة بفواصل.",1=>$"مثلث ABC قائم عند C، وCD عمودي على AB. AD={GeomRatio(a,s)} وAC={GeomRadical(a*(a+b),s*s)}. أوجد الوتر AB.",_=>$"مثلث ABC قائم عند C، وCD عمودي على AB. DB={GeomRatio(b,s)} وAC={GeomRadical(a*(a+b),s*s)}. أوجد AD ثم CD ثم BC، مفصولة بفواصل."};
+        if(f==GmRadPair)
+            return $"أوجد الوسط الهندسي الموجب للعددين {GeomRadical(a*a*b,s*s)} و{GeomRadical(4*a*a*b,s*s)}.";
+        return mode switch{
+            0=>$"الوسط الهندسي لعدد موجب x و{xFactor(b)}x يساوي {GeomRatio(a*b,s)}. أوجد x.",
+            1=>$"ارتفاع مثلث قائم {GeomRadical(a*b,s*s)} يقسم وتره إلى {GeomRatio(a,s)} و(t+{GeomRatio(b,2*s)}). أوجد t.",
+            2=>$"ارتفاع مثلث قائم {GeomRadical(a*(a+b),s*s)} يقسم وتره إلى t و(t+{GeomRatio(b,s)}). أوجد t>0.",_=>$"ارتفاع مثلث قائم (w+{GeomRatio(a,2*s)}) يقسم وتره إلى {GeomRatio(a,s)} و{GeomRatio(a,s)}. أوجد w إذا كان الارتفاع موجبًا."};
+    }
+    private static long xFactor(long b)=>b*b;
+    private static int GmPolygonN(long b)=>new[]{3,4,5,6,8,9,10,12,15,18,20,24,30,36}[(int)(b%14)];
+    private static string GmExtraSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        long a=p["a"],b=p["b"],s=p["scale"];int mode=p["mode"];
+        if(f==GmSight)return mode==0?GeomRatio(a*a+b*b,a*s):GeomRadical(a*b,s*s);
+        if(f==GmPolySides)return GmPolygonN(b).ToString(CultureInfo.InvariantCulture);
+        if(f==GmLeg)return mode==1?GeomRatio(a+b,s):$"{GeomRatio(mode==0?b:a,s)},{GeomRadical(a*b,s*s)},{GeomRadical(b*(a+b),s*s)}";
+        if(f==GmRadPair)return GeomRadical(2*a*a*b,s*s);
+        return mode==1?GeomRatio(b,2*s):mode==3?GeomRatio(a,2*s):GeomRatio(a,s);
+    }
+    private static bool GmExtraVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        long a=p["a"],b=p["b"],s=p["scale"];int mode=p["mode"];
+        if(f==GmSight)
+        {
+            if(mode!=0)return GeomExactPositiveRoot(raw,a*b,s*s);
+            return LogPropParse(CNLogNorm(raw),out long num,out long den)&&num>0&&
+                (BigInteger)a*num*s==((BigInteger)a*a+b*b)*den;
+        }
+        if(f==GmPolySides)
+            return LogPropParse(CNLogNorm(raw),out long num,out long den)&&num>=3*den&&num%den==0&&num*(360/GmPolygonN(b))==360*den;
+        if(f==GmLeg)
+        {
+            if(mode==1)return GeomExactPositiveRoot(raw,(a+b)*(a+b),s*s);
+            string[] z=CNLogNorm(raw).Split(',');
+            long h2=a*(a+b)-a*a;
+            return z.Length==3&&GeomExactPositiveRoot(z[0],mode==0?b*b:a*a,s*s)&&GeomExactPositiveRoot(z[1],h2,s*s)&&GeomExactPositiveRoot(z[2],b*b+h2,s*s);
+        }
+        if(f==GmRadPair)return GeomExactPositiveRoot(raw,2*a*a*b,s*s);
+        if(!LogPropParse(CNLogNorm(raw),out long x,out long y)||x<=0)return false;
+        BigInteger xx=x,yy=y;
+        return mode switch{0=>xx*xx*b*b*s*s==(BigInteger)a*a*b*b*yy*yy,
+            1=>a*(2*xx*s+b*yy)==2*(BigInteger)a*b*yy,
+            2=>xx*s*(xx*s+b*yy)==(BigInteger)a*(a+b)*yy*yy,_=>(2*xx*s+a*yy)*(2*xx*s+a*yy)==4*(BigInteger)a*a*yy*yy};
     }
 }
