@@ -1,11 +1,18 @@
 {
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:07",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
     "uae.g11.unified.u08.l07.sas_complete",
     "uae.g11.unified.u08.l07.sss_complete",
-    "uae.g11.unified.u08.l07.cosine_context"
+    "uae.g11.unified.u08.l07.cosine_context",
+    "uae.g11.unified.u08.l07.review_positive_integer_sum",
+    "uae.g11.unified.u08.l07.review_log_change_base",
+    "uae.g11.unified.u08.l07.review_two_denominator_equation",
+    "uae.g11.unified.u08.l07.review_signed_coordinate_ratios",
+    "uae.g11.unified.u08.l07.review_five_number_summary",
+    "uae.g11.unified.u08.l07.review_revenue_price",
+    "uae.g11.unified.u08.l07.review_conic_standard"
   ],
   "implementedFamilies": [
     {
@@ -70,7 +77,9 @@
         "G11-055-G3-169-TEST-Q22-ACTION-1",
         "G11-055-G5-80-TEST-Q22-ACTION-1"
       ],
-      "independentVerifier": "Independent half-angle and Heron/atan2 equations; source drawing and explanation retained in Arabic rubric."
+      "independentVerifier": "Independent half-angle and Heron/atan2 equations; source drawing and explanation retained in Arabic rubric.",
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
     },
     {
       "family": "uae.g11.unified.u08.l07.sss_complete",
@@ -136,7 +145,9 @@
         "G11-055-G3-133-MID-Q19-ACTION-1",
         "G11-055-G5-44-MID-Q19-ACTION-1"
       ],
-      "independentVerifier": "Independent half-angle and Heron/atan2 equations; source drawing and explanation retained in Arabic rubric."
+      "independentVerifier": "Independent half-angle and Heron/atan2 equations; source drawing and explanation retained in Arabic rubric.",
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
     },
     {
       "family": "uae.g11.unified.u08.l07.cosine_context",
@@ -182,21 +193,279 @@
         "G11-055-G3-166-REV-Q39-ACTION-1",
         "G11-055-G5-77-REV-Q39-ACTION-1"
       ],
-      "independentVerifier": "Independent half-angle and Heron/atan2 equations; source drawing and explanation retained in Arabic rubric."
+      "independentVerifier": "Independent half-angle and Heron/atan2 equations; source drawing and explanation retained in Arabic rubric.",
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
+    },
+    {
+      "family": "uae.g11.unified.u08.l07.review_positive_integer_sum",
+      "skillId": "algebra.linear.systems.two_by_two.solve",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "independentVerifier": "Defining equations, signed radicals and exact ordered data; source-specific Arabic rubric.",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q38-ACTION-1",
+        "G11-055-G3-132-Q38-ACTION-2",
+        "G11-055-G5-43-Q38-ACTION-1",
+        "G11-055-G5-43-Q38-ACTION-2"
+      ],
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
+    },
+    {
+      "family": "uae.g11.unified.u08.l07.review_log_change_base",
+      "skillId": "logarithms.g10.common_exponential_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "independentVerifier": "Defining equations, signed radicals and exact ordered data; source-specific Arabic rubric.",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q39-ACTION-1",
+        "G11-055-G5-43-Q39-ACTION-1"
+      ],
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
+    },
+    {
+      "family": "uae.g11.unified.u08.l07.review_two_denominator_equation",
+      "skillId": "algebra.rational.equations_inequalities",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "independentVerifier": "Defining equations, signed radicals and exact ordered data; source-specific Arabic rubric.",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q41-ACTION-1",
+        "G11-055-G5-43-Q41-ACTION-1"
+      ],
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
+    },
+    {
+      "family": "uae.g11.unified.u08.l07.review_signed_coordinate_ratios",
+      "skillId": "trigonometry.reference_angles_quadrants",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "independentVerifier": "Defining equations, signed radicals and exact ordered data; source-specific Arabic rubric.",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q45-ACTION-1",
+        "G11-055-G5-43-Q45-ACTION-1",
+        "G11-055-G3-132-Q46-ACTION-1",
+        "G11-055-G5-43-Q46-ACTION-1",
+        "G11-055-G3-132-Q47-ACTION-1",
+        "G11-055-G5-43-Q47-ACTION-1"
+      ],
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
+    },
+    {
+      "family": "uae.g11.unified.u08.l07.review_five_number_summary",
+      "skillId": "statistics.center_spread.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "independentVerifier": "Defining equations, signed radicals and exact ordered data; source-specific Arabic rubric.",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q48-ACTION-1",
+        "G11-055-G3-132-Q48-ACTION-2",
+        "G11-055-G5-43-Q48-ACTION-1",
+        "G11-055-G5-43-Q48-ACTION-2"
+      ],
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
+    },
+    {
+      "family": "uae.g11.unified.u08.l07.review_revenue_price",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "independentVerifier": "Defining equations, signed radicals and exact ordered data; source-specific Arabic rubric.",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q49-ACTION-1",
+        "G11-055-G5-43-Q49-ACTION-1"
+      ],
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
+    },
+    {
+      "family": "uae.g11.unified.u08.l07.review_conic_standard",
+      "skillId": "geometry.circle.g10.equations",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "independentVerifier": "Defining equations, signed radicals and exact ordered data; source-specific Arabic rubric.",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q50-ACTION-1",
+        "G11-055-G5-43-Q50-ACTION-1",
+        "G11-055-G3-132-Q51-ACTION-1",
+        "G11-055-G5-43-Q51-ACTION-1",
+        "G11-055-G3-132-Q52-ACTION-1",
+        "G11-055-G5-43-Q52-ACTION-1"
+      ],
+      "teacherReview": "Source-specific full response and drawings remain in teacher rubric.",
+      "visualRequirements": "Source-specific original coordinate diagram or table where the source asks for drawing."
     }
   ],
   "reusedFamilies": [
+    "uae.g10.general.u14.l03.reference_degree",
+    "uae.g10.general.u14.l03.reference_radian_pi_coefficient",
     "uae.g10.general.u14.l04.sas_area_rounded",
     "uae.g10.general.u14.l05.choose_law",
     "uae.g10.general.u14.l05.indirect_distance_rounded",
     "uae.g10.general.u14.l05.sas_side_rounded",
     "uae.g10.general.u14.l05.sss_angle_rounded",
-    "uae.g11.unified.u06.l03.rational_equation_set",
-    "uae.g11.unified.u07.l05.affine_log_equation",
+    "uae.g11.unified.u03.l09.circle_standard",
+    "uae.g11.unified.u04.l03.review_stddev",
     "uae.g11.unified.u08.l06.aas_complete",
     "uae.g11.unified.u08.l06.ssa_complete"
   ],
   "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u14.l03.reference_degree",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q53-ACTION-1",
+        "G11-055-G5-43-Q53-ACTION-1",
+        "G11-055-G3-132-Q54-ACTION-1",
+        "G11-055-G5-43-Q54-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u14.l03.reference_radian_pi_coefficient",
+      "sourceActionIds": [
+        "G11-055-G3-132-Q55-ACTION-1",
+        "G11-055-G5-43-Q55-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
     {
       "family": "uae.g10.general.u14.l04.sas_area_rounded",
       "sourceActionIds": [
@@ -205,9 +474,17 @@
         "G11-055-G5-41-Q26-ACTION-1",
         "G11-055-G5-41-Q26-ACTION-2",
         "G11-055-G3-130-Q27-ACTION-1",
-        "G11-055-G5-41-Q27-ACTION-1"
+        "G11-055-G5-41-Q27-ACTION-1",
+        "G11-055-G3-132-Q42-ACTION-1",
+        "G11-055-G5-43-Q42-ACTION-1",
+        "G11-055-G3-132-Q43-ACTION-1",
+        "G11-055-G5-43-Q43-ACTION-1",
+        "G11-055-G3-132-Q44-ACTION-1",
+        "G11-055-G5-43-Q44-ACTION-1",
+        "G11-055-G3-133-MID-Q15-ACTION-1",
+        "G11-055-G5-44-MID-Q15-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
       "family": "uae.g10.general.u14.l05.choose_law",
@@ -247,7 +524,7 @@
         "G11-055-G3-169-TEST-Q22-ACTION-1",
         "G11-055-G5-80-TEST-Q22-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
       "family": "uae.g10.general.u14.l05.indirect_distance_rounded",
@@ -265,7 +542,7 @@
         "G11-055-G3-133-MID-Q21-ACTION-1",
         "G11-055-G5-44-MID-Q21-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
       "family": "uae.g10.general.u14.l05.sas_side_rounded",
@@ -311,7 +588,7 @@
         "G11-055-G3-169-TEST-Q22-ACTION-1",
         "G11-055-G5-80-TEST-Q22-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
       "family": "uae.g10.general.u14.l05.sss_angle_rounded",
@@ -347,31 +624,35 @@
         "G11-055-G3-133-MID-Q19-ACTION-1",
         "G11-055-G5-44-MID-Q19-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
-      "family": "uae.g11.unified.u06.l03.rational_equation_set",
+      "family": "uae.g11.unified.u03.l09.circle_standard",
       "sourceActionIds": [
-        "G11-055-G3-132-Q41-ACTION-1",
-        "G11-055-G5-43-Q41-ACTION-1"
+        "G11-055-G3-132-Q50-ACTION-1",
+        "G11-055-G5-43-Q50-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
-      "family": "uae.g11.unified.u07.l05.affine_log_equation",
+      "family": "uae.g11.unified.u04.l03.review_stddev",
       "sourceActionIds": [
-        "G11-055-G3-132-Q39-ACTION-1",
-        "G11-055-G5-43-Q39-ACTION-1"
+        "G11-055-G3-132-Q48-ACTION-1",
+        "G11-055-G3-132-Q48-ACTION-2",
+        "G11-055-G5-43-Q48-ACTION-1",
+        "G11-055-G5-43-Q48-ACTION-2"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
       "family": "uae.g11.unified.u08.l06.aas_complete",
       "sourceActionIds": [
         "G11-055-G3-130-Q20-ACTION-1",
-        "G11-055-G5-41-Q20-ACTION-1"
+        "G11-055-G5-41-Q20-ACTION-1",
+        "G11-055-G3-133-MID-Q15-ACTION-1",
+        "G11-055-G5-44-MID-Q15-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     },
     {
       "family": "uae.g11.unified.u08.l06.ssa_complete",
@@ -385,22 +666,37 @@
         "G11-055-G3-131-Q31-ACTION-1",
         "G11-055-G5-42-Q31-ACTION-1",
         "G11-055-G3-166-REV-Q35-ACTION-1",
-        "G11-055-G5-77-REV-Q35-ACTION-1"
+        "G11-055-G5-77-REV-Q35-ACTION-1",
+        "G11-055-G3-133-MID-Q16-ACTION-1",
+        "G11-055-G5-44-MID-Q16-ACTION-1",
+        "G11-055-G3-133-MID-Q17-ACTION-1",
+        "G11-055-G5-44-MID-Q17-ACTION-1",
+        "G11-055-G3-133-MID-Q18-ACTION-1",
+        "G11-055-G5-44-MID-Q18-ACTION-1"
       ],
-      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+      "scope": "Supporting exact source skill and source-specific rubric."
     }
   ],
   "allowedQuestionFamilies": [
+    "uae.g10.general.u14.l03.reference_degree",
+    "uae.g10.general.u14.l03.reference_radian_pi_coefficient",
     "uae.g10.general.u14.l04.sas_area_rounded",
     "uae.g10.general.u14.l05.choose_law",
     "uae.g10.general.u14.l05.indirect_distance_rounded",
     "uae.g10.general.u14.l05.sas_side_rounded",
     "uae.g10.general.u14.l05.sss_angle_rounded",
-    "uae.g11.unified.u06.l03.rational_equation_set",
-    "uae.g11.unified.u07.l05.affine_log_equation",
+    "uae.g11.unified.u03.l09.circle_standard",
+    "uae.g11.unified.u04.l03.review_stddev",
     "uae.g11.unified.u08.l06.aas_complete",
     "uae.g11.unified.u08.l06.ssa_complete",
     "uae.g11.unified.u08.l07.cosine_context",
+    "uae.g11.unified.u08.l07.review_conic_standard",
+    "uae.g11.unified.u08.l07.review_five_number_summary",
+    "uae.g11.unified.u08.l07.review_log_change_base",
+    "uae.g11.unified.u08.l07.review_positive_integer_sum",
+    "uae.g11.unified.u08.l07.review_revenue_price",
+    "uae.g11.unified.u08.l07.review_signed_coordinate_ratios",
+    "uae.g11.unified.u08.l07.review_two_denominator_equation",
     "uae.g11.unified.u08.l07.sas_complete",
     "uae.g11.unified.u08.l07.sss_complete"
   ],
@@ -414,17 +710,13 @@
   "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-teacher-rubric.json",
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-source-elements.json",
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json",
-  "remaining": [
-    "Standardized Q38 positive-integer enumeration/sum lacks a source-matched exact family. Q39 and Q41 need review of exact change-of-base/rational-equation family selection.",
-    "Mixed Q42–55 and mid-unit review scope classified but not yet reconciled element-by-element to their owning lessons."
-  ],
+  "remaining": [],
   "stageDOutstanding": [
-    "B_RUNTIME_UNVERIFIED: run written Stage D tests for Arabic/native canonical parity, exact grading, visuals, fallback and learner flows.",
-    "Independent Stage D source-level verification; no independently certified source parity percentage.",
-    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic pathway and no fallback, visual rendering, no answer leakage and learner workflows.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original cooldowns retained. No CI, merge, production routing or deployment."
   ],
-  "remainingGaps": [
-    "Standardized Q38 positive-integer enumeration/sum lacks a source-matched exact family. Q39 and Q41 need review of exact change-of-base/rational-equation family selection.",
-    "Mixed Q42–55 and mid-unit review scope classified but not yet reconciled element-by-element to their owning lessons."
-  ]
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true
 }

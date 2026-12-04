@@ -12,6 +12,13 @@ public sealed class UaeG11Lesson055CosineRuleTests
     [InlineData(Prefix+"sas_complete")]
     [InlineData(Prefix+"sss_complete")]
     [InlineData(Prefix+"cosine_context")]
+    [InlineData(Prefix+"review_positive_integer_sum")]
+    [InlineData(Prefix+"review_log_change_base")]
+    [InlineData(Prefix+"review_two_denominator_equation")]
+    [InlineData(Prefix+"review_signed_coordinate_ratios")]
+    [InlineData(Prefix+"review_five_number_summary")]
+    [InlineData(Prefix+"review_revenue_price")]
+    [InlineData(Prefix+"review_conic_standard")]
     public void CandidateFamiliesGenerateAndVerify(string family)
     {
         Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family),family);
@@ -38,5 +45,18 @@ public sealed class UaeG11Lesson055CosineRuleTests
         Assert.NotNull(rich);Assert.Null(RichLessonContentV2Registry.Find(Lesson,"en"));
         Assert.Contains(rich!.Visuals,v=>v.Title.StartsWith("Q24",StringComparison.Ordinal));
         Assert.Contains(rich.WorkedExamples,v=>v.Title.StartsWith("COOLDOWN-3",StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public void ReviewGoldenCases()
+    {
+        var p=new Dictionary<string,int>{{"a",3},{"b",6},{"m",0},{"t",60}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_positive_integer_sum",p,"21"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_log_change_base",p,"27,3"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_log_change_base",p,"٢٧,٣"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"review_log_change_base",p,"3,27"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_two_denominator_equation",p,"4,13/2"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"review_two_denominator_equation",p,"1,13/2"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_conic_standard",p,"-7,-4,60"));
     }
 }

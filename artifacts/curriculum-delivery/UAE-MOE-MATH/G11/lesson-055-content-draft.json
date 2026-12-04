@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:07",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -32,14 +32,11 @@
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Standardized Q38 positive-integer enumeration/sum lacks a source-matched exact family. Q39 and Q41 need review of exact change-of-base/rational-equation family selection.",
-    "Mixed Q42–55 and mid-unit review scope classified but not yet reconciled element-by-element to their owning lessons."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
-    "B_RUNTIME_UNVERIFIED: run written Stage D tests for Arabic/native canonical parity, exact grading, visuals, fallback and learner flows.",
-    "Independent Stage D source-level verification; no independently certified source parity percentage.",
-    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic pathway and no fallback, visual rendering, no answer leakage and learner workflows.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original cooldowns retained. No CI, merge, production routing or deployment."
   ],
   "indexCode": "G11-055",
   "title": "قانون جيب التمام (Cosine)",
@@ -888,8 +885,8 @@
       "physicalPage": 132,
       "printedPage": 688,
       "topic": "عدد صحيح موجب ومعادلة خطية",
-      "prompt": "إذا كان c,d عددين صحيحين موجبين و3c+d=19، أوجد مجموع جميع قيم c الممكنة.",
-      "answer": "21؛ c=1,2,3,4,5,6.",
+      "prompt": "إذا كان c,d عددين صحيحين موجبين و3c+d=19، اذكر جميع قيم c الممكنة ثم مجموعها.",
+      "answer": "c∈{1,2,3,4,5,6}؛ المجموع=21.",
       "steps": [
         "d=19−3c>0 ⇒ c≤6.",
         "اجمع الأعداد من 1 إلى 6."
@@ -899,7 +896,9 @@
         "sum"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l07.review_positive_integer_sum"
+      ]
     },
     {
       "id": "Q39",
@@ -914,7 +913,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u07.l05.affine_log_equation"
+        "uae.g11.unified.u08.l07.review_log_change_base"
       ]
     },
     {
@@ -939,17 +938,17 @@
       "physicalPage": 132,
       "printedPage": 688,
       "topic": "معادلة نسبية",
-      "prompt": "حل 1/(x+1)+1/2=5/(2x).",
-      "answer": "x=1±√6؛ كلاهما صالح.",
+      "prompt": "حل 3/(x−1)+1=8/x في ℝ.",
+      "answer": "x=2 أو x=4.",
       "steps": [
-        "المجال x≠0,−1.",
-        "اضرب في 2x(x+1): 2x+x(x+1)=5(x+1) ⇒ x²−2x−5=0.",
-        "الحلان 1±√6؛ كلاهما صالح."
+        "المجال x≠0,1.",
+        "اضرب في x(x−1): 3x+x(x−1)=8(x−1).",
+        "x²−6x+8=(x−2)(x−4)=0؛ كلاهما صالح."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u06.l03.rational_equation_set"
+        "uae.g11.unified.u08.l07.review_two_denominator_equation"
       ]
     },
     {
@@ -1214,6 +1213,319 @@
       "teacherReview": true,
       "families": [
         "uae.g10.general.u14.l05.indirect_distance_rounded"
+      ]
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "مراجعة مساحة SAS",
+      "prompt": "مثلث ضلعاه 13 و12 سم والزاوية المحصورة 82°. أوجد المساحة لأقرب عُشر.",
+      "answer": "77.2 سم².",
+      "steps": [
+        "استعمل K=½bc sin A."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l04.sas_area_rounded"
+      ]
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "مراجعة مساحة SAS",
+      "prompt": "مثلث ضلعاه 7 و5 سم والزاوية المحصورة 35°. أوجد المساحة لأقرب عُشر.",
+      "answer": "10.0 سم².",
+      "steps": [
+        "استعمل K=½bc sin A."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l04.sas_area_rounded"
+      ]
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "مراجعة مساحة SAS",
+      "prompt": "مثلث ضلعاه 9 و13 سم والزاوية المحصورة 48°. أوجد المساحة لأقرب عُشر.",
+      "answer": "43.5 سم².",
+      "steps": [
+        "استعمل K=½bc sin A."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l04.sas_area_rounded"
+      ]
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "النسب المثلثية لزاوية عامة",
+      "prompt": "ضلع انتهاء زاوية θ يمر بالنقطة (7,4). أوجد sin,cos,tan,csc,sec,cot بدقة.",
+      "answer": "sin θ=4√65/65؛ cos θ=7√65/65؛ tan θ=4/7؛ csc θ=√65/4؛ sec θ=√65/7؛ cot θ=7/4",
+      "steps": [
+        "r=√(7²+4²)=√65.",
+        "sin=y/r، cos=x/r، tan=y/x؛ المقلوبات الثلاثة على الترتيب.",
+        "احفظ إشارات الإحداثيات عند تبسيط الجذور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+      ]
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "النسب المثلثية لزاوية عامة",
+      "prompt": "ضلع انتهاء زاوية θ يمر بالنقطة (-5,-3). أوجد sin,cos,tan,csc,sec,cot بدقة.",
+      "answer": "sin θ=-3√34/34؛ cos θ=-5√34/34؛ tan θ=3/5؛ csc θ=-√34/3؛ sec θ=-√34/5؛ cot θ=5/3",
+      "steps": [
+        "r=√(-5²+-3²)=√34.",
+        "sin=y/r، cos=x/r، tan=y/x؛ المقلوبات الثلاثة على الترتيب.",
+        "احفظ إشارات الإحداثيات عند تبسيط الجذور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+      ]
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "النسب المثلثية لزاوية عامة",
+      "prompt": "ضلع انتهاء زاوية θ يمر بالنقطة (5,-8). أوجد sin,cos,tan,csc,sec,cot بدقة.",
+      "answer": "sin θ=-8√89/89؛ cos θ=5√89/89؛ tan θ=-8/5؛ csc θ=-√89/8؛ sec θ=√89/5؛ cot θ=-5/8",
+      "steps": [
+        "r=√(5²+-8²)=√89.",
+        "sin=y/r، cos=x/r، tan=y/x؛ المقلوبات الثلاثة على الترتيب.",
+        "احفظ إشارات الإحداثيات عند تبسيط الجذور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+      ]
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "توزيع البيانات ومقاييس المركز والتشتت",
+      "prompt": "أسعار 15 منتجًا بالدرهم: 80, 120, 160, 200, 260, 150, 90, 220, 180, 120, 140, 170, 210, 300, 110. (أ) أنشئ مخطط صندوق وطرفين، وصف التوزيع. (ب) صف المركز والانتشار باستعمال المتوسط والانحراف المعياري للمجتمع أو الملخص الخماسي. استبعد الوسيط عند تقسيم النصفين.",
+      "answer": "الملخص الخماسي=[80, 120, 160, 210, 300]؛ IQR=90؛ المتوسط≈167.33؛ الانحراف المعياري≈60.27؛ يمتد الطرف الأعلى أكثر من الأدنى.",
+      "steps": [
+        "رتب القيم؛ الوسيط هو الثامن.",
+        "Q1 هو وسيط القيم السبع الأدنى، Q3 وسيط السبع الأعلى.",
+        "المتوسط=Σx/15 والانحراف المعياري=√(Σ(x−μ)²/15).",
+        "ارسم الصندوق من Q1 إلى Q3 والخط عند الوسيط والطرفين حتى القيمتين الحدّيتين."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_five_number_summary",
+        "uae.g11.unified.u04.l03.review_stddev"
+      ]
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "سعر وكمية وإيراد",
+      "prompt": "باع متجر في شهر عددًا غير معلوم من المجموعات بسعر ثابت. كان الإيراد الأول 2400 درهم. في الشهر الثاني خُفض سعر المجموعة 10 دراهم وباع المتجر 30 مجموعة أكثر، فبلغ الإيراد 2700 درهم. أوجد سعر المجموعة أولًا.",
+      "answer": "40 درهمًا.",
+      "steps": [
+        "إذا كان السعر p والعدد n فإن pn=2400.",
+        "(p−10)(n+30)=2700؛ بالتعويض n=2400/p نحصل على p²−20p−800=0.",
+        "الحلان 40 و−20؛ ارفض السالب. تحقق: 40×60=2400، 30×90=2700."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_revenue_price"
+      ]
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "دائرة من الصورة العامة",
+      "prompt": "اكتب x²+y²−6x+4y−12=0 بالصورة القياسية، وصنف القطع.",
+      "answer": "(x−3)²+(y+2)²=25؛ دائرة مركزها (3,−2) ونصف قطرها 5.",
+      "steps": [
+        "أكمل مربع x بإضافة 9 ومربع y بإضافة 4 إلى الطرفين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g11.unified.u03.l09.circle_standard"
+      ]
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "قطع زائد من الصورة العامة",
+      "prompt": "اكتب 4x²−9y²+16x+18y−29=0 بالصورة القياسية، وصنف القطع.",
+      "answer": "(x+2)²/9−(y−1)²/4=1؛ قطع زائد مركزه (−2,1) ومحوره الحقيقي أفقي.",
+      "steps": [
+        "4(x+2)²−9(y−1)²=36.",
+        "اقسم على 36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard"
+      ]
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "قطع مكافئ من الصورة العامة",
+      "prompt": "اكتب y²−8y−4x+8=0 بالصورة القياسية، وصنف القطع.",
+      "answer": "(y−4)²=4(x+2)؛ قطع مكافئ رأسه (−2,4) مفتوح يمينًا.",
+      "steps": [
+        "انقل الحدود ثم أضف 16 إلى الطرفين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard"
+      ]
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "رسم زاوية ومرجعها",
+      "prompt": "ارسم زاوية 250° في الوضع القياسي وحدد زاويتها المرجعية.",
+      "answer": "70°",
+      "steps": [
+        "رد الزاوية إلى دورة واحدة.",
+        "المرجع هو الزاوية الحادة بين ضلع الانتهاء ومحور x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.reference_degree"
+      ]
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "رسم زاوية ومرجعها",
+      "prompt": "ارسم زاوية -25° في الوضع القياسي وحدد زاويتها المرجعية.",
+      "answer": "25°",
+      "steps": [
+        "رد الزاوية إلى دورة واحدة.",
+        "المرجع هو الزاوية الحادة بين ضلع الانتهاء ومحور x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.reference_degree"
+      ]
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "topic": "رسم زاوية ومرجعها",
+      "prompt": "ارسم زاوية (5/4)π راديان في الوضع القياسي وحدد زاويتها المرجعية.",
+      "answer": "1/4π راديان",
+      "steps": [
+        "رد الزاوية إلى دورة واحدة.",
+        "المرجع هو الزاوية الحادة بين ضلع الانتهاء ومحور x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.reference_radian_pi_coefficient"
+      ]
+    },
+    {
+      "id": "MID-Q15",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "topic": "مساحة من زاويتين وضلع",
+      "prompt": "مثلث A=62° وB=42° وa=11 م؛ أوجد مساحته لأقرب عُشر.",
+      "answer": "44.5 م².",
+      "steps": [
+        "C=180°−A−B.",
+        "أوجد b,c بقانون الجيب ثم طبق المساحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l06.aas_complete",
+        "uae.g10.general.u14.l04.sas_area_rounded"
+      ]
+    },
+    {
+      "id": "MID-Q16",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "topic": "مراجعة الحالة الملتبسة",
+      "prompt": "A=40° وa=19 وb=26. حدد عدد الحلول وحل كل مثلث صالح.",
+      "answer": "2 حل؛ B=61.6°، C=78.4°، c=29.0؛ B=118.4°، C=21.6°، c=10.9",
+      "steps": [
+        "احسب b sin A/a وافحص الزاوية العكسية ومكملتها.",
+        "استبعد المثلثات المنعدمة ثم استخرج c بقانون الجيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l06.ssa_complete"
+      ]
+    },
+    {
+      "id": "MID-Q17",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "topic": "مراجعة الحالة الملتبسة",
+      "prompt": "A=67° وa=6 وb=8. حدد عدد الحلول وحل كل مثلث صالح.",
+      "answer": "0 حل (لا مثلث صالح)",
+      "steps": [
+        "احسب b sin A/a وافحص الزاوية العكسية ومكملتها.",
+        "استبعد المثلثات المنعدمة ثم استخرج c بقانون الجيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l06.ssa_complete"
+      ]
+    },
+    {
+      "id": "MID-Q18",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "topic": "مراجعة الحالة الملتبسة",
+      "prompt": "A=112° وa=13 وb=9. حدد عدد الحلول وحل كل مثلث صالح.",
+      "answer": "1 حل؛ B=39.9°، C=28.1°، c=6.6",
+      "steps": [
+        "احسب b sin A/a وافحص الزاوية العكسية ومكملتها.",
+        "استبعد المثلثات المنعدمة ثم استخرج c بقانون الجيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l06.ssa_complete"
       ]
     }
   ],
@@ -2171,6 +2483,300 @@
       "item": "TEST-Q22",
       "group": "TEST-Q22",
       "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 132,
+      "printedPage": 688,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 43,
+      "printedPage": 736,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q15",
+      "group": "MID-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q15",
+      "group": "MID-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q16",
+      "group": "MID-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q16",
+      "group": "MID-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q17",
+      "group": "MID-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q17",
+      "group": "MID-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q18",
+      "group": "MID-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q18",
+      "group": "MID-Q18",
+      "printedParts": []
     }
   ],
   "sourceVisualDraft": [
@@ -2235,6 +2841,34 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "MID-Q15",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/71"
+      ]
+    },
+    {
+      "group": "MID-Q16-1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/72"
+      ]
+    },
+    {
+      "group": "MID-Q16-2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/73"
+      ]
+    },
+    {
+      "group": "MID-Q18-1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/74"
       ]
     },
     {
@@ -2490,10 +3124,101 @@
       ]
     },
     {
+      "group": "Q42",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/58"
+      ]
+    },
+    {
+      "group": "Q43",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/59"
+      ]
+    },
+    {
+      "group": "Q44",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/60"
+      ]
+    },
+    {
+      "group": "Q45",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/61"
+      ]
+    },
+    {
+      "group": "Q46",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/62"
+      ]
+    },
+    {
+      "group": "Q47",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
+      ]
+    },
+    {
+      "group": "Q48",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/64"
+      ]
+    },
+    {
       "group": "Q5-1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q50",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/65"
+      ]
+    },
+    {
+      "group": "Q51",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/66"
+      ]
+    },
+    {
+      "group": "Q52",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/67"
+      ]
+    },
+    {
+      "group": "Q53",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/68"
+      ]
+    },
+    {
+      "group": "Q54",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/69"
+      ]
+    },
+    {
+      "group": "Q55",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/70"
       ]
     },
     {
@@ -2922,12 +3647,12 @@
     "scopeNote": "Nine primary PDFs retained; G3 and supplementary G5 are the indexed body sources."
   },
   "sourceLimitations": [
-    "B_RUNTIME_UNVERIFIED: run written Stage D tests for Arabic/native canonical parity, exact grading, visuals, fallback and learner flows.",
-    "Independent Stage D source-level verification; no independently certified source parity percentage.",
-    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic pathway and no fallback, visual rendering, no answer leakage and learner workflows.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original cooldowns retained. No CI, merge, production routing or deployment."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "fea40502ca0c7ca136878f3394419ee87500581d3ccb36dcb2cd9a6c985da8c2",
+  "canonicalBodySha256": "2c103b41e703a4dc1ff813f867c1a5da5c6c11454399803205dd52f220461a18",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [
@@ -2947,5 +3672,29 @@
         "answer": "158.7 م."
       }
     ]
-  }
+  },
+  "relatedUnitReviewScope": [
+    {
+      "book": "G3",
+      "pages": [
+        132,
+        133,
+        166,
+        169
+      ],
+      "linked": "Q38–55; mid Q15–21; review E7/Q34–39; test Q22",
+      "otherLessons": "Mid Q1–3 052, Q4–9 056, Q10–14 057"
+    },
+    {
+      "book": "G5",
+      "pages": [
+        43,
+        44,
+        77,
+        80
+      ],
+      "linked": "Same skills and source locators, edition-specific proof and review retained.",
+      "otherLessons": "Same mid-unit ownership"
+    }
+  ]
 }

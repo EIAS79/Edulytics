@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11CosReviewSupports(f))return G11CosReviewPrompt(f,p);
         if(G11CosSupports(f))return G11CosPrompt(f,p);
         if(G11SineSupports(f))return G11SinePrompt(f,p);
         if(G11ElSupports(f))return G11ElPrompt(f,p);
@@ -513,6 +514,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11CosReviewSupports(f))return G11CosReviewSolve(f,p);
         if(G11CosSupports(f))return G11CosSolve(f,p);
         if(G11SineSupports(f))return G11SineSolve(f,p);
         if(G11ElSupports(f))return G11ElSolve(f,p);
@@ -529,6 +531,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11CosReviewSupports(f))return G11CosReviewVerify(f,p,raw);
         if(G11CosSupports(f))return G11CosVerify(f,p,raw);
         if(G11SineSupports(f))return G11SineVerify(f,p,raw);
         if(G11ElSupports(f))return G11ElVerify(f,p,raw);
@@ -901,5 +904,72 @@ internal static partial class UaeG11Unit3SystemsQuestions
         double[] r=f==G11CosSas?[a,y,z]:f==G11CosSss?[x,y,z]:m switch{
            0=>[Math.Sqrt((b+c)*(b+c)-4*b*c*Math.Pow(Math.Sin(t*rad/2),2))],1=>[K],2=>[a+b+c,K],3=>[x,y,z,K],4=>[2*(b+c)+5*a/3],_=>[a+b+c]};
         var slots=G11RtSlots(raw);return slots.Length==r.Length&&slots.Select((v,i)=>G11RtRoundMatches(v,r[i])).All(v=>v);
+    }
+
+    private const string G11CrPrefix="uae.g11.unified.u08.l07.";
+    private static bool G11CosReviewSupports(string? f)=>f is not null&&f.StartsWith(G11CrPrefix,StringComparison.Ordinal)&&f[G11CrPrefix.Length..] is "review_positive_integer_sum" or "review_log_change_base" or "review_two_denominator_equation" or "review_signed_coordinate_ratios" or "review_five_number_summary" or "review_revenue_price" or "review_conic_standard";
+    private static string G11CrName(string f)=>f[G11CrPrefix.Length..];
+    private static long G11CrX(int a,int m)=>m%2==0?a:-a;
+    private static long G11CrY(int b,int m)=>m%3==0?-b:b;
+    private static int[] G11CrData(int a,int b)=>[a,a+b,a+2*b,a+3*b,a+4*b,a+5*b,a+6*b,a+8*b,a+11*b];
+    private static string G11CosReviewPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],u=a+1,v=2*b+1,h=a-10,k=b-10;
+        int price=20+2*a,qty=10+b,discount=5,more=2+b;
+        return G11CrName(f) switch{
+            "review_positive_integer_sum"=>$"إذا كان c,d عددين صحيحين موجبين و{a}c+d={a*b+1}، أوجد مجموع جميع قيم c الممكنة.",
+            "review_log_change_base"=>$"إذا كان {a}^y={b+21}، فاكتب y=log(U)/log(V). أدخل U ثم V مفصولين بفاصلة.",
+            "review_two_denominator_equation"=>$"حل {a*(v-2)}/(x−1)+2={u*v}/x في ℝ؛ اكتب الحلين بالترتيب التصاعدي بدقة (كسور أو أعداد صحيحة).",
+            "review_signed_coordinate_ratios"=>$"ضلع انتهاء θ يمر بالنقطة ({G11CrX(a,m)},{G11CrY(b,m)}). أوجد sin,cos,tan,csc,sec,cot بالترتيب بدقة دون تقريب، مفصولة بفواصل.",
+            "review_five_number_summary"=>$"البيانات التالية: {string.Join("،",G11CrData(a,b).Reverse())}. اكتب الحد الأدنى وQ1 والوسيط وQ3 والحد الأعلى بالترتيب؛ استبعد الوسيط عند تقسيم النصفين.",
+            "review_revenue_price"=>$"الإيراد الأول {price*qty} درهم. بعد تخفيض سعر الوحدة {discount} دراهم وبيع {more} وحدة إضافية، أصبح الإيراد {(price-discount)*(qty+more)} درهم. أوجد السعر الأول الموجب.",
+            _=>m%3 switch{
+                0=>$"اكتب x²+y²+({-2*h})x+({-2*k})y+({h*h+k*k-t*t})=0 بالصورة (x−H)²+(y−K)²=R². أدخل H,K,R.",
+                1=>$"اكتب 4x²−9y²+({-8*h})x+({18*k})y+({4*h*h-9*k*k-36})=0 بالصورة (x−H)²/U−(y−K)²/V=1. أدخل H,K,U,V.",
+                _=>$"اكتب y²+({-2*k})y−4x+({k*k+4*h})=0 بالصورة (y−K)²=4(x−H). أدخل H,K."}};
+    }
+    private static string G11CrSignedRoot(long n,long d,long sign)=>(sign<0?"-":"")+GeomRadical(n,d);
+    private static string G11CosReviewSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        long a=p["a"],b=p["b"],u=a+1,v=2*b+1;int m=p["m"],t=p["t"],h=(int)a-10,k=(int)b-10;
+        long x=G11CrX((int)a,m),y=G11CrY((int)b,m),r=x*x+y*y;
+        return G11CrName(f) switch{
+            "review_positive_integer_sum"=>(b*(b+1)/2).ToString(CultureInfo.InvariantCulture),
+            "review_log_change_base"=>$"{b+21},{a}",
+            "review_two_denominator_equation"=>u*2<v?$"{u},{GeomRatio(v,2)}":$"{GeomRatio(v,2)},{u}",
+            "review_signed_coordinate_ratios"=>string.Join(",",new[]{G11CrSignedRoot(y*y,r,y),G11CrSignedRoot(x*x,r,x),G11CrSignedRoot(y*y,x*x,x*y),G11CrSignedRoot(r,y*y,y),G11CrSignedRoot(r,x*x,x),G11CrSignedRoot(x*x,y*y,x*y)}),
+            "review_five_number_summary"=>string.Join(",",new[]{a.ToString(CultureInfo.InvariantCulture),GeomRatio(2*a+3*b,2),(a+4*b).ToString(CultureInfo.InvariantCulture),GeomRatio(2*a+14*b,2),(a+11*b).ToString(CultureInfo.InvariantCulture)}),
+            "review_revenue_price"=>(20+2*a).ToString(CultureInfo.InvariantCulture),
+            _=>m%3 switch{0=>$"{h},{k},{t}",1=>$"{h},{k},9,4",_=>$"{h},{k}"}};
+    }
+    private static bool G11CrMatchSigned(string raw,long n,long d,long sign)
+    {
+        string z=CNLogNorm(raw);bool neg=z.StartsWith("-",StringComparison.Ordinal);if(neg)z=z[1..];else if(z.StartsWith("+",StringComparison.Ordinal))z=z[1..];
+        return neg==(sign<0)&&GeomExactPositiveRoot(z,n,d);
+    }
+    private static bool G11CosReviewVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        long a=p["a"],b=p["b"],u=a+1,v=2*b+1;int m=p["m"],t=p["t"],h=(int)a-10,k=(int)b-10;var z=G11RtSlots(raw);
+        bool M(long n,long d,string s)=>UaeG10TrigScalar.Matches(n,d,s);
+        switch(G11CrName(f)){
+            case "review_positive_integer_sum":long total=0;for(long c=1;a*c<a*b+1;c++)total+=c;return M(total,1,raw);
+            case "review_log_change_base":return z.Length==2&&M(b+21,1,z[0])&&M(a,1,z[1]);
+            case "review_two_denominator_equation":
+                if(z.Length!=2||!LogPropParse(z[0],out long n1,out long d1)||!LogPropParse(z[1],out long n2,out long d2)||d1<=0||d2<=0)return false;
+                bool Eq(long n,long d)=>n!=0&&n!=d&&(BigInteger)a*(v-2)*n*d+2*(BigInteger)n*(n-d)==(BigInteger)u*v*(n-d)*d;
+                return (BigInteger)n1*d2<(BigInteger)n2*d1&&Eq(n1,d1)&&Eq(n2,d2);
+            case "review_signed_coordinate_ratios":
+                long x=G11CrX((int)a,m),y=G11CrY((int)b,m),r=x*x+y*y;
+                return z.Length==6&&G11CrMatchSigned(z[0],y*y,r,y)&&G11CrMatchSigned(z[1],x*x,r,x)&&G11CrMatchSigned(z[2],y*y,x*x,x*y)&&G11CrMatchSigned(z[3],r,y*y,y)&&G11CrMatchSigned(z[4],r,x*x,x)&&G11CrMatchSigned(z[5],x*x,y*y,x*y);
+            case "review_five_number_summary":
+                var data=G11CrData((int)a,(int)b).OrderBy(v=>v).ToArray();
+                return z.Length==5&&M(data[0],1,z[0])&&M(data[1]+data[2],2,z[1])&&M(data[4],1,z[2])&&M(data[6]+data[7],2,z[3])&&M(data[8],1,z[4]);
+            case "review_revenue_price":
+                long price=20+2*a,qty=10+b,more=2+b,rev=price*qty,next=(price-5)*(qty+more);
+                if(!LogPropParse(raw,out long N,out long D)||D<=0||(BigInteger)N<=5*(BigInteger)D)return false;
+                return ((BigInteger)N-5*D)*((BigInteger)rev*D+more*N)==(BigInteger)next*N*D;
+            default:
+                return m%3 switch{0=>z.Length==3&&M(h,1,z[0])&&M(k,1,z[1])&&M(t,1,z[2]),1=>z.Length==4&&M(h,1,z[0])&&M(k,1,z[1])&&M(9,1,z[2])&&M(4,1,z[3]),_=>z.Length==2&&M(h,1,z[0])&&M(k,1,z[1])};
+        }
     }
 }
