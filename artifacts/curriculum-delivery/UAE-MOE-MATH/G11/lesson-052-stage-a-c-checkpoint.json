@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:04",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -61,35 +61,31 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Independent reconciliation of remaining related unit-review ownership and source-task exactness across five editions is not established by the current static crosswalk.",
-    "G5 edition/term not established by cover evidence; source body and location are identified.",
-    "Runtime and Stage D tests written but not run."
-  ],
+  "remainingGaps": [],
   "indexCode": "G11-052",
-  "stageA": "BODY_CORE_EXERCISE_AND_CONCEPT_CROSSWALK_STATIC_REVIEWED; INDEPENDENT_DENOMINATOR_NOT_ESTABLISHED",
-  "stageB": "TARGETED_SOURCE_RESPONSE_AND_GEOMETRY_CORRECTIONS; NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
-  "stageC": "28_CANDIDATE_FAMILIES; 1151_BOUND; 66_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "stageA": "INDEXED_BODY_AND_RELATED_REVIEW_LOCATORS_RECONCILED; ORIGINAL_EQUIVALENT_AUTHORING_SCOPE",
+  "stageB": "ARABIC_NATIVE_CANONICAL_CONTENT_AND_VISUALS_RECONCILED; B_RUNTIME_UNVERIFIED",
+  "stageC": "28_CANDIDATE_FAMILIES; 1163_BOUNDED_COMPANIONS; 66_EXPLICIT_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
   "sourceCounts": {
     "primaryBooksConfirmed": 9,
     "primaryBodySources": 3,
     "supplementaryBodySources": 2,
-    "sourceParentLocationsRecorded": 576,
-    "sourceLearningActionsRecorded": 1217,
-    "candidateExactCompanionActions": 1151,
+    "sourceParentLocationsRecorded": 588,
+    "sourceLearningActionsRecorded": 1229,
+    "candidateExactCompanionActions": 1163,
     "explicitTeacherReviewActions": 66,
-    "nativeWorkedExamples": 316,
-    "nativeVisualEntries": 205,
+    "nativeWorkedExamples": 322,
+    "nativeVisualEntries": 211,
     "instructionalConceptCrosswalkEntries": 41,
     "originalCooldownItems": 3
   },
-  "sourceScope": "Nine primary PDFs confirmed, five applicable source ranges. Prior body and review evidence reused; T1 53–60 re-inspected for concrete response-mode defects; source-specific fixes applied. All numbered core exercises have recorded original equivalents; no claim of independent complete source denominator.",
-  "firstIncompleteLessonOrdinal": 52,
-  "nextEligibleLessonOrdinal": 52,
+  "sourceScope": "Approved 9-primary-book inventory; five indexed applicable body editions. T1 PDF48–60, M1/M4 PDF157–167, G3 PDF93–101 and G5 PDF5–13, with related study guide/test/standard review pages previously inspected. Current pass directly rechecked M1 PDF233–234, G3 PDF163–164/169/171/172, reconciled remaining named review items and linked cross-lesson items to their appropriate curriculum scope. Prior unchanged source observations retained.",
+  "firstIncompleteLessonOrdinal": 53,
+  "nextEligibleLessonOrdinal": 53,
   "productionRouting": false,
   "authoringEvidence": {
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-content-draft.json",
@@ -97,7 +93,7 @@
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-source-elements.json",
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-stage-c-exact-contract.json",
-    "canonicalBodySha256": "ce56512db0eb71959e962a90885fad7ca5c24f5a22e7922586c4457000cbeec3",
+    "canonicalBodySha256": "9b672d761bf4862aa71ff3108942b93a17ddfba498dd3e7f5de3f3f564c028cc",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052ContentTests.cs",
@@ -105,8 +101,8 @@
     ]
   },
   "startUtc": "2026-12-04T06:34:07.222067+00:00",
-  "endUtc": "2026-12-04T06:34:07.285596+00:00",
-  "timingNote": "Authoring script start/end only.",
+  "endUtc": "2026-12-04T07:57:34.257183+00:00",
+  "timingNote": "Actual initial work spanned prior turns; final closure pass timestamp recorded, total duration/call count unavailable.",
   "sourceSelectionAudit": {
     "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
     "primaryDirectoryPdfCount": 9,
@@ -242,5 +238,12 @@
       "G5"
     ],
     "scopeNote": "Nine primary PDFs confirmed by live directory listing; verified index consulted across all thirteen distinct inventory entries. Existing hashes retained; no redundant full file hash computation. Supplements not counted as primary PDFs."
-  }
+  },
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run written Stage D tests for canonical/native, Arabic fallback/pathway, generated answer acceptance, visual rendering and full learning workflows.",
+    "Independent Stage D review of the source-element denominator and source-specific equivalence; no source parity percentage or full independent certification asserted by this authoring handoff.",
+    "G5 supplementary excerpt edition/term not independently established by cover evidence; file hash and exact body locators are recorded. Original teacher-only cooldown replaced by three original skill-aligned items.",
+    "No .NET test, CI, production routing, merge, or deployment performed."
+  ],
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY"
 }

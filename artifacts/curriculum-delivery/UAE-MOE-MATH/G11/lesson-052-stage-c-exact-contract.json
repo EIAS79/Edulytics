@@ -1,6 +1,6 @@
 {
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:04",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "newFamilies": [
     "uae.g11.unified.u08.l04.six_ratios_exact",
@@ -413,7 +413,13 @@
         "G11-052-M4-165-Q41-ACTION-2",
         "G11-052-M4-165-Q42-ACTION-2",
         "G11-052-M1-233-Q75-ACTION-1",
-        "G11-052-M4-233-Q75-ACTION-1"
+        "G11-052-M4-233-Q75-ACTION-1",
+        "G11-052-M1-233-Q67-ACTION-1",
+        "G11-052-M4-233-Q67-ACTION-1",
+        "G11-052-G3-164-REV-Q13-ACTION-1",
+        "G11-052-G5-75-REV-Q13-ACTION-1",
+        "G11-052-G3-171-STD-E1-ACTION-1",
+        "G11-052-G5-82-STD-E1-ACTION-1"
       ],
       "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
       "ranges": {
@@ -446,6 +452,10 @@
       "sourceActionIds": [
         "G11-052-G3-164-REV-Q10-ACTION-1",
         "G11-052-G5-75-REV-Q10-ACTION-1",
+        "G11-052-G3-164-REV-Q11-ACTION-1",
+        "G11-052-G5-75-REV-Q11-ACTION-1",
+        "G11-052-G3-169-TEST-Q1-ACTION-1",
+        "G11-052-G5-80-TEST-Q1-ACTION-1",
         "G11-052-T1-53-E5-ACTION-1",
         "G11-052-T1-53-E5-ACTION-2",
         "G11-052-T1-53-E5-ACTION-3",
@@ -487,7 +497,9 @@
         "G11-052-M4-165-Q53-ACTION-3",
         "G11-052-M4-165-Q54-ACTION-1",
         "G11-052-M4-165-Q54-ACTION-2",
-        "G11-052-M4-165-Q54-ACTION-3"
+        "G11-052-M4-165-Q54-ACTION-3",
+        "G11-052-M1-234-Q21-ACTION-1",
+        "G11-052-M4-234-Q21-ACTION-1"
       ],
       "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
       "ranges": {
@@ -711,7 +723,11 @@
         "G11-052-M1-165-Q55-ACTION-2",
         "G11-052-M1-165-Q56-ACTION-2",
         "G11-052-M4-165-Q55-ACTION-2",
-        "G11-052-M4-165-Q56-ACTION-2"
+        "G11-052-M4-165-Q56-ACTION-2",
+        "G11-052-M1-234-Q21-ACTION-1",
+        "G11-052-M4-234-Q21-ACTION-1",
+        "G11-052-G3-171-STD-Q1-ACTION-1",
+        "G11-052-G5-82-STD-Q1-ACTION-1"
       ],
       "independentVerifier": "Exact squared-ratio identity or rounded numeric result checked against defining trigonometric equation.",
       "ranges": {
@@ -1155,7 +1171,9 @@
         "G11-052-T1-73-REVIEW-Q12-ACTION-1",
         "G11-052-T1-73-REVIEW-Q13-ACTION-1",
         "G11-052-T1-68-REVIEW-Q33-ACTION-1",
-        "G11-052-T1-68-REVIEW-Q33-ACTION-2"
+        "G11-052-T1-68-REVIEW-Q33-ACTION-2",
+        "G11-052-M1-233-Q67-ACTION-1",
+        "G11-052-M4-233-Q67-ACTION-1"
       ],
       "ranges": {
         "a": [
@@ -1299,7 +1317,9 @@
         "G11-052-G5-12-Q49-ACTION-1",
         "G11-052-G5-12-Q49-ACTION-2",
         "G11-052-M1-165-Q45-ACTION-2",
-        "G11-052-M4-165-Q45-ACTION-2"
+        "G11-052-M4-165-Q45-ACTION-2",
+        "G11-052-M1-233-Q68-ACTION-1",
+        "G11-052-M4-233-Q68-ACTION-1"
       ],
       "ranges": {
         "a": [
@@ -1338,12 +1358,8 @@
         "G11-052-G5-75-REV-Q8-ACTION-1",
         "G11-052-G3-164-REV-Q9-ACTION-1",
         "G11-052-G5-75-REV-Q9-ACTION-1",
-        "G11-052-G3-164-REV-Q11-ACTION-1",
-        "G11-052-G5-75-REV-Q11-ACTION-1",
         "G11-052-G3-164-REV-Q12-ACTION-1",
         "G11-052-G5-75-REV-Q12-ACTION-1",
-        "G11-052-G3-169-TEST-Q1-ACTION-1",
-        "G11-052-G5-80-TEST-Q1-ACTION-1",
         "G11-052-G3-169-TEST-Q2-ACTION-1",
         "G11-052-G5-80-TEST-Q2-ACTION-1",
         "G11-052-G3-169-TEST-Q3-ACTION-1",
@@ -1909,6 +1925,8 @@
         "G11-052-M4-167-Q102-ACTION-1",
         "G11-052-M1-167-Q105-ACTION-1",
         "G11-052-M4-167-Q105-ACTION-1",
+        "G11-052-G3-164-REV-Q10-ACTION-1",
+        "G11-052-G5-75-REV-Q10-ACTION-1",
         "G11-052-T1-58-Q70-ACTION-1",
         "G11-052-T1-58-Q70-ACTION-2",
         "G11-052-T1-58-Q71-ACTION-1",
@@ -1961,9 +1979,11 @@
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-source-elements.json",
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json",
   "testsRun": "WRITTEN_NOT_RUN",
-  "remaining": [
-    "Independent reconciliation of remaining related unit-review ownership and source-task exactness across five editions is not established by the current static crosswalk.",
-    "G5 edition/term not established by cover evidence; source body and location are identified.",
-    "Runtime and Stage D tests written but not run."
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run written Stage D tests for canonical/native, Arabic fallback/pathway, generated answer acceptance, visual rendering and full learning workflows.",
+    "Independent Stage D review of the source-element denominator and source-specific equivalence; no source parity percentage or full independent certification asserted by this authoring handoff.",
+    "G5 supplementary excerpt edition/term not independently established by cover evidence; file hash and exact body locators are recorded. Original teacher-only cooldown replaced by three original skill-aligned items.",
+    "No .NET test, CI, production routing, merge, or deployment performed."
   ]
 }

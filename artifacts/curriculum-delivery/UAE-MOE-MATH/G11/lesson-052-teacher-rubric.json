@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:04",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "items": [
     {
       "groupId": "T1-LAB",
@@ -5353,8 +5353,114 @@
         "A=arcsin(3/5)؛ B متممتها.",
         "تحقق من الرسم والدقة والوحدات حسب المطلوب."
       ]
+    },
+    {
+      "groupId": "ADV-STUDY-Q67",
+      "expected": "الطول 10.3 م؛ الميل 0.09.",
+      "steps": [
+        "sin5°=0.9/L.",
+        "الميل هو الارتفاع/الامتداد الأفقي=tan5°."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/316",
+      "sourceSpecificCriteriaAr": [
+        "النتيجة المطلوبة: الطول 10.3 م؛ الميل 0.09.",
+        "sin5°=0.9/L.",
+        "الميل هو الارتفاع/الامتداد الأفقي=tan5°.",
+        "تحقق من الرسم والدقة والوحدات حسب المطلوب."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q21",
+      "expected": "البعد 107.1 ميل بحري؛ الاتجاه 15.3° جنوب الشرق.",
+      "steps": [
+        "المسافتان 40 و75 ميلًا بحريًا.",
+        "الإزاحة الغربية 75+40/√2، والشمالية 40/√2.",
+        "استعمل فيثاغورس للبعد وarctan(الشمالية/الغربية) للزاوية جنوب الشرق عند العودة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/317",
+      "sourceSpecificCriteriaAr": [
+        "النتيجة المطلوبة: البعد 107.1 ميل بحري؛ الاتجاه 15.3° جنوب الشرق.",
+        "المسافتان 40 و75 ميلًا بحريًا.",
+        "الإزاحة الغربية 75+40/√2، والشمالية 40/√2.",
+        "استعمل فيثاغورس للبعد وarctan(الشمالية/الغربية) للزاوية جنوب الشرق عند العودة.",
+        "تحقق من الرسم والدقة والوحدات حسب المطلوب."
+      ]
+    },
+    {
+      "groupId": "GEN-STUDY-Q13",
+      "expected": "3.2 م.",
+      "steps": [
+        "ارتفاع الشاحنة مقابل الزاوية، والمنحدر وتر.",
+        "L=1.2/sin22°."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/318",
+      "sourceSpecificCriteriaAr": [
+        "النتيجة المطلوبة: 3.2 م.",
+        "ارتفاع الشاحنة مقابل الزاوية، والمنحدر وتر.",
+        "L=1.2/sin22°.",
+        "تحقق من الرسم والدقة والوحدات حسب المطلوب."
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-FLIGHT",
+      "expected": "19.6°.",
+      "steps": [
+        "tanθ=320/900؛ استعمل arctan في وضع DEG."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/319",
+      "sourceSpecificCriteriaAr": [
+        "النتيجة المطلوبة: 19.6°.",
+        "tanθ=320/900؛ استعمل arctan في وضع DEG.",
+        "تحقق من الرسم والدقة والوحدات حسب المطلوب."
+      ]
+    },
+    {
+      "groupId": "GEN-STD-WORKED",
+      "expected": "28.6 م.",
+      "steps": [
+        "tan55°=h/20؛ h=20tan55°."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/320",
+      "sourceSpecificCriteriaAr": [
+        "النتيجة المطلوبة: 28.6 م.",
+        "tan55°=h/20؛ h=20tan55°.",
+        "تحقق من الرسم والدقة والوحدات حسب المطلوب."
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q10-SPECIAL",
+      "expected": "a=b=9√2≈12.7؛ A=45°.",
+      "steps": [
+        "A=90°−45°=45°.",
+        "الساقان متساويتان؛ كل منهما=18/√2=9√2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/321",
+      "sourceSpecificCriteriaAr": [
+        "النتيجة المطلوبة: a=b=9√2≈12.7؛ A=45°.",
+        "A=90°−45°=45°.",
+        "الساقان متساويتان؛ كل منهما=18/√2=9√2.",
+        "تحقق من الرسم والدقة والوحدات حسب المطلوب."
+      ]
     }
   ],
   "testsRun": "WRITTEN_NOT_RUN",
-  "stageD": "NOT_STARTED"
+  "stageD": "NOT_STARTED",
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run written Stage D tests for canonical/native, Arabic fallback/pathway, generated answer acceptance, visual rendering and full learning workflows.",
+    "Independent Stage D review of the source-element denominator and source-specific equivalence; no source parity percentage or full independent certification asserted by this authoring handoff.",
+    "G5 supplementary excerpt edition/term not independently established by cover evidence; file hash and exact body locators are recorded. Original teacher-only cooldown replaced by three original skill-aligned items.",
+    "No .NET test, CI, production routing, merge, or deployment performed."
+  ]
 }

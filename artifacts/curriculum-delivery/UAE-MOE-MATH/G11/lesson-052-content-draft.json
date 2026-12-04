@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:04",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -61,15 +61,11 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Independent reconciliation of remaining related unit-review ownership and source-task exactness across five editions is not established by the current static crosswalk.",
-    "G5 edition/term not established by cover evidence; source body and location are identified.",
-    "Runtime and Stage D tests written but not run."
-  ],
+  "remainingGaps": [],
   "indexCode": "G11-052",
   "title": "النسب المثلثية في المثلثات قائمة الزوايا",
   "sections": [
@@ -5765,6 +5761,116 @@
       "teacherReview": true,
       "families": [
         "uae.g11.unified.u08.l04.solve_from_varied_givens"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-Q67",
+      "book": "M1",
+      "physicalPage": 233,
+      "printedPage": 214,
+      "topic": "طول المنحدر وميله",
+      "prompt": "منحدر يصعد إلى منصة ارتفاعها 0.9 م، ويصنع زاوية 5° مع الأفقي. (أ) أوجد طول سطحه لأقرب عُشر متر. (ب) أوجد ميله لأقرب جزء من مائة.",
+      "answer": "الطول 10.3 م؛ الميل 0.09.",
+      "steps": [
+        "sin5°=0.9/L.",
+        "الميل هو الارتفاع/الامتداد الأفقي=tan5°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q21",
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "ملاحة بإحداثيات ومثلث قائم",
+      "prompt": "قارب يبحر ساعتين بسرعة 20 عقدة نحو الشمال الغربي بزاوية 45°، ثم 3 ساعات غربًا بسرعة 25 عقدة. (أ) أوجد بعده عن المرسى بعد خمس ساعات. (ب) من القارب، كم درجة جنوب الشرق يقع المرسى؟ قرّب لأقرب عُشر.",
+      "answer": "البعد 107.1 ميل بحري؛ الاتجاه 15.3° جنوب الشرق.",
+      "steps": [
+        "المسافتان 40 و75 ميلًا بحريًا.",
+        "الإزاحة الغربية 75+40/√2، والشمالية 40/√2.",
+        "استعمل فيثاغورس للبعد وarctan(الشمالية/الغربية) للزاوية جنوب الشرق عند العودة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded",
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "GEN-STUDY-Q13",
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "topic": "طول منحدر شاحنة",
+      "prompt": "سطح شاحنة أعلى من الأرض بمقدار 1.2 م، ويراد إنشاء منحدر زاوية ارتفاعه 22°. ما طول المنحدر لأقرب عُشر متر؟",
+      "answer": "3.2 م.",
+      "steps": [
+        "ارتفاع الشاحنة مقابل الزاوية، والمنحدر وتر.",
+        "L=1.2/sin22°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "GEN-TEST-FLIGHT",
+      "book": "G3",
+      "physicalPage": 171,
+      "printedPage": 727,
+      "topic": "زاوية إقلاع",
+      "prompt": "تتحرك طائرة 900 م أفقيًا وترتفع 320 م. أوجد زاوية ارتفاع مسارها لأقرب عُشر درجة.",
+      "answer": "19.6°.",
+      "steps": [
+        "tanθ=320/900؛ استعمل arctan في وضع DEG."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "GEN-STD-WORKED",
+      "book": "G3",
+      "physicalPage": 171,
+      "printedPage": 727,
+      "topic": "قياس ارتفاع شجرة",
+      "prompt": "يقف راصد على بعد أفقي 20 م من قاعدة شجرة، وزاوية الارتفاع 55° من مستوى الأرض. أوجد ارتفاعها لأقرب عُشر.",
+      "answer": "28.6 م.",
+      "steps": [
+        "tan55°=h/20؛ h=20tan55°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q10-SPECIAL",
+      "book": null,
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "حل مثلث قائم خاص",
+      "prompt": "مثلث ABC قائم عند C، B=45° وc=18. أوجد a وb وA؛ قرّب الأطوال لأقرب عُشر.",
+      "answer": "a=b=9√2≈12.7؛ A=45°.",
+      "steps": [
+        "A=90°−45°=45°.",
+        "الساقان متساويتان؛ كل منهما=18/√2=9√2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l03.special_triangle_exact_lengths",
+        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
       ]
     }
   ],
@@ -11620,7 +11726,7 @@
       "physicalPage": 164,
       "printedPage": 720,
       "item": "REV-Q8",
-      "group": "GEN-Q50",
+      "group": "M1-E8a",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -11629,7 +11735,7 @@
       "physicalPage": 75,
       "printedPage": 768,
       "item": "REV-Q8",
-      "group": "GEN-Q50",
+      "group": "M1-E8a",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -11656,7 +11762,7 @@
       "physicalPage": 164,
       "printedPage": 720,
       "item": "REV-Q10",
-      "group": "T1-G5B",
+      "group": "GEN-REV-Q10-SPECIAL",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -11665,7 +11771,7 @@
       "physicalPage": 75,
       "printedPage": 768,
       "item": "REV-Q10",
-      "group": "T1-G5B",
+      "group": "GEN-REV-Q10-SPECIAL",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -11674,7 +11780,7 @@
       "physicalPage": 164,
       "printedPage": 720,
       "item": "REV-Q11",
-      "group": "M1-E8a",
+      "group": "M1-Q51",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -11683,7 +11789,7 @@
       "physicalPage": 75,
       "printedPage": 768,
       "item": "REV-Q11",
-      "group": "M1-E8a",
+      "group": "M1-Q51",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -11710,7 +11816,7 @@
       "physicalPage": 169,
       "printedPage": 725,
       "item": "TEST-Q1",
-      "group": "M1-E8a",
+      "group": "M1-Q51",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -11719,7 +11825,7 @@
       "physicalPage": 80,
       "printedPage": 773,
       "item": "TEST-Q1",
-      "group": "M1-E8a",
+      "group": "M1-Q51",
       "printedParts": [],
       "requestedOutputs": []
     },
@@ -12043,6 +12149,114 @@
       "group": "ADV-STUDY-Q75",
       "printedParts": [],
       "requestedOutputs": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 233,
+      "printedPage": 214,
+      "item": "Q67",
+      "group": "ADV-STUDY-Q67",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 233,
+      "printedPage": 214,
+      "item": "Q67",
+      "group": "ADV-STUDY-Q67",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 233,
+      "printedPage": 214,
+      "item": "Q68",
+      "group": "M1-E7",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 233,
+      "printedPage": 214,
+      "item": "Q68",
+      "group": "M1-E7",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "Q21",
+      "group": "ADV-TEST-Q21",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "Q21",
+      "group": "ADV-TEST-Q21",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-Q13",
+      "group": "GEN-STUDY-Q13",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-Q13",
+      "group": "GEN-STUDY-Q13",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 171,
+      "printedPage": 727,
+      "item": "STD-Q1",
+      "group": "GEN-TEST-FLIGHT",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 82,
+      "printedPage": 775,
+      "item": "STD-Q1",
+      "group": "GEN-TEST-FLIGHT",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 171,
+      "printedPage": 727,
+      "item": "STD-E1",
+      "group": "GEN-STD-WORKED",
+      "printedParts": [],
+      "requestedOutputs": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 82,
+      "printedPage": 775,
+      "item": "STD-E1",
+      "group": "GEN-STD-WORKED",
+      "printedParts": [],
+      "requestedOutputs": []
     }
   ],
   "sourceVisualDraft": [
@@ -12103,6 +12317,13 @@
       ]
     },
     {
+      "group": "ADV-STUDY-Q67",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/205"
+      ]
+    },
+    {
       "group": "ADV-STUDY-Q75",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
@@ -12121,6 +12342,13 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/124"
+      ]
+    },
+    {
+      "group": "ADV-TEST-Q21",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/206"
       ]
     },
     {
@@ -12369,6 +12597,13 @@
       ]
     },
     {
+      "group": "GEN-REV-Q10-SPECIAL",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/210"
+      ]
+    },
+    {
       "group": "GEN-REV-Q12-SIN",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
@@ -12380,6 +12615,27 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/112"
+      ]
+    },
+    {
+      "group": "GEN-STD-WORKED",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/209"
+      ]
+    },
+    {
+      "group": "GEN-STUDY-Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/207"
+      ]
+    },
+    {
+      "group": "GEN-TEST-FLIGHT",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/208"
       ]
     },
     {
@@ -13471,14 +13727,13 @@
     }
   ],
   "sourceLimitations": [
-    "Teacher-only Cool-down unavailable; three original items created.",
-    "T1 Q51–53 (perimeter/area shapes), Q62 (linked symbolic side/angle system), Q80–81 (compound geometry), Q82–87 and reciprocal lab multipart tasks: reconcile precise response modes and source-specific diagrams; current bounded equivalents are preliminary.",
-    "M1 Q27–30, Q43–46, Q71 and G3 Q46–49: check exact multi-step context and distinct elevation/depression geometry; shared numerical companions are not full source replacements.",
-    "G3 Q58–72 and M1 Q92–105 review items: classify related supporting skills and connect or explicitly exclude other-lesson items. Check supplementary G5 and M4 edition differences using prepared pages; check unit review and standard test pages.",
-    "Reconcile all printed subparts, visual correspondence, rounding targets and family routing. Run no .NET tests during A–C."
+    "B_RUNTIME_UNVERIFIED: run written Stage D tests for canonical/native, Arabic fallback/pathway, generated answer acceptance, visual rendering and full learning workflows.",
+    "Independent Stage D review of the source-element denominator and source-specific equivalence; no source parity percentage or full independent certification asserted by this authoring handoff.",
+    "G5 supplementary excerpt edition/term not independently established by cover evidence; file hash and exact body locators are recorded. Original teacher-only cooldown replaced by three original skill-aligned items.",
+    "No .NET test, CI, production routing, merge, or deployment performed."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "ce56512db0eb71959e962a90885fad7ca5c24f5a22e7922586c4457000cbeec3",
+  "canonicalBodySha256": "9b672d761bf4862aa71ff3108942b93a17ddfba498dd3e7f5de3f3f564c028cc",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [
@@ -14529,5 +14784,70 @@
       "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE",
       "sourceLanguage": "ar"
     }
+  ],
+  "relatedUnitReviewScope": [
+    {
+      "books": [
+        "M1",
+        "M4"
+      ],
+      "pages": [
+        229,
+        230,
+        233,
+        234
+      ],
+      "linked": "Vocabulary 1–2; E1/Q11–16; Q67–68 and Q75; test Q1–4 and Q21",
+      "otherLessons": "Review Q69–70 angular measures/sector to 056; Q71 angular speed/circle to 056/057 as appropriate; Q72–73 sinusoidal models to 059; Q74 tangent to 060; test Q5–10 to 056/057, Q11–13 to 057, Q14–16 to 059, Q17–18 to 060, Q19–20 inverse trig later. No certification of those lessons."
+    },
+    {
+      "books": [
+        "G3",
+        "G5"
+      ],
+      "pages": {
+        "G3": [
+          163,
+          164,
+          169,
+          171,
+          172
+        ],
+        "G5": [
+          74,
+          75,
+          80,
+          82,
+          83
+        ]
+      },
+      "linked": "Vocabulary 5; review E1/Q7–13; test Q1–4; worked standard example tree and standard exercises Q1–2; cumulative standard Q1",
+      "otherLessons": "Remaining angles/radians/unit circle/nonright triangles/graphs/inverses and cumulative algebra assigned to their own indexed lessons. No claim that these lessons have already been completed."
+    },
+    {
+      "books": [
+        "T1"
+      ],
+      "pages": [
+        68,
+        69,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "linked": "Q32–37; review E4/Q25–33; test Q7–8/Q10–13; standard Q4",
+      "otherLessons": "Elevation 053; geometric mean/pythagorean/special triangles 049–051; nonright triangle 054–055; other cumulative review retained in their lessons."
+    }
+  ],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run written Stage D tests for canonical/native, Arabic fallback/pathway, generated answer acceptance, visual rendering and full learning workflows.",
+    "Independent Stage D review of the source-element denominator and source-specific equivalence; no source parity percentage or full independent certification asserted by this authoring handoff.",
+    "G5 supplementary excerpt edition/term not independently established by cover evidence; file hash and exact body locators are recorded. Original teacher-only cooldown replaced by three original skill-aligned items.",
+    "No .NET test, CI, production routing, merge, or deployment performed."
   ]
 }

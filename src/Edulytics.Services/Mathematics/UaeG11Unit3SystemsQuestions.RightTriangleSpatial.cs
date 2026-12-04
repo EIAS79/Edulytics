@@ -750,7 +750,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(m==2)return (5*a).ToString(CultureInfo.InvariantCulture);
         double rad=t*Math.PI/180,lo=(20+t%20)*Math.PI/180,hi=(35+t%20)*Math.PI/180;
         double total=b*(2*a+2*a/Math.Cos(rad))/100;
-        double[] z=m switch{0=>[total,Math.Ceiling(total),6*Math.Ceiling(total)],1=>[a/Math.Pow(Math.Tan(rad),2),a/Math.Sin(rad)],3=>[a*a/Math.Tan(rad)],4=>[a*(Math.Tan(hi)-Math.Tan(lo)),a*(1/Math.Cos(hi)-1/Math.Cos(lo))],_=>[a/Math.Cos(hi),a*(Math.Tan(hi)-Math.Tan(lo))]};
+        double[] z=m switch{0=>[total,Math.Ceiling(total-1e-10),6*Math.Ceiling(total-1e-10)],1=>[a/Math.Pow(Math.Tan(rad),2),a/Math.Sin(rad)],3=>[a*a/Math.Tan(rad)],4=>[a*(Math.Tan(hi)-Math.Tan(lo)),a*(1/Math.Cos(hi)-1/Math.Cos(lo))],_=>[a/Math.Cos(hi),a*(Math.Tan(hi)-Math.Tan(lo))]};
         return string.Join(",",z.Select(G11RtRounded));
     }
     private static bool G11RtFinalVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
@@ -764,7 +764,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         double rad=t*Math.PI/180,lo=(20+t%20)*Math.PI/180,hi=(35+t%20)*Math.PI/180;
         double s=Math.Sin(rad),c=Math.Cos(rad),u=Math.Sin(lo)/Math.Cos(lo),v=Math.Sin(hi)/Math.Cos(hi);
         double total=b*(2*a+2*Math.Sqrt(a*a+(a*s/c)*(a*s/c)))/100;
-        double[] expected=m switch{0=>[total,Math.Ceiling(total),6*Math.Ceiling(total)],1=>[a*c*c/(s*s),Math.Sqrt(a*a+(a*c/s)*(a*c/s))],3=>[a*a*c/s],4=>[a*(v-u),Math.Sqrt(a*a+(a*v)*(a*v))-Math.Sqrt(a*a+(a*u)*(a*u))],_=>[Math.Sqrt(a*a+(a*v)*(a*v)),a*(v-u)]};
+        double[] expected=m switch{0=>[total,Math.Ceiling(total-1e-10),6*Math.Ceiling(total-1e-10)],1=>[a*c*c/(s*s),Math.Sqrt(a*a+(a*c/s)*(a*c/s))],3=>[a*a*c/s],4=>[a*(v-u),Math.Sqrt(a*a+(a*v)*(a*v))-Math.Sqrt(a*a+(a*u)*(a*u))],_=>[Math.Sqrt(a*a+(a*v)*(a*v)),a*(v-u)]};
         return slots.Length==expected.Length&&slots.Select((v0,i)=>G11RtRoundMatches(v0,expected[i])).All(v0=>v0);
     }
 }
