@@ -3,7 +3,7 @@
   "indexCode": "G11-050",
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:02",
   "title": "نظرية فيثاغورس وعكسها",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -16,7 +16,19 @@
       "count": 12,
       "printedStart": 14,
       "shaVerification": "FRESH_LOCAL_SHA256_MATCH_2026-12-03",
-      "review": "VISIBLE_PAGE_SPAN_REVIEWED"
+      "review": "VISIBLE_PAGE_SPAN_REVIEWED",
+      "relatedUnitReviewPagesInspected": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
     }
   ],
   "sections": [
@@ -57,11 +69,16 @@
       "physicalPage": 27,
       "printedPage": 14,
       "topic": "برهان فيثاغورس بالمساحة",
-      "prompt": "ارسم مربعًا ضلعه a+b. في ترتيب أول قسّمه إلى مربعين مساحتاهما a² وb² ومستطيلين مساحة كل منهما ab. في ترتيب ثان ضع أربعة مثلثات قائمة ساقا كل منها a وb حول مربع ضلعه c. برهن نظرية فيثاغورس.",
-      "answer": "(a+b)²=a²+b²+2ab=c²+4(ab/2) ⇒ a²+b²=c².",
+      "prompt": "نشاط البرهان بالمساحة: استخدم ورقتين مربعتين متطابقتين طول ضلع كل منهما a+b؛ قسّم الأولى إلى مربعين ومستطيلين، والثانية إلى أربعة مثلثات قائمة ومربع مائل. اتبع الخطوات السبع وقارن المساحات.",
+      "answer": "a²+b²=c²؛ لأن مساحة كل ورقة (a+b)²، والمساحة المستبعدة من كل ترتيب 2ab.",
       "steps": [
-        "احسب مساحة كل ترتيب للمربع نفسه.",
-        "مساحة المثلثات الأربعة 2ab؛ اطرحها."
+        "1. علّم طولَي a وb على ضلع الورقة الأولى.",
+        "2. انقل القياسات إلى الأضلاع المتقابلة.",
+        "3. ارسم التقسيم المتعامد وسجّل a² وb² وab وab.",
+        "4. في الورقة الثانية ضع العلامات حول الأضلاع بالتناوب a ثم b.",
+        "5. صل العلامات المتجاورة لتكوين أربعة مثلثات قائمة متطابقة ومربع مركزي؛ أضلاعه c وزواياه قائمة لأن مجموع الزاويتين الحادتين 90°.",
+        "6. اكتب ab/2 داخل كل مثلث، وc² داخل المربع المركزي.",
+        "7. قارن (a+b)²=a²+b²+2ab=c²+2ab؛ اطرح 2ab."
       ],
       "printedParts": [
         "step1",
@@ -87,7 +104,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
     },
     {
       "id": "LAB-Q2",
@@ -101,7 +120,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
     },
     {
       "id": "LAB-Q3",
@@ -450,7 +471,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u14.l16.triangle_classification"
+        "uae.g11.unified.u08.l02.fraction_radical_triangle_classification"
       ],
       "visual": {
         "kind": "side_classification",
@@ -476,7 +497,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u14.l16.triangle_classification"
+        "uae.g11.unified.u08.l02.fraction_radical_triangle_classification"
       ],
       "visual": {
         "kind": "side_classification",
@@ -789,16 +810,16 @@
       "physicalPage": 33,
       "printedPage": 20,
       "topic": "نظرية فيثاغورس",
-      "prompt": "مثلث قائم ساقاه 0.3 و0.4. أوجد طول الوتر x.",
-      "answer": "√(0.25)≈0.5",
+      "prompt": "مثلث قائم ساقاه 2/7 و3/7. أوجد الوتر في أبسط صورة جذرية.",
+      "answer": "√13/7.",
       "steps": [
-        "حدد الوتر المقابل للزاوية القائمة.",
-        "x²=0.3²+0.4²=0.25؛ x>0."
+        "c²=(2/7)²+(3/7)²=13/49.",
+        "خذ الجذر الموجب."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "geometry.right_triangle.pythagorean.exact"
+        "uae.g11.unified.u08.l02.exact_fractional_length"
       ],
       "visual": {
         "kind": "right_triangle",
@@ -813,16 +834,16 @@
       "physicalPage": 33,
       "printedPage": 20,
       "topic": "نظرية فيثاغورس",
-      "prompt": "مثلث قائم وتره 1 وإحدى ساقيه 0.6. أوجد طول الساق الأخرى x.",
-      "answer": "√(0.64)≈0.8",
+      "prompt": "مثلث قائم وتره 7/8 وإحدى ساقيه 3/8. أوجد الساق الأخرى في أبسط صورة جذرية.",
+      "answer": "√10/4.",
       "steps": [
-        "اكتب a²+x²=c².",
-        "x²=1²−0.6²=0.64؛ خذ الجذر الموجب."
+        "b²=49/64−9/64=40/64=10/16.",
+        "b=√10/4."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "geometry.right_triangle.pythagorean.find_leg_exact"
+        "uae.g11.unified.u08.l02.exact_fractional_length"
       ],
       "visual": {
         "kind": "right_triangle",
@@ -1046,7 +1067,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
     },
     {
       "id": "Q28",
@@ -1060,7 +1083,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ],
       "visual": {
         "kind": "isosceles_triangle",
         "base": 18,
@@ -1080,7 +1105,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ]
     },
     {
       "id": "Q30",
@@ -1095,7 +1122,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l02.coordinate_triangle_classification"
+      ],
       "visual": {
         "kind": "coordinate_triangle",
         "vertices": {
@@ -1127,7 +1156,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l02.coordinate_triangle_classification"
+      ],
       "visual": {
         "kind": "coordinate_triangle",
         "vertices": {
@@ -1159,7 +1190,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l02.coordinate_triangle_classification"
+      ],
       "visual": {
         "kind": "coordinate_triangle",
         "vertices": {
@@ -1191,7 +1224,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l02.coordinate_triangle_classification"
+      ],
       "visual": {
         "kind": "coordinate_triangle",
         "vertices": {
@@ -1215,14 +1250,18 @@
       "physicalPage": 34,
       "printedPage": 21,
       "topic": "مقارنة مسارين",
-      "prompt": "مسار قطري في متنزه افتراضي 1 كم، ومسار بديل على ساقين متعامدتين إحداهما 0.6 كم. ما الزيادة في طول البديل؟",
-      "answer": "0.4 كم.",
+      "prompt": "يقطع عدّاء مسارًا قطريًا طوله 1 كم ثلاث مرات أسبوعيًا. عند إغلاقه، يسلك ضلعين متعامدين، طول أحدهما 0.6 كم. ما المسافة الإضافية أسبوعيًا؟",
+      "answer": "1.2 كم.",
       "steps": [
-        "الساق الأخرى √(1−0.36)=0.8؛ البديل 1.4 كم."
+        "الساق الأخرى √(1−0.36)=0.8 كم.",
+        "البديل 1.4 كم، والزيادة في المرة 0.4 كم.",
+        "اضرب في 3."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
     },
     {
       "id": "Q35",
@@ -1243,12 +1282,16 @@
       "physicalPage": 34,
       "printedPage": 21,
       "topic": "برهان المتباينة 1.6",
-      "prompt": "برهن: إذا c الأطول وc²<a²+b² فإن المثلث حاد الزوايا.",
+      "prompt": "اكتب برهانًا من عمودين: إذا c الأطول وc²<a²+b² فإن المثلث حاد الزوايا.",
       "answer": "أنشئ مثلثًا قائمًا ساقاه a,b، ووتره c₀=√(a²+b²). وبما أن c أقصر من c₀، فإن عكس نظرية المفصلة يعطي أن الزاوية المحصورة بين a,b أصغر من 90°؛ وبما أن C أكبر الزوايا فكلها حادة.",
       "steps": [
-        "تحقق من وجود المثلث وأن c أطول ضلع.",
-        "أنشئ مثلثًا قائمًا بالساقين نفسيهما a,b؛ احسب وتره c₀ باستخدام فيثاغورس.",
-        "قارن c مع c₀؛ وبعكس نظرية المفصلة تكون الزاوية المقابلة لـ c أصغر من 90°؛ وبما أن C أكبر الزوايا فكلها حادة."
+        "العبارة | المبرر",
+        "c هو الضلع الأطول في مثلث موجود | المعطى.",
+        "أنشئ مثلثًا قائمًا ساقاه a,b، ووتره c₀ | إنشاء هندسي.",
+        "c₀²=a²+b² | نظرية فيثاغورس.",
+        "c<c₀ | المقارنة بين المربعين الموجبين.",
+        "الزاوية المقابلة لـc أصغر من 90° | عكس نظرية المفصلة؛ الساقان المتناظرتان متساويتان.",
+        "المثلث حاد الزوايا | الزاوية المقابلة للضلع الأطول هي أكبر الزوايا."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1259,12 +1302,16 @@
       "physicalPage": 34,
       "printedPage": 21,
       "topic": "برهان المتباينة 1.7",
-      "prompt": "برهن: إذا c الأطول وc²>a²+b² فإن المثلث منفرج الزاوية.",
+      "prompt": "اكتب برهانًا من عمودين: إذا c الأطول وc²>a²+b² فإن المثلث منفرج الزاوية.",
       "answer": "أنشئ مثلثًا قائمًا ساقاه a,b، ووتره c₀=√(a²+b²). وبما أن c أطول من c₀، فإن عكس نظرية المفصلة يعطي أن الزاوية المحصورة بين a,b أكبر من 90°؛ فيكون المثلث منفرجًا.",
       "steps": [
-        "تحقق من وجود المثلث وأن c أطول ضلع.",
-        "أنشئ مثلثًا قائمًا بالساقين نفسيهما a,b؛ احسب وتره c₀ باستخدام فيثاغورس.",
-        "قارن c مع c₀؛ وبعكس نظرية المفصلة تكون الزاوية المقابلة لـ c أكبر من 90°؛ فيكون المثلث منفرجًا."
+        "العبارة | المبرر",
+        "c هو الضلع الأطول في مثلث موجود | المعطى.",
+        "أنشئ مثلثًا قائمًا ساقاه a,b، ووتره c₀ | إنشاء هندسي.",
+        "c₀²=a²+b² | نظرية فيثاغورس.",
+        "c>c₀ | المقارنة بين المربعين الموجبين.",
+        "الزاوية المقابلة لـc أكبر من 90° | عكس نظرية المفصلة؛ الساقان المتناظرتان متساويتان.",
+        "المثلث منفرج الزاوية | الزاوية المقابلة للضلع الأطول هي أكبر الزوايا."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1282,7 +1329,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.perimeter_and_area"
+      ]
     },
     {
       "id": "Q39",
@@ -1296,7 +1345,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.perimeter_and_area"
+      ]
     },
     {
       "id": "Q40",
@@ -1311,7 +1362,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.perimeter_and_area"
+      ]
     },
     {
       "id": "Q41",
@@ -1325,7 +1378,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ]
     },
     {
       "id": "Q42",
@@ -1339,7 +1394,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.acute_triangle_interval"
+      ]
     },
     {
       "id": "Q43",
@@ -1353,7 +1410,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ],
       "visual": {
         "kind": "rectangle_diagonal",
         "width": 96,
@@ -1372,7 +1431,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
     },
     {
       "id": "Q45",
@@ -1386,7 +1447,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.shifted_leg_equation"
+      ]
     },
     {
       "id": "Q46",
@@ -1400,7 +1463,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.shifted_leg_equation"
+      ]
     },
     {
       "id": "Q47",
@@ -1414,7 +1479,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.shifted_leg_equation"
+      ]
     },
     {
       "id": "Q48",
@@ -1432,7 +1499,9 @@
         "c"
       ],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ],
       "visual": {
         "kind": "special_triangle_table",
         "legs": [
@@ -1452,14 +1521,19 @@
       "physicalPage": 35,
       "printedPage": 22,
       "topic": "تحدي الشكل المركب",
-      "prompt": "مثلث قائم كبير ساقاه 12 و16. على وتره مثلث قائم آخر وتره 20 وإحدى ساقيه 15. أوجد طول الساق الأخرى في المثلث الثاني.",
-      "answer": "5√7≈13.22876.",
+      "prompt": "A,D,C على استقامة واحدة وBD عمودي على AC. إذا AD=9 وAB=15 وDC=16، فإن E على BC وEF عمودي على BC، وF داخل المثلث BDC. إذا FC=13 وEF=5، أوجد BF.",
+      "answer": "√89≈9.43398.",
       "steps": [
-        "وتر الكبير 20؛ الساق المجهولة √(400−225)=√175."
+        "BD=√(15²−9²)=12.",
+        "BC=√(12²+16²)=20.",
+        "EC=√(13²−5²)=12، ثم BE=20−12=8.",
+        "BF=√(8²+5²)=√89."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
     },
     {
       "id": "Q50",
@@ -1542,7 +1616,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
     },
     {
       "id": "Q55",
@@ -1556,7 +1632,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
     },
     {
       "id": "Q56",
@@ -1570,7 +1648,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l03.complementary_measure"
+      ]
     },
     {
       "id": "Q57",
@@ -1584,7 +1664,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
     },
     {
       "id": "Q58",
@@ -1598,7 +1680,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
     },
     {
       "id": "Q59",
@@ -1612,7 +1696,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
     },
     {
       "id": "Q60",
@@ -1626,7 +1712,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l01.geometric_mean_exact"
+      ]
     },
     {
       "id": "Q61",
@@ -1640,7 +1728,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u11.l07.model_scale_length_cm"
+      ]
     },
     {
       "id": "Q62",
@@ -1654,7 +1744,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "geometry.similarity.scale_factor"
+      ]
     },
     {
       "id": "Q63",
@@ -1682,7 +1774,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u11.l03.similar_triangle_aa_angle"
+      ]
     },
     {
       "id": "Q65",
@@ -1703,56 +1797,64 @@
       "physicalPage": 36,
       "printedPage": 23,
       "topic": "مراجعة زوايا قائمة",
-      "prompt": "في مثلث قائم إحدى زاويتيه الحادتين 35°. أوجد الأخرى.",
-      "answer": "55°",
+      "prompt": "في الرسم، D,F,A على خط أفقي، FG عمودي عليه، GC أفقي، وAC عمودي على GC. B على GA وBC عمودي على GA. إذا ∠DGF=54° و∠AGC=38°، أوجد ∠FDG.",
+      "answer": "36°",
       "steps": [
-        "مجموع الزاويتين الحادتين 90°."
+        "في DFG القائم: 90−54=36."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l03.complementary_measure"
+      ]
     },
     {
       "id": "Q67",
       "physicalPage": 36,
       "printedPage": 23,
       "topic": "مراجعة زوايا قائمة",
-      "prompt": "في مثلث قائم إحدى زاويتيه الحادتين 52°. أوجد الأخرى.",
-      "answer": "38°",
+      "prompt": "في الرسم، D,F,A على خط أفقي، FG عمودي عليه، GC أفقي، وAC عمودي على GC. B على GA وBC عمودي على GA. إذا ∠DGF=54° و∠AGC=38°، أوجد ∠FGA.",
+      "answer": "52°",
       "steps": [
-        "مجموع الزاويتين الحادتين 90°."
+        "∠FGC=90°؛ اطرح ∠AGC=38°."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l03.complementary_measure"
+      ]
     },
     {
       "id": "Q68",
       "physicalPage": 36,
       "printedPage": 23,
       "topic": "مراجعة زوايا قائمة",
-      "prompt": "في مثلث قائم إحدى زاويتيه الحادتين 27°. أوجد الأخرى.",
-      "answer": "63°",
+      "prompt": "في الرسم، D,F,A على خط أفقي، FG عمودي عليه، GC أفقي، وAC عمودي على GC. B على GA وBC عمودي على GA. إذا ∠DGF=54° و∠AGC=38°، أوجد ∠BCG.",
+      "answer": "52°",
       "steps": [
-        "مجموع الزاويتين الحادتين 90°."
+        "في GBC القائم عند B: 90−38=52."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l03.complementary_measure"
+      ]
     },
     {
       "id": "Q69",
       "physicalPage": 36,
       "printedPage": 23,
       "topic": "مراجعة زوايا قائمة",
-      "prompt": "في مثلث قائم إحدى زاويتيه الحادتين 71°. أوجد الأخرى.",
-      "answer": "19°",
+      "prompt": "في الرسم، D,F,A على خط أفقي، FG عمودي عليه، GC أفقي، وAC عمودي على GC. B على GA وBC عمودي على GA. إذا ∠DGF=54° و∠AGC=38°، أوجد ∠FAG.",
+      "answer": "38°",
       "steps": [
-        "مجموع الزاويتين الحادتين 90°."
+        "FA∥GC؛ الزاويتان المتبادلتان داخليًا متساويتان."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u18.l02.congruent_angle_equation"
+      ]
     },
     {
       "id": "Q70",
@@ -1760,41 +1862,51 @@
       "printedPage": 23,
       "topic": "المسافة بين مستقيمين متوازيين",
       "prompt": "أوجد المسافة بين y=3x+(2) وy=3x+(12).",
-      "answer": "|12−(2)|/√(1+(3)²)≈3.16228.",
+      "answer": "√10≈3.16228.",
       "steps": [
-        "حوّل إلى الصيغة العامة، واقسم فرق الثابتين على طول متجه العمودي."
+        "المستقيمان متوازيان ولهما الميل 3.",
+        "اكتب −3x+y=2 و−3x+y=12.",
+        "d=|12−2|/√(9+1)=√10."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.parallel_line_distance"
+      ]
     },
     {
       "id": "Q71",
       "physicalPage": 36,
       "printedPage": 23,
       "topic": "المسافة بين مستقيمين متوازيين",
-      "prompt": "أوجد المسافة بين y=2x+(-3) وy=2x+(7).",
-      "answer": "|7−(-3)|/√(1+(2)²)≈4.47214.",
+      "prompt": "أوجد المسافة الدقيقة بين y=2x−3 و2x−y=−7.",
+      "answer": "2√5≈4.47214.",
       "steps": [
-        "حوّل إلى الصيغة العامة، واقسم فرق الثابتين على طول متجه العمودي."
+        "اكتب الثانية y=2x+7.",
+        "المسافة |7−(−3)|/√5=10/√5=2√5."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.parallel_line_distance"
+      ]
     },
     {
       "id": "Q72",
       "physicalPage": 36,
       "printedPage": 23,
       "topic": "المسافة بين مستقيمين متوازيين",
-      "prompt": "أوجد المسافة بين y=-0.75x+(-1) وy=-0.75x+(4).",
-      "answer": "|4−(-1)|/√(1+(-0.75)²)≈4.",
+      "prompt": "أوجد المسافة الدقيقة بين y=−3x/4−1 و3x+4y=16.",
+      "answer": "4.",
       "steps": [
-        "حوّل إلى الصيغة العامة، واقسم فرق الثابتين على طول متجه العمودي."
+        "حوّل الأولى إلى 3x+4y=−4.",
+        "المسافة |16−(−4)|/√(3²+4²)=4."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.parallel_line_distance"
+      ]
     },
     {
       "id": "Q73",
@@ -1808,7 +1920,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.radical_linear_equation"
+      ]
     },
     {
       "id": "Q74",
@@ -1822,7 +1936,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.radical_linear_equation"
+      ]
     },
     {
       "id": "Q75",
@@ -1836,7 +1952,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.radical_linear_equation"
+      ]
     },
     {
       "id": "Q76",
@@ -1850,7 +1968,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l02.radical_linear_equation"
+      ]
     },
     {
       "id": "LAB-3D-ACT1",
@@ -1870,7 +1990,9 @@
         "step5"
       ],
       "teacherReview": true,
-      "families": [],
+      "families": [
+        "uae.g11.unified.u08.l02.box_vertices_3d"
+      ],
       "visual": {
         "kind": "box_3d",
         "opposite": [
@@ -2339,11 +2461,11 @@
       "physicalPage": 38,
       "printedPage": 25,
       "topic": "المسافة ونقطة المنتصف في الفضاء",
-      "prompt": "أوجد المسافة ونقطة المنتصف بين A[1,0,2] وB[0,2,0].",
-      "answer": "d=3؛ M=[0.5,1,1].",
+      "prompt": "أوجد المسافة الدقيقة ونقطة المنتصف بين A(1/3,0,2/3) وB(0,2,0).",
+      "answer": "d=√41/3؛ M=(1/6,1,1/3).",
       "steps": [
-        "d²=Σ(Bᵢ−Aᵢ)²=9.",
-        "احسب متوسط كل زوج من الإحداثيات."
+        "احسب فروق الإحداثيات ثم مجموع مربعاتها والجذر الموجب.",
+        "خذ المتوسط الحسابي لكل إحداثي؛ أبق الكسور والجذور في صورة دقيقة."
       ],
       "printedParts": [
         "a",
@@ -2351,8 +2473,8 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l02.distance_3d",
-        "uae.g11.unified.u08.l02.midpoint_3d"
+        "uae.g11.unified.u08.l02.scaled_distance_3d",
+        "uae.g11.unified.u08.l02.scaled_midpoint_3d"
       ],
       "visual": {
         "kind": "segment_3d",
@@ -2373,11 +2495,11 @@
       "physicalPage": 38,
       "printedPage": 25,
       "topic": "المسافة ونقطة المنتصف في الفضاء",
-      "prompt": "أوجد المسافة ونقطة المنتصف بين A[1,-2,5] وB[2,0,1].",
-      "answer": "d=√21؛ M=[1.5,-1,3].",
+      "prompt": "أوجد المسافة الدقيقة ونقطة المنتصف بين A(2,−1,5) وB(1/2,−1/2,1).",
+      "answer": "d=√74/2؛ M=(5/4,−3/4,3).",
       "steps": [
-        "d²=Σ(Bᵢ−Aᵢ)²=21.",
-        "احسب متوسط كل زوج من الإحداثيات."
+        "احسب فروق الإحداثيات ثم مجموع مربعاتها والجذر الموجب.",
+        "خذ المتوسط الحسابي لكل إحداثي؛ أبق الكسور والجذور في صورة دقيقة."
       ],
       "printedParts": [
         "a",
@@ -2385,8 +2507,8 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l02.distance_3d",
-        "uae.g11.unified.u08.l02.midpoint_3d"
+        "uae.g11.unified.u08.l02.scaled_distance_3d",
+        "uae.g11.unified.u08.l02.scaled_midpoint_3d"
       ],
       "visual": {
         "kind": "segment_3d",
@@ -2407,11 +2529,11 @@
       "physicalPage": 38,
       "printedPage": 25,
       "topic": "المسافة ونقطة المنتصف في الفضاء",
-      "prompt": "أوجد المسافة ونقطة المنتصف بين A[2,1,2] وB[-2,3,4].",
-      "answer": "d=2√6؛ M=[0,2,3].",
+      "prompt": "أوجد المسافة الدقيقة ونقطة المنتصف بين A(√2,2,√3) وB(−3√2,4,3√3).",
+      "answer": "d=4√3؛ M=(−√2,3,2√3).",
       "steps": [
-        "d²=Σ(Bᵢ−Aᵢ)²=24.",
-        "احسب متوسط كل زوج من الإحداثيات."
+        "احسب فروق الإحداثيات ثم مجموع مربعاتها والجذر الموجب.",
+        "خذ المتوسط الحسابي لكل إحداثي؛ أبق الكسور والجذور في صورة دقيقة."
       ],
       "printedParts": [
         "a",
@@ -2419,8 +2541,8 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l02.distance_3d",
-        "uae.g11.unified.u08.l02.midpoint_3d"
+        "uae.g11.unified.u08.l02.scaled_distance_3d",
+        "uae.g11.unified.u08.l02.scaled_midpoint_3d"
       ],
       "visual": {
         "kind": "segment_3d",
@@ -2441,11 +2563,11 @@
       "physicalPage": 38,
       "printedPage": 25,
       "topic": "المسافة ونقطة المنتصف في الفضاء",
-      "prompt": "أوجد المسافة ونقطة المنتصف بين A[6,4,8] وB[2,5,2].",
-      "answer": "d=√53؛ M=[4,4.5,5].",
+      "prompt": "أوجد المسافة الدقيقة ونقطة المنتصف بين A(5√3,4,3√2) وB(3√3,6,√2).",
+      "answer": "d=2√6؛ M=(4√3,5,2√2).",
       "steps": [
-        "d²=Σ(Bᵢ−Aᵢ)²=53.",
-        "احسب متوسط كل زوج من الإحداثيات."
+        "احسب فروق الإحداثيات ثم مجموع مربعاتها والجذر الموجب.",
+        "خذ المتوسط الحسابي لكل إحداثي؛ أبق الكسور والجذور في صورة دقيقة."
       ],
       "printedParts": [
         "a",
@@ -2453,8 +2575,8 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l02.distance_3d",
-        "uae.g11.unified.u08.l02.midpoint_3d"
+        "uae.g11.unified.u08.l02.scaled_distance_3d",
+        "uae.g11.unified.u08.l02.scaled_midpoint_3d"
       ],
       "visual": {
         "kind": "segment_3d",
@@ -2523,6 +2645,309 @@
         "c": 65,
         "unknown": "a"
       }
+    },
+    {
+      "id": "REV-E2",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "مثلث قائم ساقاه 24 و70. أوجد الوتر.",
+      "answer": "74",
+      "steps": [
+        "c²=24²+70².",
+        "خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
+    },
+    {
+      "id": "REV-Q16",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "مثلث قائم ساقاه 20 و21. أوجد الوتر.",
+      "answer": "29",
+      "steps": [
+        "c²=20²+21².",
+        "خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
+    },
+    {
+      "id": "REV-Q17",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "مثلث قائم وتره 37 وساقه 12. أوجد الساق الأخرى.",
+      "answer": "35",
+      "steps": [
+        "b²=37²−12².",
+        "خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ]
+    },
+    {
+      "id": "REV-Q18",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "هل الأطوال (8, 15, 17) تشكل مثلثًا؟ صنفه إن أمكن.",
+      "answer": "قائم",
+      "steps": [
+        "تحقق من متباينة المثلث.",
+        "قارن مربع الضلع الأطول بمجموع مربعي الآخرين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l16.triangle_classification"
+      ]
+    },
+    {
+      "id": "REV-Q19",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "هل الأطوال (9, 10, 12) تشكل مثلثًا؟ صنفه إن أمكن.",
+      "answer": "حاد",
+      "steps": [
+        "تحقق من متباينة المثلث.",
+        "قارن مربع الضلع الأطول بمجموع مربعي الآخرين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l16.triangle_classification"
+      ]
+    },
+    {
+      "id": "REV-Q20",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "هل الأطوال (9, 13, 16) تشكل مثلثًا؟ صنفه إن أمكن.",
+      "answer": "منفرج",
+      "steps": [
+        "تحقق من متباينة المثلث.",
+        "قارن مربع الضلع الأطول بمجموع مربعي الآخرين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l16.triangle_classification"
+      ]
+    },
+    {
+      "id": "REV-Q21",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "في مسار افتراضي 24 م غربًا و32 م شمالًا، ما المسافة المباشرة إلى نقطة البداية؟",
+      "answer": "40 م.",
+      "steps": [
+        "الاتجاهان متعامدان؛ √(24²+32²)=40."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
+    },
+    {
+      "id": "TEST-Q6",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "حبل مثبت على ارتفاع 3 م، وبعد وتده أفقيًا 1 م عن القاعدة. أوجد طول الحبل.",
+      "answer": "√10≈3.16228 م.",
+      "steps": [
+        "c²=3²+1²=10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
+    },
+    {
+      "id": "TEST-Q18",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "مثلث قائم ساقاه 15 و20. أوجد الوتر.",
+      "answer": "25",
+      "steps": [
+        "c²=15²+20².",
+        "خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
+    },
+    {
+      "id": "TEST-Q19",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "مثلث قائم وتره 20 وساقه 12. أوجد الساق الأخرى.",
+      "answer": "16",
+      "steps": [
+        "b²=20²−12².",
+        "خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ]
+    },
+    {
+      "id": "STD-E",
+      "physicalPage": 75,
+      "printedPage": 62,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "شاشة مستطيلة نسبة عرضها إلى ارتفاعها 4:3، وارتفاعها 45 سم. أوجد قطرها.",
+      "answer": "75 سم.",
+      "steps": [
+        "العرض 60 سم.",
+        "القطر √(60²+45²)=75."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
+    },
+    {
+      "id": "STD-EX-Q1",
+      "physicalPage": 75,
+      "printedPage": 62,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "طائرة ورقية فوق نقطة تبعد أفقيًا 45 م، وارتفاعها 60 م. ما طول الخيط المستقيم؟",
+      "answer": "75 م.",
+      "steps": [
+        "√(45²+60²)=75."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.exact"
+      ]
+    },
+    {
+      "id": "STD-Q1",
+      "physicalPage": 76,
+      "printedPage": 63,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "مثلث قائم وتره 25 وساقه 7. أوجد الساق الأخرى.",
+      "answer": "24",
+      "steps": [
+        "b²=25²−7².",
+        "خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.right_triangle.pythagorean.find_leg_exact"
+      ]
+    },
+    {
+      "id": "STD-Q2",
+      "physicalPage": 76,
+      "printedPage": 63,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "ملعب مربع طول ضلعه 30 م. أوجد المسافة المباشرة بين ركنين متقابلين.",
+      "answer": "30√2≈42.42641 م.",
+      "steps": [
+        "القطر وتر لساقين متساويتين.",
+        "√(30²+30²)=30√2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
+    },
+    {
+      "id": "STD-Q8",
+      "physicalPage": 77,
+      "printedPage": 64,
+      "topic": "مراجعة فيثاغورس",
+      "prompt": "طائرة ورقية على شكل رباعي قطراه متعامدان. القطر الرأسي يقسمه القطر الآخر إلى 6 و6 سم، والقطر الأفقي يقسمه الرأسي إلى 8 و18 سم. أوجد المحيط.",
+      "answer": "20+12√10≈57.94733 سم.",
+      "steps": [
+        "الضلعان الأيسران √(6²+8²)=10.",
+        "الضلعان الأيمنان √(6²+18²)=6√10.",
+        "اجمع الأطوال الأربعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
+    },
+    {
+      "id": "COOLDOWN-1",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "مثلث قائم ساقاه 5 و9. أوجد الوتر بدقة.",
+      "answer": "√106.",
+      "steps": [
+        "c²=25+81=106."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
+    },
+    {
+      "id": "COOLDOWN-2",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "هل الأطوال 7 و9 و12 تشكل مثلثًا حادًا أم قائمًا أم منفرجًا؟",
+      "answer": "منفرج.",
+      "steps": [
+        "7+9>12؛ 144>49+81."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l16.triangle_classification"
+      ]
+    },
+    {
+      "id": "COOLDOWN-3",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "تقويم ختامي مستقل",
+      "prompt": "أوجد المسافة ونقطة المنتصف بين A(0,0,0) وB(3,4,12).",
+      "answer": "d=13؛ M=(3/2,2,6).",
+      "steps": [
+        "d²=9+16+144=169.",
+        "خذ متوسط كل إحداثي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l02.distance_3d",
+        "uae.g11.unified.u08.l02.midpoint_3d"
+      ]
     }
   ],
   "sourceLocationDraft": [
@@ -3619,7 +4044,7 @@
       "item": "Q15",
       "group": null,
       "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
-      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+      "sourceLimitation": "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels."
     },
     {
       "book": "T1",
@@ -3628,7 +4053,7 @@
       "item": "Q16",
       "group": null,
       "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
-      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+      "sourceLimitation": "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels."
     },
     {
       "book": "T1",
@@ -3637,7 +4062,7 @@
       "item": "Q17",
       "group": null,
       "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
-      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+      "sourceLimitation": "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels."
     },
     {
       "book": "T1",
@@ -3646,7 +4071,7 @@
       "item": "Q18",
       "group": null,
       "sourceStatus": "NO_DISTINCT_NUMBERED_ITEM_VISIBLE_IN_OWNER_SCAN",
-      "sourceLimitation": "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+      "sourceLimitation": "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels."
     },
     {
       "book": "T1",
@@ -3655,771 +4080,818 @@
       "item": "Q-UNNUMBERED-P33",
       "group": "Q-UNNUMBERED-P33",
       "sourceStatus": "VISIBLE_UNNUMBERED_SOURCE_ITEM_ORIGINAL_EQUIVALENT"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-E2",
+      "group": "REV-E2",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q16",
+      "group": "REV-Q16",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q17",
+      "group": "REV-Q17",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q18",
+      "group": "REV-Q18",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q19",
+      "group": "REV-Q19",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q20",
+      "group": "REV-Q20",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 70,
+      "printedPage": 57,
+      "item": "REV-Q21",
+      "group": "REV-Q21",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q6",
+      "group": "TEST-Q6",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q18",
+      "group": "TEST-Q18",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q19",
+      "group": "TEST-Q19",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 75,
+      "printedPage": 62,
+      "item": "STD-E",
+      "group": "STD-E",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 75,
+      "printedPage": 62,
+      "item": "STD-EX-Q1",
+      "group": "STD-EX-Q1",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 76,
+      "printedPage": 63,
+      "item": "STD-Q1",
+      "group": "STD-Q1",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 76,
+      "printedPage": 63,
+      "item": "STD-Q2",
+      "group": "STD-Q2",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 77,
+      "printedPage": 64,
+      "item": "STD-Q8",
+      "group": "STD-Q8",
+      "printedParts": [],
+      "sourceStatus": "ORIGINAL_EQUIVALENT_REVIEWED_STATIC"
     }
   ],
   "sourceVisualDraft": [
     {
       "group": "E1a",
-      "physicalPage": 29,
-      "kind": "right_triangle",
-      "a": 7,
-      "b": 10,
-      "c": 12.206555615733702,
-      "unknown": "c"
-    },
-    {
-      "group": "E1b",
-      "physicalPage": 29,
-      "kind": "right_triangle",
-      "a": 7,
-      "b": 10.954451150103322,
-      "c": 13,
-      "unknown": "b"
-    },
-    {
-      "group": "G1A",
-      "physicalPage": 29,
-      "kind": "right_triangle",
-      "a": 11,
-      "b": 8,
-      "c": 13.601470508735444,
-      "unknown": "c"
-    },
-    {
-      "group": "G1B",
-      "physicalPage": 29,
-      "kind": "right_triangle",
-      "a": 15,
-      "b": 11.661903789690601,
-      "c": 19,
-      "unknown": "b"
-    },
-    {
-      "group": "E2",
-      "physicalPage": 30,
-      "kind": "right_triangle",
-      "a": 15,
-      "b": 20,
-      "c": 25,
-      "unknown": "a"
-    },
-    {
-      "group": "G2A",
-      "physicalPage": 30,
-      "kind": "right_triangle",
-      "a": 21,
-      "b": 28,
-      "c": 35,
-      "unknown": "c"
-    },
-    {
-      "group": "G2B",
-      "physicalPage": 30,
-      "kind": "right_triangle",
-      "a": 24,
-      "b": 32,
-      "c": 40,
-      "unknown": "b"
-    },
-    {
-      "group": "E3",
-      "physicalPage": 30,
-      "kind": "right_triangle",
-      "a": 6,
-      "b": 8,
-      "c": 10,
-      "unknown": "c"
-    },
-    {
-      "group": "G3",
-      "physicalPage": 31,
-      "kind": "right_triangle",
-      "a": 2.5,
-      "b": 9.682458365518542,
-      "c": 10,
-      "unknown": "b"
-    },
-    {
-      "group": "E4a",
-      "physicalPage": 32,
-      "kind": "side_classification",
-      "sides": [
-        8,
-        11,
-        15
-      ],
-      "valid": true
-    },
-    {
-      "group": "E4b",
-      "physicalPage": 32,
-      "kind": "side_classification",
-      "sides": [
-        12,
-        35,
-        37
-      ],
-      "valid": true
-    },
-    {
-      "group": "G4A",
-      "physicalPage": 32,
-      "kind": "side_classification",
-      "sides": [
-        13,
-        84,
-        85
-      ],
-      "valid": true
-    },
-    {
-      "group": "G4B",
-      "physicalPage": 32,
-      "kind": "side_classification",
-      "sides": [
-        2.6457513110645907,
-        3.1622776601683795,
-        3.872983346207417
-      ],
-      "valid": true
-    },
-    {
-      "group": "G4C",
-      "physicalPage": 32,
-      "kind": "side_classification",
-      "sides": [
-        5.2,
-        9.7,
-        15
-      ],
-      "valid": false
-    },
-    {
-      "group": "Q1",
-      "physicalPage": 32,
-      "kind": "right_triangle",
-      "a": 7,
-      "b": 24,
-      "c": 25,
-      "unknown": "b"
-    },
-    {
-      "group": "Q2",
-      "physicalPage": 32,
-      "kind": "right_triangle",
-      "a": 9,
-      "b": 13,
-      "c": 15.811388300841896,
-      "unknown": "c"
-    },
-    {
-      "group": "Q3",
-      "physicalPage": 32,
-      "kind": "right_triangle",
-      "a": 6,
-      "b": 15.905973720586866,
-      "c": 17,
-      "unknown": "b"
-    },
-    {
-      "group": "Q4",
-      "physicalPage": 32,
-      "kind": "right_triangle",
-      "a": 15,
-      "b": 36,
-      "c": 39,
-      "unknown": "b"
-    },
-    {
-      "group": "Q5",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 36,
-      "b": 48,
-      "c": 60,
-      "unknown": "c"
-    },
-    {
-      "group": "Q6",
-      "physicalPage": 33,
-      "kind": "side_classification",
-      "sides": [
-        10,
-        24,
-        26
-      ],
-      "valid": true
-    },
-    {
-      "group": "Q7",
-      "physicalPage": 33,
-      "kind": "side_classification",
-      "sides": [
-        9,
-        14,
-        18
-      ],
-      "valid": true
-    },
-    {
-      "group": "Q8",
-      "physicalPage": 33,
-      "kind": "side_classification",
-      "sides": [
-        12,
-        13,
-        16
-      ],
-      "valid": true
-    },
-    {
-      "group": "Q9",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 14,
-      "b": 18,
-      "c": 22.80350850198276,
-      "unknown": "c"
-    },
-    {
-      "group": "Q10",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 12,
-      "b": 16,
-      "c": 20,
-      "unknown": "b"
-    },
-    {
-      "group": "Q11",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 3,
-      "b": 6.324555320336759,
-      "c": 7,
-      "unknown": "b"
-    },
-    {
-      "group": "Q12",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 20,
-      "b": 43.634848458542855,
-      "c": 48,
-      "unknown": "b"
-    },
-    {
-      "group": "Q13",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 0.3,
-      "b": 0.4,
-      "c": 0.5,
-      "unknown": "c"
-    },
-    {
-      "group": "Q14",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 0.6,
-      "b": 0.8,
-      "c": 1,
-      "unknown": "b"
-    },
-    {
-      "group": "Q19",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 0.5,
-      "b": 1.2,
-      "c": 1.3,
-      "unknown": "b"
-    },
-    {
-      "group": "Q20",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 1.2,
-      "b": 1.6,
-      "c": 2,
-      "unknown": "c"
-    },
-    {
-      "group": "Q21",
-      "physicalPage": 34,
-      "kind": "side_classification",
-      "sides": [
-        6,
-        13,
-        18
-      ],
-      "valid": true
-    },
-    {
-      "group": "Q22",
-      "physicalPage": 34,
-      "kind": "side_classification",
-      "sides": [
-        8,
-        11,
-        20
-      ],
-      "valid": false
-    },
-    {
-      "group": "Q23",
-      "physicalPage": 34,
-      "kind": "side_classification",
-      "sides": [
-        9,
-        40,
-        41
-      ],
-      "valid": true
-    },
-    {
-      "group": "Q24",
-      "physicalPage": 34,
-      "kind": "side_classification",
-      "sides": [
-        30,
-        40,
-        71
-      ],
-      "valid": false
-    },
-    {
-      "group": "Q25",
-      "physicalPage": 34,
-      "kind": "side_classification",
-      "sides": [
-        4,
-        5,
-        6
-      ],
-      "valid": true
-    },
-    {
-      "group": "Q26",
-      "physicalPage": 34,
-      "kind": "side_classification",
-      "sides": [
-        5,
-        11,
-        13
-      ],
-      "valid": true
-    },
-    {
-      "group": "Q28",
-      "physicalPage": 34,
-      "kind": "isosceles_triangle",
-      "base": 18,
-      "height": 12,
-      "leg": 15
-    },
-    {
-      "group": "Q30",
-      "physicalPage": 34,
-      "kind": "coordinate_triangle",
-      "vertices": {
-        "A": [
-          -2,
-          -1
-        ],
-        "B": [
-          1,
-          -1
-        ],
-        "C": [
-          1,
-          3
-        ]
-      }
-    },
-    {
-      "group": "Q31",
-      "physicalPage": 34,
-      "kind": "coordinate_triangle",
-      "vertices": {
-        "A": [
-          -5,
-          0
-        ],
-        "B": [
-          1,
-          0
-        ],
-        "C": [
-          -2,
-          5
-        ]
-      }
-    },
-    {
-      "group": "Q32",
-      "physicalPage": 34,
-      "kind": "coordinate_triangle",
-      "vertices": {
-        "A": [
-          0,
-          0
-        ],
-        "B": [
-          6,
-          0
-        ],
-        "C": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "group": "Q33",
-      "physicalPage": 34,
-      "kind": "coordinate_triangle",
-      "vertices": {
-        "A": [
-          1,
-          2
-        ],
-        "B": [
-          1,
-          8
-        ],
-        "C": [
-          9,
-          2
-        ]
-      }
-    },
-    {
-      "group": "Q43",
-      "physicalPage": 34,
-      "kind": "rectangle_diagonal",
-      "width": 96,
-      "height": 54
-    },
-    {
-      "group": "Q48",
-      "physicalPage": 35,
-      "kind": "special_triangle_table",
-      "legs": [
-        2,
-        3,
-        5
-      ],
-      "hypotenuses": [
-        2.8284271247461903,
-        4.242640687119286,
-        7.0710678118654755
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
       ]
     },
     {
-      "group": "Q53",
-      "physicalPage": 36,
-      "kind": "side_classification",
-      "sides": [
-        8,
-        11,
-        20
-      ],
-      "valid": false
+      "group": "E1b",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E2",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "E3",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "E4a",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "E4b",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "G1A",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G1B",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "G2A",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "G2B",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "G3",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "G4A",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "G4B",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "G4C",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
     },
     {
       "group": "LAB-3D-ACT1",
-      "physicalPage": 37,
-      "kind": "box_3d",
-      "opposite": [
-        3,
-        -2,
-        4
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
       ]
     },
     {
       "group": "LAB-3D-ACT2",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        1,
-        2,
-        3
-      ],
-      "B": [
-        5,
-        -1,
-        15
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
       ]
     },
     {
       "group": "LAB-3D-Q1",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        2,
-        3,
-        4
-      ]
-    },
-    {
-      "group": "LAB-3D-Q2",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        -3,
-        5,
-        1
-      ]
-    },
-    {
-      "group": "LAB-3D-Q3",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        -2,
-        4,
-        3
-      ]
-    },
-    {
-      "group": "LAB-3D-Q4",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        4,
-        -2,
-        1
-      ]
-    },
-    {
-      "group": "LAB-3D-Q5",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        5,
-        2,
-        -4
-      ]
-    },
-    {
-      "group": "LAB-3D-Q6",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        2,
-        1,
-        -3
-      ]
-    },
-    {
-      "group": "LAB-3D-Q7",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        -1,
-        -3,
-        -5
-      ]
-    },
-    {
-      "group": "LAB-3D-Q8",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        -3,
-        -2,
-        -4
-      ]
-    },
-    {
-      "group": "LAB-3D-Q9",
-      "physicalPage": 38,
-      "kind": "box_3d",
-      "opposite": [
-        4,
-        4,
-        2
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
       ]
     },
     {
       "group": "LAB-3D-Q10",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        0,
-        0,
-        0
-      ],
-      "B": [
-        2,
-        3,
-        6
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/53"
       ]
     },
     {
       "group": "LAB-3D-Q11",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        -2,
-        -3,
-        4
-      ],
-      "B": [
-        4,
-        5,
-        -2
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/54"
       ]
     },
     {
       "group": "LAB-3D-Q12",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        1,
-        2,
-        0
-      ],
-      "B": [
-        -3,
-        -2,
-        0
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/55"
       ]
     },
     {
       "group": "LAB-3D-Q13",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        -1,
-        -4,
-        7
-      ],
-      "B": [
-        3,
-        2,
-        -2
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/56"
       ]
     },
     {
       "group": "LAB-3D-Q14",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        3,
-        6,
-        8
-      ],
-      "B": [
-        -1,
-        7,
-        -4
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/57"
       ]
     },
     {
       "group": "LAB-3D-Q15",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        -10,
-        7,
-        9
-      ],
-      "B": [
-        -2,
-        -1,
-        -3
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/58"
       ]
     },
     {
       "group": "LAB-3D-Q16",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        1,
-        0,
-        2
-      ],
-      "B": [
-        0,
-        2,
-        0
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/64"
       ]
     },
     {
       "group": "LAB-3D-Q17",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        1,
-        -2,
-        5
-      ],
-      "B": [
-        2,
-        0,
-        1
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/65"
       ]
     },
     {
       "group": "LAB-3D-Q18",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        2,
-        1,
-        2
-      ],
-      "B": [
-        -2,
-        3,
-        4
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/66"
       ]
     },
     {
       "group": "LAB-3D-Q19",
-      "physicalPage": 38,
-      "kind": "segment_3d",
-      "A": [
-        6,
-        4,
-        8
-      ],
-      "B": [
-        2,
-        5,
-        2
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/67"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q2",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q20",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/93"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q3",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q4",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q5",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q6",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q7",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/50"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q8",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/51"
+      ]
+    },
+    {
+      "group": "LAB-3D-Q9",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/52"
+      ]
+    },
+    {
+      "group": "LAB-ACT",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/79",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/80"
+      ]
+    },
+    {
+      "group": "LAB-Q3",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/81"
+      ]
+    },
+    {
+      "group": "LAB-Q4",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/82"
       ]
     },
     {
       "group": "Q-UNNUMBERED-P33",
-      "physicalPage": 33,
-      "kind": "right_triangle",
-      "a": 25,
-      "b": 60,
-      "c": 65,
-      "unknown": "a"
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/59"
+      ]
+    },
+    {
+      "group": "Q1",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q10",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "Q11",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
+    },
+    {
+      "group": "Q12",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "Q13",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/60"
+      ]
+    },
+    {
+      "group": "Q14",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/61"
+      ]
+    },
+    {
+      "group": "Q19",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
+    },
+    {
+      "group": "Q2",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q20",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "Q21",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "Q22",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "Q23",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q24",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "Q25",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "Q26",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "Q27",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/83"
+      ]
+    },
+    {
+      "group": "Q28",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    },
+    {
+      "group": "Q29",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/84"
+      ]
+    },
+    {
+      "group": "Q3",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q30",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    },
+    {
+      "group": "Q31",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+      ]
+    },
+    {
+      "group": "Q32",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "Q33",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+      ]
+    },
+    {
+      "group": "Q38",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/85"
+      ]
+    },
+    {
+      "group": "Q39",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/86"
+      ]
+    },
+    {
+      "group": "Q4",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q40",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/87"
+      ]
+    },
+    {
+      "group": "Q43",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+      ]
+    },
+    {
+      "group": "Q48",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/40",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/88",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/89",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/90"
+      ]
+    },
+    {
+      "group": "Q49",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/62"
+      ]
+    },
+    {
+      "group": "Q5",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q53",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "Q54",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/91"
+      ]
+    },
+    {
+      "group": "Q55",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/92"
+      ]
+    },
+    {
+      "group": "Q6",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q66",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
+      ]
+    },
+    {
+      "group": "Q67",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
+      ]
+    },
+    {
+      "group": "Q68",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
+      ]
+    },
+    {
+      "group": "Q69",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
+      ]
+    },
+    {
+      "group": "Q7",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "Q8",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q9",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "REV-E2",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/68"
+      ]
+    },
+    {
+      "group": "REV-Q16",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/69"
+      ]
+    },
+    {
+      "group": "REV-Q17",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/70"
+      ]
+    },
+    {
+      "group": "REV-Q21",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/71"
+      ]
+    },
+    {
+      "group": "STD-E",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/75"
+      ]
+    },
+    {
+      "group": "STD-EX-Q1",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/76"
+      ]
+    },
+    {
+      "group": "STD-Q1",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/77"
+      ]
+    },
+    {
+      "group": "STD-Q8",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/78"
+      ]
+    },
+    {
+      "group": "TEST-Q18",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/73"
+      ]
+    },
+    {
+      "group": "TEST-Q19",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/74"
+      ]
+    },
+    {
+      "group": "TEST-Q6",
+      "expected": "Original equivalent geometric representation or instructional visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/72"
+      ]
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
-    "PDF33 shows a triple exercise drawing without visible 15–18 labels; do not treat Q15–18 as verified. Reopen page at full resolution and check approved source or aliases.",
-    "Review geometry source constraints and parity, exact multipart/visual actions and unit review scope.",
-    "Q36/Q37 replaced with geometry-only inverse hinge theorem argument; verify source-prescribed proof and prerequisite scope.",
-    "Native/canonical teaching content integrated; complete source parity, runtime visual checks, exact Practice bindings and tests still pending.",
-    "6 authored or reused Practice families; 68 provisionally linked source actions. Not full coverage."
+    "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels."
   ],
   "sourceLimitations": [
     "Source PDF29 example 1b has an apparent 8²/9² transcription inconsistency; diagram indicates 9 and 11, yielding √40. PDF30 example 2 check prints 12²+8²=15² although missing leg should be 9. Original drafts use verified arithmetic.",
     "PDF27 exploration for lesson 1-2 precedes body PDF28–36; PDF37–38 extension in 3D included separately.",
     "Real-world safety contexts replaced by abstract geometric calculations rather than practical safety claims.",
-    "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional."
+    "T1 PDF33 (printed 20) visually reopened at high resolution. After Q14, one unnumbered Pythagorean-triple diagram is visible (legs/ hypotenuse 72 and 78 with unknown other leg), then Q19. No distinct Q15?Q18 labels/items visible; do not invent four questions. One original unnumbered equivalent included. Another edition/teacher original may resolve numbering; exact source denominator still provisional.",
+    "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels.",
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped visible denominator is not a full printed-source denominator claim.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "No CI, production routing, publication, deployment or merge performed."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "01cccc67ef545fc99fc6e74442f23951fb1da9f252d76bf536144b8009bb3848",
+  "canonicalBodySha256": "d7ea6ed7878f2feb4b05e467e73d6b051de1490d5825baf701549ef02a28d0fa",
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",
     "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
@@ -4428,5 +4900,33 @@
     "skipped": 0,
     "localSdk": "10.0.301 (temporary local global.json override, restored)",
     "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
-  }
+  },
+  "cooldown": {
+    "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
+    "items": [
+      {
+        "id": "COOLDOWN-1",
+        "prompt": "مثلث قائم ساقاه 5 و9. أوجد الوتر بدقة.",
+        "answer": "√106."
+      },
+      {
+        "id": "COOLDOWN-2",
+        "prompt": "هل الأطوال 7 و9 و12 تشكل مثلثًا حادًا أم قائمًا أم منفرجًا؟",
+        "answer": "منفرج."
+      },
+      {
+        "id": "COOLDOWN-3",
+        "prompt": "أوجد المسافة ونقطة المنتصف بين A(0,0,0) وB(3,4,12).",
+        "answer": "d=13؛ M=(3/2,2,6)."
+      }
+    ]
+  },
+  "stageDOutstanding": [
+    "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels.",
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped visible denominator is not a full printed-source denominator claim.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "No CI, production routing, publication, deployment or merge performed."
+  ],
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null
 }

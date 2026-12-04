@@ -17,10 +17,11 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private const string PyBox=PyPrefix+"box_vertices_3d";
     private const string GmSight=GmPrefix+"indirect_right_angle_height",GmLeg=GmPrefix+"projection_from_leg_and_segment",GmAlgebra=GmPrefix+"geometric_mean_algebra",GmRadPair=GmPrefix+"radical_pair_geometric_mean",GmPolySides=GmPrefix+"regular_polygon_sides_from_angle";
     private static bool GmExtra(string? f)=>f is GmSight or GmLeg or GmAlgebra or GmRadPair or GmPolySides;
-    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox || GmExtra(f);
+    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox || GmExtra(f) || PyExtraSupports(f);
     private static bool GeomValid(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomSupports(f))return false;
+        if(PyExtraSupports(f))return PyExtraValid(f,p);
         if(f==GmExact||f==GmAltitude||GmExtra(f))
             return p.Count==4 && new[]{"a","b","scale","mode"}.All(p.ContainsKey)
                 && p["a"] is >=1 and <=30 && p["b"] is >=1 and <=30
@@ -72,6 +73,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
         const string exact=" \u0627\u0643\u062a\u0628 \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 (\u0639\u062f\u062f \u0623\u0648 \u0643\u0633\u0631 \u0623\u0648 \u062c\u0630\u0631 \u0645\u062b\u0644 2\u221a3/5)\u060c \u062f\u0648\u0646 \u062a\u0642\u0631\u064a\u0628.";
+        if(PyExtraSupports(f))return PyExtraPrompt(f,p);
         if(GmExtra(f))return GmExtraPrompt(f,p)+exact;
         if(f==GmExact)
             return $"\u0623\u0648\u062c\u062f \u0627\u0644\u0648\u0633\u0637 \u0627\u0644\u0647\u0646\u062f\u0633\u064a \u0627\u0644\u0645\u0648\u062c\u0628 \u0644\u0644\u0639\u062f\u062f\u064a\u0646 {GeomRatio(p["a"],p["scale"])} \u0648{GeomRatio(p["b"],p["scale"])}."+exact;
@@ -98,7 +100,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static Item GeomBuild(string f,Random random)
     {
         Dictionary<string,int> p;
-        if(f==GmExact||f==GmAltitude||GmExtra(f))
+        if(PyExtraSupports(f))p=PyExtraParameters(f,random);
+        else if(f==GmExact||f==GmAltitude||GmExtra(f))
             p=new(){{"a",random.Next(1,31)},{"b",random.Next(1,31)},{"scale",new[]{1,2,5,10}[random.Next(4)]},{"mode",random.Next(f==GmAlgebra?4:3)}};
         else if(f==GmSimilarity)p=new(){{"offset",random.Next(23)}};
         else
@@ -112,6 +115,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomSolve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomValid(f,p))throw new InvalidOperationException("Invalid bounded geometry parameters.");
+        if(PyExtraSupports(f))return PyExtraSolve(f,p);
         if(GmExtra(f))return GmExtraSolve(f,p);
         if(f==GmExact||f==GmAltitude)
         {
@@ -133,6 +137,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool GeomVerify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
         if(!GeomValid(f,p)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
+        if(PyExtraSupports(f))return PyExtraVerify(f,p,raw);
         if(GmExtra(f))return GmExtraVerify(f,p,raw);
         if(f==GmExact||f==GmAltitude)
         {
@@ -235,5 +240,149 @@ internal static partial class UaeG11Unit3SystemsQuestions
         return mode switch{0=>xx*xx*b*b*s*s==(BigInteger)a*a*b*b*yy*yy,
             1=>a*(2*xx*s+b*yy)==2*(BigInteger)a*b*yy,
             2=>xx*s*(xx*s+b*yy)==(BigInteger)a*(a+b)*yy*yy,_=>(2*xx*s+a*yy)*(2*xx*s+a*yy)==4*(BigInteger)a*a*yy*yy};
+    }
+
+    private const string PyExact=PyPrefix+"exact_fractional_length", PyCoord=PyPrefix+"coordinate_triangle_classification",
+        PyShift=PyPrefix+"shifted_leg_equation", PyParallel=PyPrefix+"parallel_line_distance",
+        PyArea=PyPrefix+"perimeter_and_area", PyInterval=PyPrefix+"acute_triangle_interval",
+        PyRadLinear=PyPrefix+"radical_linear_equation", PyScaledDistance=PyPrefix+"scaled_distance_3d",
+        PyScaledMid=PyPrefix+"scaled_midpoint_3d", PyClass=PyPrefix+"fraction_radical_triangle_classification";
+    private static bool PyExtraSupports(string? f)=>f is PyExact or PyCoord or PyShift or PyParallel or PyArea or PyInterval or PyRadLinear or PyScaledDistance or PyScaledMid or PyClass;
+    private static bool PySpatial(string f)=>f is PyScaledDistance or PyScaledMid;
+    private static int PyK(int mode,int i)=>mode==0?1:i==0?3:i==1?1:2;
+    private static bool PyExtraValid(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(PySpatial(f))return p.Count==8&&new[]{"ax","ay","az","bx","by","bz"}.All(k=>p.TryGetValue(k,out int n)&&n is >=-9 and <=9)
+            && p.TryGetValue("s",out int s)&&s is >=1 and <=5&&p.TryGetValue("m",out int m)&&m is 0 or 1
+            && (p["ax"]!=p["bx"]||p["ay"]!=p["by"]||p["az"]!=p["bz"]);
+        return p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=12&&p.TryGetValue("b",out int b)&&b is >=2 and <=12
+            &&p.TryGetValue("s",out int d)&&d is >=1 and <=5&&p.TryGetValue("m",out int mode)&&mode is >=0 and <=3&&(f!=PyShift||mode%2!=0||b>a);
+    }
+    private static Dictionary<string,int> PyExtraParameters(string f,Random rng)
+    {
+        if(PySpatial(f))
+        {
+            Dictionary<string,int> p;
+            do{p=new(){{"ax",rng.Next(-9,10)},{"ay",rng.Next(-9,10)},{"az",rng.Next(-9,10)},
+                {"bx",rng.Next(-9,10)},{"by",rng.Next(-9,10)},{"bz",rng.Next(-9,10)},{"s",rng.Next(1,6)},{"m",rng.Next(2)}};}while(!PyExtraValid(f,p));
+            return p;
+        }
+        Dictionary<string,int> q;do{q=new(){{"a",rng.Next(2,13)},{"b",rng.Next(2,13)},{"s",rng.Next(1,6)},{"m",rng.Next(4)}};}while(!PyExtraValid(f,q));return q;
+    }
+    private static string PySignedRoot(long a,int k,long den)=>a<0?"-"+GeomRadical(a*a*k,den*den):GeomRadical(a*a*k,den*den);
+    private static bool PySignedMatches(string raw,long a,int k,long den)
+    {
+        string v=CNLogNorm(raw);
+        if(a<0)return v.StartsWith("-",StringComparison.Ordinal)&&GeomExactPositiveRoot(v[1..],a*a*k,den*den);
+        return GeomExactPositiveRoot(v,a*a*k,den*den);
+    }
+    private static (long X,long Y,long Z) PySides(long a,long b,int mode)
+        =>mode switch{0=>(a,a,2*a),1=>(3*a,4*a,5*a),2=>(3*a,4*a,4*a),_=>(3*a,4*a,6*a)};
+    private static string PyExtraPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        const string exact=" اكتب القيمة الدقيقة دون تقريب؛ استخدم الكسور والجذور المبسطة.";
+        int s=p["s"],m=p["m"];
+        if(PySpatial(f))
+        {
+            string T(string k)=>"("+string.Join(",",new[]{"x","y","z"}.Select((z,i)=>PySignedRoot(p[k+z],PyK(m,i),s)))+")";
+            return $"النقطتان A{T("a")} وB{T("b")} في الفضاء. "+(f==PyScaledDistance?"أوجد المسافة بينهما.":"أوجد إحداثيات نقطة المنتصف، مفصولة بفواصل.")+exact;
+        }
+        long a=p["a"],b=p["b"];
+        if(f==PyExact)
+        {
+            return m switch{
+                0=>$"مثلث قائم ساقاه {GeomRatio(a,s)} و{GeomRatio(b,s)}. أوجد الوتر."+exact,
+                1=>$"مثلث قائم وتره {GeomRatio(a+b,s)} وساقه {GeomRatio(a,s)}. أوجد الساق الأخرى."+exact,
+                2=>$"مثلث قائم متساوي الساقين طول ساقه {GeomRatio(a,s)}. أوجد الوتر."+exact,
+                _=>$"قطر مربع طوله {GeomRatio(a,s)}. أوجد طول ضلعه."+exact};
+        }
+        if(f==PyCoord)
+        {
+            long x=m switch{0=>0,1=>a,2=>-a,_=>a/2},y=m==3?3*a:2*a;
+            return $"صنف المثلث ذو الرؤوس A(0,0)، B({2*a},0)، C({x},{y}). اكتب 1 حاد، 2 قائم، 3 منفرج.";
+        }
+        if(f==PyShift)
+            return m%2==0?$"مثلث قائم ساقاه {b} و(x-{a})، ووتره x. أوجد x، إذا x>{a}."+exact:
+                $"مثلث قائم ساقاه x و{GeomRadical(2*a+1)}، ووتره x+1. أوجد x>0."+exact;
+        if(f==PyParallel)return m switch{0=>$"أوجد المسافة بين المستقيمين {a}x+{b}y={s} و{a}x+{b}y={s+2*a}."+exact,
+            1=>$"أوجد المسافة بين y=({GeomRatio(-a,b)})x+({GeomRatio(s,b)}) و{a}x+{b}y={s+2*a}."+exact,
+            2=>$"أوجد المسافة بين y=({GeomRatio(-a,b)})x+({GeomRatio(s,b)}) وy=({GeomRatio(-a,b)})x+({GeomRatio(s+2*a,b)})."+exact,
+            _=>$"أوجد المسافة بين {a}x+{b}y={s} وy=({GeomRatio(-a,b)})x+({GeomRatio(s+2*a,b)})."+exact};
+        if(f==PyArea)return m%3 switch{0=>$"مثلث قائم ساقاه {3*a} و{4*a}. أوجد المحيط ثم المساحة، مفصولين بفاصلة.",
+            1=>$"مثلث متساوي الساقين قاعدته {6*a} وطولا ساقيه {5*a}. أوجد المحيط ثم المساحة، مفصولين بفاصلة.",
+            _=>$"شبه منحرف قائم قاعدتاه {6*a} و{3*a} وارتفاعه {4*a}. أوجد المحيط ثم المساحة، مفصولين بفاصلة."};
+        if(f==PyInterval)return $"أطوال مثلث هي {3*a} و{4*a} وx، وx هو أحد أطول أضلاعه. اكتب طرفي مجال x الذي يجعل المثلث حادًا (الطرف الأدنى مشمول والأعلى غير مشمول)، مفصولين بفاصلة.";
+        if(f==PyRadLinear)return m switch{0=>$"حل المعادلة {a}√{b}·x={a*s*b}."+exact,
+            1=>$"حل المعادلة {a}√{b}·x={a*s}√{b}."+exact,
+            2=>$"حل المعادلة {a}x/√{b}={a*s}."+exact,
+            _=>$"حل المعادلة {a}√{b}·x={a*s}."+exact};
+        var (u,v,w)=PySides(a,b,m);
+        string L(long q)=>s%2==0?GeomRadical(q,s*s):GeomRatio(q,s);
+        return $"هل الأطوال {L(u)} و{L(v)} و{L(w)} تشكل مثلثًا؟ اكتب 0 لا، 1 حاد، 2 قائم، 3 منفرج.";
+    }
+    private static string PyExtraSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int s=p["s"],m=p["m"];
+        if(PySpatial(f))
+        {
+            string[] keys=["x","y","z"];
+            if(f==PyScaledMid)return string.Join(",",keys.Select((k,i)=>PySignedRoot(p["a"+k]+p["b"+k],PyK(m,i),2*s)));
+            long n=keys.Select((k,i)=>(long)(p["a"+k]-p["b"+k])*(p["a"+k]-p["b"+k])*PyK(m,i)).Sum();
+            return GeomRadical(n,s*s);
+        }
+        long a=p["a"],b=p["b"];
+        if(f==PyExact)return m switch{0=>GeomRadical(a*a+b*b,s*s),1=>GeomRadical((a+b)*(a+b)-a*a,s*s),2=>GeomRadical(2*a*a,s*s),_=>GeomRadical(a*a,2*s*s)};
+        if(f==PyCoord)return (m==0?2:m==2?3:1).ToString(CultureInfo.InvariantCulture);
+        if(f==PyShift)return m%2==0?GeomRatio(a*a+b*b,2*a):a.ToString(CultureInfo.InvariantCulture);
+        if(f==PyParallel)return GeomRadical(4*a*a,a*a+b*b);
+        if(f==PyArea)return m%3 switch{0=>$"{12*a},{6*a*a}",1=>$"{16*a},{12*a*a}",_=>$"{18*a},{18*a*a}"};
+        if(f==PyInterval)return $"{4*a},{5*a}";
+        if(f==PyRadLinear)return m switch{0 or 2=>GeomRadical((long)s*s*b),1=>s.ToString(CultureInfo.InvariantCulture),_=>GeomRadical((long)s*s,b)};
+        var (u,v,w)=PySides(a,b,m);
+        double x=s%2==0?Math.Sqrt(u):u,y=s%2==0?Math.Sqrt(v):v,z=s%2==0?Math.Sqrt(w):w;
+        return (x+y<=z?0:Math.Abs(x*x+y*y-z*z)<1e-8?2:x*x+y*y>z*z?1:3).ToString(CultureInfo.InvariantCulture);
+    }
+    private static bool PyExtraVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        int s=p["s"],m=p["m"];
+        if(PySpatial(f))
+        {
+            string[] keys=["x","y","z"];
+            if(f==PyScaledMid){var z=GeomSlots(raw);return z.Length==3&&z.Select((v,i)=>PySignedMatches(v,p["a"+keys[i]]+p["b"+keys[i]],PyK(m,i),2*s)).All(x=>x);}
+            long n=0;for(int i=0;i<3;i++){long x=p["a"+keys[i]],y=p["b"+keys[i]];n+=(x*x-2*x*y+y*y)*PyK(m,i);}
+            return GeomExactPositiveRoot(raw,n,s*s);
+        }
+        long a=p["a"],b=p["b"];
+        if(f==PyExact)return m switch{0=>GeomExactPositiveRoot(raw,a*a+b*b,s*s),1=>GeomExactPositiveRoot(raw,b*(2*a+b),s*s),2=>GeomExactPositiveRoot(raw,2*a*a,s*s),_=>GeomExactPositiveRoot(raw,a*a,2*s*s)};
+        if(f==PyParallel)return GeomExactPositiveRoot(raw,4*a*a,a*a+b*b);
+        if(f==PyRadLinear)return m switch{0 or 2=>GeomExactPositiveRoot(raw,(long)s*s*b),1=>GeomExactPositiveRoot(raw,(long)s*s),_=>GeomExactPositiveRoot(raw,(long)s*s,b)};
+        if(f==PyShift)
+        {
+            if(!LogPropParse(CNLogNorm(raw),out long x,out long y)||x<=0||y<=0)return false;
+            BigInteger xx=x,yy=y;
+            return m%2==0?xx>a*yy&&xx*xx==(xx-a*yy)*(xx-a*yy)+b*b*yy*yy:
+                (xx+yy)*(xx+yy)==xx*xx+(2*a+1)*yy*yy;
+        }
+        if(f==PyCoord)
+        {
+            long x=m switch{0=>0,1=>a,2=>-a,_=>a/2},y=m==3?3*a:2*a;
+            long d1=2*a*x,d2=2*a*(2*a-x),d3=x*(x-2*a)+y*y;
+            int k=Math.Min(d1,Math.Min(d2,d3))<0?3:Math.Min(d1,Math.Min(d2,d3))==0?2:1;
+            return CNLogNorm(raw)==k.ToString(CultureInfo.InvariantCulture);
+        }
+        if(f==PyArea||f==PyInterval)
+        {
+            var z=GeomSlots(raw);if(z.Length!=2)return false;
+            long n1,n2;
+            if(f==PyInterval){n1=4*a;n2=5*a;}
+            else if(m%3==0){n1=3*a+4*a+5*a;n2=3*a*4*a/2;}
+            else if(m%3==1){n1=6*a+2*5*a;n2=6*a*4*a/2;}
+            else {n1=6*a+3*a+4*a+5*a;n2=(6*a+3*a)*4*a/2;}
+            return GeomExactPositiveRoot(z[0],n1*n1)&&GeomExactPositiveRoot(z[1],n2*n2);
+        }
+        var (u,v,w)=PySides(a,b,m);
+        long U=s%2==0?u:u*u,V=s%2==0?v:v*v,W=s%2==0?w:w*w;
+        int result=W>=U+V&&((BigInteger)W-U-V)*((BigInteger)W-U-V)>=4*(BigInteger)U*V?0:U+V==W?2:U+V>W?1:3;
+        return CNLogNorm(raw)==result.ToString(CultureInfo.InvariantCulture);
     }
 }

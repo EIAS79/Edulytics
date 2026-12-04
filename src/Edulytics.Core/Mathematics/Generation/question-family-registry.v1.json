@@ -71906,6 +71906,191 @@
       "status": "StageCAuthoredPendingD",
       "productionRouting": false,
       "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.exact_fractional_length",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "rational.exact_arithmetic",
+        "geometry.right_triangle.pythagorean.exact",
+        "geometry.verify.right_triangle.pythagorean"
+      ],
+      "answerType": "exact_scalar",
+      "verificationPolicy": "g11-050-exact-fractional-length-v1",
+      "representations": [
+        "symbolic"
+      ],
+      "status": "ShadowVerified",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.coordinate_triangle_classification",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "exact_integer",
+      "verificationPolicy": "g11-050-coordinate-triangle-classification-v1",
+      "representations": [
+        "symbolic",
+        "right_triangle",
+        "contextual"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.shifted_leg_equation",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "rational.exact_arithmetic",
+        "geometry.right_triangle.pythagorean.exact",
+        "geometry.verify.right_triangle.pythagorean"
+      ],
+      "answerType": "exact_scalar",
+      "verificationPolicy": "g11-050-shifted-leg-equation-v1",
+      "representations": [
+        "right_triangle",
+        "diagram_metadata"
+      ],
+      "status": "ShadowVerified",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.parallel_line_distance",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "rational.exact_arithmetic",
+        "geometry.right_triangle.pythagorean.exact",
+        "geometry.verify.right_triangle.pythagorean"
+      ],
+      "answerType": "exact_scalar",
+      "verificationPolicy": "g11-050-parallel-line-distance-v1",
+      "representations": [
+        "symbolic"
+      ],
+      "status": "ShadowVerified",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.perimeter_and_area",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "rational.exact_arithmetic",
+        "geometry.right_triangle.pythagorean.exact",
+        "geometry.verify.right_triangle.pythagorean"
+      ],
+      "answerType": "exact_scalar",
+      "verificationPolicy": "g11-050-perimeter-and-area-v1",
+      "representations": [
+        "symbolic"
+      ],
+      "status": "ShadowVerified",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.acute_triangle_interval",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "exact_integer",
+      "verificationPolicy": "g11-050-acute-triangle-interval-v1",
+      "representations": [
+        "symbolic",
+        "right_triangle",
+        "contextual"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.radical_linear_equation",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "rational.exact_arithmetic",
+        "geometry.right_triangle.pythagorean.exact",
+        "geometry.verify.right_triangle.pythagorean"
+      ],
+      "answerType": "exact_scalar",
+      "verificationPolicy": "g11-050-radical-linear-equation-v1",
+      "representations": [
+        "right_triangle",
+        "diagram_metadata"
+      ],
+      "status": "ShadowVerified",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.scaled_distance_3d",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "contract_defined",
+      "verificationPolicy": "g11-050-scaled-distance-3d-v1",
+      "representations": [
+        "symbolic",
+        "textual_constraint"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.scaled_midpoint_3d",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "contract_defined",
+      "verificationPolicy": "g11-050-scaled-midpoint-3d-v1",
+      "representations": [
+        "symbolic",
+        "textual_constraint"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
+    },
+    {
+      "id": "uae.g11.unified.u08.l02.fraction_radical_triangle_classification",
+      "version": 1,
+      "skillId": "geometry.right_triangle.pythagorean",
+      "requiredCapabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "answerType": "exact_integer",
+      "verificationPolicy": "g11-050-fraction-radical-triangle-classification-v1",
+      "representations": [
+        "symbolic",
+        "right_triangle",
+        "contextual"
+      ],
+      "status": "StageCAuthoredPendingD",
+      "productionRouting": false,
+      "lessonPracticeRouting": true
     }
   ],
   "variantPolicy": {
