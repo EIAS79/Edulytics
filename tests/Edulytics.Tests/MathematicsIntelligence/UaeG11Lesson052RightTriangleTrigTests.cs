@@ -19,6 +19,10 @@ public sealed class UaeG11Lesson052RightTriangleTrigTests
     [InlineData("uae.g11.unified.u08.l04.compound_right_triangle")]
     [InlineData("uae.g11.unified.u08.l04.solve_from_varied_givens")]
     [InlineData("uae.g11.unified.u08.l04.isosceles_area_perimeter")]
+    [InlineData("uae.g11.unified.u08.l04.symbolic_right_triangle_system")]
+    [InlineData("uae.g11.unified.u08.l04.midpoint_two_angles")]
+    [InlineData("uae.g11.unified.u08.l04.extreme_acute_ratio")]
+    [InlineData("uae.g11.unified.u08.l04.vertical_observation")]
     public void CandidateFamiliesGenerateAndVerify(string family)
     {
         const string lesson="PED:UAE-MOE-MATH:L11:UNIFIED:08:04";
@@ -51,5 +55,18 @@ public sealed class UaeG11Lesson052RightTriangleTrigTests
         p["m"]=3;
         Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"solve_from_varied_givens",p,"1.50,2.60"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"solve_from_varied_givens",p,"2.60,1.50"));
+    }
+
+    [Fact]
+    public void SymbolicAndExtremaGoldenFixtures()
+    {
+        const string prefix="uae.g11.unified.u08.l04.";
+        var p=new Dictionary<string,int>{{"a",3},{"b",4},{"m",0},{"t",30}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"symbolic_right_triangle_system",p,"4,3,12,9,15"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"symbolic_right_triangle_system",p,"4,-3,0,3,-3"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"extreme_acute_ratio",p,"4/5"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(prefix+"extreme_acute_ratio",p,"3/5"));
+        p["m"]=1;
+        Assert.True(ExactSkillContractQuestionEngine.Verify(prefix+"extreme_acute_ratio",p,"4/3"));
     }
 }
