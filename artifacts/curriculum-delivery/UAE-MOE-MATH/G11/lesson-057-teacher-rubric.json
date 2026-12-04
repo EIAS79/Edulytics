@@ -1557,7 +1557,7 @@
     },
     {
       "groupId": "ADV-Q59",
-      "expected": "0.0؛ 24.0؛ 0.0؛ -24.0؛ -0.0؛ 24.0",
+      "expected": "0.0؛ 24.0؛ 0.0؛ -24.0؛ 0.0؛ 24.0",
       "steps": [
         "عوّض كل زمن بالراديان.",
         "استعمل دورية الجيب."
@@ -1575,7 +1575,7 @@
       "sourceSpecificCriteriaAr": [
         "عوّض كل زمن بالراديان.",
         "استعمل دورية الجيب.",
-        "النتيجة المطلوبة: 0.0؛ 24.0؛ 0.0؛ -24.0؛ -0.0؛ 24.0"
+        "النتيجة المطلوبة: 0.0؛ 24.0؛ 0.0؛ -24.0؛ 0.0؛ 24.0"
       ]
     },
     {
@@ -1864,7 +1864,7 @@
     },
     {
       "groupId": "ADV-Q78",
-      "expected": "0.00، 0.50، 0.71، 0.87، 0.00، -0.00؛ 0.00، 0.87، 1.00، 0.87، -0.00، -0.00؛ 0.00، 0.87، 0.00، -0.87، -0.00، -0.00؛ الدورات 2π،π،π/2.",
+      "expected": "0.00، 0.50، 0.71، 0.87، 0.00، 0.00؛ 0.00، 0.87، 1.00، 0.87، 0.00، 0.00؛ 0.00، 0.87، 0.00، -0.87، 0.00، 0.00؛ الدورات 2π،π،π/2.",
       "steps": [
         "عوّض θ ثم 2θ و4θ.",
         "دورة sin(kθ)=2π/|k|."
@@ -1879,7 +1879,7 @@
       "sourceSpecificCriteriaAr": [
         "عوّض θ ثم 2θ و4θ.",
         "دورة sin(kθ)=2π/|k|.",
-        "النتيجة المطلوبة: 0.00، 0.50، 0.71، 0.87، 0.00، -0.00؛ 0.00، 0.87، 1.00، 0.87، -0.00، -0.00؛ 0.00، 0.87، 0.00، -0.87، -0.00، -0.00؛ الدورات 2π،π،π/2."
+        "النتيجة المطلوبة: 0.00، 0.50، 0.71، 0.87، 0.00، 0.00؛ 0.00، 0.87، 1.00، 0.87، 0.00، 0.00؛ 0.00، 0.87، 0.00، -0.87، 0.00، 0.00؛ الدورات 2π،π،π/2."
       ]
     },
     {
@@ -4236,6 +4236,256 @@
         "x=r cosθ؛ y=r sinθ.",
         "احتفظ بإشارة كل إحداثي.",
         "النتيجة المطلوبة: (−5√2,−5√2)"
+      ]
+    },
+    {
+      "groupId": "GEN-MID-Q10",
+      "expected": "0",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/271",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: 0"
+      ]
+    },
+    {
+      "groupId": "GEN-MID-Q11",
+      "expected": "−√2/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/272",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: −√2/2"
+      ]
+    },
+    {
+      "groupId": "GEN-MID-Q12",
+      "expected": "sin=−1؛ cos=0؛ tan=غير معرّفة؛ csc=−1؛ sec=غير معرّفة؛ cot=0",
+      "steps": [
+        "r=√(0²+-8²)=√64.",
+        "استعمل تعريفات النسب مع الإشارة، واكتب غير معرّفة إذا كان المقام صفرًا."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/273",
+      "sourceSpecificCriteriaAr": [
+        "r=√(0²+-8²)=√64.",
+        "استعمل تعريفات النسب مع الإشارة، واكتب غير معرّفة إذا كان المقام صفرًا.",
+        "النتيجة المطلوبة: sin=−1؛ cos=0؛ tan=غير معرّفة؛ csc=−1؛ sec=غير معرّفة؛ cot=0"
+      ]
+    },
+    {
+      "groupId": "GEN-MID-Q13",
+      "expected": "sin=12/13؛ cos=−5/13؛ tan=−12/5؛ csc=13/12؛ sec=−13/5؛ cot=−5/12",
+      "steps": [
+        "r=√(-5²+12²)=√169.",
+        "استعمل تعريفات النسب مع الإشارة، واكتب غير معرّفة إذا كان المقام صفرًا."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/274",
+      "sourceSpecificCriteriaAr": [
+        "r=√(-5²+12²)=√169.",
+        "استعمل تعريفات النسب مع الإشارة، واكتب غير معرّفة إذا كان المقام صفرًا.",
+        "النتيجة المطلوبة: sin=12/13؛ cos=−5/13؛ tan=−12/5؛ csc=13/12؛ sec=−13/5؛ cot=−5/12"
+      ]
+    },
+    {
+      "groupId": "GEN-MID-Q14",
+      "expected": "الثالث والرابع.",
+      "steps": [
+        "الإحداثي y سالب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/275",
+      "sourceSpecificCriteriaAr": [
+        "الإحداثي y سالب.",
+        "النتيجة المطلوبة: الثالث والرابع."
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q10",
+      "expected": "−1",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/276",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: −1"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q11",
+      "expected": "√2/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/277",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: √2/2"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q12",
+      "expected": "√3/3",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/278",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: √3/3"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q13",
+      "expected": "√2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/279",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: √2"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q17",
+      "expected": "330°؛ الربع الرابع.",
+      "steps": [
+        "الجيب سالب في الثالث والرابع والظل سالب في الثاني والرابع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/280",
+      "sourceSpecificCriteriaAr": [
+        "الجيب سالب في الثالث والرابع والظل سالب في الثاني والرابع.",
+        "النتيجة المطلوبة: 330°؛ الربع الرابع."
+      ]
+    },
+    {
+      "groupId": "GEN-STD-Q5",
+      "expected": "−1/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/281",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: −1/2"
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q9",
+      "expected": "25°",
+      "steps": [
+        "رد القياس إلى دورة واحدة.",
+        "استعمل الفرق الحاد عن محور x."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/282",
+      "sourceSpecificCriteriaAr": [
+        "رد القياس إلى دورة واحدة.",
+        "استعمل الفرق الحاد عن محور x.",
+        "النتيجة المطلوبة: 25°"
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q10",
+      "expected": "1/9π",
+      "steps": [
+        "رد القياس إلى دورة واحدة.",
+        "استعمل الفرق الحاد عن محور x."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/283",
+      "sourceSpecificCriteriaAr": [
+        "رد القياس إلى دورة واحدة.",
+        "استعمل الفرق الحاد عن محور x.",
+        "النتيجة المطلوبة: 1/9π"
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q11",
+      "expected": "−2√3/3",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/284",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: −2√3/3"
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q12",
+      "expected": "−1/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/285",
+      "sourceSpecificCriteriaAr": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور.",
+        "النتيجة المطلوبة: −1/2"
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q13",
+      "expected": "الثالث.",
+      "steps": [
+        "csc سالب يعني y<0، وsec سالب يعني x<0؛ إذن cot موجب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/286",
+      "sourceSpecificCriteriaAr": [
+        "csc سالب يعني y<0، وsec سالب يعني x<0؛ إذن cot موجب.",
+        "النتيجة المطلوبة: الثالث."
       ]
     }
   ],

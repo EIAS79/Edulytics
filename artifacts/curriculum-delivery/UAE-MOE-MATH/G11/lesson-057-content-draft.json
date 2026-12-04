@@ -55,7 +55,7 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
-    "Pending exact output parity: multipart context tasks Q34 (two source constants), Q59, Q66, Q77–78, mixed-review Q52–55 and Q62–78; verify candidate mappings and full source subitem denominator. Review of mid-unit/chapter test and remaining related review locators pending."
+    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
   ],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
@@ -1762,7 +1762,7 @@
       "printedPage": 169,
       "topic": "قيم نموذج جيبي دوري",
       "prompt": "h(t)=0+24sin(2πt/2). أوجد h(t) عند t=[0, 0.5, 1, 1.5, 2, 2.5] لأقرب عُشر.",
-      "answer": "0.0؛ 24.0؛ 0.0؛ -24.0؛ -0.0؛ 24.0",
+      "answer": "0.0؛ 24.0؛ 0.0؛ -24.0؛ 0.0؛ 24.0",
       "steps": [
         "عوّض كل زمن بالراديان.",
         "استعمل دورية الجيب."
@@ -1777,7 +1777,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.periodic_model_table"
       ]
     },
     {
@@ -1897,7 +1897,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.periodic_model_table"
       ]
     },
     {
@@ -2086,7 +2086,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.trig_context_outputs"
+        "uae.g11.unified.u09.l02.periodic_model_table"
       ]
     },
     {
@@ -2095,7 +2095,7 @@
       "printedPage": 170,
       "topic": "جدول ومقارنة الدورات",
       "prompt": "لـ θ=0,π/6,π/4,π/3,π,2π احسب sin θ وsin2θ وsin4θ لأقرب جزء من مائة، ثم قارن الدورات.",
-      "answer": "0.00، 0.50، 0.71، 0.87، 0.00، -0.00؛ 0.00، 0.87، 1.00، 0.87، -0.00، -0.00؛ 0.00، 0.87، 0.00، -0.87، -0.00، -0.00؛ الدورات 2π،π،π/2.",
+      "answer": "0.00، 0.50، 0.71، 0.87، 0.00، 0.00؛ 0.00، 0.87، 1.00، 0.87، 0.00، 0.00؛ 0.00، 0.87، 0.00، -0.87، 0.00، 0.00؛ الدورات 2π،π،π/2.",
       "steps": [
         "عوّض θ ثم 2θ و4θ.",
         "دورة sin(kθ)=2π/|k|."
@@ -2107,8 +2107,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.exact_general_special_ratio",
-        "uae.g11.unified.u09.l02.reciprocal_periods"
+        "uae.g11.unified.u09.l02.periodic_model_table"
       ]
     },
     {
@@ -3073,8 +3072,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.trig_context_outputs",
-        "uae.g10.general.u14.l09.rounded_angle_degrees"
+        "uae.g11.unified.u09.l02.projectile_model_inverse"
       ]
     },
     {
@@ -3096,8 +3094,7 @@
       ],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u09.l02.trig_context_outputs",
-        "uae.g10.general.u14.l09.rounded_angle_degrees"
+        "uae.g11.unified.u09.l02.projectile_model_inverse"
       ]
     },
     {
@@ -3728,7 +3725,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "algebra.linear.systems.two_by_two.integer_coefficients"
+        "uae.g11.unified.u09.l02.review_sum_difference_product"
       ]
     },
     {
@@ -3744,7 +3741,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u11.l04.triangle_midsegment_length"
+        "uae.g11.unified.u09.l02.review_nested_midpoint"
       ]
     },
     {
@@ -3775,7 +3772,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u09.l02.review_fraction_operations"
+      ]
     },
     {
       "id": "GEN-Q56",
@@ -3886,7 +3885,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "sequences.core.arithmetic_nth_term"
+        "uae.g11.unified.u09.l02.review_arithmetic_sum_formula"
       ]
     },
     {
@@ -3918,8 +3917,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u03.l09.circle_standard",
-        "uae.g11.unified.u03.l07.review_midpoint"
+        "uae.g11.unified.u09.l02.review_circle_diameter"
       ]
     },
     {
@@ -3935,8 +3933,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u03.l09.circle_standard",
-        "uae.g11.unified.u03.l07.review_midpoint"
+        "uae.g11.unified.u09.l02.review_circle_diameter"
       ]
     },
     {
@@ -3952,8 +3949,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u03.l09.circle_standard",
-        "uae.g11.unified.u03.l07.review_midpoint"
+        "uae.g11.unified.u09.l02.review_circle_diameter"
       ]
     },
     {
@@ -3969,7 +3965,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u03.l09.rational_sum"
+        "uae.g11.unified.u09.l02.review_rational_sum_domain"
       ]
     },
     {
@@ -3985,7 +3981,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u03.l09.rational_sum"
+        "uae.g11.unified.u09.l02.review_rational_sum_domain"
       ]
     },
     {
@@ -4001,7 +3997,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u03.l09.rational_sum"
+        "uae.g11.unified.u09.l02.review_rational_sum_domain"
       ]
     },
     {
@@ -4017,7 +4013,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u05.l06.exponential_equation"
+        "uae.g11.unified.u09.l02.review_exponential_precision"
       ]
     },
     {
@@ -4033,7 +4029,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u05.l06.exponential_equation"
+        "uae.g11.unified.u09.l02.review_exponential_precision"
       ]
     },
     {
@@ -4049,7 +4045,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u05.l06.exponential_equation"
+        "uae.g11.unified.u09.l02.review_exponential_precision"
       ]
     },
     {
@@ -4113,7 +4109,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u11.l01.proportion_missing_term"
+        "uae.g11.unified.u09.l02.review_affine_proportion"
       ]
     },
     {
@@ -4129,7 +4125,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u11.l01.proportion_missing_term"
+        "uae.g11.unified.u09.l02.review_affine_proportion"
       ]
     },
     {
@@ -4145,7 +4141,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g10.general.u11.l01.proportion_missing_term"
+        "uae.g11.unified.u09.l02.review_affine_proportion"
       ]
     },
     {
@@ -4689,6 +4685,275 @@
       "teacherReview": true,
       "families": [
         "uae.g11.unified.u09.l02.radius_angle_coordinates"
+      ]
+    },
+    {
+      "id": "GEN-MID-Q10",
+      "physicalPage": 133,
+      "printedPage": 690,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد tan θ عندما θ=(2)π rad بدقة أو اكتب غير معرّفة.",
+      "answer": "0",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "GEN-MID-Q11",
+      "physicalPage": 133,
+      "printedPage": 690,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد cos θ عندما θ=(5/4)π rad بدقة أو اكتب غير معرّفة.",
+      "answer": "−√2/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "GEN-MID-Q12",
+      "physicalPage": 133,
+      "printedPage": 690,
+      "topic": "النسب الست من نقطة",
+      "prompt": "ضلع انتهاء θ يمر بالنقطة (0,-8)؛ أوجد النسب الست بالترتيب sin,cos,tan,csc,sec,cot بدقة.",
+      "answer": "sin=−1؛ cos=0؛ tan=غير معرّفة؛ csc=−1؛ sec=غير معرّفة؛ cot=0",
+      "steps": [
+        "r=√(0²+-8²)=√64.",
+        "استعمل تعريفات النسب مع الإشارة، واكتب غير معرّفة إذا كان المقام صفرًا."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.axis_six_ratios"
+      ]
+    },
+    {
+      "id": "GEN-MID-Q13",
+      "physicalPage": 133,
+      "printedPage": 690,
+      "topic": "النسب الست من نقطة",
+      "prompt": "ضلع انتهاء θ يمر بالنقطة (-5,12)؛ أوجد النسب الست بالترتيب sin,cos,tan,csc,sec,cot بدقة.",
+      "answer": "sin=12/13؛ cos=−5/13؛ tan=−12/5؛ csc=13/12؛ sec=−13/5؛ cot=−5/12",
+      "steps": [
+        "r=√(-5²+12²)=√169.",
+        "استعمل تعريفات النسب مع الإشارة، واكتب غير معرّفة إذا كان المقام صفرًا."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_signed_coordinate_ratios"
+      ]
+    },
+    {
+      "id": "GEN-MID-Q14",
+      "physicalPage": 133,
+      "printedPage": 690,
+      "topic": "إشارات الأرباع",
+      "prompt": "إذا sin θ<0، ففي أي ربعين يقع ضلع الانتهاء؟",
+      "answer": "الثالث والرابع.",
+      "steps": [
+        "الإحداثي y سالب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.quadrant_from_signs"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q10",
+      "physicalPage": 169,
+      "printedPage": 726,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد cos θ عندما θ=-180° بدقة أو اكتب غير معرّفة.",
+      "answer": "−1",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q11",
+      "physicalPage": 169,
+      "printedPage": 726,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد sin θ عندما θ=495° بدقة أو اكتب غير معرّفة.",
+      "answer": "√2/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q12",
+      "physicalPage": 169,
+      "printedPage": 726,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد cot θ عندما θ=(4/3)π rad بدقة أو اكتب غير معرّفة.",
+      "answer": "√3/3",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q13",
+      "physicalPage": 169,
+      "printedPage": 726,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد sec θ عندما θ=(-7/4)π rad بدقة أو اكتب غير معرّفة.",
+      "answer": "√2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q17",
+      "physicalPage": 169,
+      "printedPage": 726,
+      "topic": "إشارتا الجيب والظل",
+      "prompt": "أي الزوايا التالية تحقق sinθ<0 وtanθ<0: 30°،150°،210°،330°؟",
+      "answer": "330°؛ الربع الرابع.",
+      "steps": [
+        "الجيب سالب في الثالث والرابع والظل سالب في الثاني والرابع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.quadrant_from_signs"
+      ]
+    },
+    {
+      "id": "GEN-STD-Q5",
+      "physicalPage": 172,
+      "printedPage": 729,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد sin θ عندما θ=210° بدقة أو اكتب غير معرّفة.",
+      "answer": "−1/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q9",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "زاوية مرجعية ورسم",
+      "prompt": "ارسم زاوية 155° في الوضع القياسي وأوجد الزاوية المرجعية.",
+      "answer": "25°",
+      "steps": [
+        "رد القياس إلى دورة واحدة.",
+        "استعمل الفرق الحاد عن محور x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.reference_degree"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q10",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "زاوية مرجعية ورسم",
+      "prompt": "ارسم زاوية (17/9)π rad في الوضع القياسي وأوجد الزاوية المرجعية.",
+      "answer": "1/9π",
+      "steps": [
+        "رد القياس إلى دورة واحدة.",
+        "استعمل الفرق الحاد عن محور x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.reference_radian_pi_coefficient"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q11",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد sec θ عندما θ=(5/6)π rad بدقة أو اكتب غير معرّفة.",
+      "answer": "−2√3/3",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q12",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "قيمة مثلثية دقيقة",
+      "prompt": "أوجد cos θ عندما θ=-120° بدقة أو اكتب غير معرّفة.",
+      "answer": "−1/2",
+      "steps": [
+        "اختزل الزاوية بالدورية.",
+        "حدد زاوية المرجع والإشارة، أو استعمل إحداثيات المحور."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q13",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "ثلاث إشارات",
+      "prompt": "إذا cscθ<0 وcotθ>0 وsecθ<0، ففي أي ربع تقع θ؟",
+      "answer": "الثالث.",
+      "steps": [
+        "csc سالب يعني y<0، وsec سالب يعني x<0؛ إذن cot موجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l03.quadrant_from_signs"
       ]
     }
   ],
@@ -8774,7 +9039,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-E4",
       "group": "GEN-REV-E4",
       "printedParts": []
@@ -8790,7 +9055,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-E5",
       "group": "GEN-REV-E5",
       "printedParts": []
@@ -8806,7 +9071,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q22",
       "group": "GEN-REV-Q22",
       "printedParts": []
@@ -8822,7 +9087,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q23",
       "group": "GEN-REV-Q23",
       "printedParts": []
@@ -8838,7 +9103,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q24",
       "group": "GEN-REV-Q24",
       "printedParts": []
@@ -8854,7 +9119,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q25",
       "group": "GEN-REV-Q25",
       "printedParts": []
@@ -8870,7 +9135,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q26",
       "group": "GEN-REV-Q26",
       "printedParts": []
@@ -8886,7 +9151,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q27",
       "group": "GEN-REV-Q27",
       "printedParts": []
@@ -8902,7 +9167,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q28",
       "group": "GEN-REV-Q28",
       "printedParts": []
@@ -8918,7 +9183,7 @@
     {
       "book": "G3",
       "physicalPage": 165,
-      "printedPage": 722,
+      "printedPage": 721,
       "item": "REV-Q29",
       "group": "GEN-REV-Q29",
       "printedParts": []
@@ -8934,7 +9199,7 @@
     {
       "book": "G3",
       "physicalPage": 132,
-      "printedPage": 689,
+      "printedPage": 688,
       "item": "055-Q45",
       "group": "GEN-055-Q45",
       "printedParts": []
@@ -8950,7 +9215,7 @@
     {
       "book": "G3",
       "physicalPage": 132,
-      "printedPage": 689,
+      "printedPage": 688,
       "item": "055-Q46",
       "group": "GEN-055-Q46",
       "printedParts": []
@@ -8966,7 +9231,7 @@
     {
       "book": "G3",
       "physicalPage": 132,
-      "printedPage": 689,
+      "printedPage": 688,
       "item": "055-Q47",
       "group": "GEN-055-Q47",
       "printedParts": []
@@ -8982,7 +9247,7 @@
     {
       "book": "G3",
       "physicalPage": 132,
-      "printedPage": 689,
+      "printedPage": 688,
       "item": "055-Q53",
       "group": "GEN-055-Q53",
       "printedParts": []
@@ -8998,7 +9263,7 @@
     {
       "book": "G3",
       "physicalPage": 132,
-      "printedPage": 689,
+      "printedPage": 688,
       "item": "055-Q54",
       "group": "GEN-055-Q54",
       "printedParts": []
@@ -9014,7 +9279,7 @@
     {
       "book": "G3",
       "physicalPage": 132,
-      "printedPage": 689,
+      "printedPage": 688,
       "item": "055-Q55",
       "group": "GEN-055-Q55",
       "printedParts": []
@@ -9025,6 +9290,262 @@
       "printedPage": 736,
       "item": "055-Q55",
       "group": "GEN-055-Q55",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q10",
+      "group": "GEN-MID-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q10",
+      "group": "GEN-MID-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q11",
+      "group": "GEN-MID-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q11",
+      "group": "GEN-MID-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q12",
+      "group": "GEN-MID-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q12",
+      "group": "GEN-MID-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q13",
+      "group": "GEN-MID-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q13",
+      "group": "GEN-MID-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 133,
+      "printedPage": 689,
+      "item": "MID-Q14",
+      "group": "GEN-MID-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 44,
+      "printedPage": 737,
+      "item": "MID-Q14",
+      "group": "GEN-MID-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q10",
+      "group": "GEN-TEST-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q10",
+      "group": "GEN-TEST-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q11",
+      "group": "GEN-TEST-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q11",
+      "group": "GEN-TEST-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q12",
+      "group": "GEN-TEST-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q12",
+      "group": "GEN-TEST-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q13",
+      "group": "GEN-TEST-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q13",
+      "group": "GEN-TEST-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q17",
+      "group": "GEN-TEST-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q17",
+      "group": "GEN-TEST-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 172,
+      "printedPage": 728,
+      "item": "STD-Q5",
+      "group": "GEN-STD-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 83,
+      "printedPage": 776,
+      "item": "STD-Q5",
+      "group": "GEN-STD-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q9",
+      "group": "ADV-TEST-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q9",
+      "group": "ADV-TEST-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q10",
+      "group": "ADV-TEST-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q10",
+      "group": "ADV-TEST-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q11",
+      "group": "ADV-TEST-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q11",
+      "group": "ADV-TEST-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q12",
+      "group": "ADV-TEST-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q12",
+      "group": "ADV-TEST-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q13",
+      "group": "ADV-TEST-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q13",
+      "group": "ADV-TEST-Q13",
       "printedParts": []
     }
   ],
@@ -9849,6 +10370,41 @@
       ]
     },
     {
+      "group": "ADV-TEST-Q10",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/204"
+      ]
+    },
+    {
+      "group": "ADV-TEST-Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/205"
+      ]
+    },
+    {
+      "group": "ADV-TEST-Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/206"
+      ]
+    },
+    {
+      "group": "ADV-TEST-Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/207"
+      ]
+    },
+    {
+      "group": "ADV-TEST-Q9",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/203"
+      ]
+    },
+    {
       "group": "COOLDOWN-1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
@@ -10007,6 +10563,34 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/117"
+      ]
+    },
+    {
+      "group": "GEN-MID-Q10",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/193"
+      ]
+    },
+    {
+      "group": "GEN-MID-Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/194"
+      ]
+    },
+    {
+      "group": "GEN-MID-Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/195"
+      ]
+    },
+    {
+      "group": "GEN-MID-Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/196"
       ]
     },
     {
@@ -10378,6 +10962,48 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/183"
+      ]
+    },
+    {
+      "group": "GEN-STD-Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/202"
+      ]
+    },
+    {
+      "group": "GEN-TEST-Q10",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/197"
+      ]
+    },
+    {
+      "group": "GEN-TEST-Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/198"
+      ]
+    },
+    {
+      "group": "GEN-TEST-Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/199"
+      ]
+    },
+    {
+      "group": "GEN-TEST-Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/200"
+      ]
+    },
+    {
+      "group": "GEN-TEST-Q17",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/201"
       ]
     }
   ],
@@ -11067,10 +11693,10 @@
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
     "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.",
-    "Pending exact output parity: multipart context tasks Q34 (two source constants), Q59, Q66, Q77–78, mixed-review Q52–55 and Q62–78; verify candidate mappings and full source subitem denominator. Review of mid-unit/chapter test and remaining related review locators pending."
+    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "7f77aaf3feb78c1375340c152be4b38ddf7300eb7ea62014b5e2a8aa5e7cc8fe",
+  "canonicalBodySha256": "7a457090a4752f0dcee27fd9092c2baf95d36cccf30c4cc9b6e3df6066e8b125",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [

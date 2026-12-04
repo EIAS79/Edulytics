@@ -12,7 +12,17 @@
     "uae.g11.unified.u09.l02.trig_context_outputs",
     "uae.g11.unified.u09.l02.reciprocal_periods",
     "uae.g11.unified.u09.l02.review_complex_square",
-    "uae.g11.unified.u09.l02.review_log_integer"
+    "uae.g11.unified.u09.l02.review_log_integer",
+    "uae.g11.unified.u09.l02.projectile_model_inverse",
+    "uae.g11.unified.u09.l02.periodic_model_table",
+    "uae.g11.unified.u09.l02.review_sum_difference_product",
+    "uae.g11.unified.u09.l02.review_nested_midpoint",
+    "uae.g11.unified.u09.l02.review_fraction_operations",
+    "uae.g11.unified.u09.l02.review_arithmetic_sum_formula",
+    "uae.g11.unified.u09.l02.review_circle_diameter",
+    "uae.g11.unified.u09.l02.review_rational_sum_domain",
+    "uae.g11.unified.u09.l02.review_exponential_precision",
+    "uae.g11.unified.u09.l02.review_affine_proportion"
   ],
   "implementedFamilies": [
     {
@@ -51,7 +61,9 @@
         "G11-057-G3-114-Q14-ACTION-1",
         "G11-057-G5-26-Q14-ACTION-1",
         "G11-057-G3-114-Q15-ACTION-1",
-        "G11-057-G5-26-Q15-ACTION-1"
+        "G11-057-G5-26-Q15-ACTION-1",
+        "G11-057-G3-133-MID-Q12-ACTION-1",
+        "G11-057-G5-44-MID-Q12-ACTION-1"
       ],
       "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
       "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
@@ -268,12 +280,6 @@
         "G11-057-M4-188-Q57-ACTION-1",
         "G11-057-M1-188-Q58-ACTION-1",
         "G11-057-M4-188-Q58-ACTION-1",
-        "G11-057-M1-189-Q78-ACTION-1",
-        "G11-057-M1-189-Q78-ACTION-2",
-        "G11-057-M1-189-Q78-ACTION-3",
-        "G11-057-M4-189-Q78-ACTION-1",
-        "G11-057-M4-189-Q78-ACTION-2",
-        "G11-057-M4-189-Q78-ACTION-3",
         "G11-057-M1-189-Q79a-ACTION-1",
         "G11-057-M4-189-Q79a-ACTION-1",
         "G11-057-M1-189-Q79b-ACTION-1",
@@ -343,7 +349,25 @@
         "G11-057-G3-165-REV-Q24-ACTION-1",
         "G11-057-G5-76-REV-Q24-ACTION-1",
         "G11-057-G3-165-REV-Q25-ACTION-1",
-        "G11-057-G5-76-REV-Q25-ACTION-1"
+        "G11-057-G5-76-REV-Q25-ACTION-1",
+        "G11-057-G3-133-MID-Q10-ACTION-1",
+        "G11-057-G5-44-MID-Q10-ACTION-1",
+        "G11-057-G3-133-MID-Q11-ACTION-1",
+        "G11-057-G5-44-MID-Q11-ACTION-1",
+        "G11-057-G3-169-TEST-Q10-ACTION-1",
+        "G11-057-G5-80-TEST-Q10-ACTION-1",
+        "G11-057-G3-169-TEST-Q11-ACTION-1",
+        "G11-057-G5-80-TEST-Q11-ACTION-1",
+        "G11-057-G3-169-TEST-Q12-ACTION-1",
+        "G11-057-G5-80-TEST-Q12-ACTION-1",
+        "G11-057-G3-169-TEST-Q13-ACTION-1",
+        "G11-057-G5-80-TEST-Q13-ACTION-1",
+        "G11-057-G3-172-STD-Q5-ACTION-1",
+        "G11-057-G5-83-STD-Q5-ACTION-1",
+        "G11-057-M1-234-TEST-Q11-ACTION-1",
+        "G11-057-M4-234-TEST-Q11-ACTION-1",
+        "G11-057-M1-234-TEST-Q12-ACTION-1",
+        "G11-057-M4-234-TEST-Q12-ACTION-1"
       ],
       "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
       "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
@@ -512,34 +536,6 @@
         ]
       },
       "sourceActionIds": [
-        "G11-057-M1-188-Q59-ACTION-1",
-        "G11-057-M1-188-Q59-ACTION-2",
-        "G11-057-M1-188-Q59-ACTION-3",
-        "G11-057-M1-188-Q59-ACTION-4",
-        "G11-057-M1-188-Q59-ACTION-5",
-        "G11-057-M1-188-Q59-ACTION-6",
-        "G11-057-M4-188-Q59-ACTION-1",
-        "G11-057-M4-188-Q59-ACTION-2",
-        "G11-057-M4-188-Q59-ACTION-3",
-        "G11-057-M4-188-Q59-ACTION-4",
-        "G11-057-M4-188-Q59-ACTION-5",
-        "G11-057-M4-188-Q59-ACTION-6",
-        "G11-057-M1-189-Q66-ACTION-1",
-        "G11-057-M1-189-Q66-ACTION-2",
-        "G11-057-M1-189-Q66-ACTION-3",
-        "G11-057-M1-189-Q66-ACTION-4",
-        "G11-057-M1-189-Q66-ACTION-5",
-        "G11-057-M1-189-Q66-ACTION-6",
-        "G11-057-M4-189-Q66-ACTION-1",
-        "G11-057-M4-189-Q66-ACTION-2",
-        "G11-057-M4-189-Q66-ACTION-3",
-        "G11-057-M4-189-Q66-ACTION-4",
-        "G11-057-M4-189-Q66-ACTION-5",
-        "G11-057-M4-189-Q66-ACTION-6",
-        "G11-057-M1-189-Q77-ACTION-1",
-        "G11-057-M1-189-Q77-ACTION-2",
-        "G11-057-M4-189-Q77-ACTION-1",
-        "G11-057-M4-189-Q77-ACTION-2",
         "G11-057-G3-113-E5-ACTION-1",
         "G11-057-G5-25-E5-ACTION-1",
         "G11-057-G3-113-G5-ACTION-1",
@@ -550,12 +546,6 @@
         "G11-057-G5-26-Q32-ACTION-1",
         "G11-057-G3-115-Q33-ACTION-1",
         "G11-057-G5-27-Q33-ACTION-1",
-        "G11-057-G3-115-Q34-ACTION-1",
-        "G11-057-G3-115-Q34-ACTION-2",
-        "G11-057-G3-115-Q34-ACTION-3",
-        "G11-057-G5-27-Q34-ACTION-1",
-        "G11-057-G5-27-Q34-ACTION-2",
-        "G11-057-G5-27-Q34-ACTION-3",
         "G11-057-G3-115-Q35-ACTION-1",
         "G11-057-G5-27-Q35-ACTION-1",
         "G11-057-G3-115-Q36-ACTION-1",
@@ -592,12 +582,6 @@
         ]
       },
       "sourceActionIds": [
-        "G11-057-M1-189-Q78-ACTION-1",
-        "G11-057-M1-189-Q78-ACTION-2",
-        "G11-057-M1-189-Q78-ACTION-3",
-        "G11-057-M4-189-Q78-ACTION-1",
-        "G11-057-M4-189-Q78-ACTION-2",
-        "G11-057-M4-189-Q78-ACTION-3",
         "G11-057-M1-189-Q86-ACTION-1",
         "G11-057-M4-189-Q86-ACTION-1"
       ],
@@ -674,25 +658,389 @@
       "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
       "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
       "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.projectile_model_inverse",
+      "skillId": "trigonometry.reference_angles_quadrants",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-115-Q34-ACTION-1",
+        "G11-057-G3-115-Q34-ACTION-2",
+        "G11-057-G3-115-Q34-ACTION-3",
+        "G11-057-G5-27-Q34-ACTION-1",
+        "G11-057-G5-27-Q34-ACTION-2",
+        "G11-057-G5-27-Q34-ACTION-3"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.periodic_model_table",
+      "skillId": "trigonometry.reference_angles_quadrants",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-M1-188-Q59-ACTION-1",
+        "G11-057-M1-188-Q59-ACTION-2",
+        "G11-057-M1-188-Q59-ACTION-3",
+        "G11-057-M1-188-Q59-ACTION-4",
+        "G11-057-M1-188-Q59-ACTION-5",
+        "G11-057-M1-188-Q59-ACTION-6",
+        "G11-057-M4-188-Q59-ACTION-1",
+        "G11-057-M4-188-Q59-ACTION-2",
+        "G11-057-M4-188-Q59-ACTION-3",
+        "G11-057-M4-188-Q59-ACTION-4",
+        "G11-057-M4-188-Q59-ACTION-5",
+        "G11-057-M4-188-Q59-ACTION-6",
+        "G11-057-M1-189-Q66-ACTION-1",
+        "G11-057-M1-189-Q66-ACTION-2",
+        "G11-057-M1-189-Q66-ACTION-3",
+        "G11-057-M1-189-Q66-ACTION-4",
+        "G11-057-M1-189-Q66-ACTION-5",
+        "G11-057-M1-189-Q66-ACTION-6",
+        "G11-057-M4-189-Q66-ACTION-1",
+        "G11-057-M4-189-Q66-ACTION-2",
+        "G11-057-M4-189-Q66-ACTION-3",
+        "G11-057-M4-189-Q66-ACTION-4",
+        "G11-057-M4-189-Q66-ACTION-5",
+        "G11-057-M4-189-Q66-ACTION-6",
+        "G11-057-M1-189-Q77-ACTION-1",
+        "G11-057-M1-189-Q77-ACTION-2",
+        "G11-057-M4-189-Q77-ACTION-1",
+        "G11-057-M4-189-Q77-ACTION-2",
+        "G11-057-M1-189-Q78-ACTION-1",
+        "G11-057-M1-189-Q78-ACTION-2",
+        "G11-057-M1-189-Q78-ACTION-3",
+        "G11-057-M4-189-Q78-ACTION-1",
+        "G11-057-M4-189-Q78-ACTION-2",
+        "G11-057-M4-189-Q78-ACTION-3"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_sum_difference_product",
+      "skillId": "algebra.linear.systems.two_by_two.solve",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q52-ACTION-1",
+        "G11-057-G5-28-Q52-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_nested_midpoint",
+      "skillId": "geometry.triangles.parallel_proportional_segments",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q53-ACTION-1",
+        "G11-057-G5-28-Q53-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_fraction_operations",
+      "skillId": "number.fraction.compare",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q55-ACTION-1",
+        "G11-057-G5-28-Q55-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_arithmetic_sum_formula",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q62-ACTION-1",
+        "G11-057-G5-28-Q62-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_circle_diameter",
+      "skillId": "geometry.circle.g10.equations",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q64-ACTION-1",
+        "G11-057-G5-28-Q64-ACTION-1",
+        "G11-057-G3-116-Q65-ACTION-1",
+        "G11-057-G5-28-Q65-ACTION-1",
+        "G11-057-G3-116-Q66-ACTION-1",
+        "G11-057-G5-28-Q66-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_rational_sum_domain",
+      "skillId": "algebra.rational.add_subtract",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q67-ACTION-1",
+        "G11-057-G5-28-Q67-ACTION-1",
+        "G11-057-G3-116-Q68-ACTION-1",
+        "G11-057-G5-28-Q68-ACTION-1",
+        "G11-057-G3-116-Q69-ACTION-1",
+        "G11-057-G5-28-Q69-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_exponential_precision",
+      "skillId": "logarithms.g10.common_exponential_models",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q70-ACTION-1",
+        "G11-057-G5-28-Q70-ACTION-1",
+        "G11-057-G3-116-Q71-ACTION-1",
+        "G11-057-G5-28-Q71-ACTION-1",
+        "G11-057-G3-116-Q72-ACTION-1",
+        "G11-057-G5-28-Q72-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.review_affine_proportion",
+      "skillId": "ratio.proportion.solve",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-057-G3-116-Q76-ACTION-1",
+        "G11-057-G5-28-Q76-ACTION-1",
+        "G11-057-G3-116-Q77-ACTION-1",
+        "G11-057-G5-28-Q77-ACTION-1",
+        "G11-057-G3-116-Q78-ACTION-1",
+        "G11-057-G5-28-Q78-ACTION-1"
+      ],
+      "independentVerifier": "Defining equations and exact identities; bounded numeric precision.",
+      "teacherReview": "Source-specific full solutions and graphs retained.",
+      "visualRequirements": "Source-specific original mathematical representations."
     }
   ],
   "reusedFamilies": [
-    "algebra.linear.systems.two_by_two.integer_coefficients",
-    "sequences.core.arithmetic_nth_term",
     "supporting.series.geometric_sum",
-    "uae.g10.general.u05.l06.exponential_equation",
     "uae.g10.general.u11.l01.proportion_missing_term",
-    "uae.g10.general.u11.l04.triangle_midsegment_length",
     "uae.g10.general.u13.l06.two_tangent_angle",
     "uae.g10.general.u14.l02.pi_coefficient_to_degree",
     "uae.g10.general.u14.l03.axis_value",
     "uae.g10.general.u14.l03.quadrant_from_signs",
     "uae.g10.general.u14.l03.reference_degree",
     "uae.g10.general.u14.l03.reference_radian_pi_coefficient",
-    "uae.g10.general.u14.l09.rounded_angle_degrees",
-    "uae.g11.unified.u03.l07.review_midpoint",
-    "uae.g11.unified.u03.l09.circle_standard",
-    "uae.g11.unified.u03.l09.rational_sum",
     "uae.g11.unified.u04.l06.rational_candidate_set",
     "uae.g11.unified.u04.l07.rational_actual_set",
     "uae.g11.unified.u05.l04.rational_power_exact",
@@ -704,38 +1052,10 @@
   ],
   "reusedFamilySourceActions": [
     {
-      "family": "algebra.linear.systems.two_by_two.integer_coefficients",
-      "sourceActionIds": [
-        "G11-057-G3-116-Q52-ACTION-1",
-        "G11-057-G5-28-Q52-ACTION-1"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "sequences.core.arithmetic_nth_term",
-      "sourceActionIds": [
-        "G11-057-G3-116-Q62-ACTION-1",
-        "G11-057-G5-28-Q62-ACTION-1"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
       "family": "supporting.series.geometric_sum",
       "sourceActionIds": [
         "G11-057-G3-116-Q63-ACTION-1",
         "G11-057-G5-28-Q63-ACTION-1"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "uae.g10.general.u05.l06.exponential_equation",
-      "sourceActionIds": [
-        "G11-057-G3-116-Q70-ACTION-1",
-        "G11-057-G5-28-Q70-ACTION-1",
-        "G11-057-G3-116-Q71-ACTION-1",
-        "G11-057-G5-28-Q71-ACTION-1",
-        "G11-057-G3-116-Q72-ACTION-1",
-        "G11-057-G5-28-Q72-ACTION-1"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -749,21 +1069,7 @@
         "G11-057-M1-190-Q102-ACTION-1",
         "G11-057-M1-190-Q102-ACTION-2",
         "G11-057-M4-190-Q102-ACTION-1",
-        "G11-057-M4-190-Q102-ACTION-2",
-        "G11-057-G3-116-Q76-ACTION-1",
-        "G11-057-G5-28-Q76-ACTION-1",
-        "G11-057-G3-116-Q77-ACTION-1",
-        "G11-057-G5-28-Q77-ACTION-1",
-        "G11-057-G3-116-Q78-ACTION-1",
-        "G11-057-G5-28-Q78-ACTION-1"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "uae.g10.general.u11.l04.triangle_midsegment_length",
-      "sourceActionIds": [
-        "G11-057-G3-116-Q53-ACTION-1",
-        "G11-057-G5-28-Q53-ACTION-1"
+        "G11-057-M4-190-Q102-ACTION-2"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -805,7 +1111,13 @@
         "G11-057-M1-190-Q104-ACTION-1",
         "G11-057-M4-190-Q104-ACTION-1",
         "G11-057-M1-190-Q106-ACTION-1",
-        "G11-057-M4-190-Q106-ACTION-1"
+        "G11-057-M4-190-Q106-ACTION-1",
+        "G11-057-G3-133-MID-Q14-ACTION-1",
+        "G11-057-G5-44-MID-Q14-ACTION-1",
+        "G11-057-G3-169-TEST-Q17-ACTION-1",
+        "G11-057-G5-80-TEST-Q17-ACTION-1",
+        "G11-057-M1-234-TEST-Q13-ACTION-1",
+        "G11-057-M4-234-TEST-Q13-ACTION-1"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -853,7 +1165,9 @@
         "G11-057-G3-132-055-Q53-ACTION-1",
         "G11-057-G5-43-055-Q53-ACTION-1",
         "G11-057-G3-132-055-Q54-ACTION-1",
-        "G11-057-G5-43-055-Q54-ACTION-1"
+        "G11-057-G5-43-055-Q54-ACTION-1",
+        "G11-057-M1-234-TEST-Q9-ACTION-1",
+        "G11-057-M4-234-TEST-Q9-ACTION-1"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -887,55 +1201,9 @@
         "G11-057-M1-231-REV-Q28-ACTION-1",
         "G11-057-M4-231-REV-Q28-ACTION-1",
         "G11-057-G3-132-055-Q55-ACTION-1",
-        "G11-057-G5-43-055-Q55-ACTION-1"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "uae.g10.general.u14.l09.rounded_angle_degrees",
-      "sourceActionIds": [
-        "G11-057-G3-115-Q34-ACTION-1",
-        "G11-057-G3-115-Q34-ACTION-2",
-        "G11-057-G3-115-Q34-ACTION-3",
-        "G11-057-G5-27-Q34-ACTION-1",
-        "G11-057-G5-27-Q34-ACTION-2",
-        "G11-057-G5-27-Q34-ACTION-3"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "uae.g11.unified.u03.l07.review_midpoint",
-      "sourceActionIds": [
-        "G11-057-G3-116-Q64-ACTION-1",
-        "G11-057-G5-28-Q64-ACTION-1",
-        "G11-057-G3-116-Q65-ACTION-1",
-        "G11-057-G5-28-Q65-ACTION-1",
-        "G11-057-G3-116-Q66-ACTION-1",
-        "G11-057-G5-28-Q66-ACTION-1"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "uae.g11.unified.u03.l09.circle_standard",
-      "sourceActionIds": [
-        "G11-057-G3-116-Q64-ACTION-1",
-        "G11-057-G5-28-Q64-ACTION-1",
-        "G11-057-G3-116-Q65-ACTION-1",
-        "G11-057-G5-28-Q65-ACTION-1",
-        "G11-057-G3-116-Q66-ACTION-1",
-        "G11-057-G5-28-Q66-ACTION-1"
-      ],
-      "scope": "Supporting exact source skill and source-specific rubric."
-    },
-    {
-      "family": "uae.g11.unified.u03.l09.rational_sum",
-      "sourceActionIds": [
-        "G11-057-G3-116-Q67-ACTION-1",
-        "G11-057-G5-28-Q67-ACTION-1",
-        "G11-057-G3-116-Q68-ACTION-1",
-        "G11-057-G5-28-Q68-ACTION-1",
-        "G11-057-G3-116-Q69-ACTION-1",
-        "G11-057-G5-28-Q69-ACTION-1"
+        "G11-057-G5-43-055-Q55-ACTION-1",
+        "G11-057-M1-234-TEST-Q10-ACTION-1",
+        "G11-057-M4-234-TEST-Q10-ACTION-1"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -1063,7 +1331,9 @@
         "G11-057-G3-132-055-Q46-ACTION-1",
         "G11-057-G5-43-055-Q46-ACTION-1",
         "G11-057-G3-132-055-Q47-ACTION-1",
-        "G11-057-G5-43-055-Q47-ACTION-1"
+        "G11-057-G5-43-055-Q47-ACTION-1",
+        "G11-057-G3-133-MID-Q13-ACTION-1",
+        "G11-057-G5-44-MID-Q13-ACTION-1"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     },
@@ -1091,22 +1361,14 @@
     }
   ],
   "allowedQuestionFamilies": [
-    "algebra.linear.systems.two_by_two.integer_coefficients",
-    "sequences.core.arithmetic_nth_term",
     "supporting.series.geometric_sum",
-    "uae.g10.general.u05.l06.exponential_equation",
     "uae.g10.general.u11.l01.proportion_missing_term",
-    "uae.g10.general.u11.l04.triangle_midsegment_length",
     "uae.g10.general.u13.l06.two_tangent_angle",
     "uae.g10.general.u14.l02.pi_coefficient_to_degree",
     "uae.g10.general.u14.l03.axis_value",
     "uae.g10.general.u14.l03.quadrant_from_signs",
     "uae.g10.general.u14.l03.reference_degree",
     "uae.g10.general.u14.l03.reference_radian_pi_coefficient",
-    "uae.g10.general.u14.l09.rounded_angle_degrees",
-    "uae.g11.unified.u03.l07.review_midpoint",
-    "uae.g11.unified.u03.l09.circle_standard",
-    "uae.g11.unified.u03.l09.rational_sum",
     "uae.g11.unified.u04.l06.rational_candidate_set",
     "uae.g11.unified.u04.l07.rational_actual_set",
     "uae.g11.unified.u05.l04.rational_power_exact",
@@ -1120,10 +1382,20 @@
     "uae.g11.unified.u09.l02.exact_general_special_ratio",
     "uae.g11.unified.u09.l02.given_ratio_signed_five",
     "uae.g11.unified.u09.l02.parity_reciprocal",
+    "uae.g11.unified.u09.l02.periodic_model_table",
+    "uae.g11.unified.u09.l02.projectile_model_inverse",
     "uae.g11.unified.u09.l02.radius_angle_coordinates",
     "uae.g11.unified.u09.l02.reciprocal_periods",
+    "uae.g11.unified.u09.l02.review_affine_proportion",
+    "uae.g11.unified.u09.l02.review_arithmetic_sum_formula",
+    "uae.g11.unified.u09.l02.review_circle_diameter",
     "uae.g11.unified.u09.l02.review_complex_square",
+    "uae.g11.unified.u09.l02.review_exponential_precision",
+    "uae.g11.unified.u09.l02.review_fraction_operations",
     "uae.g11.unified.u09.l02.review_log_integer",
+    "uae.g11.unified.u09.l02.review_nested_midpoint",
+    "uae.g11.unified.u09.l02.review_rational_sum_domain",
+    "uae.g11.unified.u09.l02.review_sum_difference_product",
     "uae.g11.unified.u09.l02.trig_context_outputs"
   ],
   "forbiddenQuestionFamilies": [],
@@ -1137,7 +1409,7 @@
   "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-source-elements.json",
   "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json",
   "remaining": [
-    "Pending exact output parity: multipart context tasks Q34 (two source constants), Q59, Q66, Q77–78, mixed-review Q52–55 and Q62–78; verify candidate mappings and full source subitem denominator. Review of mid-unit/chapter test and remaining related review locators pending."
+    "Body source subitem denominator and exact source-to-mode matching have not been independently reconciled; test/review additions and multipart modes are implemented and statically linked. No runtime tests executed."
   ],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
