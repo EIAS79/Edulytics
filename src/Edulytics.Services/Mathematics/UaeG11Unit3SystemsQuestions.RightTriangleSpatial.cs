@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11AmSupports(f))return G11AmPrompt(f,p);
         if(G11CosReviewSupports(f))return G11CosReviewPrompt(f,p);
         if(G11CosSupports(f))return G11CosPrompt(f,p);
         if(G11SineSupports(f))return G11SinePrompt(f,p);
@@ -514,6 +515,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11AmSupports(f))return G11AmSolve(f,p);
         if(G11CosReviewSupports(f))return G11CosReviewSolve(f,p);
         if(G11CosSupports(f))return G11CosSolve(f,p);
         if(G11SineSupports(f))return G11SineSolve(f,p);
@@ -531,6 +533,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11AmSupports(f))return G11AmVerify(f,p,raw);
         if(G11CosReviewSupports(f))return G11CosReviewVerify(f,p,raw);
         if(G11CosSupports(f))return G11CosVerify(f,p,raw);
         if(G11SineSupports(f))return G11SineVerify(f,p,raw);
@@ -970,6 +973,75 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 return ((BigInteger)N-5*D)*((BigInteger)rev*D+more*N)==(BigInteger)next*N*D;
             default:
                 return m%3 switch{0=>z.Length==3&&M(h,1,z[0])&&M(k,1,z[1])&&M(t,1,z[2]),1=>z.Length==4&&M(h,1,z[0])&&M(k,1,z[1])&&M(9,1,z[2])&&M(4,1,z[3]),_=>z.Length==2&&M(h,1,z[0])&&M(k,1,z[1])};
+        }
+    }
+
+    private const string G11AmPrefix="uae.g11.unified.u09.l01.";
+    private static bool G11AmSupports(string? f)=>f is not null&&f.StartsWith(G11AmPrefix,StringComparison.Ordinal)&&f[G11AmPrefix.Length..] is "degree_dms" or "coterminal_pair" or "arc_sector_outputs" or "angular_linear_motion" or "complement_supplement" or "review_normal_manufacturing";
+    private static string G11AmName(string f)=>f[G11AmPrefix.Length..];
+    private static string G11AmPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],v=15*(b-10),seconds=(a*137+b*36)%3600;
+        double dec=t+seconds/3600.0;
+        return G11AmName(f) switch{
+            "degree_dms"=>m%2==0?$"حوّل {dec.ToString("F8",CultureInfo.InvariantCulture)}° إلى درجات ودقائق وثوان لأقرب ثانية؛ أدخل D,M,S.":$"حوّل {t}° {seconds/60}′ {seconds%60}″ إلى درجات عشرية لأقرب جزء من ألف.",
+            "coterminal_pair"=>m%2==0?$"للزاوية {v}°، اكتب قياسًا في (0,360] وقياسًا في [-360,0) يشتركان في ضلع الانتهاء، مفصولين بفاصلة.":$"للزاوية ({v}/180)π rad، اكتب معامل π لزاوية في (0,2π] ولزاوية في [-2π,0)، مفصولين بفاصلة.",
+            "arc_sector_outputs"=>m switch{
+                0=>$"نصف قطر دائرة {a}، وزاوية القطاع {15*b}°. اكتب معامل π لطول القوس ثم مساحته.",
+                1=>$"نصف قطر دائرة {a}، وطول القوس {b}. أوجد الزاوية بالراديان بدقة ثم بالدرجات لأقرب جزء من مائة.",
+                2=>$"قطاع زاويته ({b}/12)π rad ومساحته {a*b}. أوجد نصف القطر لأقرب جزء من مائة.",
+                3=>$"قطاع حلقي نصفا قطريه {a+b} و{a} وزاويته {15*b}°. اكتب معامل π لمساحته.",
+                4=>$"متوازي أضلاع ضلعاه {a} و{b} وزاويته {t}°. أوجد المساحة ثم المساحة عند نصف الزاوية ثم ضعفها لأقرب جزء من مائة.",
+                _=>$"حوّل {a} راديان إلى درجات لأقرب جزء من مائة."},
+            "angular_linear_motion"=>m switch{
+                0=>$"عجلة نصف قطرها {a} سم وتدور {b} دورة/دقيقة. اكتب معامل π للسرعة الزاوية ثم معامل π للسرعة الخطية بالسم/دقيقة.",
+                1=>$"ω={a}π راديان/ثانية. أوجد معدل الدوران دورة/دقيقة.",
+                2=>$"سرعة خطية {a*b} م/دقيقة ومعدل دوران {b} دورة/دقيقة. أوجد نصف القطر لأقرب جزء من مائة.",
+                3=>$"عجلة قطرها {a*2} سم وتدور {b} دورة/ثانية. أوجد السرعة الخطية بالكيلومتر/ساعة لأقرب جزء من مائة.",
+                4=>$"عقرب دقائق يدور {a}π راديان. أوجد الزمن بالدقائق.",
+                _=>$"عجلتان متحدتا المركز نصفا قطريهما {a+b} و{a} سم وتدوران {b} دورة/دقيقة. اكتب معامل π لفرق السرعة الخطية بالسم/دقيقة."},
+            "complement_supplement"=>$"زاوية قياسها {t}°. أوجد المتممة ثم المكملة بالدرجات.",
+            _=>$"متغير طبيعي بمتوسط {100+a} وانحراف معياري {b}. من {100*t} قطعة، كم تتوقع أكبر من المتوسط، وبين μ−σ وμ+2σ، وأكبر من μ+2σ؟ استخدم Φ(−1)=0.1587 وΦ(2)=0.9772. قرّب العدد لأقرب صحيح؛ افصل القيم بفواصل."};
+    }
+    private static string G11AmSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        long a=p["a"],b=p["b"],t=p["t"];int m=p["m"],v=15*((int)b-10),u=(v%360+360)%360,sec=(int)((a*137+b*36)%3600);double rad=Math.PI/180;
+        string R(double z)=>G11RtRounded(z);string Q(long n,long d)=>UaeG10TrigScalar.Rational(n,d);
+        return G11AmName(f) switch{
+            "degree_dms"=>m%2==0?$"{t},{sec/60},{sec%60}":Math.Round(t+sec/3600.0,3,MidpointRounding.AwayFromZero).ToString("0.000",CultureInfo.InvariantCulture),
+            "coterminal_pair"=>m%2==0?$"{(u==0?360:u)},{u-360}":Q(u==0?360:u,180)+","+Q(u-360,180),
+            "arc_sector_outputs"=>m switch{0=>Q(a*b,12)+","+Q(a*a*b,24),1=>Q(b,a)+","+R(b/(double)a/rad),2=>R(Math.Sqrt(24*a/Math.PI)),3=>Q(((a+b)*(a+b)-a*a)*b,24),4=>string.Join(",",new[]{a*b*Math.Sin(t*rad),a*b*Math.Sin(t*rad/2),a*b*Math.Sin(2*t*rad)}.Select(R)),_=>R(a/rad)},
+            "angular_linear_motion"=>m switch{0=>$"{2*b},{2*a*b}",1=>(30*a).ToString(CultureInfo.InvariantCulture),2=>R(a/(2*Math.PI)),3=>R(2*Math.PI*a*b*.036),4=>(30*a).ToString(CultureInfo.InvariantCulture),_ =>(2*b*b).ToString(CultureInfo.InvariantCulture)},
+            "complement_supplement"=>$"{90-t},{180-t}",
+            _=>string.Join(",",new[]{50*t,(long)Math.Round(81.85*t,MidpointRounding.AwayFromZero),(long)Math.Round(2.28*t,MidpointRounding.AwayFromZero)})};
+    }
+    private static bool G11AmVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        long a=p["a"],b=p["b"],t=p["t"];int m=p["m"],v=15*((int)b-10),sec=(int)((a*137+b*36)%3600);
+        var z=G11RtSlots(raw);bool M(long n,long d,string s)=>UaeG10TrigScalar.Matches(n,d,s);
+        switch(G11AmName(f)){
+            case "degree_dms":
+                if(m%2==0)return z.Length==3&&M(t,1,z[0])&&M(sec/60,1,z[1])&&M(sec%60,1,z[2]);
+                long num=(long)Math.Round((t*3600+sec)*1000d/3600,MidpointRounding.AwayFromZero);return M(num,1000,raw);
+            case "coterminal_pair":
+                if(z.Length!=2||!LogPropParse(z[0],out long n1,out long d1)||!LogPropParse(z[1],out long n2,out long d2)||d1<=0||d2<=0)return false;
+                long scale=m%2==0?1:180;
+                return n1>0&&n2<0&&(BigInteger)n1*scale<=360*(BigInteger)d1&&(BigInteger)n2*scale>=-360*(BigInteger)d2&&((BigInteger)n1*scale-v*(BigInteger)d1)%(360*(BigInteger)d1)==0&&((BigInteger)n2*scale-v*(BigInteger)d2)%(360*(BigInteger)d2)==0;
+            case "arc_sector_outputs":
+                if(m==0)return z.Length==2&&M(a*b,12,z[0])&&M(a*a*b,24,z[1]);
+                if(m==1)return z.Length==2&&M(b,a,z[0])&&G11RtRoundMatches(z[1],180d*b/(Math.PI*a));
+                if(m==2)return G11RtRoundMatches(raw,Math.Sqrt((a*b)*2/(b*Math.PI/12)));
+                if(m==3)return M((2*a*b+b*b)*b,24,raw);
+                if(m==4)return z.Length==3&&G11RtRoundMatches(z[0],a*b*Math.Sin(t*Math.PI/180))&&G11RtRoundMatches(z[1],a*b*Math.Sin(t*Math.PI/360))&&G11RtRoundMatches(z[2],a*b*Math.Sin(t*Math.PI/90));
+                return G11RtRoundMatches(raw,180d*a/Math.PI);
+            case "angular_linear_motion":
+                if(m==0)return z.Length==2&&M(2*b,1,z[0])&&M(2*a*b,1,z[1]);
+                if(m==1||m==4)return M(30*a,1,raw);
+                if(m==2)return G11RtRoundMatches(raw,a*b/(2*Math.PI*b));
+                if(m==3)return G11RtRoundMatches(raw,(2*a*Math.PI)*b*3600/100000);
+                return M(2*b*b,1,raw);
+            case "complement_supplement":return z.Length==2&&M(90-t,1,z[0])&&M(180-t,1,z[1]);
+            default:return z.Length==3&&M(50*t,1,z[0])&&M((long)Math.Round((.9772-.1587)*100*t,MidpointRounding.AwayFromZero),1,z[1])&&M((long)Math.Round((1-.9772)*100*t,MidpointRounding.AwayFromZero),1,z[2]);
         }
     }
 }
