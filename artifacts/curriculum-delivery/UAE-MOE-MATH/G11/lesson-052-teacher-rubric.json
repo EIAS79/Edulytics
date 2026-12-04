@@ -29,9 +29,10 @@
     },
     {
       "groupId": "T1-LAB-Q1",
-      "expected": "تزداد من نحو 0.34202 إلى 0.76604.",
+      "expected": "عند AB=8: BC/AC=0.60 وA≈36.87°؛ عند AB=12: BC/AC≈0.44721 وA≈26.57°؛ تنخفض النسبة والزاوية.",
       "steps": [
-        "ثبت زاوية ثم غيّرها؛ قارن القياسات."
+        "احسب الوتر من فيثاغورس في كل وضع.",
+        "قس الزاوية وقارن النسب."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -44,9 +45,9 @@
     },
     {
       "groupId": "T1-LAB-Q2",
-      "expected": "للزاوية المقابلة لـ8: 8/17،15/17،8/15؛ وللأخرى: 15/17،8/17،15/8.",
+      "expected": "AB/AC=12/13=cos A؛ BC/AB=5/12=tan A.",
       "steps": [
-        "بدّل المقابل والمجاور عند تغيير الزاوية."
+        "الوتر AC؛ المجاور AB؛ المقابل BC."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -59,9 +60,10 @@
     },
     {
       "groupId": "T1-LAB-Q3",
-      "expected": "sin35°=cos55°≈0.57358؛ tan35°≈0.70021.",
+      "expected": "8/17≈0.47059،15/17≈0.88235،8/15≈0.53333؛ A≈28.07°؛ نتائج القياس والحاسبة متقاربة.",
       "steps": [
-        "الزاويتان متتامتان؛ قارن النسب."
+        "احسب النسب من الأطوال ثم استعمل arctan(8/15).",
+        "أدخل A غير المقربة في وظائف الجيب وجيب التمام والظل وقارن."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -122,10 +124,9 @@
     },
     {
       "groupId": "T1-G2",
-      "expected": "√2/2",
+      "expected": "√2/2≈0.71.",
       "steps": [
-        "استعمل نسب أضلاع المثلث القائم الخاص.",
-        "احسب النسبة الدقيقة وانطق المقام."
+        "الساقان 1 والوتر √2؛ cos45°=1/√2."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -299,10 +300,9 @@
     },
     {
       "groupId": "T1-G5C",
-      "expected": "12.9؛ 17.8؛ 54°",
+      "expected": "الوتر 27.2؛ المجاور 22.0؛ الزاوية الأخرى 54°.",
       "steps": [
-        "a=22sin36°، b=22cos36°.",
-        "الزاويتان الحادتان متتامتان."
+        "c=16/sin36°؛ b=16/tan36°؛ الزاوية الأخرى 90°−36°."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -405,7 +405,7 @@
     },
     {
       "groupId": "T1-Q7",
-      "expected": "√3/2",
+      "expected": "√3/2≈0.87",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -491,8 +491,7 @@
       "groupId": "T1-Q12",
       "expected": "35.7°",
       "steps": [
-        "θ=arcsin(7/12).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -507,8 +506,7 @@
       "groupId": "T1-Q13",
       "expected": "55.8°",
       "steps": [
-        "θ=arccos(9/16).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -521,10 +519,9 @@
     },
     {
       "groupId": "T1-Q14",
-      "expected": "35.2°",
+      "expected": "44.9°",
       "steps": [
-        "θ=arctan(12/17).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -649,7 +646,7 @@
     },
     {
       "groupId": "T1-Q22",
-      "expected": "√3",
+      "expected": "√3≈1.73",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -665,7 +662,7 @@
     },
     {
       "groupId": "T1-Q23",
-      "expected": "√3/2",
+      "expected": "√3/2≈0.87",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -681,7 +678,7 @@
     },
     {
       "groupId": "T1-Q24",
-      "expected": "√2/2",
+      "expected": "√2/2≈0.71",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -697,7 +694,7 @@
     },
     {
       "groupId": "T1-Q25",
-      "expected": "1/2",
+      "expected": "1/2≈0.50",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -713,7 +710,7 @@
     },
     {
       "groupId": "T1-Q26",
-      "expected": "1",
+      "expected": "1≈1.00",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -729,7 +726,7 @@
     },
     {
       "groupId": "T1-Q27",
-      "expected": "1/2",
+      "expected": "1/2≈0.50",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -879,8 +876,7 @@
       "groupId": "T1-Q36",
       "expected": "34.7°",
       "steps": [
-        "θ=arctan(9/13).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -895,8 +891,7 @@
       "groupId": "T1-Q37",
       "expected": "26.1°",
       "steps": [
-        "θ=arcsin(11/25).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -911,8 +906,7 @@
       "groupId": "T1-Q38",
       "expected": "40.7°",
       "steps": [
-        "θ=arccos(22/29).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -925,10 +919,9 @@
     },
     {
       "groupId": "T1-Q39",
-      "expected": "27.0°",
+      "expected": "63.0°",
       "steps": [
-        "θ=arcsin(15/33).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -941,10 +934,9 @@
     },
     {
       "groupId": "T1-Q40",
-      "expected": "23.6°",
+      "expected": "25.9°",
       "steps": [
-        "θ=arctan(7/16).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -957,10 +949,9 @@
     },
     {
       "groupId": "T1-Q41",
-      "expected": "64.6°",
+      "expected": "23.2°",
       "steps": [
-        "θ=arccos(6/14).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1037,10 +1028,9 @@
     },
     {
       "groupId": "T1-Q46",
-      "expected": "53.1°",
+      "expected": "37°",
       "steps": [
-        "θ=arcsin(4/5).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "المقبض وتر؛ sinθ=3/5."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1202,9 +1192,11 @@
     },
     {
       "groupId": "T1-Q56",
-      "expected": "4112 م².",
+      "expected": "27186.83 م².",
       "steps": [
-        "الطول=70tan40°؛ المساحة=70×الطول."
+        "العرض=240×0.75=180 م.",
+        "الطول=180tan40°.",
+        "المساحة حاصل ضرب العرض في الطول."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1217,10 +1209,10 @@
     },
     {
       "groupId": "T1-Q57",
-      "expected": "12.04؛ 15.97.",
+      "expected": "x=12.0؛ y=16.0.",
       "steps": [
         "الارتفاع ينصف القاعدة.",
-        "استعمل جيب وجيب تمام زاوية القاعدة."
+        "x=20cos53° وy=20sin53°."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1233,10 +1225,9 @@
     },
     {
       "groupId": "T1-Q58",
-      "expected": "36.9°؛ 33.7°.",
+      "expected": "y=36.9°؛ x=33.7°.",
       "steps": [
-        "الساق الأفقية 20 من فيثاغورس، نصفها 10.",
-        "استعمل الظل العكسي في كل مثلث."
+        "BD=10؛ tan y=15/20 وtan x=10/15."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1249,11 +1240,10 @@
     },
     {
       "groupId": "T1-Q59",
-      "expected": "DB=9؛ AC=9√2.",
+      "expected": "DB=9؛ AC≈12.7.",
       "steps": [
-        "المثلث BCD قائم متساوي الساقين.",
-        "بما أن CD²=AD·DB وCD=DB، فإن DB=AD=9.",
-        "AC=√(9×18)=9√2."
+        "المثلث BCD قائم متساوي الساقين، CD=DB.",
+        "CD²=AD·DB ⇒ DB=9؛ AC=√162."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1303,11 +1293,12 @@
     },
     {
       "groupId": "T1-Q62",
-      "expected": "x=14؛ A=C=45°، B=90°؛ y=6؛ الساقان 10 والوتر 10√2.",
+      "expected": "x=11؛ الزوايا 53°،90°،37°؛ y=5؛ BC=16،AC=20،AB=12.",
       "steps": [
-        "مجموع الزوايا 12x+12=180؛ x=14.",
-        "A=C=45°؛ الساقان متساويتان، y+4=2y−2.",
-        "y=6؛ استعمل المثلث الخاص لإيجاد الوتر."
+        "مجموع الزوايا 16x+4=180 ⇒ x=11؛ B=90°.",
+        "(2y+6)²+(y+7)²=(3y+5)² ⇒ y²−2y−15=0.",
+        "y=5 أو −3؛ استبعد −3 لأن الأطوال غير موجبة.",
+        "تحقق من الزوايا بالتقريب: arctan(16/12)≈53.13°."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1431,11 +1422,9 @@
     },
     {
       "groupId": "T1-Q70",
-      "expected": "8.08",
+      "expected": "المجاور=7√3/3؛ الوتر=14√3/3",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 60° واعزل الضلع المطلوب.",
-        "الطول المطلوب=8.08؛ قرّب في النهاية."
+        "استعمل نسبة المثلث الخاص ثم بسّط الجذور."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1448,11 +1437,9 @@
     },
     {
       "groupId": "T1-Q71",
-      "expected": "7.07",
+      "expected": "المقابل=10؛ الوتر=10√2",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 45° واعزل الضلع المطلوب.",
-        "الطول المطلوب=7.07؛ قرّب في النهاية."
+        "استعمل نسبة المثلث الخاص ثم بسّط الجذور."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1465,11 +1452,9 @@
     },
     {
       "groupId": "T1-Q72",
-      "expected": "12.99",
+      "expected": "المقابل=15/2؛ المجاور=15√3/2",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 30° واعزل الضلع المطلوب.",
-        "الطول المطلوب=12.99؛ قرّب في النهاية."
+        "استعمل نسبة المثلث الخاص ثم بسّط الجذور."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1772,11 +1757,9 @@
     },
     {
       "groupId": "T1-MID-Q17",
-      "expected": "tan θ=5/12",
+      "expected": "5/12≈0.42",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1789,11 +1772,9 @@
     },
     {
       "groupId": "T1-MID-Q18",
-      "expected": "cos θ=12/13",
+      "expected": "12/13≈0.92",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1806,11 +1787,9 @@
     },
     {
       "groupId": "T1-MID-Q19",
-      "expected": "cos θ=12/13",
+      "expected": "5/13≈0.38",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -1823,11 +1802,9 @@
     },
     {
       "groupId": "T1-MID-Q20",
-      "expected": "sin θ=5/13",
+      "expected": "12/13≈0.92",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
@@ -4420,6 +4397,585 @@
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/273",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-V1",
+      "expected": "خطأ؛ sinθ=المقابل/الوتر.",
+      "steps": [
+        "حدد النسبة الصحيحة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/274",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-V2",
+      "expected": "خطأ؛ sec θ=1/cos θ، وcsc θ=1/sin θ.",
+      "steps": [
+        "استعمل تعريفات المقلوبات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/275",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-Q11",
+      "expected": "sin θ=20/29؛ cos θ=21/29؛ tan θ=20/21؛ csc θ=29/20؛ sec θ=29/21؛ cot θ=21/20",
+      "steps": [
+        "المقابل=20 والمجاور=21 والوتر=29 من فيثاغورس.",
+        "اقسم الضلعين بحسب تعريف كل نسبة.",
+        "بسّط الكسور والجذور وانطق المقام."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/276",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-Q12",
+      "expected": "sin θ=9/41؛ cos θ=40/41؛ tan θ=9/40؛ csc θ=41/9؛ sec θ=41/40؛ cot θ=40/9",
+      "steps": [
+        "المقابل=9 والمجاور=40 والوتر=41 من فيثاغورس.",
+        "اقسم الضلعين بحسب تعريف كل نسبة.",
+        "بسّط الكسور والجذور وانطق المقام."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/277",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-Q13",
+      "expected": "6.1",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 28° واعزل الضلع المطلوب.",
+        "الطول المطلوب=6.1؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/278",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-Q14",
+      "expected": "14.6",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 41° واعزل الضلع المطلوب.",
+        "الطول المطلوب=14.6؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/279",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q1",
+      "expected": "2.5",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 21° واعزل الضلع المطلوب.",
+        "الطول المطلوب=2.5؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/280",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q2",
+      "expected": "20.8",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 32° واعزل الضلع المطلوب.",
+        "الطول المطلوب=20.8؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/281",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-Q15",
+      "expected": "20.5°",
+      "steps": [
+        "θ=arcsin(7/20).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/282",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-STUDY-Q16",
+      "expected": "67.4°",
+      "steps": [
+        "θ=arctan(12/5).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/283",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q3",
+      "expected": "54.0°",
+      "steps": [
+        "θ=arctan(11/8).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/284",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q4",
+      "expected": "61.7°",
+      "steps": [
+        "θ=arccos(9/19).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/285",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "GEN-STUDY-V5",
+      "expected": "نعم؛ cscθ=1/sinθ.",
+      "steps": [
+        "القاطع sec مقلوب cos."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/286",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q2",
+      "expected": "36.9°.",
+      "steps": [
+        "cosθ=12/15."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/287",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q1",
+      "expected": "8.8.",
+      "steps": [
+        "tan64°=18/x."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/288",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-68-Q32",
+      "expected": "3/5≈0.60",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/289",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-68-Q33",
+      "expected": "4/3≈1.33",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/290",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-68-Q34",
+      "expected": "4/5≈0.80",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/291",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-68-Q35",
+      "expected": "3/4≈0.75",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/292",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-68-Q36",
+      "expected": "3/5≈0.60",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/293",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-68-Q37",
+      "expected": "4/5≈0.80",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/294",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-71-Q25",
+      "expected": "5/13≈0.38",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/295",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-71-Q26",
+      "expected": "12/5≈2.40",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/296",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-71-Q27",
+      "expected": "12/13≈0.92",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/297",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-71-Q28",
+      "expected": "12/13≈0.92",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/298",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-71-Q29",
+      "expected": "5/12≈0.42",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/299",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-71-Q30",
+      "expected": "5/13≈0.38",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/300",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-73-Q10",
+      "expected": "7/25≈0.28",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/301",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-73-Q11",
+      "expected": "24/7≈3.43",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/302",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-73-Q12",
+      "expected": "7/24≈0.29",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/303",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REVIEW-73-Q13",
+      "expected": "7/25≈0.28",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/304",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REV-Q31",
+      "expected": "32.0",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 28° واعزل الضلع المطلوب.",
+        "الطول المطلوب=32.0؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/305",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REV-Q32",
+      "expected": "42.5",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 43° واعزل الضلع المطلوب.",
+        "الطول المطلوب=42.5؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/306",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-STD-Q4",
+      "expected": "12.3",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 52° واعزل الضلع المطلوب.",
+        "الطول المطلوب=12.3؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/307",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-REV-Q33",
+      "expected": "29.7°؛ 8.1 قدم.",
+      "steps": [
+        "الزاوية=arctan(4/7)؛ القطر=√65."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/308",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-TEST-Q7",
+      "expected": "71.1°",
+      "steps": [
+        "θ=arctan(70/24).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/309",
+      "sourceSpecificCriteriaAr": [
+        "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
+        "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",
+        "تحقق من الرسم، المعادلات الوسيطة والوحدات؛ قيّم التبرير مستقلا عن التدريب العددي."
+      ]
+    },
+    {
+      "groupId": "T1-TEST-Q8",
+      "expected": "37.9°",
+      "steps": [
+        "θ=arcsin(35/57).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/310",
       "sourceSpecificCriteriaAr": [
         "حدد الزاوية المرجعية والمقابل والمجاور والوتر.",
         "اختر النسبة أو معكوسها المناسب، واستعمل الدرجات والدقة المطلوبة.",

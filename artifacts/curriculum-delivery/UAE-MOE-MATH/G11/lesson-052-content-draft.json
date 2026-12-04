@@ -34,7 +34,7 @@
       "edition": "2019–2020",
       "start": 93,
       "count": 9,
-      "printedStart": 650,
+      "printedStart": 649,
       "review": "BODY_AND_COMPREHENSIVE_REVIEW_VISUAL_REVIEW; DISTINCT_REVIEW_NUMBERING_CLASSIFIED"
     },
     {
@@ -66,9 +66,9 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
-    "T1 lab and exercise printed-subpart and diagram audit still required; source-specific teacher rubrics and exact companion specificity need checking.",
-    "Check related chapter study guide/test pages for all applicable editions; comprehensive review classification recorded but supporting review crosswalk not yet complete.",
-    "Verify exact digital companion response modes, especially two-angle triples, approximate reciprocal ratios, multi-step height/distance, and both-angle vs both-side solutions. No .NET tests during A–C."
+    "Confirm remaining source-specific task variants and independent source denominator, especially M1/M4 Q67–68 and test Q21 contextual review assigned to 053, G3/G5 Q13 and flight review assigned to 053; check cross-lesson ownership and remaining source-specific mixed-review tasks.",
+    "Finish atomic source-task audit for general and advanced printed multipart prompts, correct any response-mode links still not exact, and verify remaining original diagrams and rubrics.",
+    "Stage D runtime tests not run; no source parity percentage claimed."
   ],
   "indexCode": "G11-052",
   "title": "النسب المثلثية في المثلثات قائمة الزوايا",
@@ -145,10 +145,11 @@
       "physicalPage": 48,
       "printedPage": 35,
       "topic": "استقصاء",
-      "prompt": "كيف تتغير النسبة المقابل/الوتر عند زيادة الزاوية الحادة من 20° إلى 50°؟",
-      "answer": "تزداد من نحو 0.34202 إلى 0.76604.",
+      "prompt": "ارسم مثلثًا قائمًا عند B، وأثبت طول BC=6. حرّك B على الأفقي بحيث يصبح AB=8 ثم AB=12. صف تغير BC/AC وقياس ∠A.",
+      "answer": "عند AB=8: BC/AC=0.60 وA≈36.87°؛ عند AB=12: BC/AC≈0.44721 وA≈26.57°؛ تنخفض النسبة والزاوية.",
       "steps": [
-        "ثبت زاوية ثم غيّرها؛ قارن القياسات."
+        "احسب الوتر من فيثاغورس في كل وضع.",
+        "قس الزاوية وقارن النسب."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -160,15 +161,15 @@
       "physicalPage": 48,
       "printedPage": 35,
       "topic": "استقصاء النسب",
-      "prompt": "في مثلث قائم ساقاه 8 و15 ووتره 17، احسب النسب الثلاث للزاويتين الحادتين.",
-      "answer": "للزاوية المقابلة لـ8: 8/17،15/17،8/15؛ وللأخرى: 15/17،8/17،15/8.",
+      "prompt": "في مثلث قائم عند B، AB=12 وBC=5 وAC=13. احسب AB/AC وBC/AB، ثم سمِّ النسب بالنسبة إلى A.",
+      "answer": "AB/AC=12/13=cos A؛ BC/AB=5/12=tan A.",
       "steps": [
-        "بدّل المقابل والمجاور عند تغيير الزاوية."
+        "الوتر AC؛ المجاور AB؛ المقابل BC."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -177,14 +178,17 @@
       "physicalPage": 48,
       "printedPage": 35,
       "topic": "استقصاء بالآلة",
-      "prompt": "قارن sin 35° وcos 55° وtan 35° من قياس مثلث ومن الآلة الحاسبة.",
-      "answer": "sin35°=cos55°≈0.57358؛ tan35°≈0.70021.",
+      "prompt": "في مثلث قائم ساقاه 8 و15 ووتره 17، احسب sin A وcos A وtan A من الأطوال لزاوية A المقابلة لـ8. ثم أوجد A بالحاسبة وقارن القيم.",
+      "answer": "8/17≈0.47059،15/17≈0.88235،8/15≈0.53333؛ A≈28.07°؛ نتائج القياس والحاسبة متقاربة.",
       "steps": [
-        "الزاويتان متتامتان؛ قارن النسب."
+        "احسب النسب من الأطوال ثم استعمل arctan(8/15).",
+        "أدخل A غير المقربة في وظائف الجيب وجيب التمام والظل وقارن."
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u08.l04.two_angle_triples"
+      ]
     },
     {
       "id": "T1-E1",
@@ -201,7 +205,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -219,7 +223,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -246,11 +250,10 @@
       "physicalPage": 50,
       "printedPage": 37,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد cos 45° دون حاسبة.",
-      "answer": "√2/2",
+      "prompt": "استعمل مثلثًا قائمًا خاصًا لإيجاد cos45° بدقة ولأقرب جزء من مائة.",
+      "answer": "√2/2≈0.71.",
       "steps": [
-        "استعمل نسب أضلاع المثلث القائم الخاص.",
-        "احسب النسبة الدقيقة وانطق المقام."
+        "الساقان 1 والوتر √2؛ cos45°=1/√2."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -272,7 +275,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -328,7 +331,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -418,7 +421,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -436,7 +439,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -445,16 +448,15 @@
       "physicalPage": 53,
       "printedPage": 40,
       "topic": "حل مثلث قائم",
-      "prompt": "مثلث قائم وتره 22 وزاويته الحادة θ=36°. أوجد المقابل والمجاور لأقرب جزء من عشرة والزاوية الحادة الأخرى.",
-      "answer": "12.9؛ 17.8؛ 54°",
+      "prompt": "مثلث قائم زاويته 36° وساقه المقابلة 16. حل المثلث؛ قرّب الأطوال لأقرب عُشر والزوايا لأقرب درجة.",
+      "answer": "الوتر 27.2؛ المجاور 22.0؛ الزاوية الأخرى 54°.",
       "steps": [
-        "a=22sin36°، b=22cos36°.",
-        "الزاويتان الحادتان متتامتان."
+        "c=16/sin36°؛ b=16/tan36°؛ الزاوية الأخرى 90°−36°."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -471,7 +473,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -488,7 +490,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -505,7 +507,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -522,7 +524,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -539,7 +541,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -556,7 +558,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -565,8 +567,8 @@
       "physicalPage": 54,
       "printedPage": 41,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد sin 60° دون حاسبة.",
-      "answer": "√3/2",
+      "prompt": "أوجد sin 60° دون حاسبة. أعط أيضًا القيمة مقربة لأقرب جزء من مائة.",
+      "answer": "√3/2≈0.87",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -659,11 +661,10 @@
       "physicalPage": 54,
       "printedPage": 41,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق sin θ=7/12. أوجد θ لأقرب جزء من عشرة درجة.",
+      "prompt": "في مثلث قائم، sin θ=7/12. أوجد θ لأقرب عُشر درجة.",
       "answer": "35.7°",
       "steps": [
-        "θ=arcsin(7/12).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -677,11 +678,10 @@
       "physicalPage": 54,
       "printedPage": 41,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق cos θ=9/16. أوجد θ لأقرب جزء من عشرة درجة.",
+      "prompt": "في مثلث قائم، cos θ=9/16. أوجد θ لأقرب عُشر درجة.",
       "answer": "55.8°",
       "steps": [
-        "θ=arccos(9/16).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -695,11 +695,10 @@
       "physicalPage": 54,
       "printedPage": 41,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق tan θ=12/17. أوجد θ لأقرب جزء من عشرة درجة.",
-      "answer": "35.2°",
+      "prompt": "في مثلث قائم، sin θ=12/17. أوجد θ لأقرب عُشر درجة.",
+      "answer": "44.9°",
       "steps": [
-        "θ=arctan(12/17).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -722,7 +721,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -740,7 +739,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -758,7 +757,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -776,7 +775,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -794,7 +793,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -812,7 +811,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -830,7 +829,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -839,8 +838,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد tan 60° دون حاسبة.",
-      "answer": "√3",
+      "prompt": "أوجد tan 60° دون حاسبة. أعط أيضًا القيمة مقربة لأقرب جزء من مائة.",
+      "answer": "√3≈1.73",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -857,8 +856,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد cos 30° دون حاسبة.",
-      "answer": "√3/2",
+      "prompt": "أوجد cos 30° دون حاسبة. أعط أيضًا القيمة مقربة لأقرب جزء من مائة.",
+      "answer": "√3/2≈0.87",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -875,8 +874,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد sin 45° دون حاسبة.",
-      "answer": "√2/2",
+      "prompt": "أوجد sin 45° دون حاسبة. أعط أيضًا القيمة مقربة لأقرب جزء من مائة.",
+      "answer": "√2/2≈0.71",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -893,8 +892,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد sin 30° دون حاسبة.",
-      "answer": "1/2",
+      "prompt": "أوجد sin 30° دون حاسبة. أعط أيضًا القيمة مقربة لأقرب جزء من مائة.",
+      "answer": "1/2≈0.50",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -911,8 +910,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد tan 45° دون حاسبة.",
-      "answer": "1",
+      "prompt": "أوجد tan 45° دون حاسبة. أعط أيضًا القيمة مقربة لأقرب جزء من مائة.",
+      "answer": "1≈1.00",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -929,8 +928,8 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "القيم الدقيقة للزوايا الخاصة",
-      "prompt": "أوجد cos 60° دون حاسبة.",
-      "answer": "1/2",
+      "prompt": "أوجد cos 60° دون حاسبة. أعط أيضًا القيمة مقربة لأقرب جزء من مائة.",
+      "answer": "1/2≈0.50",
       "steps": [
         "استعمل نسب أضلاع المثلث القائم الخاص.",
         "احسب النسبة الدقيقة وانطق المقام."
@@ -1095,11 +1094,10 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق tan θ=9/13. أوجد θ لأقرب جزء من عشرة درجة.",
+      "prompt": "في مثلث قائم، tan θ=9/13. أوجد θ لأقرب عُشر درجة.",
       "answer": "34.7°",
       "steps": [
-        "θ=arctan(9/13).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1113,11 +1111,10 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق sin θ=11/25. أوجد θ لأقرب جزء من عشرة درجة.",
+      "prompt": "في مثلث قائم، sin θ=11/25. أوجد θ لأقرب عُشر درجة.",
       "answer": "26.1°",
       "steps": [
-        "θ=arcsin(11/25).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1131,11 +1128,10 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق cos θ=22/29. أوجد θ لأقرب جزء من عشرة درجة.",
+      "prompt": "في مثلث قائم، cos θ=22/29. أوجد θ لأقرب عُشر درجة.",
       "answer": "40.7°",
       "steps": [
-        "θ=arccos(22/29).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1149,11 +1145,10 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق sin θ=15/33. أوجد θ لأقرب جزء من عشرة درجة.",
-      "answer": "27.0°",
+      "prompt": "في مثلث قائم، cos θ=15/33. أوجد θ لأقرب عُشر درجة.",
+      "answer": "63.0°",
       "steps": [
-        "θ=arcsin(15/33).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1167,11 +1162,10 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق tan θ=7/16. أوجد θ لأقرب جزء من عشرة درجة.",
-      "answer": "23.6°",
+      "prompt": "في مثلث قائم، sin θ=7/16. أوجد θ لأقرب عُشر درجة.",
+      "answer": "25.9°",
       "steps": [
-        "θ=arctan(7/16).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1185,11 +1179,10 @@
       "physicalPage": 55,
       "printedPage": 42,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق cos θ=6/14. أوجد θ لأقرب جزء من عشرة درجة.",
-      "answer": "64.6°",
+      "prompt": "في مثلث قائم، tan θ=6/14. أوجد θ لأقرب عُشر درجة.",
+      "answer": "23.2°",
       "steps": [
-        "θ=arccos(6/14).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "استعمل معكوس النسبة في وضع الدرجات."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1212,7 +1205,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -1230,7 +1223,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -1248,7 +1241,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -1266,7 +1259,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -1275,11 +1268,10 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
-      "prompt": "زاوية حادة θ تحقق sin θ=4/5. أوجد θ لأقرب جزء من عشرة درجة.",
-      "answer": "53.1°",
+      "prompt": "مقبض حقيبة طوله 5 أقدام وارتفاع طرفه عند الإمساك 3 أقدام فوق الأرض. أوجد زاوية المقبض مع الأرض لأقرب درجة.",
+      "answer": "37°",
       "steps": [
-        "θ=arcsin(4/5).",
-        "اضبط الآلة على DEG ثم قرّب."
+        "المقبض وتر؛ sinθ=3/5."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1413,7 +1405,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.right_triangle_area_perimeter_rounded"
+        "uae.g11.unified.u08.l04.isosceles_area_perimeter"
       ]
     },
     {
@@ -1432,7 +1424,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -1451,7 +1443,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -1460,15 +1452,17 @@
       "physicalPage": 56,
       "printedPage": 43,
       "topic": "مساحة مستطيل",
-      "prompt": "ملعب مستطيل عرضه 70 م وقطره يصنع زاوية 40° مع العرض. أوجد مساحته لأقرب متر مربع.",
-      "answer": "4112 م².",
+      "prompt": "عرض ملعب مستطيل 240 خطوة، وطول خطوة الشخص 0.75 م. قطر الملعب يصنع 40° مع العرض. أوجد مساحة الملعب لأقرب جزء من مائة متر مربع.",
+      "answer": "27186.83 م².",
       "steps": [
-        "الطول=70tan40°؛ المساحة=70×الطول."
+        "العرض=240×0.75=180 م.",
+        "الطول=180tan40°.",
+        "المساحة حاصل ضرب العرض في الطول."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -1477,16 +1471,16 @@
       "physicalPage": 57,
       "printedPage": 44,
       "topic": "مثلث متساوي الساقين",
-      "prompt": "مثلث متساوي الساقين طول ساقه 20 وزاوية القاعدة 53°. أوجد نصف القاعدة والارتفاع.",
-      "answer": "12.04؛ 15.97.",
+      "prompt": "مثلث متساوي الساقين طول ساقه 20 وزاوية القاعدة 53°. أوجد نصف القاعدة x والارتفاع y لأقرب عُشر.",
+      "answer": "x=12.0؛ y=16.0.",
       "steps": [
         "الارتفاع ينصف القاعدة.",
-        "استعمل جيب وجيب تمام زاوية القاعدة."
+        "x=20cos53° وy=20sin53°."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -1495,16 +1489,15 @@
       "physicalPage": 57,
       "printedPage": 44,
       "topic": "مثلث مركب",
-      "prompt": "مثلث قائم ساقه الرأسية 15 ووتره 25. نقطة D منتصف الساق الأفقية. أوجد زاوية القاعدة وزاوية خط D إلى القمة مع الرأسي.",
-      "answer": "36.9°؛ 33.7°.",
+      "prompt": "مثلث قائم عند B، AB=20 وBC=15 وAC=25. نقطة D منتصف AB. أوجد الزاوية y=∠BAC والزاوية x=∠DCB لأقرب عُشر.",
+      "answer": "y=36.9°؛ x=33.7°.",
       "steps": [
-        "الساق الأفقية 20 من فيثاغورس، نصفها 10.",
-        "استعمل الظل العكسي في كل مثلث."
+        "BD=10؛ tan y=15/20 وtan x=10/15."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -1513,12 +1506,11 @@
       "physicalPage": 57,
       "printedPage": 44,
       "topic": "مثلثان بارتفاع مشترك",
-      "prompt": "مثلث قائم عند الرأس C، ارتفاعه CD على الوتر. AD=9، و∠B=45°. أوجد DB وAC.",
-      "answer": "DB=9؛ AC=9√2.",
+      "prompt": "مثلث ABC قائم عند C، وCD ارتفاع على الوتر AB. AD=9 و∠B=45°. أوجد DB وطول AC لأقرب عُشر.",
+      "answer": "DB=9؛ AC≈12.7.",
       "steps": [
-        "المثلث BCD قائم متساوي الساقين.",
-        "بما أن CD²=AD·DB وCD=DB، فإن DB=AD=9.",
-        "AC=√(9×18)=9√2."
+        "المثلث BCD قائم متساوي الساقين، CD=DB.",
+        "CD²=AD·DB ⇒ DB=9؛ AC=√162."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1569,17 +1561,18 @@
       "physicalPage": 57,
       "printedPage": 44,
       "topic": "حل مثلث رمزي",
-      "prompt": "في مثلث ABC، A=(3x+3)° وC=(2x+17)° وB=(7x−8)°. طول الضلعين المقابلين A وC هو y+4 و2y−2. أوجد x وy وجميع الأطوال والزوايا.",
-      "answer": "x=14؛ A=C=45°، B=90°؛ y=6؛ الساقان 10 والوتر 10√2.",
+      "prompt": "في مثلث ABC، الزوايا مقربة لأقرب درجة: A=(5x−2)° وB=(8x+2)° وC=(3x+4)°. طول BC=2y+6 وAC=3y+5 وAB=y+7. أوجد x وy وجميع الأطوال والزوايا.",
+      "answer": "x=11؛ الزوايا 53°،90°،37°؛ y=5؛ BC=16،AC=20،AB=12.",
       "steps": [
-        "مجموع الزوايا 12x+12=180؛ x=14.",
-        "A=C=45°؛ الساقان متساويتان، y+4=2y−2.",
-        "y=6؛ استعمل المثلث الخاص لإيجاد الوتر."
+        "مجموع الزوايا 16x+4=180 ⇒ x=11؛ B=90°.",
+        "(2y+6)²+(y+7)²=(3y+5)² ⇒ y²−2y−15=0.",
+        "y=5 أو −3؛ استبعد −3 لأن الأطوال غير موجبة.",
+        "تحقق من الزوايا بالتقريب: arctan(16/12)≈53.13°."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l03.special_triangle_exact_lengths"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -1647,7 +1640,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -1707,17 +1700,15 @@
       "physicalPage": 58,
       "printedPage": 45,
       "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
-      "prompt": "زاوية حادة 60°، طول المقابل=7. أوجد الوتر لأقرب جزء من مائة.",
-      "answer": "8.08",
+      "prompt": "مثلث قائم زاويته 60° وطول المقابل=7. أوجد المجاور والوتر بدقة.",
+      "answer": "المجاور=7√3/3؛ الوتر=14√3/3",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 60° واعزل الضلع المطلوب.",
-        "الطول المطلوب=8.08؛ قرّب في النهاية."
+        "استعمل نسبة المثلث الخاص ثم بسّط الجذور."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l03.special_triangle_exact_lengths"
       ]
     },
     {
@@ -1726,17 +1717,15 @@
       "physicalPage": 58,
       "printedPage": 45,
       "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
-      "prompt": "زاوية حادة 45°، طول الوتر=10. أوجد المقابل لأقرب جزء من مائة.",
-      "answer": "7.07",
+      "prompt": "مثلث قائم زاويته 45° وطول المجاور=10. أوجد المقابل والوتر بدقة.",
+      "answer": "المقابل=10؛ الوتر=10√2",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 45° واعزل الضلع المطلوب.",
-        "الطول المطلوب=7.07؛ قرّب في النهاية."
+        "استعمل نسبة المثلث الخاص ثم بسّط الجذور."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l03.special_triangle_exact_lengths"
       ]
     },
     {
@@ -1745,17 +1734,15 @@
       "physicalPage": 58,
       "printedPage": 45,
       "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
-      "prompt": "زاوية حادة 30°، طول الوتر=15. أوجد المجاور لأقرب جزء من مائة.",
-      "answer": "12.99",
+      "prompt": "مثلث قائم زاويته 30° وطول الوتر=15. أوجد المقابل والمجاور بدقة.",
+      "answer": "المقابل=15/2؛ المجاور=15√3/2",
       "steps": [
-        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
-        "استعمل sin أو cos أو tan عند 30° واعزل الضلع المطلوب.",
-        "الطول المطلوب=12.99؛ قرّب في النهاية."
+        "استعمل نسبة المثلث الخاص ثم بسّط الجذور."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l03.special_triangle_exact_lengths"
       ]
     },
     {
@@ -2029,7 +2016,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.two_angle_triples"
       ]
     },
     {
@@ -2065,7 +2052,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2082,7 +2069,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.six_ratios_rounded"
       ]
     },
     {
@@ -2091,17 +2078,15 @@
       "physicalPage": 60,
       "printedPage": 47,
       "topic": "النسب المثلثية الدقيقة",
-      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 15، المجاور 36 والوتر 39. أوجد tan θ بدقة.",
-      "answer": "tan θ=5/12",
+      "prompt": "مثلث MNP قائم عند P، MP=36 وNP=15 وMN=39. أوجد tan M بدقة ولأقرب جزء من مائة.",
+      "answer": "5/12≈0.42",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -2110,17 +2095,15 @@
       "physicalPage": 60,
       "printedPage": 47,
       "topic": "النسب المثلثية الدقيقة",
-      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 15، المجاور 36 والوتر 39. أوجد cos θ بدقة.",
-      "answer": "cos θ=12/13",
+      "prompt": "مثلث MNP قائم عند P، MP=36 وNP=15 وMN=39. أوجد cos M بدقة ولأقرب جزء من مائة.",
+      "answer": "12/13≈0.92",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -2129,17 +2112,15 @@
       "physicalPage": 60,
       "printedPage": 47,
       "topic": "النسب المثلثية الدقيقة",
-      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 15، المجاور 36 والوتر 39. أوجد cos θ بدقة.",
-      "answer": "cos θ=12/13",
+      "prompt": "مثلث MNP قائم عند P، MP=36 وNP=15 وMN=39. أوجد cos N بدقة ولأقرب جزء من مائة.",
+      "answer": "5/13≈0.38",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -2148,17 +2129,15 @@
       "physicalPage": 60,
       "printedPage": 47,
       "topic": "النسب المثلثية الدقيقة",
-      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 15، المجاور 36 والوتر 39. أوجد sin θ بدقة.",
-      "answer": "sin θ=5/13",
+      "prompt": "مثلث MNP قائم عند P، MP=36 وNP=15 وMN=39. أوجد sin N بدقة ولأقرب جزء من مائة.",
+      "answer": "12/13≈0.92",
       "steps": [
-        "المقابل=15 والمجاور=36 والوتر=39 من فيثاغورس.",
-        "اقسم الضلعين بحسب تعريف كل نسبة.",
-        "بسّط الكسور والجذور وانطق المقام."
+        "حدد الساقين بالنسبة إلى الزاوية المطلوبة."
       ],
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -2176,7 +2155,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -2473,7 +2452,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -2491,7 +2470,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -2509,7 +2488,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -2527,7 +2506,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -2545,7 +2524,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -2563,7 +2542,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -2734,7 +2713,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2753,7 +2732,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2772,7 +2751,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2791,7 +2770,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2810,7 +2789,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2829,7 +2808,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2848,7 +2827,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2867,7 +2846,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2886,7 +2865,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -2905,7 +2884,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -3359,7 +3338,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -3377,7 +3356,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -3394,7 +3373,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -3413,7 +3392,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -3431,7 +3410,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3449,7 +3428,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3467,7 +3446,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3485,7 +3464,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3503,7 +3482,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3521,7 +3500,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3539,7 +3518,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3557,7 +3536,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -3718,7 +3697,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_angle_from_ratio"
       ]
     },
     {
@@ -3735,7 +3714,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_angle_from_ratio"
       ]
     },
     {
@@ -3752,7 +3731,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_angle_from_ratio"
       ]
     },
     {
@@ -3769,7 +3748,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_angle_from_ratio"
       ]
     },
     {
@@ -3786,7 +3765,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_angle_from_ratio"
       ]
     },
     {
@@ -3803,7 +3782,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_angle_from_ratio"
       ]
     },
     {
@@ -3854,7 +3833,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -3873,7 +3852,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -3892,7 +3871,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
       ]
     },
     {
@@ -3926,7 +3905,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_ratio_comparison"
       ]
     },
     {
@@ -3943,7 +3922,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_ratio_comparison"
       ]
     },
     {
@@ -3960,7 +3939,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_ratio_comparison"
       ]
     },
     {
@@ -3977,7 +3956,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_ratio_comparison"
       ]
     },
     {
@@ -3994,7 +3973,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_ratio_comparison"
       ]
     },
     {
@@ -4011,7 +3990,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.special_angle_six_exact"
+        "uae.g11.unified.u08.l04.special_ratio_comparison"
       ]
     },
     {
@@ -4029,7 +4008,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -4194,7 +4173,7 @@
       "id": "G3-Q40",
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
       "prompt": "زاوية حادة θ تحقق cos θ=4/19. أوجد θ لأقرب جزء من عشرة درجة.",
       "answer": "77.8°",
@@ -4212,7 +4191,7 @@
       "id": "G3-Q41",
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
       "prompt": "زاوية حادة θ تحقق sin θ=8/11. أوجد θ لأقرب جزء من عشرة درجة.",
       "answer": "46.7°",
@@ -4230,7 +4209,7 @@
       "id": "G3-Q42",
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
       "prompt": "زاوية حادة θ تحقق tan θ=13/1. أوجد θ لأقرب جزء من عشرة درجة.",
       "answer": "85.6°",
@@ -4248,7 +4227,7 @@
       "id": "G3-Q43",
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
       "prompt": "زاوية حادة θ تحقق sin θ=35/100. أوجد θ لأقرب جزء من عشرة درجة.",
       "answer": "20.5°",
@@ -4266,7 +4245,7 @@
       "id": "G3-Q44",
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
       "prompt": "زاوية حادة θ تحقق tan θ=1/8. أوجد θ لأقرب جزء من عشرة درجة.",
       "answer": "7.1°",
@@ -4284,7 +4263,7 @@
       "id": "G3-Q45",
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "topic": "إيجاد الزاوية بمعكوس النسبة",
       "prompt": "زاوية حادة θ تحقق cos θ=98/100. أوجد θ لأقرب جزء من عشرة درجة.",
       "answer": "11.5°",
@@ -4370,7 +4349,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -4389,7 +4368,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -4408,7 +4387,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -4427,7 +4406,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -4446,7 +4425,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -4465,7 +4444,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.six_ratios_exact"
+        "uae.g11.unified.u08.l04.remaining_five_ratios"
       ]
     },
     {
@@ -4711,7 +4690,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -4729,7 +4708,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -4746,7 +4725,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -4763,7 +4742,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -4780,7 +4759,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -4797,7 +4776,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -4814,7 +4793,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+        "uae.g11.unified.u08.l04.compound_right_triangle"
       ]
     },
     {
@@ -4966,7 +4945,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -4984,7 +4963,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -5002,7 +4981,7 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
@@ -5020,14 +4999,14 @@
       "printedParts": [],
       "teacherReview": true,
       "families": [
-        "uae.g11.unified.u08.l04.solve_right_triangle_rounded"
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
       ]
     },
     {
       "id": "GEN-REVIEW-Q61",
       "book": "G3",
       "physicalPage": 101,
-      "printedPage": 658,
+      "printedPage": 657,
       "topic": "نسبة أبعاد مستطيل وقطره",
       "prompt": "نسبة عرض مستطيل إلى طوله 5:12، ومساحته 540 سم². أوجد قطره.",
       "answer": "39 سم.",
@@ -5039,6 +5018,659 @@
       "teacherReview": true,
       "families": [
         "uae.g11.unified.u08.l02.exact_fractional_length"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-V1",
+      "book": "M1",
+      "physicalPage": 229,
+      "printedPage": 210,
+      "topic": "تعريف الجيب",
+      "prompt": "هل العبارة «جيب الزاوية الحادة = المجاور/الوتر» صحيحة؟ صححها.",
+      "answer": "خطأ؛ sinθ=المقابل/الوتر.",
+      "steps": [
+        "حدد النسبة الصحيحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-V2",
+      "book": "M1",
+      "physicalPage": 229,
+      "printedPage": 210,
+      "topic": "المقلوب",
+      "prompt": "هل sec θ هو مقلوب sin θ؟ صحح العبارة.",
+      "answer": "خطأ؛ sec θ=1/cos θ، وcsc θ=1/sin θ.",
+      "steps": [
+        "استعمل تعريفات المقلوبات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.six_ratios_exact"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-Q11",
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "topic": "النسب المثلثية الدقيقة",
+      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 20، المجاور 21 والوتر 29. أوجد sin θ، cos θ، tan θ، csc θ، sec θ، cot θ بدقة.",
+      "answer": "sin θ=20/29؛ cos θ=21/29؛ tan θ=20/21؛ csc θ=29/20؛ sec θ=29/21؛ cot θ=21/20",
+      "steps": [
+        "المقابل=20 والمجاور=21 والوتر=29 من فيثاغورس.",
+        "اقسم الضلعين بحسب تعريف كل نسبة.",
+        "بسّط الكسور والجذور وانطق المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.six_ratios_exact"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-Q12",
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "topic": "النسب المثلثية الدقيقة",
+      "prompt": "في مثلث قائم لزاوية حادة θ، المقابل 9، المجاور 40 والوتر 41. أوجد sin θ، cos θ، tan θ، csc θ، sec θ، cot θ بدقة.",
+      "answer": "sin θ=9/41؛ cos θ=40/41؛ tan θ=9/40؛ csc θ=41/9؛ sec θ=41/40؛ cot θ=40/9",
+      "steps": [
+        "المقابل=9 والمجاور=40 والوتر=41 من فيثاغورس.",
+        "اقسم الضلعين بحسب تعريف كل نسبة.",
+        "بسّط الكسور والجذور وانطق المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.six_ratios_exact"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-Q13",
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
+      "prompt": "زاوية حادة 28°، طول الوتر=13. أوجد المقابل لأقرب جزء من عشرة.",
+      "answer": "6.1",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 28° واعزل الضلع المطلوب.",
+        "الطول المطلوب=6.1؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-Q14",
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
+      "prompt": "زاوية حادة 41°، طول المجاور=11. أوجد الوتر لأقرب جزء من عشرة.",
+      "answer": "14.6",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 41° واعزل الضلع المطلوب.",
+        "الطول المطلوب=14.6؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q1",
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
+      "prompt": "زاوية حادة 21°، طول الوتر=7. أوجد المقابل لأقرب جزء من عشرة.",
+      "answer": "2.5",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 21° واعزل الضلع المطلوب.",
+        "الطول المطلوب=2.5؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q2",
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
+      "prompt": "زاوية حادة 32°، طول المقابل=13. أوجد المجاور لأقرب جزء من عشرة.",
+      "answer": "20.8",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 32° واعزل الضلع المطلوب.",
+        "الطول المطلوب=20.8؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-Q15",
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "topic": "إيجاد الزاوية بمعكوس النسبة",
+      "prompt": "زاوية حادة θ تحقق sin θ=7/20. أوجد θ لأقرب جزء من عشرة درجة.",
+      "answer": "20.5°",
+      "steps": [
+        "θ=arcsin(7/20).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "ADV-STUDY-Q16",
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "topic": "إيجاد الزاوية بمعكوس النسبة",
+      "prompt": "زاوية حادة θ تحقق tan θ=12/5. أوجد θ لأقرب جزء من عشرة درجة.",
+      "answer": "67.4°",
+      "steps": [
+        "θ=arctan(12/5).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q3",
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "إيجاد الزاوية بمعكوس النسبة",
+      "prompt": "زاوية حادة θ تحقق tan θ=11/8. أوجد θ لأقرب جزء من عشرة درجة.",
+      "answer": "54.0°",
+      "steps": [
+        "θ=arctan(11/8).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q4",
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "topic": "إيجاد الزاوية بمعكوس النسبة",
+      "prompt": "زاوية حادة θ تحقق cos θ=9/19. أوجد θ لأقرب جزء من عشرة درجة.",
+      "answer": "61.7°",
+      "steps": [
+        "θ=arccos(9/19).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "GEN-STUDY-V5",
+      "book": "G3",
+      "physicalPage": 163,
+      "printedPage": 719,
+      "topic": "المقلوب",
+      "prompt": "هل الدالة التي تعطي 1/sinθ هي قاطع التمام؟ علل.",
+      "answer": "نعم؛ cscθ=1/sinθ.",
+      "steps": [
+        "القاطع sec مقلوب cos."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.six_ratios_exact"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q2",
+      "book": "G3",
+      "physicalPage": 171,
+      "printedPage": 727,
+      "topic": "زاوية انحدار",
+      "prompt": "منحدر طوله 15 م وامتداده الأفقي 12 م. أوجد الزاوية لأقرب عُشر.",
+      "answer": "36.9°.",
+      "steps": [
+        "cosθ=12/15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q1",
+      "book": "G3",
+      "physicalPage": 172,
+      "printedPage": 728,
+      "topic": "ضلع مجهول",
+      "prompt": "مثلث قائم زاويته الحادة 64° وساقه المقابلة 18. أوجد المجاور لأقرب عُشر.",
+      "answer": "8.8.",
+      "steps": [
+        "tan64°=18/x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-68-Q32",
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند B، AB=15 وBC=20 وAC=25. أوجد sin C بدقة ولأقرب جزء من مائة.",
+      "answer": "3/5≈0.60",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-68-Q33",
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند B، AB=15 وBC=20 وAC=25. أوجد tan A بدقة ولأقرب جزء من مائة.",
+      "answer": "4/3≈1.33",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-68-Q34",
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند B، AB=15 وBC=20 وAC=25. أوجد cos C بدقة ولأقرب جزء من مائة.",
+      "answer": "4/5≈0.80",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-68-Q35",
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند B، AB=15 وBC=20 وAC=25. أوجد tan C بدقة ولأقرب جزء من مائة.",
+      "answer": "3/4≈0.75",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-68-Q36",
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند B، AB=15 وBC=20 وAC=25. أوجد cos A بدقة ولأقرب جزء من مائة.",
+      "answer": "3/5≈0.60",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-68-Q37",
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند B، AB=15 وBC=20 وAC=25. أوجد sin A بدقة ولأقرب جزء من مائة.",
+      "answer": "4/5≈0.80",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-71-Q25",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند C، BC=10 وAC=24 وAB=26. أوجد sin A بدقة ولأقرب جزء من مائة.",
+      "answer": "5/13≈0.38",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-71-Q26",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند C، BC=10 وAC=24 وAB=26. أوجد tan B بدقة ولأقرب جزء من مائة.",
+      "answer": "12/5≈2.40",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-71-Q27",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند C، BC=10 وAC=24 وAB=26. أوجد sin B بدقة ولأقرب جزء من مائة.",
+      "answer": "12/13≈0.92",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-71-Q28",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند C، BC=10 وAC=24 وAB=26. أوجد cos A بدقة ولأقرب جزء من مائة.",
+      "answer": "12/13≈0.92",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-71-Q29",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند C، BC=10 وAC=24 وAB=26. أوجد tan A بدقة ولأقرب جزء من مائة.",
+      "answer": "5/12≈0.42",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-71-Q30",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث ABC قائم عند C، BC=10 وAC=24 وAB=26. أوجد cos B بدقة ولأقرب جزء من مائة.",
+      "answer": "5/13≈0.38",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-73-Q10",
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث VWX قائم عند W، WX=21 وVW=72 وVX=75. أوجد cos X بدقة ولأقرب جزء من مائة.",
+      "answer": "7/25≈0.28",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-73-Q11",
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث VWX قائم عند W، WX=21 وVW=72 وVX=75. أوجد tan X بدقة ولأقرب جزء من مائة.",
+      "answer": "24/7≈3.43",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-73-Q12",
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث VWX قائم عند W، WX=21 وVW=72 وVX=75. أوجد tan V بدقة ولأقرب جزء من مائة.",
+      "answer": "7/24≈0.29",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REVIEW-73-Q13",
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "نسبة مثلثية مع تحديد الرأس",
+      "prompt": "مثلث VWX قائم عند W، WX=21 وVW=72 وVX=75. أوجد sin V بدقة ولأقرب جزء من مائة.",
+      "answer": "7/25≈0.28",
+      "steps": [
+        "حدد المقابل والمجاور للزاوية المطلوبة ثم اقسم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+      ]
+    },
+    {
+      "id": "T1-REV-Q31",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
+      "prompt": "زاوية حادة 28°، طول المقابل=17. أوجد المجاور لأقرب جزء من عشرة.",
+      "answer": "32.0",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 28° واعزل الضلع المطلوب.",
+        "الطول المطلوب=32.0؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "T1-REV-Q32",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
+      "prompt": "زاوية حادة 43°، طول المقابل=29. أوجد الوتر لأقرب جزء من عشرة.",
+      "answer": "42.5",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 43° واعزل الضلع المطلوب.",
+        "الطول المطلوب=42.5؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "T1-STD-Q4",
+      "book": "T1",
+      "physicalPage": 76,
+      "printedPage": 63,
+      "topic": "إيجاد ضلع باستخدام النسبة المثلثية",
+      "prompt": "زاوية حادة 52°، طول الوتر=20. أوجد المجاور لأقرب جزء من عشرة.",
+      "answer": "12.3",
+      "steps": [
+        "اختر النسبة التي تصل الضلع المعلوم بالمطلوب.",
+        "استعمل sin أو cos أو tan عند 52° واعزل الضلع المطلوب.",
+        "الطول المطلوب=12.3؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded"
+      ]
+    },
+    {
+      "id": "T1-REV-Q33",
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "topic": "زاوية وقطر حوض",
+      "prompt": "حوض مستطيل طوله 7 أقدام وعرضه 4 أقدام. يراد وضع حافة قطرية؛ أوجد الزاوية مع الطول وطول القطر لأقرب عُشر.",
+      "answer": "29.7°؛ 8.1 قدم.",
+      "steps": [
+        "الزاوية=arctan(4/7)؛ القطر=√65."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.solve_from_varied_givens"
+      ]
+    },
+    {
+      "id": "T1-TEST-Q7",
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "إيجاد الزاوية بمعكوس النسبة",
+      "prompt": "زاوية حادة θ تحقق tan θ=70/24. أوجد θ لأقرب جزء من عشرة درجة.",
+      "answer": "71.1°",
+      "steps": [
+        "θ=arctan(70/24).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "T1-TEST-Q8",
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "topic": "إيجاد الزاوية بمعكوس النسبة",
+      "prompt": "زاوية حادة θ تحقق sin θ=35/57. أوجد θ لأقرب جزء من عشرة درجة.",
+      "answer": "37.9°",
+      "steps": [
+        "θ=arcsin(35/57).",
+        "اضبط الآلة على DEG ثم قرّب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
       ]
     }
   ],
@@ -5088,7 +5720,22 @@
       "printedPage": 37,
       "item": "E1",
       "group": "T1-E1",
-      "printedParts": []
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "requestedOutputs": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ]
     },
     {
       "book": "T1",
@@ -5096,7 +5743,15 @@
       "printedPage": 37,
       "item": "G1",
       "group": "T1-G1",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin of first angle",
+        "cos of first angle",
+        "tan of first angle",
+        "sin of second angle",
+        "cos of second angle",
+        "tan of second angle"
+      ]
     },
     {
       "book": "T1",
@@ -5120,7 +5775,11 @@
       "printedPage": 38,
       "item": "E3",
       "group": "T1-E3",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5144,7 +5803,11 @@
       "printedPage": 38,
       "item": "G3C",
       "group": "T1-G3C",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5176,7 +5839,12 @@
       "printedPage": 40,
       "item": "E5",
       "group": "T1-E5",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5184,7 +5852,12 @@
       "printedPage": 40,
       "item": "G5A",
       "group": "T1-G5A",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5192,7 +5865,12 @@
       "printedPage": 40,
       "item": "G5B",
       "group": "T1-G5B",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5200,7 +5878,12 @@
       "printedPage": 40,
       "item": "G5C",
       "group": "T1-G5C",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5320,7 +6003,12 @@
       "printedPage": 41,
       "item": "Q15",
       "group": "T1-Q15",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5328,7 +6016,15 @@
       "printedPage": 41,
       "item": "Q16",
       "group": "T1-Q16",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin of first angle",
+        "cos of first angle",
+        "tan of first angle",
+        "sin of second angle",
+        "cos of second angle",
+        "tan of second angle"
+      ]
     },
     {
       "book": "T1",
@@ -5336,7 +6032,15 @@
       "printedPage": 41,
       "item": "Q17",
       "group": "T1-Q17",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin of first angle",
+        "cos of first angle",
+        "tan of first angle",
+        "sin of second angle",
+        "cos of second angle",
+        "tan of second angle"
+      ]
     },
     {
       "book": "T1",
@@ -5344,7 +6048,15 @@
       "printedPage": 41,
       "item": "Q18",
       "group": "T1-Q18",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin of first angle",
+        "cos of first angle",
+        "tan of first angle",
+        "sin of second angle",
+        "cos of second angle",
+        "tan of second angle"
+      ]
     },
     {
       "book": "T1",
@@ -5352,7 +6064,15 @@
       "printedPage": 41,
       "item": "Q19",
       "group": "T1-Q19",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin of first angle",
+        "cos of first angle",
+        "tan of first angle",
+        "sin of second angle",
+        "cos of second angle",
+        "tan of second angle"
+      ]
     },
     {
       "book": "T1",
@@ -5360,7 +6080,15 @@
       "printedPage": 41,
       "item": "Q20",
       "group": "T1-Q20",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin of first angle",
+        "cos of first angle",
+        "tan of first angle",
+        "sin of second angle",
+        "cos of second angle",
+        "tan of second angle"
+      ]
     },
     {
       "book": "T1",
@@ -5368,7 +6096,15 @@
       "printedPage": 41,
       "item": "Q21",
       "group": "T1-Q21",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin of first angle",
+        "cos of first angle",
+        "tan of first angle",
+        "sin of second angle",
+        "cos of second angle",
+        "tan of second angle"
+      ]
     },
     {
       "book": "T1",
@@ -5536,7 +6272,12 @@
       "printedPage": 43,
       "item": "Q42",
       "group": "T1-Q42",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5544,7 +6285,12 @@
       "printedPage": 43,
       "item": "Q43",
       "group": "T1-Q43",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5552,7 +6298,12 @@
       "printedPage": 43,
       "item": "Q44",
       "group": "T1-Q44",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5560,7 +6311,12 @@
       "printedPage": 43,
       "item": "Q45",
       "group": "T1-Q45",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "T1",
@@ -5611,7 +6367,11 @@
       "printedPage": 43,
       "item": "Q51",
       "group": "T1-Q51",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5619,7 +6379,11 @@
       "printedPage": 43,
       "item": "Q52",
       "group": "T1-Q52",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5627,7 +6391,11 @@
       "printedPage": 43,
       "item": "Q53",
       "group": "T1-Q53",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5659,7 +6427,11 @@
       "printedPage": 44,
       "item": "Q57",
       "group": "T1-Q57",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5667,7 +6439,11 @@
       "printedPage": 44,
       "item": "Q58",
       "group": "T1-Q58",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5675,7 +6451,11 @@
       "printedPage": 44,
       "item": "Q59",
       "group": "T1-Q59",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5769,7 +6549,11 @@
       "printedPage": 45,
       "item": "Q70",
       "group": "T1-Q70",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5777,7 +6561,11 @@
       "printedPage": 45,
       "item": "Q71",
       "group": "T1-Q71",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5785,7 +6573,11 @@
       "printedPage": 45,
       "item": "Q72",
       "group": "T1-Q72",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5849,7 +6641,11 @@
       "printedPage": 45,
       "item": "Q80",
       "group": "T1-Q80",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5857,7 +6653,11 @@
       "printedPage": 45,
       "item": "Q81",
       "group": "T1-Q81",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5913,7 +6713,18 @@
       "printedPage": 46,
       "item": "RECIP-LAB",
       "group": "T1-RECIP-LAB",
-      "printedParts": []
+      "printedParts": [
+        "step1",
+        "step2",
+        "step3",
+        "step4"
+      ],
+      "requestedOutputs": [
+        "step1",
+        "step2",
+        "step3",
+        "step4"
+      ]
     },
     {
       "book": "T1",
@@ -5921,7 +6732,15 @@
       "printedPage": 46,
       "item": "RECIP-Q1",
       "group": "T1-RECIP-Q1",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "T1",
@@ -5929,7 +6748,11 @@
       "printedPage": 46,
       "item": "RECIP-Q2",
       "group": "T1-RECIP-Q2",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
     },
     {
       "book": "T1",
@@ -5937,7 +6760,15 @@
       "printedPage": 46,
       "item": "RECIP-Q3",
       "group": "T1-RECIP-Q3",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "T1",
@@ -5977,7 +6808,12 @@
       "printedPage": 47,
       "item": "MID-Q21",
       "group": "T1-MID-Q21",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "missing side 1 or angle",
+        "missing side 2 or angle",
+        "remaining angle or side"
+      ]
     },
     {
       "book": "M1",
@@ -6153,7 +6989,15 @@
       "printedPage": 145,
       "item": "Q1",
       "group": "M1-Q1",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6161,7 +7005,15 @@
       "printedPage": 145,
       "item": "Q2",
       "group": "M1-Q2",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6169,7 +7021,15 @@
       "printedPage": 145,
       "item": "Q3",
       "group": "M1-Q3",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6177,7 +7037,15 @@
       "printedPage": 145,
       "item": "Q4",
       "group": "M1-Q4",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6185,7 +7053,15 @@
       "printedPage": 145,
       "item": "Q5",
       "group": "M1-Q5",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6193,7 +7069,15 @@
       "printedPage": 145,
       "item": "Q6",
       "group": "M1-Q6",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6201,7 +7085,15 @@
       "printedPage": 145,
       "item": "Q7",
       "group": "M1-Q7",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6209,7 +7101,15 @@
       "printedPage": 145,
       "item": "Q8",
       "group": "M1-Q8",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M1",
@@ -6217,7 +7117,14 @@
       "printedPage": 145,
       "item": "Q9",
       "group": "M1-Q9",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6225,7 +7132,14 @@
       "printedPage": 145,
       "item": "Q10",
       "group": "M1-Q10",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6233,7 +7147,14 @@
       "printedPage": 145,
       "item": "Q11",
       "group": "M1-Q11",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6241,7 +7162,14 @@
       "printedPage": 145,
       "item": "Q12",
       "group": "M1-Q12",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6249,7 +7177,14 @@
       "printedPage": 145,
       "item": "Q13",
       "group": "M1-Q13",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6257,7 +7192,14 @@
       "printedPage": 145,
       "item": "Q14",
       "group": "M1-Q14",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6265,7 +7207,14 @@
       "printedPage": 145,
       "item": "Q15",
       "group": "M1-Q15",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6273,7 +7222,14 @@
       "printedPage": 145,
       "item": "Q16",
       "group": "M1-Q16",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6281,7 +7237,14 @@
       "printedPage": 145,
       "item": "Q17",
       "group": "M1-Q17",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6289,7 +7252,14 @@
       "printedPage": 145,
       "item": "Q18",
       "group": "M1-Q18",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M1",
@@ -6885,7 +7855,7 @@
     {
       "book": "G3",
       "physicalPage": 93,
-      "printedPage": 650,
+      "printedPage": 649,
       "item": "E1",
       "group": "M1-E1",
       "printedParts": []
@@ -6893,7 +7863,7 @@
     {
       "book": "G3",
       "physicalPage": 93,
-      "printedPage": 650,
+      "printedPage": 649,
       "item": "G1",
       "group": "T1-G1",
       "printedParts": []
@@ -6901,7 +7871,7 @@
     {
       "book": "G3",
       "physicalPage": 94,
-      "printedPage": 651,
+      "printedPage": 650,
       "item": "E2",
       "group": "M1-E2",
       "printedParts": []
@@ -6909,7 +7879,7 @@
     {
       "book": "G3",
       "physicalPage": 94,
-      "printedPage": 651,
+      "printedPage": 650,
       "item": "G2",
       "group": "M1-Q11",
       "printedParts": []
@@ -6917,7 +7887,7 @@
     {
       "book": "G3",
       "physicalPage": 95,
-      "printedPage": 652,
+      "printedPage": 651,
       "item": "E3",
       "group": "M1-E3",
       "printedParts": []
@@ -6925,7 +7895,7 @@
     {
       "book": "G3",
       "physicalPage": 95,
-      "printedPage": 652,
+      "printedPage": 651,
       "item": "G3A",
       "group": "T1-G3A",
       "printedParts": []
@@ -6933,7 +7903,7 @@
     {
       "book": "G3",
       "physicalPage": 95,
-      "printedPage": 652,
+      "printedPage": 651,
       "item": "G3B",
       "group": "M1-Q5",
       "printedParts": []
@@ -6941,7 +7911,7 @@
     {
       "book": "G3",
       "physicalPage": 95,
-      "printedPage": 652,
+      "printedPage": 651,
       "item": "E4",
       "group": "M1-E6",
       "printedParts": []
@@ -6949,7 +7919,7 @@
     {
       "book": "G3",
       "physicalPage": 95,
-      "printedPage": 652,
+      "printedPage": 651,
       "item": "G4",
       "group": "M1-G4",
       "printedParts": []
@@ -6957,7 +7927,7 @@
     {
       "book": "G3",
       "physicalPage": 96,
-      "printedPage": 653,
+      "printedPage": 652,
       "item": "E5a",
       "group": "M1-E5",
       "printedParts": []
@@ -6965,7 +7935,7 @@
     {
       "book": "G3",
       "physicalPage": 96,
-      "printedPage": 653,
+      "printedPage": 652,
       "item": "E5b",
       "group": "M1-G5B",
       "printedParts": []
@@ -6973,7 +7943,7 @@
     {
       "book": "G3",
       "physicalPage": 96,
-      "printedPage": 653,
+      "printedPage": 652,
       "item": "G5A",
       "group": "M1-G5A",
       "printedParts": []
@@ -6981,7 +7951,7 @@
     {
       "book": "G3",
       "physicalPage": 96,
-      "printedPage": 653,
+      "printedPage": 652,
       "item": "G5B",
       "group": "M1-Q31",
       "printedParts": []
@@ -6989,7 +7959,7 @@
     {
       "book": "G3",
       "physicalPage": 97,
-      "printedPage": 654,
+      "printedPage": 653,
       "item": "E6a",
       "group": "M1-E4",
       "printedParts": []
@@ -6997,7 +7967,7 @@
     {
       "book": "G3",
       "physicalPage": 97,
-      "printedPage": 654,
+      "printedPage": 653,
       "item": "E6b",
       "group": "M1-Q42",
       "printedParts": []
@@ -7005,7 +7975,7 @@
     {
       "book": "G3",
       "physicalPage": 97,
-      "printedPage": 654,
+      "printedPage": 653,
       "item": "G6A",
       "group": "M1-Q42",
       "printedParts": []
@@ -7013,7 +7983,7 @@
     {
       "book": "G3",
       "physicalPage": 97,
-      "printedPage": 654,
+      "printedPage": 653,
       "item": "G6B",
       "group": "M1-Q41",
       "printedParts": []
@@ -7021,7 +7991,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q1",
       "group": "M1-Q1",
       "printedParts": []
@@ -7029,7 +7999,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q2",
       "group": "M1-Q3",
       "printedParts": []
@@ -7037,7 +8007,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q3",
       "group": "GEN-Q3",
       "printedParts": []
@@ -7045,7 +8015,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q4",
       "group": "GEN-Q4",
       "printedParts": []
@@ -7053,7 +8023,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q5",
       "group": "M1-Q23",
       "printedParts": []
@@ -7061,7 +8031,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q6",
       "group": "M1-Q20",
       "printedParts": []
@@ -7069,7 +8039,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q7",
       "group": "M1-Q22",
       "printedParts": []
@@ -7077,7 +8047,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q8",
       "group": "M1-Q31",
       "printedParts": []
@@ -7085,7 +8055,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q9",
       "group": "M1-Q32",
       "printedParts": []
@@ -7093,7 +8063,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q10",
       "group": "M1-Q33",
       "printedParts": []
@@ -7101,7 +8071,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q11",
       "group": "GEN-Q11",
       "printedParts": []
@@ -7109,7 +8079,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q12",
       "group": "GEN-Q12",
       "printedParts": []
@@ -7117,7 +8087,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q13",
       "group": "M1-Q4",
       "printedParts": []
@@ -7125,7 +8095,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q14",
       "group": "M1-Q5",
       "printedParts": []
@@ -7133,7 +8103,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q15",
       "group": "M1-Q6",
       "printedParts": []
@@ -7141,7 +8111,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q16",
       "group": "M1-Q8",
       "printedParts": []
@@ -7149,7 +8119,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q17",
       "group": "GEN-Q17",
       "printedParts": []
@@ -7157,7 +8127,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q18",
       "group": "GEN-Q18",
       "printedParts": []
@@ -7165,7 +8135,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q19",
       "group": "GEN-Q19",
       "printedParts": []
@@ -7173,7 +8143,7 @@
     {
       "book": "G3",
       "physicalPage": 98,
-      "printedPage": 655,
+      "printedPage": 654,
       "item": "Q20",
       "group": "GEN-Q20",
       "printedParts": []
@@ -7181,7 +8151,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q21",
       "group": "GEN-Q21",
       "printedParts": []
@@ -7189,7 +8159,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q22",
       "group": "GEN-Q22",
       "printedParts": []
@@ -7197,7 +8167,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q23",
       "group": "GEN-Q23",
       "printedParts": []
@@ -7205,7 +8175,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q24",
       "group": "GEN-Q24",
       "printedParts": []
@@ -7213,7 +8183,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q25",
       "group": "GEN-Q25",
       "printedParts": []
@@ -7221,7 +8191,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q26",
       "group": "GEN-Q26",
       "printedParts": []
@@ -7229,7 +8199,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q27",
       "group": "GEN-Q27",
       "printedParts": []
@@ -7237,7 +8207,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q28",
       "group": "GEN-Q28",
       "printedParts": []
@@ -7245,7 +8215,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q29",
       "group": "M1-Q31",
       "printedParts": []
@@ -7253,7 +8223,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q30",
       "group": "M1-Q35",
       "printedParts": []
@@ -7261,7 +8231,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q31",
       "group": "M1-Q34",
       "printedParts": []
@@ -7269,7 +8239,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q32",
       "group": "M1-Q32",
       "printedParts": []
@@ -7277,7 +8247,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q33",
       "group": "M1-Q36",
       "printedParts": []
@@ -7285,7 +8255,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q34",
       "group": "M1-Q33",
       "printedParts": []
@@ -7293,7 +8263,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q35",
       "group": "GEN-Q35",
       "printedParts": []
@@ -7301,7 +8271,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q36",
       "group": "GEN-Q36",
       "printedParts": []
@@ -7309,7 +8279,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q37",
       "group": "GEN-Q37",
       "printedParts": []
@@ -7317,7 +8287,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q38",
       "group": "GEN-Q38",
       "printedParts": []
@@ -7325,7 +8295,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q39",
       "group": "GEN-Q39",
       "printedParts": []
@@ -7333,7 +8303,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q40",
       "group": "G3-Q40",
       "printedParts": []
@@ -7341,7 +8311,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q41",
       "group": "G3-Q41",
       "printedParts": []
@@ -7349,7 +8319,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q42",
       "group": "G3-Q42",
       "printedParts": []
@@ -7357,7 +8327,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q43",
       "group": "G3-Q43",
       "printedParts": []
@@ -7365,7 +8335,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q44",
       "group": "G3-Q44",
       "printedParts": []
@@ -7373,7 +8343,7 @@
     {
       "book": "G3",
       "physicalPage": 99,
-      "printedPage": 656,
+      "printedPage": 655,
       "item": "Q45",
       "group": "G3-Q45",
       "printedParts": []
@@ -7381,7 +8351,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q46",
       "group": "GEN-Q46",
       "printedParts": [
@@ -7393,7 +8363,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q47",
       "group": "GEN-Q47",
       "printedParts": []
@@ -7401,7 +8371,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q48",
       "group": "GEN-Q48",
       "printedParts": [
@@ -7412,7 +8382,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q49",
       "group": "GEN-Q49",
       "printedParts": [
@@ -7423,7 +8393,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q50",
       "group": "GEN-Q50",
       "printedParts": []
@@ -7431,7 +8401,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q51",
       "group": "GEN-Q51",
       "printedParts": []
@@ -7439,7 +8409,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q52",
       "group": "GEN-Q52",
       "printedParts": []
@@ -7447,7 +8417,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q53",
       "group": "GEN-Q53",
       "printedParts": []
@@ -7455,7 +8425,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q54",
       "group": "GEN-Q54",
       "printedParts": []
@@ -7463,7 +8433,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q55",
       "group": "GEN-Q55",
       "printedParts": []
@@ -7471,7 +8441,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q56",
       "group": "GEN-Q56",
       "printedParts": []
@@ -7479,7 +8449,7 @@
     {
       "book": "G3",
       "physicalPage": 100,
-      "printedPage": 657,
+      "printedPage": 656,
       "item": "Q57",
       "group": "GEN-Q57",
       "printedParts": []
@@ -7658,7 +8628,15 @@
       "printedPage": 145,
       "item": "Q1",
       "group": "M1-Q1",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7666,7 +8644,15 @@
       "printedPage": 145,
       "item": "Q2",
       "group": "M1-Q2",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7674,7 +8660,15 @@
       "printedPage": 145,
       "item": "Q3",
       "group": "M1-Q3",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7682,7 +8676,15 @@
       "printedPage": 145,
       "item": "Q4",
       "group": "M1-Q4",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7690,7 +8692,15 @@
       "printedPage": 145,
       "item": "Q5",
       "group": "M1-Q5",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7698,7 +8708,15 @@
       "printedPage": 145,
       "item": "Q6",
       "group": "M1-Q6",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7706,7 +8724,15 @@
       "printedPage": 145,
       "item": "Q7",
       "group": "M1-Q7",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7714,7 +8740,15 @@
       "printedPage": 145,
       "item": "Q8",
       "group": "M1-Q8",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
     },
     {
       "book": "M4",
@@ -7722,7 +8756,14 @@
       "printedPage": 145,
       "item": "Q9",
       "group": "M1-Q9",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7730,7 +8771,14 @@
       "printedPage": 145,
       "item": "Q10",
       "group": "M1-Q10",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7738,7 +8786,14 @@
       "printedPage": 145,
       "item": "Q11",
       "group": "M1-Q11",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7746,7 +8801,14 @@
       "printedPage": 145,
       "item": "Q12",
       "group": "M1-Q12",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7754,7 +8816,14 @@
       "printedPage": 145,
       "item": "Q13",
       "group": "M1-Q13",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7762,7 +8831,14 @@
       "printedPage": 145,
       "item": "Q14",
       "group": "M1-Q14",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7770,7 +8846,14 @@
       "printedPage": 145,
       "item": "Q15",
       "group": "M1-Q15",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7778,7 +8861,14 @@
       "printedPage": 145,
       "item": "Q16",
       "group": "M1-Q16",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7786,7 +8876,14 @@
       "printedPage": 145,
       "item": "Q17",
       "group": "M1-Q17",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -7794,7 +8891,14 @@
       "printedPage": 145,
       "item": "Q18",
       "group": "M1-Q18",
-      "printedParts": []
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
     },
     {
       "book": "M4",
@@ -9056,7 +10160,7 @@
     {
       "book": "G3",
       "physicalPage": 101,
-      "printedPage": 658,
+      "printedPage": 657,
       "item": "Q61",
       "group": "GEN-REVIEW-Q61",
       "printedParts": []
@@ -9068,6 +10172,704 @@
       "item": "Q61",
       "group": "GEN-REVIEW-Q61",
       "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 229,
+      "printedPage": 210,
+      "item": "VOC-Q1",
+      "group": "ADV-STUDY-V1",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 229,
+      "printedPage": 210,
+      "item": "VOC-Q1",
+      "group": "ADV-STUDY-V1",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 229,
+      "printedPage": 210,
+      "item": "VOC-Q2",
+      "group": "ADV-STUDY-V2",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 229,
+      "printedPage": 210,
+      "item": "VOC-Q2",
+      "group": "ADV-STUDY-V2",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "REV-E1",
+      "group": "T1-G3A",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "REV-E1",
+      "group": "T1-G3A",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "STUDY-Q11",
+      "group": "ADV-STUDY-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "Q11",
+      "group": "ADV-STUDY-Q11",
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "STUDY-Q12",
+      "group": "ADV-STUDY-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "Q12",
+      "group": "ADV-STUDY-Q12",
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "STUDY-Q13",
+      "group": "ADV-STUDY-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "Q13",
+      "group": "ADV-STUDY-Q13",
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "STUDY-Q14",
+      "group": "ADV-STUDY-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "Q14",
+      "group": "ADV-STUDY-Q14",
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q1",
+      "group": "ADV-TEST-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "Q1",
+      "group": "ADV-TEST-Q1",
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q2",
+      "group": "ADV-TEST-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "Q2",
+      "group": "ADV-TEST-Q2",
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "STUDY-Q15",
+      "group": "ADV-STUDY-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "Q15",
+      "group": "ADV-STUDY-Q15",
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "STUDY-Q16",
+      "group": "ADV-STUDY-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 230,
+      "printedPage": 211,
+      "item": "Q16",
+      "group": "ADV-STUDY-Q16",
+      "printedParts": [],
+      "requestedOutputs": [
+        "remaining ratio 1",
+        "remaining ratio 2",
+        "remaining ratio 3",
+        "remaining ratio 4",
+        "remaining ratio 5"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q3",
+      "group": "ADV-TEST-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "Q3",
+      "group": "ADV-TEST-Q3",
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "TEST-Q4",
+      "group": "ADV-TEST-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 234,
+      "printedPage": 215,
+      "item": "Q4",
+      "group": "ADV-TEST-Q4",
+      "printedParts": [],
+      "requestedOutputs": [
+        "sin",
+        "cos",
+        "tan",
+        "csc",
+        "sec",
+        "cot"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 163,
+      "printedPage": 719,
+      "item": "VOC-Q5",
+      "group": "GEN-STUDY-V5",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 74,
+      "printedPage": 767,
+      "item": "VOC-Q5",
+      "group": "GEN-STUDY-V5",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-E1",
+      "group": "GEN-Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-E1",
+      "group": "GEN-Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-Q7",
+      "group": "GEN-Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-Q7",
+      "group": "GEN-Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-Q8",
+      "group": "GEN-Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-Q8",
+      "group": "GEN-Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-Q9",
+      "group": "GEN-Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-Q9",
+      "group": "GEN-Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-Q10",
+      "group": "T1-G5B",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-Q10",
+      "group": "T1-G5B",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-Q11",
+      "group": "M1-E8a",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-Q11",
+      "group": "M1-E8a",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 164,
+      "printedPage": 720,
+      "item": "REV-Q12",
+      "group": "GEN-Q53",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 75,
+      "printedPage": 768,
+      "item": "REV-Q12",
+      "group": "GEN-Q53",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q1",
+      "group": "M1-E8a",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q1",
+      "group": "M1-E8a",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q2",
+      "group": "GEN-Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q2",
+      "group": "GEN-Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q3",
+      "group": "GEN-Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q3",
+      "group": "GEN-Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 169,
+      "printedPage": 725,
+      "item": "TEST-Q4",
+      "group": "GEN-Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 80,
+      "printedPage": 773,
+      "item": "TEST-Q4",
+      "group": "GEN-Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 171,
+      "printedPage": 727,
+      "item": "STD-Q2",
+      "group": "GEN-TEST-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 82,
+      "printedPage": 775,
+      "item": "STD-Q2",
+      "group": "GEN-TEST-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 172,
+      "printedPage": 728,
+      "item": "STD-Q1",
+      "group": "GEN-TEST-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "G5",
+      "physicalPage": 83,
+      "printedPage": 776,
+      "item": "STD-Q1",
+      "group": "GEN-TEST-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "item": "REVIEW-Q32",
+      "group": "T1-REVIEW-68-Q32",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "item": "REVIEW-Q33",
+      "group": "T1-REVIEW-68-Q33",
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "item": "REVIEW-Q34",
+      "group": "T1-REVIEW-68-Q34",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "item": "REVIEW-Q35",
+      "group": "T1-REVIEW-68-Q35",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "item": "REVIEW-Q36",
+      "group": "T1-REVIEW-68-Q36",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 68,
+      "printedPage": 55,
+      "item": "REVIEW-Q37",
+      "group": "T1-REVIEW-68-Q37",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-Q25",
+      "group": "T1-REVIEW-71-Q25",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-Q26",
+      "group": "T1-REVIEW-71-Q26",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-Q27",
+      "group": "T1-REVIEW-71-Q27",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-Q28",
+      "group": "T1-REVIEW-71-Q28",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-Q29",
+      "group": "T1-REVIEW-71-Q29",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-Q30",
+      "group": "T1-REVIEW-71-Q30",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "REVIEW-Q10",
+      "group": "T1-REVIEW-73-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "REVIEW-Q11",
+      "group": "T1-REVIEW-73-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "REVIEW-Q12",
+      "group": "T1-REVIEW-73-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "REVIEW-Q13",
+      "group": "T1-REVIEW-73-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REV-Q31",
+      "group": "T1-REV-Q31",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REV-Q32",
+      "group": "T1-REV-Q32",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 76,
+      "printedPage": 63,
+      "item": "STD-Q4",
+      "group": "T1-STD-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-Q33",
+      "group": "T1-REV-Q33",
+      "printedParts": [],
+      "requestedOutputs": [
+        "first requested value",
+        "second requested value"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q7",
+      "group": "T1-TEST-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 73,
+      "printedPage": 60,
+      "item": "TEST-Q8",
+      "group": "T1-TEST-Q8",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 71,
+      "printedPage": 58,
+      "item": "REVIEW-E4",
+      "group": "T1-E1",
+      "printedParts": []
     }
   ],
   "sourceVisualDraft": [
@@ -9075,686 +10877,728 @@
       "group": "ADV-REVIEW-Q102",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/147"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/143"
       ]
     },
     {
       "group": "ADV-REVIEW-Q103",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/148"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/144"
       ]
     },
     {
       "group": "ADV-REVIEW-Q104",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/145"
       ]
     },
     {
       "group": "ADV-REVIEW-Q105",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/150"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/146"
+      ]
+    },
+    {
+      "group": "ADV-STUDY-Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/161"
+      ]
+    },
+    {
+      "group": "ADV-STUDY-Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/162"
+      ]
+    },
+    {
+      "group": "ADV-STUDY-Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/163"
+      ]
+    },
+    {
+      "group": "ADV-STUDY-Q14",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/164"
+      ]
+    },
+    {
+      "group": "ADV-TEST-Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/165"
+      ]
+    },
+    {
+      "group": "ADV-TEST-Q2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/166"
       ]
     },
     {
       "group": "COOLDOWN-1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/102"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/98"
       ]
     },
     {
       "group": "COOLDOWN-2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/103"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/99"
       ]
     },
     {
       "group": "COOLDOWN-3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/104"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/100"
       ]
     },
     {
       "group": "GEN-Q11",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/122"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/118"
       ]
     },
     {
       "group": "GEN-Q12",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/123"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/119"
       ]
     },
     {
       "group": "GEN-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/118"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/114"
       ]
     },
     {
       "group": "GEN-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/119"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/115"
       ]
     },
     {
       "group": "GEN-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/120"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/116"
       ]
     },
     {
       "group": "GEN-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/121"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/117"
       ]
     },
     {
       "group": "GEN-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/124"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/120"
       ]
     },
     {
       "group": "GEN-Q22",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/125"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/121"
       ]
     },
     {
       "group": "GEN-Q23",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/126"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/122"
       ]
     },
     {
       "group": "GEN-Q24",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/127"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/123"
       ]
     },
     {
       "group": "GEN-Q25",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/128"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/124"
       ]
     },
     {
       "group": "GEN-Q26",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/129"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/125"
       ]
     },
     {
       "group": "GEN-Q27",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/130"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/126"
       ]
     },
     {
       "group": "GEN-Q28",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/131"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/127"
       ]
     },
     {
       "group": "GEN-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/116"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/112"
       ]
     },
     {
       "group": "GEN-Q35",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/132"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/128"
       ]
     },
     {
       "group": "GEN-Q36",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/133"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/129"
       ]
     },
     {
       "group": "GEN-Q37",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/147"
       ]
     },
     {
       "group": "GEN-Q38",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/148"
       ]
     },
     {
       "group": "GEN-Q39",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/153"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/149"
       ]
     },
     {
       "group": "GEN-Q4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/117"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/113"
       ]
     },
     {
       "group": "GEN-Q50",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/154"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/150"
       ]
     },
     {
       "group": "GEN-Q51",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/155"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/151"
       ]
     },
     {
       "group": "GEN-Q52",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/156"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/152"
       ]
     },
     {
       "group": "GEN-Q53",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/157"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/153"
       ]
     },
     {
       "group": "GEN-REVIEW-Q61",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/158"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/154"
       ]
     },
     {
       "group": "M1-E1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/51"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
       ]
     },
     {
       "group": "M1-E2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/54"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/50"
       ]
     },
     {
       "group": "M1-E3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/56"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/52"
       ]
     },
     {
       "group": "M1-E4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/59"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/55"
       ]
     },
     {
       "group": "M1-E8a",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/62"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/58"
       ]
     },
     {
       "group": "M1-E8b",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/59"
       ]
     },
     {
       "group": "M1-G1A",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/52"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
       ]
     },
     {
       "group": "M1-G1B",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/53"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
       ]
     },
     {
       "group": "M1-G2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/55"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/51"
       ]
     },
     {
       "group": "M1-G3A",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/57"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/53"
       ]
     },
     {
       "group": "M1-G3B",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/58"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/54"
       ]
     },
     {
       "group": "M1-G4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/60"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/56"
       ]
     },
     {
       "group": "M1-G6",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/61"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/57"
       ]
     },
     {
       "group": "M1-G8A",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/64"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/60"
       ]
     },
     {
       "group": "M1-G8B",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/65"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/61"
       ]
     },
     {
       "group": "M1-Q1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/66"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/62"
       ]
     },
     {
       "group": "M1-Q10",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/75"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/71"
       ]
     },
     {
       "group": "M1-Q11",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/76"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/72"
       ]
     },
     {
       "group": "M1-Q12",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/77"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/73"
       ]
     },
     {
       "group": "M1-Q13",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/78"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/74"
       ]
     },
     {
       "group": "M1-Q14",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/79"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/75"
       ]
     },
     {
       "group": "M1-Q15",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/80"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/76"
       ]
     },
     {
       "group": "M1-Q16",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/81"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/77"
       ]
     },
     {
       "group": "M1-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/82"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/78"
       ]
     },
     {
       "group": "M1-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/83"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/79"
       ]
     },
     {
       "group": "M1-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/84"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/80"
       ]
     },
     {
       "group": "M1-Q2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/67"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/63"
       ]
     },
     {
       "group": "M1-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/85"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/81"
       ]
     },
     {
       "group": "M1-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/86"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/82"
       ]
     },
     {
       "group": "M1-Q22",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/87"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/83"
       ]
     },
     {
       "group": "M1-Q23",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/88"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/84"
       ]
     },
     {
       "group": "M1-Q24",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/89"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/85"
       ]
     },
     {
       "group": "M1-Q25",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/90"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/86"
       ]
     },
     {
       "group": "M1-Q26",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/91"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/87"
       ]
     },
     {
       "group": "M1-Q27",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/134"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/130"
       ]
     },
     {
       "group": "M1-Q28",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/135"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/131"
       ]
     },
     {
       "group": "M1-Q29",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/136"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/132"
       ]
     },
     {
       "group": "M1-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/68"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/64"
       ]
     },
     {
       "group": "M1-Q30",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/137"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/133"
       ]
     },
     {
       "group": "M1-Q39",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/138"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/134"
       ]
     },
     {
       "group": "M1-Q4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/69"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/65"
       ]
     },
     {
       "group": "M1-Q40",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/140"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/136"
       ]
     },
     {
       "group": "M1-Q41",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/139"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/135"
       ]
     },
     {
       "group": "M1-Q42",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/141"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/137"
       ]
     },
     {
       "group": "M1-Q43",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/142"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/138"
       ]
     },
     {
       "group": "M1-Q44",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/143"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/139"
       ]
     },
     {
       "group": "M1-Q45",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/144"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/140"
       ]
     },
     {
       "group": "M1-Q46",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/145"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/141"
       ]
     },
     {
       "group": "M1-Q47",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/92"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/88"
       ]
     },
     {
       "group": "M1-Q48",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/93"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/89"
       ]
     },
     {
       "group": "M1-Q49",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/94"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/90"
       ]
     },
     {
       "group": "M1-Q5",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/70"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/66"
       ]
     },
     {
       "group": "M1-Q50",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/95"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/91"
       ]
     },
     {
       "group": "M1-Q51",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/96"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/92"
       ]
     },
     {
       "group": "M1-Q52",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/97"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/93"
       ]
     },
     {
       "group": "M1-Q53",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/98"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/94"
       ]
     },
     {
       "group": "M1-Q54",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/99"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/95"
       ]
     },
     {
       "group": "M1-Q6",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/71"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/67"
       ]
     },
     {
       "group": "M1-Q7",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/72"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/68"
       ]
     },
     {
       "group": "M1-Q71",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/146"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/142"
       ]
     },
     {
       "group": "M1-Q72",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/100"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/96"
       ]
     },
     {
       "group": "M1-Q73",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/101"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/97"
       ]
     },
     {
       "group": "M1-Q8",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/73"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/69"
       ]
     },
     {
       "group": "M1-Q9",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/74"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/70"
       ]
     },
     {
       "group": "T1-E1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/105"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/101"
       ]
     },
     {
@@ -9775,7 +11619,7 @@
       "group": "T1-G1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/106"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/102"
       ]
     },
     {
@@ -9817,7 +11661,7 @@
       "group": "T1-G5C",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/155"
       ]
     },
     {
@@ -9838,350 +11682,385 @@
       "group": "T1-MID-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
       ]
     },
     {
       "group": "T1-MID-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
       ]
     },
     {
       "group": "T1-MID-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
       ]
     },
     {
       "group": "T1-MID-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
       ]
     },
     {
       "group": "T1-MID-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/50"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
       ]
     },
     {
       "group": "T1-Q1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
       ]
     },
     {
       "group": "T1-Q10",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
       ]
     },
     {
       "group": "T1-Q11",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
       ]
     },
     {
       "group": "T1-Q15",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
       ]
     },
     {
       "group": "T1-Q16",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/107"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/103"
       ]
     },
     {
       "group": "T1-Q17",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/108"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/104"
       ]
     },
     {
       "group": "T1-Q18",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/109"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/105"
       ]
     },
     {
       "group": "T1-Q19",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/110"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/106"
       ]
     },
     {
       "group": "T1-Q2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
       ]
     },
     {
       "group": "T1-Q20",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/111"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/107"
       ]
     },
     {
       "group": "T1-Q21",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/112"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/108"
       ]
     },
     {
       "group": "T1-Q28",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
       ]
     },
     {
       "group": "T1-Q29",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
       ]
     },
     {
       "group": "T1-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
       ]
     },
     {
       "group": "T1-Q30",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
       ]
     },
     {
       "group": "T1-Q31",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
       ]
     },
     {
       "group": "T1-Q32",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
       ]
     },
     {
       "group": "T1-Q33",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
       ]
     },
     {
       "group": "T1-Q34",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/113"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/109"
       ]
     },
     {
       "group": "T1-Q35",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/114"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/110"
       ]
     },
     {
       "group": "T1-Q4",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
       ]
     },
     {
       "group": "T1-Q42",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
       ]
     },
     {
       "group": "T1-Q43",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
       ]
     },
     {
       "group": "T1-Q44",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
       ]
     },
     {
       "group": "T1-Q45",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "T1-Q46",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/156"
       ]
     },
     {
       "group": "T1-Q47",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
       ]
     },
     {
       "group": "T1-Q48",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
       ]
     },
     {
       "group": "T1-Q49",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
       ]
     },
     {
       "group": "T1-Q5",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
       ]
     },
     {
       "group": "T1-Q51",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
       ]
     },
     {
       "group": "T1-Q52",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
       ]
     },
     {
       "group": "T1-Q53",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/115"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/111"
       ]
     },
     {
       "group": "T1-Q54",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
       ]
     },
     {
       "group": "T1-Q55",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
       ]
     },
     {
       "group": "T1-Q6",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "T1-Q62",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/157"
       ]
     },
     {
       "group": "T1-Q66",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
       ]
     },
     {
       "group": "T1-Q70",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/158"
       ]
     },
     {
       "group": "T1-Q71",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/159"
       ]
     },
     {
       "group": "T1-Q72",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/160"
       ]
     },
     {
       "group": "T1-Q8",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
       ]
     },
     {
       "group": "T1-Q9",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
       ]
     },
     {
       "group": "T1-RECIP-LAB",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
       ]
     },
     {
       "group": "T1-RECIP-Q1",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
       ]
     },
     {
       "group": "T1-RECIP-Q2",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
       ]
     },
     {
       "group": "T1-RECIP-Q3",
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
-        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "T1-REV-Q31",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/167"
+      ]
+    },
+    {
+      "group": "T1-REV-Q32",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/168"
+      ]
+    },
+    {
+      "group": "T1-STD-Q4",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/169"
       ]
     }
   ],
@@ -10193,7 +12072,7 @@
     "Reconcile all printed subparts, visual correspondence, rounding targets and family routing. Run no .NET tests during A–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l04-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "ac0f6ed614a59ecc0fdf3c34ea83c425e4f8b111a16b09c51f2918012f557a6b",
+  "canonicalBodySha256": "8292793257387a873d6e9161666396af9bc3310de44822bba8651c8d1bceb847",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [

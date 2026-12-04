@@ -17,11 +17,11 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private const string PyBox=PyPrefix+"box_vertices_3d";
     private const string GmSight=GmPrefix+"indirect_right_angle_height",GmLeg=GmPrefix+"projection_from_leg_and_segment",GmAlgebra=GmPrefix+"geometric_mean_algebra",GmRadPair=GmPrefix+"radical_pair_geometric_mean",GmPolySides=GmPrefix+"regular_polygon_sides_from_angle";
     private static bool GmExtra(string? f)=>f is GmSight or GmLeg or GmAlgebra or GmRadPair or GmPolySides;
-    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox || GmExtra(f) || PyExtraSupports(f) || SpSupports(f) || RtSupports(f);
+    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox || GmExtra(f) || PyExtraSupports(f) || SpSupports(f) || G11RtSupports(f);
     private static bool GeomValid(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomSupports(f))return false;
-        if(RtSupports(f))return RtValid(p);
+        if(G11RtSupports(f))return G11RtValid(p);
         if(SpSupports(f))return SpValid(p);
         if(PyExtraSupports(f))return PyExtraValid(f,p);
         if(f==GmExact||f==GmAltitude||GmExtra(f))
@@ -75,7 +75,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
         const string exact=" \u0627\u0643\u062a\u0628 \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 (\u0639\u062f\u062f \u0623\u0648 \u0643\u0633\u0631 \u0623\u0648 \u062c\u0630\u0631 \u0645\u062b\u0644 2\u221a3/5)\u060c \u062f\u0648\u0646 \u062a\u0642\u0631\u064a\u0628.";
-        if(RtSupports(f))return RtPrompt(f,p);
+        if(G11RtSupports(f))return G11RtPrompt(f,p);
         if(SpSupports(f))return SpPrompt(f,p);
         if(PyExtraSupports(f))return PyExtraPrompt(f,p);
         if(GmExtra(f))return GmExtraPrompt(f,p)+exact;
@@ -104,7 +104,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static Item GeomBuild(string f,Random random)
     {
         Dictionary<string,int> p;
-        if(RtSupports(f))p=new(){{"a",random.Next(2,21)},{"b",random.Next(2,21)},{"m",random.Next(0,6)},{"t",random.Next(16,75)}};
+        if(G11RtSupports(f))p=new(){{"a",random.Next(2,21)},{"b",random.Next(2,21)},{"m",random.Next(0,6)},{"t",random.Next(16,75)}};
         else if(SpSupports(f))p=new(){{"a",random.Next(2,21)},{"b",random.Next(2,10)},{"s",random.Next(1,5)},{"m",random.Next(0,6)}};
         else if(PyExtraSupports(f))p=PyExtraParameters(f,random);
         else if(f==GmExact||f==GmAltitude||GmExtra(f))
@@ -121,7 +121,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomSolve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomValid(f,p))throw new InvalidOperationException("Invalid bounded geometry parameters.");
-        if(RtSupports(f))return RtSolve(f,p);
+        if(G11RtSupports(f))return G11RtSolve(f,p);
         if(SpSupports(f))return SpSolve(f,p);
         if(PyExtraSupports(f))return PyExtraSolve(f,p);
         if(GmExtra(f))return GmExtraSolve(f,p);
@@ -145,7 +145,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool GeomVerify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
         if(!GeomValid(f,p)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
-        if(RtSupports(f))return RtVerify(f,p,raw);
+        if(G11RtSupports(f))return G11RtVerify(f,p,raw);
         if(SpSupports(f))return SpVerify(f,p,raw);
         if(PyExtraSupports(f))return PyExtraVerify(f,p,raw);
         if(GmExtra(f))return GmExtraVerify(f,p,raw);
@@ -468,78 +468,187 @@ internal static partial class UaeG11Unit3SystemsQuestions
         return GeomExactPositiveRoot(raw,a*a,1L<<(m+1));
     }
 
-    private const string RtPrefix="uae.g11.unified.u08.l04.",RtSix=RtPrefix+"six_ratios_exact",
-      RtSide=RtPrefix+"arbitrary_angle_side_rounded",RtSolveFamily=RtPrefix+"solve_right_triangle_rounded",
-      RtSpecial=RtPrefix+"special_angle_six_exact",RtInverse=RtPrefix+"inverse_angle_rounded",RtArea=RtPrefix+"right_triangle_area_perimeter_rounded";
-    private static bool RtSupports(string? f)=>f is RtSix or RtSide or RtSolveFamily or RtSpecial or RtInverse or RtArea;
-    private static bool RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
+    private const string G11RtPrefix="uae.g11.unified.u08.l04.",G11RtSix=G11RtPrefix+"six_ratios_exact",
+      G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
+      G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
+      G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter";
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso;
+    private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
-    private static readonly string[] RtNames=["sin","cos","tan","csc","sec","cot"];
-    private static (long N,long D)[] RtRatioSquares(long a,long b)=>[(a,a+b),(b,a+b),(a,b),(a+b,a),(a+b,b),(b,a)];
-    private static (long N,long D) RtSpecialSquare(int t,int m)
+    private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
+    private static (long N,long D)[] G11RtRatioSquares(long a,long b)=>[(a,a+b),(b,a+b),(a,b),(a+b,a),(a+b,b),(b,a)];
+    private static (long N,long D) G11RtSpecialSquare(int t,int m)
     {
-        long a=t==30?1:t==45?2:3,b=4-a;return RtRatioSquares(a,b)[m];
+        long a=t==30?1:t==45?2:3,b=4-a;return G11RtRatioSquares(a,b)[m];
     }
-    private static (int K,int Target) RtSideIndices(int m)=>m switch{0=>(0,1),1=>(0,2),2=>(1,0),3=>(1,2),4=>(2,0),_=>(2,1)};
-    private static double[] RtFactors(int t)=>[Math.Sin(t*Math.PI/180),Math.Cos(t*Math.PI/180),1.0];
-    private static string RtRounded(double x)=>Math.Round(x,2,MidpointRounding.AwayFromZero).ToString("0.00",CultureInfo.InvariantCulture);
-    private static bool RtRoundMatches(string raw,double x)
+    private static (int K,int Target) G11RtSideIndices(int m)=>m switch{0=>(0,1),1=>(0,2),2=>(1,0),3=>(1,2),4=>(2,0),_=>(2,1)};
+    private static double[] G11RtFactors(int t)=>[Math.Sin(t*Math.PI/180),Math.Cos(t*Math.PI/180),1.0];
+    private static string G11RtRounded(double x)=>Math.Round(x,2,MidpointRounding.AwayFromZero).ToString("0.00",CultureInfo.InvariantCulture);
+    private static bool G11RtRoundMatches(string raw,double x)
     {
         if(!decimal.TryParse(CNLogNorm(raw),NumberStyles.AllowDecimalPoint|NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out decimal v)||v<0||v>100000||v*100!=decimal.Truncate(v*100))return false;
         return Math.Abs((double)v-Math.Round(x,2,MidpointRounding.AwayFromZero))<1e-8;
     }
-    private static string RtPrompt(string f,IReadOnlyDictionary<string,int> p)
+    private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11RtExtra(f))return G11RtExtraPrompt(f,p);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
-        if(f==RtSix)
+        if(f==G11RtSix)
         {
-            long A=a*a,B=b*b*(m%2==0?1:2);var ratios=RtRatioSquares(A,B);
-            return $"زاوية حادة θ في مثلث قائم؛ {(m<3?$"المقابل={GeomRadical(A)}، المجاور={GeomRadical(B)}":$"{RtNames[m]} θ={GeomRadical(ratios[m].N,ratios[m].D)}")}. أوجد النسب الست بالترتيب sin,cos,tan,csc,sec,cot. اكتب القيم الدقيقة مفصولة بفواصل.";
+            long A=a*a,B=b*b*(m%2==0?1:2);var ratios=G11RtRatioSquares(A,B);
+            return $"زاوية حادة θ في مثلث قائم؛ {(m<3?$"المقابل={GeomRadical(A)}، المجاور={GeomRadical(B)}":$"{G11RtNames[m]} θ={GeomRadical(ratios[m].N,ratios[m].D)}")}. أوجد النسب الست بالترتيب sin,cos,tan,csc,sec,cot. اكتب القيم الدقيقة مفصولة بفواصل.";
         }
-        if(f==RtSpecial){int theta=new[]{30,45,60}[t%3];return $"أوجد القيمة الدقيقة لـ {RtNames[m]} {theta}° دون آلة حاسبة.";}
-        if(f==RtSide){var(k,target)=RtSideIndices(m);string[] labels=["المقابل","المجاور","الوتر"];return $"زاوية حادة {t}° في مثلث قائم، طول {labels[k]}={a}. أوجد {labels[target]} لأقرب جزء من مائة.";}
-        if(f==RtInverse)
+        if(f==G11RtSpecial){int theta=new[]{30,45,60}[t%3];return $"أوجد القيمة الدقيقة لـ {G11RtNames[m]} {theta}° دون آلة حاسبة.";}
+        if(f==G11RtSide){var(k,target)=G11RtSideIndices(m);string[] labels=["المقابل","المجاور","الوتر"];return $"زاوية حادة {t}° في مثلث قائم، طول {labels[k]}={a}. أوجد {labels[target]} لأقرب جزء من مائة.";}
+        if(f==G11RtInverse)
         {
-            var r=RtRatioSquares(a*a,b*b)[m%3];return $"زاوية حادة θ تحقق {RtNames[m%3]} θ={GeomRadical(r.N,r.D)}. أوجد θ بالدرجات لأقرب جزء من مائة.";
+            var r=G11RtRatioSquares(a*a,b*b)[m%3];return $"زاوية حادة θ تحقق {G11RtNames[m%3]} θ={GeomRadical(r.N,r.D)}. أوجد θ بالدرجات لأقرب جزء من مائة.";
         }
-        if(f==RtArea)return $"مثلث قائم زاويته الحادة {t}° والمجاور {a}. أوجد المحيط ثم المساحة لأقرب جزء من مائة، مفصولين بفاصلة.";
+        if(f==G11RtArea)return $"مثلث قائم زاويته الحادة {t}° والمجاور {a}. أوجد المحيط ثم المساحة لأقرب جزء من مائة، مفصولين بفاصلة.";
         return m%2==0?$"مثلث قائم ساقاه a={a} وb={b}. أوجد الوتر، ثم الزاوية المقابلة لـ a، ثم الزاوية المقابلة لـ b، لأقرب جزء من مائة. افصل القيم بفواصل.":
             $"مثلث قائم وتره {a} وزاويته الحادة {t}°. أوجد المقابل ثم المجاور ثم الزاوية الأخرى، لأقرب جزء من مائة. افصل القيم بفواصل.";
     }
-    private static string RtSolve(string f,IReadOnlyDictionary<string,int> p)
+    private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11RtExtra(f))return G11RtExtraSolve(f,p);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
-        if(f==RtSix)return string.Join(",",RtRatioSquares(a*a,b*b*(m%2==0?1:2)).Select(r=>GeomRadical(r.N,r.D)));
-        if(f==RtSpecial){var r=RtSpecialSquare(new[]{30,45,60}[t%3],m);return GeomRadical(r.N,r.D);}
-        double[] r0=RtFactors(t);
-        if(f==RtSide){var(k,target)=RtSideIndices(m);return RtRounded(a*r0[target]/r0[k]);}
-        if(f==RtInverse)return RtRounded(Math.Atan2(a,b)*180/Math.PI);
-        if(f==RtArea){double x=a*Math.Tan(t*Math.PI/180),h=a/r0[1];return $"{RtRounded(a+x+h)},{RtRounded(a*x/2)}";}
-        if(m%2==0){double h=Math.Sqrt(a*a+b*b),theta=Math.Atan2(a,b)*180/Math.PI;return $"{RtRounded(h)},{RtRounded(theta)},{RtRounded(90-theta)}";}
-        return $"{RtRounded(a*r0[0])},{RtRounded(a*r0[1])},{RtRounded(90-t)}";
+        if(f==G11RtSix)return string.Join(",",G11RtRatioSquares(a*a,b*b*(m%2==0?1:2)).Select(r=>GeomRadical(r.N,r.D)));
+        if(f==G11RtSpecial){var r=G11RtSpecialSquare(new[]{30,45,60}[t%3],m);return GeomRadical(r.N,r.D);}
+        double[] r0=G11RtFactors(t);
+        if(f==G11RtSide){var(k,target)=G11RtSideIndices(m);return G11RtRounded(a*r0[target]/r0[k]);}
+        if(f==G11RtInverse)return G11RtRounded(Math.Atan2(a,b)*180/Math.PI);
+        if(f==G11RtArea){double x=a*Math.Tan(t*Math.PI/180),h=a/r0[1];return $"{G11RtRounded(a+x+h)},{G11RtRounded(a*x/2)}";}
+        if(m%2==0){double h=Math.Sqrt(a*a+b*b),theta=Math.Atan2(a,b)*180/Math.PI;return $"{G11RtRounded(h)},{G11RtRounded(theta)},{G11RtRounded(90-theta)}";}
+        return $"{G11RtRounded(a*r0[0])},{G11RtRounded(a*r0[1])},{G11RtRounded(90-t)}";
     }
-    private static bool RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11RtExtra(f))return G11RtExtraVerify(f,p,raw);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
-        if(f==RtSix)
+        if(f==G11RtSix)
         {
             long A=a*a,B=b*b*(m%2==0?1:2),C=A+B;var z=GeomSlots(raw);return z.Length==6&&
             GeomExactPositiveRoot(z[0],A,C)&&GeomExactPositiveRoot(z[1],B,C)&&GeomExactPositiveRoot(z[2],A,B)&&
             GeomExactPositiveRoot(z[3],C,A)&&GeomExactPositiveRoot(z[4],C,B)&&GeomExactPositiveRoot(z[5],B,A);
         }
-        if(f==RtSpecial){var r=RtSpecialSquare(new[]{30,45,60}[t%3],m);return GeomExactPositiveRoot(raw,r.N,r.D);}
+        if(f==G11RtSpecial){var r=G11RtSpecialSquare(new[]{30,45,60}[t%3],m);return GeomExactPositiveRoot(raw,r.N,r.D);}
         double rad=t*Math.PI/180;
-        if(f==RtSide){double v=m switch{0=>a/Math.Tan(rad),1=>a/Math.Sin(rad),2=>a*Math.Tan(rad),3=>a/Math.Cos(rad),4=>a*Math.Sin(rad),_=>a*Math.Cos(rad)};return RtRoundMatches(raw,v);}
-        if(f==RtInverse)
+        if(f==G11RtSide){double v=m switch{0=>a/Math.Tan(rad),1=>a/Math.Sin(rad),2=>a*Math.Tan(rad),3=>a/Math.Cos(rad),4=>a*Math.Sin(rad),_=>a*Math.Cos(rad)};return G11RtRoundMatches(raw,v);}
+        if(f==G11RtInverse)
         {
             double h=Math.Sqrt(a*a+b*b);
             double v=m%3 switch{0=>Math.Asin(a/h),1=>Math.Acos(b/h),_=>Math.Atan((double)a/b)};
-            return RtRoundMatches(raw,v*180/Math.PI);
+            return G11RtRoundMatches(raw,v*180/Math.PI);
         }
         var slots=GeomSlots(raw);
-        if(f==RtArea){double x=a*Math.Tan(rad);return slots.Length==2&&RtRoundMatches(slots[0],a+x+Math.Sqrt(a*a+x*x))&&RtRoundMatches(slots[1],a*x/2);}
+        if(f==G11RtArea){double x=a*Math.Tan(rad);return slots.Length==2&&G11RtRoundMatches(slots[0],a+x+Math.Sqrt(a*a+x*x))&&G11RtRoundMatches(slots[1],a*x/2);}
         if(slots.Length!=3)return false;
-        if(m%2==0){double h=Math.Sqrt(a*a+b*b);return RtRoundMatches(slots[0],h)&&RtRoundMatches(slots[1],Math.Asin(a/h)*180/Math.PI)&&RtRoundMatches(slots[2],Math.Asin(b/h)*180/Math.PI);}
-        return RtRoundMatches(slots[0],a*Math.Cos(Math.PI/2-rad))&&RtRoundMatches(slots[1],a*Math.Sin(Math.PI/2-rad))&&RtRoundMatches(slots[2],90-t);
+        if(m%2==0){double h=Math.Sqrt(a*a+b*b);return G11RtRoundMatches(slots[0],h)&&G11RtRoundMatches(slots[1],Math.Asin(a/h)*180/Math.PI)&&G11RtRoundMatches(slots[2],Math.Asin(b/h)*180/Math.PI);}
+        return G11RtRoundMatches(slots[0],a*Math.Cos(Math.PI/2-rad))&&G11RtRoundMatches(slots[1],a*Math.Sin(Math.PI/2-rad))&&G11RtRoundMatches(slots[2],90-t);
+    }
+
+    private static bool G11RtExtra(string f)=>f is G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso;
+    private static (long N,long D)[] G11RtTwoSquares(long a,long b)=>[(a,a+b),(b,a+b),(a,b),(b,a+b),(a,a+b),(b,a)];
+    private static double[] G11RtApproxRatios(int t)
+    {
+        double x=t*Math.PI/180,s=Math.Sin(x),c=Math.Cos(x),z=Math.Tan(x);
+        return [s,c,z,1/s,1/c,1/z];
+    }
+    private static string G11RtExtraPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];
+        long A=(long)a*a,B=(long)b*b*(m%2==0?1:2);
+        var r=G11RtRatioSquares(A,B);
+        string exact=" اكتب القيم الدقيقة مفصولة بفواصل.";
+        string approx=" اكتب القيم لأقرب جزء من مائة، مفصولة بفواصل.";
+        if(f==G11RtTwo)return $"مثلث ABC قائم عند B، المقابل للزاوية A={GeomRadical(A)} والمجاور لها={GeomRadical(B)}. أوجد sin A,cos A,tan A,sin C,cos C,tan C بالترتيب."+exact;
+        if(f==G11RtFive)return $"زاوية حادة θ تحقق {G11RtNames[m]} θ={GeomRadical(r[m].N,r[m].D)}. أوجد النسب الأخرى بالترتيب {string.Join(",",G11RtNames.Where((_,i)=>i!=m))}."+exact;
+        if(f==G11RtApprox)return $"زاوية حادة θ={t}°. أوجد sin,cos,tan,csc,sec,cot للزاوية بالترتيب."+approx;
+        if(f==G11RtOne)return $"في مثلث قائم المقابل={GeomRadical(A)} والمجاور={GeomRadical(B)}. أوجد {G11RtNames[m]} θ"+(t%2==0?" بدقة.":" لأقرب جزء من مائة.");
+        int angle=new[]{30,45,60}[t%3];var sr=G11RtSpecialSquare(angle,m);
+        if(f==G11RtSpecialInv)return $"أوجد قياس الزاوية الحادة θ بالدرجات إذا {G11RtNames[m]} θ={GeomRadical(sr.N,sr.D)}، دون حاسبة.";
+        if(f==G11RtCompare)return $"قارن {G11RtNames[m]} {angle}° و{G11RtNames[(m+1)%6]} {new[]{30,45,60}[b%3]}°؛ اكتب < أو = أو >.";
+        if(f==G11RtIso)return $"مثلث متساوي الساقين قاعدته {2*a} وزاويتا القاعدة {t}°. أوجد المحيط ثم المساحة."+approx;
+        if(f==G11RtComplete)return m switch {
+            0=>$"مثلث قائم وتره {a+b} وساقه المقابلة للزاوية A طولها {a}. أوجد الساق الأخرى ثم A ثم الزاوية المتممة."+approx,
+            1=>$"مثلث قائم ساقه المقابلة للزاوية {t}° طولها {a}. أوجد المجاور ثم الوتر ثم الزاوية الحادة الأخرى."+approx,
+            2=>$"مثلث قائم ساقه المجاورة للزاوية {t}° طولها {a}. أوجد المقابل ثم الوتر ثم الزاوية الحادة الأخرى."+approx,
+            3=>$"مثلث قائم وتره {a} وزاويته الحادة {t}°. أوجد المقابل ثم المجاور."+approx,
+            4=>$"مثلث قائم ساقاه {a} و{b}. أوجد الزاويتين المقابلتين للساقين بالترتيب."+approx,
+            _=>$"مثلث قائم tan A={a}/{b}، والساق المقابلة لـA طولها {2*a}. أوجد المجاور ثم الوتر ثم A ثم الزاوية الحادة الأخرى."+approx};
+        int lo=20+t%20,hi=lo+15;
+        return m switch{
+            0=>$"من نقطة مرتفعة {a} م، شوهدت نقطتان في الجهة نفسها بزاويتي انخفاض {lo}° و{hi}°. أوجد فرق المسافتين الأفقيتين."+approx,
+            1=>$"من نقطتين على الجهة نفسها من برج، يفصل بينهما {a} م، زاويتا الارتفاع {lo}° من الأبعد و{hi}° من الأقرب. أوجد ارتفاع البرج."+approx,
+            2=>$"من نقطة واحدة تُرى علامتان رأسيتان تفصل بينهما {a} م بزاويتي ارتفاع {hi}° للعليا و{lo}° للسفلى. أوجد ارتفاع العليا فوق مستوى الراصد."+approx,
+            3=>$"ارتفاع راصد {a} م فوق أرض أفقية؛ زاوية انخفاض قاعدة برج {hi}° وزاوية انخفاض قمته {lo}°. أوجد بعد البرج ثم ارتفاعه."+approx,
+            4=>$"مستطيل عرضه {a} ويصنع قطره زاوية {t}° مع العرض. أوجد المساحة."+approx,
+            _=>$"عين راصد على ارتفاع {(b/10.0).ToString("F1",CultureInfo.InvariantCulture)} م، على بعد أفقي {a} م من برج، وزاوية ارتفاع القمة {t}°. أوجد ارتفاع البرج."+approx};
+    }
+    private static double[] G11RtCompleteValues(int a,int b,int m,int t)
+    {
+        double u=t*Math.PI/180,ang;
+        return m switch {
+            0=>[Math.Sqrt((a+b)*(a+b)-a*a),ang=Math.Asin((double)a/(a+b))*180/Math.PI,90-ang],
+            1=>[a/Math.Tan(u),a/Math.Sin(u),90-t],
+            2=>[a*Math.Tan(u),a/Math.Cos(u),90-t],
+            3=>[a*Math.Sin(u),a*Math.Cos(u)],
+            4=>[ang=Math.Atan2(a,b)*180/Math.PI,90-ang],
+            _=>[2*b,2*Math.Sqrt(a*a+b*b),ang=Math.Atan2(a,b)*180/Math.PI,90-ang]};
+    }
+    private static double[] G11RtMultiValues(int a,int b,int m,int t)
+    {
+        int lo=20+t%20,hi=lo+15;double u=Math.Tan(lo*Math.PI/180),v=Math.Tan(hi*Math.PI/180),z=Math.Tan(t*Math.PI/180);
+        return m switch {0=>[a/u-a/v],1=>[a*u*v/(v-u)],2=>[a*v/(v-u)],3=>[a/v,a-a*u/v],4=>[a*a*z],_=>[b/10.0+a*z]};
+    }
+    private static string G11RtExtraSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];long A=(long)a*a,B=(long)b*b*(m%2==0?1:2);
+        var r=G11RtRatioSquares(A,B);
+        if(f==G11RtTwo)return string.Join(",",G11RtTwoSquares(A,B).Select(x=>GeomRadical(x.N,x.D)));
+        if(f==G11RtFive)return string.Join(",",r.Where((_,i)=>i!=m).Select(x=>GeomRadical(x.N,x.D)));
+        if(f==G11RtOne)return t%2==0?GeomRadical(r[m].N,r[m].D):G11RtRounded(Math.Sqrt((double)r[m].N/r[m].D));
+        if(f==G11RtSpecialInv)return new[]{30,45,60}[t%3].ToString(CultureInfo.InvariantCulture);
+        if(f==G11RtCompare){var x=G11RtSpecialSquare(new[]{30,45,60}[t%3],m);var y=G11RtSpecialSquare(new[]{30,45,60}[b%3],(m+1)%6);long z=x.N*y.D-y.N*x.D;return z<0?"<":z>0?">":"=";}
+        double u=t*Math.PI/180;
+        double[] values=f==G11RtApprox?G11RtApproxRatios(t):f==G11RtComplete?G11RtCompleteValues(a,b,m,t):f==G11RtIso?[2*a+2*a/Math.Cos(u),a*a*Math.Tan(u)]:G11RtMultiValues(a,b,m,t);
+        return string.Join(",",values.Select(G11RtRounded));
+    }
+    private static bool G11RtExtraVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];long A=(long)a*a,B=(long)b*b*(m%2==0?1:2),C=A+B;
+        if(f==G11RtTwo||f==G11RtFive||f==G11RtOne)
+        {
+            (long N,long D)[] q=f==G11RtTwo?[(A,C),(B,C),(A,B),(B,C),(A,C),(B,A)]:[(A,C),(B,C),(A,B),(C,A),(C,B),(B,A)];
+            if(f==G11RtOne)return t%2==0?GeomExactPositiveRoot(raw,q[m].N,q[m].D):G11RtRoundMatches(raw,Math.Sqrt((double)q[m].N/q[m].D));
+            var z=GeomSlots(raw);var indices=Enumerable.Range(0,6).Where(i=>f==G11RtTwo||i!=m).ToArray();
+            return z.Length==indices.Length&&indices.Select((i,j)=>GeomExactPositiveRoot(z[j],q[i].N,q[i].D)).All(v=>v);
+        }
+        if(f==G11RtSpecialInv)
+        {
+            var r=G11RtSpecialSquare(new[]{30,45,60}[t%3],m);
+            if(!int.TryParse(CNLogNorm(raw),out int theta)||theta is not (30 or 45 or 60))return false;
+            var z=G11RtSpecialSquare(theta,m);return r.N*z.D==z.N*r.D;
+        }
+        if(f==G11RtCompare)
+        {
+            var x=G11RtSpecialSquare(new[]{30,45,60}[t%3],m);var y=G11RtSpecialSquare(new[]{30,45,60}[b%3],(m+1)%6);
+            return CNLogNorm(raw)==(x.N*y.D<y.N*x.D?"<":x.N*y.D>y.N*x.D?">":"=");
+        }
+        double u=t*Math.PI/180,sin=Math.Sin(u),cos=Math.Cos(u),tan=sin/cos;
+        double[] expected;
+        if(f==G11RtApprox)expected=[sin,cos,tan,1/sin,1/cos,cos/sin];
+        else if(f==G11RtIso){double h=a*tan;expected=[2*a+2*Math.Sqrt(a*a+h*h),a*h];}
+        else if(f==G11RtComplete)
+        {
+            double theta=m==0?Math.Acos(Math.Sqrt((a+b)*(a+b)-a*a)/(a+b))*180/Math.PI:Math.Atan((double)a/b)*180/Math.PI;
+            expected=m switch{0=>[Math.Sqrt((a+b)*(a+b)-a*a),theta,90-theta],1=>[a*cos/sin,a/sin,90-t],2=>[a*sin/cos,a/cos,90-t],3=>[a*sin,a*cos],4=>[theta,90-theta],_=>[2*b,Math.Sqrt(4.0*a*a+4.0*b*b),theta,90-theta]};
+        }
+        else
+        {
+            int lo=20+t%20,hi=lo+15;double x=Math.Tan(lo*Math.PI/180),y=Math.Tan(hi*Math.PI/180);
+            expected=m switch{0=>[a*(y-x)/(x*y)],1=>[a/(1/x-1/y)],2=>[a+a*x/(y-x)],3=>[a/y,a*(1-x/y)],4=>[a*a*sin/cos],_=>[a*sin/cos+b/10.0]};
+        }
+        var slots=GeomSlots(raw);return slots.Length==expected.Length&&slots.Select((v,i)=>G11RtRoundMatches(v,expected[i])).All(v=>v);
     }
 }
