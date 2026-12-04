@@ -35,7 +35,7 @@
       "start": 93,
       "count": 9,
       "printedStart": 650,
-      "review": "DIRECT_LOCAL_VISUAL_REVIEW_REUSED_OR_CURRENT"
+      "review": "BODY_AND_COMPREHENSIVE_REVIEW_VISUAL_REVIEW; DISTINCT_REVIEW_NUMBERING_CLASSIFIED"
     },
     {
       "book": "M4",
@@ -46,7 +46,7 @@
       "start": 157,
       "count": 11,
       "printedStart": 138,
-      "review": "EXTRACTED_TEXT_EQUAL_M1_ALL_11_PAGES; VISUAL_SAMPLE_157_159"
+      "review": "PRIOR_VISUAL_SAMPLE_157_159_PLUS_CURRENT_DIRECT_VISUAL_160_167; EXTRACTED_TEXT_EQUAL_M1"
     },
     {
       "book": "G5",
@@ -57,7 +57,7 @@
       "start": 5,
       "count": 9,
       "printedStart": 698,
-      "review": "VISIBLE_BODY_SAME_EXERCISE_STRUCTURE_G3; REVIEW_DIFFERENCES"
+      "review": "BODY_AND_COMPREHENSIVE_REVIEW_VISUAL_REVIEW; DISTINCT_REVIEW_NUMBERING_CLASSIFIED"
     }
   ],
   "sourceElementDenominatorVerified": false,
@@ -66,24 +66,27 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
-    "Confirm remaining M4 visual pages against M1; extracted text equals M1 across 11 pages, but raster pages differ.",
-    "Complete G3/G5 exact response-mode review (including Q37–39, Q50–53), T1 source-specific visual/printed-subpart reconciliation, M1 Q45–46 and other multi-step items; current bounded companions are not full source replacements.",
-    "Classify and cover relevant unit-review/test and comprehensive-review items (M1/M4 Q92–105, G3/G5 related review), complete exact family specificity and rounding review."
+    "T1 lab and exercise printed-subpart and diagram audit still required; source-specific teacher rubrics and exact companion specificity need checking.",
+    "Check related chapter study guide/test pages for all applicable editions; comprehensive review classification recorded but supporting review crosswalk not yet complete.",
+    "Verify exact digital companion response modes, especially two-angle triples, approximate reciprocal ratios, multi-step height/distance, and both-angle vs both-side solutions. No .NET tests during A–C."
   ],
   "indexCode": "G11-052",
-  "stageA": "FIVE_BODY_RANGES_RECORDED; EDITION_AND_REVIEW_RECONCILIATION_PENDING",
-  "stageB": "TARGETED_RESPONSE_MODE_AND_COMPOUND_GEOMETRY_CORRECTIONS; NATIVE_CANONICAL_SYNC",
-  "stageC": "10_CANDIDATE_FAMILIES; 459_BOUND; 56_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "stageA": "NINE_PRIMARY_BOOKS_CONFIRMED; FIVE_APPLICABLE_BODY_SOURCES; COMPREHENSIVE_REVIEW_CLASSIFIED; RELATED_UNIT_REVIEW_PENDING",
+  "stageB": "TARGETED_COMPOUND_GEOMETRY_AND_GENERAL_RESPONSE_MODE_REPAIRS; NATIVE_CANONICAL_SYNC",
+  "stageC": "11_CANDIDATE_FAMILIES; 469_BOUND; 56_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
   "sourceCounts": {
-    "sourceParentLocationsRecorded": 487,
-    "sourceLearningActionsRecorded": 515,
-    "candidateExactCompanionActions": 459,
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 3,
+    "supplementaryBodySources": 2,
+    "sourceParentLocationsRecorded": 497,
+    "sourceLearningActionsRecorded": 525,
+    "candidateExactCompanionActions": 469,
     "explicitTeacherReviewActions": 56,
-    "nativeWorkedExamples": 265,
-    "nativeVisualEntries": 145,
+    "nativeWorkedExamples": 274,
+    "nativeVisualEntries": 159,
     "originalCooldownItems": 3
   },
-  "sourceScope": "Five source book body ranges now recorded: T1 PDF48–60, M1/M4 PDF157–167, G3 PDF93–101, G5 PDF5–13. M4 extracted text equality verified for all 11 pages; visual sample 157–159. G5 exercise structure compared in rendered pages. Review denominator not yet verified.",
+  "sourceScope": "Nine primary PDFs in owner directory confirmed; three indexed body sources M1/T1/G3 plus two supplementary M4/G5. Five body ranges recorded. M4 pages 160–167 directly visually reviewed, prior sample 157–159 retained; G3/G5 comprehensive review differences explicitly classified; related study guide/test scope still pending.",
   "firstIncompleteLessonOrdinal": 52,
   "nextEligibleLessonOrdinal": 52,
   "productionRouting": false,
@@ -93,12 +96,148 @@
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-source-elements.json",
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-stage-c-exact-contract.json",
-    "canonicalBodySha256": "b43544713d6a97b29d8e4888040ab356e225fef47a45d3dafea66ac87fbd69bc",
+    "canonicalBodySha256": "ac0f6ed614a59ecc0fdf3c34ea83c425e4f8b111a16b09c51f2918012f557a6b",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs"
     ]
   },
   "startUtc": "2026-12-04T06:34:07.222067+00:00",
   "endUtc": "2026-12-04T06:34:07.285596+00:00",
-  "timingNote": "Authoring script start/end only."
+  "timingNote": "Authoring script start/end only.",
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "G3:11-1 (ص PDF 93)؛ G5:10-1 (ص PDF 5)",
+      "advanced": "M1:3-1 (ص PDF 157)؛ M4:3-1 (ص PDF 157)",
+      "applied": "T1:1-4 (ص PDF 49)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Explicit source location in unified V2 row G11-052"
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Explicit source location in unified V2 row G11-052"
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Explicit source location in unified V2 row G11-052"
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": true,
+        "reason": "Explicit source location in unified V2 row G11-052"
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": true,
+        "reason": "Explicit source location in unified V2 row G11-052"
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start for this lesson in verified V2 index; not a claim that no supporting skill appears elsewhere"
+      }
+    ],
+    "primaryBookBodySources": [
+      "M1",
+      "T1",
+      "G3"
+    ],
+    "supplementaryBodySources": [
+      "M4",
+      "G5"
+    ],
+    "scopeNote": "Nine primary PDFs confirmed by live directory listing; verified index consulted across all thirteen distinct inventory entries. Existing hashes retained; no redundant full file hash computation. Supplements not counted as primary PDFs."
+  }
 }
