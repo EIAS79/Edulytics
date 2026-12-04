@@ -17,10 +17,11 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private const string PyBox=PyPrefix+"box_vertices_3d";
     private const string GmSight=GmPrefix+"indirect_right_angle_height",GmLeg=GmPrefix+"projection_from_leg_and_segment",GmAlgebra=GmPrefix+"geometric_mean_algebra",GmRadPair=GmPrefix+"radical_pair_geometric_mean",GmPolySides=GmPrefix+"regular_polygon_sides_from_angle";
     private static bool GmExtra(string? f)=>f is GmSight or GmLeg or GmAlgebra or GmRadPair or GmPolySides;
-    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox || GmExtra(f) || PyExtraSupports(f);
+    private static bool GeomSupports(string? f)=>f is GmExact or GmAltitude or GmSimilarity or PyDistance or PyMidpoint or PyBox || GmExtra(f) || PyExtraSupports(f) || SpSupports(f);
     private static bool GeomValid(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomSupports(f))return false;
+        if(SpSupports(f))return SpValid(p);
         if(PyExtraSupports(f))return PyExtraValid(f,p);
         if(f==GmExact||f==GmAltitude||GmExtra(f))
             return p.Count==4 && new[]{"a","b","scale","mode"}.All(p.ContainsKey)
@@ -73,6 +74,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
         const string exact=" \u0627\u0643\u062a\u0628 \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 (\u0639\u062f\u062f \u0623\u0648 \u0643\u0633\u0631 \u0623\u0648 \u062c\u0630\u0631 \u0645\u062b\u0644 2\u221a3/5)\u060c \u062f\u0648\u0646 \u062a\u0642\u0631\u064a\u0628.";
+        if(SpSupports(f))return SpPrompt(f,p);
         if(PyExtraSupports(f))return PyExtraPrompt(f,p);
         if(GmExtra(f))return GmExtraPrompt(f,p)+exact;
         if(f==GmExact)
@@ -100,7 +102,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static Item GeomBuild(string f,Random random)
     {
         Dictionary<string,int> p;
-        if(PyExtraSupports(f))p=PyExtraParameters(f,random);
+        if(SpSupports(f))p=new(){{"a",random.Next(2,21)},{"b",random.Next(2,10)},{"s",random.Next(1,5)},{"m",random.Next(0,6)}};
+        else if(PyExtraSupports(f))p=PyExtraParameters(f,random);
         else if(f==GmExact||f==GmAltitude||GmExtra(f))
             p=new(){{"a",random.Next(1,31)},{"b",random.Next(1,31)},{"scale",new[]{1,2,5,10}[random.Next(4)]},{"mode",random.Next(f==GmAlgebra?4:3)}};
         else if(f==GmSimilarity)p=new(){{"offset",random.Next(23)}};
@@ -115,6 +118,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string GeomSolve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(!GeomValid(f,p))throw new InvalidOperationException("Invalid bounded geometry parameters.");
+        if(SpSupports(f))return SpSolve(f,p);
         if(PyExtraSupports(f))return PyExtraSolve(f,p);
         if(GmExtra(f))return GmExtraSolve(f,p);
         if(f==GmExact||f==GmAltitude)
@@ -137,6 +141,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool GeomVerify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
         if(!GeomValid(f,p)||string.IsNullOrWhiteSpace(raw)||raw.Length>512)return false;
+        if(SpSupports(f))return SpVerify(f,p,raw);
         if(PyExtraSupports(f))return PyExtraVerify(f,p,raw);
         if(GmExtra(f))return GmExtraVerify(f,p,raw);
         if(f==GmExact||f==GmAltitude)
@@ -384,5 +389,77 @@ internal static partial class UaeG11Unit3SystemsQuestions
         long U=s%2==0?u:u*u,V=s%2==0?v:v*v,W=s%2==0?w:w*w;
         int result=W>=U+V&&((BigInteger)W-U-V)*((BigInteger)W-U-V)>=4*(BigInteger)U*V?0:U+V==W?2:U+V>W?1:3;
         return CNLogNorm(raw)==result.ToString(CultureInfo.InvariantCulture);
+    }
+
+    private const string SpPrefix="uae.g11.unified.u08.l03.",SpExact=SpPrefix+"special_triangle_exact_lengths",
+        SpEqui=SpPrefix+"equilateral_square_exact",SpCoord=SpPrefix+"special_triangle_coordinate",
+        SpHex=SpPrefix+"regular_hexagon_exact_area",SpAngle=SpPrefix+"triangle_angle_ratio",SpChain=SpPrefix+"successive_isosceles_hypotenuse";
+    private static bool SpSupports(string? f)=>f is SpExact or SpEqui or SpCoord or SpHex or SpAngle or SpChain;
+    private static bool SpValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
+        &&p.TryGetValue("b",out int b)&&b is >=2 and <=9&&p.TryGetValue("s",out int s)&&s is >=1 and <=4&&p.TryGetValue("m",out int m)&&m is >=0 and <=5;
+    private static int[] SpRatios(int m)=>m<3?[1,1,2]:[1,3,4];
+    private static long SpGiven(long a,long b,int s)=>a*a*(s%2==0?b:1);
+    private static string SpPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        long a=p["a"],b=p["b"];int s=p["s"],m=p["m"];
+        const string exact=" اكتب القيمة الدقيقة دون تقريب؛ افصل القيم المطلوبة بفاصلة.";
+        if(f==SpExact)
+        {
+            int from=m%3;string[] names=m<3?["الساق الأولى","الساق الثانية","الوتر"]:["الساق القصيرة","الساق الطويلة","الوتر"];
+            return $"مثلث {(m<3?"45°–45°–90°":"30°–60°–90°")}، طول {names[from]}={GeomRadical(SpGiven(a,b,s))}. أوجد {string.Join(" ثم ",names.Where((_,i)=>i!=from))}."+exact;
+        }
+        if(f==SpEqui)return m%4 switch{0=>$"مثلث متساوي الأضلاع ضلعه {a}؛ أوجد ارتفاعه."+exact,
+            1=>$"مثلث متساوي الأضلاع ارتفاعه {a}؛ أوجد طول ضلعه."+exact,
+            2=>$"مربع ضلعه {a}؛ أوجد طول قطره."+exact,
+            _=>$"مربع قطره {a}؛ أوجد طول ضلعه."+exact};
+        if(f==SpCoord)
+        {
+            string sign=m%2==0?"يمين":"يسار";string type=m<3?"45°–45°–90°":"30°–60°–90°";
+            string given=m<3?"الساق":m%3==0?"الساق القصيرة":"الساق الطويلة";
+            return $"مثلث ABC من نوع {type} قائم عند A(0,−{a})، وB(0,{b-a})، وAB {given}. تقع C على {sign} A وعلى المستقيم الأفقي المار بها. أوجد إحداثيي C."+exact;
+        }
+        if(f==SpHex)return m%2==0?$"سداسي منتظم ضلعه {a}؛ أوجد مساحته الدقيقة."+exact:$"مثلث متساوي الأضلاع ضلعه {a}؛ أوجد مساحته الدقيقة."+exact;
+        if(f==SpAngle)return $"نسب قياسات زوايا مثلث {a}:{b}:{s}؛ أوجد القياسات بالدرجات بالترتيب."+exact;
+        return $"سلسلة من {m+1} مثلثات 45°–45°–90°. وتر الأول {a}، وتصبح إحدى ساقي كل مثلث وتر التالي. أوجد ساق المثلث الأخير."+exact;
+    }
+    private static string SpSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        long a=p["a"],b=p["b"];int s=p["s"],m=p["m"];
+        if(f==SpExact){var r=SpRatios(m);int from=m%3;return string.Join(",",Enumerable.Range(0,3).Where(i=>i!=from).Select(i=>GeomRadical(SpGiven(a,b,s)*r[i],r[from])));}
+        if(f==SpEqui)return m%4 switch{0=>GeomRadical(3*a*a,4),1=>GeomRadical(4*a*a,3),2=>GeomRadical(2*a*a),_=>GeomRadical(a*a,2)};
+        if(f==SpCoord)
+        {
+            string v=m<3?GeomRadical(b*b):m%3==0?GeomRadical(3*b*b):GeomRadical(b*b,3);
+            return (m%2==0?v:"-"+v)+","+(-a).ToString(CultureInfo.InvariantCulture);
+        }
+        if(f==SpHex)return m%2==0?GeomRadical(27*a*a*a*a,4):GeomRadical(3*a*a*a*a,16);
+        if(f==SpAngle)return string.Join(",",new[]{a,b,(long)s}.Select(v=>GeomRatio(180*v,a+b+s)));
+        return GeomRadical(a*a,1L<<(m+1));
+    }
+    private static bool SpVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        long a=p["a"],b=p["b"];int s=p["s"],m=p["m"];
+        if(f==SpExact)
+        {
+            // Recover squared scale from the known side, then check both unknown side constraints.
+            var z=GeomSlots(raw);if(z.Length!=2)return false;int from=m%3;int[] r=m<3?[2,2,4]:[1,3,4];
+            var targets=Enumerable.Range(0,3).Where(i=>i!=from).ToArray();
+            return GeomExactPositiveRoot(z[0],SpGiven(a,b,s)*r[targets[0]],r[from])&&GeomExactPositiveRoot(z[1],SpGiven(a,b,s)*r[targets[1]],r[from]);
+        }
+        if(f==SpEqui)return m%4 switch{0=>GeomExactPositiveRoot(raw,3*a*a,4),1=>GeomExactPositiveRoot(raw,4*a*a,3),2=>GeomExactPositiveRoot(raw,2*a*a),_=>GeomExactPositiveRoot(raw,a*a,2)};
+        if(f==SpCoord)
+        {
+            var z=GeomSlots(raw);if(z.Length!=2||!PySignedMatches(z[1],-a,1,1))return false;
+            string v=CNLogNorm(z[0]);bool neg=v.StartsWith("-",StringComparison.Ordinal);if(neg!=(m%2!=0))return false;if(neg)v=v[1..];
+            return m<3?GeomExactPositiveRoot(v,b*b):m%3==0?GeomExactPositiveRoot(v,3*b*b):GeomExactPositiveRoot(v,b*b,3);
+        }
+        if(f==SpHex)return m%2==0?GeomExactPositiveRoot(raw,27*a*a*a*a,4):GeomExactPositiveRoot(raw,3*a*a*a*a,16);
+        if(f==SpAngle)
+        {
+            var z=GeomSlots(raw);if(z.Length!=3)return false;long[] ratio=[a,b,s];
+            for(int i=0;i<3;i++)if(!LogPropParse(z[i],out long n,out long d)||n<=0||d<=0||(BigInteger)n*(a+b+s)!=(BigInteger)180*ratio[i]*d)return false;
+            return true;
+        }
+        return GeomExactPositiveRoot(raw,a*a,1L<<(m+1));
     }
 }
