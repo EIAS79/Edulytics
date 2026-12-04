@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SineSupports(f))return G11SinePrompt(f,p);
         if(G11ElSupports(f))return G11ElPrompt(f,p);
         if(G11RtExtra(f))return G11RtExtraPrompt(f,p);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
@@ -511,6 +512,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SineSupports(f))return G11SineSolve(f,p);
         if(G11ElSupports(f))return G11ElSolve(f,p);
         if(G11RtExtra(f))return G11RtExtraSolve(f,p);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
@@ -525,6 +527,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11SineSupports(f))return G11SineVerify(f,p,raw);
         if(G11ElSupports(f))return G11ElVerify(f,p,raw);
         if(G11RtExtra(f))return G11RtExtraVerify(f,p,raw);
         long a=p["a"],b=p["b"];int m=p["m"],t=p["t"];
@@ -816,5 +819,45 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(m==3){double d=a/l,e=b/r,da=Math.Abs(d-a-b),db=Math.Abs(e-a-b);return z.Length==3&&G11RtRoundMatches(z[0],d)&&G11RtRoundMatches(z[1],e)&&z[2]==(Math.Abs(da-db)<1e-10?"0":da<db?"1":"2");}
         if(m==4)return z.Length==2&&G11RtRoundMatches(z[0],Math.Atan((a/10.0)/(a+b+3))*180/Math.PI)&&G11RtRoundMatches(z[1],Math.Atan((b/10.0)/(a+b+3))*180/Math.PI);
         return G11RtRoundMatches(raw,b+a*Math.Cos(u)/Math.Sin(u));
+    }
+
+    private const string G11SineAas="uae.g11.unified.u08.l06.aas_complete",G11SineSsa="uae.g11.unified.u08.l06.ssa_complete",G11SineAp="uae.g11.unified.u08.l06.regular_polygon_apothem";
+    private static bool G11SineSupports(string? f)=>f is G11SineAas or G11SineSsa or G11SineAp;
+    private static string G11SinePrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];
+        if(f==G11SineAas)return $"مثلث ABC، A={t}° وB={20+b}° وa={a}. أوجد C ثم b ثم c لأقرب جزء من مائة، مفصولة بفواصل.";
+        if(f==G11SineAp)return $"مضلع منتظم له {b+1} ضلعًا ونصف قطر دائرته المحيطة {a}. أوجد نصف الزاوية المركزية بالدرجات ثم طول العمود ثم المساحة لأقرب جزء من مائة، مفصولة بفواصل.";
+        int A=m switch {0=>30,1=>90,2=>120,_=>t};
+        return $"مثلث ABC، A={A}° وa={a} وb={b}. اكتب عدد المثلثات الممكنة، ثم لكل حل B,C,c (بالترتيب التصاعدي لـB)، لأقرب جزء من مائة، مفصولة بفواصل. إذا لم يوجد حل فاكتب 0 فقط.";
+    }
+    private static string G11SineSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        double a=p["a"],b=p["b"],t=p["t"],rad=Math.PI/180;int m=p["m"];
+        if(f==G11SineAas){double B=20+b,C=180-t-B;return string.Join(",",new[]{C,a*Math.Sin(B*rad)/Math.Sin(t*rad),a*Math.Sin(C*rad)/Math.Sin(t*rad)}.Select(G11RtRounded));}
+        if(f==G11SineAp){double n=b+1,h=180/n;return string.Join(",",new[]{h,a*Math.Cos(h*rad),n*a*a*Math.Sin(2*h*rad)/2}.Select(G11RtRounded));}
+        double A=m switch {0=>30,1=>90,2=>120,_=>t},r=b*Math.Sin(A*rad)/a;
+        var ans=new List<double>();
+        if(r<=1+1e-12)
+        {
+            double B=Math.Asin(Math.Abs(r-1)<1e-12?1:Math.Min(1,r))/rad;
+            foreach(double x in new[]{B,180-B}.DistinctBy(v=>Math.Round(v,9)))
+            {double C=180-A-x;if(C>1e-9)ans.AddRange(new[]{x,C,a*Math.Sin(C*rad)/Math.Sin(A*rad)});}
+        }
+        return (ans.Count/3).ToString(CultureInfo.InvariantCulture)+(ans.Count==0?"":","+string.Join(",",ans.Select(G11RtRounded)));
+    }
+    private static bool G11SineVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        double a=p["a"],b=p["b"],t=p["t"],rad=Math.PI/180;int m=p["m"];var z=G11RtSlots(raw);
+        if(f==G11SineAas){double B=b+20,C=180-t-B;return z.Length==3&&G11RtRoundMatches(z[0],C)&&G11RtRoundMatches(z[1],a*Math.Sin(B*rad)/Math.Sin(t*rad))&&G11RtRoundMatches(z[2],a*Math.Sin((t+B)*rad)/Math.Sin(t*rad));}
+        if(f==G11SineAp){double n=b+1,h=Math.PI/n,apothem=a*Math.Cos(h),side=2*a*Math.Sin(h);return z.Length==3&&G11RtRoundMatches(z[0],180/n)&&G11RtRoundMatches(z[1],apothem)&&G11RtRoundMatches(z[2],n*side*apothem/2);}
+        // Independent geometric quadratic: c=b cos A +/- sqrt(a^2-b^2 sin^2 A).
+        double A=m switch {0=>30,1=>90,2=>120,_=>t},u=b*Math.Cos(A*rad),v=a*a-b*b*Math.Pow(Math.Sin(A*rad),2);
+        var sols=new List<(double B,double C,double c)>();
+        if(v>=-1e-9){double d=Math.Sqrt(Math.Abs(v)<1e-9?0:Math.Max(0,v));foreach(double c in new[]{u+d,u-d}.DistinctBy(x=>Math.Round(x,8))){if(c<=1e-9)continue;double C=Math.Atan2(c*Math.Sin(A*rad),b-c*Math.Cos(A*rad))/rad;double B=180-A-C;if(B>1e-9&&C>1e-9)sols.Add((B,C,c));}}
+        sols=sols.OrderBy(x=>x.B).ToList();
+        if(z.Length!=1+3*sols.Count||!G11RtRoundMatches(z[0],sols.Count))return false;
+        for(int i=0;i<sols.Count;i++){var x=sols[i];if(!G11RtRoundMatches(z[1+3*i],x.B)||!G11RtRoundMatches(z[2+3*i],x.C)||!G11RtRoundMatches(z[3+3*i],x.c))return false;}
+        return true;
     }
 }
