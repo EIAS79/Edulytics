@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11CosSupports(f))return G11CosPrompt(f,p);
         if(G11SineSupports(f))return G11SinePrompt(f,p);
         if(G11ElSupports(f))return G11ElPrompt(f,p);
         if(G11RtExtra(f))return G11RtExtraPrompt(f,p);
@@ -512,6 +513,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11CosSupports(f))return G11CosSolve(f,p);
         if(G11SineSupports(f))return G11SineSolve(f,p);
         if(G11ElSupports(f))return G11ElSolve(f,p);
         if(G11RtExtra(f))return G11RtExtraSolve(f,p);
@@ -527,6 +529,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11CosSupports(f))return G11CosVerify(f,p,raw);
         if(G11SineSupports(f))return G11SineVerify(f,p,raw);
         if(G11ElSupports(f))return G11ElVerify(f,p,raw);
         if(G11RtExtra(f))return G11RtExtraVerify(f,p,raw);
@@ -859,5 +862,44 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(z.Length!=1+3*sols.Count||!G11RtRoundMatches(z[0],sols.Count))return false;
         for(int i=0;i<sols.Count;i++){var x=sols[i];if(!G11RtRoundMatches(z[1+3*i],x.B)||!G11RtRoundMatches(z[2+3*i],x.C)||!G11RtRoundMatches(z[3+3*i],x.c))return false;}
         return true;
+    }
+
+    private const string G11CosSas="uae.g11.unified.u08.l07.sas_complete",G11CosSss="uae.g11.unified.u08.l07.sss_complete",G11CosContext="uae.g11.unified.u08.l07.cosine_context";
+    private static bool G11CosSupports(string? f)=>f is G11CosSas or G11CosSss or G11CosContext;
+    private static string G11CosPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int b=p["a"],c=p["b"],m=p["m"],t=p["t"],A=m%2==0?t:180-t, a=Math.Max(b,c)+Math.Min(b,c)-1;
+        string round=" لأقرب جزء من مائة؛ افصل القيم بفواصل.";
+        if(f==G11CosSas)return $"مثلث ABC، b={b} وc={c} وA={A}°. أوجد a ثم B ثم C"+round;
+        if(f==G11CosSss)return $"مثلث ABC، a={a} وb={b} وc={c}. أوجد A ثم B ثم C بالدرجات"+round;
+        return m switch{
+          0=>$"متوازي أضلاع ضلعاه {b} و{c} سم وزاوية حادة {t}°. أوجد القطر الأكبر"+round,
+          1=>$"مثلث أضلاعه {a} و{b} و{c} م. أوجد مساحته"+round,
+          2=>$"قطعة أرض مثلثة ضلعان فيها {b} و{c} م والزاوية المحصورة {A}°. أوجد المحيط ثم المساحة"+round,
+          3=>$"مثلث أضلاعه {a} و{b} و{c} م. أوجد الزوايا الثلاث المقابلة بالترتيب ثم المساحة"+round,
+          4=>$"مسار ذهاب من قطعتين طولهما {b} و{c} كم وزاويته الداخلية {A}°. سرعة الذهاب 30 كم/س والعودة المباشرة بسرعة 36 كم/س. أوجد الزمن الكلي بالدقائق"+round,
+          _=>$"مثلث أضلاعه {a} و{b} و{c} م. أوجد محيطه"+round};
+    }
+    private static double G11CosAngle(double a,double b,double c)=>Math.Acos(Math.Clamp((b*b+c*c-a*a)/(2*b*c),-1,1))*180/Math.PI;
+    private static string G11CosSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        double b=p["a"],c=p["b"],t=p["t"],A=p["m"]%2==0?t:180-t,rad=Math.PI/180;
+        int m=p["m"];double a=f==G11CosSss||f==G11CosContext&&(m==1||m==3||m==5)?b+c-1:Math.Sqrt(b*b+c*c-2*b*c*Math.Cos(A*rad));
+        double x=G11CosAngle(a,b,c),y=G11CosAngle(b,a,c),z=180-x-y,K=b*c*Math.Sin(x*rad)/2;
+        double[] r=f==G11CosSas?[a,y,z]:f==G11CosSss?[x,y,z]:m switch{
+            0=>[Math.Sqrt(b*b+c*c+2*b*c*Math.Cos(t*rad))],
+            1=>[K],2=>[a+b+c,K],3=>[x,y,z,K],4=>[60*((b+c)/30+a/36)],_=>[a+b+c]};
+        return string.Join(",",r.Select(G11RtRounded));
+    }
+    private static bool G11CosVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        double b=p["a"],c=p["b"],t=p["t"],rad=Math.PI/180,A=p["m"]%2==0?t:180-t;int m=p["m"];
+        double a=f==G11CosSss||f==G11CosContext&&(m==1||m==3||m==5)?b+c-1:Math.Sqrt((b-c)*(b-c)+4*b*c*Math.Pow(Math.Sin(A*rad/2),2));
+        double s=(a+b+c)/2,K=Math.Sqrt(s*(s-a)*(s-b)*(s-c));
+        // Area-based atan2 obtains angles independently from the acos solver.
+        double x=Math.Atan2(4*K,b*b+c*c-a*a)/rad,y=Math.Atan2(4*K,a*a+c*c-b*b)/rad,z=Math.Atan2(4*K,a*a+b*b-c*c)/rad;
+        double[] r=f==G11CosSas?[a,y,z]:f==G11CosSss?[x,y,z]:m switch{
+           0=>[Math.Sqrt((b+c)*(b+c)-4*b*c*Math.Pow(Math.Sin(t*rad/2),2))],1=>[K],2=>[a+b+c,K],3=>[x,y,z,K],4=>[2*(b+c)+5*a/3],_=>[a+b+c]};
+        var slots=G11RtSlots(raw);return slots.Length==r.Length&&slots.Select((v,i)=>G11RtRoundMatches(v,r[i])).All(v=>v);
     }
 }
