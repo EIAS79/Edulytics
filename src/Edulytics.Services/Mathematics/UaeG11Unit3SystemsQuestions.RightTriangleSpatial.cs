@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11OgSupports(f))return G11OgPrompt(f,p);
         if(G11SgSupports(f))return G11SgPrompt(f,p);
         if(G11PdSupports(f))return G11PdPrompt(f,p);
         if(G11GtMoreSupports(f))return G11GtMorePrompt(f,p);
@@ -521,6 +522,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11OgSupports(f))return G11OgSolve(f,p);
         if(G11SgSupports(f))return G11SgSolve(f,p);
         if(G11PdSupports(f))return G11PdSolve(f,p);
         if(G11GtMoreSupports(f))return G11GtMoreSolve(f,p);
@@ -545,6 +547,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11OgSupports(f))return G11OgVerify(f,p,raw);
         if(G11SgSupports(f))return G11SgVerify(f,p,raw);
         if(G11PdSupports(f))return G11PdVerify(f,p,raw);
         if(G11GtMoreSupports(f))return G11GtMoreVerify(f,p,raw);
@@ -1462,6 +1465,82 @@ internal static partial class UaeG11Unit3SystemsQuestions
             return z.Length==1&&E(0,2,divisor);
           case "sinusoid_zero_count":return z.Length==1&&E(0,Enumerable.Range(0,2*a+1).Count(i=>m%2!=0||i<2*a));
           default:return z.Length==4&&E(0,t%9-4)&&E(1,m-2)&&E(2,a*a+b*b)&&E(3,b*b);
+        }
+    }
+
+    private const string G11OgPrefix="uae.g11.unified.u09.l05.";
+    private static bool G11OgSupports(string? f)=>f is not null&&f.StartsWith(G11OgPrefix,StringComparison.Ordinal)&&f[G11OgPrefix.Length..] is "reciprocal_graph_profile" or "variable_envelope" or "damped_motion_model" or "reciprocal_distance_tension" or "reciprocal_trig_equation";
+    private static string G11OgName(string f)=>f[G11OgPrefix.Length..];
+    private static string G11OgFun(int m)=>m%4 switch{0=>"tan",1=>"cot",2=>"sec",_=>"csc"};
+    private static double G11OgEnvelope(int m,int a,double x)=>m switch{0=>a*x,1=>a*x*x,2=>a/x,3=>a*Math.Pow(2,x),4=>a*Math.Abs(x),_=>a*Math.Log(x)};
+    private static string G11OgPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],c=m%2==0?a:-a,h=t%5-2,d=t%7-3,k=2+a%4,x=1+t%4;
+        string fn=G11OgFun(m),env=m switch{0=>$"{a}x",1=>$"{a}x²",2=>$"{a}/x",3=>$"{a}·2^x",4=>$"{a}|x|",_=>$"{a}ln x"};
+        string form=m switch{0=>$"cotθ={k}secθ",1=>"sinθ=cotθ",2=>$"{k+1}cosθ=cscθ",3=>$"tan(θ/2)={k}sinθ",4=>$"{k}cscθ=secθ",_=>$"tanθ={k}sec(θ/2)"};
+        return G11OgName(f) switch{
+          "reciprocal_graph_profile"=>$"للدالة y={c}{fn}({b}(x−({h})π/4))+({d})، أدخل معامل π للدور ومعاملي π لخطي التقارب المحيطين بالفرع الذي يبدأ عند x=({h})π/4 أو يتمركز حوله بحسب نوع الدالة، ثم قيمة y في منتصف الفرع. "+(m%4>=2?"أضف حدي فجوة المدى (الأصغر ثم الأكبر).":"المدى ℝ؛ لا سعة."),
+          "variable_envelope"=>$"للدالة y=({env})sin({b}x)، أدخل قيمة الحد السفلي −|f(x)| والحد العلوي |f(x)| ثم قيمة y عند x={x} راديان، لأقرب جزء من مائة.",
+          "damped_motion_model"=>$"اهتزاز يبدأ عند الإزاحة الموجبة العظمى K={a}/2، ثابت التضاؤل c={b}/10، وتردد الطور {t} Hz. اكتب y=K e^(−ct)cos(Bπt). أدخل K,c,B ثم الزمن بالثواني لأقرب جزء من مائة الذي يضمن |y|≤K/{m+2}.",
+          "reciprocal_distance_tension"=>m%3 switch{0=>$"ارتفاع ثابت {a*10} م وزاوية ارتفاع {t}°. أوجد طول خط النظر لأقرب جزء من مائة.",1=>$"بعد أفقي {a} م وزاوية ارتفاع {t}°. أوجد طول خط النظر لأقرب جزء من مائة.",_=>$"وزن جسم {a*100} N معلق بحبلين متناظرين بينهما زاوية {2*t}°. أوجد شد كل حبل لأقرب جزء من مائة."},
+          _=>$"حل {form} في 0<θ<180°؛ أدخل جميع الحلول بالدرجات تصاعديًا لأقرب جزء من مائة، مفصولة بفواصل."};
+    }
+    private static double[] G11OgRoots(int a,int m)
+    {
+        int k=2+a%4;double rad=180/Math.PI;
+        if(m==0){double u=Math.Asin((Math.Sqrt(k*k+4)-k)/2)*rad;return new[]{u,180-u};}
+        if(m==1)return new[]{Math.Acos((Math.Sqrt(5)-1)/2)*rad};
+        if(m==2){double u=Math.Asin(2.0/(k+1))*rad/2;return new[]{u,90-u};}
+        if(m==3)return new[]{Math.Acos(1.0/k-1)*rad};
+        if(m==4)return new[]{Math.Atan(k)*rad};
+        double l=0,r=Math.PI/2;
+        for(int i=0;i<80;i++){double x=(l+r)/2;if(Math.Tan(x)*Math.Cos(x/2)<k)l=x;else r=x;}
+        return new[]{(l+r)/2*rad};
+    }
+    private static string G11OgSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],c=m%2==0?a:-a,h=t%5-2,d=t%7-3,x=1+t%4;
+        string Q(long n,long v)=>UaeG10TrigScalar.Rational(n,v);
+        int off=m%2==0?2:0; // tan/sec central branch; cot/csc starts at phase shift.
+        double e=G11OgEnvelope(m,a,x),r=t*Math.PI/180;
+        string profile=$"{Q(m%4>=2?2:1,b)},{Q(h*b-off,4*b)},{Q(h*b+4-off,4*b)},{(m%4>=2?d+c:d)}"+(m%4>=2?$",{d-a},{d+a}":"");
+        return G11OgName(f) switch{
+          "reciprocal_graph_profile"=>profile,
+          "variable_envelope"=>string.Join(",",new[]{-Math.Abs(e),Math.Abs(e),e*Math.Sin(b*x)}.Select(G11RtRounded)),
+          "damped_motion_model"=>$"{Q(a,2)},{Q(b,10)},{2*t},{G11RtRounded(Math.Log(m+2)/(b/10.0))}",
+          "reciprocal_distance_tension"=>G11RtRounded(m%3 switch{0=>10*a/Math.Sin(r),1=>a/Math.Cos(r),_=>50*a/Math.Cos(r)}),
+          _=>string.Join(",",G11OgRoots(a,m).Select(G11RtRounded))};
+    }
+    private static bool G11OgVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],c=m%2==0?a:-a,h=t%5-2,d=t%7-3,x=1+t%4,k=2+a%4;
+        var z=G11RtSlots(raw);
+        bool E(int i,long n,long v=1)=>i<z.Length&&UaeG10TrigScalar.Matches(n,v,z[i]);
+        bool R(int i,double v)=>i<z.Length&&G11RtRoundMatches(z[i],v);
+        switch(G11OgName(f)){
+          case "reciprocal_graph_profile":
+            bool boundedGap=m%4>=2;
+            if(z.Length!=(boundedGap?6:4)||!E(0,boundedGap?2:1,b))return false;
+            int left=m%2==0?h*b-2:h*b;
+            return E(1,left,4*b)&&E(2,left+4,4*b)&&E(3,boundedGap?d+c:d)&&(!boundedGap||E(4,d-a)&&E(5,d+a));
+          case "variable_envelope":
+            double e=m switch{0=>a*x,1=>a*Math.Pow(x,2),2=>a/(double)x,3=>a*Math.Pow(2,x),4=>a*Math.Abs(x),_=>a*Math.Log(x)};
+            return z.Length==3&&R(0,-Math.Abs(e))&&R(1,Math.Abs(e))&&R(2,e*Math.Sin(b*x));
+          case "damped_motion_model":
+            return z.Length==4&&E(0,a,2)&&E(1,b,10)&&E(2,2*t)&&R(3,10*Math.Log(m+2)/b);
+          case "reciprocal_distance_tension":
+            double rad=t*Math.PI/180;
+            return z.Length==1&&R(0,m%3 switch{0=>10*a/Math.Sin(rad),1=>a/Math.Sin(Math.PI/2-rad),_=>a*100/(2*Math.Cos(rad))});
+          default:
+            // Independent bracketed solution of transformed equations, with excluded points and expected count.
+            int n=m is 0 or 2?2:1;if(z.Length!=n)return false;
+            double l=0,r=Math.PI/2;
+            if(m==3){l=Math.PI/2;r=Math.PI;}
+            if(m==2)r=Math.PI/4;
+            double H(double u)=>m switch{0=>k*Math.Sin(u)-Math.Cos(u)*Math.Cos(u),1=>Math.Sin(u)*Math.Sin(u)-Math.Cos(u),2=>(k+1)*Math.Sin(u)*Math.Cos(u)-1,3=>1-k*(1+Math.Cos(u)),4=>Math.Sin(u)-k*Math.Cos(u),_=>Math.Sin(u)*Math.Cos(u/2)-k*Math.Cos(u)};
+            for(int i=0;i<80;i++){double u=(l+r)/2;if(H(u)<0)l=u;else r=u;}
+            double th=(l+r)/2*180/Math.PI;
+            return R(0,th)&&(n==1||R(1,m==0?180-th:90-th));
         }
     }
 }
