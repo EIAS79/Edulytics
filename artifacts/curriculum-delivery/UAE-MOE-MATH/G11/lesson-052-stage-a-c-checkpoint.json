@@ -36,6 +36,28 @@
       "count": 9,
       "printedStart": 650,
       "review": "DIRECT_LOCAL_VISUAL_REVIEW_REUSED_OR_CURRENT"
+    },
+    {
+      "book": "M4",
+      "file": "01-1.pdf",
+      "location": "Grade_11/01_Student_Books/01-1.pdf",
+      "sha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+      "edition": "2025–2026",
+      "start": 157,
+      "count": 11,
+      "printedStart": 138,
+      "review": "EXTRACTED_TEXT_EQUAL_M1_ALL_11_PAGES; VISUAL_SAMPLE_157_159"
+    },
+    {
+      "book": "G5",
+      "file": "الوحده 10 عام.pdf",
+      "location": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+      "sha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+      "edition": "edition pending cover review",
+      "start": 5,
+      "count": 9,
+      "printedStart": 698,
+      "review": "VISIBLE_BODY_SAME_EXERCISE_STRUCTURE_G3; REVIEW_DIFFERENCES"
     }
   ],
   "sourceElementDenominatorVerified": false,
@@ -44,25 +66,24 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "remainingGaps": [
-    "T1 Q51–53 (perimeter/area shapes), Q62 (linked symbolic side/angle system), Q80–81 (compound geometry), Q82–87 and reciprocal lab multipart tasks: reconcile precise response modes and source-specific diagrams; current bounded equivalents are preliminary.",
-    "M1 Q27–30, Q43–46, Q71 and G3 Q46–49: check exact multi-step context and distinct elevation/depression geometry; shared numerical companions are not full source replacements.",
-    "G3 Q58–72 and M1 Q92–105 review items: classify related supporting skills and connect or explicitly exclude other-lesson items. Check supplementary G5 and M4 edition differences using prepared pages; check unit review and standard test pages.",
-    "Reconcile all printed subparts, visual correspondence, rounding targets and family routing. Run no .NET tests during A–C."
+    "Confirm remaining M4 visual pages against M1; extracted text equals M1 across 11 pages, but raster pages differ.",
+    "Complete G3/G5 exact response-mode review (including Q37–39, Q50–53), T1 source-specific visual/printed-subpart reconciliation, M1 Q45–46 and other multi-step items; current bounded companions are not full source replacements.",
+    "Classify and cover relevant unit-review/test and comprehensive-review items (M1/M4 Q92–105, G3/G5 related review), complete exact family specificity and rounding review."
   ],
   "indexCode": "G11-052",
-  "stageA": "PRIMARY_BODY_VISUALLY_REVIEWED; ADDITIONAL_REVIEW_AND_ATOMIC_RECONCILIATION_PENDING",
-  "stageB": "MISSING_ARABIC_CONTENT_AUTHORED; NATIVE_CANONICAL_SYNC; SOURCE_SPECIFIC_REVIEW_PENDING",
-  "stageC": "10_CANDIDATE_FAMILIES; 280_BOUND; 40_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN; FINAL_RECONCILIATION_PENDING",
+  "stageA": "FIVE_BODY_RANGES_RECORDED; EDITION_AND_REVIEW_RECONCILIATION_PENDING",
+  "stageB": "TARGETED_RESPONSE_MODE_AND_COMPOUND_GEOMETRY_CORRECTIONS; NATIVE_CANONICAL_SYNC",
+  "stageC": "10_CANDIDATE_FAMILIES; 459_BOUND; 56_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
   "sourceCounts": {
-    "sourceParentLocationsRecorded": 301,
-    "sourceLearningActionsRecorded": 320,
-    "candidateExactCompanionActions": 280,
-    "explicitTeacherReviewActions": 40,
-    "nativeWorkedExamples": 236,
-    "nativeVisualEntries": 124,
+    "sourceParentLocationsRecorded": 487,
+    "sourceLearningActionsRecorded": 515,
+    "candidateExactCompanionActions": 459,
+    "explicitTeacherReviewActions": 56,
+    "nativeWorkedExamples": 265,
+    "nativeVisualEntries": 145,
     "originalCooldownItems": 3
   },
-  "sourceScope": "Primary book body pages M1 PDF157–167, T1 PDF48–60, G3 PDF93–101 reviewed across sessions; G5 first three pages sampled, M4 and remaining G5 and related review pages not independently reconciled. Original first-party equivalents rather than copies.",
+  "sourceScope": "Five source book body ranges now recorded: T1 PDF48–60, M1/M4 PDF157–167, G3 PDF93–101, G5 PDF5–13. M4 extracted text equality verified for all 11 pages; visual sample 157–159. G5 exercise structure compared in rendered pages. Review denominator not yet verified.",
   "firstIncompleteLessonOrdinal": 52,
   "nextEligibleLessonOrdinal": 52,
   "productionRouting": false,
@@ -72,7 +93,7 @@
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-source-elements.json",
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-stage-c-exact-contract.json",
-    "canonicalBodySha256": "cde96f2b3e80e3c188db219cc8e7b7293a7ef1698e5860ca7c63a1be6d5ef396",
+    "canonicalBodySha256": "b43544713d6a97b29d8e4888040ab356e225fef47a45d3dafea66ac87fbd69bc",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs"
     ]
