@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SgSupports(f))return G11SgPrompt(f,p);
         if(G11PdSupports(f))return G11PdPrompt(f,p);
         if(G11GtMoreSupports(f))return G11GtMorePrompt(f,p);
         if(G11GtSupports(f))return G11GtPrompt(f,p);
@@ -520,6 +521,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SgSupports(f))return G11SgSolve(f,p);
         if(G11PdSupports(f))return G11PdSolve(f,p);
         if(G11GtMoreSupports(f))return G11GtMoreSolve(f,p);
         if(G11GtSupports(f))return G11GtSolve(f,p);
@@ -543,6 +545,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11SgSupports(f))return G11SgVerify(f,p,raw);
         if(G11PdSupports(f))return G11PdVerify(f,p,raw);
         if(G11GtMoreSupports(f))return G11GtMoreVerify(f,p,raw);
         if(G11GtSupports(f))return G11GtVerify(f,p,raw);
@@ -1415,6 +1418,50 @@ internal static partial class UaeG11Unit3SystemsQuestions
             }
             return true;
           default:return z.Length==1&&E(0,(a+t)*a,Math.Abs(t*a-(t*a+(m%2==0?b:-b))));
+        }
+    }
+
+    private const string G11SgPrefix="uae.g11.unified.u09.l04.";
+    private static bool G11SgSupports(string? f)=>f is not null&&f.StartsWith(G11SgPrefix,StringComparison.Ordinal)&&f[G11SgPrefix.Length..] is "sinusoid_profile" or "sinusoid_from_extrema" or "sinusoid_frequency_model" or "sinusoid_common_period" or "sinusoid_zero_count" or "review_ellipse_equation";
+    private static string G11SgName(string f)=>f[G11SgPrefix.Length..];
+    private static string G11SgPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],c=m%2==0?a:-a,d=t%9-4,h=m%3-1;
+        string fn=m<3?"sin":"cos";
+        return G11SgName(f) switch{
+          "sinusoid_profile"=>$"للدالة y={c}{fn}({b}x+({h})π/2)+({d})، أدخل السعة، معامل π للدور، معامل π لإزاحة الطور، خط المنتصف، الصغرى، الكبرى بالترتيب. استخدم الكسور الدقيقة.",
+          "sinusoid_from_extrema"=>$"نموذج جيبي قيمته العظمى {t+a} عند t={b}، والصغرى {t-a} عند t={b+a}. بافتراض قمة وقاع متتاليين، اكتب y=D+A cos(Bπ(t−H)). أدخل A,D,B,H والدور بالترتيب.",
+          "sinusoid_frequency_model"=>$"موجة جيبية سعتها {a}/2 وترددها {b} Hz تبدأ {(m%2==0?"من خط المنتصف صعودًا":"عند القمة")}. في الصيغة y=A{(m%2==0?"sin":"cos")}(Bπt) أدخل A,B,T بالثواني.",
+          "sinusoid_common_period"=>$"لدالتين غير صفريتين f(x)=sin({a}x) وg(x)=cos({b}x)، أوجد معامل π لأصغر دور مشترك موجب للدالتين.",
+          "sinusoid_zero_count"=>$"كم صفرًا للدالة {(m%2==0?"cos":"sin")}({a}x) على المجال المغلق [0,2π]؟",
+          _=>$"قطع ناقص مركزه ({t%9-4},{m-2}) وبؤرته تبعد {a} عن المركز أفقيًا ورأسه المرافق يبعد {b} رأسيًا. اكتب المعادلة (x−H)²/U+(y−K)²/V=1 بإدخال H,K,U,V."};
+    }
+    private static string G11SgSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],d=t%9-4,h=m%3-1;
+        string Q(long n,long v)=>UaeG10TrigScalar.Rational(n,v);
+        int gcd(int x,int y){while(y!=0){int z=x%y;x=y;y=z;}return x;}
+        return G11SgName(f) switch{
+          "sinusoid_profile"=>$"{a},{Q(2,b)},{Q(-h,2*b)},{d},{d-a},{d+a}",
+          "sinusoid_from_extrema"=>$"{a},{t},{Q(1,a)},{b},{2*a}",
+          "sinusoid_frequency_model"=>$"{Q(a,2)},{2*b},{Q(1,b)}",
+          "sinusoid_common_period"=>Q(2,gcd(a,b)),
+          "sinusoid_zero_count"=>(2*a+(m%2==0?0:1)).ToString(CultureInfo.InvariantCulture),
+          _=>$"{t%9-4},{m-2},{a*a+b*b},{b*b}"};
+    }
+    private static bool G11SgVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"],d=t%9-4,h=m%3-1;var z=G11RtSlots(raw);
+        bool E(int i,long n,long v=1)=>i<z.Length&&UaeG10TrigScalar.Matches(n,v,z[i]);
+        switch(G11SgName(f)){
+          case "sinusoid_profile":return z.Length==6&&E(0,a)&&E(1,2,b)&&E(2,-h,2*b)&&E(3,d)&&E(4,d-a)&&E(5,d+a);
+          case "sinusoid_from_extrema":return z.Length==5&&E(0,a)&&E(1,t)&&E(2,1,a)&&E(3,b)&&E(4,2*a);
+          case "sinusoid_frequency_model":return z.Length==3&&E(0,a,2)&&E(1,2*b)&&E(2,1,b);
+          case "sinusoid_common_period":
+            int divisor=Enumerable.Range(1,Math.Min(a,b)).Where(i=>a%i==0&&b%i==0).Max();
+            return z.Length==1&&E(0,2,divisor);
+          case "sinusoid_zero_count":return z.Length==1&&E(0,Enumerable.Range(0,2*a+1).Count(i=>m%2!=0||i<2*a));
+          default:return z.Length==4&&E(0,t%9-4)&&E(1,m-2)&&E(2,a*a+b*b)&&E(3,b*b);
         }
     }
 }
