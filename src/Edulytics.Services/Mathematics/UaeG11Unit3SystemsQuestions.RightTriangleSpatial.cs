@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f) || G11EllipseSupports(f) || G11L85Supports(f) || G11L86Supports(f) || G11L87Supports(f) || G11L88Supports(f) || G11L89Supports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f) || G11EllipseSupports(f) || G11L85Supports(f) || G11L86Supports(f) || G11L87Supports(f) || G11L88Supports(f) || G11L89Supports(f) || G11L90Supports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -503,6 +503,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11L87Supports(f))return G11L87Prompt(f,p);
         if(G11L88Supports(f))return G11L88Prompt(f,p);
         if(G11L89Supports(f))return G11L89Prompt(f,p);
+        if(G11L90Supports(f))return G11L90Prompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -563,6 +564,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11L87Supports(f))return G11L87Solve(f,p);
         if(G11L88Supports(f))return G11L88Solve(f,p);
         if(G11L89Supports(f))return G11L89Solve(f,p);
+        if(G11L90Supports(f))return G11L90Solve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -617,6 +619,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11L87Supports(f))return G11L87Verify(f,p,raw);
         if(G11L88Supports(f))return G11L88Verify(f,p,raw);
         if(G11L89Supports(f))return G11L89Verify(f,p,raw);
+        if(G11L90Supports(f))return G11L90Verify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -4541,6 +4544,50 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static int[] G11L89Values(IReadOnlyDictionary<string,int> p){
         int a=1+p["a"]%5,b=p["b"]-11,t=p["t"]%7-3,k=p["m"]%3+1;
         return [a*t+b,k*t*t-b];
+    }
+
+
+    private const string G11L90C="uae.g11.unified.u14.l01.vector_geometry_context";
+    private static bool G11L90Supports(string? f)=>f==G11L90C || f==G11L90F;
+    private static readonly (string Q,string A,string D1,string D2)[] G11L90Bank=[
+        ("صنف الكمية: سرعة سيارة 45 كم/س دون اتجاه.","كمية عددية","متجه","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: إزاحة 12 م نحو الشرق.","متجه","كمية عددية","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: قوة وزن جسم نحو الأسفل.","متجه","كمية عددية","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: سرعة 60 كم/س نحو جنوب الشرق.","متجه","كمية عددية","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: سرعة هبوط رأسية 15 م/ث.","متجه","كمية عددية","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: مقدار قوة الشد 30 نيوتن فقط.","كمية عددية","متجه","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: مقدار قوة 100 N.","كمية عددية","متجه","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: سرعة رياح 25 عقدة دون اتجاه.","كمية عددية","متجه","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: حيوان يتحرك 12 م/ث غرباً.","متجه","كمية عددية","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: سرعة كرة 70 كم/س دون اتجاه.","كمية عددية","متجه","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: كتلة جسم 5 kg.","كمية عددية","متجه","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: سرعة حجر 20 م/ث رأسياً إلى أعلى.","متجه","كمية عددية","لا يمكن وصفها بأي منهما"),
+        ("مع ثبات مقدار القوتين المتماثلتين، ماذا يحدث للمحصلة عند تقليل الزاوية من 30° إلى 10°؟","تزداد","تقل","تبقى ثابتة"),
+        ("ما إحداثيا نهاية k·a إذا كان ذيل a الأصل ونهايته (x,y)؟","(kx,ky)","(x+k,y+k)","(x/k,y/k)"),
+        ("احسب مقدار كل شد في الحالة السابقة.","98 N","49 N","196 N"),
+        ("متى a+b=a؟","عندما b=0","عندما b=a≠0","عندما b=−a≠0"),
+        ("صنف الكمية: سرعة 40 كم/س شرقاً.","متجه","كمية عددية","لا يمكن وصفها بأي منهما"),
+        ("صنف الكمية: سرعة 4 م/ث فقط.","كمية عددية","متجه","لا يمكن وصفها بأي منهما"),
+        ("أي كمية متجهة: كتلة 4 kg، زمن 3 s، إزاحة 5 m شمالاً؟","إزاحة 5 m شمالاً","كتلة 4 kg","زمن 3 s"),
+        ("محصلة 3 وحدات شرقاً و4 شمالاً، ما مقدارها؟","5","7","1"),
+        ("قوة 10 N بزاوية 60° مع الأفقي الموجب. ما مركبتها الأفقية؟","5 N","10 N","5√3 N")
+    ];
+    private static int G11L90Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11L90Prompt(string f,IReadOnlyDictionary<string,int> p){
+        if(f==G11L90F){var d=G11L90Data(p);return $"على شبكة، ينتقل السهم الأول ({d[0]},{d[1]}) ثم الثاني ({d[2]},{d[3]}). أوجد الإزاحة الأفقية والرأسية للمحصلة، عددين مفصولين بفاصلة منقوطة.";}
+        var q=G11L90Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L90Bank.Length];var z=G11L90Rotation(p);var v=new[]{q.A,q.D1,q.D2};
+        return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11L90Solve(string f,IReadOnlyDictionary<string,int> p){if(f==G11L90F)return string.Join(";",G11L90Values(p)); return (G11L90Rotation(p)+1).ToString(CultureInfo.InvariantCulture);}
+    private static bool G11L90Verify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw); if(f==G11L90F){var a=G11L90Values(p);return z.Length==a.Length&&Enumerable.Range(0,a.Length).All(i=>UaeG10TrigScalar.Matches(a[i],1,z[i]));} return z.Length==1&&UaeG10TrigScalar.Matches(G11L90Rotation(p)+1,1,z[0]);}
+
+    private const string G11L90F="uae.g11.unified.u14.l01.vector_resultant_components";
+    private static int[] G11L90Data(IReadOnlyDictionary<string,int> p){
+        int a=p["a"]%7+1,b=p["b"]%7+1,t=p["t"]%5+1;
+        return [a,p["m"]%2==0?b:-b,-t,p["m"]%3==0?-2*t:2*t];
+    }
+    private static int[] G11L90Values(IReadOnlyDictionary<string,int> p){
+        var d=G11L90Data(p);return [d[0]+d[2],d[1]+d[3]];
     }
 
 }

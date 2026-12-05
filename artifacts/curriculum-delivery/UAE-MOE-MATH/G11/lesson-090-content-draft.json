@@ -1,0 +1,4509 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 83,
+      "count": 10,
+      "printedStart": 410,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-090",
+  "title": "مقدمة في المتجهات",
+  "sections": [
+    {
+      "title": "المتجه والكمية العددية",
+      "explanation": "المتجه كمية لها مقدار واتجاه، أما العددية فتوصف بالمقدار وحده. يمثل المتجه بسهم من نقطة البداية إلى نقطة النهاية.",
+      "example": "إزاحة 5 م شرقاً متجه، وكتلة 5 kg عددية."
+    },
+    {
+      "title": "الوضع القياسي والاتجاه",
+      "explanation": "في الوضع القياسي ذيل المتجه عند الأصل. الزاوية القياسية تقاس عكس الساعة من محور x الموجب. الاتجاه الحقيقي يقاس مع الساعة من الشمال ويكتب بثلاثة أرقام.",
+      "example": "N30°E يكافئ 030° حقيقياً و60° قياسياً."
+    },
+    {
+      "title": "العلاقات بين المتجهات",
+      "explanation": "المتكافئة لها المقدار والاتجاه نفسيهما؛ المتعاكسة لها المقدار نفسه والاتجاه المضاد. المتوازية غير الصفرية لها اتجاه مشترك أو معاكس.",
+      "example": "(3,4) و(−3,−4) متعاكسان."
+    },
+    {
+      "title": "الجمع الهندسي",
+      "explanation": "في طريقة المثلث انقل ذيل الثاني إلى طرف الأول؛ في طريقة متوازي الأضلاع ضع الذيلين معاً وارسم القطر من نقطة البداية المشتركة.",
+      "example": "3 شرقاً ثم 4 شمالاً يعطي مقدار 5."
+    },
+    {
+      "title": "الضرب في كمية عددية",
+      "explanation": "ضرب المتجه في k يغير المقدار بعامل |k| ويعكس الاتجاه إذا k<0؛ الصفر يعطي المتجه الصفري.",
+      "example": "إذا كان طول a=4، فإن طول −2a=8 مع اتجاه معاكس."
+    },
+    {
+      "title": "الملاحة والمحصلة",
+      "explanation": "السرعة الأرضية مجموع السرعة بالنسبة للهواء والرياح. فرق بين اتجاه الرياح القادمة منه والمتجه الذي تتحرك نحوه.",
+      "example": "6 شرقاً و8 شمالاً ⇒ مقدار 10."
+    },
+    {
+      "title": "المركبات المتعامدة",
+      "explanation": "يمكن تحليل أي متجه إلى مركبتين أفقية ورأسية. استخدم الزاوية القياسية وحدد الإشارة وفق الربع.",
+      "example": "r=10,θ=30° ⇒ (5√3,5)."
+    },
+    {
+      "title": "الموازن والاتزان",
+      "explanation": "الموازن هو سالب المحصلة، ومجموع القوى في حالة الاتزان يساوي صفراً. في مسائل الشد استعمل الوزن بوحدة نيوتن لا الكتلة بالكيلوغرام.",
+      "example": "شدّان متماثلان يوازنان وزن W إذا 2Tsinθ=W."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة سيارة 45 كم/س دون اتجاه.",
+      "answer": "كمية عددية",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متجه",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: إزاحة 12 م نحو الشرق.",
+      "answer": "متجه",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كمية عددية",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "E1c",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: قوة وزن جسم نحو الأسفل.",
+      "answer": "متجه",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كمية عددية",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة 60 كم/س نحو جنوب الشرق.",
+      "answer": "متجه",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كمية عددية",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة هبوط رأسية 15 م/ث.",
+      "answer": "متجه",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كمية عددية",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "G1C",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: مقدار قوة الشد 30 نيوتن فقط.",
+      "answer": "كمية عددية",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متجه",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 30 وحدة، اتجاه حقيقي 040°، بمقياس 1 سم لكل 10 وحدة.",
+      "answer": "طول السهم 3 سم؛ مركبتاه تقريباً (19.284,22.981).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 60 وحدة، زاوية قياسية 135° من محور x الموجب، بمقياس 1 سم لكل 20 وحدة.",
+      "answer": "طول السهم 3 سم؛ مركبتاه تقريباً (-42.426,42.426).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2c",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 40 وحدة، اتجاه حقيقي 230°، بمقياس 1 سم لكل 20 وحدة.",
+      "answer": "طول السهم 2 سم؛ مركبتاه تقريباً (-30.642,-25.712).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 20 وحدة، اتجاه حقيقي 070°، بمقياس 1 سم لكل 5 وحدة.",
+      "answer": "طول السهم 4 سم؛ مركبتاه تقريباً (18.794,6.840).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 18 وحدة، اتجاه حقيقي 150°، بمقياس 1 سم لكل 6 وحدة.",
+      "answer": "طول السهم 3 سم؛ مركبتاه تقريباً (9.000,-15.588).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2C",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 50 وحدة، زاوية قياسية 75° من محور x الموجب، بمقياس 1 سم لكل 10 وحدة.",
+      "answer": "طول السهم 5 سم؛ مركبتاه تقريباً (12.941,48.296).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 85,
+      "printedPage": 412,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم إزاحة 6 وحدات شرقاً ثم 8 شمالاً بطريقتي المثلث ومتوازي الأضلاع.",
+      "answer": "المحصلة (6,8)، مقدارها 10؛ زاوية قياسية 53.130°؛ اتجاه حقيقي 36.870°",
+      "steps": [
+        "المثلث: انقل ذيل الثاني لطرف الأول.",
+        "متوازي الأضلاع: ضع الذيلين معاً وأكمل الأضلاع؛ القطر من الذيل المشترك هو الناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (3.000,4.000)، (0.000,3.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (3.000,7.000)؛ المقدار 7.616؛ الاتجاه 66.801°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (4.000,2.000)، (3.000,-1.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (7.000,1.000)؛ المقدار 7.071؛ الاتجاه 8.130°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3C",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 7 وحدة باتجاه حقيقي 310° ثم 4 وحدة باتجاه حقيقي 055°.",
+      "answer": "المقدار 7.107؛ الاتجاه الحقيقي 342.934°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (3)a+(-3/4)b+(0)c.",
+      "answer": "(21/2,45/4)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4A",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (1)a+(2)b+(-1)c.",
+      "answer": "(-5,9)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4B",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (1)a+(0)b+(-1/4)c.",
+      "answer": "(2,19/4)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 87,
+      "printedPage": 414,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "طائرة تتجه 050° بسرعة 300 عقدة، ورياح قادمة من 120° بسرعة 60 عقدة. احسب السرعة الأرضية واتجاهها.",
+      "answer": "المركبات (177.852, 222.836)؛ المقدار 285.109؛ الاتجاه 38.594°",
+      "steps": [
+        "الرياح القادمة من 120° تتجه نحو 300°.",
+        "اجمع متجه السرعة الجوية مع متجه الرياح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5",
+      "physicalPage": 87,
+      "printedPage": 414,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 4 وحدة باتجاه حقيقي 090° ثم 3 وحدة باتجاه حقيقي 180°.",
+      "answer": "المقدار 5.000؛ الاتجاه الحقيقي 126.870°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6a",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 400 ووصف اتجاهه زاوية قياسية 240° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (-200.000,-346.410)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6b",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 400 ووصف اتجاهه زاوية قياسية 240° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (-200.000,-346.410)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G6A",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 40 ووصف اتجاهه زاوية قياسية 30° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (34.641,20.000)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G6B",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 40 ووصف اتجاهه زاوية قياسية 30° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (34.641,20.000)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: مقدار قوة 100 N.",
+      "answer": "كمية عددية",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متجه",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة رياح 25 عقدة دون اتجاه.",
+      "answer": "كمية عددية",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متجه",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: حيوان يتحرك 12 م/ث غرباً.",
+      "answer": "متجه",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كمية عددية",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة كرة 70 كم/س دون اتجاه.",
+      "answer": "كمية عددية",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متجه",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: كتلة جسم 5 kg.",
+      "answer": "كمية عددية",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متجه",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة حجر 20 م/ث رأسياً إلى أعلى.",
+      "answer": "متجه",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كمية عددية",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 12 وحدة، اتجاه حقيقي 210°، بمقياس 1 سم لكل 4 وحدة.",
+      "answer": "طول السهم 3 سم؛ مركبتاه تقريباً (-6.000,-10.392).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 8 وحدة، اتجاه حقيقي 290°، بمقياس 1 سم لكل 2 وحدة.",
+      "answer": "طول السهم 4 سم؛ مركبتاه تقريباً (-7.518,2.736).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 6 وحدة، زاوية قياسية 300° من محور x الموجب، بمقياس 1 سم لكل 2 وحدة.",
+      "answer": "طول السهم 3 سم؛ مركبتاه تقريباً (3.000,-5.196).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 24 وحدة، زاوية قياسية 40° من محور x الموجب، بمقياس 1 سم لكل 6 وحدة.",
+      "answer": "طول السهم 4 سم؛ مركبتاه تقريباً (18.385,15.427).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 30 وحدة، اتجاه حقيقي 135°، بمقياس 1 سم لكل 10 وحدة.",
+      "answer": "طول السهم 3 سم؛ مركبتاه تقريباً (21.213,-21.213).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم متجهاً مقداره 30 وحدة، اتجاه حقيقي 035°، بمقياس 1 سم لكل 10 وحدة.",
+      "answer": "طول السهم 3 سم؛ مركبتاه تقريباً (17.207,24.575).",
+      "steps": [
+        "حدد المرجع: الاتجاه الحقيقي من الشمال مع الساعة، والقياسي من الشرق عكس الساعة.",
+        "ارسم السهم بطوله واتجاهه وحدد طرفه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (5.000,2.000)، (-3.000,0.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (2.000,2.000)؛ المقدار 2.828؛ الاتجاه 45.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (-4.000,-1.000)، (5.000,-1.000). ارسم الناتج بطريقة متوازي الأضلاع وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (1.000,-2.000)؛ المقدار 2.236؛ الاتجاه 296.565°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (-4.000,2.000)، (5.000,0.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (1.000,2.000)؛ المقدار 2.236؛ الاتجاه 63.435°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (3.000,2.000)، (-1.000,-4.000). ارسم الناتج بطريقة متوازي الأضلاع وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (2.000,-2.000)؛ المقدار 2.828؛ الاتجاه 315.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (-3.000,3.000)، (-2.000,-4.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (-5.000,-1.000)؛ المقدار 5.099؛ الاتجاه 191.310°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (-4.000,-1.000)، (-1.000,-5.000). ارسم الناتج بطريقة متوازي الأضلاع وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (-5.000,-6.000)؛ المقدار 7.810؛ الاتجاه 230.194°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (32.766,22.943)، (6.000,0.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (38.766,22.943)؛ المقدار 45.047؛ الاتجاه 30.618°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 10 وحدة باتجاه حقيقي 300° ثم 12 وحدة باتجاه حقيقي 025°.",
+      "answer": "المقدار 16.276؛ الاتجاه الحقيقي 347.262°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 4 وحدة باتجاه حقيقي 125° ثم 5 وحدة باتجاه حقيقي 327°.",
+      "answer": "المقدار 1.978؛ الاتجاه الحقيقي 16.247°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (18.000,0.000)، (-20.000,0.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (-2.000,0.000)؛ المقدار 2.000؛ الاتجاه 180.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (0.000,100.000)، (0.000,-350.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (0.000,-250.000)؛ المقدار 250.000؛ الاتجاه 270.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (4.226,9.063)، (10.607,10.607). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (14.833,19.670)؛ المقدار 24.635؛ الاتجاه 52.980°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (17.000,0.000)، (0.000,-16.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (17.000,-16.000)؛ المقدار 23.345؛ الاتجاه 316.736°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (7.500,12.990)، (0.000,-9.800). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (7.500,3.190)؛ المقدار 8.150؛ الاتجاه 23.044°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (1)a+(-2)b+(0)c.",
+      "answer": "(7,2)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (-3/4)a+(1)b+(0)c.",
+      "answer": "(-17/4,-2)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (0)a+(3)b+(1/2)c.",
+      "answer": "(-4,3/2)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (0)a+(4)b+(4/5)c.",
+      "answer": "(-24/5,8/5)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (-1)a+(2)b+(1)c.",
+      "answer": "(-3,-5)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (-1/3)a+(-2)b+(1)c.",
+      "answer": "(7,-19/3)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (1)a+(3)b+(-1/2)c.",
+      "answer": "(-5,17/2)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a=(3,4)، b=(−2,1)، c=(4,−3)، ارسم الناتج (1)a+(-3)b+(1/4)c.",
+      "answer": "(10,1/4)",
+      "steps": [
+        "اضرب طول كل سهم في القيمة المطلقة للمعامل واعكسه إذا كان سالباً.",
+        "اجمع الأسهم بطريقة الطرف إلى الذيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 8 وحدة باتجاه حقيقي 270° ثم 3 وحدة باتجاه حقيقي 152°.",
+      "answer": "المقدار 7.104؛ الاتجاه الحقيقي 248.107°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 15 وحدة باتجاه حقيقي 270° ثم 5 وحدة باتجاه حقيقي 240°.",
+      "answer": "المقدار 19.491؛ الاتجاه الحقيقي 262.631°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 1.5 وحدة باتجاه حقيقي 270° ثم 1 وحدة باتجاه حقيقي 160°.",
+      "answer": "المقدار 1.491؛ الاتجاه الحقيقي 230.941°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 2.5 ووصف اتجاهه زاوية قياسية 310° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (1.607,-1.915)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 2 ووصف اتجاهه اتجاه حقيقي 049° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (1.509,1.312)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 3 ووصف اتجاهه اتجاه حقيقي 258° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (-2.934,-0.624)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 0.75 ووصف اتجاهه اتجاه حقيقي 255° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (-0.724,-0.194)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42a",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 80 ووصف اتجاهه زاوية قياسية 30° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (69.282,40.000)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42b",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 80 ووصف اتجاهه زاوية قياسية 30° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (69.282,40.000)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43a",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 180 ووصف اتجاهه زاوية قياسية 213° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (-150.961,-98.035)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43b",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 180 ووصف اتجاهه زاوية قياسية 213° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (-150.961,-98.035)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44a",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "قوتان متساويتان تصنع كل منهما زاوية 30° مع اتجاه الحركة، إحداهما أعلى والأخرى أسفل، والمحصلة 120 N. جد مقدار كل قوة.",
+      "answer": "40√3 N≈69.282 N",
+      "steps": [
+        "تتلاشى المركبتان الرأسيتان؛ 2Fcos30°=120."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44b",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا أصبحت كل قوة في الحالة السابقة 75 N، ما المحصلة؟",
+      "answer": "75√3 N≈129.904 N",
+      "steps": [
+        "2×75cos30°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44c",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "مع ثبات مقدار القوتين المتماثلتين، ماذا يحدث للمحصلة عند تقليل الزاوية من 30° إلى 10°؟",
+      "answer": "تزداد",
+      "steps": [
+        "2Fcosθ يزداد عند انخفاض θ ضمن [0°,90°]."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تقل",
+        "تبقى ثابتة"
+      ]
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 50 وحدة باتجاه حقيقي 030° ثم 80 وحدة باتجاه حقيقي 125° ثم 100 وحدة باتجاه حقيقي 220°.",
+      "answer": "المقدار 83.428؛ الاتجاه الحقيقي 161.658°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 8 وحدة باتجاه حقيقي 300° ثم 12 وحدة باتجاه حقيقي 045° ثم 6 وحدة باتجاه حقيقي 120°.",
+      "answer": "المقدار 11.644؛ الاتجاه الحقيقي 35.450°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المحصلة لـ 18 وحدة باتجاه حقيقي 190° ثم 3 وحدة باتجاه حقيقي 020° ثم 7 وحدة باتجاه حقيقي 320°.",
+      "answer": "المقدار 11.604؛ الاتجاه الحقيقي 214.658°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48a",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "طريقان متتاليان يمثلان مثلثاً، المسافة المباشرة بين البداية والنهاية 3 كم، وزاويتاهما مع الخط المباشر عند الطرفين 30° و60°. جد طول الطريق الأول (المقابل لـ60°).",
+      "answer": "3√3/2 كم",
+      "steps": [
+        "الزاوية الثالثة 90°؛ قانون الجيب أو مثلث 30-60-90."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48b",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "في المثلث نفسه، جد طول الطريق الثاني المقابل لـ30°.",
+      "answer": "1.5 كم",
+      "steps": [
+        "3sin30°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48c",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا قطع الأول 3√3/2 كم بسرعة 30 كم/س، والرحلة الكلية 10 دقائق، ما سرعة قطع 1.5 كم المتبقية؟",
+      "answer": "1.5/(1/6−√3/20)≈18.735 كم/س",
+      "steps": [
+        "زمن الأول (3√3/2)/30=√3/20 ساعة؛ اطرح من 1/6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49a",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "قوة مائلة 30° للأعلى، مركبتها الأفقية 60 N. ما المركبة الرأسية؟",
+      "answer": "20√3 N",
+      "steps": [
+        "60tan30°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49b",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ما مقدار القوة ذات المركبة الأفقية 60 N وزاوية 30°؟",
+      "answer": "40√3 N",
+      "steps": [
+        "60/cos30°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50a",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ارسم خمسة متجهات من الأصل، ثم اضربها في k=−2.",
+      "answer": "تتضاعف الأطوال وتنعكس الاتجاهات",
+      "steps": [
+        "اختر مثلاً (1,2),(2,0),(−1,3),(3,−1),(0,−2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50b",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "أنشئ جدولاً للمتجهات السابقة وصورها عند k=−2.",
+      "answer": "(−2,−4),(−4,0),(2,−6),(−6,2),(0,4)",
+      "steps": [
+        "اضرب كل مركبة في −2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50c",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "ما إحداثيا نهاية k·a إذا كان ذيل a الأصل ونهايته (x,y)؟",
+      "answer": "(kx,ky)",
+      "steps": [
+        "اضرب المركبتين في k."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x+k,y+k)",
+        "(x/k,y/k)"
+      ]
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المتجه الموازن لـ 15 وحدة باتجاه حقيقي 125° ثم 12 وحدة باتجاه حقيقي 045°.",
+      "answer": "المقدار 20.773؛ الاتجاه الحقيقي 270.326°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ اعكس الناتج ثم احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المتجه الموازن لـ 4 وحدة باتجاه حقيقي 330° ثم 6 وحدة باتجاه حقيقي 020°.",
+      "answer": "المقدار 9.102؛ الاتجاه الحقيقي 180.328°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ اعكس الناتج ثم احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جد المتجه الموازن لـ 23 وحدة باتجاه حقيقي 205° ثم 16 وحدة باتجاه حقيقي 345°.",
+      "answer": "المقدار 14.873؛ الاتجاه الحقيقي 68.750°",
+      "steps": [
+        "حوّل كل اتجاه حقيقي β إلى (r sinβ,r cosβ).",
+        "اجمع المركبات؛ اعكس الناتج ثم احسب المقدار والاتجاه من الشمال مع الساعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54a",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جسم كتلته 10 kg معلق بسلكين متماثلين يصنع كل منهما 30° مع الأفقي. ارسم قوى الشد والوزن.",
+      "answer": "شدّان متساويان للأعلى يميناً ويساراً، ووزن 98 N للأسفل",
+      "steps": [
+        "استعمل g=9.8 m/s²؛ توازن المركبات الأفقية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54b",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صف محصلة الشدين في الحالة السابقة.",
+      "answer": "متجه رأسي لأعلى مقداره 98 N",
+      "steps": [
+        "المحصلة تعاكس الوزن."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54c",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "احسب مقدار كل شد في الحالة السابقة.",
+      "answer": "98 N",
+      "steps": [
+        "2Tsin30°=98."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "49 N",
+        "196 N"
+      ]
+    },
+    {
+      "id": "Q55a",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حمولة وزنها 1000 N معلقة بسلكين، يساري يصنع 60° مع الأفقي ويميني 30°. اكتب معادلات الاتزان.",
+      "answer": "−T₁cos60°+T₂cos30°=0؛ T₁sin60°+T₂sin30°=1000",
+      "steps": [
+        "مجموع المركبات صفر بعد إضافة الوزن."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55b",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حل معادلات الاتزان السابقة.",
+      "answer": "T₁=500√3 N، T₂=500 N",
+      "steps": [
+        "T₁=√3T₂؛ 2T₂=1000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55c",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "أوجد مركبتي كل شد من الحالة السابقة.",
+      "answer": "T₁=(−250√3,750)، T₂=(250√3,250) N",
+      "steps": [
+        "تحقق أن الجمع (0,1000)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجه مركبتاه -0.4 و2.4. حدد المقدار والزاوية القياسية.",
+      "answer": "2.433؛ 99.462°",
+      "steps": [
+        "استعمل √(x²+y²) وatan2(y,x)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجه مركبتاه 3 و4. حدد المقدار والزاوية القياسية.",
+      "answer": "5.000؛ 53.130°",
+      "steps": [
+        "استعمل √(x²+y²) وatan2(y,x)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجه مركبتاه 2.5 و-8. حدد المقدار والزاوية القياسية.",
+      "answer": "8.382؛ 287.354°",
+      "steps": [
+        "استعمل √(x²+y²) وatan2(y,x)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجه مركبتاه -3 و-2. حدد المقدار والزاوية القياسية.",
+      "answer": "3.606؛ 213.690°",
+      "steps": [
+        "استعمل √(x²+y²) وatan2(y,x)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "وضح هندسياً الخاصية a+b=b+a.",
+      "answer": "طرفا متوازي الأضلاع يقودان إلى القطر نفسه.",
+      "steps": [
+        "اختر متجهات غير متوازية وارسم الحالتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "وضح هندسياً الخاصية (a+b)+c=a+(b+c).",
+      "answer": "نقل الأسهم بالتتابع يعطي النهاية نفسها.",
+      "steps": [
+        "اختر متجهات غير متوازية وارسم الحالتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "وضح هندسياً الخاصية k(a+b)=ka+kb.",
+      "answer": "تمديد أو انعكاس الأضلاع والناتج بالمقياس نفسه يحفظ الجمع.",
+      "steps": [
+        "اختر متجهات غير متوازية وارسم الحالتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل المتجه (5,0) إلى متجهين متعامدين لا يوازيان المحورين.",
+      "answer": "(2.5,2.5)+(2.5,−2.5)",
+      "steps": [
+        "زاويتاهما 45° و315°؛ الناتج (5,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "هل يمكن استعمال متوازي أضلاع غير منحل لجمع متجهين متوازيين؟",
+      "answer": "لا؛ يكون الشكل منحلّاً على مستقيم واحد، ويمكن الجمع بطريقة الطرف إلى الذيل.",
+      "steps": [
+        "اجمع الأطوال الموقعة على الاتجاه المشترك."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "لماذا نحدد مرجع قياس اتجاه المتجه؟",
+      "answer": "لأن زاوية من الشمال مع الساعة تختلف عن زاوية من محور x الموجب عكس الساعة.",
+      "steps": [
+        "مثال: الشرق 090° حقيقي و0° قياسي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "إذا a+b=b−a، فما المتجه a؟",
+      "answer": "المتجه الصفري",
+      "steps": [
+        "اطرح b ثم أضف a: 2a=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67a",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "فسر |a+b|≤|a|+|b| لفظياً.",
+      "answer": "طول المحصلة لا يتجاوز مجموع طولي المتجهين.",
+      "steps": [
+        "مسار مباشر لا يزيد على المسار المكسّر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67b",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متى تتحقق المساواة في متباينة المثلث؟",
+      "answer": "إذا كان المتجهان في الاتجاه نفسه أو أحدهما صفر.",
+      "steps": [
+        "المتوازيان باتجاه معاكس يعطيان فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "طالب يجمع سهمين بوصل طرفيهما مباشرة بعد توحيد الذيلين. صحح الخطأ.",
+      "answer": "هذا الوصل يعطي فرقاً لا مجموعاً؛ استخدم القطر من الذيل المشترك أو طريقة الطرف إلى الذيل.",
+      "steps": [
+        "ارسم متوازي الأضلاع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متى a+b=a؟",
+      "answer": "عندما b=0",
+      "steps": [
+        "اطرح a."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "عندما b=a≠0",
+        "عندما b=−a≠0"
+      ]
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "قارن طريقتي المثلث ومتوازي الأضلاع.",
+      "answer": "الأولى تجمع الأسهم بالتتابع وتناسب عدة متجهات، والثانية تضع ذيلين معاً وتستعمل القطر؛ الناتج واحد.",
+      "steps": [
+        "اشرح حفظ المقدار والاتجاه عند النقل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "جسم قذف من الأرض بسرعة 20 م/ث وزاوية 30°، g=10. جد المدى.",
+      "answer": "20√3 م",
+      "steps": [
+        "T=2، vx=10√3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "دوّر x′²=y′ بزاوية 45°. اكتب المعادلة.",
+      "answer": "(x+y)²/2=(y−x)/√2",
+      "steps": [
+        "التحويل العكسي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "دائرة مركزها (2,3) ونصف قطرها 4.",
+      "answer": "(x−2)²+(y−3)²=16",
+      "steps": [
+        "الصيغة القياسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "دائرة مركزها (−1,2) وقطرها 8.",
+      "answer": "(x+1)²+(y−2)²=16",
+      "steps": [
+        "r=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "قطع مكافئ رأسه (1,2) وبؤرته (1,4).",
+      "answer": "(x−1)²=8(y−2)",
+      "steps": [
+        "p=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "قطع مكافئ رأسه (−3,2) وبؤرته (2,2).",
+      "answer": "(y−2)²=20(x+3)",
+      "steps": [
+        "p=5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77a",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "كميات ثلاثة منتجات 5، 10، 15 وأسعارها 20، 10، 4. اكتب متجهين.",
+      "answer": "q=(5,10,15)، p=(20,10,4)",
+      "steps": [
+        "رتب الأنواع ترتيباً واحداً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77b",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "احسب الدخل الكلي للمنتجات السابقة.",
+      "answer": "260",
+      "steps": [
+        "5×20+10×10+15×4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حل 2sin x cos x−sin x=0.",
+      "answer": "x=kπ أو x=2kπ±π/3",
+      "steps": [
+        "sin x(2cos x−1)=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حل sin x−2cos²x=−1.",
+      "answer": "x=π/6+2kπ أو 5π/6+2kπ أو 3π/2+2kπ",
+      "steps": [
+        "2sin²x+sin x−1=0؛ sin x=1/2 أو −1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "مسافتان من A إلى B وC هما 10 و16 كم. أي مسافة BC ممكنة: 5 أو 12 أو 27؟",
+      "answer": "12 كم",
+      "steps": [
+        "6≤BC≤26."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "تمدد مثلث بعامل 3. ما نسبة مساحته الجديدة للأصلية؟",
+      "answer": "9",
+      "steps": [
+        "مربع عامل المقياس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q83",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صورة (2,4),(6,4),(6,8),(2,8) بتمدد نصفه حول الأصل؟",
+      "answer": "(1,2),(3,2),(3,4),(1,4)",
+      "steps": [
+        "اضرب كل إحداثي في 1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "حلل متجهاً مقداره 50 ووصف اتجاهه زاوية قياسية 30° إلى مركبتين متعامدتين.",
+      "answer": "المركبتان الموقعتان (43.301,25.000)",
+      "steps": [
+        "للزاوية القياسية x=r cosθ وy=r sinθ؛ للاتجاه الحقيقي x=r sinβ وy=r cosβ.",
+        "راع إشارة المركبة حسب الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RV1",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "هل نقطة النهاية هي ذيل السهم؟",
+      "answer": "لا، هي طرفه.",
+      "steps": [
+        "الذيل نقطة البداية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RV5",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "هل يشترط تساوي المقدارين ليكون متجهان متوازيين؟",
+      "answer": "لا",
+      "steps": [
+        "التوازي لا يشترط تساوي المقدار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RV9",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "عند طرح متجه، هل نجمع مع متجهه المعاكس؟",
+      "answer": "نعم",
+      "steps": [
+        "a−b=a+(−b)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RE1",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (0.000,3.000)، (4.000,3.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (4.000,6.000)؛ المقدار 7.211؛ الاتجاه 56.310°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R11",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة 40 كم/س شرقاً.",
+      "answer": "متجه",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كمية عددية",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "R12",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "صنف الكمية: سرعة 4 م/ث فقط.",
+      "answer": "كمية عددية",
+      "steps": [
+        "المتجه يتطلب مقداراً واتجاهاً؛ الكمية العددية تكفيها قيمة مقدارها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متجه",
+        "لا يمكن وصفها بأي منهما"
+      ]
+    },
+    {
+      "id": "R13",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (3.000,0.000)، (4.000,2.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (7.000,2.000)؛ المقدار 7.280؛ الاتجاه 15.945°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R14",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (4.000,0.000)، (-5.000,1.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (-1.000,1.000)؛ المقدار 1.414؛ الاتجاه 135.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R15",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (2.000,-3.000)، (0.000,-2.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (2.000,-5.000)؛ المقدار 5.385؛ الاتجاه 291.801°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R16",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (-3.000,0.000)، (-4.000,-2.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (-7.000,-2.000)؛ المقدار 7.280؛ الاتجاه 195.945°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R17",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (-60.000,0.000)، (130.000,0.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (70.000,0.000)؛ المقدار 70.000؛ الاتجاه 0.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R18",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (6.000,0.000)، (-10.000,0.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (-4.000,0.000)؛ المقدار 4.000؛ الاتجاه 180.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T1",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (4.000,-1.000)، (-3.000,1.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (1.000,0.000)؛ المقدار 1.000؛ الاتجاه 0.000°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "متجهات ممثلة بأسهم على شبكة: (3.000,0.000)، (4.000,2.000). ارسم الناتج بطريقة المثلث وحدد مقداره وزاويته القياسية.",
+      "answer": "الناتج (7.000,2.000)؛ المقدار 7.280؛ الاتجاه 15.945°.",
+      "steps": [
+        "انقل الأسهم دون تغيير أطوالها واتجاهاتها؛ صل ذيل الأول بطرف الأخير.",
+        "احسب المقدار بفيثاغورس والزاوية مع مراعاة الربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "أي كمية متجهة: كتلة 4 kg، زمن 3 s، إزاحة 5 m شمالاً؟",
+      "answer": "إزاحة 5 m شمالاً",
+      "steps": [
+        "لها مقدار واتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "كتلة 4 kg",
+        "زمن 3 s"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 85,
+      "printedPage": 412,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "محصلة 3 وحدات شرقاً و4 شمالاً، ما مقدارها؟",
+      "answer": "5",
+      "steps": [
+        "√(3²+4²)=5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "7",
+        "1"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "topic": "مقدمة في المتجهات",
+      "prompt": "قوة 10 N بزاوية 60° مع الأفقي الموجب. ما مركبتها الأفقية؟",
+      "answer": "5 N",
+      "steps": [
+        "10cos60°=5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l01.vector_geometry_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "10 N",
+        "5√3 N"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "item": "E1c",
+      "group": "E1c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 83,
+      "printedPage": 410,
+      "item": "G1C",
+      "group": "G1C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "item": "E2c",
+      "group": "E2c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 84,
+      "printedPage": 411,
+      "item": "G2C",
+      "group": "G2C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 85,
+      "printedPage": 412,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "item": "G3C",
+      "group": "G3C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "item": "G4A",
+      "group": "G4A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 86,
+      "printedPage": 413,
+      "item": "G4B",
+      "group": "G4B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 87,
+      "printedPage": 414,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 87,
+      "printedPage": 414,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "item": "E6a",
+      "group": "E6a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "item": "E6b",
+      "group": "E6b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "item": "G6A",
+      "group": "G6A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 88,
+      "printedPage": 415,
+      "item": "G6B",
+      "group": "G6B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 89,
+      "printedPage": 416,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q42a",
+      "group": "Q42a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q42b",
+      "group": "Q42b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q43a",
+      "group": "Q43a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q43b",
+      "group": "Q43b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q44a",
+      "group": "Q44a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q44b",
+      "group": "Q44b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q44c",
+      "group": "Q44c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q48a",
+      "group": "Q48a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q48b",
+      "group": "Q48b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q48c",
+      "group": "Q48c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q49a",
+      "group": "Q49a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q49b",
+      "group": "Q49b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q50a",
+      "group": "Q50a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q50b",
+      "group": "Q50b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 90,
+      "printedPage": 417,
+      "item": "Q50c",
+      "group": "Q50c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q54a",
+      "group": "Q54a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q54b",
+      "group": "Q54b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q54c",
+      "group": "Q54c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q55a",
+      "group": "Q55a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q55b",
+      "group": "Q55b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q55c",
+      "group": "Q55c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q67a",
+      "group": "Q67a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q67b",
+      "group": "Q67b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 91,
+      "printedPage": 418,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q77a",
+      "group": "Q77a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q77b",
+      "group": "Q77b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q83",
+      "group": "Q83",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 92,
+      "printedPage": 419,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "item": "RV1",
+      "group": "RV1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "item": "RV5",
+      "group": "RV5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "item": "RV9",
+      "group": "RV9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "RE1",
+      "group": "RE1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R11",
+      "group": "R11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R12",
+      "group": "R12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R13",
+      "group": "R13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R14",
+      "group": "R14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R15",
+      "group": "R15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R16",
+      "group": "R16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R17",
+      "group": "R17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R18",
+      "group": "R18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T1",
+      "group": "T1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T2",
+      "group": "T2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 83,
+      "printedPage": 410,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 85,
+      "printedPage": 412,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 88,
+      "printedPage": 415,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E2a — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E2b — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E2c — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G2A — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "G2B — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "G2C — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "E3 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "G3A — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "G3B — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "E4 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "G4A — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "G5 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "E6a — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "G6A — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q7 — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q8 — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q9 — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q10 — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q11 — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q12 — رسم بمقياس",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q13 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "Q14 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q15 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "Q16 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "Q17 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
+    },
+    {
+      "group": "Q18 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "Q19 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
+    },
+    {
+      "group": "Q20 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "Q21 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "Q27 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "Q31 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q38 — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "Q39 — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "Q40 — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "Q41 — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    },
+    {
+      "group": "Q42a — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    },
+    {
+      "group": "Q43a — تحليل المتجه",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+      ]
+    },
+    {
+      "group": "RE1 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "R13 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+      ]
+    },
+    {
+      "group": "R14 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+      ]
+    },
+    {
+      "group": "R15 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
+      ]
+    },
+    {
+      "group": "R16 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "T1 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+      ]
+    },
+    {
+      "group": "T2 — المتجهات",
+      "expected": "الأسهم مرتبة من الطرف إلى الذيل؛ الناتج يصل البداية بالنهاية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-090-M2-83-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 83,
+        "printedPage": 410
+      },
+      "expectedMathematics": "المتجه والكمية العددية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-090-M2-84-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 84,
+        "printedPage": 411
+      },
+      "expectedMathematics": "الوضع القياسي والاتجاه",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-090-M2-84-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 84,
+        "printedPage": 411
+      },
+      "expectedMathematics": "العلاقات بين المتجهات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-090-M2-85-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 85,
+        "printedPage": 412
+      },
+      "expectedMathematics": "الجمع الهندسي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-090-M2-86-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 86,
+        "printedPage": 413
+      },
+      "expectedMathematics": "الضرب في كمية عددية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-090-M2-87-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 87,
+        "printedPage": 414
+      },
+      "expectedMathematics": "الملاحة والمحصلة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-090-M2-88-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 88,
+        "printedPage": 415
+      },
+      "expectedMathematics": "المركبات المتعامدة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-090-M2-91-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 91,
+        "printedPage": 418
+      },
+      "expectedMathematics": "الموازن والاتزان",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:7-1 (ص PDF 83)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF83, direct visual review PDF83–92."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l01-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "7e8dffa00433f03ee63fac3c5bb4a51e7630f18111edda2ec0eaf4143466b939",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}
