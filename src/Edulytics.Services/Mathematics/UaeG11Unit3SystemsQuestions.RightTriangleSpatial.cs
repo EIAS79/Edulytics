@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11RotSupports(f))return G11RotPrompt(f,p);
         if(G11TlSupports(f))return G11TlPrompt(f,p);
         if(G11RfSupports(f))return G11RfPrompt(f,p);
         if(G11TeSupports(f))return G11TePrompt(f,p);
@@ -531,6 +532,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11RotSupports(f))return G11RotSolve(f,p);
         if(G11TlSupports(f))return G11TlSolve(f,p);
         if(G11RfSupports(f))return G11RfSolve(f,p);
         if(G11TeSupports(f))return G11TeSolve(f,p);
@@ -565,6 +567,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11RotSupports(f))return G11RotVerify(f,p,raw);
         if(G11TlSupports(f))return G11TlVerify(f,p,raw);
         if(G11RfSupports(f))return G11RfVerify(f,p,raw);
         if(G11TeSupports(f))return G11TeVerify(f,p,raw);
@@ -2975,6 +2978,99 @@ internal static partial class UaeG11Unit3SystemsQuestions
             long xx=nx/dx,yy=ny/dy;if(xx < -1000||xx>1000||yy < -1000||yy>1000)return false;
             if(p["t"]%2==0){var image=G11TlTransform(pp[j].X,pp[j].Y,p,false);var candidate=G11TlTransform((int)xx,(int)yy,p,false);if(image!=candidate)return false;}
             else {var original=G11TlTransform((int)xx,(int)yy,p,true);if(original!=pp[j])return false;}
+        }
+        return true;
+    }
+
+    private const string G11RotPrefix="uae.g11.unified.u11.l03.";
+    private static bool G11RotSupports(string? f)=>f==G11RotPrefix+"proof_step_choice"||G11RotCoord(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11RotBank=[
+        ("ما قيمة x²+y² بعد دوران (x,y) بزاوية 90° حول الأصل؟","x²+y²","−x²−y²","x²−y²"),
+        ("كيف تتغير (x,y) عند دوران 90° ثم عند 180° حول الأصل عكس الساعة؟","(−y,x)؛ (−x,−y)","(y,−x)؛ (x,−y)","(−x,y)؛ (y,x)"),
+        ("ما صورة (x,y) بعد دوران 270° عكس الساعة حول الأصل؟","(y,−x)","(−y,x)","(−x,−y)"),
+        ("حول الأصل، الشكل A(1,2)، B(4,3)، C(2,6) صار A(-1,-2)، B(-4,-3)، C(-2,-6). ما الزاوية عكس عقارب الساعة؟","180°","270°","0°"),
+        ("حول الأصل، الشكل A(2,-2)، B(5,-1)، C(3,2) صار A(2,2)، B(1,5)، C(-2,3). ما الزاوية عكس عقارب الساعة؟","90°","180°","270°"),
+        ("حول الأصل، الشكل A(3,-1)، B(6,0)، C(4,3) صار A(1,3)، B(0,6)، C(-3,4). ما الزاوية عكس عقارب الساعة؟","90°","180°","270°"),
+        ("حول الأصل، الشكل A(3,1)، B(6,2)، C(4,5) صار A(1,-3)، B(2,-6)، C(5,-4). ما الزاوية عكس عقارب الساعة؟","270°","0°","90°"),
+        ("حول الأصل، الشكل A(-3,-1)، B(0,0)، C(-2,3) صار A(-1,3)، B(0,0)، C(3,2). ما الزاوية عكس عقارب الساعة؟","270°","0°","90°"),
+        ("حول الأصل، الشكل A(-2,2)، B(1,3)، C(-1,6) صار A(2,-2)، B(-1,-3)، C(1,-6). ما الزاوية عكس عقارب الساعة؟","180°","270°","0°"),
+        ("قطعة غير متناظرة تطابق صورة لها بعد تدويرها نصف دورة. ما التحويل؟","دوران 180°","انعكاس حول محور y","تمدد بمعامل 2"),
+        ("إذا دار المثلث حول رأس B(2,−1) بزاوية 90°، فما B′؟","(2,−1)","(1,2)","(−2,1)"),
+        ("نقطة في الربع الرابع تدور 90° عكس الساعة حول الأصل. في أي ربع تقع؟","الأول","الثاني","الثالث"),
+        ("دوران زاويته x° عكس عقارب الساعة؛ ما زاوية الدوران العكسي في الاتجاه نفسه ضمن دورة كاملة؟","(360−x)°","x°","(180−x)°"),
+        ("نقطة في الربع الأول تدور 90° عكس الساعة حول الأصل. أين صورتها؟","الربع الثاني","الربع الثالث","الربع الرابع"),
+        ("أي دوران حول الأصل ينتج القاعدة (x,y)→(−y,x)؟","90° عكس الساعة","180°","270° عكس الساعة"),
+        ("أي عبارة ليست صحيحة عن دوران مثلث؟","يتغير ترتيب الرؤوس من اتجاه موجب إلى سالب","يحفظ قياسات الزوايا","يحفظ أطوال الأضلاع"),
+        ("مضلع وصورته من دوران 180°؛ أي تحويل يثبت التطابق بينهما؟","الدوران حول المركز المشترك 180°","تمدد بمعامل 3","انعكاس يغير ترتيب الرؤوس"),
+        ("عدد سكان منطقة 315 مليوناً، والعالم 7 مليارات. ما النسبة المئوية؟","4.5%","0.45%","45%"),
+        ("سلم طوله 13 م، وقاعدته تبعد 5 م عن الحائط. أوجد ارتفاع أعلاه.","12 م","8 م","18 م"),
+        ("تحرك جسم 48 كم غرباً ثم 20 كم شمالاً. أوجد متجه الإزاحة والمقدار.","(−48,20)، 52 كم","(48,20)، 68 كم","(−20,48)، 52 كم"),
+        ("تبدلت إشارة x لكل رأس وبقي y ثابتاً. حدد التحويل.","انعكاس","إزاحة","دوران 180°"),
+        ("دائرة نصف قطرها 2 ومركزها (1,3) تحرك مركزها إلى (5,−1) دون تغير نصف القطر. اختر التحويل (x+4,y−4) المناسب.","إزاحة","انعكاس حول x","تمدد"),
+        ("تحولت الرؤوس وفق (−x,−y). حدد التحويل حول الأصل.","دوران 180°","إزاحة","انعكاس حول y"),
+        ("بابان عند (0,2) و(12,4)، وطاولة على الخط y=0. أين توضع نقطة P لتقليل مجموع المسافتين من البابين؟","(4,0)","(6,0)","(8,0)"),
+        ("نقطة في إطار رسوم متحركة عند (2,2) تصبح (8,4). حدد متجه الحركة.","(6,2)","(10,6)","(−6,−2)"),
+        ("ما النقطة الثابتة التي يدور حولها الشكل؟","مركز الدوران","خط الانعكاس","متجه الإزاحة"),
+        ("ما قياس الزاوية التي يدورها كل شعاع من مركز الدوران؟","زاوية الدوران","المسافة بين المركز والرأس","معامل التمدد"),
+        ("لعبة تدور 45° كل 3 ثوانٍ. كم ثانية لتعود لأول مرة إلى موقعها الأصلي؟","24 ثانية","8 ثوانٍ","45 ثانية"),
+        ("ما التحويل الذي يحفظ المسافة إلى مركز ثابت ويغير اتجاه الشعاع بزاوية واحدة لكل نقطة؟","الدوران","الإزاحة","تمدد بمعامل 2")
+    ];
+    private static int G11RotIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11RotBank.Length;
+    private static int G11RotRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11RotPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11RotCoord(f))return G11RotCoordPrompt(f,p);
+        var z=G11RotBank[G11RotIndex(p)];int r=G11RotRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11RotSolve(string f,IReadOnlyDictionary<string,int> p)=>G11RotCoord(f)?G11RotCoordSolve(f,p):(G11RotRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11RotVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11RotCoord(f))return G11RotCoordVerify(f,p,raw);
+        var z=G11RtSlots(raw);int r=G11RotRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11RotCoord(string? f)=>f==G11RotPrefix+"point_coordinates"||f==G11RotPrefix+"polygon_coordinates";
+    private static (int X,int Y)[] G11RotPoints(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int x=p["a"]-11,y=p["b"]-11;
+        return f.EndsWith("polygon_coordinates",StringComparison.Ordinal)?[(x,y),(x+3,y+1),(x+1,y+4)]:[(x,y)];
+    }
+    private static (int X,int Y) G11RotTransform(int x,int y,IReadOnlyDictionary<string,int> p,bool inverse)
+    {
+        int m=p["m"]%6,k=p["t"]%9-4;
+        int cx=m<3?0:k,cy=m<3?0:p["a"]%7-3;int r=m%3+1;if(inverse)r=4-r;int u=x-cx,v=y-cy;return r switch{1=>(cx-v,cy+u),2=>(cx-u,cy-v),_=>(cx+v,cy-u)};
+    }
+    private static string G11RotDescription(IReadOnlyDictionary<string,int> p)
+    {
+        int m=p["m"]%6,k=p["t"]%9-4;
+        int cx=m<3?0:k,cy=m<3?0:p["a"]%7-3;return $"الدوران {90*(m%3+1)}° عكس عقارب الساعة حول ({cx},{cy})";
+    }
+    private static string G11RotCoordPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        var pp=G11RotPoints(f,p);var description=G11RotDescription(p);bool inverse=p["t"]%2==0;
+        if(inverse)pp=pp.Select(z=>G11RotTransform(z.X,z.Y,p,false)).ToArray();
+        return $"أوجد {(inverse?"الأصل قبل":"الصورة بعد")} {description} للنقاط بالترتيب {string.Join("؛ ",pp.Select(z=>$"({z.X},{z.Y})"))}. أدخل x ثم y لكل نقطة، مفصولة بفواصل.";
+    }
+    private static string G11RotCoordSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        var pp=G11RotPoints(f,p);
+        if(p["t"]%2!=0)pp=pp.Select(z=>G11RotTransform(z.X,z.Y,p,false)).ToArray();
+        return string.Join(",",pp.SelectMany(z=>new[]{z.X,z.Y}).Select(z=>z.ToString(CultureInfo.InvariantCulture)));
+    }
+    private static bool G11RotCoordVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var pp=G11RotPoints(f,p);var z=G11RtSlots(raw);
+        if(z.Length!=2*pp.Length)return false;
+        for(int j=0;j<pp.Length;j++)
+        {
+            if(!LogPropParse(z[2*j],out long nx,out long dx)||!LogPropParse(z[2*j+1],out long ny,out long dy)||dx<=0||dy<=0||nx%dx!=0||ny%dy!=0)return false;
+            long xx=nx/dx,yy=ny/dy;if(xx < -1000||xx>1000||yy < -1000||yy>1000)return false;
+            if(p["t"]%2==0){var image=G11RotTransform(pp[j].X,pp[j].Y,p,false);var candidate=G11RotTransform((int)xx,(int)yy,p,false);if(image!=candidate)return false;}
+            else {var original=G11RotTransform((int)xx,(int)yy,p,true);if(original!=pp[j])return false;}
         }
         return true;
     }
