@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:01",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -50,17 +50,15 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Related unit study guide, mid-unit and chapter-test identity items still require local source reconciliation. Exact response parity for open symbolic expressions, compound source items and mixed-review mappings not independently complete; keep A_C_IN_PROGRESS."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
-    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+    "Independent audit of source-level denominator, mathematical equivalence and exact-response sufficiency; no independently certified coverage percentage.",
+    "Teacher guide unavailable; original skill-aligned cooldowns retained. No CI, merge, production routing or deployment."
   ],
   "indexCode": "G11-063",
   "title": "المتطابقات المثلثية",
@@ -407,7 +405,7 @@
       "printedPage": 224,
       "topic": "تبسيط متطابقة مثلثية",
       "prompt": "بسّط 1/(1+cosθ) حيث يكون التعبير الأصلي معرّفًا، مع ذكر المجال.",
-      "answer": "csc²θ−cotθ cscθ؛ الأصل cosθ≠−1؛ تُذكر النقاط التي لا تغطيها الصيغة البديلة صراحة.",
+      "answer": "csc²θ−cotθ cscθ إذا sinθ≠0؛ عند θ=2kπ قيمة الأصل 1/2. مجال الأصل cosθ≠−1.",
       "steps": [
         "اضرب في 1−cosθ واستعمل 1−cos²θ=sin²θ. الصيغة الخالية من الكسور صالحة حيث sinθ≠0؛ عند θ=2kπ قيمة الأصل 1/2.",
         "حافظ على مجال التعبير الأصلي."
@@ -1222,7 +1220,7 @@
       "printedPage": 225,
       "topic": "تبسيط متطابقة مثلثية",
       "prompt": "بسّط 5/(secθ+1) حيث يكون التعبير الأصلي معرّفًا، مع ذكر المجال.",
-      "answer": "5cotθ cscθ(1−cosθ)؛ المجال الأصلي: جميع القيم التي تعرّف كل نسبة ولا تصفّر أي مقام ظاهر.",
+      "answer": "5cotθ cscθ(1−cosθ) عندما sinθ cosθ≠0؛ عند cosθ=1 قيمة الأصل 5/2. الأصل يستبعد cosθ=0 أو −1.",
       "steps": [
         "اكتب 5cosθ/(1+cosθ) واضرب في المرافق.",
         "حافظ على مجال التعبير الأصلي."
@@ -1314,7 +1312,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q51",
@@ -1418,7 +1418,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q57",
@@ -1433,7 +1435,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q58",
@@ -1448,7 +1452,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q59",
@@ -1463,7 +1469,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q60",
@@ -1531,7 +1539,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q64",
@@ -1546,7 +1556,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q65",
@@ -1561,7 +1573,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q66",
@@ -1576,7 +1590,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q67",
@@ -1865,7 +1881,9 @@
         "c"
       ],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u03.l07.review_linear_regression"
+      ]
     },
     {
       "id": "ADV-Q85",
@@ -1879,7 +1897,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.review_subset_relation"
+      ]
     },
     {
       "id": "ADV-Q86",
@@ -1893,7 +1913,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.review_subset_relation"
+      ]
     },
     {
       "id": "ADV-Q87",
@@ -1907,7 +1929,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q88",
@@ -1921,7 +1945,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "ADV-Q89",
@@ -2884,7 +2910,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "GEN-Q45",
@@ -2926,7 +2954,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
     },
     {
       "id": "GEN-Q48",
@@ -3002,7 +3032,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u10.l01.review_probability_add_count"
+      ]
     },
     {
       "id": "GEN-Q53",
@@ -3016,7 +3048,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u01.l03.equation_context_value"
+      ]
     },
     {
       "id": "GEN-Q54",
@@ -3030,7 +3064,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u05.l01.is_growth"
+      ]
     },
     {
       "id": "GEN-Q55",
@@ -3205,7 +3241,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g11.unified.u06.l03.rational_equation_set"
+      ]
     },
     {
       "id": "GEN-Q66",
@@ -3220,7 +3258,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u06.l07.rational_equation_exact_root"
+      ]
     },
     {
       "id": "GEN-Q67",
@@ -3235,7 +3275,9 @@
       ],
       "printedParts": [],
       "teacherReview": true,
-      "families": []
+      "families": [
+        "uae.g10.general.u06.l07.rational_equation_exact_root"
+      ]
     },
     {
       "id": "COOLDOWN-1",
@@ -3287,6 +3329,1182 @@
       "teacherReview": true,
       "families": [
         "uae.g11.unified.u10.l01.cofunction_shift_value"
+      ]
+    },
+    {
+      "id": "ADV-VOC-1",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل secθ على المجال الأصلي، واذكر القيود.",
+      "answer": "1/cosθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-VOC-2",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sinθ/cosθ على المجال الأصلي، واذكر القيود.",
+      "answer": "tanθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-VOC-3",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sec²θ−1 على المجال الأصلي، واذكر القيود.",
+      "answer": "tan²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-VOC-4",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل cos(π/2−θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-VOC-5",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل tan(−θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "−tanθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-REV-E1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا secθ=−5/3 والزاوية في الربع 2، أوجد sinθ بدقة.",
+      "answer": "sinθ=4/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q11",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا tanθ=9/4 والزاوية في الربع 1، أوجد secθ وcosθ بدقة.",
+      "answer": "secθ=√(97/16)؛ cosθ=√(16/97)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q12",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=−√(4/53) والزاوية في الربع 2، أوجد cotθ وsinθ بدقة.",
+      "answer": "cotθ=−2/7؛ sinθ=√(49/53)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q13",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=5/13 والزاوية في الربع 4، أوجد cscθ وtanθ بدقة.",
+      "answer": "cscθ=−13/12؛ tanθ=−12/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q14",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا tanθ=3/7 والزاوية في الربع 1، أوجد cotθ وcosθ بدقة.",
+      "answer": "cotθ=7/3؛ cosθ=√(49/58)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q15",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cotθ=−9/4 والزاوية في الربع 4، أوجد secθ وsinθ بدقة.",
+      "answer": "secθ=√(97/81)؛ sinθ=−√(16/97)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q16",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cotθ=5/12 والزاوية في الربع 3، أوجد cosθ وsinθ بدقة.",
+      "answer": "cosθ=−5/13؛ sinθ=−12/13",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q17",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sin²(−θ)+cos²(−θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "1؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المربعات تزيل الإشارة؛ فيثاغورس.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q18",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sin²θ+cos²θ+cot²θ على المجال الأصلي، واذكر القيود.",
+      "answer": "csc²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المجموع الأول1؛ 1+cot²=csc².",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q19",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل (sec²θ−tan²θ)/cos(−θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "secθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "البسط1 وجيب التمام زوجي.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q20",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sec²θ/(1+tan²θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "1؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المقام يساوي البسط.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q21",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل 1/(1−sinθ) على المجال الأصلي، واذكر القيود.",
+      "answer": "sec²θ+tanθ secθ إذا cosθ≠0؛ عند sinθ=−1 قيمة الأصل 1/2. الأصل sinθ≠1.",
+      "steps": [
+        "اضرب في المرافق (1+sinθ)، مع استبعاد النقاط التي لا يعرف فيها الشكل البديل.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q22",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل cosθ/(1+secθ) على المجال الأصلي، واذكر القيود.",
+      "answer": "cos²θ/(1+cosθ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "حوّل sec إلى مقلوب ثم اجمع المقام.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q69",
+      "physicalPage": 285,
+      "printedPage": 266,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا sinθ=5/13 والزاوية في الربع 1، أوجد tanθ بدقة.",
+      "answer": "tanθ=5/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "ADV-REV-Q70",
+      "physicalPage": 285,
+      "printedPage": 266,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل 1−1/csc²θ على المجال الأصلي، واذكر القيود.",
+      "answer": "1/(1+tan²θ) عندما sinθ cosθ≠0؛ عند cosθ=0 الأصل يساوي صفرًا. أصل التعبير يستبعد sinθ=0.",
+      "steps": [
+        "1−sin²θ=cos²θ؛ اقلب sec²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-CUM-Q67",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا sinθ=12/13 والزاوية في الربع 1، أوجد tanθ بدقة.",
+      "answer": "tanθ=12/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "ADV-CUM-Q68",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=−5/13 والزاوية في الربع 3، أوجد cscθ بدقة.",
+      "answer": "cscθ=−13/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "ADV-CUM-Q69",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا tanθ=−8/5 والزاوية في الربع 4، أوجد secθ بدقة.",
+      "answer": "secθ=√(89/25)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cotθ=7/4 والزاوية في الربع 1، أوجد sinθ وcosθ بدقة.",
+      "answer": "sinθ=√(16/65)؛ cosθ=√(49/65)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q2",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا tanθ=−2/3 والزاوية في الربع 2، أوجد sinθ وsecθ بدقة.",
+      "answer": "sinθ=√(4/13)؛ secθ=−√(13/9)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q3",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=√(9/73) والزاوية في الربع 1، أوجد cscθ وtanθ بدقة.",
+      "answer": "cscθ=√(73/64)؛ tanθ=8/3",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sin(−θ)/tan(−θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "cosθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "حوّل الظل إلى قسمة؛ الإشارتان تتلاشيان.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q5",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sec²θ/(1+cot²θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "tan²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المقام csc²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q6",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sin(90°−θ)/(1+cot²(90°−θ)) على المجال الأصلي، واذكر القيود.",
+      "answer": "cos³θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التتام و1+tan²=sec².",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q7",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sinθ/(1+secθ) على المجال الأصلي، واذكر القيود.",
+      "answer": "sinθ cosθ/(1+cosθ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "وحّد المقام داخل المقام.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q8",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "زاوية ارتفاع وانخفاض متتامة",
+      "prompt": "خط نظر يصنع زاوية انخفاض 28° مع الأفقي. (أ) إذا كانت α زاوية الارتفاع من الطرف الآخر وβ الزاوية بين الخط والعمودي، فعبّر عن sinα بدلالة cosβ. (ب) أوجد β.",
+      "answer": "أ: sinα=cosβ؛ ب: α=28°، β=62°.",
+      "steps": [
+        "الأفقيان متوازيان، وزاويتا الارتفاع والانخفاض متساويتان.",
+        "α+β=90°؛ استعمل التتام."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u14.l10.cofunction_angle_degrees"
+      ]
+    },
+    {
+      "id": "ADV-MID-Q9",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل cscθ (أي صيغة تساويها لكل قيم المجال المشترك؟) على المجال الأصلي، واذكر القيود.",
+      "answer": "sec(π/2−θ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل متطابقة التتام؛ الجذر الموجب √(1+cot²θ)=|cscθ| وليس cscθ دائمًا.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q1",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cscθ=−13/12 والزاوية في الربع 3، أوجد sinθ وcosθ بدقة.",
+      "answer": "sinθ=−12/13؛ cosθ=−5/13",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q2",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا tanθ=3/7 والزاوية في الربع 3، أوجد cscθ وsecθ بدقة.",
+      "answer": "cscθ=−√(58/9)؛ secθ=−√(58/49)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_pair"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q3",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sin(90°−θ)/tan(90°−θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التتام: cosθ/cotθ=sinθ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q4",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل (sec²θ−1)/(1+tan²θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "sin²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "tan²θ/sec²θ=sin²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q5",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sinθ(1+cot²θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "cscθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "1+cot²θ=csc²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "ADV-TEST-Q11",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل tan(−θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "sin(−θ)/cos(−θ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "تعريف الظل؛ tan(−θ)=−tanθ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-VOC-Q2",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل tanθ=sinθ/cosθ (اسم المتطابقة) على المجال الأصلي، واذكر القيود.",
+      "answer": "متطابقة القسمة؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-VOC-Q3",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل مساواة صحيحة لكل قيمة في المجال المشترك (المصطلح) على المجال الأصلي، واذكر القيود.",
+      "answer": "متطابقة؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-VOC-Q7",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل secθ=1/cosθ (اسم المتطابقة) على المجال الأصلي، واذكر القيود.",
+      "answer": "متطابقة المقلوب؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-VOC-Q9",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sin²θ+cos²θ=1 (اسم المتطابقة) على المجال الأصلي، واذكر القيود.",
+      "answer": "متطابقة فيثاغورس؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-REV-E1",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=5/13 والزاوية في الربع 1، أوجد sinθ بدقة.",
+      "answer": "sinθ=12/13",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-REV-E2",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل cosθ secθ cotθ على المجال الأصلي، واذكر القيود.",
+      "answer": "cotθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "cosθ secθ=1.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q10",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=√(1/2) والزاوية في الربع 4، أوجد sinθ بدقة.",
+      "answer": "sinθ=−√(1/2)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q11",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cotθ=−5/7 والزاوية في الربع 2، أوجد secθ بدقة.",
+      "answer": "secθ=−√(74/25)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q12",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cotθ=7/3 والزاوية في الربع 1، أوجد tanθ بدقة.",
+      "answer": "tanθ=3/7",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q13",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا sinθ=−15/17 والزاوية في الربع 3، أوجد cosθ بدقة.",
+      "answer": "cosθ=−8/17",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q14",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cotθ=−5/12 والزاوية في الربع 4، أوجد cscθ بدقة.",
+      "answer": "cscθ=−13/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q15",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "نسبة مثلثية من قطر مستطيل",
+      "prompt": "ملعب مستطيل طوله 120 م وعرضه 35 م. يصنع قطره زاوية θ مع الضلع الطويل. أوجد sinθ بدقة.",
+      "answer": "7/25.",
+      "steps": [
+        "القطر=√(120²+35²)=125 م.",
+        "sinθ=35/125=7/25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l04.two_selected_ratios"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q16",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل 1−tanθ sinθ cosθ على المجال الأصلي، واذكر القيود.",
+      "answer": "cos²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "tanθ sinθ cosθ=sin²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q17",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل tanθ cscθ على المجال الأصلي، واذكر القيود.",
+      "answer": "secθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ألغ sinθ حيث لا يساوي صفرًا.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q18",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل sinθ+cosθ cotθ على المجال الأصلي، واذكر القيود.",
+      "answer": "cscθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "البسط على sinθ هو sin²θ+cos²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-REV-Q19",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل cosθ(1+tan²θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "secθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل 1+tan²θ=sec²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-CUM-Q64",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cotθ=8/3 والزاوية في الربع 1، أوجد tanθ بدقة.",
+      "answer": "tanθ=3/8",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-CUM-Q65",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=√(25/89) والزاوية في الربع 1، أوجد sinθ بدقة.",
+      "answer": "sinθ=√(64/89)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-CUM-Q66",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=−12/13 والزاوية في الربع 2، أوجد cscθ بدقة.",
+      "answer": "cscθ=13/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-CUM-Q67",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا secθ=25/7 والزاوية في الربع 4، أوجد cosθ بدقة.",
+      "answer": "cosθ=7/25",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q4",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=−8/17 والزاوية في الربع 2، أوجد sinθ بدقة.",
+      "answer": "sinθ=15/17",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q5",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا secθ=√(97/81) والزاوية في الربع 4، أوجد cotθ بدقة.",
+      "answer": "cotθ=−9/4",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q6",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cosθ=−√(25/89) والزاوية في الربع 2، أوجد tanθ بدقة.",
+      "answer": "tanθ=−8/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q7",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cscθ=−√(34/25) والزاوية في الربع 3، أوجد secθ بدقة.",
+      "answer": "secθ=−√(34/9)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q8",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا cscθ=−13/5 والزاوية في الربع 4، أوجد cotθ بدقة.",
+      "answer": "cotθ=−12/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-TEST-Q9",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "topic": "قيمة دقيقة وإشارة من الربع",
+      "prompt": "إذا sinθ=5/13 والزاوية في الربع 1، أوجد secθ بدقة.",
+      "answer": "secθ=13/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.signed_ratio_target"
+      ]
+    },
+    {
+      "id": "GEN-STD-E1",
+      "physicalPage": 215,
+      "printedPage": 771,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل cosθ/(secθ+tanθ) على المجال الأصلي، واذكر القيود.",
+      "answer": "1−sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "حوّل المقام إلى (1+sinθ)/cosθ ثم حلّل cos²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-STD-Q1",
+      "physicalPage": 216,
+      "printedPage": 772,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل secθ/(cotθ+tanθ) على المجال الأصلي، واذكر القيود.",
+      "answer": "sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المقام=(cos²θ+sin²θ)/(sinθ cosθ).",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-STD-Q4",
+      "physicalPage": 216,
+      "printedPage": 772,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل (cot²θ−csc²θ)/(tan²θ−sec²θ) على المجال الأصلي، واذكر القيود.",
+      "answer": "1؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "كل من البسط والمقام يساوي −1.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-STD-Q6",
+      "physicalPage": 216,
+      "printedPage": 772,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل (cotθ+1)²−2cotθ على المجال الأصلي، واذكر القيود.",
+      "answer": "csc²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "وسّع المربع؛ يختفي الحد الخطي ويبقى cot²θ+1.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
+      ]
+    },
+    {
+      "id": "GEN-STD-CUM-Q5",
+      "physicalPage": 217,
+      "printedPage": 773,
+      "topic": "تبسيط أو إكمال متطابقة",
+      "prompt": "بسّط أو أكمل cosθ cscθ cotθ على المجال الأصلي، واذكر القيود.",
+      "answer": "(1−sin²θ)/sin²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل القسمة والمقلوب ثم cos²θ=1−sin²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u10.l01.symbolic_identity_choice"
       ]
     }
   ],
@@ -6320,6 +7538,1148 @@
       "item": "Q67",
       "group": "GEN-Q67",
       "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q1",
+      "group": "ADV-VOC-1",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q1",
+      "group": "ADV-VOC-1",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q2",
+      "group": "ADV-VOC-2",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q2",
+      "group": "ADV-VOC-2",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q3",
+      "group": "ADV-VOC-3",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q3",
+      "group": "ADV-VOC-3",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q4",
+      "group": "ADV-VOC-4",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q4",
+      "group": "ADV-VOC-4",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q5",
+      "group": "ADV-VOC-5",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 282,
+      "printedPage": 263,
+      "item": "VOC-Q5",
+      "group": "ADV-VOC-5",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-E1",
+      "group": "ADV-REV-E1",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-E1",
+      "group": "ADV-REV-E1",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q11",
+      "group": "ADV-REV-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q11",
+      "group": "ADV-REV-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q12",
+      "group": "ADV-REV-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q12",
+      "group": "ADV-REV-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q13",
+      "group": "ADV-REV-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q13",
+      "group": "ADV-REV-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q14",
+      "group": "ADV-REV-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q14",
+      "group": "ADV-REV-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q15",
+      "group": "ADV-REV-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q15",
+      "group": "ADV-REV-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q16",
+      "group": "ADV-REV-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q16",
+      "group": "ADV-REV-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q17",
+      "group": "ADV-REV-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q17",
+      "group": "ADV-REV-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q18",
+      "group": "ADV-REV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q18",
+      "group": "ADV-REV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q19",
+      "group": "ADV-REV-Q19",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q19",
+      "group": "ADV-REV-Q19",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q20",
+      "group": "ADV-REV-Q20",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q20",
+      "group": "ADV-REV-Q20",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q21",
+      "group": "ADV-REV-Q21",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q21",
+      "group": "ADV-REV-Q21",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q22",
+      "group": "ADV-REV-Q22",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 283,
+      "printedPage": 264,
+      "item": "REV-Q22",
+      "group": "ADV-REV-Q22",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 285,
+      "printedPage": 266,
+      "item": "REV-Q69",
+      "group": "ADV-REV-Q69",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 285,
+      "printedPage": 266,
+      "item": "REV-Q69",
+      "group": "ADV-REV-Q69",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 285,
+      "printedPage": 266,
+      "item": "REV-Q70",
+      "group": "ADV-REV-Q70",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 285,
+      "printedPage": 266,
+      "item": "REV-Q70",
+      "group": "ADV-REV-Q70",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q67",
+      "group": "ADV-CUM-Q67",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q67",
+      "group": "ADV-CUM-Q67",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q68",
+      "group": "ADV-CUM-Q68",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q68",
+      "group": "ADV-CUM-Q68",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q69",
+      "group": "ADV-CUM-Q69",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q69",
+      "group": "ADV-CUM-Q69",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q76",
+      "group": "ADV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 260,
+      "printedPage": 241,
+      "item": "CUM-Q76",
+      "group": "ADV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q1",
+      "group": "ADV-MID-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q1",
+      "group": "ADV-MID-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q2",
+      "group": "ADV-MID-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q2",
+      "group": "ADV-MID-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q3",
+      "group": "ADV-MID-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q3",
+      "group": "ADV-MID-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q4",
+      "group": "ADV-MID-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q4",
+      "group": "ADV-MID-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q5",
+      "group": "ADV-MID-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q5",
+      "group": "ADV-MID-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q6",
+      "group": "ADV-MID-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q6",
+      "group": "ADV-MID-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q7",
+      "group": "ADV-MID-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q7",
+      "group": "ADV-MID-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q8",
+      "group": "ADV-MID-Q8",
+      "printedParts": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q8",
+      "group": "ADV-MID-Q8",
+      "printedParts": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "book": "M1",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q9",
+      "group": "ADV-MID-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 262,
+      "printedPage": 243,
+      "item": "MID-Q9",
+      "group": "ADV-MID-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q1",
+      "group": "ADV-TEST-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q1",
+      "group": "ADV-TEST-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q2",
+      "group": "ADV-TEST-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q2",
+      "group": "ADV-TEST-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q3",
+      "group": "ADV-TEST-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q3",
+      "group": "ADV-TEST-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q4",
+      "group": "ADV-TEST-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q4",
+      "group": "ADV-TEST-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q5",
+      "group": "ADV-TEST-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q5",
+      "group": "ADV-TEST-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "M1",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q11",
+      "group": "ADV-TEST-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "M4",
+      "physicalPage": 286,
+      "printedPage": 267,
+      "item": "TEST-Q11",
+      "group": "ADV-TEST-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "item": "VOC-Q2",
+      "group": "GEN-VOC-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 39,
+      "printedPage": 816,
+      "item": "VOC-Q2",
+      "group": "GEN-VOC-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "item": "VOC-Q3",
+      "group": "GEN-VOC-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 39,
+      "printedPage": 816,
+      "item": "VOC-Q3",
+      "group": "GEN-VOC-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "item": "VOC-Q7",
+      "group": "GEN-VOC-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 39,
+      "printedPage": 816,
+      "item": "VOC-Q7",
+      "group": "GEN-VOC-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 211,
+      "printedPage": 767,
+      "item": "VOC-Q9",
+      "group": "GEN-VOC-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 39,
+      "printedPage": 816,
+      "item": "VOC-Q9",
+      "group": "GEN-VOC-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-E1",
+      "group": "GEN-REV-E1",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-E1",
+      "group": "GEN-REV-E1",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-E2",
+      "group": "GEN-REV-E2",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-E2",
+      "group": "GEN-REV-E2",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q10",
+      "group": "GEN-REV-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q10",
+      "group": "GEN-REV-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q11",
+      "group": "GEN-REV-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q11",
+      "group": "GEN-REV-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q12",
+      "group": "GEN-REV-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q12",
+      "group": "GEN-REV-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q13",
+      "group": "GEN-REV-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q13",
+      "group": "GEN-REV-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q14",
+      "group": "GEN-REV-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q14",
+      "group": "GEN-REV-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q15",
+      "group": "GEN-REV-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q15",
+      "group": "GEN-REV-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q16",
+      "group": "GEN-REV-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q16",
+      "group": "GEN-REV-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q17",
+      "group": "GEN-REV-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q17",
+      "group": "GEN-REV-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q18",
+      "group": "GEN-REV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q18",
+      "group": "GEN-REV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 212,
+      "printedPage": 768,
+      "item": "REV-Q19",
+      "group": "GEN-REV-Q19",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 40,
+      "printedPage": 817,
+      "item": "REV-Q19",
+      "group": "GEN-REV-Q19",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "item": "CUM-Q64",
+      "group": "GEN-CUM-Q64",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 16,
+      "printedPage": 793,
+      "item": "CUM-Q64",
+      "group": "GEN-CUM-Q64",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "item": "CUM-Q65",
+      "group": "GEN-CUM-Q65",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 16,
+      "printedPage": 793,
+      "item": "CUM-Q65",
+      "group": "GEN-CUM-Q65",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "item": "CUM-Q66",
+      "group": "GEN-CUM-Q66",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 16,
+      "printedPage": 793,
+      "item": "CUM-Q66",
+      "group": "GEN-CUM-Q66",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 189,
+      "printedPage": 745,
+      "item": "CUM-Q67",
+      "group": "GEN-CUM-Q67",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 16,
+      "printedPage": 793,
+      "item": "CUM-Q67",
+      "group": "GEN-CUM-Q67",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "item": "TEST-Q1",
+      "group": "GEN-REV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 42,
+      "printedPage": 819,
+      "item": "TEST-Q1",
+      "group": "GEN-REV-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "item": "TEST-Q4",
+      "group": "GEN-TEST-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 42,
+      "printedPage": 819,
+      "item": "TEST-Q4",
+      "group": "GEN-TEST-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "item": "TEST-Q5",
+      "group": "GEN-TEST-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 42,
+      "printedPage": 819,
+      "item": "TEST-Q5",
+      "group": "GEN-TEST-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "item": "TEST-Q6",
+      "group": "GEN-TEST-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 42,
+      "printedPage": 819,
+      "item": "TEST-Q6",
+      "group": "GEN-TEST-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "item": "TEST-Q7",
+      "group": "GEN-TEST-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 42,
+      "printedPage": 819,
+      "item": "TEST-Q7",
+      "group": "GEN-TEST-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "item": "TEST-Q8",
+      "group": "GEN-TEST-Q8",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 42,
+      "printedPage": 819,
+      "item": "TEST-Q8",
+      "group": "GEN-TEST-Q8",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 214,
+      "printedPage": 770,
+      "item": "TEST-Q9",
+      "group": "GEN-TEST-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 42,
+      "printedPage": 819,
+      "item": "TEST-Q9",
+      "group": "GEN-TEST-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 215,
+      "printedPage": 771,
+      "item": "STD-E1",
+      "group": "GEN-STD-E1",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 43,
+      "printedPage": 820,
+      "item": "STD-E1",
+      "group": "GEN-STD-E1",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 216,
+      "printedPage": 772,
+      "item": "STD-Q1",
+      "group": "GEN-STD-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 44,
+      "printedPage": 821,
+      "item": "STD-Q1",
+      "group": "GEN-STD-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 216,
+      "printedPage": 772,
+      "item": "STD-Q4",
+      "group": "GEN-STD-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 44,
+      "printedPage": 821,
+      "item": "STD-Q4",
+      "group": "GEN-STD-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 216,
+      "printedPage": 772,
+      "item": "STD-Q6",
+      "group": "GEN-STD-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 44,
+      "printedPage": 821,
+      "item": "STD-Q6",
+      "group": "GEN-STD-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 217,
+      "printedPage": 773,
+      "item": "STD-CUM-Q5",
+      "group": "GEN-STD-CUM-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 45,
+      "printedPage": 822,
+      "item": "STD-CUM-Q7",
+      "group": "GEN-STD-CUM-Q5",
+      "printedParts": []
     }
   ],
   "sourceVisualDraft": [
@@ -7221,12 +9581,11 @@
   },
   "sourceLimitations": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
-    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.",
-    "Related unit study guide, mid-unit and chapter-test identity items still require local source reconciliation. Exact response parity for open symbolic expressions, compound source items and mixed-review mappings not independently complete; keep A_C_IN_PROGRESS."
+    "Independent audit of source-level denominator, mathematical equivalence and exact-response sufficiency; no independently certified coverage percentage.",
+    "Teacher guide unavailable; original skill-aligned cooldowns retained. No CI, merge, production routing or deployment."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "f51977e63dfc29940ee424acd695738d22e8ed4d37de5ac06b85497508716121",
+  "canonicalBodySha256": "cde76a3276f5a68e9a4fd68aba8f7c3958d7ae0a130db04094cf426e0a5b9b56",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [

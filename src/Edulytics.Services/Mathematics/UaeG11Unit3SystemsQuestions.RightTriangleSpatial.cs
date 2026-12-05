@@ -1708,9 +1708,62 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
 
     private const string G11IdPrefix="uae.g11.unified.u10.l01.";
-    private static bool G11IdSupports(string? f)=>f is not null&&f.StartsWith(G11IdPrefix,StringComparison.Ordinal)&&f[G11IdPrefix.Length..] is "signed_ratio_target" or "signed_ratio_pair" or "cofunction_shift_value" or "symbolic_identity_choice" or "identity_context_value";
+    private static bool G11IdSupports(string? f)=>f is not null&&f.StartsWith(G11IdPrefix,StringComparison.Ordinal)&&f[G11IdPrefix.Length..] is "signed_ratio_target" or "signed_ratio_pair" or "cofunction_shift_value" or "symbolic_identity_choice" or "identity_context_value" or "review_probability_add_count" or "review_subset_relation";
     private static string G11IdName(string f)=>f[G11IdPrefix.Length..];
     private static readonly (string Expr,string Answer,string D1,string D2)[] G11IdBank=[
+        ("secθ","1/cosθ","1/sinθ","cosθ"),
+        ("sinθ/cosθ","tanθ","cotθ","secθ"),
+        ("sec²θ−1","tan²θ","cot²θ","sin²θ"),
+        ("cos(π/2−θ)","sinθ","−sinθ","cosθ"),
+        ("tan(−θ)","−tanθ","tanθ","−cotθ"),
+        ("sin²(−θ)+cos²(−θ)","1","−1","cos²θ"),
+        ("sin²θ+cos²θ+cot²θ","csc²θ","sec²θ","cot²θ"),
+        ("(sec²θ−tan²θ)/cos(−θ)","secθ","cscθ","cosθ"),
+        ("sec²θ/(1+tan²θ)","1","sec²θ","−1"),
+        ("1/(1−sinθ)","sec²θ+tanθ secθ","sec²θ−tanθ secθ","csc²θ"),
+        ("cosθ/(1+secθ)","cos²θ/(1+cosθ)","cos²θ/(1−cosθ)","cosθ/(1−cosθ)"),
+        ("1−1/csc²θ","1/(1+tan²θ)","tan²θ","1/(1+cot²θ)"),
+        ("sin(−θ)/tan(−θ)","cosθ","−cosθ","sinθ"),
+        ("sec²θ/(1+cot²θ)","tan²θ","cot²θ","1"),
+        ("sin(90°−θ)/(1+cot²(90°−θ))","cos³θ","sin³θ","cosθ"),
+        ("sinθ/(1+secθ)","sinθ cosθ/(1+cosθ)","sinθ/(1+cosθ)","tanθ"),
+        ("cscθ (أي صيغة تساويها لكل قيم المجال المشترك؟)","sec(π/2−θ)","√(1+cot²θ)","1/cosθ"),
+        ("sin(90°−θ)/tan(90°−θ)","sinθ","cosθ","−sinθ"),
+        ("(sec²θ−1)/(1+tan²θ)","sin²θ","cos²θ","tan²θ"),
+        ("sinθ(1+cot²θ)","cscθ","secθ","sinθ"),
+        ("tan(−θ)","sin(−θ)/cos(−θ)","tanθ","sec(−θ)−1"),
+        ("tanθ=sinθ/cosθ (اسم المتطابقة)","متطابقة القسمة","متطابقة التتام","متطابقة فيثاغورس"),
+        ("مساواة صحيحة لكل قيمة في المجال المشترك (المصطلح)","متطابقة","معادلة ذات حل وحيد","متباينة"),
+        ("secθ=1/cosθ (اسم المتطابقة)","متطابقة المقلوب","متطابقة الفردية","متطابقة القسمة"),
+        ("sin²θ+cos²θ=1 (اسم المتطابقة)","متطابقة فيثاغورس","متطابقة التتام","متطابقة المقلوب"),
+        ("cosθ secθ cotθ","cotθ","tanθ","cscθ"),
+        ("1−tanθ sinθ cosθ","cos²θ","sin²θ","sec²θ"),
+        ("tanθ cscθ","secθ","cotθ","cscθ"),
+        ("sinθ+cosθ cotθ","cscθ","secθ","sinθ"),
+        ("cosθ(1+tan²θ)","secθ","cosθ","cscθ"),
+        ("cosθ/(secθ+tanθ)","1−sinθ","1+sinθ","sin²θ"),
+        ("secθ/(cotθ+tanθ)","sinθ","cosθ","tanθ"),
+        ("(cot²θ−csc²θ)/(tan²θ−sec²θ)","1","−1","tan²θ"),
+        ("(cotθ+1)²−2cotθ","csc²θ","sec²θ","cot²θ"),
+        ("cosθ cscθ cotθ","(1−sin²θ)/sin²θ","(1+sin²θ)/sin²θ","(1−sin²θ)/sinθ"),
+        ("1/(1+cosθ)","csc²θ−cotθ cscθ","csc²θ+cotθ cscθ","sec²θ"),
+        ("5/(secθ+tanθ)","5(secθ−tanθ)","5(secθ+tanθ)","5cosθ"),
+        ("cosθ cotθ/(secθ+tanθ)+sinθ/(secθ−tanθ)","cotθ(1−sinθ)+tanθ(1+sinθ)","cotθ(1+sinθ)+tanθ(1−sinθ)","tanθ+cotθ"),
+        ("5/(secθ+1)","5cotθ cscθ(1−cosθ)","5cotθ cscθ(1+cosθ)","5secθ"),
+        ("cot²θ−tan²θ","(1−2sin²θ)/(sin²θ(1−sin²θ))","1/(sin²θ(1−sin²θ))","sin²θ/(1−sin²θ)"),
+        ("−gx²/(2v₀²cos²θ)+x sinθ/cosθ","−gx²(1+tan²θ)/(2v₀²)+x tanθ","−gx² tan²θ/(2v₀²)+x tanθ","−gx²(1−tan²θ)/(2v₀²)+x tanθ"),
+        ("ln|sinθ|−ln|cosθ|","ln|tanθ|","ln|cotθ|","ln|sinθ cosθ|"),
+        ("ln|secθ|−ln|cosθ|","ln(sec²θ)","ln(cos²θ)","0"),
+        ("ln(cot²θ+1)+ln|secθ|","ln(csc²θ |secθ|)","ln(sec²θ |cscθ|)","ln(cot²θ |secθ|)"),
+        ("ln(sec²θ−tan²θ)−ln(1−cos²θ)","ln(csc²θ)","ln(sec²θ)","ln(sin²θ)"),
+        ("(1−sin²θ)/(sin²θ−cos²θ)","cos²θ/(1−2cos²θ)","csc²θ−tan²θ","tan²θ"),
+        ("sinθ","tanθ cosθ","cotθ cosθ","cosθ secθ"),
+        ("cosθ","cotθ sinθ","tanθ sinθ","sinθ cscθ"),
+        ("tanθ","sinθ/cosθ","cosθ/sinθ","cosθ secθ"),
+        ("(x²−4)/(x+2)+((x+1)²−4)/(x+3)+((x+2)²−4)/(x+4)","3x−3","3x+3","3x−6"),
+        ("tanθ إذا sinθ=m و0<θ<π/2","m/√(1−m²)","√(1−m²)/m","m/(1−m²)"),
+        ("E=Icosθ/R²؛ اعزل cosθ","ER²/I","EI/R²","I/(ER²)"),
+        ("tanθ sinθ","secθ−cosθ","cscθ−sinθ","secθ+cosθ"),
         ("secθ cscθ−cotθ","tanθ","cotθ","sinθ"),
         ("secθ−tanθ sinθ","cosθ","secθ","sinθ"),
         ("sin²θ cosθ−sin(π/2−θ)","−cos³θ","−sin³θ","cos³θ"),
@@ -1790,7 +1843,9 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "signed_ratio_target"=>$"إذا {G11RtNames[j.J]}θ={G11GtRender(r[j.J])} وكانت θ في الربع {qd}، أوجد {G11RtNames[j.K]}θ بدقة.",
           "signed_ratio_pair"=>$"إذا {G11RtNames[j.J]}θ={G11GtRender(r[j.J])} وكانت θ في الربع {qd}، أوجد {G11RtNames[j.K]}θ ثم {G11RtNames[j.L]}θ بدقة.",
           "cofunction_shift_value"=>$"إذا {G11RtNames[cof]}θ={raw}، أوجد {G11RtNames[m]}(θ−π/2) بدقة.",
-          "symbolic_identity_choice"=>$"اختر التعبير المكافئ لـ {z.Expr} على المجال الأصلي؛ 1: {choices[(3-rot)%3]}؛ 2: {choices[(4-rot)%3]}؛ 3: {choices[(5-rot)%3]}. أدخل رقم الاختيار.",
+          "symbolic_identity_choice"=>$"اختر الإجابة المكافئة أو المصطلح الصحيح لـ {z.Expr} على المجال المشترك؛ 1: {choices[(3-rot)%3]}؛ 2: {choices[(4-rot)%3]}؛ 3: {choices[(5-rot)%3]}. أدخل رقم الاختيار.",
+          "review_probability_add_count"=>$"وعاء فيه {a*b} كرة صفراء و{3*a*b} كرة غير صفراء. كم صفراء نضيف حتى يصبح احتمال الصفراء ضعف احتماله الأصلي؟",
+          "review_subset_relation"=>$"A={{{a},{a+b}}}، B={{{a},{(m%2==0?a+b:a+b+1)},{a+b+2}}}. هل A مجموعة جزئية من B؟ أدخل 1 لنعم أو 0 للا.",
           _=>m switch{
             0=>$"في نموذج I=I₀−I₀/csc²θ، إذا θ=60° فأوجد I/I₀ بدقة.",
             1=>$"في نموذج B=F cscθ/(Iℓ)، حيث B={a}, I={b}, ℓ={t}, sinθ=1/2، أوجد F.",
@@ -1809,6 +1864,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "signed_ratio_pair"=>G11GtRender(r[j.K])+","+G11GtRender(r[j.L]),
           "cofunction_shift_value"=>G11GtRender((v.N,v.D,sg*v.S)),
           "symbolic_identity_choice"=>((a+b+t)%3+1).ToString(CultureInfo.InvariantCulture),
+          "review_probability_add_count"=>(2*a*b).ToString(CultureInfo.InvariantCulture),
+          "review_subset_relation"=>(m%2==0?"1":"0"),
           _=>m switch{0=>"1/4",1=>Q((long)a*b*t,2),2=>Q(a*b,4),3=>Q(a,b),4=>Q(a,2*b),_=>Q(a+b,4)}};
     }
     private static bool G11IdVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
@@ -1824,6 +1881,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
             int rot=(a+b+t)%3;
             for(int i=1;i<=3;i++)if(E(i))return (i-1+3-rot)%3==0;
             return false;
+          case "review_probability_add_count":return z.Length==1&&LogPropParse(z[0],out long yn,out long yd)&&yd>0&&yn>=0&&yn%yd==0&&2*(a*b+yn/yd)==4*a*b+yn/yd;
+          case "review_subset_relation":var setB=new HashSet<int>{a,m%2==0?a+b:a+b+1,a+b+2};return E(new[]{a,a+b}.All(setB.Contains)?1:0);
           default:return m switch{0=>E(1,4),1=>E((long)a*b*t,2),2=>E((long)a*b,4),3=>E(a,b),4=>E((long)a*b,2L*b*b),_=>E(a+b,4)};
         }
     }

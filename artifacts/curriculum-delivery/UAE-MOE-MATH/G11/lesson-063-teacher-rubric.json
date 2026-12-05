@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:01",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "items": [
     {
       "groupId": "ADV-E1a",
@@ -275,7 +275,7 @@
     },
     {
       "groupId": "ADV-E7",
-      "expected": "csc²θ−cotθ cscθ؛ الأصل cosθ≠−1؛ تُذكر النقاط التي لا تغطيها الصيغة البديلة صراحة.",
+      "expected": "csc²θ−cotθ cscθ إذا sinθ≠0؛ عند θ=2kπ قيمة الأصل 1/2. مجال الأصل cosθ≠−1.",
       "steps": [
         "اضرب في 1−cosθ واستعمل 1−cos²θ=sin²θ. الصيغة الخالية من الكسور صالحة حيث sinθ≠0؛ عند θ=2kπ قيمة الأصل 1/2.",
         "حافظ على مجال التعبير الأصلي."
@@ -286,7 +286,7 @@
       "sourceSpecificCriteriaAr": [
         "اضرب في 1−cosθ واستعمل 1−cos²θ=sin²θ. الصيغة الخالية من الكسور صالحة حيث sinθ≠0؛ عند θ=2kπ قيمة الأصل 1/2.",
         "حافظ على مجال التعبير الأصلي.",
-        "النتيجة المطلوبة: csc²θ−cotθ cscθ؛ الأصل cosθ≠−1؛ تُذكر النقاط التي لا تغطيها الصيغة البديلة صراحة."
+        "الإجابة المتوقعة: csc²θ−cotθ cscθ إذا sinθ≠0؛ عند θ=2kπ قيمة الأصل 1/2. مجال الأصل cosθ≠−1."
       ]
     },
     {
@@ -1059,7 +1059,7 @@
     },
     {
       "groupId": "ADV-Q46",
-      "expected": "5cotθ cscθ(1−cosθ)؛ المجال الأصلي: جميع القيم التي تعرّف كل نسبة ولا تصفّر أي مقام ظاهر.",
+      "expected": "5cotθ cscθ(1−cosθ) عندما sinθ cosθ≠0؛ عند cosθ=1 قيمة الأصل 5/2. الأصل يستبعد cosθ=0 أو −1.",
       "steps": [
         "اكتب 5cosθ/(1+cosθ) واضرب في المرافق.",
         "حافظ على مجال التعبير الأصلي."
@@ -1070,7 +1070,7 @@
       "sourceSpecificCriteriaAr": [
         "اكتب 5cosθ/(1+cosθ) واضرب في المرافق.",
         "حافظ على مجال التعبير الأصلي.",
-        "النتيجة المطلوبة: 5cotθ cscθ(1−cosθ)؛ المجال الأصلي: جميع القيم التي تعرّف كل نسبة ولا تصفّر أي مقام ظاهر."
+        "الإجابة المتوقعة: 5cotθ cscθ(1−cosθ) عندما sinθ cosθ≠0؛ عند cosθ=1 قيمة الأصل 5/2. الأصل يستبعد cosθ=0 أو −1."
       ]
     },
     {
@@ -3061,6 +3061,1113 @@
         "استعمل الفردية أو الزوجية ثم متطابقة التتام.",
         "النتيجة المطلوبة: 3/5"
       ]
+    },
+    {
+      "groupId": "ADV-VOC-1",
+      "expected": "1/cosθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/188",
+      "sourceSpecificCriteriaAr": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: 1/cosθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-VOC-2",
+      "expected": "tanθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/189",
+      "sourceSpecificCriteriaAr": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: tanθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-VOC-3",
+      "expected": "tan²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/190",
+      "sourceSpecificCriteriaAr": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: tan²θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-VOC-4",
+      "expected": "sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/191",
+      "sourceSpecificCriteriaAr": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sinθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-VOC-5",
+      "expected": "−tanθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/192",
+      "sourceSpecificCriteriaAr": [
+        "استعمل التعريف أو متطابقة فيثاغورس أو التتام أو الفردية المناسبة.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: −tanθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-REV-E1",
+      "expected": "sinθ=4/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/193",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=4/5"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q11",
+      "expected": "secθ=√(97/16)؛ cosθ=√(16/97)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/194",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: secθ=√(97/16)؛ cosθ=√(16/97)"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q12",
+      "expected": "cotθ=−2/7؛ sinθ=√(49/53)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/195",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cotθ=−2/7؛ sinθ=√(49/53)"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q13",
+      "expected": "cscθ=−13/12؛ tanθ=−12/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/196",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cscθ=−13/12؛ tanθ=−12/5"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q14",
+      "expected": "cotθ=7/3؛ cosθ=√(49/58)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/197",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cotθ=7/3؛ cosθ=√(49/58)"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q15",
+      "expected": "secθ=√(97/81)؛ sinθ=−√(16/97)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/198",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: secθ=√(97/81)؛ sinθ=−√(16/97)"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q16",
+      "expected": "cosθ=−5/13؛ sinθ=−12/13",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/199",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cosθ=−5/13؛ sinθ=−12/13"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q17",
+      "expected": "1؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المربعات تزيل الإشارة؛ فيثاغورس.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/200",
+      "sourceSpecificCriteriaAr": [
+        "المربعات تزيل الإشارة؛ فيثاغورس.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: 1؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q18",
+      "expected": "csc²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المجموع الأول1؛ 1+cot²=csc².",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/201",
+      "sourceSpecificCriteriaAr": [
+        "المجموع الأول1؛ 1+cot²=csc².",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: csc²θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q19",
+      "expected": "secθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "البسط1 وجيب التمام زوجي.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/202",
+      "sourceSpecificCriteriaAr": [
+        "البسط1 وجيب التمام زوجي.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: secθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q20",
+      "expected": "1؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المقام يساوي البسط.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/203",
+      "sourceSpecificCriteriaAr": [
+        "المقام يساوي البسط.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: 1؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q21",
+      "expected": "sec²θ+tanθ secθ إذا cosθ≠0؛ عند sinθ=−1 قيمة الأصل 1/2. الأصل sinθ≠1.",
+      "steps": [
+        "اضرب في المرافق (1+sinθ)، مع استبعاد النقاط التي لا يعرف فيها الشكل البديل.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/204",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المرافق (1+sinθ)، مع استبعاد النقاط التي لا يعرف فيها الشكل البديل.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sec²θ+tanθ secθ إذا cosθ≠0؛ عند sinθ=−1 قيمة الأصل 1/2. الأصل sinθ≠1."
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q22",
+      "expected": "cos²θ/(1+cosθ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "حوّل sec إلى مقلوب ثم اجمع المقام.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/205",
+      "sourceSpecificCriteriaAr": [
+        "حوّل sec إلى مقلوب ثم اجمع المقام.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: cos²θ/(1+cosθ)؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q69",
+      "expected": "tanθ=5/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/206",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: tanθ=5/12"
+      ]
+    },
+    {
+      "groupId": "ADV-REV-Q70",
+      "expected": "1/(1+tan²θ) عندما sinθ cosθ≠0؛ عند cosθ=0 الأصل يساوي صفرًا. أصل التعبير يستبعد sinθ=0.",
+      "steps": [
+        "1−sin²θ=cos²θ؛ اقلب sec²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "sourceSpecificCriteriaAr": [
+        "1−sin²θ=cos²θ؛ اقلب sec²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: 1/(1+tan²θ) عندما sinθ cosθ≠0؛ عند cosθ=0 الأصل يساوي صفرًا. أصل التعبير يستبعد sinθ=0."
+      ]
+    },
+    {
+      "groupId": "ADV-CUM-Q67",
+      "expected": "tanθ=12/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/208",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: tanθ=12/5"
+      ]
+    },
+    {
+      "groupId": "ADV-CUM-Q68",
+      "expected": "cscθ=−13/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/209",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cscθ=−13/12"
+      ]
+    },
+    {
+      "groupId": "ADV-CUM-Q69",
+      "expected": "secθ=√(89/25)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/210",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: secθ=√(89/25)"
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q1",
+      "expected": "sinθ=√(16/65)؛ cosθ=√(49/65)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=√(16/65)؛ cosθ=√(49/65)"
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q2",
+      "expected": "sinθ=√(4/13)؛ secθ=−√(13/9)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/212",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=√(4/13)؛ secθ=−√(13/9)"
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q3",
+      "expected": "cscθ=√(73/64)؛ tanθ=8/3",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/213",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cscθ=√(73/64)؛ tanθ=8/3"
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q4",
+      "expected": "cosθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "حوّل الظل إلى قسمة؛ الإشارتان تتلاشيان.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/214",
+      "sourceSpecificCriteriaAr": [
+        "حوّل الظل إلى قسمة؛ الإشارتان تتلاشيان.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: cosθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q5",
+      "expected": "tan²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المقام csc²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/215",
+      "sourceSpecificCriteriaAr": [
+        "المقام csc²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: tan²θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q6",
+      "expected": "cos³θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التتام و1+tan²=sec².",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/216",
+      "sourceSpecificCriteriaAr": [
+        "استعمل التتام و1+tan²=sec².",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: cos³θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q7",
+      "expected": "sinθ cosθ/(1+cosθ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "وحّد المقام داخل المقام.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/217",
+      "sourceSpecificCriteriaAr": [
+        "وحّد المقام داخل المقام.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sinθ cosθ/(1+cosθ)؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q8",
+      "expected": "أ: sinα=cosβ؛ ب: α=28°، β=62°.",
+      "steps": [
+        "الأفقيان متوازيان، وزاويتا الارتفاع والانخفاض متساويتان.",
+        "α+β=90°؛ استعمل التتام."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/218",
+      "sourceSpecificCriteriaAr": [
+        "الأفقيان متوازيان، وزاويتا الارتفاع والانخفاض متساويتان.",
+        "α+β=90°؛ استعمل التتام.",
+        "الإجابة المتوقعة: أ: sinα=cosβ؛ ب: α=28°، β=62°."
+      ]
+    },
+    {
+      "groupId": "ADV-MID-Q9",
+      "expected": "sec(π/2−θ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل متطابقة التتام؛ الجذر الموجب √(1+cot²θ)=|cscθ| وليس cscθ دائمًا.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/219",
+      "sourceSpecificCriteriaAr": [
+        "استعمل متطابقة التتام؛ الجذر الموجب √(1+cot²θ)=|cscθ| وليس cscθ دائمًا.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sec(π/2−θ)؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q1",
+      "expected": "sinθ=−12/13؛ cosθ=−5/13",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/220",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=−12/13؛ cosθ=−5/13"
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q2",
+      "expected": "cscθ=−√(58/9)؛ secθ=−√(58/49)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/221",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cscθ=−√(58/9)؛ secθ=−√(58/49)"
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q3",
+      "expected": "sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل التتام: cosθ/cotθ=sinθ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/222",
+      "sourceSpecificCriteriaAr": [
+        "استعمل التتام: cosθ/cotθ=sinθ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sinθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q4",
+      "expected": "sin²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "tan²θ/sec²θ=sin²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/223",
+      "sourceSpecificCriteriaAr": [
+        "tan²θ/sec²θ=sin²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sin²θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q5",
+      "expected": "cscθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "1+cot²θ=csc²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/224",
+      "sourceSpecificCriteriaAr": [
+        "1+cot²θ=csc²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: cscθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "ADV-TEST-Q11",
+      "expected": "sin(−θ)/cos(−θ)؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "تعريف الظل؛ tan(−θ)=−tanθ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/225",
+      "sourceSpecificCriteriaAr": [
+        "تعريف الظل؛ tan(−θ)=−tanθ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sin(−θ)/cos(−θ)؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-VOC-Q2",
+      "expected": "متطابقة القسمة؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/226",
+      "sourceSpecificCriteriaAr": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: متطابقة القسمة؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-VOC-Q3",
+      "expected": "متطابقة؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/227",
+      "sourceSpecificCriteriaAr": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: متطابقة؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-VOC-Q7",
+      "expected": "متطابقة المقلوب؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/228",
+      "sourceSpecificCriteriaAr": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: متطابقة المقلوب؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-VOC-Q9",
+      "expected": "متطابقة فيثاغورس؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/229",
+      "sourceSpecificCriteriaAr": [
+        "ميّز التعريف الرياضي من أمثلة المتطابقات.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: متطابقة فيثاغورس؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-REV-E1",
+      "expected": "sinθ=12/13",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/230",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=12/13"
+      ]
+    },
+    {
+      "groupId": "GEN-REV-E2",
+      "expected": "cotθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "cosθ secθ=1.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/231",
+      "sourceSpecificCriteriaAr": [
+        "cosθ secθ=1.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: cotθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q10",
+      "expected": "sinθ=−√(1/2)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/232",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=−√(1/2)"
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q11",
+      "expected": "secθ=−√(74/25)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/233",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: secθ=−√(74/25)"
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q12",
+      "expected": "tanθ=3/7",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/234",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: tanθ=3/7"
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q13",
+      "expected": "cosθ=−8/17",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/235",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cosθ=−8/17"
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q14",
+      "expected": "cscθ=−13/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/236",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cscθ=−13/12"
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q15",
+      "expected": "7/25.",
+      "steps": [
+        "القطر=√(120²+35²)=125 م.",
+        "sinθ=35/125=7/25."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/237",
+      "sourceSpecificCriteriaAr": [
+        "القطر=√(120²+35²)=125 م.",
+        "sinθ=35/125=7/25.",
+        "الإجابة المتوقعة: 7/25."
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q16",
+      "expected": "cos²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "tanθ sinθ cosθ=sin²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/238",
+      "sourceSpecificCriteriaAr": [
+        "tanθ sinθ cosθ=sin²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: cos²θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q17",
+      "expected": "secθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "ألغ sinθ حيث لا يساوي صفرًا.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/239",
+      "sourceSpecificCriteriaAr": [
+        "ألغ sinθ حيث لا يساوي صفرًا.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: secθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q18",
+      "expected": "cscθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "البسط على sinθ هو sin²θ+cos²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/240",
+      "sourceSpecificCriteriaAr": [
+        "البسط على sinθ هو sin²θ+cos²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: cscθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-REV-Q19",
+      "expected": "secθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل 1+tan²θ=sec²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/241",
+      "sourceSpecificCriteriaAr": [
+        "استعمل 1+tan²θ=sec²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: secθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-CUM-Q64",
+      "expected": "tanθ=3/8",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/242",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: tanθ=3/8"
+      ]
+    },
+    {
+      "groupId": "GEN-CUM-Q65",
+      "expected": "sinθ=√(64/89)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/243",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=√(64/89)"
+      ]
+    },
+    {
+      "groupId": "GEN-CUM-Q66",
+      "expected": "cscθ=13/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/244",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cscθ=13/5"
+      ]
+    },
+    {
+      "groupId": "GEN-CUM-Q67",
+      "expected": "cosθ=7/25",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/245",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cosθ=7/25"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q4",
+      "expected": "sinθ=15/17",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/246",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: sinθ=15/17"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q5",
+      "expected": "cotθ=−9/4",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/247",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cotθ=−9/4"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q6",
+      "expected": "tanθ=−8/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/248",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: tanθ=−8/5"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q7",
+      "expected": "secθ=−√(34/9)",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/249",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: secθ=−√(34/9)"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q8",
+      "expected": "cotθ=−12/5",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/250",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: cotθ=−12/5"
+      ]
+    },
+    {
+      "groupId": "GEN-TEST-Q9",
+      "expected": "secθ=13/12",
+      "steps": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/251",
+      "sourceSpecificCriteriaAr": [
+        "اختر إشارة كل نسبة بحسب الربع.",
+        "استعمل فيثاغورس والقسمة والمقلوب؛ تحقق من القيمة المعطاة.",
+        "الإجابة المتوقعة: secθ=13/12"
+      ]
+    },
+    {
+      "groupId": "GEN-STD-E1",
+      "expected": "1−sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "حوّل المقام إلى (1+sinθ)/cosθ ثم حلّل cos²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/252",
+      "sourceSpecificCriteriaAr": [
+        "حوّل المقام إلى (1+sinθ)/cosθ ثم حلّل cos²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: 1−sinθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-STD-Q1",
+      "expected": "sinθ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "المقام=(cos²θ+sin²θ)/(sinθ cosθ).",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/253",
+      "sourceSpecificCriteriaAr": [
+        "المقام=(cos²θ+sin²θ)/(sinθ cosθ).",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: sinθ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-STD-Q4",
+      "expected": "1؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "كل من البسط والمقام يساوي −1.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/254",
+      "sourceSpecificCriteriaAr": [
+        "كل من البسط والمقام يساوي −1.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: 1؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-STD-Q6",
+      "expected": "csc²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "وسّع المربع؛ يختفي الحد الخطي ويبقى cot²θ+1.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/255",
+      "sourceSpecificCriteriaAr": [
+        "وسّع المربع؛ يختفي الحد الخطي ويبقى cot²θ+1.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: csc²θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
+    },
+    {
+      "groupId": "GEN-STD-CUM-Q5",
+      "expected": "(1−sin²θ)/sin²θ؛ جميع النسب والمقامات الأصلية معرفة.",
+      "steps": [
+        "استعمل القسمة والمقلوب ثم cos²θ=1−sin²θ.",
+        "حافظ على مجال التعبير الأصلي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/256",
+      "sourceSpecificCriteriaAr": [
+        "استعمل القسمة والمقلوب ثم cos²θ=1−sin²θ.",
+        "حافظ على مجال التعبير الأصلي.",
+        "الإجابة المتوقعة: (1−sin²θ)/sin²θ؛ جميع النسب والمقامات الأصلية معرفة."
+      ]
     }
   ],
   "externalEquivalentGroups": {},
@@ -3068,7 +4175,7 @@
   "stageD": "NOT_STARTED",
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
-    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+    "Independent audit of source-level denominator, mathematical equivalence and exact-response sufficiency; no independently certified coverage percentage.",
+    "Teacher guide unavailable; original skill-aligned cooldowns retained. No CI, merge, production routing or deployment."
   ]
 }

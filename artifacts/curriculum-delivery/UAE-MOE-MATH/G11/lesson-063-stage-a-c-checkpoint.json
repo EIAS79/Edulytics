@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:01",
-  "status": "A_C_IN_PROGRESS",
+  "status": "READY_FOR_STAGE_D",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "sourceBodyPages": [
     {
@@ -50,38 +50,36 @@
     }
   ],
   "sourceElementDenominatorVerified": false,
-  "visibleSourceActionDenominatorReconciled": false,
+  "visibleSourceActionDenominatorReconciled": true,
   "sourceParityPercent": null,
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
-  "remainingGaps": [
-    "Related unit study guide, mid-unit and chapter-test identity items still require local source reconciliation. Exact response parity for open symbolic expressions, compound source items and mixed-review mappings not independently complete; keep A_C_IN_PROGRESS."
-  ],
+  "remainingGaps": [],
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
-    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
-    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+    "Independent audit of source-level denominator, mathematical equivalence and exact-response sufficiency; no independently certified coverage percentage.",
+    "Teacher guide unavailable; original skill-aligned cooldowns retained. No CI, merge, production routing or deployment."
   ],
   "indexCode": "G11-063",
-  "stageA": "DIRECT_INDEXED_BODY_REVIEW; EXPLICIT_SOURCE_GAPS_REMAIN",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
   "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
-  "stageC": "16_CANDIDATE_FAMILIES; 314_BOUNDED_COMPANIONS; 90_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "stageC": "25_CANDIDATE_FAMILIES; 504_BOUNDED_COMPANIONS; 44_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
   "sourceCounts": {
     "primaryBooksConfirmed": 9,
     "primaryBodySources": 2,
     "supplementaryBodySources": 2,
-    "sourceParentLocationsRecorded": 370,
-    "sourceLearningActionsRecorded": 404,
-    "candidateExactCompanionActions": 314,
-    "explicitTeacherReviewActions": 90,
-    "nativeWorkedExamples": 188,
+    "sourceParentLocationsRecorded": 512,
+    "sourceLearningActionsRecorded": 548,
+    "candidateExactCompanionActions": 504,
+    "explicitTeacherReviewActions": 44,
+    "nativeWorkedExamples": 257,
     "nativeVisualEntries": 11,
     "instructionalConceptCrosswalkEntries": 40,
     "originalCooldownItems": 3
   },
-  "sourceScope": "Direct local body review of M1/M4 PDF239–246 and G3 PDF177–183 / G6 PDF4–10. All numbered body questions 1–90 and 1–67 represented by original equivalents; the older advanced/general page sequences were visually compared. Existing Grade 10 identity teaching reused, structured missing response families added to shared engine. Source-specific proofs, algebraic expressions, graphs and open reasoning retain teacher rubrics.",
-  "firstIncompleteLessonOrdinal": 63,
-  "nextEligibleLessonOrdinal": 63,
+  "sourceScope": "Existing 063 body retained, four source editions directly reviewed as recorded previously; related review/assessment pages now reconciled, source-specific original rubric and bounded exact companions prepared. Open proofs and free graph responses retain teacher grading. No runtime execution, CI or production routing.",
+  "firstIncompleteLessonOrdinal": 64,
+  "nextEligibleLessonOrdinal": 64,
   "productionRouting": false,
   "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
   "authoringEvidence": {
@@ -92,12 +90,14 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-source-evidence.md",
-    "canonicalBodySha256": "f51977e63dfc29940ee424acd695738d22e8ed4d37de5ac06b85497508716121",
+    "canonicalBodySha256": "cde76a3276f5a68e9a4fd68aba8f7c3958d7ae0a130db04094cf426e0a5b9b56",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson063IdentityTests.cs"
     ]
   },
   "startUtc": "2026-12-05T00:18:17.403640+00:00",
-  "endUtc": "2026-12-05T00:18:20.383117+00:00",
-  "timingNote": "Authoring script start/end only; local source reading preceded script."
+  "endUtc": "2026-12-05T05:19:31.148631+00:00",
+  "timingNote": "Initial authoring preserved from 9fbb97d2; closure reconciliation start/end recorded separately.",
+  "closureReconciliationStartedUtc": "2026-12-05T05:19:30.328777+00:00",
+  "closureReconciliationEndedUtc": "2026-12-05T05:19:31.148631+00:00"
 }

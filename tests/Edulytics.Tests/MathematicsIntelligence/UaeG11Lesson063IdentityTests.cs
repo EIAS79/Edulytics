@@ -15,6 +15,8 @@ public sealed class UaeG11Lesson063IdentityTests
     [InlineData("uae.g11.unified.u10.l01.symbolic_identity_choice")]
     [InlineData("uae.g11.unified.u10.l01.identity_context_value")]
 
+    [InlineData(Prefix+"review_probability_add_count")]
+    [InlineData(Prefix+"review_subset_relation")]
     public void CandidateFamiliesGenerateAndVerify(string family)
     {
         Assert.True(ExactSkillContractQuestionEngine.SupportsFamily(family),family);
@@ -48,5 +50,17 @@ public sealed class UaeG11Lesson063IdentityTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"symbolic_identity_choice",p,"1"));
         p["m"]=1;
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"identity_context_value",p,"180"));
+    }
+
+    [Fact]
+    public void AdditionalReviewGoldens()
+    {
+        var p=new Dictionary<string,int>{{"a",3},{"b",4},{"m",0},{"t",30}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_probability_add_count",p,"24"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"review_probability_add_count",p,"12"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_subset_relation",p,"1"));
+        p["m"]=1;
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"review_subset_relation",p,"0"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"review_subset_relation",p,"1"));
     }
 }
