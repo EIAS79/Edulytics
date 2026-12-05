@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
         if(G11ViewsSupports(f))return G11ViewsPrompt(f,p);
         if(G11DilSupports(f))return G11DilPrompt(f,p);
         if(G11SymSupports(f))return G11SymPrompt(f,p);
@@ -536,6 +537,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
         if(G11ViewsSupports(f))return G11ViewsSolve(f,p);
         if(G11DilSupports(f))return G11DilSolve(f,p);
         if(G11SymSupports(f))return G11SymSolve(f,p);
@@ -575,6 +577,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
         if(G11ViewsSupports(f))return G11ViewsVerify(f,p,raw);
         if(G11DilSupports(f))return G11DilVerify(f,p,raw);
         if(G11SymSupports(f))return G11SymVerify(f,p,raw);
@@ -3455,5 +3458,74 @@ internal static partial class UaeG11Unit3SystemsQuestions
         for(int i=0;i<2;i++)for(int j=0;j<3;j++)for(int k=0;k<h[i,j];k++){top.Add((i,j));front.Add((j,k));side.Add((i,k));cube.Add((i,j,k));}
         var vals=new[]{top.Count,front.Count,side.Count,cube.Count};var z=G11RtSlots(raw);
         return z.Length==4&&Enumerable.Range(0,4).All(i=>UaeG10TrigScalar.Matches(vals[i],1,z[i]));
+    }
+
+    private const string G11PrSaPrefix="uae.g11.unified.u12.l02.";
+    private static bool G11PrSaSupports(string? f)=>f==G11PrSaPrefix+"proof_step_choice"||G11PrSaPair(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11PrSaBank=[
+        ("ملصق مستطيل عرضه 15.7 سم وارتفاعه 6 سم يلف أسطوانة قائمة دون تداخل. أوجد نصف قطرها لأقرب عُشر.","2.5 سم","5 سم","ضعف القيمة المطلوبة"),
+        ("أسطوانة مغلقة S=440π سم²، h=12 سم. أوجد قطرها.","20 سم","نصف القيمة المطلوبة","ضعف القيمة المطلوبة"),
+        ("علبة مغلقة نصف قطرها 4سم ومساحة سطحها 120π سم². ما ارتفاعها؟","11 سم","15 سم","ضعف القيمة المطلوبة"),
+        ("مكعب مساحة سطحه 384 سم². أوجد طول حرفه.","8 سم","64 سم","ضعف القيمة المطلوبة"),
+        ("منشور قائم قاعدته 6×2 سم، L=80 سم². أوجد h.","5 سم","نصف القيمة المطلوبة","ضعف القيمة المطلوبة"),
+        ("أسطوانة قائمة L=210π سم² وh=15 سم. أوجد r.","7 سم","نصف القيمة المطلوبة","ضعف القيمة المطلوبة"),
+        ("منشور مستطيل قاعدته 5×8 سم وS=340 سم². أوجد ارتفاعه.","10 سم","نصف القيمة المطلوبة","ضعف القيمة المطلوبة"),
+        ("أسطوانة مغلقة مساحتها 240π مم² وارتفاعها 7 مم. أوجد قطرها.","16 مم","نصف القيمة المطلوبة","ضعف القيمة المطلوبة"),
+        ("نصب مثلثي مجوف على شكل منشور قائم طوله 8م. مقطعه مثلث قائم أضلاعه 3،4،5م، يقع ضلع 3م على الأرض، وطرفاه مفتوحان. احسب مساحة السطح الخارجي فوق الأرض بالمتر المربع، ثم بالقدم المربع (1م=3.28084 قدم).","72 م²؛ 775.0 قدم²","96 م²؛ 96 قدم²","36 م²؛ 118 قدم²"),
+        ("علبة أفلام أسطوانية مغلقة قطرها 14سم وارتفاعها 4سم. قطاع يمثل 60% من العلبة على القاعدتين والسطح المنحني. أوجد المساحة المغطاة لأقرب عُشر، دون وجوه القطع الداخلية.","290.3 سم²","60 سم²","154π سم²"),
+        ("ظل مصباح أسطواني مفتوح قطره 12سم وارتفاعه 20سم. احسب مساحته الجانبية لأقرب عُشر وأثر مضاعفة الارتفاع.","754.0 سم²؛ تتضاعف","120π سم²؛ تتضاعف أربع مرات","240 سم²؛ لا تتغير"),
+        ("مجسم مركب منشور مستطيل 12×8×5 سم، فوقه منشور ثلاثي طول امتداده 12سم، قاعدته مثلث قائم ضلعاه 8 و6 والوتر10. القاعدة المشتركة 12×8. احسب المساحة الخارجية.","536 سم²","800 سم²","704 سم²"),
+        ("صندوق 16×8×5 سم تعلوه نصف أسطوانة طولها16 ونصف قطرها4، والوجه المشترك16×8. احسب مساحة السطح الخارجي لأقرب عُشر.","619.3 سم²","240 سم²","496 سم²"),
+        ("مكعب ضلعه10سم ملتصق بنصف أسطوانة نصف قطرها5 وطولها10 على وجه كامل. أوجد S لأقرب عُشر.","735.6 سم²","600 سم²","75π سم²"),
+        ("احسب L وS بدلالة π للأسطوانات A(2,5)،B(4,5)،C(2,10) (r,h).","A:20π،28π؛ B:40π،72π؛ C:40π،48π","A:20π،20π؛ B:40π،40π؛ C:40π،40π","A:28π،20π؛ B:72π،40π؛ C:48π،40π"),
+        ("طالب كتب S=πr²+πrh لأسطوانة مغلقة r=5,h=4. حدد الخطأ والمساحة الصحيحة.","نقص عامل 2 في الحدين؛ S=90π سم²","S=45π صحيح","S=20π فقط"),
+        ("منشور مستطيل قاعدته 5×10 سم ومساحة سطحه 400 سم². أوجد h.","10 سم","نصف القيمة المطلوبة","ضعف القيمة المطلوبة"),
+        ("غرفة 12×10م. تكلفة التركيب 18 درهماً لكل متر مربع، والخشب 6 دراهم للمتر المربع، ورسوم ثابتة 90 درهماً. احسب الإجمالي.","2970 درهماً","2880 درهماً","2160 درهماً"),
+        ("إذا f(x)=x³+3x²−2x−4، احسب f(−2).","4","−4","12"),
+        ("دوائر مراكزها على مستقيم: S عند0 ونصف قطرها7، والنقطتان X,Y على هذا المستقيم عند−5 و3. أوجد XY.","8","2","12"),
+        ("في الشكل السابق S عند0 وY عند3. أوجد SY.","3","7","4"),
+        ("في مثلث قائم، زاوية 65° تقابل ضلعاً طوله 20، احسب المجاور. قرّب إلى عُشر.","9.3","11.3","7.3"),
+        ("ضلع مقابل لزاوية 25° طوله 9؛ أوجد الوتر. قرّب إلى عُشر.","21.3","23.3","19.3"),
+        ("وتر طوله 40 وزاوية 18°؛ أوجد الضلع المقابل. قرّب إلى عُشر.","12.4","14.4","10.4"),
+        ("أسطوانة مغلقة S=168π سم² ونصف قطرها 6سم. أوجد h.","8 سم","نصف القيمة المطلوبة","ضعف القيمة المطلوبة")
+    ];
+    private static int G11PrSaIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11PrSaBank.Length;
+    private static int G11PrSaRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11PrSaPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11PrSaPair(f))return G11PrSaPairPrompt(p);var z=G11PrSaBank[G11PrSaIndex(p)];int r=G11PrSaRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11PrSaSolve(string f,IReadOnlyDictionary<string,int> p)=>G11PrSaPair(f)?G11PrSaPairSolve(p):(G11PrSaRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11PrSaVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11PrSaPair(f))return G11PrSaPairVerify(p,raw);var z=G11RtSlots(raw);int r=G11PrSaRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11PrSaPair(string? f)=>f==G11PrSaPrefix+"lateral_total_pair";
+    private static (int M,int A,int B,int H,int D) G11PrSaData(IReadOnlyDictionary<string,int> p)=>(p["m"]%6,2+p["a"]%9,2+p["b"]%8,2+p["t"]%10,3+p["a"]%4);
+    private static string G11PrSaPairPrompt(IReadOnlyDictionary<string,int> p)
+    {
+        var(m,a,b,h,d)=G11PrSaData(p);
+        string q=m switch{0=>$"منشور مستطيل قائم قاعدته {a}×{b} وارتفاعه {h}",1=>$"أسطوانة قائمة مغلقة نصف قطرها {a} وارتفاعها {h}",2=>$"منشور قائم قاعدته مثلث قائم أضلاعه {3*a},{4*a},{5*a} وارتفاعه {h}",3=>$"منشور مستطيل مائل قاعدته {a}×{b} والقاعدة العليا مزاحة {3*d} في اتجاه ضلع {a} وارتفاعها العمودي {4*d}",4=>$"أسطوانة قائمة بقاعدة واحدة مفتوحة من الأعلى نصف قطرها {a} وارتفاعها {h}",_=>$"منشور قائم قاعدته مربع ضلعه {a} وارتفاعه {h}"};
+        return $"{q}. أدخل المساحة الجانبية ثم الكلية{(m==1||m==4?" كمعاملين لـ π":" بوحدات مربعة")}، مفصولتين بفاصلة.";
+    }
+    private static string G11PrSaPairSolve(IReadOnlyDictionary<string,int> p)
+    {
+        var(m,a,b,h,d)=G11PrSaData(p);
+        long l=m switch{0=>2*(a+b)*h,1 or 4=>2*a*h,2=>12*a*h,3=>2*a*4*d+2*b*5*d,_=>4*a*h};
+        long bases=m switch{0 or 3=>2*a*b,1=>2*a*a,2=>12*a*a,4=>a*a,_=>2*a*a};
+        return $"{l},{l+bases}";
+    }
+    private static bool G11PrSaPairVerify(IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var(m,a,b,h,d)=G11PrSaData(p);
+        long[] faces=m switch{0=>[a*h,b*h,a*h,b*h],1 or 4=>[2*a*h],2=>[3*a*h,4*a*h,5*a*h],3=>[a*4*d,b*5*d,a*4*d,b*5*d],_=>[a*h,a*h,a*h,a*h]};
+        long baseArea=m switch{0 or 3=>a*b,2=>6*a*a,_=>a*a};
+        long l=faces.Sum();long s=l+(m==4?1:2)*baseArea;
+        var z=G11RtSlots(raw);return z.Length==2&&UaeG10TrigScalar.Matches(l,1,z[0])&&UaeG10TrigScalar.Matches(s,1,z[1]);
     }
 }
