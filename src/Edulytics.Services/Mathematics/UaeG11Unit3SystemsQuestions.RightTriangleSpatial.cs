@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PCVSupports(f))return G11PCVPrompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -539,6 +540,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PCVSupports(f))return G11PCVSolve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -581,6 +583,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11PCVSupports(f))return G11PCVVerify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -3713,5 +3716,96 @@ internal static partial class UaeG11Unit3SystemsQuestions
         }
         // Recover length V/(bh) and enforce given total area.
         return 2*N*(b+h)==D*(2*(a*b+a*h+b*h)-2*b*h)*b*h;
+    }
+
+    private const string G11PCVPrefix="uae.g11.unified.u12.l05.";
+    private static bool G11PCVSupports(string? f)=>f==G11PCVPrefix+"proof_step_choice";
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11PCVBank=[
+        ("هرم قاعدته مستطيل 8 × 6 سم وارتفاعه العمودي 9 سم. أوجد حجمه.","144 سم³","432","72"),
+        ("هرم مساحة قاعدته 24 سم² وارتفاعه 9 سم. أوجد حجمه.","72 سم³","216","33"),
+        ("هرم قاعدته مستطيل 6 × 8 سم وارتفاعه العمودي 12 سم. أوجد حجمه.","192 سم³","576","96"),
+        ("مخروط نصف قطر قاعدته 4 سم وارتفاعه العمودي 9 سم. أوجد الحجم بدلالة π.","48π سم³","144π","24π"),
+        ("زاوية القاعدة في مقطع محوري لمخروط قائم 45° وارتفاعه 6 سم. ما حجمه؟","72π سم³","216π","12π"),
+        ("مخروط نصف قطر قاعدته 3 سم وارتفاعه العمودي 8 سم. أوجد الحجم بدلالة π.","24π سم³","72π","12π"),
+        ("مخروط مائل نصف قطر قاعدته 4 سم والمسافة العمودية بين الرأس ومستوى القاعدة 9 سم. أوجد الحجم.","48π سم³","144π","12π"),
+        ("زاوية رأس مقطع نصف المخروط 30°، والمولد 10 سم. ما حجمه؟","125√3π/3 سم³","250π/3","125π"),
+        ("هرم قاعدته مستطيل 30 × 30 سم وارتفاعه العمودي 48 سم. أوجد حجمه.","14400 سم³","43200","7200"),
+        ("هرم قاعدته مستطيل 40 × 30 سم وارتفاعه العمودي 45 سم. أوجد حجمه.","18000 سم³","54000","9000"),
+        ("هرم قاعدته مستطيل 8 × 6 سم وارتفاعه العمودي 12 سم. أوجد حجمه.","192 سم³","576","96"),
+        ("هرم قاعدته مستطيل 9 × 5 سم وارتفاعه العمودي 6 سم. أوجد حجمه.","90 سم³","270","45"),
+        ("هرم قاعدته مستطيل 7 × 7 سم وارتفاعه العمودي 12 سم. أوجد حجمه.","196 سم³","588","98"),
+        ("هرم قاعدته مستطيل 9 × 9 سم وارتفاعه العمودي 15 سم. أوجد حجمه.","405 سم³","1215","405/2"),
+        ("هرم قاعدته مستطيل 12 × 8 سم وارتفاعه العمودي 9 سم. أوجد حجمه.","288 سم³","864","144"),
+        ("هرم قاعدته خماسية منتظمة محيطها 25 سم ونصف قطرها الداخلي 4 سم وارتفاعه 9 سم. أوجد الحجم.","150 سم³","450","75"),
+        ("مخروط نصف قطر قاعدته 4 سم وارتفاعه العمودي 5 سم. أوجد الحجم بدلالة π.","80/3π سم³","80π","40/3π"),
+        ("مخروط قائم مولده 10 سم وزاوية رأس نصف المقطع 30°. أوجد الحجم.","125√3π/3 سم³","125π","250π"),
+        ("مخروط مائل نصف قطر قاعدته 2 سم والمسافة العمودية بين الرأس ومستوى القاعدة 12 سم. أوجد الحجم.","16π سم³","48π","8π"),
+        ("مخروط قائم نصف قطره 12 سم وطول مولده 13 سم. احسب حجمه بدلالة π.","240π سم³","624π","720π"),
+        ("هرم مساحة قاعدته 1200 سم² وارتفاعه 30 سم. أوجد حجمه.","12000 سم³","36000","1230"),
+        ("هرم قاعدته مثلث قائم ضلعاه 6 و8 مم وارتفاعه 9 مم. أوجد الحجم.","72 مم³","144","216"),
+        ("هرم قاعدته سداسية منتظمة محيطها 36 سم ونصف قطرها الداخلي 3√3 سم وارتفاعه 8 سم. أوجد الحجم.","144√3 سم³","432√3","144"),
+        ("هرم مساحة قاعدته 600 سم² وارتفاعه 8 سم. أوجد حجمه.","1600 سم³","4800","608"),
+        ("هرم قاعدته مثلث قائم وتره 13 سم وأحد ضلعيه القائمين 5 سم وارتفاعه 6 سم. أوجد الحجم.","60 سم³","120","180"),
+        ("هرم قاعدته مثلث قائم ضلعاه 6 و8 سم وحجمه 96 سم³. أوجد ارتفاعه.","12 سم","4","24"),
+        ("مخروط قائم نصف قطره 5 سم وطول مولده 13 سم. احسب حجمه بدلالة π.","100π سم³","325/3π","300π"),
+        ("مخروط مائل نصف قطر قاعدته 5 سم والمسافة العمودية بين الرأس ومستوى القاعدة 9 سم. أوجد الحجم.","75π سم³","225π","15π"),
+        ("مخروط قائم r=6 سم وزاوية الرأس بين المحور والمولد 30°. أوجد الحجم.","72√3π سم³","72π","216√3π"),
+        ("مخروط قائم مولده 8 م ويصنع مع القاعدة زاوية 45°. أوجد الحجم.","128√2π/3 م³","128π","64π"),
+        ("مخروط مائل محيط قاعدته 12π سم وارتفاعه 15 سم. أوجد الحجم.","180π سم³","540π","60π"),
+        ("مخروط مائل نصف قطر قاعدته 1 سم والمسافة العمودية بين الرأس ومستوى القاعدة 6 سم. أوجد الحجم.","2π سم³","6π","2π"),
+        ("كأس مخروطية نصف قطرها 4 سم وارتفاعها 12 سم. كم تستوعب؟","64π سم³","192π","16π"),
+        ("هرم قاعدته مستطيل 100 × 100 سم وارتفاعه العمودي 90 سم. أوجد حجمه.","300000 سم³","900000","150000"),
+        ("بيت زراعي هرمي قاعدته خماسية منتظمة مساحتها 8 م² وارتفاعه 6 م. ما حجم الهواء؟","16 م³","48","8"),
+        ("مخروطان ملتصقان عند قاعدة مشتركة نصف قطرها 3 سم وارتفاعاهما 4 و8 سم. ما الحجم؟","36π سم³","108π","12π"),
+        ("مبنى منشور 12×10×6 م تعلوه قمة هرمية بالقاعدة نفسها وارتفاع 3 م. أوجد الحجم الكلي.","840 م³","1080","720"),
+        ("أسطوانة r=4,h=9 سم يعلوها مخروط بنفس القاعدة h=6 سم. أوجد الحجم.","176π سم³","240π","144π"),
+        ("غرفة 8×6×4 م وسقف هرمي بارتفاع 3 م. التدفئة تحتاج 50 وحدة حرارية لكل م³. ما القدرة المطلوبة؟","12000 وحدة","9600","14400"),
+        ("مخروط: ما معامل تغير الحجم عند مضاعفة الارتفاع فقط؟","2","1","3"),
+        ("مخروط: ما معامل تغير الحجم عند مضاعفة نصف القطر فقط؟","4","1","3"),
+        ("مخروط: ما معامل تغير الحجم عند مضاعفة نصف القطر والارتفاع؟","8","1","3"),
+        ("هرم مربع حجمه 192 سم³ وارتفاعه 9 سم. ما طول ضلع القاعدة؟","8 سم","64","4"),
+        ("مخروط حجمه 100π سم³ وارتفاعه 12 سم. أوجد محيط قاعدته.","10π سم","5π","25π"),
+        ("مخروط قائم مساحته الجانبية 65π سم² ومولده 13 سم. أوجد حجمه.","100π سم³","325π","125π"),
+        ("هل الهرمان السابقان متساويا الحجم؟","نعم، 80 سم³","لا","نعم، 240 سم³"),
+        ("ما معامل تغير الحجم إذا ضربت مساحة القاعدة والارتفاع كل منهما في 5؟","25","5","125"),
+        ("هل يمكن أن يساوي حجم مخروط حجم منشور له نفس الارتفاع؟","أحيانا، إذا كانت مساحة قاعدة المخروط ثلاثة أمثال قاعدة المنشور","دائما","أبدا"),
+        ("مخروط r=5,l=13. طالب استخدم 13 ارتفاعا، وآخر استخدم 12. من الصحيح؟","الثاني، V=100π","الأول، V=325π/3","كلاهما"),
+        ("مخروط حجمه 450 سم³. ما حجم أسطوانة لها نفس القاعدة والارتفاع؟","1350","150","450"),
+        ("مخروط قائم نصف قطره 3 سم وطول مولده 5 سم. احسب حجمه بدلالة π.","12π سم³","15π","36π"),
+        ("خيمة هرمية قاعدتها 6×5 م وحجمها 80 م³. ما ارتفاعها؟","8 م","4","12"),
+        ("قرص جرب 30 مرة: أحمر 7، أزرق 5، برتقالي 6، أخضر 12. ما الاحتمال التجريبي للبرتقالي؟","1/5","1/6","2/5"),
+        ("بسط (x²−2x−8)/(x²+2x) حيث x≠0,−2.","(x−4)/x","(x+4)/x","x−4"),
+        ("منشور مستطيل القاعدة أبعادها 12 و5 وارتفاعه 7. أوجد الحجم.","420","140","840"),
+        ("منشور مثلث قائم القاعدة ضلعاه القائمان 10 و12 وارتفاعه 18. أوجد الحجم.","1080","360","2160"),
+        ("منشور مستطيل القاعدة أبعادها 50 و80 وارتفاعه 100. أوجد الحجم.","400000","4581298449066667/34359738368","800000"),
+        ("خزان أسطواني r=6,h=10 م تعلوه قمة مخروطية مولدها 10 م وقاع مخروطي مولده 8 م. ما المساحة الخارجية؟","228π م²","120π","300π"),
+        ("مستطيل 12×6 سم أزيلت منه دائرة قطرها 6 سم. أوجد المساحة.","72−9π سم²","72−36π","9π"),
+        ("سداسي منتظم داخل دائرة نصف قطرها 6 سم. أوجد مساحة المنطقة بينهما.","36π−54√3 سم²","36π−36√3","54√3"),
+        ("مثلث متساوي الأضلاع نصف قطر دائرته الداخلية 2 سم. أوجد المساحة بين المثلث والدائرة.","12√3−4π سم²","12−4π","4π"),
+        ("مثلث متساوي الأضلاع نصف قطر دائرته الخارجية 4 مم. ما مساحة الجزء من الدائرة خارج المثلث؟","16π−12√3 مم²","16π−16√3","12√3"),
+        ("هرم قاعدته مستطيل 5 × 6 سم وارتفاعه العمودي 12 سم. أوجد حجمه.","120 سم³","360","60"),
+        ("مخروط نصف قطر قاعدته 2 سم وارتفاعه العمودي 6 سم. أوجد الحجم بدلالة π.","8π سم³","24π","4π"),
+        ("هرم قاعدته مستطيل 4 × 4 سم وارتفاعه العمودي 9 سم. أوجد حجمه.","48 سم³","144","24"),
+        ("هرم قاعدته مستطيل 200 × 200 سم وارتفاعه العمودي 150 سم. أوجد حجمه.","2000000 سم³","6000000","1000000"),
+        ("هرم مربع قاعدته 6 سم وارتفاعه العمودي 4 سم. ما حجمه؟","48 سم³","144","24"),
+        ("صاروخ أسطواني r=3,h=8 سم ورأس مخروطي h=4 سم. أوجد حجمه.","84π سم³","108π","72π"),
+        ("مخروط نصف قطر قاعدته 6 سم وارتفاعه العمودي 9 سم. أوجد الحجم بدلالة π.","108π سم³","324π","54π"),
+        ("هرم قاعدته مستطيل 5 × 8 سم وارتفاعه العمودي 6 سم. أوجد حجمه.","80 سم³","240","40"),
+        ("مخروط حجمه 36π وارتفاعه 12. ما نصف قطره؟","3","9","6")
+    ];
+    private static int G11PCVIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11PCVBank.Length;
+    private static int G11PCVRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11PCVPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        var z=G11PCVBank[G11PCVIndex(p)];int r=G11PCVRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11PCVSolve(string f,IReadOnlyDictionary<string,int> p)=>(G11PCVRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11PCVVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);int r=G11PCVRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
     }
 }
