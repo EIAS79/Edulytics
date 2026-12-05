@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -494,6 +494,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11PCVSupports(f))return G11PCVPrompt(f,p);
         if(G11SphereSupports(f))return G11SpherePrompt(f,p);
         if(G11SphericalSupports(f))return G11SphericalPrompt(f,p);
+        if(G11SolidSimilaritySupports(f))return G11SolidSimilarityPrompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -545,6 +546,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11PCVSupports(f))return G11PCVSolve(f,p);
         if(G11SphereSupports(f))return G11SphereSolve(f,p);
         if(G11SphericalSupports(f))return G11SphericalSolve(f,p);
+        if(G11SolidSimilaritySupports(f))return G11SolidSimilaritySolve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -590,6 +592,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11PCVSupports(f))return G11PCVVerify(f,p,raw);
         if(G11SphereSupports(f))return G11SphereVerify(f,p,raw);
         if(G11SphericalSupports(f))return G11SphericalVerify(f,p,raw);
+        if(G11SolidSimilaritySupports(f))return G11SolidSimilarityVerify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -3986,4 +3989,104 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(z.Length!=2)return false;var(s,l)=G11SphericalTenths(p);
         return UaeG10TrigScalar.Matches(s,10,z[0])&&UaeG10TrigScalar.Matches(l,10,z[1]);
     }
+
+    private const string G11SolidClass="uae.g11.unified.u12.l08.solid_classification";
+    private const string G11SolidContext="uae.g11.unified.u12.l08.solid_similarity_context_choice";
+    private static bool G11SolidSimilaritySupports(string f)=>f==G11SolidClass || f==G11SolidContext;
+    private static readonly (string Q,string Correct,string Wrong1,string Wrong2)[] G11SolidBank=[
+        ("هرمان رباعيان قائمان منتظمان، الأبعاد المتناظرة (ضلع القاعدة، الارتفاع) للأول (10, 5) وللثاني (16, 8) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("منشوران مستطيلان، الأبعاد المتناظرة (الطول، العرض، الارتفاع) للأول (4, 6, 8) وللثاني (6, 9, 13) بالوحدة نفسها. صنف الزوج.", "غير متشابهين", "متطابقان", "متشابهان غير متطابقين"),
+        ("أسطوانتان دائريتان قائمتان إحداهما مدارة، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (3, 7) وللثاني (3, 7) بالوحدة نفسها. صنف الزوج.", "متطابقان", "متشابهان غير متطابقين", "غير متشابهين"),
+        ("مخروطان دائريان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 10) وللثاني (6, 15) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("مخروطان متشابهان نصفا قطريهما 6 و9 سم. ما نسبة مساحة سطح الأول إلى الثاني؟", "4:9", "2:3", "8:27"),
+        ("مساحتا سطح منشورين متشابهين 80 و180 سم². ما نسبة ارتفاع الأول إلى الثاني؟", "2:3", "4:9", "8:27"),
+        ("أسطوانتان متشابهتان حجماهما 128π و432π سم³. ارتفاع الكبرى 15 سم. احسب ارتفاع الصغرى.", "10 سم", "5 سم", "12 سم"),
+        ("محيط الدائرة الكبرى لكرة كبيرة 24π سم، ونسبة مساحتها إلى كرة صغيرة 9:4. أوجد حجم الصغيرة بدلالة π.", "2048π/3 سم³", "512π سم³", "2304π سم³"),
+        ("مخروطان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (3, 8) وللثاني (6, 16) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("هرمان رباعيان قائمان منتظمان، الأبعاد المتناظرة (ضلع القاعدة، الارتفاع) للأول (9, 11) وللثاني (9, 11) بالوحدة نفسها. صنف الزوج.", "متطابقان", "متشابهان غير متطابقين", "غير متشابهين"),
+        ("أسطوانتان متشابهتان نصفا قطريهما 4 و10 سم. ما نسبة مساحة سطح الصغيرة إلى الكبيرة؟", "4:25", "2:5", "8:125"),
+        ("حجما كرتين 24 و192 سم³. ما نسبة نصف قطر الأولى إلى الثانية؟", "1:2", "1:8", "1:4"),
+        ("قطرا كرتين بنسبة صغيرة:كبيرة 3:5، وقطر الصغيرة 18 سم. أوجد حجم الكبيرة لأقرب عُشر.", "14137.2 سم³", "4500 سم³", "3534.3 سم³"),
+        ("منشوران مستطيلان، الأبعاد المتناظرة (الطول، العرض، الارتفاع) للأول (6, 9, 12) وللثاني (10, 15, 20) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("مخروطان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 12) وللثاني (5, 12) بالوحدة نفسها. صنف الزوج.", "غير متشابهين", "متطابقان", "متشابهان غير متطابقين"),
+        ("أسطوانتان قائمتان قطر الأولى 12 سم وارتفاعها 16 سم، وقطر الثانية 12 سم وقطر مقطعها المحوري المستطيل 20 سم. صنفهما.", "متطابقتان", "متشابهتان غير متطابقتين", "غير متشابهتين"),
+        ("كرتان نصفا قطريهما 4.8 و6 سم. ما التصنيف ونسبة طول الأولى إلى الثانية؟", "متشابهتان غير متطابقتين؛ 4:5", "متطابقتان؛ 1:1", "غير متشابهتين"),
+        ("هرمان متشابهان ارتفاعاهما المائلان 4 و10 سم. ما نسبة مساحة سطح الصغير إلى الكبير؟", "4:25", "2:5", "8:125"),
+        ("أسطوانتان متشابهتان ارتفاعاهما 12 و18 م. ما نسبة حجم الصغيرة إلى الكبيرة؟", "8:27", "2:3", "4:9"),
+        ("مساحتا سطح كرتين بنسبة 9:49. ما نسبة حجميهما بالترتيب نفسه؟", "27:343", "9:49", "3:7"),
+        ("حجما منشورين متشابهين بنسبة 8:125. ما نسبة ارتفاعيهما؟", "2:5", "8:125", "4:25"),
+        ("منشوران متشابهان ارتفاعاهما 6 و9 م. حجم الأول 240 م³. ما حجم الثاني؟", "810 م³", "360 م³", "540 م³"),
+        ("علبتان أسطوانيتان متشابهتان؛ نصفا قطريهما 3 و4.5 سم. ما عامل القياس من الصغيرة إلى الكبيرة؟", "3/2", "2/3", "9/4"),
+        ("علبتان أسطوانيتان متشابهتان؛ الصغيرة نصف قطرها 3 سم وارتفاعها 4 سم، والكبيرة نصف قطرها 4.5 سم. حجم الكبيرة لأقرب عُشر؟", "381.7 سم³", "169.6 سم³", "113.1 سم³"),
+        ("حقيبتان منشوران مستطيلان متشابهان، طولاهما 40 و60 سم. ما عامل القياس إلى الكبيرة؟", "3/2", "2/3", "27/8"),
+        ("أبعاد حقيبة 40×30×20 سم. حقيبة مشابهة طولها 60 سم. أوجد حجم الثانية.", "81000 سم³", "36000 سم³", "54000 سم³"),
+        ("مجسم منحوت طوله 8 م يمثل جسماً طوله 50 سم. أوجد نسبة طول المنحوتة إلى الجسم.", "16:1", "8:50", "1:16"),
+        ("هرمان متطابقان قاعدتاهما مثلثان قائمان ضلعاهما القائمان 6 و8 سم. ما محيط قاعدة الأول؟", "24 سم", "14 سم", "48 سم"),
+        ("هرمان متطابقان قاعدتاهما مثلثان قائمان ضلعاهما القائمان 6 و8 سم. ما مساحة قاعدة الثاني؟", "24 سم²", "48 سم²", "14 سم²"),
+        ("هرمان متطابقان قاعدتاهما مثلثان قائمان ضلعاهما القائمان 6 و8 سم. ارتفاع الأول العمودي 9 سم. حجم الثاني؟", "72 سم³", "216 سم³", "144 سم³"),
+        ("منشوران مستطيلان متطابقان؛ حجم الأول 96 سم³ وعرضه 4 سم وعمقه 3 سم. ارتفاع الثاني؟", "8 سم", "12 سم", "24 سم"),
+        ("مجسم كبير من منشور مربع ضلع قاعدته 12 سم وارتفاعه 8 سم وسقف هرمي منتظم ارتفاعه المائل 10 سم. مجسم مشابه ضلع قاعدته 9 سم. احسب مساحة سطح الصغير الخارجية بما فيها القاعدة السفلى.", "432 سم²", "576 سم²", "513 سم²"),
+        ("مجسم صغير من أسطوانة نصف قطرها 3 سم وارتفاعها 8 سم ومخروط فوقها بالقاعدة نفسها ارتفاعه 4 سم. مجسم مشابه قطر قاعدته 12 سم. أوجد حجم الكبير.", "672π سم³", "168π سم³", "336π سم³"),
+        ("ارتفاع أسطوانة 25.4 سم وحجمها 500π سم³. ارتفاع أسطوانة مشابهة 8 بوصات. إذا كانت البوصة 2.54 سم، أوجد حجم الثانية.", "256π سم³", "400π سم³", "320π سم³"),
+        ("نصف قطر كرة أولى قدمان، وحجم كرة ثانية 0.036π م³. إذا كان 1 قدم=12 بوصة و1 بوصة=2.54 سم، ما عامل القياس من الأولى إلى الثانية لأربع منازل؟", "0.4921", "2.0320", "0.2440"),
+        ("خيمتان على هيئة نصفي كرتين متشابهتين، نسبة مساحة أرضيتيهما صغيرة:كبيرة 16:25. قطر الصغيرة 8 م. أوجد حجم الكبيرة لأقرب عُشر.", "261.8 م³", "523.6 م³", "209.4 م³"),
+        ("أسطوانتان متشابهتان بنسبة ارتفاع صغيرة:كبيرة 2:3. قطر الصغيرة 8 سم، والمساحة الجانبية للكبيرة 144π سم². أوجد ارتفاع الكبيرة.", "12 سم", "8 سم", "24 سم"),
+        ("أسطوانتان متشابهتان ارتفاعاهما بنسبة صغيرة:كبيرة 2:3. ما نسبة حجم الكبيرة إلى الصغيرة؟", "27:8", "3:2", "9:4"),
+        ("أسطوانة X قطرها 16 سم وارتفاعها 10 سم. أسطوانة Y مشابهة ونصف قطرها 20 سم. أوجد ارتفاع Y وصحح من قارن 16 مباشرة مع 20.", "25 سم", "12.5 سم", "10 سم"),
+        ("حجما A وB بنسبة 2:3. A وC متشابهان بنسبة طول A:C=1:2، وB وD متشابهان بنسبة طول B:D=1:3. أوجد نسبة حجمي C:D.", "16:81", "4:9", "8:27"),
+        ("مستوى موازٍ لقاعدة مخروط قائم يقطع مخروطاً صغيراً عند الرأس حجمه 1/27 من الحجم الأصلي. ارتفاع الصغير 5 سم. أوجد ارتفاع الأصلي.", "15 سم", "135 سم", "10 سم"),
+        ("نصفا قطر كرتين 3 و8 سم. أوجد نسبة مساحة سطح الأولى إلى الثانية.", "9:64", "3:8", "27:512"),
+        ("أسطوانتان متشابهتان نصفا قطريهما 3 و9 سم وارتفاعاهما 4 و12 سم. ما عامل القياس من الأولى إلى الثانية؟", "3", "1/3", "9"),
+        ("قطر مجسم كروي 12 م، وقطر كرة نموذجية 6 سم. ما نسبة طول المجسم إلى النموذج؟", "200:1", "2:1", "1:200"),
+        ("عامل القياس من كرة نموذجية إلى مجسم كروي 200. ما نسبة حجم المجسم إلى النموذج؟", "8000000:1", "40000:1", "200:1"),
+        ("هل يلزم أن يكون للمجسمين المتشابهين الحجم نفسه؟", "لا؛ يتساوى الحجم فقط عندما يكون عامل القياس 1.", "نعم دائماً", "لا يمكن أن يتساوى الحجم أبداً"),
+        ("أسطوانتان قائمتان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 9) وللثاني (4, 9) بالوحدة نفسها. صنف الزوج.", "متطابقان", "متشابهان غير متطابقين", "غير متشابهين"),
+        ("مكعبان، الأبعاد المتناظرة (طول الحرف) للأول (5,) وللثاني (8,) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("مكعبان، الأبعاد المتناظرة (طول الحرف) للأول (3,) وللثاني (6,) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("أسطوانتان قائمتان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (5, 8) وللثاني (5, 8) بالوحدة نفسها. صنف الزوج.", "متطابقان", "متشابهان غير متطابقين", "غير متشابهين"),
+        ("منشوران مثلثيان قائمان، القاعدتان متشابهتان بنسبة أطوال 2:3، وطولا المنشورين 8 و15 سم. صنفهما.", "غير متشابهين", "متطابقان", "متشابهان غير متطابقين"),
+        ("منشوران مستطيلان، الأبعاد المتناظرة (الطول، العرض، الارتفاع) للأول (3, 4, 5) وللثاني (6, 8, 11) بالوحدة نفسها. صنف الزوج.", "غير متشابهين", "متطابقان", "متشابهان غير متطابقين"),
+        ("مقياس طول نموذج إلى الجسم الحقيقي 1:50، وطول النموذج 24 سم. ما طول الحقيقي بالمتر؟", "12 م", "1.2 م", "120 م"),
+        ("مكعبان، الأبعاد المتناظرة (طول الحرف) للأول (7,) وللثاني (11,) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("أسطوانتان متشابهتان ارتفاعاهما 12 و36 سم. ما نسبة حجم الكبيرة إلى الصغيرة؟", "27:1", "3:1", "9:1"),
+        ("مخروطان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 9) وللثاني (8, 18) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
+        ("مجسمان متشابهان بنسبة أطوال الأول:الثاني 3:7. ما نسبة مساحتي سطحيهما؟", "9:49", "3:7", "27:343"),
+        ("حجما مجسمين متشابهين بنسبة صغير:كبير 27:64. طول الكبير 20 سم. ما الطول المتناظر في الصغير؟", "15 سم", "8.44 سم", "26.67 سم"),
+    ];
+    private static int G11SolidBankIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11SolidBank.Length;
+    private static int G11SolidRotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static (int[] First,int[] Second,string Shape) G11SolidDimensions(IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],category=p["t"]%3,u=2+m%3,v=category==0?u:u+1;
+        int[] basis=m%4==0?[a,b,2+(a+b)%8]:[a,b];
+        var first=basis.Select(x=>x*u).ToArray();
+        var second=basis.Select(x=>x*v).ToArray();
+        if(category==2)second[^1]++;
+        string shape=(m%4) switch{0=>"منشوران مستطيلان (الطول، العرض، الارتفاع)",1=>"أسطوانتان دائريتان قائمتان (نصف القطر، الارتفاع)",2=>"مخروطان دائريان قائمان (نصف القطر، الارتفاع)",_=>"هرمان رباعيان قائمان منتظمان (ضلع القاعدة، الارتفاع)"};
+        return(first,second,shape);
+    }
+    private static int G11SolidClassAnswer(IReadOnlyDictionary<string,int> p)
+    {
+        var (a,b,_)=G11SolidDimensions(p);
+        if(a.SequenceEqual(b))return 1;
+        return Enumerable.Range(1,a.Length-1).All(i=>b[i]*a[0]==b[0]*a[i])?2:3;
+    }
+    private static string G11SolidSimilarityPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(f==G11SolidClass){
+            var (a,b,shape)=G11SolidDimensions(p);
+            return $"{shape}؛ الأبعاد المتناظرة للأول ({string.Join("، ",a)}) وللثاني ({string.Join("، ",b)}) سم. أدخل 1 للتطابق، 2 للتشابه دون التطابق، 3 لعدم التشابه.";
+        }
+        var x=G11SolidBank[G11SolidBankIndex(p)];string[] choices=[x.Correct,x.Wrong1,x.Wrong2];int r=G11SolidRotation(p);
+        return $"{x.Q} اختر الإجابة وأدخل رقمها: 1) {choices[(3-r)%3]}؛ 2) {choices[(4-r)%3]}؛ 3) {choices[(5-r)%3]}.";
+    }
+    private static string G11SolidSimilaritySolve(string f,IReadOnlyDictionary<string,int> p)=>(f==G11SolidClass?G11SolidClassAnswer(p):G11SolidRotation(p)+1).ToString(System.Globalization.CultureInfo.InvariantCulture);
+    private static bool G11SolidSimilarityVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var slots=G11RtSlots(raw);
+        if(slots.Length!=1)return false;
+        int answer=f==G11SolidClass?G11SolidClassAnswer(p):G11SolidRotation(p)+1;
+        return UaeG10TrigScalar.Matches(answer,1,slots[0]);
+    }
+
 }
