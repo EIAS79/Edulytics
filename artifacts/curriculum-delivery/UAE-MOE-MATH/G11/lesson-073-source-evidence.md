@@ -1,0 +1,5 @@
+# G11-073 source evidence
+
+Local G3 PDF71–80 visual review and G4 PDF53–62 text review; chapter review and test G3 PDF85–86. Original scale, negative/positive dilation, arbitrary center, lengths, area, applications, lab and cumulative review; tests written not run.
+
+{"primaryBooksConfirmed": 9, "primaryBodySources": 1, "supplementaryBodySources": 1, "sourceParentLocationsRecorded": 144, "sourceLearningActionsRecorded": 188, "candidateExactCompanionActions": 138, "explicitTeacherReviewActions": 50, "nativeWorkedExamples": 75, "nativeVisualEntries": 23, "instructionalConceptCrosswalkEntries": 18, "originalCooldownItems": 3}. Canonical SHA256 7e00b5e0d1ce99734d5a64f0f7350d5e64da140eaf98ad0ca65f2634b2ddef09. Status READY_FOR_STAGE_D. B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow. Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage. Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.

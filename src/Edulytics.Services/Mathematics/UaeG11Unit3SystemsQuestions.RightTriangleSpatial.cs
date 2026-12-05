@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11DilSupports(f))return G11DilPrompt(f,p);
         if(G11SymSupports(f))return G11SymPrompt(f,p);
         if(G11CompSupports(f))return G11CompPrompt(f,p);
         if(G11RotSupports(f))return G11RotPrompt(f,p);
@@ -534,6 +535,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11DilSupports(f))return G11DilSolve(f,p);
         if(G11SymSupports(f))return G11SymSolve(f,p);
         if(G11CompSupports(f))return G11CompSolve(f,p);
         if(G11RotSupports(f))return G11RotSolve(f,p);
@@ -571,6 +573,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11DilSupports(f))return G11DilVerify(f,p,raw);
         if(G11SymSupports(f))return G11SymVerify(f,p,raw);
         if(G11CompSupports(f))return G11CompVerify(f,p,raw);
         if(G11RotSupports(f))return G11RotVerify(f,p,raw);
@@ -3253,5 +3256,101 @@ internal static partial class UaeG11Unit3SystemsQuestions
         var(m,n)=G11SymData(p);
         bool structure=m switch{0=>a==n&&o==n,1 or 2=>a==2&&o==2,3=>a==0&&o==2,4=>a==1&&o==1,_=>a==0&&o==1};
         return structure&&(System.Numerics.BigInteger)t*o==360*(System.Numerics.BigInteger)td;
+    }
+
+    private const string G11DilPrefix="uae.g11.unified.u11.l06.";
+    private static bool G11DilSupports(string? f)=>f==G11DilPrefix+"proof_step_choice"||G11DilCoord(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11DilBank=[
+        ("مصدر ضوء يبعد 40 مم عن فيلم عرضه 30 مم. يراد عرض صورة 18 سم. ما المسافة من الفيلم إلى الصورة؟","200 مم","240 مم","6 مم"),
+        ("طول من المركز إلى رأس أصلي 4 وإلى صورته 14 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.","7/2؛ تكبير؛ 10","2/7؛ المعكوس","الفرق وحده 10"),
+        ("طول من المركز إلى رأس أصلي 8 وإلى صورته 12 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.","3/2؛ تكبير؛ 4","2/3؛ المعكوس","الفرق وحده 4"),
+        ("يبدو كائن دقيق طوله 150 ميكرومتراً في صورة طولها 45 مم. ما معامل التكبير؟","300","0.3","30"),
+        ("مثلث قائم أضلاعه 6،8،10 سم؛ مُدد حتى أصبح محيطه 60 سم. ما طول وتر الصورة؟","25 سم","20 سم","15 سم"),
+        ("طول من المركز إلى رأس أصلي 12 وإلى صورته 8 على الشعاع نفسه. حدّد المعامل والنوع.","2/3؛ تصغير","3/2؛ المعكوس","الفرق وحده -4"),
+        ("مثلث أضلاعه 8،12،16؛ ما أطوال الصورة عند k=5/4؟","10،15،20","9،13،17","6،9،12"),
+        ("أي تحويل يحفظ الزوايا والتوجيه لكنه يغيّر الأطوال إذا k=2؟","تمدد بمعامل 2","دوران 180°","إزاحة"),
+        ("مثلث قائم أضلاعه 3،4،5 سم، وصورته محيطها 48 سم. ما مساحة الصورة؟","96 سم²","24 سم²","36 سم²"),
+        ("مثلث A(0,0),B(0,6),C(8,0)، وصورته بتمدد مركز A؛ D صورة B عند (0,9). ما طول DE، حيث E صورة C؟","15","10","12"),
+        ("مربع ضلعه √8، وتمدد بمعامل √2. أوجد طول ضلع الصورة.","4","8","2"),
+        ("شبه منحرف ساقاه متساويتان، أحد أضلاع قاعدته طوله 8. بعد التمدد k=1.5 ما طول القاعدة المناظرة؟","12","8","5.33"),
+        ("علم مستطيل 4×6، صورته 6×9. ما نسبة محيط الأصل إلى الصورة؟","2/3","3/2","4/9"),
+        ("طول من المركز إلى رأس أصلي 8 وإلى صورته 5 على الشعاع نفسه. حدّد المعامل والنوع.","5/8؛ تصغير","8/5؛ المعكوس","الفرق وحده -3"),
+        ("P=(−3,2)، P′=(−12,8)، والمركز الأصل. ما المعامل؟","4","1/4","−4"),
+        ("شكل وصورته: A(1,1)→A′(1,1)، B(3,1)→B′(5,1)، C(3,3)→C′(5,5). ما مركز التمدد؟","(1,1)","(0,0)","(3,3)"),
+        ("A=(2,−3)→A′=(6,−9) بتمدد مركز الأصل؛ ما B′ إذا B=(5,−4)؟","(15,−12)","(8,−7)","(5/3,−4/3)"),
+        ("طول من المركز إلى رأس أصلي 10 وإلى صورته 4 على الشعاع نفسه. حدّد المعامل والنوع.","2/5؛ تصغير","5/2؛ المعكوس","الفرق وحده -6"),
+        ("لديك 80غ محلول ملحي تركيزه 15%. كم غ ماء نقي تضيف للحصول على 10%؟","40غ","12غ","80غ"),
+        ("لوحة 0.8م×1.6م، يصغرها مصور إلى ربع القياس. ما أبعاد الورقة اللازمة؟","20×40 سم على الأقل","40×80 سم","2×4 سم"),
+        ("وسّع (x−5)².","x²−10x+25","x²−25","x²+25"),
+        ("حدد عدد محاور التناظر في مثلث مختلف الأضلاع.","0","2","4"),
+        ("حدد عدد محاور التناظر في شبه منحرف متساوي الساقين.","1","3","5"),
+        ("حدد عدد محاور التناظر في سداسي منتظم.","6","8","10"),
+        ("متغير طبيعي متوسطه 12 وانحرافه 2. أوجد P(X>10)، والعدد المتوقع من 30 مشاهدة يقع بين 11 و13. قرّب النسبة إلى عُشر بالمئة والعدد إلى صحيح.","84.1%؛ 11 مشاهدة","50%؛ 15 مشاهدة","15.9%؛ 30 مشاهدة"),
+        ("حل 64.8=2x لأقرب عُشر.","32.4","33.4","31.4"),
+        ("حل 90/π=x لأقرب عُشر.","28.6","29.6","27.6"),
+        ("حل 180=πx لأقرب عُشر.","57.3","58.3","56.3"),
+        ("حل 240/x=π لأقرب عُشر.","76.4","77.4","75.4"),
+        ("مستقيم ميله 1/2 لا يمر بمركز التمدد. ما ميل صورته عند k=3/2؟","1/2","0","5/2"),
+        ("مستقيم ميله 2/2 لا يمر بمركز التمدد. ما ميل صورته عند k=3/2؟","2/2","0","5/2"),
+        ("مستقيم ميله 3/2 لا يمر بمركز التمدد. ما ميل صورته عند k=3/2؟","3/2","0","5/2"),
+        ("ما صورة مستقيم يمر بمركز التمدد عند k=−1/2؟","المستقيم نفسه","مستقيم عمودي عليه","مستقيم موازٍ مختلف"),
+        ("قطعة أصلية طولها 16، احسب طولي صورتيها بمعاملي 3/4 و5/4.","12،20","16،16","20،12"),
+        ("ما نسبتا طولي الصورتين السابقين إلى الأصل؟","3/4،5/4","4/3،4/5","1،1"),
+        ("كيف يتغير الطول بمعاملي 3/4 و5/4؟","الأولى تصغير 25% والثانية تكبير 25%","كلاهما تصغير","كلاهما تكبير"),
+        ("طول 20، ومعاملا التمدد −3/4 و−5/4. ما الطولان؟","15،25","−15،−25","20،20"),
+        ("ما عامل تغير طول أي قطعة عند معامل k؟","|k|","k²","1/k"),
+        ("تمدد قطعة بمعامل 3/2 ثم تمدد صورتها بمعامل 2/3 حول المركز نفسه. ما المعامل الكلي؟","1","13/6","3"),
+        ("طول من المركز إلى رأس أصلي 20 وإلى صورته 9 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.","9/20؛ تصغير؛ 11","20/9؛ المعكوس","الفرق وحده -11"),
+        ("صورة شفافة عرضها 1.5 سم، تُعرض بعرض 18 سم. ما التكبير؟","12","1/12","16.5"),
+        ("صورة 6×8 سم يراد تكبيرها إلى ارتفاع 16 سم، والآلة لا تتجاوز 150% لكل مرة. أعط معاملين صالحين على مرحلتين.","4/3 ثم 3/2","2 ثم 1","3/2 ثم 3/2"),
+        ("طول من المركز إلى رأس أصلي 15 وإلى صورته 9 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.","3/5؛ تصغير؛ 6","5/3؛ المعكوس","الفرق وحده -6"),
+        ("مساحة شكل 20 سم²، ومعامل تمدده 3/2. ما مساحة الصورة؟","45 سم²","30 سم²","25 سم²")
+    ];
+    private static int G11DilIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11DilBank.Length;
+    private static int G11DilRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11DilPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11DilCoord(f))return G11DilCoordPrompt(p);var z=G11DilBank[G11DilIndex(p)];int r=G11DilRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11DilSolve(string f,IReadOnlyDictionary<string,int> p)=>G11DilCoord(f)?G11DilCoordSolve(p):(G11DilRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11DilVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11DilCoord(f))return G11DilCoordVerify(p,raw);var z=G11RtSlots(raw);int r=G11DilRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11DilCoord(string? f)=>f==G11DilPrefix+"dilation_coordinates";
+    private static (int H,int V,int N,int D,int X,int Y,bool Polygon) G11DilData(IReadOnlyDictionary<string,int> p)
+    {
+        int m=p["m"]%6;int[] n=[2,3,1,-1,-3,1];int[] d=[1,2,3,2,2,1];
+        return(p["t"]%2==0?0:p["a"]%7-3,p["t"]%2==0?0:p["b"]%7-3,n[m],d[m],p["a"]-11,p["b"]-11,p["t"]%3!=0);
+    }
+    private static (int X,int Y)[] G11DilPoints(IReadOnlyDictionary<string,int> p)
+    {
+        var(h,v,n,d,x,y,poly)=G11DilData(p);
+        return poly?[(x,y),(x+3,y+1),(x+1,y+4)]:[(x,y)];
+    }
+    private static string G11DilCoordPrompt(IReadOnlyDictionary<string,int> p)
+    {
+        var(h,v,n,d,x,y,poly)=G11DilData(p);
+        return $"مدد النقاط {string.Join("؛ ",G11DilPoints(p).Select(z=>$"({z.X},{z.Y})"))} حول ({h},{v}) بمعامل {LogPropRat(n,d)}. أدخل x ثم y لكل رأس بالترتيب، مفصولة بفواصل.";
+    }
+    private static string G11DilCoordSolve(IReadOnlyDictionary<string,int> p)
+    {
+        var(h,v,n,d,x,y,poly)=G11DilData(p);
+        return string.Join(",",G11DilPoints(p).SelectMany(z=>new[]{LogPropRat(h*d+n*(z.X-h),d),LogPropRat(v*d+n*(z.Y-v),d)}));
+    }
+    private static bool G11DilCoordVerify(IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var(h,v,n,d,x,y,poly)=G11DilData(p);var pp=G11DilPoints(p);var z=G11RtSlots(raw);if(z.Length!=pp.Length*2)return false;
+        for(int i=0;i<pp.Length;i++)
+        {
+            if(!LogPropParse(z[2*i],out long nx,out long dx)||!LogPropParse(z[2*i+1],out long ny,out long dy)||dx<=0||dy<=0)return false;
+            if(d*((System.Numerics.BigInteger)nx-h*(System.Numerics.BigInteger)dx)!=n*(pp[i].X-h)*(System.Numerics.BigInteger)dx||d*((System.Numerics.BigInteger)ny-v*(System.Numerics.BigInteger)dy)!=n*(pp[i].Y-v)*(System.Numerics.BigInteger)dy)return false;
+        }
+        return true;
     }
 }
