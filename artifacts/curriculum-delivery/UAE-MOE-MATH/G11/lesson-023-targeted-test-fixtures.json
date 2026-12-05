@@ -1,0 +1,35 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:07",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductsTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductSourceTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "positive-negative-boundary-golden",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductSourceTests.cs",
+      "detail": "Exact fractional-percent tax, symbolic unknown, inverse pair, undefined mixed expression; deterministic generation and invalid input."
+    },
+    {
+      "id": "source-practice-identity",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductSourceTests.cs",
+      "detail": "Exact lesson code, registered family, structured entry and shared generation/verification; not run."
+    },
+    {
+      "id": "visual-alignment-no-answer-leak-wrong-pathway-english-fallback",
+      "status": "REQUIRES_STAGE_D_RUNTIME_EXECUTION",
+      "detail": "Written acceptance specification: verify row-column order, shape, Arabic-only lesson identity, student payload excludes correct answer, wrong-pathway access rejected; do not claim passed."
+    },
+    {
+      "id": "rectangular-symbolic-and-cumulative-regression",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductSourceTests.cs",
+      "detail": "Written exact linear/exponential least-squares, missing mean, midpoint, repeated-symbol permutation and invalid symbolic-shape cases. Tests not run."
+    },
+    {
+      "id": "arabic-western-digits-and-dimension-bounds",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixProductsTests.cs",
+      "detail": "Arabic numerals and compatible 6×5, 5×8 shapes; reject reversed result and oversized full-matrix entry. Written, not run."
+    }
+  ]
+}

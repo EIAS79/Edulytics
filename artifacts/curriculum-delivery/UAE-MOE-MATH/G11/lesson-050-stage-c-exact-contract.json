@@ -1,0 +1,437 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u08.l02.box_vertices_3d",
+    "uae.g11.unified.u08.l02.distance_3d",
+    "uae.g11.unified.u08.l02.midpoint_3d",
+    "uae.g11.unified.u08.l02.exact_fractional_length",
+    "uae.g11.unified.u08.l02.coordinate_triangle_classification",
+    "uae.g11.unified.u08.l02.shifted_leg_equation",
+    "uae.g11.unified.u08.l02.parallel_line_distance",
+    "uae.g11.unified.u08.l02.perimeter_and_area",
+    "uae.g11.unified.u08.l02.acute_triangle_interval",
+    "uae.g11.unified.u08.l02.radical_linear_equation",
+    "uae.g11.unified.u08.l02.scaled_distance_3d",
+    "uae.g11.unified.u08.l02.scaled_midpoint_3d",
+    "uae.g11.unified.u08.l02.fraction_radical_triangle_classification"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u08.l02.box_vertices_3d",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-37-LAB-3D-ACT1-ACTION-5",
+        "G11-050-T1-38-LAB-3D-Q1-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q2-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q3-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q4-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q5-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q6-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q7-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q8-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q9-ACTION-1"
+      ],
+      "sourceGroups": [
+        "LAB-3D-Q1",
+        "LAB-3D-Q2",
+        "LAB-3D-Q3",
+        "LAB-3D-Q4",
+        "LAB-3D-Q5",
+        "LAB-3D-Q6",
+        "LAB-3D-Q7",
+        "LAB-3D-Q8",
+        "LAB-3D-Q9"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.distance_3d",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-38-LAB-3D-ACT2-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q10-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q11-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q12-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q13-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q14-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q15-ACTION-1"
+      ],
+      "sourceGroups": [
+        "LAB-3D-Q10",
+        "LAB-3D-Q11",
+        "LAB-3D-Q12",
+        "LAB-3D-Q13",
+        "LAB-3D-Q14",
+        "LAB-3D-Q15",
+        "LAB-3D-Q16",
+        "LAB-3D-Q17",
+        "LAB-3D-Q18",
+        "LAB-3D-Q19",
+        "LAB-3D-ACT2"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.midpoint_3d",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-38-LAB-3D-ACT2-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q10-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q11-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q12-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q13-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q14-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q15-ACTION-2"
+      ],
+      "sourceGroups": [
+        "LAB-3D-Q10",
+        "LAB-3D-Q11",
+        "LAB-3D-Q12",
+        "LAB-3D-Q13",
+        "LAB-3D-Q14",
+        "LAB-3D-Q15",
+        "LAB-3D-Q16",
+        "LAB-3D-Q17",
+        "LAB-3D-Q18",
+        "LAB-3D-Q19",
+        "LAB-3D-ACT2"
+      ],
+      "scope": "Companion; exact printed subpart and runtime verification pending."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.exact_fractional_length",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-33-Q13-ACTION-1",
+        "G11-050-T1-33-Q14-ACTION-1",
+        "G11-050-T1-34-Q34-ACTION-1",
+        "G11-050-T1-34-Q43-ACTION-1",
+        "G11-050-T1-35-Q44-ACTION-1",
+        "G11-050-T1-35-Q48-ACTION-2",
+        "G11-050-T1-35-Q49-ACTION-1",
+        "G11-050-T1-36-Q54-ACTION-1",
+        "G11-050-T1-73-TEST-Q6-ACTION-1",
+        "G11-050-T1-76-STD-Q2-ACTION-1",
+        "G11-050-T1-77-STD-Q8-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.coordinate_triangle_classification",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-34-Q30-ACTION-1",
+        "G11-050-T1-34-Q31-ACTION-1",
+        "G11-050-T1-34-Q32-ACTION-1",
+        "G11-050-T1-34-Q33-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.shifted_leg_equation",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-35-Q45-ACTION-1",
+        "G11-050-T1-35-Q46-ACTION-1",
+        "G11-050-T1-35-Q47-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.parallel_line_distance",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q70-ACTION-1",
+        "G11-050-T1-36-Q71-ACTION-1",
+        "G11-050-T1-36-Q72-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.perimeter_and_area",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-34-Q38-ACTION-1",
+        "G11-050-T1-34-Q39-ACTION-1",
+        "G11-050-T1-34-Q40-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.acute_triangle_interval",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-34-Q42-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.radical_linear_equation",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q73-ACTION-1",
+        "G11-050-T1-36-Q74-ACTION-1",
+        "G11-050-T1-36-Q75-ACTION-1",
+        "G11-050-T1-36-Q76-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.scaled_distance_3d",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-38-LAB-3D-Q16-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q17-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q18-ACTION-1",
+        "G11-050-T1-38-LAB-3D-Q19-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.scaled_midpoint_3d",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-38-LAB-3D-Q16-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q17-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q18-ACTION-2",
+        "G11-050-T1-38-LAB-3D-Q19-ACTION-2"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.fraction_radical_triangle_classification",
+      "skillId": "geometry.right_triangle.pythagorean",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-050-T1-32-G4B-ACTION-1",
+        "G11-050-T1-32-G4C-ACTION-1"
+      ],
+      "independentVerifier": "Exact squared-length, dot-product, rational cross-multiplication or defining geometry constraints."
+    }
+  ],
+  "reusedFamilies": [
+    "geometry.right_triangle.pythagorean.exact",
+    "geometry.right_triangle.pythagorean.find_leg_exact",
+    "geometry.similarity.scale_factor",
+    "uae.g10.general.u11.l03.similar_triangle_aa_angle",
+    "uae.g10.general.u11.l07.model_scale_length_cm",
+    "uae.g10.general.u14.l16.triangle_classification",
+    "uae.g10.general.u18.l02.congruent_angle_equation",
+    "uae.g10.general.u18.l03.complementary_measure",
+    "uae.g11.unified.u08.l01.geometric_mean_exact"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "geometry.right_triangle.pythagorean.exact",
+      "sourceActionIds": [
+        "G11-050-T1-27-LAB-Q1-ACTION-1",
+        "G11-050-T1-27-LAB-Q2-ACTION-1",
+        "G11-050-T1-29-E1a-ACTION-1",
+        "G11-050-T1-29-G1A-ACTION-1",
+        "G11-050-T1-30-G2A-ACTION-1",
+        "G11-050-T1-30-E3-ACTION-1",
+        "G11-050-T1-32-Q2-ACTION-1",
+        "G11-050-T1-33-Q5-ACTION-1",
+        "G11-050-T1-33-Q9-ACTION-1",
+        "G11-050-T1-33-Q20-ACTION-1",
+        "G11-050-T1-34-Q27-ACTION-1",
+        "G11-050-T1-34-Q28-ACTION-1",
+        "G11-050-T1-36-Q55-ACTION-1",
+        "G11-050-T1-70-REV-E2-ACTION-1",
+        "G11-050-T1-70-REV-Q16-ACTION-1",
+        "G11-050-T1-70-REV-Q21-ACTION-1",
+        "G11-050-T1-73-TEST-Q18-ACTION-1",
+        "G11-050-T1-75-STD-E-ACTION-1",
+        "G11-050-T1-75-STD-EX-Q1-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "geometry.right_triangle.pythagorean.find_leg_exact",
+      "sourceActionIds": [
+        "G11-050-T1-29-E1b-ACTION-1",
+        "G11-050-T1-29-G1B-ACTION-1",
+        "G11-050-T1-30-E2-ACTION-1",
+        "G11-050-T1-30-G2B-ACTION-1",
+        "G11-050-T1-31-G3-ACTION-1",
+        "G11-050-T1-32-Q1-ACTION-1",
+        "G11-050-T1-32-Q3-ACTION-1",
+        "G11-050-T1-32-Q4-ACTION-1",
+        "G11-050-T1-33-Q10-ACTION-1",
+        "G11-050-T1-33-Q11-ACTION-1",
+        "G11-050-T1-33-Q12-ACTION-1",
+        "G11-050-T1-33-Q19-ACTION-1",
+        "G11-050-T1-34-Q29-ACTION-1",
+        "G11-050-T1-34-Q41-ACTION-1",
+        "G11-050-T1-33-Q-UNNUMBERED-P33-ACTION-1",
+        "G11-050-T1-70-REV-Q17-ACTION-1",
+        "G11-050-T1-73-TEST-Q19-ACTION-1",
+        "G11-050-T1-76-STD-Q1-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "geometry.similarity.scale_factor",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q62-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u11.l03.similar_triangle_aa_angle",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q64-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u11.l07.model_scale_length_cm",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q61-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u14.l16.triangle_classification",
+      "sourceActionIds": [
+        "G11-050-T1-32-E4a-ACTION-1",
+        "G11-050-T1-32-E4b-ACTION-1",
+        "G11-050-T1-32-G4A-ACTION-1",
+        "G11-050-T1-33-Q6-ACTION-1",
+        "G11-050-T1-33-Q7-ACTION-1",
+        "G11-050-T1-33-Q8-ACTION-1",
+        "G11-050-T1-34-Q21-ACTION-1",
+        "G11-050-T1-34-Q22-ACTION-1",
+        "G11-050-T1-34-Q23-ACTION-1",
+        "G11-050-T1-34-Q24-ACTION-1",
+        "G11-050-T1-34-Q25-ACTION-1",
+        "G11-050-T1-34-Q26-ACTION-1",
+        "G11-050-T1-36-Q53-ACTION-1",
+        "G11-050-T1-70-REV-Q18-ACTION-1",
+        "G11-050-T1-70-REV-Q19-ACTION-1",
+        "G11-050-T1-70-REV-Q20-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u18.l02.congruent_angle_equation",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q69-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u18.l03.complementary_measure",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q56-ACTION-1",
+        "G11-050-T1-36-Q66-ACTION-1",
+        "G11-050-T1-36-Q67-ACTION-1",
+        "G11-050-T1-36-Q68-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l01.geometric_mean_exact",
+      "sourceActionIds": [
+        "G11-050-T1-36-Q57-ACTION-1",
+        "G11-050-T1-36-Q58-ACTION-1",
+        "G11-050-T1-36-Q59-ACTION-1",
+        "G11-050-T1-36-Q60-ACTION-1"
+      ],
+      "scope": "Bounded numerical companion; source-specific diagrams, proof and multi-step work retain teacher rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "geometry.right_triangle.pythagorean.exact",
+    "geometry.right_triangle.pythagorean.find_leg_exact",
+    "geometry.similarity.scale_factor",
+    "uae.g10.general.u11.l03.similar_triangle_aa_angle",
+    "uae.g10.general.u11.l07.model_scale_length_cm",
+    "uae.g10.general.u14.l16.triangle_classification",
+    "uae.g10.general.u18.l02.congruent_angle_equation",
+    "uae.g10.general.u18.l03.complementary_measure",
+    "uae.g11.unified.u08.l01.geometric_mean_exact",
+    "uae.g11.unified.u08.l02.acute_triangle_interval",
+    "uae.g11.unified.u08.l02.box_vertices_3d",
+    "uae.g11.unified.u08.l02.coordinate_triangle_classification",
+    "uae.g11.unified.u08.l02.distance_3d",
+    "uae.g11.unified.u08.l02.exact_fractional_length",
+    "uae.g11.unified.u08.l02.fraction_radical_triangle_classification",
+    "uae.g11.unified.u08.l02.midpoint_3d",
+    "uae.g11.unified.u08.l02.parallel_line_distance",
+    "uae.g11.unified.u08.l02.perimeter_and_area",
+    "uae.g11.unified.u08.l02.radical_linear_equation",
+    "uae.g11.unified.u08.l02.scaled_distance_3d",
+    "uae.g11.unified.u08.l02.scaled_midpoint_3d",
+    "uae.g11.unified.u08.l02.shifted_leg_equation"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson050GeometryRepairTests.cs"
+  ],
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-050-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-050-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json",
+  "testsRun": "WRITTEN_NOT_RUN",
+  "remaining": [
+    "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels."
+  ],
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  },
+  "stageDOutstanding": [
+    "The local T1 scan jumps from Q14 to one unnumbered triple diagram and then Q19 (PDF33 high-resolution direct visual inspection). Q15–18 cannot be identified as distinct visible items; excluded from visible-action denominator and retained as unresolved source numbering aliases. No claim of full printed-source denominator or original-question equivalence for absent labels.",
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped visible denominator is not a full printed-source denominator claim.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "No CI, production routing, publication, deployment or merge performed."
+  ]
+}

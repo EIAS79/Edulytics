@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-015",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:09",
+  "status": "WRITTEN_NOT_RUN",
+  "goldens": [
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_relation",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "-5,-2,6,0,14,3,8,7;-5,6,8,14;-2,0,3,7;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_relation",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "-5,-2,6,0,14,3,-5,7;-5,6,14;-2,0,3,7;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_affine",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/2,-3/2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_affine",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 1
+      },
+      "expected": "-5/2,-3/2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_branch",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "4,1,1/2,-3/2;[3,∞);[4,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_branch",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 1
+      },
+      "expected": "4,-1,-1/2,-3/2;(-∞,-3];(-∞,4]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_branch",
+      "parameters": {
+        "mode": 2,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "4,1/2,-3/2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_branch",
+      "parameters": {
+        "mode": 3,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "-1/2,11/2;[3,∞);(-∞,4]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_radical",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/4,-3/2,25/4;[3,∞);[4,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_radical",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 1
+      },
+      "expected": "4,-4;(0,∞);(-∞,4)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_rational",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "4,2,3;(-∞,3)∪(3,∞);(-∞,4)∪(4,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_profile",
+      "parameters": {
+        "mode": 2,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "0;[3,∞);ℝ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_profile",
+      "parameters": {
+        "mode": 3,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1;(-∞,3];(-∞,4]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_profile",
+      "parameters": {
+        "mode": 9,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "0;[0,2];[-2,2]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_pair",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_pair",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 1
+      },
+      "expected": "0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_pair",
+      "parameters": {
+        "mode": 4,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_context",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_context",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "6"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_context",
+      "parameters": {
+        "mode": 2,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_context",
+      "parameters": {
+        "mode": 3,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "400"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_context",
+      "parameters": {
+        "mode": 4,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_context",
+      "parameters": {
+        "mode": 5,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_composition",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/8,7/8"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_composition",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/8,-7/8"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_composition",
+      "parameters": {
+        "mode": 2,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/8,-7/8"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_composition",
+      "parameters": {
+        "mode": 3,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/8,7/8"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_composition",
+      "parameters": {
+        "mode": 4,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/8,1/4,-15/8"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_piecewise",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "1/2,5/2,1/6,8/3;(-∞,3]∪(8,∞);ℝ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_piecewise",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "0;ℝ;ℝ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_parametric",
+      "parameters": {
+        "mode": 0,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "19,15"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_parametric",
+      "parameters": {
+        "mode": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "5,11"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_parametric",
+      "parameters": {
+        "mode": 2,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "[5,∞);(-∞,11]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_parametric",
+      "parameters": {
+        "mode": 3,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "4,7"
+    },
+    {
+      "family": "uae.g11.unified.u02.l09.inverse_parametric",
+      "parameters": {
+        "mode": 4,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "g": 8,
+        "op": 0
+      },
+      "expected": "-8,-6,1"
+    }
+  ],
+  "negativeCases": [
+    "Wrong square-root branch",
+    "Missing rational exclusions",
+    "Zero denominator",
+    "Wrong inverse-function flag",
+    "Wrong composition order",
+    "Wrong parametric endpoint inclusion"
+  ],
+  "runtimeScenarios": [
+    "Arabic-only exact lesson identity and no wrong-pathway fallback",
+    "Reflection axes and source diagram/graph rendering",
+    "Teacher review does not auto-score free drawing",
+    "Independent coverage measurement",
+    "NoAnswerLeak: verify prompt omits supplied solution field and direct answer annotations",
+    "WrongPathway: reject old foreign lesson and other pathways by actual selected LessonCode",
+    "EnglishFallbackRejected: Arabic-only package; fail closed if missing",
+    "ExactSourceLessonIdentity: source G11-015 corresponds to unified 02:09",
+    "VisualAlignment: compare every reflected point and preserved open/closed endpoint; correct composition domain",
+    "WesternDigits/ArabicDigits: same inverse coefficients and interval boundaries"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:08",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCramerInverseTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "all-exact-families",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCramerInverseTests.cs",
+      "detail": "All 19 new families: engine routing, renderer, generation, valid exact answer, malformed answer and parameter rejection; 12 modes and 3 denominators."
+    },
+    {
+      "id": "singular-and-order",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCramerInverseTests.cs",
+      "detail": "Distinct classifications for inconsistent, unique and dependent systems; common-scalar invariance for symbolic isolation."
+    },
+    {
+      "id": "sector-and-lab",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCramerInverseTests.cs",
+      "detail": "Perimeter contains two radii and exact π coefficient; original educational message verified, changed message rejected."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-048",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:07",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "LOCAL_BODY_AND_RELATED_REVIEW_LOCATORS_RECONCILED; TWO_EDITION_SOURCE_SCOPE",
+  "stageB": "ORIGINAL_NOISY_DATA_AND_MODEL_COMPARISON_REVISED; NATIVE_CANONICAL_SYNC; COOLDOWN_VISIBLE; STATIC_VISUAL_DATA_CHECKED",
+  "stageC": "17_CANDIDATE_FAMILIES; 220_BOUNDED_COMPANIONS; 60_TEACHER_ONLY; ALL_RECORDED_ACTIONS_ROUTED; TESTS_WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceCounts": {
+    "sourceParentLocations": 160,
+    "sourceLearningActions": 280,
+    "instructionalConceptCrosswalkEntries": 16,
+    "sharedGroups": 76,
+    "teacherRubricItems": 79,
+    "candidateExactCompanionActions": 220,
+    "explicitTeacherReviewActions": 60,
+    "unresolvedAssessmentActions": 0,
+    "nativeWorkedExamples": 79,
+    "nativeVisualEntries": 114,
+    "originalCooldownItems": 3,
+    "staticVisualCoordinatePairsCheckedFinite": 7729,
+    "staticFitsRecomputed": 40,
+    "staticCandidateErrorsAndPredictionsRecomputed": 50
+  },
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "sourceScope": "M1 (2026–2027) and M4 (2025–2026), PDF137–147 body, PDF148 vocabulary/summary, PDF150 E6/Q45–46, PDF151 Q54, PDF152 Q23–25. Related review locations independently checked in both editions. PDF153 begins a separate calculus connection. Existing local page evidence reused; original equivalent data/figures and teacher rubrics; teacher-only inaccessible Cool-down replaced with three original aligned items.",
+  "firstIncompleteLessonOrdinal": 49,
+  "nextEligibleLessonOrdinal": 49,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "stageDOutstanding": [
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped recorded denominator is not a claim of 100% independent source parity.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "Free-capacity logistic fitting is a reproducible finite-grid authoring variant; actual unconstrained calculator regression can differ. The exact engine covers a fixed-capacity numeric companion; teacher evaluates full source-aligned modeling.",
+    "No CI, production routing, publication, deployment or merge performed."
+  ],
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-content-draft.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-native-rich-v2-candidate.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l07-ar.rich-lesson-v2.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-source-evidence.md",
+    "canonicalBodySha256": "447155a80e4e524df8ad67108909f829c0491f6bb5b4750c76af29df16b325c8",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson048ExtendedRegressionTests.cs"
+    ]
+  },
+  "endUtc": "2026-12-04T05:18:46.307836+00:00",
+  "timingNote": "Start and elapsed time across previous sessions not reliably recorded; end timestamp only."
+}

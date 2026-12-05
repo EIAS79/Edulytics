@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-005",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:05",
+  "fixtureBase": {
+    "a": 2,
+    "b": 3,
+    "c": 4,
+    "d": 5,
+    "e": 6,
+    "g": 8,
+    "op": 0
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "staticChecks": {
+    "sourceAffineDraftsIndependentlyChecked": 29,
+    "canonicalBodySha256": "6fe362eb7cf35f2671725e77a5b9bea22beda87db5365ae511795216358e61ca"
+  },
+  "affineGoldens": [
+    {
+      "mode": 0,
+      "answer": "x<7"
+    },
+    {
+      "mode": 1,
+      "answer": "x>7"
+    },
+    {
+      "mode": 2,
+      "answer": "x<-2"
+    },
+    {
+      "mode": 3,
+      "answer": "x>-6"
+    },
+    {
+      "mode": 4,
+      "answer": "x>6"
+    },
+    {
+      "mode": 5,
+      "answer": "x<-2"
+    },
+    {
+      "mode": 6,
+      "answer": "x<7/2"
+    },
+    {
+      "mode": 7,
+      "answer": "x>1/2"
+    },
+    {
+      "mode": 8,
+      "answer": "x>1"
+    },
+    {
+      "mode": 9,
+      "answer": "x>-8/9"
+    },
+    {
+      "mode": 10,
+      "answer": "x<4/15"
+    },
+    {
+      "mode": 11,
+      "answer": "x>-38/3"
+    },
+    {
+      "mode": 12,
+      "answer": "x<54/23"
+    },
+    {
+      "mode": 13,
+      "answer": "ℝ"
+    },
+    {
+      "mode": 14,
+      "answer": "x<51/10"
+    },
+    {
+      "mode": 15,
+      "answer": "x<-4/9"
+    },
+    {
+      "mode": 16,
+      "answer": "x>-7/4"
+    },
+    {
+      "mode": 17,
+      "answer": "x<3/5"
+    },
+    {
+      "mode": 18,
+      "answer": "x>-27/4"
+    },
+    {
+      "mode": 19,
+      "answer": "x>-4/11"
+    },
+    {
+      "mode": 20,
+      "answer": "x>16/3"
+    },
+    {
+      "mode": 21,
+      "answer": "x<7/2"
+    },
+    {
+      "mode": 22,
+      "answer": "x>-27/2"
+    },
+    {
+      "mode": 23,
+      "answer": "x>-2"
+    },
+    {
+      "mode": 24,
+      "answer": "x>45/23"
+    },
+    {
+      "mode": 25,
+      "answer": "x>-1/2"
+    },
+    {
+      "mode": 26,
+      "answer": "x>-4/9"
+    },
+    {
+      "mode": 27,
+      "answer": "x>-4/15"
+    }
+  ],
+  "wordGoldens": [
+    {
+      "mode": 0,
+      "answer": "x<7/2"
+    },
+    {
+      "mode": 1,
+      "answer": "x<-6"
+    },
+    {
+      "mode": 2,
+      "answer": "x<3"
+    },
+    {
+      "mode": 3,
+      "answer": "x<-11"
+    },
+    {
+      "mode": 4,
+      "answer": "x>-9/8"
+    },
+    {
+      "mode": 5,
+      "answer": "x>16/7"
+    }
+  ],
+  "contextGoldens": [
+    {
+      "mode": 0,
+      "answer": "5"
+    },
+    {
+      "mode": 1,
+      "answer": "39/5"
+    },
+    {
+      "mode": 2,
+      "answer": "59/12"
+    },
+    {
+      "mode": 3,
+      "answer": "6"
+    },
+    {
+      "mode": 4,
+      "answer": "x>400"
+    },
+    {
+      "mode": 5,
+      "answer": "7/2"
+    },
+    {
+      "mode": 6,
+      "answer": "4/3"
+    },
+    {
+      "mode": 7,
+      "answer": "13"
+    },
+    {
+      "mode": 8,
+      "answer": "134"
+    }
+  ],
+  "modelGoldens": [
+    {
+      "mode": 0,
+      "answer": "20,3,37"
+    },
+    {
+      "mode": 1,
+      "answer": "5550,25,7500"
+    },
+    {
+      "mode": 2,
+      "answer": "120,-110,480"
+    },
+    {
+      "mode": 3,
+      "answer": "20,3,37"
+    },
+    {
+      "mode": 4,
+      "answer": "3,200,2,600"
+    },
+    {
+      "mode": 5,
+      "answer": "4,14,8"
+    },
+    {
+      "mode": 6,
+      "answer": "3,6,10"
+    },
+    {
+      "mode": 7,
+      "answer": "200,3,240"
+    },
+    {
+      "mode": 8,
+      "answer": "200,3,600"
+    }
+  ],
+  "draftExactActions": [
+    {
+      "sourceItem": "1",
+      "exactAffine": {
+        "left": [
+          1,
+          8
+        ],
+        "right": [
+          0,
+          13
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": "<",
+          "numerator": 5,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "5",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < 5"
+    },
+    {
+      "sourceItem": "2",
+      "exactAffine": {
+        "left": [
+          -1,
+          15
+        ],
+        "right": [
+          0,
+          -4
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": "<",
+          "numerator": 19,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "19",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < 19"
+    },
+    {
+      "sourceItem": "3",
+      "exactAffine": {
+        "left": [
+          0,
+          21
+        ],
+        "right": [
+          -7,
+          0
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≤",
+          "numerator": -3,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-3",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ -3"
+    },
+    {
+      "sourceItem": "4",
+      "exactAffine": {
+        "left": [
+          -6,
+          0
+        ],
+        "right": [
+          0,
+          -42
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≥",
+          "numerator": 7,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "7",
+          "included": true,
+          "direction": "right"
+        }
+      },
+      "expected": "x ≥ 7"
+    },
+    {
+      "sourceItem": "5",
+      "exactAffine": {
+        "left": [
+          -5,
+          -11
+        ],
+        "right": [
+          0,
+          -26
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": "<",
+          "numerator": 3,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "3",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < 3"
+    },
+    {
+      "sourceItem": "6",
+      "exactAffine": {
+        "left": [
+          7,
+          -12
+        ],
+        "right": [
+          0,
+          -33
+        ],
+        "operator": "≥",
+        "normalized": {
+          "operator": "≥",
+          "numerator": -3,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-3",
+          "included": true,
+          "direction": "right"
+        }
+      },
+      "expected": "x ≥ -3"
+    },
+    {
+      "sourceItem": "7",
+      "exactAffine": {
+        "left": [
+          2,
+          0
+        ],
+        "right": [
+          0,
+          8
+        ],
+        "operator": "≥",
+        "normalized": {
+          "operator": "≥",
+          "numerator": 4,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "4",
+          "included": true,
+          "direction": "right"
+        }
+      },
+      "expected": "x ≥ 4"
+    },
+    {
+      "sourceItem": "8",
+      "exactAffine": {
+        "left": [
+          -2,
+          0
+        ],
+        "right": [
+          0,
+          18
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≥",
+          "numerator": -9,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-9",
+          "included": true,
+          "direction": "right"
+        }
+      },
+      "expected": "x ≥ -9"
+    },
+    {
+      "sourceItem": "10",
+      "exactAffine": {
+        "left": [
+          1,
+          -9
+        ],
+        "right": [
+          0,
+          -14
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": ">",
+          "numerator": -5,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-5",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > -5"
+    },
+    {
+      "sourceItem": "11",
+      "exactAffine": {
+        "left": [
+          1,
+          4
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≤",
+          "numerator": -6,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-6",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ -6"
+    },
+    {
+      "sourceItem": "12",
+      "exactAffine": {
+        "left": [
+          8,
+          0
+        ],
+        "right": [
+          0,
+          -40
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": "<",
+          "numerator": -5,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-5",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < -5"
+    },
+    {
+      "sourceItem": "13",
+      "exactAffine": {
+        "left": [
+          -15,
+          0
+        ],
+        "right": [
+          0,
+          -10
+        ],
+        "operator": "≥",
+        "normalized": {
+          "operator": "≤",
+          "numerator": 2,
+          "denominator": 3
+        },
+        "numberLine": {
+          "endpoint": "2/3",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ 2/3"
+    },
+    {
+      "sourceItem": "14",
+      "exactAffine": {
+        "left": [
+          -1,
+          0
+        ],
+        "right": [
+          0,
+          -15
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≥",
+          "numerator": 15,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "15",
+          "included": true,
+          "direction": "right"
+        }
+      },
+      "expected": "x ≥ 15"
+    },
+    {
+      "sourceItem": "15",
+      "exactAffine": {
+        "left": [
+          1,
+          0
+        ],
+        "right": [
+          0,
+          32
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": "<",
+          "numerator": 32,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "32",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < 32"
+    },
+    {
+      "sourceItem": "16",
+      "exactAffine": {
+        "left": [
+          5,
+          -12
+        ],
+        "right": [
+          0,
+          23
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≤",
+          "numerator": 7,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "7",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ 7"
+    },
+    {
+      "sourceItem": "17",
+      "exactAffine": {
+        "left": [
+          -7,
+          -8
+        ],
+        "right": [
+          0,
+          -29
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": "<",
+          "numerator": 3,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "3",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < 3"
+    },
+    {
+      "sourceItem": "18",
+      "exactAffine": {
+        "left": [
+          0,
+          -24
+        ],
+        "right": [
+          8,
+          -40
+        ],
+        "operator": "≥",
+        "normalized": {
+          "operator": "≤",
+          "numerator": 2,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "2",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ 2"
+    },
+    {
+      "sourceItem": "19",
+      "exactAffine": {
+        "left": [
+          0,
+          15
+        ],
+        "right": [
+          -10,
+          35
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": "<",
+          "numerator": 2,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "2",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < 2"
+    },
+    {
+      "sourceItem": "20",
+      "exactAffine": {
+        "left": [
+          4,
+          -12
+        ],
+        "right": [
+          0,
+          8
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": ">",
+          "numerator": 5,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "5",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > 5"
+    },
+    {
+      "sourceItem": "21",
+      "exactAffine": {
+        "left": [
+          7,
+          2
+        ],
+        "right": [
+          0,
+          30
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": "<",
+          "numerator": 4,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "4",
+          "included": false,
+          "direction": "left"
+        }
+      },
+      "expected": "x < 4"
+    },
+    {
+      "sourceItem": "28",
+      "exactAffine": {
+        "left": [
+          -4,
+          20
+        ],
+        "right": [
+          0,
+          8
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": ">",
+          "numerator": 3,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "3",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > 3"
+    },
+    {
+      "sourceItem": "29",
+      "exactAffine": {
+        "left": [
+          -18,
+          -30
+        ],
+        "right": [
+          0,
+          -12
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": ">",
+          "numerator": -1,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-1",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > -1"
+    },
+    {
+      "sourceItem": "30",
+      "exactAffine": {
+        "left": [
+          -3,
+          0
+        ],
+        "right": [
+          0,
+          -60
+        ],
+        "operator": "≥",
+        "normalized": {
+          "operator": "≤",
+          "numerator": 20,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "20",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ 20"
+    },
+    {
+      "sourceItem": "31",
+      "exactAffine": {
+        "left": [
+          35,
+          -40
+        ],
+        "right": [
+          0,
+          310
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": ">",
+          "numerator": 10,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "10",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > 10"
+    },
+    {
+      "sourceItem": "32",
+      "exactAffine": {
+        "left": [
+          12,
+          -8
+        ],
+        "right": [
+          5,
+          34
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≤",
+          "numerator": 6,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "6",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ 6"
+    },
+    {
+      "sourceItem": "33",
+      "exactAffine": {
+        "left": [
+          -8,
+          6
+        ],
+        "right": [
+          -13,
+          -19
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": ">",
+          "numerator": -5,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "-5",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > -5"
+    },
+    {
+      "sourceItem": "34",
+      "exactAffine": {
+        "left": [
+          9,
+          0
+        ],
+        "right": [
+          0,
+          -21
+        ],
+        "operator": ">",
+        "normalized": {
+          "operator": ">",
+          "numerator": -7,
+          "denominator": 3
+        },
+        "numberLine": {
+          "endpoint": "-7/3",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > -7/3"
+    },
+    {
+      "sourceItem": "35",
+      "exactAffine": {
+        "left": [
+          -11,
+          0
+        ],
+        "right": [
+          0,
+          7
+        ],
+        "operator": "<",
+        "normalized": {
+          "operator": ">",
+          "numerator": -7,
+          "denominator": 11
+        },
+        "numberLine": {
+          "endpoint": "-7/11",
+          "included": false,
+          "direction": "right"
+        }
+      },
+      "expected": "x > -7/11"
+    },
+    {
+      "sourceItem": "36",
+      "exactAffine": {
+        "left": [
+          16,
+          -6
+        ],
+        "right": [
+          15,
+          3
+        ],
+        "operator": "≤",
+        "normalized": {
+          "operator": "≤",
+          "numerator": 9,
+          "denominator": 1
+        },
+        "numberLine": {
+          "endpoint": "9",
+          "included": true,
+          "direction": "left"
+        }
+      },
+      "expected": "x ≤ 9"
+    }
+  ],
+  "boundaryAndNegative": [
+    "wrong relation direction",
+    "wrong inclusion",
+    "wrong fractional boundary",
+    "zero denominator",
+    "Arabic digits and decimal separator",
+    "all real versus empty",
+    "strict maximum count",
+    "incorrect adjacent integer",
+    "missing/incorrect graph direction",
+    "wrong pathway and English fallback"
+  ],
+  "fixedSeed": [
+    20261129,
+    20261130,
+    20261201,
+    20261202
+  ],
+  "visualAlignment": [
+    "exact fraction endpoint −40/17",
+    "x<12 open left",
+    "x≥6 closed right",
+    "negative-slope boundary y≥−x/2+2 and five point labels"
+  ]
+}

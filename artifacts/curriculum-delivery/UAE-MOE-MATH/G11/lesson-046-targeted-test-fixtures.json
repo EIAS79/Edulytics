@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
+  "status": "WRITTEN_NOT_RUN",
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "sourceDenominatorVerified": false,
+  "staticMathRecomputations": 45,
+  "fixtures": [
+    {
+      "group": "G2-Q1",
+      "expected": "9",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        27,
+        2,
+        3
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q1-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q2",
+      "expected": "27",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        81,
+        3,
+        4
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q2-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q8",
+      "expected": "32",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        16,
+        5,
+        4
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q8-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q9",
+      "expected": "343",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        49,
+        3,
+        2
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q9-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q11",
+      "expected": "81",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        3,
+        4,
+        1
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-M1-Q11-ACTION-1",
+        "G11-046-M4-Q11-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q12",
+      "expected": "1/25",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        5,
+        -2,
+        1
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-M1-Q12-ACTION-1",
+        "G11-046-M4-Q12-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q16",
+      "expected": "8",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        4,
+        3,
+        2
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-M1-Q16-ACTION-1",
+        "G11-046-M4-Q16-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q18",
+      "expected": "3",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        9,
+        1,
+        2
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-M1-Q18-ACTION-1",
+        "G11-046-M4-Q18-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q19",
+      "expected": "1/32",
+      "oracle": "x^q=b^p with x>0",
+      "parameters": [
+        2,
+        -5,
+        1
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-M1-Q19-ACTION-1",
+        "G11-046-M4-Q19-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q10",
+      "expected": "-3",
+      "oracle": "b^x=argument",
+      "parameters": [
+        5,
+        "1/125"
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q10-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q11",
+      "expected": "-3",
+      "oracle": "b^x=argument",
+      "parameters": [
+        4,
+        "1/64"
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q11-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q12",
+      "expected": "3",
+      "oracle": "base^p=argument^q; base>0 and base!=1",
+      "parameters": [
+        81,
+        4,
+        1
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q12-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q13",
+      "expected": "16",
+      "oracle": "base^p=argument^q; base>0 and base!=1",
+      "parameters": [
+        64,
+        3,
+        2
+      ],
+      "family": "uae.g10.general.u05.l04.direct_rational",
+      "sourceActionIds": [
+        "G11-046-G2-Q13-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q4",
+      "expected": "(49,∞)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "1",
+          "-49",
+          false
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q4-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q5",
+      "expected": "(0,1/9]",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "-1",
+          "1/9",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q5-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q22",
+      "expected": "(0,1/8)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "-1",
+          "1/8",
+          false
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q22-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q23",
+      "expected": "[27,∞)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "1",
+          "-27",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q23-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q24",
+      "expected": "[1/16,∞)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "1",
+          "-1/16",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q24-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q25",
+      "expected": "(0,1/5]",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "-1",
+          "1/5",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q25-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q26",
+      "expected": "(16,∞)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "1",
+          "-16",
+          false
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q26-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q27",
+      "expected": "(0,1/9)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "0",
+          false
+        ],
+        [
+          "-1",
+          "1/9",
+          false
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.one_side_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q27-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q6",
+      "expected": "[3,∞)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "3",
+          "4",
+          false
+        ],
+        [
+          "5",
+          "-2",
+          false
+        ],
+        [
+          "2",
+          "-6",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q6-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q7",
+      "expected": "(4/5,2)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "3",
+          "0",
+          false
+        ],
+        [
+          "5",
+          "-4",
+          false
+        ],
+        [
+          "-2",
+          "4",
+          false
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q7-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q28",
+      "expected": "(5,∞)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "5",
+          "-8",
+          false
+        ],
+        [
+          "3",
+          "2",
+          false
+        ],
+        [
+          "2",
+          "-10",
+          false
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q28-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q29",
+      "expected": "(1/4,2]",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "1",
+          "5",
+          false
+        ],
+        [
+          "4",
+          "-1",
+          false
+        ],
+        [
+          "-3",
+          "6",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q29-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q30",
+      "expected": "(5/6,3)",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "6",
+          "-5",
+          false
+        ],
+        [
+          "2",
+          "7",
+          false
+        ],
+        [
+          "-4",
+          "12",
+          false
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q30-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q31",
+      "expected": "(-7/10,2]",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "10",
+          "7",
+          false
+        ],
+        [
+          "6",
+          "15",
+          false
+        ],
+        [
+          "-4",
+          "8",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q31-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q32",
+      "expected": "∅",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "4",
+          "-16",
+          false
+        ],
+        [
+          "-3",
+          "-2",
+          false
+        ],
+        [
+          "7",
+          "-14",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q32-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q33",
+      "expected": "(6/5,7]",
+      "oracle": "Exact rational intersection of positive argument and comparison constraints",
+      "constraints": [
+        [
+          "8",
+          "2",
+          false
+        ],
+        [
+          "10",
+          "-12",
+          false
+        ],
+        [
+          "-2",
+          "14",
+          true
+        ]
+      ],
+      "family": "uae.g10.general.u05.l04.two_sides_interval",
+      "sourceActionIds": [
+        "G11-046-G2-Q33-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q3",
+      "expected": [
+        6
+      ],
+      "oracle": "All real roots of quadratic difference (integer discriminant); both original log arguments positive",
+      "parameters": [
+        1,
+        0,
+        -18,
+        3,
+        0
+      ],
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-Q3-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q14",
+      "expected": [
+        -2,
+        4
+      ],
+      "oracle": "All real roots of quadratic difference (integer discriminant); both original log arguments positive",
+      "parameters": [
+        1,
+        0,
+        0,
+        2,
+        8
+      ],
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-Q14-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q15",
+      "expected": [
+        -3,
+        4
+      ],
+      "oracle": "All real roots of quadratic difference (integer discriminant); both original log arguments positive",
+      "parameters": [
+        1,
+        0,
+        -6,
+        1,
+        6
+      ],
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-Q15-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q17",
+      "expected": [
+        4
+      ],
+      "oracle": "All real roots of quadratic difference (integer discriminant); both original log arguments positive",
+      "parameters": [
+        1,
+        -2,
+        0,
+        3,
+        -4
+      ],
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-Q17-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q18",
+      "expected": [
+        1,
+        3
+      ],
+      "oracle": "All real roots of quadratic difference (integer discriminant); both original log arguments positive",
+      "parameters": [
+        2,
+        0,
+        2,
+        8,
+        -4
+      ],
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-Q18-ACTION-1"
+      ]
+    },
+    {
+      "group": "G2-Q19",
+      "expected": [
+        -4
+      ],
+      "oracle": "All real roots of quadratic difference (integer discriminant); both original log arguments positive",
+      "parameters": [
+        1,
+        0,
+        -9,
+        -1,
+        3
+      ],
+      "family": "uae.g10.general.u05.l04.quadratic_root_set",
+      "sourceActionIds": [
+        "G11-046-G2-Q19-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q50",
+      "positiveSubstitutionRoots": [
+        1
+      ],
+      "expectedExact": [
+        "0"
+      ],
+      "expectedRounded": [
+        0
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        1,
+        1,
+        -2,
+        1
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q50-ACTION-1",
+        "G11-046-M4-Q50-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q51",
+      "positiveSubstitutionRoots": [
+        2,
+        5
+      ],
+      "expectedExact": [
+        "ln(2)/1",
+        "ln(5)/1"
+      ],
+      "expectedRounded": [
+        0.69315,
+        1.60944
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        1,
+        -7,
+        10,
+        1
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q51-ACTION-1",
+        "G11-046-M4-Q51-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q52",
+      "positiveSubstitutionRoots": [],
+      "expectedExact": [],
+      "expectedRounded": [],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        1,
+        6,
+        8,
+        1
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q52-ACTION-1",
+        "G11-046-M4-Q52-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q53",
+      "positiveSubstitutionRoots": [
+        1
+      ],
+      "expectedExact": [
+        "0"
+      ],
+      "expectedRounded": [
+        0
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        2,
+        4,
+        -6,
+        2
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q53-ACTION-1",
+        "G11-046-M4-Q53-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q54",
+      "positiveSubstitutionRoots": [
+        2
+      ],
+      "expectedExact": [
+        "ln(2)/1"
+      ],
+      "expectedRounded": [
+        0.69315
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        3,
+        0,
+        -12,
+        1
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q54-ACTION-1",
+        "G11-046-M4-Q54-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q55",
+      "positiveSubstitutionRoots": [
+        3,
+        4
+      ],
+      "expectedExact": [
+        "ln(3)/2",
+        "ln(4)/2"
+      ],
+      "expectedRounded": [
+        0.54931,
+        0.69315
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        1,
+        -7,
+        12,
+        2
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q55-ACTION-1",
+        "G11-046-M4-Q55-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q56",
+      "positiveSubstitutionRoots": [
+        2
+      ],
+      "expectedExact": [
+        "ln(2)/4"
+      ],
+      "expectedRounded": [
+        0.17329
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        1,
+        -1,
+        -2,
+        4
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q56-ACTION-1",
+        "G11-046-M4-Q56-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q57",
+      "positiveSubstitutionRoots": [
+        2
+      ],
+      "expectedExact": [
+        "ln(2)/3"
+      ],
+      "expectedRounded": [
+        0.23105
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        2,
+        2,
+        -12,
+        3
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q57-ACTION-1",
+        "G11-046-M4-Q57-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q58",
+      "positiveSubstitutionRoots": [
+        4
+      ],
+      "expectedExact": [
+        "ln(4)/1"
+      ],
+      "expectedRounded": [
+        1.38629
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        1,
+        -2,
+        -8,
+        1
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q58-ACTION-1",
+        "G11-046-M4-Q58-ACTION-1"
+      ]
+    },
+    {
+      "group": "ADV-Q59",
+      "positiveSubstitutionRoots": [
+        1,
+        3
+      ],
+      "expectedExact": [
+        "0",
+        "ln(3)/1"
+      ],
+      "expectedRounded": [
+        0,
+        1.09861
+      ],
+      "oracle": "Quadratic discriminant, positivity of e^(mx), all roots",
+      "parameters": [
+        2,
+        -8,
+        6,
+        1
+      ],
+      "family": "uae.g11.unified.u07.l05.exponential_substitution_root_set",
+      "sourceActionIds": [
+        "G11-046-M1-Q59-ACTION-1",
+        "G11-046-M4-Q59-ACTION-1"
+      ]
+    }
+  ],
+  "independentRuntimeTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogEquationAndSubstitutionTests.cs",
+  "sourceReconciliationTests": {
+    "path": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046SourceReconciliationTests.cs",
+    "status": "WRITTEN_NOT_RUN",
+    "reusedFamilies": [
+      "uae.g10.general.u05.l04.quadratic_root_set",
+      "uae.g10.general.u05.l04.wind_distance",
+      "uae.g10.general.u05.l04.rounded_amplitude_ratio",
+      "uae.g10.general.u05.l04.music_key",
+      "uae.g10.general.u05.l04.sound_level",
+      "uae.g10.general.u05.l04.one_side_interval",
+      "uae.g11.unified.u07.l03.mixed_base_identity",
+      "uae.g10.general.u05.l03.evaluate_rational",
+      "uae.g10.general.u02.l01.same_base_exponent",
+      "uae.g10.general.u02.l02.zero_exponent_value",
+      "uae.g10.general.u05.l07.natural_log_equation",
+      "uae.g10.general.u05.l05.property_root_set",
+      "uae.g10.general.u05.l06.exponential_equation",
+      "uae.g10.general.u05.l07.natural_exponential_equation",
+      "uae.g10.general.u05.l06.exponential_two_bases",
+      "uae.g10.general.u05.l08.continuous_growth_rate",
+      "uae.g10.general.u05.l08.continuous_growth_target",
+      "uae.g10.general.u05.l08.spreadsheet_balance",
+      "uae.g11.unified.u07.l02.log_domain_value",
+      "uae.g10.general.u05.l08.continuous_growth_forecast",
+      "uae.g10.general.u05.l04.direct_rational",
+      "uae.g10.general.u05.l05.ph_concentration",
+      "uae.g10.general.u05.l08.decay_age",
+      "uae.g10.general.u05.l07.cooling_time",
+      "uae.g10.general.u05.l07.cooling_temperature",
+      "uae.g10.general.u05.l08.logistic_value",
+      "uae.g10.general.u05.l08.logistic_time",
+      "uae.g10.general.u05.l08.logistic_limit",
+      "uae.g10.general.u05.l06.sound_intensity_micro",
+      "uae.g10.general.u05.l03.convert_exponential",
+      "uae.g10.general.u05.l04.two_sides_interval"
+    ],
+    "independentMathFixtures": [
+      {
+        "group": "ADV-Q10",
+        "expected": "3.63853",
+        "oracle": "ln(1.04)/(.05-ln(1.04))"
+      },
+      {
+        "group": "ADV-Q81",
+        "expected": 1920,
+        "oracle": "120*4^(8/4)"
+      },
+      {
+        "group": "ADV-Q86",
+        "expected": 0.002,
+        "oracle": "200*10^-5"
+      },
+      {
+        "group": "ADV-Q102",
+        "expected": "32.54070",
+        "oracle": "(50-80e^-1)/(1-e^-1)"
+      },
+      {
+        "group": "ADV-Q112",
+        "expected": "6.67456",
+        "oracle": "ln(792)"
+      },
+      {
+        "group": "ADV-Q122",
+        "expected": 100,
+        "oracle": "10^7/10^5"
+      },
+      {
+        "group": "ADV-Q138",
+        "expected": 8.2,
+        "oracle": "closest to 6+log10(100)"
+      },
+      {
+        "group": "G2-Q58",
+        "expected": [
+          [
+            3,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "oracle": "x>=3,y>=3,x+2y<=25"
+      }
+    ]
+  },
+  "practiceRoutingTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046PracticeRoutingTests.cs",
+  "extendedLogTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ExtendedLogTests.cs",
+  "remainingAssessmentTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046RemainingAssessmentTests.cs",
+  "closureTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson046ClosureEvidenceTests.cs"
+}

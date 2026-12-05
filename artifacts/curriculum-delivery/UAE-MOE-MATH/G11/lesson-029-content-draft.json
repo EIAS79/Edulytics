@@ -1,0 +1,4442 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-029",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:04",
+  "title": "حل المعادلات كثيرة الحدود",
+  "status": "READY_FOR_STAGE_D",
+  "sourceBodyPages": [
+    {
+      "book": "T3",
+      "file": "03.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03.pdf",
+      "sha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+      "edition": "2023–2024 cover; 2022–2023 interior",
+      "start": 55,
+      "count": 10,
+      "printedStart": 448,
+      "term": "T3",
+      "pathway": "Applied"
+    },
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/العام01.pdf",
+      "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+      "edition": "2018 copyright",
+      "start": 250,
+      "count": 10,
+      "printedStart": 228,
+      "term": "T1",
+      "pathway": "General"
+    }
+  ],
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "numberedItemsPerBook": 99,
+  "labItemsPerBook": 8,
+  "sourceNumberingNote": "Both visible source spans print 85 twice (shift and scatter); 86 not printed. Keep distinct physical items; do not infer missing content.",
+  "sections": [
+    {
+      "title": "التحليل الكامل على الأعداد النسبية",
+      "explanation": "ابدأ بالعامل المشترك الأكبر، ثم اختر طريقة التحليل من بنية الحدود. لا تقف إذا بقي عامل قابل للتحليل. كثيرة الحدود الأولية هنا تعني غير القابلة للتحليل إلى عوامل غير ثابتة بمعاملات نسبية.",
+      "example": "x⁴−16=(x−2)(x+2)(x²+4)."
+    },
+    {
+      "title": "مجموع المكعبين وفرقهما",
+      "explanation": "a³+b³=(a+b)(a²−ab+b²)، وa³−b³=(a−b)(a²+ab+b²). تختلف إشارة الحد الأوسط في العامل التربيعي. افحص العامل المشترك قبل تطبيق النمط.",
+      "example": "8x³−27=(2x−3)(4x²+6x+9)."
+    },
+    {
+      "title": "التحليل بالتجميع",
+      "explanation": "رتب الحدود في مجموعات لها عامل مشترك، ثم استخرج العامل المشترك بين المجموعات. إذا اجتمع مربع ومكعب فاستمر في التحليل إلى العوامل الأولية.",
+      "example": "2ax+2ay+3bx+3by=(2a+3b)(x+y)."
+    },
+    {
+      "title": "حل المعادلات باستخدام خاصية حاصل الضرب الصفري",
+      "explanation": "انقل جميع الحدود إلى طرف واحد. بعد التحليل، اجعل كل عامل يساوي صفرًا. في الأعداد المركبة يمكن أن ينتج العامل التربيعي جذورًا غير حقيقية. في السياقات الهندسية والزمنية افحص القيود.",
+      "example": "x³−8=(x−2)(x²+2x+4)=0؛ x=2،−1±√3i."
+    },
+    {
+      "title": "الصيغة التربيعية",
+      "explanation": "إذا ظهر التعبير u وقوته الثانية في ax^(2n)+bx^n+c فضع u=x^n. حل المعادلة في u ثم ارجع إلى x؛ لا تفقد الحلول السالبة أو المركبة، ولا تضف حلولًا خارج المجال المطلوب.",
+      "example": "x⁴−5x²+4=0؛ u²−5u+4=0؛ x=±1،±2."
+    },
+    {
+      "title": "إثبات المتطابقات ومختبر CAS",
+      "explanation": "المتطابقة تتحقق لكل القيم. الاختبار باستخدام الجدول يختبر أمثلة فقط؛ التوزيع والتبسيط ومقارنة المعاملات يثبتان المساواة. يمكن استخدام CAS للمساعدة والتحقق من خطوات الحل.",
+      "example": "(x+y)²=x²+2xy+y²."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "I-OBJECTIVES",
+      "topic": "أهداف الدرس",
+      "prompt": "ما الخطتان الأساسيتان لحل المعادلات كثيرة الحدود؟",
+      "answer": "تحليل كثيرات الحدود إلى عوامل أولية، ثم حل المعادلات بالتحليل أو بالتعويض بصيغة تربيعية.",
+      "steps": [
+        "استخدم خاصية حاصل الضرب الصفري، وتحقق من المجال والحلول المركبة."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "تحليل كثيرات الحدود إلى عوامل أولية، ثم حل المعادلات بالتحليل أو بالتعويض بصيغة تربيعية."
+    },
+    {
+      "id": "I-CUBES",
+      "topic": "مجموع المكعبين وفرقهما",
+      "prompt": "اكتب صيغتي تحليل a³+b³ وa³−b³، وفسر فرق الحجميْن.",
+      "answer": "a³+b³=(a+b)(a²−ab+b²)؛ a³−b³=(a−b)(a²+ab+b²).",
+      "steps": [
+        "المكعب هو حاصل ضرب ثلاثة أطوال متساوية.",
+        "تحقق من الصيغتين بالتوزيع."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "I-cube-cut",
+        "I-cubes-table"
+      ],
+      "check": "a³+b³=(a+b)(a²−ab+b²)؛ a³−b³=(a−b)(a²+ab+b²)."
+    },
+    {
+      "id": "EX1B",
+      "topic": "تمييز كثيرة الحدود الأولية",
+      "prompt": "هل يمكن تحليل 5x^3+2y^3 إلى عوامل غير ثابتة بمعاملات نسبية؟ حلل إن أمكن وإلا اكتب أولية.",
+      "answer": "أولية على ℚ؛ −2/5 ليس مكعبًا نسبيًا.",
+      "steps": [
+        "افحص العامل المشترك والأنماط الخاصة، ولا تعتبر مجرد عدم ظهور نمط برهانًا."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.factorability"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "أولية على ℚ؛ −2/5 ليس مكعبًا نسبيًا."
+    },
+    {
+      "id": "EX1A",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 108x^4+32xy^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "4·(x)(3x+2y)(9x^2−6xy+4y^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم مجموع المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 108x^4+32xy^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "4·(x)(3x+2y)(9x^2−6xy+4y^2)."
+    },
+    {
+      "id": "G1A",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 2y^4−54yz^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "2·(y)(y−3z)(y^2+3yz+9z^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم فرق المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 2y^4−54yz^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2·(y)(y−3z)(y^2+3yz+9z^2)."
+    },
+    {
+      "id": "G1B",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل −135z^3w−40w^4 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "-5·(w)(3z+2w)(9z^2−6zw+4w^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم مجموع المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: −135z^3w−40w^4."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "-5·(w)(3z+2w)(9z^2−6zw+4w^2)."
+    },
+    {
+      "id": "I-FACTOR-TABLE",
+      "topic": "اختيار تقنية التحليل",
+      "prompt": "اختر طريقة التحليل المناسبة حسب عدد الحدود والبنية.",
+      "answer": "عامل مشترك أولًا؛ فرق مربعين أو مجموع/فرق مكعبين؛ مربع كامل أو ثلاثية حدود؛ تجميع لأربعة حدود فأكثر.",
+      "steps": [
+        "تحقق من قابلية تحليل العوامل الناتجة حتى النهاية."
+      ],
+      "families": [
+        "uae.g10.general.u01.l05.gcf_complete_factor",
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g10.general.u01.l07.nonmonic_full_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "I-factor-table"
+      ],
+      "check": "عامل مشترك أولًا؛ فرق مربعين أو مجموع/فرق مكعبين؛ مربع كامل أو ثلاثية حدود؛ تجميع لأربعة حدود فأكثر."
+    },
+    {
+      "id": "I-GERMAIN",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن x^4+4y^4 = (x^2+2xy+2y^2)(x^2−2xy+2y^2).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على x^4+4y^4؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على x^4+4y^4؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "EX2A",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 9xa+6xb+3xc+6ya+4yb+2yc إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(3x+2y)(3a+2b+c).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 9xa+6xb+3xc+6ya+4yb+2yc."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(3x+2y)(3a+2b+c)."
+    },
+    {
+      "id": "EX2B",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 8ya+20yb−12yc−6za−15zb+9zc إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(4y−3z)(2a+5b−3c).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 8ya+20yb−12yc−6za−15zb+9zc."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(4y−3z)(2a+5b−3c)."
+    },
+    {
+      "id": "G2A",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل −4y^2a+3y^2b−y^2c+20xa−15xb+5xc إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(−y^2+5x)(4a−3b+c).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: −4y^2a+3y^2b−y^2c+20xa−15xb+5xc."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(−y^2+5x)(4a−3b+c)."
+    },
+    {
+      "id": "G2B",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 12xa−20xb+6ya−10yb−9za+15zb إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(4x+2y−3z)(3a−5b).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 12xa−20xb+6ya−10yb−9za+15zb."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(4x+2y−3z)(3a−5b)."
+    },
+    {
+      "id": "EX3A",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 64x^6−y^6 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(2x+y)(2x−y)(4x^2+2xy+y^2)(4x^2−2xy+y^2).",
+      "steps": [
+        "اختر فرق مربعين ثم مكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 64x^6−y^6."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2x+y)(2x−y)(4x^2+2xy+y^2)(4x^2−2xy+y^2)."
+    },
+    {
+      "id": "EX3B",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^2a^3−x^2b^3−8xa^3+8xb^3+16a^3−16b^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(a−b)(a^2+ab+b^2)(x−4)(x−4).",
+      "steps": [
+        "اختر التجميع ثم فرق مكعبين ومربع كامل.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^2a^3−x^2b^3−8xa^3+8xb^3+16a^3−16b^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(a−b)(a^2+ab+b^2)(x−4)(x−4)."
+    },
+    {
+      "id": "G3A",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 64a^6+b^6 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(4a^2+b^2)(16a^4−4a^2b^2+b^4).",
+      "steps": [
+        "اختر مجموع مكعبين في مربعين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 64a^6+b^6."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(4a^2+b^2)(16a^4−4a^2b^2+b^4)."
+    },
+    {
+      "id": "G3B",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^5+x^2y^3+6x^4+6xy^3+9x^3+9y^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x+y)(x^2−xy+y^2)(x+3)(x+3).",
+      "steps": [
+        "اختر التجميع ثم مجموع مكعبين ومربع كامل.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^5+x^2y^3+6x^4+6xy^3+9x^3+9y^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x+y)(x^2−xy+y^2)(x+3)(x+3)."
+    },
+    {
+      "id": "I-ZERO",
+      "topic": "خاصية حاصل الضرب الصفري",
+      "prompt": "لماذا يجب كتابة المعادلة بصورة حاصل ضرب يساوي صفرًا؟",
+      "answer": "إذا A·B=0 في ℝ أو ℂ فإن A=0 أو B=0؛ لا يصح تطبيقها عندما يكون حاصل الضرب غير صفري.",
+      "steps": [
+        "انقل كل الحدود لطرف واحد، ثم حلل."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex",
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "إذا A·B=0 في ℝ أو ℂ فإن A=0 أو B=0؛ لا يصح تطبيقها عندما يكون حاصل الضرب غير صفري."
+    },
+    {
+      "id": "EX4",
+      "topic": "فرق حجمي مكعبين",
+      "prompt": "أزيل مكعب ضلعه x من مكعب ضلعه 2x. حجم الجزء المتبقي 1512 سم³. أوجد الأبعاد.",
+      "answer": "7x³=1512؛ x³=216؛ x=6 سم؛ ضلع الكبير 12 سم. الجذران الآخران −3±3√3i غير صالحين للطول.",
+      "steps": [
+        "اكتب (2x)³−x³=1512.",
+        "حل x³−216=0 بالتحليل.",
+        "اختر الجذر الحقيقي الموجب."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "I-cube-cut"
+      ],
+      "check": "7x³=1512؛ x³=216؛ x=6 سم؛ ضلع الكبير 12 سم. الجذران الآخران −3±3√3i غير صالحين للطول."
+    },
+    {
+      "id": "G4",
+      "topic": "فرق حجمي مكعبين",
+      "prompt": "ضلع المكعب الصغير ثلث ضلع الكبير؛ حجم الباقي 1664 سم³. أوجد الضلعين.",
+      "answer": "(3x)³−x³=26x³=1664؛ x³=64؛ x=4 سم والكبير 12 سم.",
+      "steps": [
+        "حل معادلة فرق الحجم؛ استبعد القيم المركبة والسالبة."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "I-cube-cut"
+      ],
+      "check": "(3x)³−x³=26x³=1664؛ x³=64؛ x=4 سم والكبير 12 سم."
+    },
+    {
+      "id": "I-FORM",
+      "topic": "تعريف الصيغة التربيعية",
+      "prompt": "متى يكون ax^(2n)+bx^n+c تربيعيًا في تعبير آخر؟",
+      "answer": "a≠0 وu=x^n؛ تصبح au²+bu+c. بعد إيجاد u يجب الرجوع إلى x.",
+      "steps": [
+        "لا تتجاهل قيد u≥0 عندما n زوجي والحلول مطلوبة في ℝ."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form",
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "a≠0 وu=x^n؛ تصبح au²+bu+c. بعد إيجاد u يجب الرجوع إلى x."
+    },
+    {
+      "id": "EX5A",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 96x^8+24x^4−15 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^4؛ 96u²+24u-15.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^4؛ 96u²+24u-15."
+    },
+    {
+      "id": "EX5B",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب x^8+11x^3+6 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "لا؛ 8 لا يساوي 2×3.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "لا؛ 8 لا يساوي 2×3."
+    },
+    {
+      "id": "G5A",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب x^4+7x+8 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "لا؛ 4 لا يساوي 2×1.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "لا؛ 4 لا يساوي 2×1."
+    },
+    {
+      "id": "G5B",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 12x^4+16x^2+20 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^2؛ 12u²+16u+20.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^2؛ 12u²+16u+20."
+    },
+    {
+      "id": "EX6",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 5x^4−6x^2+1=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=1/5 أو 1؛ الحلول في ℂ: ±1/5·√5، ±1.",
+      "steps": [
+        "عوّض u=x²: 5u^2−6u+1=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=1/5 أو 1؛ الحلول في ℂ: ±1/5·√5، ±1."
+    },
+    {
+      "id": "G6A",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 4x^4−12x^2+5=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=1/2 أو 5/2؛ الحلول في ℂ: ±1/2·√2، ±1/2·√10.",
+      "steps": [
+        "عوّض u=x²: 4u^2−12u+5=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=1/2 أو 5/2؛ الحلول في ℂ: ±1/2·√2، ±1/2·√10."
+    },
+    {
+      "id": "G6B",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 6x^4+7x^2−3=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-3/2 أو 1/3؛ الحلول في ℂ: ±1/2·√6i، ±1/3·√3.",
+      "steps": [
+        "عوّض u=x²: 6u^2+7u−3=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-3/2 أو 1/3؛ الحلول في ℂ: ±1/2·√6i، ±1/3·√3."
+    },
+    {
+      "id": "1",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 4xa+6xb+6ya+9yb−2za−3zb إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(2x+3y−z)(2a+3b).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 4xa+6xb+6ya+9yb−2za−3zb."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2x+3y−z)(2a+3b)."
+    },
+    {
+      "id": "2",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 3xa+2xb−4xc+9ya+6yb−12yc إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x+3y)(3a+2b−4c).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 3xa+2xb−4xc+9ya+6yb−12yc."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x+3y)(3a+2b−4c)."
+    },
+    {
+      "id": "3",
+      "topic": "تمييز كثيرة الحدود الأولية",
+      "prompt": "هل يمكن تحليل 3x^3+7y^3 إلى عوامل غير ثابتة بمعاملات نسبية؟ حلل إن أمكن وإلا اكتب أولية.",
+      "answer": "أولية على ℚ؛ النسبة −7/3 ليست مكعب عدد نسبي؛ التكعيبية في x/y بلا جذر نسبي.",
+      "steps": [
+        "افحص العامل المشترك والأنماط الخاصة، ولا تعتبر مجرد عدم ظهور نمط برهانًا."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.factorability"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "أولية على ℚ؛ النسبة −7/3 ليست مكعب عدد نسبي؛ التكعيبية في x/y بلا جذر نسبي."
+    },
+    {
+      "id": "4",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 3y^3+81z^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "3·(y+3z)(y^2−3yz+9z^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم مجموع المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 3y^3+81z^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "3·(y+3z)(y^2−3yz+9z^2)."
+    },
+    {
+      "id": "5",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل −48y^3a+6aw^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "6·(a)(−2y+w)(4y^2+2yw+w^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم فرق المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: −48y^3a+6aw^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "6·(a)(−2y+w)(4y^2+2yw+w^2)."
+    },
+    {
+      "id": "6",
+      "topic": "تمييز كثيرة الحدود الأولية",
+      "prompt": "هل يمكن تحليل 3x^2−5y^2+7z^2+4a^2−9b^2+2w^2 إلى عوامل غير ثابتة بمعاملات نسبية؟ حلل إن أمكن وإلا اكتب أولية.",
+      "answer": "أولية على ℚ؛ الصيغة التربيعية المتجانسة رتبتها 6؛ حاصل ضرب عاملين خطيين رتبته لا تتجاوز 2.",
+      "steps": [
+        "افحص العامل المشترك والأنماط الخاصة، ولا تعتبر مجرد عدم ظهور نمط برهانًا."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.factorability"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "أولية على ℚ؛ الصيغة التربيعية المتجانسة رتبتها 6؛ حاصل ضرب عاملين خطيين رتبته لا تتجاوز 2."
+    },
+    {
+      "id": "7",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 64x^2a^6−x^2b^6 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x^2)(2a−b)(2a+b)(4a^2+2ab+b^2)(4a^2−2ab+b^2).",
+      "steps": [
+        "اختر فرق مربعين ثم مجموع وفرق مكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 64x^2a^6−x^2b^6."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x^2)(2a−b)(2a+b)(4a^2+2ab+b^2)(4a^2−2ab+b^2)."
+    },
+    {
+      "id": "8",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^3y^2+y^5−6x^3y−6y^4+9x^3+9y^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x+y)(x^2−xy+y^2)(y−3)(y−3).",
+      "steps": [
+        "اختر التجميع ثم مجموع مكعبين ومربع كامل.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^3y^2+y^5−6x^3y−6y^4+9x^3+9y^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x+y)(x^2−xy+y^2)(y−3)(y−3)."
+    },
+    {
+      "id": "9",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 27c^3−8d^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(3c−2d)(9c^2+6cd+4d^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم فرق المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 27c^3−8d^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(3c−2d)(9c^2+6cd+4d^2)."
+    },
+    {
+      "id": "10",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 18xb+24xc+12xd−6yb−8yc−4yd إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "2·(3b+4c+2d)(3x−y).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 18xb+24xc+12xd−6yb−8yc−4yd."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2·(3b+4c+2d)(3x−y)."
+    },
+    {
+      "id": "11",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4−14x^2+45=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=5 أو 9؛ الحلول في ℂ: ±√5، ±3.",
+      "steps": [
+        "عوّض u=x²: u^2−14u+45=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=5 أو 9؛ الحلول في ℂ: ±√5، ±3."
+    },
+    {
+      "id": "12",
+      "topic": "حل معادلة تكعيبية بالتحليل",
+      "prompt": "حل x^3−125=0 في ℂ.",
+      "answer": "الحلول: 5، -5/2 ± 5/2·√3i.",
+      "steps": [
+        "اكتب x³−(5)³=0؛ حلل فرق المكعبين.",
+        "x=5 أو حل x²+(5)x+25=0 بالقانون العام."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "الحلول: 5، -5/2 ± 5/2·√3i."
+    },
+    {
+      "id": "13",
+      "topic": "حل معادلة تكعيبية بالتحليل",
+      "prompt": "حل x^3+64=0 في ℂ.",
+      "answer": "الحلول: -4، 2 ± 2·√3i.",
+      "steps": [
+        "اكتب x³−(-4)³=0؛ حلل فرق المكعبين.",
+        "x=-4 أو حل x²+(-4)x+16=0 بالقانون العام."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "الحلول: -4، 2 ± 2·√3i."
+    },
+    {
+      "id": "14",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4−33x^2+200=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=8 أو 25؛ الحلول في ℂ: ±2·√2، ±5.",
+      "steps": [
+        "عوّض u=x²: u^2−33u+200=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=8 أو 25؛ الحلول في ℂ: ±2·√2، ±5."
+    },
+    {
+      "id": "15",
+      "topic": "عرض ممر مستطيل",
+      "prompt": "بركة 30×20 م، حولها ممر منتظم عرضه x. المساحة الكلية 1064 م². أوجد عرض الممر.",
+      "answer": "(30+2x)(20+2x)=1064؛ x²+25x−116=0=(x−4)(x+29)؛ x=4 م، و−29 مرفوض.",
+      "steps": [
+        "أضف عرض الممر مرتين إلى كل بعد.",
+        "حل المعادلة واختر القيمة الموجبة."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g10.general.u01.l06.monic_full_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q15-border"
+      ],
+      "check": "(30+2x)(20+2x)=1064؛ x²+25x−116=0=(x−4)(x+29)؛ x=4 م، و−29 مرفوض."
+    },
+    {
+      "id": "16",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 5x^6−3x^3+9 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^3؛ 5u²-3u+9.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^3؛ 5u²-3u+9."
+    },
+    {
+      "id": "17",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 20x^6−7x^2+11 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "لا؛ 6 لا يساوي 2×2.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "لا؛ 6 لا يساوي 2×2."
+    },
+    {
+      "id": "18",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4−10x^2+21=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=3 أو 7؛ الحلول في ℂ: ±√3، ±√7.",
+      "steps": [
+        "عوّض u=x²: u^2−10u+21=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=3 أو 7؛ الحلول في ℂ: ±√3، ±√7."
+    },
+    {
+      "id": "19",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4−17x^2+60=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=5 أو 12؛ الحلول في ℂ: ±√5، ±2·√3.",
+      "steps": [
+        "عوّض u=x²: u^2−17u+60=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=5 أو 12؛ الحلول في ℂ: ±√5، ±2·√3."
+    },
+    {
+      "id": "20",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 27c^3−8d^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(3c−2d)(9c^2+6cd+4d^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم فرق المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 27c^3−8d^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(3c−2d)(9c^2+6cd+4d^2)."
+    },
+    {
+      "id": "21",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 54x^4+2xy^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "2·(x)(3x+y)(9x^2−3xy+y^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم مجموع المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 54x^4+2xy^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2·(x)(3x+y)(9x^2−3xy+y^2)."
+    },
+    {
+      "id": "22",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل a^8−64a^2b^6 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(a^2)(a−2b)(a+2b)(a^2+2ab+4b^2)(a^2−2ab+4b^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك ثم فرق مربعين ومكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: a^8−64a^2b^6."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(a^2)(a−2b)(a+2b)(a^2+2ab+4b^2)(a^2−2ab+4b^2)."
+    },
+    {
+      "id": "23",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 8x^6y^3+27y^9 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(y^3)(2x^2+3y^2)(4x^4−6x^2y^2+9y^4).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم مجموع المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 8x^6y^3+27y^9."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(y^3)(2x^2+3y^2)(4x^4−6x^2y^2+9y^4)."
+    },
+    {
+      "id": "24",
+      "topic": "تمييز كثيرة الحدود الأولية",
+      "prompt": "هل يمكن تحليل 2x^6+3y^6 إلى عوامل غير ثابتة بمعاملات نسبية؟ حلل إن أمكن وإلا اكتب أولية.",
+      "answer": "أولية على ℚ؛ بوضع y=1 يكون 2x⁶+3 أوليًا وفق معيار أيزنشتاين عند 3؛ لا عامل y مشترك.",
+      "steps": [
+        "افحص العامل المشترك والأنماط الخاصة، ولا تعتبر مجرد عدم ظهور نمط برهانًا."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.factorability"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "أولية على ℚ؛ بوضع y=1 يكون 2x⁶+3 أوليًا وفق معيار أيزنشتاين عند 3؛ لا عامل y مشترك."
+    },
+    {
+      "id": "25",
+      "topic": "تمييز كثيرة الحدود الأولية",
+      "prompt": "هل يمكن تحليل −3y^3+w^3 إلى عوامل غير ثابتة بمعاملات نسبية؟ حلل إن أمكن وإلا اكتب أولية.",
+      "answer": "أولية على ℚ؛ 3 ليس مكعب عدد نسبي، والتكعيبية بلا جذر نسبي.",
+      "steps": [
+        "افحص العامل المشترك والأنماط الخاصة، ولا تعتبر مجرد عدم ظهور نمط برهانًا."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.factorability"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "أولية على ℚ؛ 3 ليس مكعب عدد نسبي، والتكعيبية بلا جذر نسبي."
+    },
+    {
+      "id": "26",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 4x^2z+10x^2b−6x^2w+2y^2z+5y^2b−3y^2w إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(2x^2+y^2)(2z+5b−3w).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 4x^2z+10x^2b−6x^2w+2y^2z+5y^2b−3y^2w."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2x^2+y^2)(2z+5b−3w)."
+    },
+    {
+      "id": "27",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 12x^2a−6x^2b+18x^2c−20y^2a+10y^2b−30y^2c تحليلًا كاملًا على ℚ.",
+      "answer": "2(3x²−5y²)(2a−b+3c).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 12x^2a−6x^2b+18x^2c−20y^2a+10y^2b−30y^2c."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2(3x²−5y²)(2a−b+3c)."
+    },
+    {
+      "id": "28",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^2a^3−x^2b^3−12xa^3+12xb^3+36a^3−36b^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(a−b)(a^2+ab+b^2)(x−6)(x−6).",
+      "steps": [
+        "اختر التجميع ثم فرق مكعبين ومربع كامل.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^2a^3−x^2b^3−12xa^3+12xb^3+36a^3−36b^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(a−b)(a^2+ab+b^2)(x−6)(x−6)."
+    },
+    {
+      "id": "29",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 8x^5−x^2y^3+48x^4−6xy^3+72x^3−9y^3 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(2x−y)(4x^2+2xy+y^2)(x+3)(x+3).",
+      "steps": [
+        "اختر التجميع وفرق مكعبين ومربع كامل.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 8x^5−x^2y^3+48x^4−6xy^3+72x^3−9y^3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2x−y)(4x^2+2xy+y^2)(x+3)(x+3)."
+    },
+    {
+      "id": "30",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4+5x^2−84=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-12 أو 7؛ الحلول في ℂ: ±2·√3i، ±√7.",
+      "steps": [
+        "عوّض u=x²: u^2+5u−84=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-12 أو 7؛ الحلول في ℂ: ±2·√3i، ±√7."
+    },
+    {
+      "id": "31",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4−14x^2−576=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-18 أو 32؛ الحلول في ℂ: ±3·√2i، ±4·√2.",
+      "steps": [
+        "عوّض u=x²: u^2−14u−576=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-18 أو 32؛ الحلول في ℂ: ±3·√2i، ±4·√2."
+    },
+    {
+      "id": "32",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4−8x^2−65=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-5 أو 13؛ الحلول في ℂ: ±√5i، ±√13.",
+      "steps": [
+        "عوّض u=x²: u^2−8u−65=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-5 أو 13؛ الحلول في ℂ: ±√5i، ±√13."
+    },
+    {
+      "id": "33",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4+8x^2−84=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-14 أو 6؛ الحلول في ℂ: ±√14i، ±√6.",
+      "steps": [
+        "عوّض u=x²: u^2+8u−84=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-14 أو 6؛ الحلول في ℂ: ±√14i، ±√6."
+    },
+    {
+      "id": "34",
+      "topic": "حل معادلة تكعيبية بالتحليل",
+      "prompt": "حل x^3+125=0 في ℂ.",
+      "answer": "الحلول: -5، 5/2 ± 5/2·√3i.",
+      "steps": [
+        "اكتب x³−(-5)³=0؛ حلل فرق المكعبين.",
+        "x=-5 أو حل x²+(-5)x+25=0 بالقانون العام."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "الحلول: -5، 5/2 ± 5/2·√3i."
+    },
+    {
+      "id": "35",
+      "topic": "حل معادلة تكعيبية بالتحليل",
+      "prompt": "حل 27x^3+8=0 في ℂ.",
+      "answer": "الحلول: -2/3، 1/3 ± 1/3·√3i.",
+      "steps": [
+        "اكتب x³−(-2/3)³=0؛ حلل فرق المكعبين.",
+        "x=-2/3 أو حل x²+(-2/3)x+4/9=0 بالقانون العام."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "الحلول: -2/3، 1/3 ± 1/3·√3i."
+    },
+    {
+      "id": "36",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب x^4+9x^2−7 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^2؛ 1u²+9u-7.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^2؛ 1u²+9u-7."
+    },
+    {
+      "id": "37",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب −12x^4+13x^2−3 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^2؛ -12u²+13u-3.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^2؛ -12u²+13u-3."
+    },
+    {
+      "id": "38",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 6x^6+5x^3+9 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^3؛ 6u²+5u+9.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^3؛ 6u²+5u+9."
+    },
+    {
+      "id": "39",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 7x^6−4x^2+9 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "لا؛ 6 لا يساوي 2×2.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "لا؛ 6 لا يساوي 2×2."
+    },
+    {
+      "id": "40",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 4x^8−17x^4+13 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^4؛ 4u²-17u+13.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^4؛ 4u²-17u+13."
+    },
+    {
+      "id": "41",
+      "topic": "تمييز الصيغة التربيعية",
+      "prompt": "اكتب 9x^10+4x^5+7 بالصيغة التربيعية u=x^k إن أمكن.",
+      "answer": "u=x^5؛ 9u²+4u+7.",
+      "steps": [
+        "قارن أس الحد الأعلى بضعف أس الحد الأوسط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "u=x^5؛ 9u²+4u+7."
+    },
+    {
+      "id": "42",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4+9x^2+14=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-2 أو -7؛ الحلول في ℂ: ±√2i، ±√7i.",
+      "steps": [
+        "عوّض u=x²: u^2+9u+14=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-2 أو -7؛ الحلول في ℂ: ±√2i، ±√7i."
+    },
+    {
+      "id": "43",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4−3x^2−18=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-3 أو 6؛ الحلول في ℂ: ±√3i، ±√6.",
+      "steps": [
+        "عوّض u=x²: u^2−3u−18=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-3 أو 6؛ الحلول في ℂ: ±√3i، ±√6."
+    },
+    {
+      "id": "44",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 4x^4−12x^2+5=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=1/2 أو 5/2؛ الحلول في ℂ: ±1/2·√2، ±1/2·√10.",
+      "steps": [
+        "عوّض u=x²: 4u^2−12u+5=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=1/2 أو 5/2؛ الحلول في ℂ: ±1/2·√2، ±1/2·√10."
+    },
+    {
+      "id": "45",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 9x^4−27x^2+14=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=2/3 أو 7/3؛ الحلول في ℂ: ±1/3·√6، ±1/3·√21.",
+      "steps": [
+        "عوّض u=x²: 9u^2−27u+14=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=2/3 أو 7/3؛ الحلول في ℂ: ±1/3·√6، ±1/3·√21."
+    },
+    {
+      "id": "46",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 2x^4−5x^2−3=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-1/2 أو 3؛ الحلول في ℂ: ±1/2·√2i، ±√3.",
+      "steps": [
+        "عوّض u=x²: 2u^2−5u−3=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-1/2 أو 3؛ الحلول في ℂ: ±1/2·√2i، ±√3."
+    },
+    {
+      "id": "47",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 12x^4+5x^2−2=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-2/3 أو 1/4؛ الحلول في ℂ: ±1/3·√6i، ±1/2.",
+      "steps": [
+        "عوّض u=x²: 12u^2+5u−2=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-2/3 أو 1/4؛ الحلول في ℂ: ±1/3·√6i، ±1/2."
+    },
+    {
+      "id": "48",
+      "topic": "نموذج تغير عدد أفراد جماعة",
+      "prompt": "في نموذج افتراضي P(t)=−t^4+32t^2+144، t≥0 بالسنوات. متى يصل العدد إلى صفر؟",
+      "answer": "t²=36 أو −4؛ الزمن المنطقي t=6 سنوات. الحل −6 سالب، والآخران غير حقيقيين.",
+      "steps": [
+        "حل P(t)=0 بالصيغة التربيعية.",
+        "اقصر تفسير النموذج على الزمن غير السالب وفي مجال صلاحيته."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.physical_root"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q48-population"
+      ],
+      "check": "t²=36 أو −4؛ الزمن المنطقي t=6 سنوات. الحل −6 سالب، والآخران غير حقيقيين."
+    },
+    {
+      "id": "49",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^4−256 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x−4)(x+4)(x^2+16).",
+      "steps": [
+        "اختر فرق مربعين مرتين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^4−256."
+      ],
+      "families": [
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x−4)(x+4)(x^2+16)."
+    },
+    {
+      "id": "50",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^6−729 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x−3)(x+3)(x^2+3x+9)(x^2−3x+9).",
+      "steps": [
+        "اختر فرق مربعين ثم فرق ومجموع مكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^6−729."
+      ],
+      "families": [
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x−3)(x+3)(x^2+3x+9)(x^2−3x+9)."
+    },
+    {
+      "id": "51",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^5−81x إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x)(x−3)(x+3)(x^2+9).",
+      "steps": [
+        "اختر عامل مشترك ثم فرق مربعين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^5−81x."
+      ],
+      "families": [
+        "uae.g10.general.u01.l05.gcf_complete_factor",
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x)(x−3)(x+3)(x^2+9)."
+    },
+    {
+      "id": "52",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 8x^5y^2−27x^2y^5 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x^2y^2)(2x−3y)(4x^2+6xy+9y^2).",
+      "steps": [
+        "اختر إخراج العامل المشترك عند وجوده، ثم فرق المكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 8x^5y^2−27x^2y^5."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l05.gcf_complete_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x^2y^2)(2x−3y)(4x^2+6xy+9y^2)."
+    },
+    {
+      "id": "53",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 15xa−10xb+5xc+6ya−4yb+2yc+12za−8zb+4zc إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(3a−2b+c)(5x+2y+4z).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 15xa−10xb+5xc+6ya−4yb+2yc+12za−8zb+4zc."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(3a−2b+c)(5x+2y+4z)."
+    },
+    {
+      "id": "54",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل −3y^3a^2+9y^3ab−6y^3b^2+4x^2a^2−12x^2ab+8x^2b^2+z^2a^2−3z^2ab+2z^2b^2 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(a−b)(a−2b)(−3y^3+4x^2+z^2).",
+      "steps": [
+        "اختر التحليل بالتجميع واستخراج العامل المشترك من كل مجموعة.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: −3y^3a^2+9y^3ab−6y^3b^2+4x^2a^2−12x^2ab+8x^2b^2+z^2a^2−3z^2ab+2z^2b^2."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l01.factor_grouping",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(a−b)(a−2b)(−3y^3+4x^2+z^2)."
+    },
+    {
+      "id": "55",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 2x^5+5x^4−20x^3−20x^2+48x إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x)(2x−3)(x+4)(x−2)(x+2).",
+      "steps": [
+        "اختر استخراج x ثم التجميع وفرق مربعين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 2x^5+5x^4−20x^3−20x^2+48x."
+      ],
+      "families": [
+        "uae.g10.general.u01.l05.gcf_complete_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x)(2x−3)(x+4)(x−2)(x+2)."
+    },
+    {
+      "id": "56",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 3x^6+13x^5−58x^4−208x^3+160x^2 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x^2)(3x−2)(x+5)(x−4)(x+4).",
+      "steps": [
+        "اختر استخراج x² ثم التجميع وفرق مربعين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 3x^6+13x^5−58x^4−208x^3+160x^2."
+      ],
+      "families": [
+        "uae.g10.general.u01.l05.gcf_complete_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x^2)(3x−2)(x+5)(x−4)(x+4)."
+    },
+    {
+      "id": "57",
+      "topic": "إيجاد أبعاد منشور من حجمه",
+      "prompt": "حجم منشور مستطيل 192 سم³ وأبعاده x−2، x، x+2. أوجد x والأبعاد.",
+      "answer": "x(x−2)(x+2)=192؛ x³−4x−192=(x−6)(x²+6x+32)=0؛ x=6؛ الأبعاد 4،6،8 سم.",
+      "steps": [
+        "اكتب حاصل ضرب الأبعاد.",
+        "حلل باستعمال الجذر 6؛ العامل التربيعي مميزه سالب.",
+        "تحقق من x>2 ومن 4×6×8=192."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q57-prism"
+      ],
+      "check": "x(x−2)(x+2)=192؛ x³−4x−192=(x−6)(x²+6x+32)=0؛ x=6؛ الأبعاد 4،6،8 سم."
+    },
+    {
+      "id": "58",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 6x^4+7x^2−5=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-5/3 أو 1/2؛ الحلول في ℂ: ±1/3·√15i، ±1/2·√2.",
+      "steps": [
+        "عوّض u=x²: 6u^2+7u−5=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-5/3 أو 1/2؛ الحلول في ℂ: ±1/3·√15i، ±1/2·√2."
+    },
+    {
+      "id": "59",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 6x^4−5x^2−6=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-2/3 أو 3/2؛ الحلول في ℂ: ±1/3·√6i، ±1/2·√6.",
+      "steps": [
+        "عوّض u=x²: 6u^2−5u−6=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-2/3 أو 3/2؛ الحلول في ℂ: ±1/3·√6i، ±1/2·√6."
+    },
+    {
+      "id": "60",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 20x^4−47x^2+21=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=3/5 أو 7/4؛ الحلول في ℂ: ±1/5·√15، ±1/2·√7.",
+      "steps": [
+        "عوّض u=x²: 20u^2−47u+21=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=3/5 أو 7/4؛ الحلول في ℂ: ±1/5·√15، ±1/2·√7."
+    },
+    {
+      "id": "61",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 18x^4+39x^2−7=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-7/3 أو 1/6؛ الحلول في ℂ: ±1/3·√21i، ±1/6·√6.",
+      "steps": [
+        "عوّض u=x²: 18u^2+39u−7=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-7/3 أو 1/6؛ الحلول في ℂ: ±1/3·√21i، ±1/6·√6."
+    },
+    {
+      "id": "62",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 2x^4−7x^2+3=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=1/2 أو 3؛ الحلول في ℂ: ±1/2·√2، ±√3.",
+      "steps": [
+        "عوّض u=x²: 2u^2−7u+3=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=1/2 أو 3؛ الحلول في ℂ: ±1/2·√2، ±√3."
+    },
+    {
+      "id": "63",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 3x^4−20x^2−32=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-4/3 أو 8؛ الحلول في ℂ: ±2/3·√3i، ±2·√2.",
+      "steps": [
+        "عوّض u=x²: 3u^2−20u−32=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-4/3 أو 8؛ الحلول في ℂ: ±2/3·√3i، ±2·√2."
+    },
+    {
+      "id": "64",
+      "topic": "معادلة من الدرجة السادسة بالصيغة التربيعية",
+      "prompt": "حل x^6+19x^3−216=0 في ℂ.",
+      "answer": "عند u=x³: u=8 أو -27؛ الحلول: 2، -1 ± √3i؛ -3، 3/2 ± 3/2·√3i.",
+      "steps": [
+        "حلل المعادلة التربيعية في u.",
+        "حل كل معادلة تكعيبية على حدة باستعمال فرق أو مجموع المكعبين."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex",
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "عند u=x³: u=8 أو -27؛ الحلول: 2، -1 ± √3i؛ -3، 3/2 ± 3/2·√3i."
+    },
+    {
+      "id": "65",
+      "topic": "معادلة من الدرجة السادسة بالصيغة التربيعية",
+      "prompt": "حل x^6−26x^3−27=0 في ℂ.",
+      "answer": "عند u=x³: u=27 أو -1؛ الحلول: 3، -3/2 ± 3/2·√3i؛ -1، 1/2 ± 1/2·√3i.",
+      "steps": [
+        "حلل المعادلة التربيعية في u.",
+        "حل كل معادلة تكعيبية على حدة باستعمال فرق أو مجموع المكعبين."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex",
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "عند u=x³: u=27 أو -1؛ الحلول: 3، -3/2 ± 3/2·√3i؛ -1، 1/2 ± 1/2·√3i."
+    },
+    {
+      "id": "66",
+      "topic": "معادلة من الدرجة السادسة بالصيغة التربيعية",
+      "prompt": "حل 8x^6+511x^3−64=0 في ℂ.",
+      "answer": "عند u=x³: u=1/8 أو -64؛ الحلول: 1/2، -1/4 ± 1/4·√3i؛ -4، 2 ± 2·√3i.",
+      "steps": [
+        "حلل المعادلة التربيعية في u.",
+        "حل كل معادلة تكعيبية على حدة باستعمال فرق أو مجموع المكعبين."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cubic_complex",
+        "uae.g11.unified.u04.l04.quadratic_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "عند u=x³: u=1/8 أو -64؛ الحلول: 1/2، -1/4 ± 1/4·√3i؛ -4، 2 ± 2·√3i."
+    },
+    {
+      "id": "67",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل 9x^4−10x^2+1=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=1/9 أو 1؛ الحلول في ℂ: ±1/3، ±1.",
+      "steps": [
+        "عوّض u=x²: 9u^2−10u+1=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=1/9 أو 1؛ الحلول في ℂ: ±1/3، ±1."
+    },
+    {
+      "id": "68",
+      "topic": "حل معادلة سداسية بالتجميع",
+      "prompt": "حل x^6−9x^4−16x^2+144=0 في ℂ.",
+      "answer": "(x²−9)(x²−4)(x²+4)=0؛ x=±3،±2،±2i.",
+      "steps": [
+        "جمع الحدود في مجموعتين؛ حلل فرق مربعين ثم حل كل عامل."
+      ],
+      "families": [
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x²−9)(x²−4)(x²+4)=0؛ x=±3،±2،±2i."
+    },
+    {
+      "id": "69",
+      "topic": "حل المعادلة بالصيغة التربيعية",
+      "prompt": "حل x^4+11x^2+28=0 في مجموعة الأعداد المركبة، وميّز الحلول الحقيقية.",
+      "answer": "u=x²؛ u=-4 أو -7؛ الحلول في ℂ: ±2i، ±√7i.",
+      "steps": [
+        "عوّض u=x²: u^2+11u+28=0.",
+        "من خاصية حاصل الضرب الصفري أوجد قيمتي u.",
+        "إذا u>0 فالحلان حقيقيان؛ وإذا u<0 فالحلان تخيليان؛ وإذا u=0 فالحل صفر."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ u=-4 أو -7؛ الحلول في ℂ: ±2i، ±√7i."
+    },
+    {
+      "id": "70",
+      "topic": "منشور مستطيل ومعادلة تكعيبية",
+      "prompt": "منشور أبعاده x−2، x−3، x−4 وحجمه 15x. (أ) اكتب معادلة الحجم. (ب) حلها بالتحليل. (ج) استبعد القيم غير المنطقية. (د) أوجد الأبعاد.",
+      "answer": "(x−2)(x−3)(x−4)=15x؛ x³−9x²+11x−24=(x−8)(x²−x+3)=0؛ x=8، والجذران الآخران مركبان؛ الأبعاد 6،5،4 وحدات.",
+      "steps": [
+        "اكتب الحجم، ثم انقل 15x إلى الطرف الأيسر.",
+        "استخرج العامل x−8؛ المميز −11.",
+        "تحقق من x>4 ومن الحجم 120."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q70-prism"
+      ],
+      "check": "(x−2)(x−3)(x−4)=15x؛ x³−9x²+11x−24=(x−8)(x²−x+3)=0؛ x=8، والجذران الآخران مركبان؛ الأبعاد 6،5،4 وحدات."
+    },
+    {
+      "id": "71",
+      "topic": "مساحة مسبح على شكل L",
+      "prompt": "المسبح الداخلي تحيط به حافة عرضها x داخل شكل L بأبعاد الشكل. (أ) إذا كانت مساحة الماء 428 قدم² أوجد x. (ب) احسب المساحة إذا تضاعف x. (ج) احسبها إذا نُصّف x.",
+      "answer": "A(x)=(26−2x)(18−2x)+12(14−2x)=636−112x+4x²؛ A(x)=428 يعطي x=2 أو26؛ x=2 فقط صالح (0<x<7). A(4)=252؛ A(1)=528 قدم².",
+      "steps": [
+        "قسّم الشكل الداخلي إلى مستطيلين لا يتداخلان.",
+        "حل x²−28x+52=0.",
+        "استبعد 26؛ عوّض 4 و1 في نموذج المساحة."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g10.general.u01.l06.monic_full_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q71-L-pool"
+      ],
+      "check": "A(x)=(26−2x)(18−2x)+12(14−2x)=636−112x+4x²؛ A(x)=428 يعطي x=2 أو26؛ x=2 فقط صالح (0<x<7). A(4)=252؛ A(1)=528 قدم²."
+    },
+    {
+      "id": "72",
+      "topic": "معادلة نمو افتراضية",
+      "prompt": "عدد خلايا في نموذج تعليمي افتراضي N(t)=−(1/10)t^3+(2/5)t^2+(16/5)t+6000، 0≤t≤15. (أ) متى N(t)=6000 بالتحليل؟ (ب) سمّ الطريقة. (ج) ما القيم المنطقية؟ (د) ارسم النموذج.",
+      "answer": "−0.1t(t−8)(t+4)=0؛ t=−4،0،8؛ المنطقي 0 و8 ساعات. الطريقة: عامل مشترك ثم خاصية حاصل الضرب الصفري.",
+      "steps": [
+        "اطرح 6000؛ أخرج t.",
+        "استبعد الزمن السالب.",
+        "اعرض الرسم على [0،15] فقط."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g11.unified.u04.l03.graph_analysis"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q72-model"
+      ],
+      "check": "−0.1t(t−8)(t+4)=0؛ t=−4،0،8؛ المنطقي 0 و8 ساعات. الطريقة: عامل مشترك ثم خاصية حاصل الضرب الصفري."
+    },
+    {
+      "id": "73",
+      "topic": "مساحة شكل مركب",
+      "prompt": "باستخدام الأبعاد في المخطط، (أ) أوجد A(x). (ب) إذا A=1112 م² فأوجد x.",
+      "answer": "A(x)=8x^2+30x+12؛ عند A=1112: 8x²+30x−1100=0، الحل الموجب x=10، والحل −13.75 مرفوض.",
+      "steps": [
+        "قسّم الشكل إلى ثلاثة مستطيلات غير متداخلة.",
+        "اجمع المساحات وحل المعادلة؛ تحقق بالتعويض."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g10.general.u01.l07.nonmonic_full_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q73-stairs"
+      ],
+      "check": "A(x)=8x^2+30x+12؛ عند A=1112: 8x²+30x−1100=0، الحل الموجب x=10، والحل −13.75 مرفوض."
+    },
+    {
+      "id": "74",
+      "topic": "زمن وصول تعداد نموذجي إلى الصفر",
+      "prompt": "في نموذج افتراضي f(t)=t^3+4t^2−9t−36، (أ) حل f(t)=0 بالتجميع. (ب) متى يصل التعداد للصفر؟ (ج) ما القيم المستبعدة؟",
+      "answer": "(t+4)(t²−9)=(t+4)(t−3)(t+3)؛ t=−4،−3،3؛ الزمن المقبول 3 أيام.",
+      "steps": [
+        "جمع الحدود؛ حلل فرق مربعين؛ استبعد القيم السالبة."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g10.general.u01.l08.full_difference_squares_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q74-model"
+      ],
+      "check": "(t+4)(t²−9)=(t+4)(t−3)(t+3)؛ t=−4،−3،3؛ الزمن المقبول 3 أيام."
+    },
+    {
+      "id": "75",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل x^6−17x^4+88x^2−144 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(x−2)(x+2)(x−3)(x+3)(x−2)(x+2).",
+      "steps": [
+        "اختر التجميع وفرق مربعين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: x^6−17x^4+88x^2−144."
+      ],
+      "families": [
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g11.unified.u04.l04.grouping_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x−2)(x+2)(x−3)(x+3)(x−2)(x+2)."
+    },
+    {
+      "id": "76",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل y^9−24y^6+192y^3−512 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(y−2)(y−2)(y−2)(y^2+2y+4)(y^2+2y+4)(y^2+2y+4).",
+      "steps": [
+        "اختر مكعب كامل ثم فرق مكعبين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: y^9−24y^6+192y^3−512."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.cube_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(y−2)(y−2)(y−2)(y^2+2y+4)(y^2+2y+4)(y^2+2y+4)."
+    },
+    {
+      "id": "77",
+      "topic": "التحليل الكامل إلى العوامل",
+      "prompt": "حلل 64x^6−48x^4y^2+12x^2y^4−y^6 إلى عوامل أولية على الأعداد النسبية.",
+      "answer": "(2x−y)(2x−y)(2x−y)(2x+y)(2x+y)(2x+y).",
+      "steps": [
+        "اختر مكعب الفرق بين مربعين.",
+        "استمر في تحليل كل عامل قابل للتحليل.",
+        "التحقق بالتوزيع: 64x^6−48x^4y^2+12x^2y^4−y^6."
+      ],
+      "families": [
+        "uae.g10.general.u01.l08.full_difference_squares_factor",
+        "uae.g10.general.u01.l09.full_perfect_square_factor",
+        "uae.g11.unified.u04.l04.combined_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2x−y)(2x−y)(2x−y)(2x+y)(2x+y)(2x+y)."
+    },
+    {
+      "id": "78",
+      "topic": "توسعة مساحة مستطيلة",
+      "prompt": "مزرعة 20×30 م؛ يراد مضاعفة مساحتها بزيادة البعدين بالمقدار نفسه. (أ) ارسم مخططًا. (ب) اكتب المعادلة وحلها بالتحليل. (ج) مثّل الفرق بيانيًا. (د) استبعد الحل غير المنطقي.",
+      "answer": "(20+x)(30+x)=1200؛ x²+50x−600=(x−10)(x+60)=0؛ x=10 م، −60 مرفوض.",
+      "steps": [
+        "المساحة المستهدفة 1200.",
+        "حلل الفرق، ثم اقرأ تقاطعات منحناه مع محور x."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root",
+        "uae.g10.general.u01.l06.monic_full_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q78-farm",
+        "Q78-graph"
+      ],
+      "check": "(20+x)(30+x)=1200؛ x²+50x−600=(x−10)(x+60)=0؛ x=10 م، −60 مرفوض."
+    },
+    {
+      "id": "79",
+      "topic": "تحليل بالصيغة التربيعية العامة",
+      "prompt": "حلل 25x^(2n)+20x^n+4، حيث n عدد صحيح موجب.",
+      "answer": "(5x^n+2)².",
+      "steps": [
+        "u=x^n؛ 25u²+20u+4 مربع كامل."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form",
+        "uae.g10.general.u01.l09.full_perfect_square_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(5x^n+2)²."
+    },
+    {
+      "id": "80",
+      "topic": "معادلة جذرية بالصيغة التربيعية",
+      "prompt": "حل 3x−7√(3x)+10=0 في ℝ.",
+      "answer": "u=√(3x)≥0؛ u²−7u+10=0؛ u=2 أو5؛ x=4/3 أو25/3؛ كلاهما يحقق الأصل.",
+      "steps": [
+        "عوّض u ثم حلل (u−2)(u−5).",
+        "ارجع إلى x=u²/3 وتحقق في المعادلة الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.radical_substitution"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=√(3x)≥0؛ u²−7u+10=0؛ u=2 أو5؛ x=4/3 أو25/3؛ كلاهما يحقق الأصل."
+    },
+    {
+      "id": "81",
+      "topic": "نقض متطابقة مزعومة",
+      "prompt": "أعط مثالًا مضادًا للعبارة (a−b)²=a²+b².",
+      "answer": "عند a=3، b=1: الطرف الأول 4 والثاني 10؛ العبارة ليست متطابقة.",
+      "steps": [
+        "الفرق بين الطرفين −2ab؛ يكفي مثال مضاد واحد."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "عند a=3، b=1: الطرف الأول 4 والثاني 10؛ العبارة ليست متطابقة."
+    },
+    {
+      "id": "82",
+      "topic": "إنشاء معادلة في الصيغة التكعيبية",
+      "prompt": "أنشئ معادلة من الدرجة السادسة يمكن كتابتها معادلة تكعيبية في u=x².",
+      "answer": "مثال x⁶−7x⁴+14x²−8=0؛ u³−7u²+14u−8=(u−1)(u−2)(u−4)=0.",
+      "steps": [
+        "اختر تكعيبية في u، ثم عوّض u=x²."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_form",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "مثال x⁶−7x⁴+14x²−8=0؛ u³−7u²+14u−8=(u−1)(u−2)(u−4)=0."
+    },
+    {
+      "id": "83",
+      "topic": "استخدام الرسم للمساعدة في التحليل",
+      "prompt": "كيف يساعد الرسم في تحليل x^3+2x^2−5x−6؟ وضح بالمثال.",
+      "answer": "الأصفار −3،−1،2 تشير إلى العوامل (x+3)(x+1)(x−2)؛ تحقق بالقسمة أو التوزيع، لأن الرسم وحده تقريبي.",
+      "steps": [
+        "اقرأ الأصفار الحقيقية؛ استعمل نظرية العامل.",
+        "تحقق من كل عامل جبريًا؛ قد لا تظهر الأصفار المركبة."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.graph_analysis",
+        "uae.g10.general.u01.l14.factor_theorem_decision"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q83-zero"
+      ],
+      "check": "الأصفار −3،−1،2 تشير إلى العوامل (x+3)(x+1)(x−2)؛ تحقق بالقسمة أو التوزيع، لأن الرسم وحده تقريبي."
+    },
+    {
+      "id": "84",
+      "topic": "احتمال السحب دون إرجاع",
+      "prompt": "تسحب سبع بطاقات مرقمة 1 إلى 7 عشوائيًا دون إرجاع. ما احتمال أن تكون البطاقتان 6 و7 هما الأخيرتين بأي ترتيب؟",
+      "answer": "2/(7×6)=1/21.",
+      "steps": [
+        "عدد الأزواج المرتبة الأخيرة 42؛ الحالتان (6،7) و(7،6)."
+      ],
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "2/(7×6)=1/21."
+    },
+    {
+      "id": "85-shift",
+      "topic": "إزاحة تمثيل تربيعي",
+      "prompt": "ما الإزاحة من y=(x+3)²−2 إلى y=(x−2)²+4؟",
+      "answer": "5 وحدات يمينًا و6 وحدات لأعلى.",
+      "steps": [
+        "قارن رأسي المنحنيين (−3،−2) و(2،4)."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.power_transform"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q85-shift-A",
+        "Q85-shift-B"
+      ],
+      "check": "5 وحدات يمينًا و6 وحدات لأعلى."
+    },
+    {
+      "id": "85-scatter",
+      "topic": "اتجاه الارتباط",
+      "prompt": "أي مخطط تشتت من A، B، C، D يوضح ارتباطًا سالبًا؟",
+      "answer": "D؛ تميل y إلى الانخفاض عند زيادة x.",
+      "steps": [
+        "افحص الاتجاه العام للنقاط، لا كل نقطة وحدها."
+      ],
+      "families": [
+        "uae.g8.u09.l01.scatter_direction"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q85-scatter-A",
+        "Q85-scatter-B",
+        "Q85-scatter-C",
+        "Q85-scatter-D"
+      ],
+      "check": "D؛ تميل y إلى الانخفاض عند زيادة x."
+    },
+    {
+      "id": "87",
+      "topic": "فرق الكسور الموجب",
+      "prompt": "الفرق الموجب بين k و1/10 يساوي الفرق بين 1/2 و1/4. أوجد k إذا كان k>0.",
+      "answer": "|k−1/10|=1/4؛ k=7/20 أو −3/20؛ المطلوب الموجب 7/20.",
+      "steps": [
+        "أوجد فرق الكسرين 1/4؛ حل حالتي القيمة المطلقة واستبعد القيمة السالبة."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.fraction_distance"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "|k−1/10|=1/4؛ k=7/20 أو −3/20؛ المطلوب الموجب 7/20."
+    },
+    {
+      "id": "88",
+      "topic": "مراجعة التمثيل البياني التكعيبي",
+      "prompt": "ارسم f(x)=x^3−3x^2−9x+14؛ قدّر إحداثيي x للعظمى والصغرى النسبيتين وحدد المجال والمدى.",
+      "answer": "عظمى نسبية عند x=-1 وقيمتها 19؛ صغرى عند x=3 وقيمتها -13؛ المجال والمدى ℝ.",
+      "steps": [
+        "أنشئ جدولًا قرب نقطتي الدوران، وافحص تغير اتجاه المنحنى."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.turning_points",
+        "uae.g11.unified.u04.l03.graph_analysis"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q88-graph"
+      ],
+      "check": "عظمى نسبية عند x=-1 وقيمتها 19؛ صغرى عند x=3 وقيمتها -13؛ المجال والمدى ℝ."
+    },
+    {
+      "id": "89",
+      "topic": "مراجعة التمثيل البياني التكعيبي",
+      "prompt": "ارسم f(x)=−x^3−3x^2+4؛ قدّر إحداثيي x للعظمى والصغرى النسبيتين وحدد المجال والمدى.",
+      "answer": "عظمى نسبية عند x=0 وقيمتها 4؛ صغرى عند x=-2 وقيمتها 0؛ المجال والمدى ℝ.",
+      "steps": [
+        "أنشئ جدولًا قرب نقطتي الدوران، وافحص تغير اتجاه المنحنى."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.turning_points",
+        "uae.g11.unified.u04.l03.graph_analysis"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q89-graph"
+      ],
+      "check": "عظمى نسبية عند x=0 وقيمتها 4؛ صغرى عند x=-2 وقيمتها 0؛ المجال والمدى ℝ."
+    },
+    {
+      "id": "90",
+      "topic": "مراجعة التمثيل البياني التكعيبي",
+      "prompt": "ارسم f(x)=−x^3+6x^2−17؛ قدّر إحداثيي x للعظمى والصغرى النسبيتين وحدد المجال والمدى.",
+      "answer": "عظمى نسبية عند x=4 وقيمتها 15؛ صغرى عند x=0 وقيمتها -17؛ المجال والمدى ℝ.",
+      "steps": [
+        "أنشئ جدولًا قرب نقطتي الدوران، وافحص تغير اتجاه المنحنى."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.turning_points",
+        "uae.g11.unified.u04.l03.graph_analysis"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q90-graph"
+      ],
+      "check": "عظمى نسبية عند x=4 وقيمتها 15؛ صغرى عند x=0 وقيمتها -17؛ المجال والمدى ℝ."
+    },
+    {
+      "id": "91",
+      "topic": "الدرجة والمعامل الرئيس",
+      "prompt": "حدد درجة 7x^4+3x^3−4x^2−2x ومعاملها الرئيس.",
+      "answer": "الدرجة 4؛ المعامل الرئيس 7.",
+      "steps": [
+        "رتب الحدود تنازليًا بعد جمع المتشابه."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.degree_leading"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "الدرجة 4؛ المعامل الرئيس 7."
+    },
+    {
+      "id": "92",
+      "topic": "الدرجة والمعامل الرئيس",
+      "prompt": "حدد درجة −3x^5+4x^4+2x^2+8 ومعاملها الرئيس.",
+      "answer": "الدرجة 5؛ المعامل الرئيس -3.",
+      "steps": [
+        "رتب الحدود تنازليًا بعد جمع المتشابه."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.degree_leading"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "الدرجة 5؛ المعامل الرئيس -3."
+    },
+    {
+      "id": "93",
+      "topic": "الدرجة والمعامل الرئيس",
+      "prompt": "حدد درجة −x^7+4x^6−2x^4−3x^3 ومعاملها الرئيس.",
+      "answer": "الدرجة 7؛ المعامل الرئيس -1.",
+      "steps": [
+        "رتب الحدود تنازليًا بعد جمع المتشابه."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l03.degree_leading"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "الدرجة 7؛ المعامل الرئيس -1."
+    },
+    {
+      "id": "94",
+      "topic": "نظام متباينات في سياق العمل",
+      "prompt": "أجر ساعة العمل الأولى 9 دراهم والثانية 14 درهمًا. مجموع الساعات لا يزيد على 16، والمطلوب دخل لا يقل عن 130 درهمًا. اكتب النظام ومثّل المنطقة الممكنة.",
+      "answer": "x,y≥0؛ x+y≤16؛ 9x+14y≥130. نقطة ممكنة (8،5)؛ رؤوس المنطقة (0،65/7)،(0،16)،(16،0)،(130/9،0).",
+      "steps": [
+        "ارسم المستقيمين الحدّيين؛ ظلل أسفل قيد الزمن وأعلى قيد الدخل في الربع الأول."
+      ],
+      "families": [
+        "uae.g11.unified.u03.l02.linear_membership"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q94-feasible"
+      ],
+      "check": "x,y≥0؛ x+y≤16؛ 9x+14y≥130. نقطة ممكنة (8،5)؛ رؤوس المنطقة (0،65/7)،(0،16)،(16،0)،(130/9،0)."
+    },
+    {
+      "id": "95",
+      "topic": "نظام معادلتين في سياق السعر",
+      "prompt": "استأجر 25 شخصًا معدات بسعر 12 أو17 درهمًا للشخص. المجموع 350 درهمًا. كم عدد كل نوع؟",
+      "answer": "x+y=25، 12x+17y=350؛ x=15، y=10.",
+      "steps": [
+        "اطرح 12(x+y)=300 من معادلة السعر.",
+        "تحقق: 180+170=350."
+      ],
+      "families": [
+        "uae.g11.unified.u03.l01.system_solution"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q95-prices"
+      ],
+      "check": "x+y=25، 12x+17y=350؛ x=15، y=10."
+    },
+    {
+      "id": "96",
+      "topic": "تقاطع مستقيمين ورأس زاوية",
+      "prompt": "ضلعا زاوية يقعان على 2x+3y=12 و3x−2y=5. أوجد رأس الزاوية.",
+      "answer": "(3،2).",
+      "steps": [
+        "احذف y أو x ثم عوّض؛ نقطة التقاطع تحقق المعادلتين."
+      ],
+      "families": [
+        "uae.g11.unified.u03.l01.system_solution"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q96-vertex"
+      ],
+      "check": "(3،2)."
+    },
+    {
+      "id": "97",
+      "topic": "مراجعة قسمة كثيرات الحدود",
+      "prompt": "اقسم (x^2+3x−7) على (x+5).",
+      "answer": "خارج القسمة x−2؛ الباقي 3.",
+      "steps": [
+        "استعمل القسمة المطولة؛ تحقق بأن المقسوم = المقسوم عليه × الخارج + الباقي."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l02.quotient_remainder"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "خارج القسمة x−2؛ الباقي 3."
+    },
+    {
+      "id": "98",
+      "topic": "مراجعة قسمة كثيرات الحدود",
+      "prompt": "اقسم (6x^2+x−7) على (3x+2).",
+      "answer": "خارج القسمة 2x−1؛ الباقي -5.",
+      "steps": [
+        "استعمل القسمة المطولة؛ تحقق بأن المقسوم = المقسوم عليه × الخارج + الباقي."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l02.quotient_remainder"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "خارج القسمة 2x−1؛ الباقي -5."
+    },
+    {
+      "id": "99",
+      "topic": "مراجعة قسمة كثيرات الحدود",
+      "prompt": "اقسم (4x^3+10x^2−x+8) على (x+3).",
+      "answer": "خارج القسمة 4x^2−2x+5؛ الباقي -7.",
+      "steps": [
+        "استعمل القسمة المطولة؛ تحقق بأن المقسوم = المقسوم عليه × الخارج + الباقي."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l02.quotient_remainder"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "خارج القسمة 4x^2−2x+5؛ الباقي -7."
+    },
+    {
+      "id": "I-IDENTITY",
+      "topic": "الفرق بين المتطابقة والمعادلة",
+      "prompt": "هل تحقق مساواة كثيرة حدود عند عدة قيم يكفي لإثبات أنها متطابقة؟",
+      "answer": "لا. المتطابقة صحيحة لكل القيم في المجال؛ الإثبات الجبري يتطلب مساواة معاملات الطرفين أو تبسيط الفرق إلى الصفر.",
+      "steps": [
+        "القيم العددية تكشف أمثلة مضادة، لكنها ليست برهانًا عامًا."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "لا. المتطابقة صحيحة لكل القيم في المجال؛ الإثبات الجبري يتطلب مساواة معاملات الطرفين أو تبسيط الفرق إلى الصفر."
+    },
+    {
+      "id": "LAB-A1",
+      "topic": "فحص متطابقة بجدول",
+      "prompt": "قارن a³−b³ مع (a−b)(a²+ab+b²) لعدة أزواج مختلفة. ماذا تستنتج؟",
+      "answer": "القيم في العمودين متساوية في العينة؛ نحتاج إلى إثبات جبري لكل القيم.",
+      "steps": [
+        "أدخل a,b في عمودين؛ احسب الطرفين في عمودين مستقلين."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "LAB-A1-table"
+      ],
+      "check": "القيم في العمودين متساوية في العينة؛ نحتاج إلى إثبات جبري لكل القيم."
+    },
+    {
+      "id": "LAB-A2",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن 4x^2+12xy+9y^2 = (2x+3y)(2x+3y).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على 4x^2+12xy+9y^2؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على 4x^2+12xy+9y^2؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "LAB-A3",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن 27x^3−8y^3 = (3x−2y)(9x^2+6xy+4y^2).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على 27x^3−8y^3؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "CAS-ONE"
+      ],
+      "check": "بتوسيع الطرف الأيمن نحصل على 27x^3−8y^3؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "LAB-A4",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن x^6+3x^5−15x^4−35x^3+90x^2+108x−216 = (x^2+x−6)(x^4+2x^3−11x^2−12x+36).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على x^6+3x^5−15x^4−35x^3+90x^2+108x−216؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "CAS-BOTH"
+      ],
+      "check": "بتوسيع الطرف الأيمن نحصل على x^6+3x^5−15x^4−35x^3+90x^2+108x−216؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L1",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن 4a^2−9b^2 = (2a−3b)(2a+3b).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على 4a^2−9b^2؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على 4a^2−9b^2؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L2",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن 8x^3+27y^3 = (2x+3y)(4x^2−6xy+9y^2).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على 8x^3+27y^3؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على 8x^3+27y^3؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L3",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن 16x^4−y^4 = (2x−y)(2x+y)(4x^2+y^2).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على 16x^4−y^4؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على 16x^4−y^4؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L4",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن a^5−32b^5 = (a−2b)(a^4+2a^3b+4a^2b^2+8ab^3+16b^4).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على a^5−32b^5؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على a^5−32b^5؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L5",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن x^6+64y^6 = (x^2+4y^2)(x^4−4x^2y^2+16y^4).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على x^6+64y^6؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على x^6+64y^6؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L6",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن 32a^5+b^5 = (2a+b)(16a^4−8a^3b+4a^2b^2−2ab^3+b^4).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على 32a^5+b^5؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على 32a^5+b^5؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L7",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن 64x^6−y^6 = (2x+y)(2x−y)(4x^2+2xy+y^2)(4x^2−2xy+y^2).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على 64x^6−y^6؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على 64x^6−y^6؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "L8",
+      "topic": "إثبات متطابقة كثيرة حدود",
+      "prompt": "أثبت جبريًا أو باستخدام CAS أن x^5−5x^4−5x^3+45x^2−108 = (x²−x−6)(x³−4x²−3x+18).",
+      "answer": "بتوسيع الطرف الأيمن نحصل على x^5−5x^4−5x^3+45x^2−108؛ جميع المعاملات متساوية، إذن متطابقة.",
+      "steps": [
+        "أدخل التعبيرين في أداة الجبر أو وسع العوامل يدويًا.",
+        "بسّط الفرق إلى الصفر؛ يجب أن يتحقق لجميع القيم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.identity"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "بتوسيع الطرف الأيمن نحصل على x^5−5x^4−5x^3+45x^2−108؛ جميع المعاملات متساوية، إذن متطابقة."
+    },
+    {
+      "id": "COOLDOWN",
+      "topic": "تقويم ختامي أصلي",
+      "prompt": "حل 2x⁴−7x²+3=0، ثم حلل 8a³−b³. بيّن أي الحلول حقيقية.",
+      "answer": "u=x²؛ (2u−1)(u−3)=0؛ x=±√(1/2)،±√3، كلها حقيقية. 8a³−b³=(2a−b)(4a²+2ab+b²).",
+      "steps": [
+        "اختر الصيغة التربيعية أو نمط فرق المكعبين، وتحقق بالضرب."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.cube_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "u=x²؛ (2u−1)(u−3)=0؛ x=±√(1/2)،±√3، كلها حقيقية. 8a³−b³=(2a−b)(4a²+2ab+b²)."
+    }
+  ],
+  "sourceInstructionDraft": [
+    [
+      0,
+      "OBJECTIVES",
+      "I-OBJECTIVES",
+      "هدف التحليل والحل"
+    ],
+    [
+      0,
+      "CUBE-CONTEXT",
+      "I-CUBES",
+      "نمذجة فرق الحجم"
+    ],
+    [
+      0,
+      "DEF-PRIME",
+      "EX1B",
+      "تعريف كثيرة حدود أولية"
+    ],
+    [
+      0,
+      "CUBE-SUM",
+      "I-CUBES",
+      "قاعدة مجموع المكعبين"
+    ],
+    [
+      0,
+      "CUBE-DIFFERENCE",
+      "I-CUBES",
+      "قاعدة فرق المكعبين"
+    ],
+    [
+      0,
+      "EX1A",
+      "EX1A",
+      "العامل المشترك ومجموع المكعبين"
+    ],
+    [
+      0,
+      "EX1B",
+      "EX1B",
+      "تمييز أولية تكعيبية"
+    ],
+    [
+      0,
+      "G1A",
+      "G1A",
+      "فرق مكعبين بعد عامل مشترك"
+    ],
+    [
+      0,
+      "G1B",
+      "G1B",
+      "مجموع مكعبين بعد عامل مشترك"
+    ],
+    [
+      1,
+      "TECH-GCF",
+      "I-FACTOR-TABLE",
+      "العامل المشترك الأكبر"
+    ],
+    [
+      1,
+      "TECH-SQUARES",
+      "I-FACTOR-TABLE",
+      "فرق المربعين"
+    ],
+    [
+      1,
+      "TECH-CUBES-SUM",
+      "I-FACTOR-TABLE",
+      "مجموع المكعبين"
+    ],
+    [
+      1,
+      "TECH-CUBES-DIFF",
+      "I-FACTOR-TABLE",
+      "فرق المكعبين"
+    ],
+    [
+      1,
+      "TECH-PERFECT-SUM",
+      "I-FACTOR-TABLE",
+      "مربع مجموع"
+    ],
+    [
+      1,
+      "TECH-PERFECT-DIFF",
+      "I-FACTOR-TABLE",
+      "مربع فرق"
+    ],
+    [
+      1,
+      "TECH-TRINOMIAL",
+      "I-FACTOR-TABLE",
+      "تحليل ثلاثية حدود"
+    ],
+    [
+      1,
+      "TECH-GROUP",
+      "I-FACTOR-TABLE",
+      "التجميع"
+    ],
+    [
+      1,
+      "GERMAIN",
+      "I-GERMAIN",
+      "متطابقة جيرمان"
+    ],
+    [
+      1,
+      "EX2A",
+      "EX2A",
+      "تجميع ستة حدود"
+    ],
+    [
+      1,
+      "EX2B",
+      "EX2B",
+      "تجميع غير مرتب"
+    ],
+    [
+      1,
+      "G2A",
+      "G2A",
+      "تجميع مع y²"
+    ],
+    [
+      1,
+      "G2B",
+      "G2B",
+      "تجميع متغيرات متعددة"
+    ],
+    [
+      1,
+      "CHECK-MULTIPLY",
+      "I-FACTOR-TABLE",
+      "التحقق بالتوزيع"
+    ],
+    [
+      2,
+      "EX3A",
+      "EX3A",
+      "فرق مربعين ومكعبين"
+    ],
+    [
+      2,
+      "EX3B",
+      "EX3B",
+      "تجميع ثم مكعب ومربع"
+    ],
+    [
+      2,
+      "G3A",
+      "G3A",
+      "مجموع قوتين سادستين"
+    ],
+    [
+      2,
+      "G3B",
+      "G3B",
+      "تجميع ومكعبات ومربع كامل"
+    ],
+    [
+      2,
+      "ZERO-PRODUCT",
+      "I-ZERO",
+      "خاصية حاصل الضرب الصفري"
+    ],
+    [
+      2,
+      "EX4",
+      "EX4",
+      "فرق حجمي مكعبين وحلول مركبة"
+    ],
+    [
+      2,
+      "G4",
+      "G4",
+      "نسبة الضلع وحجم الباقي"
+    ],
+    [
+      3,
+      "FORM-DEF",
+      "I-FORM",
+      "تعريف الصيغة التربيعية"
+    ],
+    [
+      3,
+      "FORM-INTRO",
+      "EX5A",
+      "تعويض تعبير في متغير"
+    ],
+    [
+      3,
+      "EX5A",
+      "EX5A",
+      "صيغة تربيعية لقوة ثامنة"
+    ],
+    [
+      3,
+      "EX5B",
+      "EX5B",
+      "مثال لا يمكن كتابته بالصورة"
+    ],
+    [
+      3,
+      "G5A",
+      "G5A",
+      "رفض أسين غير متناسبين"
+    ],
+    [
+      3,
+      "G5B",
+      "G5B",
+      "صيغة تربيعية لقوة رابعة"
+    ],
+    [
+      3,
+      "EX6",
+      "EX6",
+      "حل معادلة بالصيغة التربيعية"
+    ],
+    [
+      3,
+      "G6A",
+      "G6A",
+      "جذور حقيقية غير صحيحة"
+    ],
+    [
+      3,
+      "G6B",
+      "G6B",
+      "جذور حقيقية ومركبة"
+    ],
+    [
+      8,
+      "IDENTITY-DEF",
+      "I-IDENTITY",
+      "تعريف المتطابقة"
+    ],
+    [
+      8,
+      "LAB-A1-INPUT",
+      "LAB-A1",
+      "إدخال أزواج في الجدول"
+    ],
+    [
+      8,
+      "LAB-A1-CALC",
+      "LAB-A1",
+      "حساب طرفي المساواة"
+    ],
+    [
+      8,
+      "LAB-A1-CONCLUDE",
+      "LAB-A1",
+      "تمييز الفحص العددي عن البرهان"
+    ],
+    [
+      8,
+      "PROOF-ONE-SIDE",
+      "LAB-A2",
+      "تبسيط طرف واحد"
+    ],
+    [
+      8,
+      "LAB-A2",
+      "LAB-A2",
+      "إثبات مربع مجموع"
+    ],
+    [
+      9,
+      "CAS-A3-INPUT",
+      "LAB-A3",
+      "إدخال تعبير رمزي في CAS"
+    ],
+    [
+      9,
+      "CAS-A3-EXPAND",
+      "LAB-A3",
+      "توزيع العوامل"
+    ],
+    [
+      9,
+      "CAS-A3-SIMPLIFY",
+      "LAB-A3",
+      "تبسيط وإثبات المتطابقة"
+    ],
+    [
+      9,
+      "CAS-A4-INPUT",
+      "LAB-A4",
+      "إدخال طرفي المتطابقة"
+    ],
+    [
+      9,
+      "CAS-A4-COMPARE",
+      "LAB-A4",
+      "مقارنة الطرفين بعد التبسيط"
+    ]
+  ],
+  "sourceVisualDraft": [
+    [
+      0,
+      "CUBE-CUT",
+      "I-CUBES",
+      [
+        "I-cube-cut"
+      ],
+      "مكعب أزيل منه مكعب"
+    ],
+    [
+      0,
+      "CUBE-TABLE",
+      "I-CUBES",
+      [
+        "I-cubes-table"
+      ],
+      "جدول قاعدتي المكعبين"
+    ],
+    [
+      1,
+      "FACTOR-TABLE",
+      "I-FACTOR-TABLE",
+      [
+        "I-factor-table"
+      ],
+      "جدول تقنيات التحليل"
+    ],
+    [
+      2,
+      "EX4-CUBE",
+      "EX4",
+      [
+        "I-cube-cut"
+      ],
+      "رسم هندسي لحجم الباقي"
+    ],
+    [
+      4,
+      "Q15",
+      "15",
+      [
+        "Q15-border"
+      ],
+      "ممر حول بركة"
+    ],
+    [
+      5,
+      "Q57",
+      "57",
+      [
+        "Q57-prism"
+      ],
+      "أبعاد منشور"
+    ],
+    [
+      5,
+      "Q71",
+      "71",
+      [
+        "Q71-L-pool"
+      ],
+      "مسبح على شكل L"
+    ],
+    [
+      6,
+      "Q73",
+      "73",
+      [
+        "Q73-stairs"
+      ],
+      "مخطط مساحة متدرجة"
+    ],
+    [
+      7,
+      "Q85-A",
+      "85-scatter",
+      [
+        "Q85-scatter-A"
+      ],
+      "مخطط تشتت A"
+    ],
+    [
+      7,
+      "Q85-B",
+      "85-scatter",
+      [
+        "Q85-scatter-B"
+      ],
+      "مخطط تشتت B"
+    ],
+    [
+      7,
+      "Q85-C",
+      "85-scatter",
+      [
+        "Q85-scatter-C"
+      ],
+      "مخطط تشتت C"
+    ],
+    [
+      7,
+      "Q85-D",
+      "85-scatter",
+      [
+        "Q85-scatter-D"
+      ],
+      "مخطط تشتت D"
+    ],
+    [
+      7,
+      "Q95-PRICE",
+      "95",
+      [
+        "Q95-prices"
+      ],
+      "بيانات السعر الواردة في الصورة"
+    ],
+    [
+      8,
+      "LAB-TABLE",
+      "LAB-A1",
+      [
+        "LAB-A1-table"
+      ],
+      "جدول حساب الطرفين"
+    ],
+    [
+      9,
+      "CAS-ONE-SIDE",
+      "LAB-A3",
+      [
+        "CAS-ONE"
+      ],
+      "خطوات الجبر الرمزي لطرف واحد"
+    ],
+    [
+      9,
+      "CAS-BOTH-SIDES",
+      "LAB-A4",
+      [
+        "CAS-BOTH"
+      ],
+      "خطوات مقارنة الطرفين"
+    ]
+  ],
+  "sourceLimits": [
+    {
+      "id": "G11-029-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Teacher-only original not inspected; original activity authored."
+    }
+  ],
+  "remainingGaps": [],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "sourceLocationDraft": [
+    {
+      "id": "G11-029-T3-Q1",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "1"
+    },
+    {
+      "id": "G11-029-T3-Q2",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "2"
+    },
+    {
+      "id": "G11-029-T3-Q3",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "3"
+    },
+    {
+      "id": "G11-029-T3-Q4",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "4"
+    },
+    {
+      "id": "G11-029-T3-Q5",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "5"
+    },
+    {
+      "id": "G11-029-T3-Q6",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "6"
+    },
+    {
+      "id": "G11-029-T3-Q7",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "7"
+    },
+    {
+      "id": "G11-029-T3-Q8",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "8"
+    },
+    {
+      "id": "G11-029-T3-Q9",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "9"
+    },
+    {
+      "id": "G11-029-T3-Q10",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "10"
+    },
+    {
+      "id": "G11-029-T3-Q11",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "11"
+    },
+    {
+      "id": "G11-029-T3-Q12",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "12"
+    },
+    {
+      "id": "G11-029-T3-Q13",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "13"
+    },
+    {
+      "id": "G11-029-T3-Q14",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "14"
+    },
+    {
+      "id": "G11-029-T3-Q15",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "15"
+    },
+    {
+      "id": "G11-029-T3-Q16",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "16"
+    },
+    {
+      "id": "G11-029-T3-Q17",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "17"
+    },
+    {
+      "id": "G11-029-T3-Q18",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "18"
+    },
+    {
+      "id": "G11-029-T3-Q19",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "19"
+    },
+    {
+      "id": "G11-029-T3-Q20",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "20"
+    },
+    {
+      "id": "G11-029-T3-Q21",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "21"
+    },
+    {
+      "id": "G11-029-T3-Q22",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "22"
+    },
+    {
+      "id": "G11-029-T3-Q23",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "23"
+    },
+    {
+      "id": "G11-029-T3-Q24",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "24"
+    },
+    {
+      "id": "G11-029-T3-Q25",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "25"
+    },
+    {
+      "id": "G11-029-T3-Q26",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "26"
+    },
+    {
+      "id": "G11-029-T3-Q27",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "27"
+    },
+    {
+      "id": "G11-029-T3-Q28",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "28"
+    },
+    {
+      "id": "G11-029-T3-Q29",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "29"
+    },
+    {
+      "id": "G11-029-T3-Q30",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "30"
+    },
+    {
+      "id": "G11-029-T3-Q31",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "31"
+    },
+    {
+      "id": "G11-029-T3-Q32",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "32"
+    },
+    {
+      "id": "G11-029-T3-Q33",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "33"
+    },
+    {
+      "id": "G11-029-T3-Q34",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "34"
+    },
+    {
+      "id": "G11-029-T3-Q35",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "35"
+    },
+    {
+      "id": "G11-029-T3-Q36",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "36"
+    },
+    {
+      "id": "G11-029-T3-Q37",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "37"
+    },
+    {
+      "id": "G11-029-T3-Q38",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "38"
+    },
+    {
+      "id": "G11-029-T3-Q39",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "39"
+    },
+    {
+      "id": "G11-029-T3-Q40",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "40"
+    },
+    {
+      "id": "G11-029-T3-Q41",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "41"
+    },
+    {
+      "id": "G11-029-T3-Q42",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "42"
+    },
+    {
+      "id": "G11-029-T3-Q43",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "43"
+    },
+    {
+      "id": "G11-029-T3-Q44",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "44"
+    },
+    {
+      "id": "G11-029-T3-Q45",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "45"
+    },
+    {
+      "id": "G11-029-T3-Q46",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "46"
+    },
+    {
+      "id": "G11-029-T3-Q47",
+      "book": "T3",
+      "physicalPage": 59,
+      "printedPage": 452,
+      "group": "47"
+    },
+    {
+      "id": "G11-029-T3-Q48",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "48"
+    },
+    {
+      "id": "G11-029-T3-Q49",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "49"
+    },
+    {
+      "id": "G11-029-T3-Q50",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "50"
+    },
+    {
+      "id": "G11-029-T3-Q51",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "51"
+    },
+    {
+      "id": "G11-029-T3-Q52",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "52"
+    },
+    {
+      "id": "G11-029-T3-Q53",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "53"
+    },
+    {
+      "id": "G11-029-T3-Q54",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "54"
+    },
+    {
+      "id": "G11-029-T3-Q55",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "55"
+    },
+    {
+      "id": "G11-029-T3-Q56",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "56"
+    },
+    {
+      "id": "G11-029-T3-Q57",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "57"
+    },
+    {
+      "id": "G11-029-T3-Q58",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "58"
+    },
+    {
+      "id": "G11-029-T3-Q59",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "59"
+    },
+    {
+      "id": "G11-029-T3-Q60",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "60"
+    },
+    {
+      "id": "G11-029-T3-Q61",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "61"
+    },
+    {
+      "id": "G11-029-T3-Q62",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "62"
+    },
+    {
+      "id": "G11-029-T3-Q63",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "63"
+    },
+    {
+      "id": "G11-029-T3-Q64",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "64"
+    },
+    {
+      "id": "G11-029-T3-Q65",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "65"
+    },
+    {
+      "id": "G11-029-T3-Q66",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "66"
+    },
+    {
+      "id": "G11-029-T3-Q67",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "67"
+    },
+    {
+      "id": "G11-029-T3-Q68",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "68"
+    },
+    {
+      "id": "G11-029-T3-Q69",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "69"
+    },
+    {
+      "id": "G11-029-T3-Q70",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "70"
+    },
+    {
+      "id": "G11-029-T3-Q71",
+      "book": "T3",
+      "physicalPage": 60,
+      "printedPage": 453,
+      "group": "71"
+    },
+    {
+      "id": "G11-029-T3-Q72",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "72"
+    },
+    {
+      "id": "G11-029-T3-Q73",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "73"
+    },
+    {
+      "id": "G11-029-T3-Q74",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "74"
+    },
+    {
+      "id": "G11-029-T3-Q75",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "75"
+    },
+    {
+      "id": "G11-029-T3-Q76",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "76"
+    },
+    {
+      "id": "G11-029-T3-Q77",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "77"
+    },
+    {
+      "id": "G11-029-T3-Q78",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "78"
+    },
+    {
+      "id": "G11-029-T3-Q79",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "79"
+    },
+    {
+      "id": "G11-029-T3-Q80",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "80"
+    },
+    {
+      "id": "G11-029-T3-Q81",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "81"
+    },
+    {
+      "id": "G11-029-T3-Q82",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "82"
+    },
+    {
+      "id": "G11-029-T3-Q83",
+      "book": "T3",
+      "physicalPage": 61,
+      "printedPage": 454,
+      "group": "83"
+    },
+    {
+      "id": "G11-029-T3-Q84",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "84"
+    },
+    {
+      "id": "G11-029-T3-Q85-shift",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "85-shift"
+    },
+    {
+      "id": "G11-029-T3-Q85-scatter",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "85-scatter"
+    },
+    {
+      "id": "G11-029-T3-Q87",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "87"
+    },
+    {
+      "id": "G11-029-T3-Q88",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "88"
+    },
+    {
+      "id": "G11-029-T3-Q89",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "89"
+    },
+    {
+      "id": "G11-029-T3-Q90",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "90"
+    },
+    {
+      "id": "G11-029-T3-Q91",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "91"
+    },
+    {
+      "id": "G11-029-T3-Q92",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "92"
+    },
+    {
+      "id": "G11-029-T3-Q93",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "93"
+    },
+    {
+      "id": "G11-029-T3-Q94",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "94"
+    },
+    {
+      "id": "G11-029-T3-Q95",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "95"
+    },
+    {
+      "id": "G11-029-T3-Q96",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "96"
+    },
+    {
+      "id": "G11-029-T3-Q97",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "97"
+    },
+    {
+      "id": "G11-029-T3-Q98",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "98"
+    },
+    {
+      "id": "G11-029-T3-Q99",
+      "book": "T3",
+      "physicalPage": 62,
+      "printedPage": 455,
+      "group": "99"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q1",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L1"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q2",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L2"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q3",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L3"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q4",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L4"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q5",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L5"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q6",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L6"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q7",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L7"
+    },
+    {
+      "id": "G11-029-T3-LAB-Q8",
+      "book": "T3",
+      "physicalPage": 64,
+      "printedPage": 457,
+      "group": "L8"
+    },
+    {
+      "id": "G11-029-G1-Q1",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "1"
+    },
+    {
+      "id": "G11-029-G1-Q2",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "2"
+    },
+    {
+      "id": "G11-029-G1-Q3",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "3"
+    },
+    {
+      "id": "G11-029-G1-Q4",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "4"
+    },
+    {
+      "id": "G11-029-G1-Q5",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "5"
+    },
+    {
+      "id": "G11-029-G1-Q6",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "6"
+    },
+    {
+      "id": "G11-029-G1-Q7",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "7"
+    },
+    {
+      "id": "G11-029-G1-Q8",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "8"
+    },
+    {
+      "id": "G11-029-G1-Q9",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "9"
+    },
+    {
+      "id": "G11-029-G1-Q10",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "10"
+    },
+    {
+      "id": "G11-029-G1-Q11",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "11"
+    },
+    {
+      "id": "G11-029-G1-Q12",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "12"
+    },
+    {
+      "id": "G11-029-G1-Q13",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "13"
+    },
+    {
+      "id": "G11-029-G1-Q14",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "14"
+    },
+    {
+      "id": "G11-029-G1-Q15",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "15"
+    },
+    {
+      "id": "G11-029-G1-Q16",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "16"
+    },
+    {
+      "id": "G11-029-G1-Q17",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "17"
+    },
+    {
+      "id": "G11-029-G1-Q18",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "18"
+    },
+    {
+      "id": "G11-029-G1-Q19",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "19"
+    },
+    {
+      "id": "G11-029-G1-Q20",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "20"
+    },
+    {
+      "id": "G11-029-G1-Q21",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "21"
+    },
+    {
+      "id": "G11-029-G1-Q22",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "22"
+    },
+    {
+      "id": "G11-029-G1-Q23",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "23"
+    },
+    {
+      "id": "G11-029-G1-Q24",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "24"
+    },
+    {
+      "id": "G11-029-G1-Q25",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "25"
+    },
+    {
+      "id": "G11-029-G1-Q26",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "26"
+    },
+    {
+      "id": "G11-029-G1-Q27",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "27"
+    },
+    {
+      "id": "G11-029-G1-Q28",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "28"
+    },
+    {
+      "id": "G11-029-G1-Q29",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "29"
+    },
+    {
+      "id": "G11-029-G1-Q30",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "30"
+    },
+    {
+      "id": "G11-029-G1-Q31",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "31"
+    },
+    {
+      "id": "G11-029-G1-Q32",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "32"
+    },
+    {
+      "id": "G11-029-G1-Q33",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "33"
+    },
+    {
+      "id": "G11-029-G1-Q34",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "34"
+    },
+    {
+      "id": "G11-029-G1-Q35",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "35"
+    },
+    {
+      "id": "G11-029-G1-Q36",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "36"
+    },
+    {
+      "id": "G11-029-G1-Q37",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "37"
+    },
+    {
+      "id": "G11-029-G1-Q38",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "38"
+    },
+    {
+      "id": "G11-029-G1-Q39",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "39"
+    },
+    {
+      "id": "G11-029-G1-Q40",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "40"
+    },
+    {
+      "id": "G11-029-G1-Q41",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "41"
+    },
+    {
+      "id": "G11-029-G1-Q42",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "42"
+    },
+    {
+      "id": "G11-029-G1-Q43",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "43"
+    },
+    {
+      "id": "G11-029-G1-Q44",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "44"
+    },
+    {
+      "id": "G11-029-G1-Q45",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "45"
+    },
+    {
+      "id": "G11-029-G1-Q46",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "46"
+    },
+    {
+      "id": "G11-029-G1-Q47",
+      "book": "G1",
+      "physicalPage": 254,
+      "printedPage": 232,
+      "group": "47"
+    },
+    {
+      "id": "G11-029-G1-Q48",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "48"
+    },
+    {
+      "id": "G11-029-G1-Q49",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "49"
+    },
+    {
+      "id": "G11-029-G1-Q50",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "50"
+    },
+    {
+      "id": "G11-029-G1-Q51",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "51"
+    },
+    {
+      "id": "G11-029-G1-Q52",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "52"
+    },
+    {
+      "id": "G11-029-G1-Q53",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "53"
+    },
+    {
+      "id": "G11-029-G1-Q54",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "54"
+    },
+    {
+      "id": "G11-029-G1-Q55",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "55"
+    },
+    {
+      "id": "G11-029-G1-Q56",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "56"
+    },
+    {
+      "id": "G11-029-G1-Q57",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "57"
+    },
+    {
+      "id": "G11-029-G1-Q58",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "58"
+    },
+    {
+      "id": "G11-029-G1-Q59",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "59"
+    },
+    {
+      "id": "G11-029-G1-Q60",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "60"
+    },
+    {
+      "id": "G11-029-G1-Q61",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "61"
+    },
+    {
+      "id": "G11-029-G1-Q62",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "62"
+    },
+    {
+      "id": "G11-029-G1-Q63",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "63"
+    },
+    {
+      "id": "G11-029-G1-Q64",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "64"
+    },
+    {
+      "id": "G11-029-G1-Q65",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "65"
+    },
+    {
+      "id": "G11-029-G1-Q66",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "66"
+    },
+    {
+      "id": "G11-029-G1-Q67",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "67"
+    },
+    {
+      "id": "G11-029-G1-Q68",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "68"
+    },
+    {
+      "id": "G11-029-G1-Q69",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "69"
+    },
+    {
+      "id": "G11-029-G1-Q70",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "70"
+    },
+    {
+      "id": "G11-029-G1-Q71",
+      "book": "G1",
+      "physicalPage": 255,
+      "printedPage": 233,
+      "group": "71"
+    },
+    {
+      "id": "G11-029-G1-Q72",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "72"
+    },
+    {
+      "id": "G11-029-G1-Q73",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "73"
+    },
+    {
+      "id": "G11-029-G1-Q74",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "74"
+    },
+    {
+      "id": "G11-029-G1-Q75",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "75"
+    },
+    {
+      "id": "G11-029-G1-Q76",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "76"
+    },
+    {
+      "id": "G11-029-G1-Q77",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "77"
+    },
+    {
+      "id": "G11-029-G1-Q78",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "78"
+    },
+    {
+      "id": "G11-029-G1-Q79",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "79"
+    },
+    {
+      "id": "G11-029-G1-Q80",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "80"
+    },
+    {
+      "id": "G11-029-G1-Q81",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "81"
+    },
+    {
+      "id": "G11-029-G1-Q82",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "82"
+    },
+    {
+      "id": "G11-029-G1-Q83",
+      "book": "G1",
+      "physicalPage": 256,
+      "printedPage": 234,
+      "group": "83"
+    },
+    {
+      "id": "G11-029-G1-Q84",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "84"
+    },
+    {
+      "id": "G11-029-G1-Q85-shift",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "85-shift"
+    },
+    {
+      "id": "G11-029-G1-Q85-scatter",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "85-scatter"
+    },
+    {
+      "id": "G11-029-G1-Q87",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "87"
+    },
+    {
+      "id": "G11-029-G1-Q88",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "88"
+    },
+    {
+      "id": "G11-029-G1-Q89",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "89"
+    },
+    {
+      "id": "G11-029-G1-Q90",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "90"
+    },
+    {
+      "id": "G11-029-G1-Q91",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "91"
+    },
+    {
+      "id": "G11-029-G1-Q92",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "92"
+    },
+    {
+      "id": "G11-029-G1-Q93",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "93"
+    },
+    {
+      "id": "G11-029-G1-Q94",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "94"
+    },
+    {
+      "id": "G11-029-G1-Q95",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "95"
+    },
+    {
+      "id": "G11-029-G1-Q96",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "96"
+    },
+    {
+      "id": "G11-029-G1-Q97",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "97"
+    },
+    {
+      "id": "G11-029-G1-Q98",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "98"
+    },
+    {
+      "id": "G11-029-G1-Q99",
+      "book": "G1",
+      "physicalPage": 257,
+      "printedPage": 235,
+      "group": "99"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q1",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L1"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q2",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L2"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q3",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L3"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q4",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L4"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q5",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L5"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q6",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L6"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q7",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L7"
+    },
+    {
+      "id": "G11-029-G1-LAB-Q8",
+      "book": "G1",
+      "physicalPage": 259,
+      "printedPage": 237,
+      "group": "L8"
+    }
+  ],
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l04-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "7ac295f7748945c78820c92f9492dbf4c2ed170cfa236e17c61a61a5acdd4b40"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-001",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CONTENT_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SEVEN_NEW_BOUNDED_FAMILIES_AND_FOUR_EXISTING_MATCHED_FAMILIES_REGISTERED; WRITTEN_NOT_RUN",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 2,
+  "nextEligibleLessonOrdinal": 2,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [],
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01",
+  "sourceElementLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-source-elements.json",
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json",
+  "authoredCoverage": {
+    "numberedActions": 77,
+    "instructionalActions": 26,
+    "visualFunctions": 9,
+    "originalWorkedExamples": 56,
+    "activityExamples": 2,
+    "prerequisiteReviewItems": 14,
+    "nativeVisualEntries": 13,
+    "digitalNumberedActions": 53,
+    "teacherReviewLedNumberedActions": 10,
+    "sourceVariantModes": 65,
+    "scope": "Static authoring review; measured runtime metrics reserved for D"
+  },
+  "stageDOutstanding": [
+    "Build and targeted/runtime/visual/Arabic-only routing tests; independent measured coverage confirmation; no Stage D run during A–B–C."
+  ],
+  "authoringEvidence": {
+    "sourceLedgerBlob": "cf11d5b9a9550eff94b47640ae95a7b316e86826",
+    "nativeRichV2Blob": "79d2a74d9699335311660299ebff6409cad17571",
+    "canonicalContentBlob": "c877f9ecef172707799c32f131f63cb35530b0c8",
+    "structuredEngineBlob": "e2727b16940ccb626e12f322a97e603052a9f0ee",
+    "structuredTestsBlob": "11628c4fc0eba20c290a4ef807c7c06f96c61985",
+    "baseCommit": "91a7a190455186fc4b085392807b0891c5ecf827"
+  },
+  "continuationLog": {
+    "StartedUtc": "2026-11-28T20:51Z",
+    "StartedUtcPrecision": "minute; current continuation only",
+    "ClosedUtc": "2026-11-28T21:03:27Z",
+    "DurationSeconds": null,
+    "DesktopCalls": 0,
+    "GitHubCalls": null,
+    "note": "Exact cumulative duration and tool-call count across previous sessions not reconstructed; no invented metrics."
+  }
+}

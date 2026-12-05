@@ -1,0 +1,3139 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-009",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:03",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "معدل التغير والميل",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "READY_FOR_STAGE_D",
+  "objectives": [
+    "إيجاد معدل التغير",
+    "تحديد ميل مستقيم"
+  ],
+  "sections": [
+    {
+      "title": "معدل التغير",
+      "text": "معدل التغير نسبة تغير الكمية التابعة إلى تغير الكمية المستقلة: (y₂−y₁)/(x₂−x₁). حافظ على ترتيب الطرح نفسه في البسط والمقام، واذكر الوحدات في السياق. إذا كانت البيانات غير خطية فالمعدل متوسط على فترة معينة وليس ثابتًا.",
+      "example": "ارتفعت المسافة من 40 إلى 120 m خلال 4 s؛ المعدل 20 m/s."
+    },
+    {
+      "title": "الميل من الإحداثيات والرسم",
+      "text": "ميل المستقيم m=Δy/Δx لأي نقطتين مختلفتين على المستقيم إذا x₂≠x₁. الموجب صاعد من اليسار إلى اليمين، والسالب هابط، والأفقي ميله صفر، والرأسي غير معرف. لا تعتمد على الزاوية البصرية إذا اختلف مقياس المحورين.",
+      "example": "بين (−5,2) و(3,6)، m=4/8=1/2."
+    },
+    {
+      "title": "الميل من المعادلة",
+      "text": "إذا B≠0 في Ax+By=C، اعزل y لتحصل على y=(−A/B)x+C/B؛ الميل −A/B. إذا B=0 فالمستقيم رأسي. يمكن إيجاد إحداثي مجهول بتعويض الميل والنقاط في نسبة الفرقين ثم حل المعادلة.",
+      "example": "5y=9x−35 ⇒ m=9/5."
+    },
+    {
+      "title": "المعدل المتوسط والمقارنة والتنبؤ",
+      "text": "اقرأ قيم الفترة المطلوبة من الجدول أو الرسم. الإشارة تحدد الاتجاه والمقدار يحدد سرعة التغير. التنبؤ خارج المشاهدات يفترض استمرار نموذج التغير ولا يضمن تحقق الواقع. النسبة المئوية المقروءة من محور نسبة تعطي تغيرًا بالنقاط المئوية.",
+      "example": "انخفاض من 86% إلى 72% في ست سنوات يعني −7/3 نقطة مئوية في السنة."
+    },
+    {
+      "title": "تغير ميل القاطع",
+      "text": "في دالة غير خطية مثل f(x)=2x²، ميول القواطع على فترات متساوية ليست ثابتة. بين x وx+1 يكون الميل 4x+2؛ يتغير عندما تتغير الفترة. قارن ذلك بالميل الثابت للمستقيم.",
+      "example": "الميل من x=−2 إلى −1 يساوي −6، ومن 1 إلى 2 يساوي 6."
+    }
+  ],
+  "items": [
+    {
+      "id": "Q1",
+      "sourceElementId": "G11-009-T2-Q1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب معدل التغير من جدول",
+      "prompt": "جدول حركة؛ استعمل القيم بين 2 و10 لحساب معدل التغير.",
+      "answer": "7 m/min",
+      "steps": [
+        "التغير في المخرج 56 والتغير في المدخل 8.",
+        "المعدل 7 m/min."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 0,
+      "points": [
+        [
+          2,
+          14
+        ],
+        [
+          4,
+          28
+        ],
+        [
+          6,
+          42
+        ],
+        [
+          8,
+          56
+        ],
+        [
+          10,
+          70
+        ]
+      ],
+      "nativeVisual": 8
+    },
+    {
+      "id": "Q2",
+      "sourceElementId": "G11-009-T2-Q2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب معدل التغير من جدول",
+      "prompt": "حجم سائل؛ استعمل القيم بين 5 و25 لحساب معدل التغير.",
+      "answer": "18/5 cm³/s",
+      "steps": [
+        "التغير في المخرج 72 والتغير في المدخل 20.",
+        "المعدل 18/5 cm³/s."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 0,
+      "points": [
+        [
+          5,
+          18
+        ],
+        [
+          10,
+          36
+        ],
+        [
+          15,
+          54
+        ],
+        [
+          20,
+          72
+        ],
+        [
+          25,
+          90
+        ]
+      ],
+      "nativeVisual": 9
+    },
+    {
+      "id": "Q3a",
+      "sourceElementId": "G11-009-T2-Q3a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب متوسط من رسم زمني",
+      "prompt": "أوجد معدل تغير مبيعات الكاميرات الرقمية من 2005 إلى 2010.",
+      "answer": "12 ألف/سنة",
+      "steps": [
+        "فرق المبيعات مقسومًا على 5 سنوات."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_compare",
+      "variantMode": 0,
+      "nativeVisual": 10
+    },
+    {
+      "id": "Q3b",
+      "sourceElementId": "G11-009-T2-Q3b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب متوسط من رسم زمني",
+      "prompt": "أوجد معدل تغير مبيعات الكاميرات الفيلمية من 2005 إلى 2010.",
+      "answer": "-6 ألف/سنة",
+      "steps": [
+        "فرق المبيعات مقسومًا على 5 سنوات."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_compare",
+      "variantMode": 0,
+      "nativeVisual": 10
+    },
+    {
+      "id": "Q3c",
+      "sourceElementId": "G11-009-T2-Q3c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تفسير الإشارتين",
+      "prompt": "فسر إشارات المعدلين السابقين.",
+      "answer": "الرقمية تزداد؛ الفيلمية تنخفض.",
+      "steps": [
+        "الموجب ازدياد والسالب انخفاض."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 10
+    },
+    {
+      "id": "Q4",
+      "sourceElementId": "G11-009-T2-Q4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (2,4) و(7,14).",
+      "answer": "2",
+      "steps": [
+        "Δy=10؛ Δx=5.",
+        "m=Δy/Δx=2."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          2,
+          4
+        ],
+        [
+          7,
+          14
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q5",
+      "sourceElementId": "G11-009-T2-Q5",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-2,5) و(4,-7).",
+      "answer": "-2",
+      "steps": [
+        "Δy=-12؛ Δx=6.",
+        "m=Δy/Δx=-2."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -2,
+          5
+        ],
+        [
+          4,
+          -7
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q6",
+      "sourceElementId": "G11-009-T2-Q6",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-3,-6) و(-8,9).",
+      "answer": "-3",
+      "steps": [
+        "Δy=15؛ Δx=-5.",
+        "m=Δy/Δx=-3."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -3,
+          -6
+        ],
+        [
+          -8,
+          9
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q7",
+      "sourceElementId": "G11-009-T2-Q7",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "2/3",
+      "steps": [
+        "Δy=16؛ Δx=24.",
+        "m=Δy/Δx=2/3."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          0,
+          18
+        ],
+        [
+          24,
+          34
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 11
+    },
+    {
+      "id": "Q8",
+      "sourceElementId": "G11-009-T2-Q8",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "5",
+      "steps": [
+        "Δy=40؛ Δx=8.",
+        "m=Δy/Δx=5."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          0,
+          6
+        ],
+        [
+          8,
+          46
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 12
+    },
+    {
+      "id": "Q9",
+      "sourceElementId": "G11-009-T2-Q9",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب معدل التغير من جدول",
+      "prompt": "ارتفاع نبتة؛ استعمل القيم بين 3 و15 لحساب معدل التغير.",
+      "answer": "6 mm/day",
+      "steps": [
+        "التغير في المخرج 72 والتغير في المدخل 12.",
+        "المعدل 6 mm/day."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 0,
+      "points": [
+        [
+          3,
+          18
+        ],
+        [
+          6,
+          36
+        ],
+        [
+          9,
+          54
+        ],
+        [
+          12,
+          72
+        ],
+        [
+          15,
+          90
+        ]
+      ],
+      "nativeVisual": 13
+    },
+    {
+      "id": "Q10",
+      "sourceElementId": "G11-009-T2-Q10",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 92,
+          "printedPage": 291,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 101,
+          "printedPage": 79,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب معدل التغير من جدول",
+      "prompt": "تكلفة كمية؛ استعمل القيم بين 12 و60 لحساب معدل التغير.",
+      "answer": "3/4 AED/kg",
+      "steps": [
+        "التغير في المخرج 36 والتغير في المدخل 48.",
+        "المعدل 3/4 AED/kg."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 0,
+      "points": [
+        [
+          12,
+          9
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          36,
+          27
+        ],
+        [
+          48,
+          36
+        ],
+        [
+          60,
+          45
+        ]
+      ],
+      "nativeVisual": 14
+    },
+    {
+      "id": "Q11a",
+      "sourceElementId": "G11-009-T2-Q11a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "معدل متوسط بين قراءتين",
+      "prompt": "من الجدول أوجد معدل التغير من الساعة 0 إلى 12.",
+      "answer": "1/20 °C/h",
+      "steps": [
+        "اقرأ درجتي الحرارة الصحيحتين؛ فرق الزمن بالساعات.",
+        "قسّم فرق الحرارة على فرق الزمن."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 1,
+      "nativeVisual": 15
+    },
+    {
+      "id": "Q11b",
+      "sourceElementId": "G11-009-T2-Q11b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "معدل متوسط بين قراءتين",
+      "prompt": "من الجدول أوجد معدل التغير من الساعة 24 إلى 60.",
+      "answer": "-1/20 °C/h",
+      "steps": [
+        "اقرأ درجتي الحرارة الصحيحتين؛ فرق الزمن بالساعات.",
+        "قسّم فرق الحرارة على فرق الزمن."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 1,
+      "nativeVisual": 15
+    },
+    {
+      "id": "Q11c",
+      "sourceElementId": "G11-009-T2-Q11c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "مقارنة معدلات فترات متساوية",
+      "prompt": "في أي فترة 12 ساعة كان مقدار التغير في الساعة أكبر؟",
+      "answer": "24–36 h؛ |−0.9/12|=0.075 °C/h",
+      "steps": [
+        "قارن القيم المطلقة للفروق: 0.6،0.6،0.9،0.6،0.3. أكبر معدل موجب هو 0.05 في الفترتين الأوليين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_compare",
+      "variantMode": 2,
+      "nativeVisual": 15
+    },
+    {
+      "id": "Q12",
+      "sourceElementId": "G11-009-T2-Q12",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-3,10) و(6,4).",
+      "answer": "-2/3",
+      "steps": [
+        "Δy=-6؛ Δx=9.",
+        "m=Δy/Δx=-2/3."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -3,
+          10
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q13",
+      "sourceElementId": "G11-009-T2-Q13",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-8,-10) و(7,5).",
+      "answer": "1",
+      "steps": [
+        "Δy=15؛ Δx=15.",
+        "m=Δy/Δx=1."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          -8,
+          -10
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q14",
+      "sourceElementId": "G11-009-T2-Q14",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-2.5,4.5) و(5.5,7).",
+      "answer": "5/16",
+      "steps": [
+        "Δy=2.5؛ Δx=8.",
+        "m=Δy/Δx=5/16."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 1,
+      "points": [
+        [
+          -2.5,
+          4.5
+        ],
+        [
+          5.5,
+          7
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q15",
+      "sourceElementId": "G11-009-T2-Q15",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-5.5,8.5) و(-1.5,1.5).",
+      "answer": "-7/4",
+      "steps": [
+        "Δy=-7؛ Δx=4.",
+        "m=Δy/Δx=-7/4."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -5.5,
+          8.5
+        ],
+        [
+          -1.5,
+          1.5
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q16",
+      "sourceElementId": "G11-009-T2-Q16",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-9,-1.5) و(-3,6).",
+      "answer": "5/4",
+      "steps": [
+        "Δy=7.5؛ Δx=6.",
+        "m=Δy/Δx=5/4."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 1,
+      "points": [
+        [
+          -9,
+          -1.5
+        ],
+        [
+          -3,
+          6
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q17",
+      "sourceElementId": "G11-009-T2-Q17",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-7,-3) و(-1.5,6.5).",
+      "answer": "19/11",
+      "steps": [
+        "Δy=9.5؛ Δx=5.5.",
+        "m=Δy/Δx=19/11."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 1,
+      "points": [
+        [
+          -7,
+          -3
+        ],
+        [
+          -1.5,
+          6.5
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "Q18",
+      "sourceElementId": "G11-009-T2-Q18",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "2",
+      "steps": [
+        "Δy=32؛ Δx=16.",
+        "m=Δy/Δx=2."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          0,
+          4
+        ],
+        [
+          16,
+          36
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 16
+    },
+    {
+      "id": "Q19",
+      "sourceElementId": "G11-009-T2-Q19",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "4",
+      "steps": [
+        "Δy=32؛ Δx=8.",
+        "m=Δy/Δx=4."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          0,
+          6
+        ],
+        [
+          8,
+          38
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 17
+    },
+    {
+      "id": "Q20",
+      "sourceElementId": "G11-009-T2-Q20",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "-5",
+      "steps": [
+        "Δy=-30؛ Δx=6.",
+        "m=Δy/Δx=-5."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          2,
+          28
+        ],
+        [
+          8,
+          -2
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 18
+    },
+    {
+      "id": "Q21",
+      "sourceElementId": "G11-009-T2-Q21",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "-5/4",
+      "steps": [
+        "Δy=-10؛ Δx=8.",
+        "m=Δy/Δx=-5/4."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          0,
+          20
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 19
+    },
+    {
+      "id": "Q22a",
+      "sourceElementId": "G11-009-T2-Q22a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمثيل بيانات",
+      "prompt": "ارسم الارتفاع بدلالة الزمن من الجدول.",
+      "answer": "تناقص إلى 0 عند 4 s ثم ثبات.",
+      "steps": [
+        "مثل النقاط بالترتيب؛ في النموذج المستمر صلها."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        20,
+        21
+      ]
+    },
+    {
+      "id": "Q22b",
+      "sourceElementId": "G11-009-T2-Q22b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "معدل متوسط على فترة زمنية",
+      "prompt": "أوجد معدل تغير الارتفاع من 1 إلى 3 ثانية.",
+      "answer": "-25 m/s",
+      "steps": [
+        "اقرأ الارتفاعين؛ اطرح ثم اقسم على فرق الزمن."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 2,
+      "nativeVisual": 21
+    },
+    {
+      "id": "Q22c",
+      "sourceElementId": "G11-009-T2-Q22c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "معدل متوسط على فترة زمنية",
+      "prompt": "أوجد معدل تغير الارتفاع من 0 إلى 5 ثانية.",
+      "answer": "-20 m/s",
+      "steps": [
+        "اقرأ الارتفاعين؛ اطرح ثم اقسم على فرق الزمن."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 2,
+      "nativeVisual": 21
+    },
+    {
+      "id": "Q22d",
+      "sourceElementId": "G11-009-T2-Q22d",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تفسير معدل التغير",
+      "prompt": "ما اسم معدل تغير الارتفاع بالنسبة للزمن هنا؟",
+      "answer": "السرعة الرأسية المتوسطة؛ الإشارة السالبة تعني الاتجاه إلى الأسفل.",
+      "steps": [
+        "وحدة المعدل m/s."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q23",
+      "sourceElementId": "G11-009-T2-Q23",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد الميل من معادلة",
+      "prompt": "أوجد معدل التغير لـ 5y=9x−35.",
+      "answer": "9/5",
+      "steps": [
+        "في Ax+By=C يكون الميل −A/B=9/5."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_equation",
+      "variantMode": 0,
+      "coefficients": [
+        -9,
+        5
+      ]
+    },
+    {
+      "id": "Q24",
+      "sourceElementId": "G11-009-T2-Q24",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد الميل من معادلة",
+      "prompt": "أوجد معدل التغير لـ −3y−15x=39.",
+      "answer": "-5",
+      "steps": [
+        "في Ax+By=C يكون الميل −A/B=-5."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_equation",
+      "variantMode": 0,
+      "coefficients": [
+        -15,
+        -3
+      ]
+    },
+    {
+      "id": "Q25",
+      "sourceElementId": "G11-009-T2-Q25",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد الميل من معادلة",
+      "prompt": "أوجد معدل التغير لـ 10x−5y+7=17.",
+      "answer": "2",
+      "steps": [
+        "في Ax+By=C يكون الميل −A/B=2."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_equation",
+      "variantMode": 0,
+      "coefficients": [
+        10,
+        -5
+      ]
+    },
+    {
+      "id": "Q26",
+      "sourceElementId": "G11-009-T2-Q26",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد الميل من معادلة",
+      "prompt": "أوجد معدل التغير لـ 18x+72y=108.",
+      "answer": "-1/4",
+      "steps": [
+        "في Ax+By=C يكون الميل −A/B=-1/4."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_equation",
+      "variantMode": 0,
+      "coefficients": [
+        18,
+        72
+      ]
+    },
+    {
+      "id": "Q27",
+      "sourceElementId": "G11-009-T2-Q27",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد الميل من معادلة",
+      "prompt": "أوجد معدل التغير لـ (2/3)x−(3/5)y=12.",
+      "answer": "10/9",
+      "steps": [
+        "في Ax+By=C يكون الميل −A/B=10/9."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_equation",
+      "variantMode": 1,
+      "coefficients": [
+        10,
+        -9
+      ]
+    },
+    {
+      "id": "Q28",
+      "sourceElementId": "G11-009-T2-Q28",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 93,
+          "printedPage": 292,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 102,
+          "printedPage": 80,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد الميل من معادلة",
+      "prompt": "أوجد معدل التغير لـ y/5+3x/7=21.",
+      "answer": "-15/7",
+      "steps": [
+        "في Ax+By=C يكون الميل −A/B=-15/7."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_equation",
+      "variantMode": 1,
+      "coefficients": [
+        15,
+        7
+      ]
+    },
+    {
+      "id": "Q29",
+      "sourceElementId": "G11-009-T2-Q29",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "ميل وجه هرم",
+      "prompt": "لهرم مربع منتظم ارتفاع 24 cm وطول ضلع قاعدة 16 cm. أوجد مقدار ميل الوجه عن القاعدة في المقطع العمودي.",
+      "answer": "3",
+      "steps": [
+        "الامتداد الأفقي نصف ضلع القاعدة=8 cm.",
+        "الميل=24/8=3."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_geometry",
+      "variantMode": 0,
+      "nativeVisual": 22
+    },
+    {
+      "id": "Q30a",
+      "sourceElementId": "G11-009-T2-Q30a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "معدل نمو متوسط",
+      "prompt": "ازداد قياس كائن بحري من 3 in سنة 2009 إلى 11 in سنة 2013. أوجد معدل التغير.",
+      "answer": "2 in/year",
+      "steps": [
+        "(11−3)/4=2."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 0,
+      "nativeVisual": 23
+    },
+    {
+      "id": "Q30b",
+      "sourceElementId": "G11-009-T2-Q30b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استقراء نموذج خطي",
+      "prompt": "إذا استمر معدل التغير السابق، قدّر القياس سنة 2015.",
+      "answer": "15 in",
+      "steps": [
+        "11+2×2=15؛ تقدير مشروط باستمرار النموذج."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_geometry",
+      "variantMode": 1,
+      "nativeVisual": 23
+    },
+    {
+      "id": "Q31",
+      "sourceElementId": "G11-009-T2-Q31",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد إحداثي مجهول من الميل",
+      "prompt": "ميل المستقيم بين (7,r) و(2,4) يساوي 2؛ أوجد r.",
+      "answer": "14",
+      "steps": [
+        "(r−4)/5=2؛ r=14."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.missing_coordinate",
+      "variantMode": 0
+    },
+    {
+      "id": "Q32",
+      "sourceElementId": "G11-009-T2-Q32",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد إحداثي مجهول من الميل",
+      "prompt": "ميل المستقيم بين (9,2) و(3,r) يساوي 1/3؛ أوجد r.",
+      "answer": "0",
+      "steps": [
+        "(r−2)/(3−9)=1/3؛ r=0."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.missing_coordinate",
+      "variantMode": 0
+    },
+    {
+      "id": "Q33",
+      "sourceElementId": "G11-009-T2-Q33",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد إحداثي مجهول من الميل",
+      "prompt": "ميل المستقيم بين (11,r) و(5,−4) يساوي 5/3؛ أوجد r.",
+      "answer": "6",
+      "steps": [
+        "(r+4)/6=5/3؛ r=6."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.missing_coordinate",
+      "variantMode": 0
+    },
+    {
+      "id": "Q34",
+      "sourceElementId": "G11-009-T2-Q34",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إيجاد إحداثي مجهول من الميل",
+      "prompt": "ميل المستقيم بين (9,−3) و(r,−9) يساوي −3؛ أوجد r.",
+      "answer": "11",
+      "steps": [
+        "−6/(r−9)=−3؛ r=11."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.missing_coordinate",
+      "variantMode": 1
+    },
+    {
+      "id": "Q35a",
+      "sourceElementId": "G11-009-T2-Q35a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "رسم دالة تربيعية",
+      "prompt": "ارسم f(x)=2x².",
+      "answer": "قطع مكافئ رأسه الأصل.",
+      "steps": [
+        "احسب القيم المتناظرة وارسم منحنى."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 24
+    },
+    {
+      "id": "Q35b",
+      "sourceElementId": "G11-009-T2-Q35b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب الميل بين أزواج متتالية",
+      "prompt": "أكمل قيم f(x)=2x² عند x=−4…4، ثم أوجد ميول القواطع المتتالية.",
+      "answer": "−14،−10،−6،−2،2،6،10،14",
+      "steps": [
+        "فرق x=1؛ اطرح المخرجات المتتابعة."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.quadratic_rate",
+      "variantMode": 1,
+      "nativeVisual": 25,
+      "additionalActions": [
+        "إكمال صف قيم الدالة",
+        "إكمال صف الميول المتتابعة"
+      ]
+    },
+    {
+      "id": "Q35c",
+      "sourceElementId": "G11-009-T2-Q35c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تعميم تغير الميل",
+      "prompt": "كيف يتغير معدل تغير f(x)=2x² بين مدخلات صحيحة متتالية؟",
+      "answer": "يزداد بمقدار 4 كل مرة؛ ليس ثابتًا.",
+      "steps": [
+        "من x إلى x+1: 2((x+1)²−x²)=4x+2."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        24,
+        25
+      ]
+    },
+    {
+      "id": "Q36",
+      "sourceElementId": "G11-009-T2-Q36",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نقد حلين",
+      "prompt": "للنقطتين (3,2),(7,10) قال طالب إن الميل 8/4، وقال آخر 4/8. أيهما صحيح؟",
+      "answer": "الأول؛ الميل 2.",
+      "steps": [
+        "التغير الرأسي 8 والأفقي 4؛ الثاني قلب النسبة."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q37",
+      "sourceElementId": "G11-009-T2-Q37",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إحداثي على مستقيم",
+      "prompt": "يمر مستقيم بـ(1,2),(4,8)، أوجد y عند x=10.",
+      "answer": "20",
+      "steps": [
+        "الميل 6/3=2؛ زيادة x من 4 إلى 10 ترفع y بمقدار 12."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.missing_coordinate",
+      "variantMode": 2
+    },
+    {
+      "id": "Q38",
+      "sourceElementId": "G11-009-T2-Q38",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمثيلات معدل التغير",
+      "prompt": "اذكر طرقًا لتمثيل التغير رياضيًا.",
+      "answer": "جدول، رسم بياني، معادلة، أزواج مرتبة ووصف لفظي.",
+      "steps": [
+        "اربط كل تمثيل بفرق المدخل والمخرج."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q39",
+      "sourceElementId": "G11-009-T2-Q39",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استثناء الميل الرأسي",
+      "prompt": "هل ميل كل مستقيم عدد حقيقي دائمًا؟",
+      "answer": "أحيانًا؛ المستقيم الرأسي غير معرف الميل.",
+      "steps": [
+        "إذا Δx=0 فلا يجوز القسمة."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q40a",
+      "sourceElementId": "G11-009-T2-Q40a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "شرح طريقة إيجاد معدل التغير",
+      "prompt": "صف طريقة حساب المعدل من جدول قيم.",
+      "answer": "اختر صفين متمايزين واقسم فرق المخرجات على فرق المدخلات.",
+      "steps": [
+        "اختر صفين متمايزين واقسم فرق المخرجات على فرق المدخلات."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q40b",
+      "sourceElementId": "G11-009-T2-Q40b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "شرح طريقة إيجاد معدل التغير",
+      "prompt": "صف طريقة حساب المعدل من تمثيل بياني.",
+      "answer": "اختر نقطتين واضبط وحدات المحورين ثم احسب Δy/Δx.",
+      "steps": [
+        "اختر نقطتين واضبط وحدات المحورين ثم احسب Δy/Δx."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q40c",
+      "sourceElementId": "G11-009-T2-Q40c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 94,
+          "printedPage": 293,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 103,
+          "printedPage": 81,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "شرح طريقة إيجاد معدل التغير",
+      "prompt": "صف طريقة حساب المعدل من معادلة.",
+      "answer": "اعزل y؛ معامل x هو الميل إن أمكن؛ الرأسي غير معرف.",
+      "steps": [
+        "اعزل y؛ معامل x هو الميل إن أمكن؛ الرأسي غير معرف."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q41",
+      "sourceElementId": "G11-009-T2-Q41",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "2",
+      "steps": [
+        "Δy=8؛ Δx=4.",
+        "m=Δy/Δx=2."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null,
+      "points": [
+        [
+          0,
+          -5
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 26
+    },
+    {
+      "id": "Q42",
+      "sourceElementId": "G11-009-T2-Q42",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "في الشكل مربعان داخليان مساحتاهما 9 و36؛ أوجد مجموع محيطي المستطيلين المظَللين.",
+      "answer": "36",
+      "steps": [
+        "ضلعاهما 3 و6؛ كل محيط 18."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 27
+    },
+    {
+      "id": "Q43",
+      "sourceElementId": "G11-009-T2-Q43",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "ABC قائم عند B، AC=20 و∠A=60°، BD عمودي على AC. أوجد BD.",
+      "answer": "5√3",
+      "steps": [
+        "AB=20cos60=10؛ BD=10sin60=5√3."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 28
+    },
+    {
+      "id": "Q44",
+      "sourceElementId": "G11-009-T2-Q44",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "من الجدول، أي استنتاج تدعمه القراءات الأربع: تكلفة كل kg أكبر من 1 AED أم أقل؟",
+      "answer": "أكبر من 1 AED في كل قراءة معطاة.",
+      "steps": [
+        "النسب 2.2،1.8،1.7،1.6؛ لا نعمم خارج البيانات بلا نموذج."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 29
+    },
+    {
+      "id": "Q45",
+      "sourceElementId": "G11-009-T2-Q45",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "7y−9x=23؛ هل خطية؟",
+      "answer": "نعم",
+      "steps": [
+        "الدرجة الأولى."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q46",
+      "sourceElementId": "G11-009-T2-Q46",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "5x²=3y−8؛ هل خطية؟",
+      "answer": "لا",
+      "steps": [
+        "حد تربيعي."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q47",
+      "sourceElementId": "G11-009-T2-Q47",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "20=3xy+5؛ هل خطية؟",
+      "answer": "لا",
+      "steps": [
+        "ضرب متغيرين."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q48",
+      "sourceElementId": "G11-009-T2-Q48",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "f(x)=−6x+7؛ أوجد f(−8).",
+      "answer": "55",
+      "steps": [
+        "48+7=55."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q49",
+      "sourceElementId": "G11-009-T2-Q49",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "g(x)=−2x²+3؛ أوجد g(−5).",
+      "answer": "−47",
+      "steps": [
+        "−50+3=−47."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q50",
+      "sourceElementId": "G11-009-T2-Q50",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "h(x)=3x²−8x؛ أوجد h(10).",
+      "answer": "220",
+      "steps": [
+        "300−80=220."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q51",
+      "sourceElementId": "G11-009-T2-Q51",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "سباق 9 متسابقين؛ كم ترتيبًا ممكنًا للمراكز الثلاثة الأولى؟",
+      "answer": "504",
+      "steps": [
+        "9×8×7."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q52",
+      "sourceElementId": "G11-009-T2-Q52",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "ربع النقطة (−5,−7)",
+      "answer": "الثالث",
+      "steps": [
+        "كلا الإحداثيين سالب."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q53",
+      "sourceElementId": "G11-009-T2-Q53",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "ربع النقطة (−3,5)",
+      "answer": "الثاني",
+      "steps": [
+        "x سالب وy موجب."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q54",
+      "sourceElementId": "G11-009-T2-Q54",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "ربع النقطة (4,−2)",
+      "answer": "الرابع",
+      "steps": [
+        "x موجب وy سالب."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q55",
+      "sourceElementId": "G11-009-T2-Q55",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "10=3m−5",
+      "answer": "m=5",
+      "steps": [
+        "3m=15."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q56",
+      "sourceElementId": "G11-009-T2-Q56",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "−5=4(6)+b",
+      "answer": "b=−29",
+      "steps": [
+        "اطرح 24."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q57",
+      "sourceElementId": "G11-009-T2-Q57",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة أو تدريب انتقالي",
+      "prompt": "−4=−2x+8",
+      "answer": "x=6",
+      "steps": [
+        "−12=−2x."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    }
+  ],
+  "guidedExamples": [
+    {
+      "id": "EX1",
+      "sourceElementId": "G11-009-T2-EX1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 89,
+          "printedPage": 288,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 98,
+          "printedPage": 76,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب معدل التغير من جدول",
+      "prompt": "درجة حرارة محلول تجريبي مع الزمن بالدقائق؛ استعمل القيم بين 2 و5 لحساب معدل التغير.",
+      "answer": "-11/5 °C/min",
+      "steps": [
+        "التغير في المخرج -6.6 والتغير في المدخل 3.",
+        "المعدل -11/5 °C/min."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_table",
+      "variantMode": 1,
+      "points": [
+        [
+          0,
+          142
+        ],
+        [
+          2,
+          137.6
+        ],
+        [
+          5,
+          131
+        ],
+        [
+          8,
+          124.4
+        ],
+        [
+          12,
+          115.6
+        ]
+      ],
+      "nativeVisual": 1
+    },
+    {
+      "id": "G1",
+      "sourceElementId": "G11-009-T2-G1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 89,
+          "printedPage": 288,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 98,
+          "printedPage": 76,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "40",
+      "steps": [
+        "Δy=160؛ Δx=4.",
+        "m=Δy/Δx=40."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          2,
+          80
+        ],
+        [
+          6,
+          240
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 2
+    },
+    {
+      "id": "EX2A",
+      "sourceElementId": "G11-009-T2-EX2A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 90,
+          "printedPage": 289,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 99,
+          "printedPage": 77,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "معدل تغير متوسط لنسبة مئوية",
+      "prompt": "من الرسم، احسب معدل تغير نسبة الأقراص من 2002 إلى 2008.",
+      "answer": "-7/3 نقطة مئوية/سنة",
+      "steps": [
+        "اطرح النسبتين واقسم على فرق السنوات.",
+        "الإشارة تبين اتجاه التغير."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_compare",
+      "variantMode": 0,
+      "nativeVisual": 3
+    },
+    {
+      "id": "EX2B",
+      "sourceElementId": "G11-009-T2-EX2B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 90,
+          "printedPage": 289,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 99,
+          "printedPage": 77,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "معدل تغير متوسط لنسبة مئوية",
+      "prompt": "من الرسم، احسب معدل تغير نسبة التنزيلات من 2002 إلى 2008.",
+      "answer": "5/2 نقطة مئوية/سنة",
+      "steps": [
+        "اطرح النسبتين واقسم على فرق السنوات.",
+        "الإشارة تبين اتجاه التغير."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_compare",
+      "variantMode": 0,
+      "nativeVisual": 3
+    },
+    {
+      "id": "G2",
+      "sourceElementId": "G11-009-T2-G2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 90,
+          "printedPage": 289,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 99,
+          "printedPage": 77,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "مقارنة معدلَي تغير",
+      "prompt": "جامعة أ: 22000 طلب سنة 2003 و29200 سنة 2011. جامعة ب: 35000 ثم 36600. أوجد معدلي التغير.",
+      "answer": "900 و200 طلب/سنة",
+      "steps": [
+        "الفترة 8 سنوات.",
+        "(29200−22000)/8=900؛ (36600−35000)/8=200."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.rate_compare",
+      "variantMode": 1
+    },
+    {
+      "id": "EX3",
+      "sourceElementId": "G11-009-T2-EX3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 91,
+          "printedPage": 290,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 100,
+          "printedPage": 78,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-5,2) و(3,6).",
+      "answer": "1/2",
+      "steps": [
+        "Δy=4؛ Δx=8.",
+        "m=Δy/Δx=1/2."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          -5,
+          2
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "G3A",
+      "sourceElementId": "G11-009-T2-G3A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 91,
+          "printedPage": 290,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 100,
+          "printedPage": 78,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (2,-4) و(5,8).",
+      "answer": "4",
+      "steps": [
+        "Δy=12؛ Δx=3.",
+        "m=Δy/Δx=4."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          2,
+          -4
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "G3B",
+      "sourceElementId": "G11-009-T2-G3B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 91,
+          "printedPage": 290,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 100,
+          "printedPage": 78,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "أوجد ميل المستقيم المار بالنقطتين (-7,12) و(25,-8).",
+      "answer": "-5/8",
+      "steps": [
+        "Δy=-20؛ Δx=32.",
+        "m=Δy/Δx=-5/8."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -7,
+          12
+        ],
+        [
+          25,
+          -8
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل."
+    },
+    {
+      "id": "EX4",
+      "sourceElementId": "G11-009-T2-EX4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 91,
+          "printedPage": 290,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 100,
+          "printedPage": 78,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "-4/3",
+      "steps": [
+        "Δy=-4؛ Δx=3.",
+        "m=Δy/Δx=-4/3."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -3,
+          0
+        ],
+        [
+          0,
+          -4
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 4
+    },
+    {
+      "id": "G4A",
+      "sourceElementId": "G11-009-T2-G4A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 91,
+          "printedPage": 290,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 100,
+          "printedPage": 78,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "1/2",
+      "steps": [
+        "Δy=6؛ Δx=12.",
+        "m=Δy/Δx=1/2."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 0,
+      "points": [
+        [
+          -6,
+          -2
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 5
+    },
+    {
+      "id": "G4B",
+      "sourceElementId": "G11-009-T2-G4B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 91,
+          "printedPage": 290,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 100,
+          "printedPage": 78,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "-4",
+      "steps": [
+        "Δy=-12؛ Δx=3.",
+        "m=Δy/Δx=-4."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -2,
+          7
+        ],
+        [
+          1,
+          -5
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 6
+    },
+    {
+      "id": "COOLDOWN",
+      "sourceElementId": "G11-009-T2-COOLDOWN",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 95,
+          "printedPage": 294,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 104,
+          "printedPage": 82,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب الميل أو معدل التغير",
+      "prompt": "استعمل النقطتين المميزتين على الرسم وأوجد معدل التغير.",
+      "answer": "-2",
+      "steps": [
+        "Δy=-12؛ Δx=6.",
+        "m=Δy/Δx=-2."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l03.slope_points",
+      "variantMode": 4,
+      "points": [
+        [
+          -1,
+          3
+        ],
+        [
+          5,
+          -9
+        ]
+      ],
+      "check": "تبديل ترتيب النقطتين يبدل إشارتَي الفرقين معًا ولا يغير الميل.",
+      "nativeVisual": 30
+    }
+  ],
+  "sourceBodyPages": [
+    {
+      "book": "T2",
+      "physical": "89–95",
+      "printed": "288–294"
+    },
+    {
+      "book": "G1",
+      "physical": "98–104",
+      "printed": "76–82"
+    }
+  ],
+  "sourceElementDenominatorVerified": true,
+  "sourceReviewNotes": [
+    "T2 pp.89–95 (printed 288–294) and G1 pp.98–104 (printed 76–82) visually inspected from attachments. Paired source functions match; G1 pyramid example contains an approximate answer, not an additional skill.",
+    "Original tables, graphs, numeric variants and fictional instrument data; review and transfer are separate from lesson mastery."
+  ],
+  "nativeWorkedExampleCount": 41,
+  "nativeVisualCount": 31,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "canonicalBodySha256": "ead4f61cfc9c37cbcb1ce3814a7ed1bc3f40b58d12ffcd721f710dbca8463f33"
+}

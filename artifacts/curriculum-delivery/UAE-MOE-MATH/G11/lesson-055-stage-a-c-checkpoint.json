@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:07",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G3",
+      "file": "03 عام.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+      "sha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+      "edition": "2019–2020",
+      "start": 127,
+      "count": 7,
+      "printedStart": 683,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW_127_133_166_169"
+    },
+    {
+      "book": "G5",
+      "file": "الوحده 10 عام.pdf",
+      "location": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+      "sha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+      "edition": "edition pending cover review",
+      "start": 38,
+      "count": 7,
+      "printedStart": 731,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW_38_44_77_80"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic pathway and no fallback, visual rendering, no answer leakage and learner workflows.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original cooldowns retained. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-055",
+  "stageA": "DIRECT_BODY_Q1_55_AND_RELATED_REVIEW_RECONCILED; INDEXED_MID_REVIEW_OWNERSHIP",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "21_CANDIDATE_FAMILIES; 160_BOUNDED_COMPANIONS; 4_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 1,
+    "sourceParentLocationsRecorded": 152,
+    "sourceLearningActionsRecorded": 164,
+    "candidateExactCompanionActions": 160,
+    "explicitTeacherReviewActions": 4,
+    "nativeWorkedExamples": 79,
+    "nativeVisualEntries": 75,
+    "instructionalConceptCrosswalkEntries": 12,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "G3 PDF127–133 and G5 PDF38–44 directly inspected. Body Q1–55 including mixed review, all E/G items, mid Q15–21, study E7/Q34–39, test Q22 represented by original Arabic equivalents and skill-specific contracts. Mid Q1–3 owned by 052; Q4–9 by 056; Q10–14 by 057. Remaining independent source and runtime audit belongs to Stage D.",
+  "firstIncompleteLessonOrdinal": 56,
+  "nextEligibleLessonOrdinal": 56,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l07-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-055-source-evidence.md",
+    "canonicalBodySha256": "2c103b41e703a4dc1ff813f867c1a5da5c6c11454399803205dd52f220461a18",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson055CosineRuleTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-04T13:09:57.352543+00:00",
+  "endUtc": "2026-12-04T13:17:43.475746+00:00",
+  "timingNote": "Authoring script start/end only; local source reading preceded script."
+}

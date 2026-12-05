@@ -1,0 +1,12 @@
+# G11-003 — حل المعادلات — A/B/C authoring evidence
+
+Direct visual inspection of T2 `02.pdf` physical pp.31–38 (printed 230–237) and G1 `العام01.pdf` physical pp.40–47 (printed 18–25); rechecked file digests 9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb and 57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac. The immediately following pages are a separate mid-unit test, not lesson 003. Corresponding content reviewed in both Arabic editions. No textbook artwork or extended publisher text embedded.
+
+- 82 numbered questions / 88 atomic numbered actions; 42 instructional actions (including mathematical-practice box); 13 visual source functions.
+- 108 native worked examples (88 item counterparts, 10 teaching examples, 10 additional guided examples); 13 original visual entries. Native Arabic canonical body digest: ca939400d75669f2062b6035f671cdaa57ed8c285b129bb9b80bd3f1532b14bb.
+- 10 new bounded exact families and two existing exact affine families with scoped Arabic prompts; signed rational/decimal and multi-step equations, reciprocal variable with nonzero domain, equality property, contextual quantities and pairs, related expressions, full symbolic expression translation, literal formula verification via exact bounded Laurent coefficient arithmetic and substitution into the original equation, both distance-formula branches, and absolute-distance table.
+- Numbered routes: 30 digital-only, 29 digital+teacher review, 13 teacher-only, 4 standardized transfer, 12 cumulative review, total 88. The latter 16 native worked solutions remain separate from this lesson's mastery. 42 Arabic rubrics authored for open language, reasoning, written verification, graphing and constraints. No runtime mastery result claimed.
+- Source variant decisions: Q29 baseball/football contexts share an affine model; Q44 uses neutral workshop quantities; Q60 models teams meeting; Q63 includes both square-root branches and real-domain restrictions; Q65 includes contradiction and identity, not merely a unique solution.
+- Static review verified unique source IDs and native counterpart links, all 42 instructional and 13 visual IDs. Written positive/negative, boundary, exact rational, Arabic/Western digits, fixed seed, no stored answer, exact source identity/pathway and visual alignment fixtures. No manual Stage D, full build, CI, deployment, legacy recovery, or Desktop Commander.
+
+Authoring parent: 87317ab4fb548aa16b51b291402d5fcfbb03fb9a.

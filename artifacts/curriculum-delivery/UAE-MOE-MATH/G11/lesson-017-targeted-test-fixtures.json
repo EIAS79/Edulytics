@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-017",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:01",
+  "goldens": [
+    {
+      "family": "uae.g11.unified.u03.l01.system_solution",
+      "equations": [
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          1,
+          -2,
+          1
+        ]
+      ],
+      "answer": "17/7,5/7"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_classification",
+      "equations": [
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          4,
+          6,
+          14
+        ]
+      ],
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_classification",
+      "equations": [
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          4,
+          6,
+          15
+        ]
+      ],
+      "answer": "0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_approximate",
+      "equations": [
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          1,
+          -2,
+          1
+        ]
+      ],
+      "answer": "2.43,0.71"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_membership",
+      "equations": [
+        [
+          2,
+          3,
+          8
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          6
+        ]
+      ],
+      "point": [
+        1,
+        2
+      ],
+      "answer": "1,1,0,0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_break_even",
+      "cost": [
+        410,
+        45
+      ],
+      "revenue": [
+        -80,
+        61
+      ],
+      "units": 50,
+      "answer": "245/8,31,310"
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_parameter",
+      "parameter": 5,
+      "answer": "-5,5,0"
+    }
+  ],
+  "negativeAndBoundaryCases": [
+    "zero denominator",
+    "dependent and inconsistent lines",
+    "vertical/horizontal",
+    "reversed coordinates",
+    "rounded wrong hundredth",
+    "nonminimal integer threshold",
+    "zero unknown coefficient",
+    "three pairwise intersections without common solution",
+    "Arabic/WesternDigits",
+    "NoAnswerLeak",
+    "WrongPathway",
+    "EnglishFallbackRejected",
+    "ExactSourceLessonIdentity"
+  ],
+  "visualAlignment": [
+    {
+      "sourceItem": "GT-G2A",
+      "lines": [
+        [
+          4,
+          2,
+          9
+        ],
+        [
+          -2,
+          2,
+          0
+        ]
+      ],
+      "intersection": [
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "sourceItem": "GT-G2B",
+      "lines": [
+        [
+          4,
+          -3,
+          10
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "intersection": [
+        1.3,
+        -1.6
+      ]
+    },
+    {
+      "sourceItem": "GT-Q75",
+      "lines": [
+        [
+          1,
+          3,
+          11
+        ],
+        [
+          -2,
+          1,
+          -1
+        ],
+        [
+          4,
+          1,
+          17
+        ]
+      ],
+      "commonIntersection": null
+    },
+    {
+      "sourceItem": "GT-EX4",
+      "intersection": [
+        30.625,
+        1788.125
+      ],
+      "minimumInteger": 31
+    }
+  ],
+  "fixedSeed": [
+    20261130,
+    20261131,
+    20261132,
+    20261133
+  ],
+  "testsRun": "WRITTEN_NOT_RUN"
+}

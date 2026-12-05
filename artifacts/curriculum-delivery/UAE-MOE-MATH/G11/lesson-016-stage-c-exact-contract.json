@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-016",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:10",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l10.linear_boundary",
+    "uae.g11.unified.u02.l10.absolute_boundary",
+    "uae.g11.unified.u02.l10.absolute_regions",
+    "uae.g11.unified.u02.l10.piecewise_membership",
+    "uae.g11.unified.u02.l10.constraint_model",
+    "uae.g11.unified.u01.l06.absolute_interval",
+    "uae.g11.unified.u02.l05.floor_profile",
+    "uae.g11.unified.u02.l01.piecewise_value",
+    "uae.g11.unified.u02.l07.graph_inequality_comparison"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic families",
+    "Unrelated cumulative review as current mastery",
+    "Algebraic exact companion counted as successful free drawing"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "StructuredEntry",
+    "unit2-function-graph-v1"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l10.linear_boundary",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "modes": 6,
+      "ranges": "الحد الخطي بصيغته الأصلية بما فيها القسمة على سالب والأفقي والرأسي؛ شمول الحد والجهة واختبار نقطة",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "independently substitute two boundary points and check original inequality at the given point; side follows coefficient sign",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.absolute_boundary",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "modes": 6,
+      "ranges": "رأس حد القيمة المطلقة وميل كل فرع؛ اتجاه التظليل وشمول الحد واختبار نقطة",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "verify vertex via zero of inside, exact slopes on each side, and original inequality",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.absolute_regions",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "modes": 5,
+      "ranges": "العضوية في الشريط واتحاد منطقتين وخلو الحل أو شمول المستوى والقيم المطلقة على الطرفين؛ تصنيف مجموعة الحل بأكملها إلى شريط أو خارج شريط أو قطاعين أو مستقيم أو كل المستوى أو الخالية.",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify original membership by comparing squares for nonnegative RHS and direct sign logic for negative RHS; independently classify global geometry.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.piecewise_membership",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "modes": 4,
+      "ranges": "تقييم الحد الدرجي والمتعدد التعريف في نقاط الفصل وإدراج/استبعاد الحد",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "evaluate the active source branch at original rational inputs and apply the original inequality",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.constraint_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "modes": 4,
+      "ranges": "قيد الميزانية أو الوقت أو الحد الأدنى؛ معاملات النموذج وعضوية النقطة والحد الصحيح للكمية",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "verify original cost/time/earnings relation, integer extremum via neighboring feasibility",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "reusedFamilies": [
+    {
+      "family": "uae.g11.unified.u01.l06.absolute_interval",
+      "reason": "Arabic exact companion for original absolute interval, floor, piecewise or graphical comparison subskill."
+    },
+    {
+      "family": "uae.g11.unified.u02.l05.floor_profile",
+      "reason": "Arabic exact companion for original absolute interval, floor, piecewise or graphical comparison subskill."
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "reason": "Arabic exact companion for original absolute interval, floor, piecewise or graphical comparison subskill."
+    },
+    {
+      "family": "uae.g11.unified.u02.l07.graph_inequality_comparison",
+      "reason": "Arabic exact companion for original absolute interval, floor, piecewise or graphical comparison subskill."
+    }
+  ],
+  "teacherReviewRequiredFor": [
+    "الرسم الحر وتحديد الحدود الفاصلة المتصلة والمتقطعة",
+    "اختيار نقطة اختبار وتظليل المنطقة الصحيحة أو اتحاد المناطق",
+    "الحدود الدرجية ومتعددة التعريف عند القفزات",
+    "صياغة القيد من السياق وتفسير وحداته والقيود الصحيحة",
+    "الإنشاء والتبرير والأمثلة المضادة"
+  ],
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l10-ar.rich-lesson-v2.json",
+    "freeGraphScoring": "TEACHER_REVIEW_REQUIRED"
+  },
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-teacher-rubric.json",
+  "remainingGaps": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalityGraphTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

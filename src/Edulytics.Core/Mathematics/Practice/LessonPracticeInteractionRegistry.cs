@@ -235,9 +235,36 @@ public static class LessonPracticeInteractionRegistry
             familyId=="uae.g10.general.u04.l05.integer_roots_formula"))
             return LessonPracticeInteractionKind.StructuredEntry;
 
+        // Real-number inverse pairs require a two-part structured response.
+        if (familyId.StartsWith("uae.g11.unified.u01.l02.", StringComparison.Ordinal) &&
+            answerType == "contract_defined")
+            return LessonPracticeInteractionKind.StructuredEntry;
+
+        // G11-003 response pairs and formulas use a bounded structured contract.
+        if (familyId.StartsWith("uae.g11.unified.u01.l03.", StringComparison.Ordinal) &&
+            answerType == "contract_defined")
+            return LessonPracticeInteractionKind.StructuredEntry;
+
+        if ((familyId.StartsWith("uae.g11.unified.u02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l06.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l07.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l08.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u03.l09.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u04.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u04.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u04.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u04.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u04.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u04.l06.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u04.l07.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u05.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u05.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u05.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u05.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u05.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u06.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u06.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u06.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u06.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u07.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u07.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u07.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u07.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u07.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u07.l07.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u08.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u08.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u08.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u08.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u08.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u08.l06.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u08.l07.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u09.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u09.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u09.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u09.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u09.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u09.l06.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u09.l07.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u10.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u10.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u10.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u10.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u10.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u11.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u11.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u11.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u11.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u11.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u11.l06.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u12.l01.", StringComparison.Ordinal)) &&
+            (answerType is "contract_defined" or "exact_interval_or_union" or "enum_text"))
+            return LessonPracticeInteractionKind.StructuredEntry;
+
+        if (familyId.StartsWith("uae.g11.unified.u01.l06.", StringComparison.Ordinal) &&
+            (answerType is "contract_defined" or "exact_interval_or_union" or "enum_text"))
+            return LessonPracticeInteractionKind.StructuredEntry;
+
+        if (familyId.StartsWith("uae.g11.unified.u01.l05.", StringComparison.Ordinal) &&
+            (answerType is "contract_defined" or "exact_interval_or_union" or "enum_text"))
+            return LessonPracticeInteractionKind.StructuredEntry;
+
+        if (familyId.StartsWith("uae.g11.unified.u01.l04.", StringComparison.Ordinal) &&
+            answerType == "contract_defined")
+            return LessonPracticeInteractionKind.StructuredEntry;
+
         // Whole polynomial is a symbolic structured response, not a numeric coefficient.
         if(answerType=="contract_defined" &&
-           (familyId=="uae.g10.general.u01.l01.full_polynomial_add_subtract_expression" ||
+           (familyId=="uae.g11.unified.u01.l01.source_symbolic" ||
+            familyId=="uae.g10.general.u01.l01.full_polynomial_add_subtract_expression" ||
             familyId=="uae.g10.general.u01.l02.full_monomial_polynomial_product" ||
             familyId=="uae.g10.general.u01.l03.full_polynomial_product" ||
             familyId=="uae.g10.general.u01.l04.full_special_product" ||

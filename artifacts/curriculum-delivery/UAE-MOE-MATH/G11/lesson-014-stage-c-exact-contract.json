@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-014",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:08",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l08.operation_coefficients",
+    "uae.g11.unified.u02.l08.operation_domain",
+    "uae.g11.unified.u02.l08.composition_coefficients",
+    "uae.g11.unified.u02.l08.composition_evaluation",
+    "uae.g11.unified.u02.l08.composition_domain",
+    "uae.g11.unified.u02.l08.finite_composition",
+    "uae.g11.unified.u02.l08.composition_context",
+    "uae.g11.unified.u02.l08.recover_function",
+    "uae.g11.unified.u02.l08.composition_range",
+    "uae.g11.unified.u02.l01.exact_evaluation",
+    "uae.g11.unified.u02.l01.polynomial_substitution",
+    "uae.g11.unified.u02.l01.implicit_domain",
+    "uae.g11.unified.u02.l06.graph_value",
+    "uae.g11.unified.u02.l06.parity_composition",
+    "uae.g11.unified.u02.l08.operation_range",
+    "uae.g11.unified.u02.l08.quotient_rule"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic families",
+    "Unrelated prerequisite review used as current mastery",
+    "Text-only algebra scored as proof of accurate free graph construction"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate",
+    "StructuredEntry",
+    "unit2-function-graph-v1"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l08.operation_coefficients",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "الجمع والطرح والضرب لمتعددات الحدود؛ معاملات الصورة الموسعة؛ درجة حتى 4",
+      "modes": 3,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify polynomial identity at d+1 distinct exact points, evaluating original operands.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.operation_domain",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "تقاطع المجالات وقيد القسمة؛ جذور وكسور وعوامل مختصرة؛ جميع العمليات",
+      "modes": 8,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original operand existence and nonzero-denominator predicates on refined exact intervals.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_coefficients",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "التركيب بالترتيبين، خطية وتربيعية وتكعيبية، الدرجة حتى 4",
+      "modes": 4,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check original nested evaluations against supplied polynomial at degree+1 distinct exact points.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_evaluation",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "قيمة عمليات وتركيب ثنائي وثلاثي عند مدخل عددي",
+      "modes": 8,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Evaluate source functions independently, including exact numerator/denominator for quotient.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_domain",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "سابق مجال الخارجية؛ جذور وكسور وتركيب ثلاثي؛ حفظ الاستبعادات",
+      "modes": 8,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original composition existence predicates with rational breakpoints and independent set verifier.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.finite_composition",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "تركيب من أزواج مرتبة مع حذف الصور غير المقبولة؛ المجال والمدى",
+      "modes": 2,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check each submitted pair through both input maps and verify completeness/domain/range.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_context",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "نسبة وخصم ثابت وعمولة فوق حد وعائد ربع سنوي ومجموع/فرق نماذج ومساحة",
+      "modes": 5,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact arithmetic using original context operations and bounded rational comparisons.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.recover_function",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "استرجاع الدالة من المجموع والفرق والضرب أو التركيب؛ تفكيك مقيد",
+      "modes": 7,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Substitute candidate polynomial into original relation at enough distinct inputs.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_range",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "مدى تركيب خطية وتربيعية ومربعات مركبة وجذر؛ حدود دنيا وعليا",
+      "modes": 6,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify exact range via original nonnegative-square and monotone affine range predicates.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.operation_range",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "مدى الجمع والفرق والضرب والقسمة، بما في ذلك الاستبعاد بعد الاختصار",
+      "modes": 8,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original range predicates from completed squares and discriminant / inverse-ratio existence.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.quotient_rule",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "تبسيط قسمة دالتين مع حفظ المجال والاستبعادات بعد الاختصار",
+      "modes": 6,
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original rational cross-product identity at seven exact points, normalized denominator and original domain predicate.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "reusedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_substitution",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.graph_value",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph and reasoning remain teacher review."
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.parity_composition",
+      "reason": "Existing Arabic exact family matching a source subskill; free graph and reasoning remain teacher review."
+    }
+  ],
+  "teacherReviewRequiredFor": [
+    "قراءة القيم والمجالات من رسم فعلي ورسم نواتج العمليات",
+    "تفكيك غير وحيد لدوال جذرية وكسرية وثلاثية",
+    "صياغة النماذج وتفسير المجال والقيود الواقعية",
+    "إثبات خواص التركيب والأمثلة المضادة",
+    "التحقق البياني والتقريب ورسم المعكوس"
+  ],
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l08-ar.rich-lesson-v2.json",
+    "freeGraphScoring": "TEACHER_REVIEW_REQUIRED"
+  },
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-teacher-rubric.json",
+  "remainingGaps": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCompositionTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-source-elements.json"
+}

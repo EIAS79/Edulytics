@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-049",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:01",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "LOCAL_BODY_AND_RELATED_REVIEW_LOCATORS_RECONCILED; SOURCE_SCOPE",
+  "stageB": "GEOMETRY_DEFECTS_REPAIRED; ORIGINAL_COOLDOWN_VISIBLE; NATIVE_CANONICAL_SYNC; STATIC_VISUAL_DATA_CHECKED",
+  "stageC": "20_CANDIDATE_FAMILIES; 90_BOUNDED_COMPANIONS; 13_TEACHER_ONLY; ALL_RECORDED_ACTIONS_ROUTED; TESTS_WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceCounts": {
+    "sourceParentLocations": 98,
+    "sourceLearningActions": 103,
+    "instructionalConceptCrosswalkEntries": 5,
+    "sharedGroups": 98,
+    "teacherRubricItems": 101,
+    "candidateExactCompanionActions": 90,
+    "explicitTeacherReviewActions": 13,
+    "unresolvedAssessmentActions": 0,
+    "nativeWorkedExamples": 101,
+    "nativeVisualEntries": 56,
+    "originalCooldownItems": 3,
+    "staticVisualCoordinatePairsCheckedFinite": 881
+  },
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "sourceScope": "T1 PDF18–26 (printed5–13) body, prior local page review reused with PDF24–26 reinspection; PDF69 vocabulary/summary, PDF70 E1/Q11–15, PDF73 Q1–5, PDF78 Q14. Other unit test items map to other lessons. Original equivalent diagrams and mathematical tasks; independent teacher-only cooldown created.",
+  "firstIncompleteLessonOrdinal": 50,
+  "nextEligibleLessonOrdinal": 50,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "stageDOutstanding": [
+    "Independent Stage D source/visual fidelity and actual runtime review remain mandatory; scoped recorded denominator is not a claim of full independent source parity.",
+    "Run written exact-family, Arabic RTL, canonical/native parity and visual-rendering tests in Stage D.",
+    "Bounded numeric companions cover operations, while complete source-specific geometry construction/proof/multi-step problems retain teacher rubrics.",
+    "No CI, production routing, publication, deployment or merge performed."
+  ],
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-content-draft.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-native-rich-v2-candidate.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l01-ar.rich-lesson-v2.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-source-evidence.md",
+    "canonicalBodySha256": "7f87c4b700a9371f5b2bd615a3d26fb2a6b6931b26393bd5116592419a897a94",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson049GeometryRepairTests.cs"
+    ]
+  },
+  "endUtc": "2026-12-04T05:41:59.747400+00:00",
+  "timingNote": "Actual start time across tool calls was not captured; end timestamp recorded."
+}
