@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f) || G11EllipseSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -497,6 +497,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11SolidSimilaritySupports(f))return G11SolidSimilarityPrompt(f,p);
         if(G11ParabolaSupports(f))return G11ParabolaPrompt(f,p);
         if(G11CircleContextSupports(f))return G11CircleContextPrompt(f,p);
+        if(G11EllipseSupports(f))return G11EllipsePrompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -551,6 +552,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11SolidSimilaritySupports(f))return G11SolidSimilaritySolve(f,p);
         if(G11ParabolaSupports(f))return G11ParabolaSolve(f,p);
         if(G11CircleContextSupports(f))return G11CircleContextSolve(f,p);
+        if(G11EllipseSupports(f))return G11EllipseSolve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -599,6 +601,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11SolidSimilaritySupports(f))return G11SolidSimilarityVerify(f,p,raw);
         if(G11ParabolaSupports(f))return G11ParabolaVerify(f,p,raw);
         if(G11CircleContextSupports(f))return G11CircleContextVerify(f,p,raw);
+        if(G11EllipseSupports(f))return G11EllipseVerify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -4215,4 +4218,67 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string G11CircleContextPrompt(string f,IReadOnlyDictionary<string,int> p){var q=G11CircleContextBank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11CircleContextBank.Length];var z=G11CircleContextRotation(p);var v=new[]{q.A,q.D1,q.D2};return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";}
     private static string G11CircleContextSolve(string f,IReadOnlyDictionary<string,int> p)=>(G11CircleContextRotation(p)+1).ToString(CultureInfo.InvariantCulture);
     private static bool G11CircleContextVerify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw);return z.Length==1&&UaeG10TrigScalar.Matches(G11CircleContextRotation(p)+1,1,z[0]);}
+
+    private const string G11EllipseF="uae.g11.unified.u13.l03.ellipse_features",G11EllipseC="uae.g11.unified.u13.l03.ellipse_context";
+    private static bool G11EllipseSupports(string? f)=>f is G11EllipseF or G11EllipseC;
+    private static readonly (string Q,string A,string D1,string D2)[] G11EllipseBank=[
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (0,0±8) والبؤرتان (0,0±6).","(x−(0))²/(28)+(y−(0))²/(64)=1","(x−(0))²/(64)+(y−(0))²/(28)=1","(x−(1))²/(28)+(y−(0))²/(64)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (0±6,0) والبؤرتان (0±4,0).","(x−(0))²/(36)+(y−(0))²/(20)=1","(x−(0))²/(20)+(y−(0))²/(36)=1","(x−(1))²/(36)+(y−(0))²/(20)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (4,-2±7) والرأسان المرافقان (4±4,-2).","(x−(4))²/(16)+(y−(-2))²/(49)=1","(x−(4))²/(49)+(y−(-2))²/(16)=1","(x−(5))²/(16)+(y−(-2))²/(49)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (2±5,6) والرأسان المرافقان (2,6±3).","(x−(2))²/(25)+(y−(6))²/(9)=1","(x−(2))²/(9)+(y−(6))²/(25)=1","(x−(3))²/(25)+(y−(6))²/(9)=1"),
+        ("مدار إهليلجي أفقي مركزه الأصل، بعداه الأدنى والأقصى من البؤرة 40 و70 وحدة. اكتب معادلته.","(x−(0))²/(3025)+(y−(0))²/(2800)=1","(x−(0))²/(2800)+(y−(0))²/(3025)=1","(x−(0))²/(3025)+(y−(0))²/(1400)=1"),
+        ("مدار إهليلجي أفقي مركزه الأصل، بعداه الأدنى والأقصى من البؤرة 4 و8 وحدة. اكتب معادلته.","(x−(0))²/(36)+(y−(0))²/(32)=1","(x−(0))²/(32)+(y−(0))²/(36)=1","(x−(0))²/(36)+(y−(0))²/(16)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (0,0±6) والرأسان المرافقان (0±4,0).","(x−(0))²/(16)+(y−(0))²/(36)=1","(x−(0))²/(36)+(y−(0))²/(16)=1","(x−(1))²/(16)+(y−(0))²/(36)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (3±8,-4) والرأسان المرافقان (3,-4±5).","(x−(3))²/(64)+(y−(-4))²/(25)=1","(x−(3))²/(25)+(y−(-4))²/(64)=1","(x−(4))²/(64)+(y−(-4))²/(25)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (-2,1±5) والرأسان المرافقان (-2±3,1).","(x−(-2))²/(9)+(y−(1))²/(25)=1","(x−(-2))²/(25)+(y−(1))²/(9)=1","(x−(-1))²/(9)+(y−(1))²/(25)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (4±7,5) والرأسان المرافقان (4,5±4).","(x−(4))²/(49)+(y−(5))²/(16)=1","(x−(4))²/(16)+(y−(5))²/(49)=1","(x−(5))²/(49)+(y−(5))²/(16)=1"),
+        ("مضمار إهليلجي طوله 400 م وعرضه 240 م. أوجد a,b.","200؛120","400؛240","100؛60"),
+        ("اكتب معادلة مضمار أفقي مركزه الأصل وطوله 400 وعرضه 240.","(x−(0))²/(40000)+(y−(0))²/(14400)=1","(x−(0))²/(14400)+(y−(0))²/(40000)=1","(x−(0))²/(160000)+(y−(0))²/(57600)=1"),
+        ("حدد بؤرتي المضمار الأفقي ذي a=200 وb=120.","(±160,0)","(0,±160)","(±120,0)"),
+        ("مدار إهليلجي أفقي مركزه الأصل، بعداه الأدنى والأقصى من البؤرة 140 و160 وحدة. اكتب معادلته.","(x−(0))²/(22500)+(y−(0))²/(22400)=1","(x−(0))²/(22400)+(y−(0))²/(22500)=1","(x−(0))²/(22500)+(y−(0))²/(11200)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (0,0±9) والبؤرتان (0,0±7).","(x−(0))²/(32)+(y−(0))²/(81)=1","(x−(0))²/(81)+(y−(0))²/(32)=1","(x−(1))²/(32)+(y−(0))²/(81)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (0±10,0) والبؤرتان (0±8,0).","(x−(0))²/(100)+(y−(0))²/(36)=1","(x−(0))²/(36)+(y−(0))²/(100)=1","(x−(1))²/(100)+(y−(0))²/(36)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (-4±8,-3) والرأسان المرافقان (-4,-3±5).","(x−(-4))²/(64)+(y−(-3))²/(25)=1","(x−(-4))²/(25)+(y−(-3))²/(64)=1","(x−(-3))²/(64)+(y−(-3))²/(25)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (2,-1±8) والرأسان المرافقان (2±4,-1).","(x−(2))²/(16)+(y−(-1))²/(64)=1","(x−(2))²/(64)+(y−(-1))²/(16)=1","(x−(3))²/(16)+(y−(-1))²/(64)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (-4,2±7) والرأسان المرافقان (-4±3,2).","(x−(-4))²/(9)+(y−(2))²/(49)=1","(x−(-4))²/(49)+(y−(2))²/(9)=1","(x−(-3))²/(9)+(y−(2))²/(49)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (2±9,-5) والرأسان المرافقان (2,-5±7).","(x−(2))²/(81)+(y−(-5))²/(49)=1","(x−(2))²/(49)+(y−(-5))²/(81)=1","(x−(3))²/(81)+(y−(-5))²/(49)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (2±8,3) والرأسان المرافقان (2,3±6).","(x−(2))²/(64)+(y−(3))²/(36)=1","(x−(2))²/(36)+(y−(3))²/(64)=1","(x−(3))²/(64)+(y−(3))²/(36)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (-2,5±6) والرأسان المرافقان (-2±3,5).","(x−(-2))²/(9)+(y−(5))²/(36)=1","(x−(-2))²/(36)+(y−(5))²/(9)=1","(x−(-1))²/(9)+(y−(5))²/(36)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: المركز (-1,4) وأحد الرأسين (-1,4±9) والرأس المرافق (-1±4,4).","(x−(-1))²/(16)+(y−(4))²/(81)=1","(x−(-1))²/(81)+(y−(4))²/(16)=1","(x−(0))²/(16)+(y−(4))²/(81)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: المركز (2,-3) وأحد الرأسين (2±6,-3) والرأس المرافق (2,-3±3).","(x−(2))²/(36)+(y−(-3))²/(9)=1","(x−(2))²/(9)+(y−(-3))²/(36)=1","(x−(3))²/(36)+(y−(-3))²/(9)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (3,4±8) والرأسان المرافقان (3±4,4).","(x−(3))²/(16)+(y−(4))²/(64)=1","(x−(3))²/(64)+(y−(4))²/(16)=1","(x−(4))²/(16)+(y−(4))²/(64)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (-5±5,2) والرأسان المرافقان (-5,2±2).","(x−(-5))²/(25)+(y−(2))²/(4)=1","(x−(-5))²/(4)+(y−(2))²/(25)=1","(x−(-4))²/(25)+(y−(2))²/(4)=1"),
+        ("فتحة نفق نصف قطع ناقص عرضها 12 م وارتفاعها 5 م. المركز عند الأصل. اكتب معادلة النصف العلوي.","x²/36+y²/25=1، y≥0","x²/144+y²/25=1، y≥0","x²/25+y²/36=1، y≥0"),
+        ("مدار إهليلجي أفقي مركزه الأصل، بعداه الأدنى والأقصى من البؤرة 80 و4800 وحدة. اكتب معادلته.","(x−(0))²/(5953600)+(y−(0))²/(384000)=1","(x−(0))²/(384000)+(y−(0))²/(5953600)=1","(x−(0))²/(5953600)+(y−(0))²/(192000)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: المركز (-4,-2) والبؤرتان (-4,-2±4) والرأسان المرافقان (-4±3,-2).","(x−(-4))²/(9)+(y−(-2))²/(25)=1","(x−(-4))²/(25)+(y−(-2))²/(9)=1","(x−(-3))²/(9)+(y−(-2))²/(25)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: المركز (3,-2) والبؤرتان (3±5,-2) والرأسان المرافقان (3,-2±2).","(x−(3))²/(29)+(y−(-2))²/(4)=1","(x−(3))²/(4)+(y−(-2))²/(29)=1","(x−(4))²/(29)+(y−(-2))²/(4)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: المركز (1,7) والبؤرتان (1±4,7) والرأسان المرافقان (1,7±2).","(x−(1))²/(20)+(y−(7))²/(4)=1","(x−(1))²/(4)+(y−(7))²/(20)=1","(x−(2))²/(20)+(y−(7))²/(4)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: المركز (3,8) والبؤرتان (3,8±5) والرأسان المرافقان (3±4,8).","(x−(3))²/(16)+(y−(8))²/(41)=1","(x−(3))²/(41)+(y−(8))²/(16)=1","(x−(4))²/(16)+(y−(8))²/(41)=1"),
+        ("غرفة بيضاوية محورها الأفقي 12 م والرأسي 8 م ومركزها الأصل. اكتب المعادلة.","(x−(0))²/(36)+(y−(0))²/(16)=1","(x−(0))²/(16)+(y−(0))²/(36)=1","(x−(0))²/(144)+(y−(0))²/(64)=1"),
+        ("قاعة إهليلجية طولها 100 م وعرضها 60 م. ما المسافة بين البؤرتين؟","80 م","40 م","60 م"),
+        ("أي القطعين x²/100+y²/64=1 وx²/100+y²/36=1 أقرب إلى الدائرة؟","الأول","الثاني","كلاهما دائرة"),
+        ("أوجد الاختلاف المركزي للقطعين ذوي a=10 وb=8 أو 6.","0.6؛ 0.8","0.8؛0.6","0.64؛0.36"),
+        ("ماذا يحدث للشكل حين يقترب الاختلاف المركزي من الصفر؟","يقترب من الدائرة","يصبح أكثر استطالة","ينفتح"),
+        ("قطع بؤرتاه (−3,−8),(−3,4) ورأسان مرافقان (−7,−2),(1,−2). صحح من وضع المقام الأكبر تحت x. ","(x−(-3))²/(16)+(y−(-2))²/(52)=1","(x−(-3))²/(52)+(y−(-2))²/(16)=1","(x−(-3))²/(16)+(y−(-2))²/(36)=1"),
+        ("بؤرتا قطع ناقص (0,±3)، ويمر بالنقطة (4,0). اكتب معادلته.","(x−(0))²/(16)+(y−(0))²/(25)=1","(x−(0))²/(25)+(y−(0))²/(16)=1","(x−(0))²/(16)+(y−(0))²/(9)=1"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (-3,2±8) والبؤرتان (-3,2±√(28)).","(x−(-3))²/(36)+(y−(2))²/(64)=1","(x−(-3))²/(64)+(y−(2))²/(36)=1","(x−(-2))²/(36)+(y−(2))²/(64)=1"),
+        ("عرّف القطع الناقص.","مجموع المسافتين إلى بؤرتين ثابتتين مقدار ثابت أكبر من المسافة بين البؤرتين.","فرق المسافتين ثابت","المسافة إلى مستقيم ثابتة"),
+        ("ما طرفا المحور الأكبر؟","الرأسان","البؤرتان","الرأسان المرافقان"),
+        ("أي محور أطول؟","المحور الأكبر","المحور الأصغر","كلاهما دائماً متساويان"),
+        ("حديقة إهليلجية طول محورها الأفقي 14 م والرأسي 8 م. اكتب المعادلة عند الأصل.","(x−(0))²/(49)+(y−(0))²/(16)=1","(x−(0))²/(16)+(y−(0))²/(49)=1","(x−(0))²/(196)+(y−(0))²/(64)=1"),
+        ("نافذة نصف إهليلج عرضها 120 سم وارتفاعها 30 سم. أوجد ارتفاعها عند x=36 سم من المركز.","24 سم","18 سم","30 سم"),
+        ("اكتب معادلة القطع الناقص إذا كانت المعطيات: الرأسان (2,1±6) والبؤرتان (2,1±4).","(x−(2))²/(20)+(y−(1))²/(36)=1","(x−(2))²/(36)+(y−(1))²/(20)=1","(x−(3))²/(20)+(y−(1))²/(36)=1"),
+        ("قطع ناقص a=13 وb=5. أوجد c.","12","8","√194")
+    ];
+    private static int G11EllipseRotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static (int H,int K,int A,int B,int C,bool Hor) G11EllipseData(IReadOnlyDictionary<string,int> p){int j=p["t"]%4+1;return(p["a"]-11,p["b"]-11,5*j,3*j,4*j,p["m"]%2==0);}
+    private static string G11EllipsePrompt(string f,IReadOnlyDictionary<string,int> p){
+        if(f==G11EllipseC){var q=G11EllipseBank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11EllipseBank.Length];var z=G11EllipseRotation(p);var v=new[]{q.A,q.D1,q.D2};return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";}
+        var(h,k,a,b,c,hor)=G11EllipseData(p);int x=hor?a*a:b*b,y=hor?b*b:a*a;
+        string q0=p["m"]<3?$"(x−({h}))²/{x}+(y−({k}))²/{y}=1":$"{y}x²+{x}y²+({-2*y*h})x+({-2*x*k})y+({y*h*h+x*k*k-x*y})=0";
+        return $"للقطع {q0} أدخل إحداثيي المركز، طول المحور الأكبر، طول المحور الأصغر، إحداثيي البؤرة ذات الإحداثي الأكبر على المحور الأكبر، بالترتيب في ستة أعداد مفصولة بفاصلة منقوطة.";
+    }
+    private static int[] G11EllipseValues(IReadOnlyDictionary<string,int> p){var(h,k,a,b,c,hor)=G11EllipseData(p);return [h,k,2*a,2*b,hor?h+c:h,hor?k:k+c];}
+    private static string G11EllipseSolve(string f,IReadOnlyDictionary<string,int> p)=>f==G11EllipseC?(G11EllipseRotation(p)+1).ToString(CultureInfo.InvariantCulture):string.Join(";",G11EllipseValues(p));
+    private static bool G11EllipseVerify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw);int[] a=f==G11EllipseC?[G11EllipseRotation(p)+1]:G11EllipseValues(p);return z.Length==a.Length&&Enumerable.Range(0,a.Length).All(i=>UaeG10TrigScalar.Matches(a[i],1,z[i]));}
 }
