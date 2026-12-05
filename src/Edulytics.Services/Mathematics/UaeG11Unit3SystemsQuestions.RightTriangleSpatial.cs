@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11TlSupports(f))return G11TlPrompt(f,p);
         if(G11RfSupports(f))return G11RfPrompt(f,p);
         if(G11TeSupports(f))return G11TePrompt(f,p);
         if(G11DhSupports(f))return G11DhPrompt(f,p);
@@ -530,6 +531,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11TlSupports(f))return G11TlSolve(f,p);
         if(G11RfSupports(f))return G11RfSolve(f,p);
         if(G11TeSupports(f))return G11TeSolve(f,p);
         if(G11DhSupports(f))return G11DhSolve(f,p);
@@ -563,6 +565,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11TlSupports(f))return G11TlVerify(f,p,raw);
         if(G11RfSupports(f))return G11RfVerify(f,p,raw);
         if(G11TeSupports(f))return G11TeVerify(f,p,raw);
         if(G11DhSupports(f))return G11DhVerify(f,p,raw);
@@ -2875,6 +2878,103 @@ internal static partial class UaeG11Unit3SystemsQuestions
             long xx=nx/dx,yy=ny/dy;if(xx < -1000||xx>1000||yy < -1000||yy>1000)return false;
             if(p["t"]%2==0){var image=G11RfTransform(pp[j].X,pp[j].Y,p,false);var candidate=G11RfTransform((int)xx,(int)yy,p,false);if(image!=candidate)return false;}
             else {var original=G11RfTransform((int)xx,(int)yy,p,true);if(original!=pp[j])return false;}
+        }
+        return true;
+    }
+
+    private const string G11TlPrefix="uae.g11.unified.u11.l02.";
+    private static bool G11TlSupports(string? f)=>f==G11TlPrefix+"proof_step_choice"||G11TlCoord(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11TlBank=[
+        ("الأصل A(-2,1) والصورة A(-4,2). أوجد متجه الإزاحة واكتب القاعدة.","(-2,1)؛ (x,y)→(x+(-2),y+(1))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(-1,2) والصورة A(-2,4). أوجد متجه الإزاحة واكتب القاعدة.","(-1,2)؛ (x,y)→(x+(-1),y+(2))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(0,-2) والصورة A(0,-4). أوجد متجه الإزاحة واكتب القاعدة.","(0,-2)؛ (x,y)→(x+(0),y+(-2))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(1,-1) والصورة A(2,-2). أوجد متجه الإزاحة واكتب القاعدة.","(1,-1)؛ (x,y)→(x+(1),y+(-1))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(-2,1)، B(1,2)، C(-1,5) والصورة A(-4,2)، B(-1,3)، C(-3,6). أوجد متجه الإزاحة واكتب القاعدة.","(-2,1)؛ (x,y)→(x+(-2),y+(1))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(-1,2)، B(2,3)، C(0,6) والصورة A(-2,4)، B(1,5)، C(-1,8). أوجد متجه الإزاحة واكتب القاعدة.","(-1,2)؛ (x,y)→(x+(-1),y+(2))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(3,1)، B(6,2)، C(4,5) والصورة A(6,2)، B(9,3)، C(7,6). أوجد متجه الإزاحة واكتب القاعدة.","(3,1)؛ (x,y)→(x+(3),y+(1))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(0,0)، B(3,1)، C(1,4) والصورة A(3,0)، B(6,1)، C(4,4). أوجد متجه الإزاحة واكتب القاعدة.","(3,0)؛ (x,y)→(x+(3),y+(0))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(2,2)، B(5,3)، C(3,6) والصورة A(4,4)، B(7,5)، C(5,8). أوجد متجه الإزاحة واكتب القاعدة.","(2,2)؛ (x,y)→(x+(2),y+(2))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(3,-2)، B(6,-1)، C(4,2) والصورة A(6,-4)، B(9,-3)، C(7,0). أوجد متجه الإزاحة واكتب القاعدة.","(3,-2)؛ (x,y)→(x+(3),y+(-2))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(-3,-1)، B(0,0)، C(-2,3) والصورة A(-6,-2)، B(-3,-1)، C(-5,2). أوجد متجه الإزاحة واكتب القاعدة.","(-3,-1)؛ (x,y)→(x+(-3),y+(-1))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(2,-1)، B(5,0)، C(3,3) والصورة A(4,-2)، B(7,-1)، C(5,2). أوجد متجه الإزاحة واكتب القاعدة.","(2,-1)؛ (x,y)→(x+(2),y+(-1))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(3,0)، B(6,1)، C(4,4) والصورة A(6,0)، B(9,1)، C(7,4). أوجد متجه الإزاحة واكتب القاعدة.","(3,0)؛ (x,y)→(x+(3),y+(0))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(0,-1) والصورة A(0,-2). أوجد متجه الإزاحة واكتب القاعدة.","(0,-1)؛ (x,y)→(x+(0),y+(-1))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(3,2) والصورة A(6,4). أوجد متجه الإزاحة واكتب القاعدة.","(3,2)؛ (x,y)→(x+(3),y+(2))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("الأصل A(-1,0) والصورة A(-2,0). أوجد متجه الإزاحة واكتب القاعدة.","(-1,0)؛ (x,y)→(x+(-1),y+(0))","لا توجد نتيجة","المعطيات غير كافية"),
+        ("في لعبة شبكة، تتحرك قطعة من (x,y) إلى أسفل 4 وحدات. ما القاعدة؟","(x,y−4)","(x−4,y)","(x,y+4)"),
+        ("أضيف 6 إلى y لكل رأس في مثلث. ما العلاقة بين المثلث والصورة؟","متطابقان","متشابهان غير متطابقين","مختلفا المساحة"),
+        ("أي قاعدة تمثل إزاحة تحافظ على اتجاه الشكل؟","(x+2,y−3)","(−x,y)","(2x,2y)"),
+        ("ما الخاصيتان اللتان تحفظهما الإزاحة؟","المساحة والتوجيه","المساحة فقط دون التوجيه","التوجيه فقط دون المساحة"),
+        ("سيارة تقطع 160 و240 و180 و220 كم في أربعة أيام. إذا كان الاستهلاك 32 كم لكل لتر، فكم لتراً تحتاج؟","25","32","40"),
+        ("كيس فيه 4 كرات حمراء و3 خضراء و5 زرقاء. سحب كرتين دون إرجاع؛ ما احتمال خضراوين؟","1/22","1/16","3/22"),
+        ("حل 2sin θ=1 في 0°≤θ<360°.","30°،150°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("حل 2cos θ+1=0 في 0°≤θ<360°.","120°،240°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("حل 4cos² θ−1=0 في 0°≤θ<360°.","60°،120°،240°،300°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("حل مثلثاً فيه a=6، b=8، C=71° لأقرب عُشر.","c=8.3، A=43.2°، B=65.8°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("حل مثلثاً أطوال أضلاعه a=6,b=7,c=9 لأقرب درجة.","A=42°، B=51°، C=87°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("حل sin θ=0.6 في 0°≤θ<360° لأقرب عُشر.","36.9°، 143.1°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("حل cos θ=0.8 في 0°≤θ<360° لأقرب عُشر.","36.9°، 323.1°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("حل tan θ=0.5 في 0°≤θ<360° لأقرب عُشر.","26.6°، 206.6°","لا توجد نتيجة","المعطيات غير كافية"),
+        ("ما اسم المتجه الذي يحدد طول واتجاه حركة جميع الرؤوس؟","متجه الإزاحة","مركز الدوران","خط الانعكاس"),
+        ("أزيح (1,5) بالمتجه (−4,−1)؛ ما الصورة؟","(−3,4)","(5,6)","(1,4)"),
+        ("الأصل A(3,1) والصورة A(6,2). أوجد متجه الإزاحة واكتب القاعدة.","(3,1)؛ (x,y)→(x+(3),y+(1))","لا توجد نتيجة","المعطيات غير كافية")
+    ];
+    private static int G11TlIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11TlBank.Length;
+    private static int G11TlRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11TlPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11TlCoord(f))return G11TlCoordPrompt(f,p);
+        var z=G11TlBank[G11TlIndex(p)];int r=G11TlRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11TlSolve(string f,IReadOnlyDictionary<string,int> p)=>G11TlCoord(f)?G11TlCoordSolve(f,p):(G11TlRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11TlVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11TlCoord(f))return G11TlCoordVerify(f,p,raw);
+        var z=G11RtSlots(raw);int r=G11TlRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11TlCoord(string? f)=>f==G11TlPrefix+"point_coordinates"||f==G11TlPrefix+"polygon_coordinates";
+    private static (int X,int Y)[] G11TlPoints(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int x=p["a"]-11,y=p["b"]-11;
+        return f.EndsWith("polygon_coordinates",StringComparison.Ordinal)?[(x,y),(x+3,y+1),(x+1,y+4)]:[(x,y)];
+    }
+    private static (int X,int Y) G11TlTransform(int x,int y,IReadOnlyDictionary<string,int> p,bool inverse)
+    {
+        int m=p["m"]%6,k=p["t"]%9-4;
+        int a=p["a"]-11,b=p["b"]-11;if(a==0&&b==0)a=1;if(m==0)b=0;if(m==1)a=0;int sign=inverse?-1:1;return(x+sign*a,y+sign*b);
+    }
+    private static string G11TlDescription(IReadOnlyDictionary<string,int> p)
+    {
+        int m=p["m"]%6,k=p["t"]%9-4;
+        int a=p["a"]-11,b=p["b"]-11;if(a==0&&b==0)a=1;if(m==0)b=0;if(m==1)a=0;return $"الإزاحة بالمتجه ({a},{b})";
+    }
+    private static string G11TlCoordPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        var pp=G11TlPoints(f,p);var description=G11TlDescription(p);bool inverse=p["t"]%2==0;
+        if(inverse)pp=pp.Select(z=>G11TlTransform(z.X,z.Y,p,false)).ToArray();
+        return $"أوجد {(inverse?"الأصل قبل":"الصورة بعد")} {description} للنقاط بالترتيب {string.Join("؛ ",pp.Select(z=>$"({z.X},{z.Y})"))}. أدخل x ثم y لكل نقطة، مفصولة بفواصل.";
+    }
+    private static string G11TlCoordSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        var pp=G11TlPoints(f,p);
+        if(p["t"]%2!=0)pp=pp.Select(z=>G11TlTransform(z.X,z.Y,p,false)).ToArray();
+        return string.Join(",",pp.SelectMany(z=>new[]{z.X,z.Y}).Select(z=>z.ToString(CultureInfo.InvariantCulture)));
+    }
+    private static bool G11TlCoordVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var pp=G11TlPoints(f,p);var z=G11RtSlots(raw);
+        if(z.Length!=2*pp.Length)return false;
+        for(int j=0;j<pp.Length;j++)
+        {
+            if(!LogPropParse(z[2*j],out long nx,out long dx)||!LogPropParse(z[2*j+1],out long ny,out long dy)||dx<=0||dy<=0||nx%dx!=0||ny%dy!=0)return false;
+            long xx=nx/dx,yy=ny/dy;if(xx < -1000||xx>1000||yy < -1000||yy>1000)return false;
+            if(p["t"]%2==0){var image=G11TlTransform(pp[j].X,pp[j].Y,p,false);var candidate=G11TlTransform((int)xx,(int)yy,p,false);if(image!=candidate)return false;}
+            else {var original=G11TlTransform((int)xx,(int)yy,p,true);if(original!=pp[j])return false;}
         }
         return true;
     }
