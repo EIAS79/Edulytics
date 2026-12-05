@@ -1,0 +1,3814 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 184,
+      "count": 8,
+      "printedStart": 511,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-099",
+  "title": "الصور القطبية للقطوع المخروطية",
+  "sections": [
+    {
+      "title": "البؤرة والدليل",
+      "explanation": "القطع المخروطي محل نقاط نسبة مسافتها إلى البؤرة إلى بعدها العمودي عن الدليل ثابتة وموجبة.",
+      "example": "e=1 يعني قطعاً مكافئاً."
+    },
+    {
+      "title": "تصنيف الاختلاف المركزي",
+      "explanation": "إذا 0<e<1 فالقطع ناقص؛ وإذا e=1 فهو مكافئ؛ وإذا e>1 فهو زائد.",
+      "example": "r=6/(2+cosθ) له e=1/2."
+    },
+    {
+      "title": "الصورة القطبية",
+      "explanation": "لبؤرة عند القطب ودليل على بعد موجب d، البسط ed؛ الدليل الرأسي يستعمل cosθ والأفقي sinθ.",
+      "example": "x=d يعطي علامة + قبل cosθ؛ x=−d علامة −."
+    },
+    {
+      "title": "إيجاد الدليل",
+      "explanation": "للمعادلة r=N/(A+B cosθ) أو sinθ مع N/A>0، الاختلاف |B/A| والدليل x=N/B أو y=N/B.",
+      "example": "r=8/(2−sinθ) ⇒ e=1/2، y=−8."
+    },
+    {
+      "title": "الرؤوس وكتابة المعادلة",
+      "explanation": "عين جهة الدليل والمحور من الرؤوس والبؤرة. عوض زوايا المحور في الصيغة لإيجاد البسط أو بعد الدليل.",
+      "example": "r=6/(1−0.5cosθ) رأساه x=12 وx=−4."
+    },
+    {
+      "title": "التحويل للديكارتية",
+      "explanation": "اضرب المقام ثم استبدل r²=x²+y² وr cosθ=x أو r sinθ=y. أكمل المربع وحافظ على التمثيلات الموقعة.",
+      "example": "r=4/(1−sinθ) ⇒ x²=8y+16."
+    },
+    {
+      "title": "العلاقات الهندسية والمدار",
+      "explanation": "للقطع الناقص e=c/a وb²=a²−c²، وللزائد b²=c²−a²؛ في المدار الناقص حول البؤرة البسط a(1−e²).",
+      "example": "a=5,e=0.6 ⇒ أقرب 2 وأبعد 8."
+    },
+    {
+      "title": "الرسم وتغير المعاملات",
+      "explanation": "تحدد e النوع، وتغير d عند ثبات e يغير المقياس فقط. في القطع غير المحدود افصل الفروع عند المقامات الصفرية.",
+      "example": "دوران θ↦θ−δ يدير القطع بمقدار δ."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "T1",
+      "physicalPage": 184,
+      "printedPage": 511,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "ما تعريف الاختلاف المركزي لقطع مخروطي ببؤرة F ودليل L؟",
+      "answer": "e=PF/dist(P,L)",
+      "steps": [
+        "النسبة ثابتة وموجبة للقطوع غير المنحلة ذات دليل محدود."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T2",
+      "physicalPage": 185,
+      "printedPage": 512,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اشتق الصورة القطبية لقطع بؤرته الأصل ودليله x=d>0.",
+      "answer": "r=ed/(1+e cosθ)",
+      "steps": [
+        "علاقة المسافات |r|=e|d−x|.",
+        "عند استعمال r الموجه يمكن كتابة r=e(d−r cosθ) لتمثيل المنحنى، مع استبعاد المقام الصفري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1a",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(10)/(4+(3)cosθ).",
+      "answer": "e=3/4؛ قطع ناقص؛ x=10/3.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(-18)/(-3+(6)sinθ).",
+      "answer": "e=2؛ قطع زائد؛ y=-3.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(-8)/(-2+(6)cosθ).",
+      "answer": "e=3؛ قطع زائد؛ x=-4/3.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(12)/(4+(4)sinθ).",
+      "answer": "e=1؛ قطع مكافئ؛ y=3.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1C",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(2)/(5+(1)cosθ).",
+      "answer": "e=1/5؛ قطع ناقص؛ x=2.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=2 ودليله y=5، ومثله.",
+      "answer": "r=(10)/(1+(2)sinθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "بؤرة عند القطب، والرأسان [('9', 0), ('-3', 0)]؛ e=1/2. اكتب المعادلة القطبية.",
+      "answer": "r=9/2/(1+(-1/2)cosθ)",
+      "steps": [
+        "استعمل قيم θ على طرفي المحور؛ v₁=N/(1+B)، v₂=−N/(1−B).",
+        "بحل العلاقتين نحصل على e=1/2 ودليل x=-9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.ellipse_vertex_radius"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1 ودليله x=3، ومثله.",
+      "answer": "r=(3)/(1+(1)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "بؤرة عند القطب، والرأسان [(0, '-6'), (0, '-2')]؛ e=2. اكتب المعادلة القطبية.",
+      "answer": "r=6/(1+(-2)sinθ)",
+      "steps": [
+        "استعمل قيم θ على طرفي المحور؛ v₁=N/(1+B)، v₂=−N/(1−B).",
+        "بحل العلاقتين نحصل على e=2 ودليل y=-3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3a",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(6)/(1+(-1)sinθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "x²=(12)(y−(-3))",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(6−(-1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3b",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(4)/(1+(-3/5)cosθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(x−(15/4))²/(625/16)+y²/(25)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(4−(-3/5)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(3)/(1+(-3/2)cosθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(x−(-18/5))²/(144/25)−y²/(36/5)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(3−(-3/2)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(7)/(1+(1)sinθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "x²=(-14)(y−(7/2))",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(7−(1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(24)/(6+(6)sinθ).",
+      "answer": "e=1؛ قطع مكافئ؛ y=4.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(20)/(2+(-8)cosθ).",
+      "answer": "e=4؛ قطع زائد؛ x=-5/2.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(18)/(1+(4)cosθ).",
+      "answer": "e=4؛ قطع زائد؛ x=9/2.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(30)/(10+(5)sinθ).",
+      "answer": "e=1/2؛ قطع ناقص؛ y=6.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(-15)/(-5+(5)cosθ).",
+      "answer": "e=1؛ قطع مكافئ؛ x=-3.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(12)/(5+(-4)sinθ).",
+      "answer": "e=4/5؛ قطع ناقص؛ y=-3.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(-9)/(-3/10+(6/5)sinθ).",
+      "answer": "e=4؛ قطع زائد؛ y=-15/2.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(12)/(3+(3)cosθ).",
+      "answer": "e=1؛ قطع مكافئ؛ x=4.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9a",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(8)/(2+(2)sinθ).",
+      "answer": "e=1؛ قطع مكافئ؛ y=4.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9b",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(30)/(5+(12)cosθ).",
+      "answer": "e=12/5؛ قطع زائد؛ x=5/2.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1 ودليله y=5، ومثله.",
+      "answer": "r=(5)/(1+(1)sinθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=3/5 ودليله x=-10، ومثله.",
+      "answer": "r=(6)/(1+(-3/5)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=4 ودليله x=3، ومثله.",
+      "answer": "r=(12)/(1+(4)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1/5 ودليله y=6، ومثله.",
+      "answer": "r=(6/5)/(1+(1/5)sinθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=3 ودليله y=-8، ومثله.",
+      "answer": "r=(24)/(1+(-3)sinθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1 ودليله x=-2، ومثله.",
+      "answer": "r=(2)/(1+(-1)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "بؤرة عند القطب، والرأسان [('5', 0), ('-45', 0)]؛ e=4/5. اكتب المعادلة القطبية.",
+      "answer": "r=9/(1+(4/5)cosθ)",
+      "steps": [
+        "استعمل قيم θ على طرفي المحور؛ v₁=N/(1+B)، v₂=−N/(1−B).",
+        "بحل العلاقتين نحصل على e=4/5 ودليل x=45/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.ellipse_vertex_radius"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "بؤرة عند القطب، والرأسان [('-20', 0), ('-4', 0)]؛ e=3/2. اكتب المعادلة القطبية.",
+      "answer": "r=10/(1+(-3/2)cosθ)",
+      "steps": [
+        "استعمل قيم θ على طرفي المحور؛ v₁=N/(1+B)، v₂=−N/(1−B).",
+        "بحل العلاقتين نحصل على e=3/2 ودليل x=-20/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(6)/(1+(1)sinθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "x²=(-12)(y−(3))",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(6−(1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(24)/(4+(1)cosθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(x−(-8/5))²/(1024/25)+y²/(192/5)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "16(x²+y²)=(24−(1)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(6)/(1+(-3/2)cosθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(x−(-36/5))²/(576/25)−y²/(144/5)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(6−(-3/2)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(28/5)/(1+(3/5)sinθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(y−(-21/4))²/(1225/16)+x²/(49)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(28/5−(3/5)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(10)/(1+(-1)cosθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "y²=(20)(x−(-5))",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(10−(-1)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(8)/(1/2+(-3/2)sinθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(y−(-6))²/(4)−x²/(32)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1/4(x²+y²)=(8−(-3/2)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(5)/(1+(5/4)sinθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(y−(100/9))²/(6400/81)−x²/(400/9)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(5−(5/4)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل r=(7)/(1+(-2/5)cosθ) إلى الصورة الديكارتية القياسية.",
+      "answer": "(x−(10/3))²/(625/9)+y²/(175/3)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(7−(-2/5)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع القطع وارسم r=3/(2+(1)sin(θ+(0.333333)π)).",
+      "answer": "قطع ناقص؛ e=1/2؛ دوران للمحور بمقدار -0.333333π.",
+      "steps": [
+        "اقسم على ثابت المقام؛ الإزاحة الزاوية تدير الرسم بعكس إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع القطع وارسم r=4/(1+(1)cos(θ+(-0.25)π)).",
+      "answer": "قطع مكافئ؛ e=1؛ دوران للمحور بمقدار 0.25π.",
+      "steps": [
+        "اقسم على ثابت المقام؛ الإزاحة الزاوية تدير الرسم بعكس إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع القطع وارسم r=3/(1+(-1)cos(θ+(0.166667)π)).",
+      "answer": "قطع مكافئ؛ e=1؛ دوران للمحور بمقدار -0.166667π.",
+      "steps": [
+        "اقسم على ثابت المقام؛ الإزاحة الزاوية تدير الرسم بعكس إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع القطع وارسم r=5/(1+(2)sin(θ+(0.75)π)).",
+      "answer": "قطع زائد؛ e=2؛ دوران للمحور بمقدار -0.75π.",
+      "steps": [
+        "اقسم على ثابت المقام؛ الإزاحة الزاوية تدير الرسم بعكس إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع الرسم الموضح واتجاه الدليل واكتب معادلة مناسبة.",
+      "answer": "r=(8)/(1+(1)cosθ)؛ قطع مكافئ؛ x=8",
+      "steps": [
+        "قارن جهة الدليل والمسافة إلى القطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع الرسم الموضح واتجاه الدليل واكتب معادلة مناسبة.",
+      "answer": "r=(6)/(1+(-1)sinθ)؛ قطع مكافئ؛ y=-6",
+      "steps": [
+        "قارن جهة الدليل والمسافة إلى القطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع الرسم الموضح واتجاه الدليل واكتب معادلة مناسبة.",
+      "answer": "r=(6)/(2+(-1)cosθ)؛ قطع ناقص؛ x=-6",
+      "steps": [
+        "قارن جهة الدليل والمسافة إلى القطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد نوع الرسم الموضح واتجاه الدليل واكتب معادلة مناسبة.",
+      "answer": "r=(10)/(1+(2)sinθ)؛ قطع زائد؛ y=5",
+      "steps": [
+        "قارن جهة الدليل والمسافة إلى القطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(10)/(2+(-1/2)cosθ).",
+      "answer": "e=1/4؛ قطع ناقص؛ x=-20.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(1)/(1/4+(-1/4)sinθ).",
+      "answer": "e=1؛ قطع مكافئ؛ y=-4.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(8)/(2/5+(6/5)sinθ).",
+      "answer": "e=3؛ قطع زائد؛ y=20/3.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل y=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(6)/(4+(1)cosθ).",
+      "answer": "e=1/4؛ قطع ناقص؛ x=6.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38a",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "مدار إهليلجي في نموذج فلكي له أقرب بعد 2 وأبعد بعد 8 وحدة فلكية؛ البؤرة الشمس عند القطب والأبعد على المحور القطبي الموجب. اكتب معادلته.",
+      "answer": "r=3.2/(1−0.6cosθ)",
+      "steps": [
+        "a=(8+2)/2=5؛ e=(8−2)/(8+2)=0.6؛ a(1−e²)=3.2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38b",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل أقرب وأبعد مسافتين 2 و8 وحدة فلكية إلى كيلومترات باستعمال 1 AU≈149.6 مليون km.",
+      "answer": "299.2 مليون km؛ 1196.8 مليون km",
+      "steps": [
+        "اضرب في 149.6 مليون."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أثبت b=a√(1−e²) للقطع الناقص.",
+      "answer": "b²=a²−c²=a²(1−e²)",
+      "steps": [
+        "e=c/a؛ خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أثبت b=a√(e²−1) للقطع الزائد.",
+      "answer": "b²=c²−a²=a²(e²−1)",
+      "steps": [
+        "e=c/a؛ خذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أثبت أن بعد دليل قطع زائد عن البؤرة المناظرة يساوي a(e²−1)/e.",
+      "answer": "c−a/e=ae−a/e=a(e²−1)/e",
+      "steps": [
+        "بعد الدليل عن المركز a/e؛ بعد البؤرة عن المركز c=ae."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل x²=6y+9 إلى قطبية مع بؤرة عند القطب.",
+      "answer": "بعد إكمال الصورة x²=6(y+1.5): رأس (0,−1.5)، بؤرة (0,0)، دليل y=−3؛ r=3/(1−sinθ).",
+      "steps": [
+        "4p=6؛ p=1.5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل x²=−8y+16 إلى قطبية مع بؤرة عند القطب.",
+      "answer": "رأس (0,2)، بؤرة (0,0)، دليل y=4؛ r=4/(1+sinθ).",
+      "steps": [
+        "p=−2؛ الدليل y=k−p=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل (x−3)²/25+y²/16=1 إلى قطبية.",
+      "answer": "r=(16/5)/(1−(3/5)cosθ)",
+      "steps": [
+        "c=3، البؤرة اليسرى الأصل؛ e=3/5، نصف الوتر البؤري b²/a=16/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حوّل (x+4)²/100+y²/84=1 إلى قطبية.",
+      "answer": "r=(42/5)/(1+(2/5)cosθ)",
+      "steps": [
+        "c=4، البؤرة اليمنى الأصل؛ e=2/5، b²/a=42/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46a",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اشتق معادلة مدار إهليلجي نصف محوره الأكبر a واختلافه e، البؤرة عند القطب والأوج نحو x الموجب.",
+      "answer": "r=a(1−e²)/(1−e cosθ)",
+      "steps": [
+        "بعد الدليل عن البؤرة a/e−ae؛ البسط e·d=a(1−e²)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46b",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أثبت بعدي الحضيض والأوج في المعادلة السابقة.",
+      "answer": "الحضيض a(1−e)، والأوج a(1+e)",
+      "steps": [
+        "عند cosθ=−1 و1 على الترتيب؛ 0<e<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c1",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: الأرض، a=1.0 AU وe=0.017. احسب الحضيض والأوج.",
+      "answer": "0.98300 AU؛ 1.01700 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: المشتري، a=5.203 AU وe=0.048. احسب الحضيض والأوج.",
+      "answer": "4.95326 AU؛ 5.45274 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c3",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: المريخ، a=1.524 AU وe=0.093. احسب الحضيض والأوج.",
+      "answer": "1.38227 AU؛ 1.66573 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c4",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: عطارد، a=0.387 AU وe=0.206. احسب الحضيض والأوج.",
+      "answer": "0.30728 AU؛ 0.46672 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c5",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: نبتون، a=30.06 AU وe=0.009. احسب الحضيض والأوج.",
+      "answer": "29.78946 AU؛ 30.33054 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c6",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: زحل، a=9.539 AU وe=0.056. احسب الحضيض والأوج.",
+      "answer": "9.00482 AU؛ 10.07318 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c7",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: أورانوس، a=19.18 AU وe=0.047. احسب الحضيض والأوج.",
+      "answer": "18.27854 AU؛ 20.08146 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c8",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في جدول المدار المعطى: الزهرة، a=0.723 AU وe=0.007. احسب الحضيض والأوج.",
+      "answer": "0.71794 AU؛ 0.72806 AU",
+      "steps": [
+        "القيم المدخلة مقربة لأغراض التمرين؛ عوض a(1−e) وa(1+e)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46d",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "وفق القيم المعطاة في الجدول، أي مدار له أصغر وأكبر فرق بين الأوج والحضيض؟",
+      "answer": "الزهرة أصغر وأورانوس أكبر",
+      "steps": [
+        "الفرق 2ae؛ للزهرة ≈0.01012 AU، ولأورانوس ≈1.80292 AU."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "للقطع الزائد (x−1)²/16−y²/9=1، انقل البؤرة اليسرى إلى القطب واكتب معادلته بإحداثيات جديدة.",
+      "answer": "x′=x+4، y′=y؛ r=(9/4)/(1+(5/4)cosθ)",
+      "steps": [
+        "c=5؛ المركز الجديد x′=5، الدليل القريب x′=5−16/5=9/5؛ e=5/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "للقطع الناقص (x+2)²/25+y²/9=1، انقل البؤرة اليمنى إلى القطب واكتب المعادلة.",
+      "answer": "x′=x−2، y′=y؛ r=(9/5)/(1+(4/5)cosθ)",
+      "steps": [
+        "c=4؛ المركز الجديد −4، الدليل القريب x′=25/4−4=9/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49a1",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1/3 ودليله x=4، ومثله.",
+      "answer": "r=(4/3)/(1+(1/3)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49a2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=2/3 ودليله x=4، ومثله.",
+      "answer": "r=(8/3)/(1+(2/3)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49a3",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=4/3 ودليله x=4، ومثله.",
+      "answer": "r=(16/3)/(1+(4/3)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49a4",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=5/3 ودليله x=4، ومثله.",
+      "answer": "r=(20/3)/(1+(5/3)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49b",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "قارن الرسوم الأربعة السابقة ذات الدليل الثابت x=4.",
+      "answer": "يتغير النوع من ناقص إلى زائد عند تجاوز e=1؛ وعند e=1 مكافئ.",
+      "steps": [
+        "ارسمها بمقياس واحد، وقارن الأبعاد والفروع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49c",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "ماذا يحدث عند زيادة e نحو 1 من أسفل؟",
+      "answer": "يمتد القطع الناقص بعيداً في الجهة المقابلة للدليل ويقترب الجزء القريب من القطع المكافئ.",
+      "steps": [
+        "عند θ=π يكون r=ed/(1−e) غير محدود في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49d1",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1/2 ودليله x=1/2، ومثله.",
+      "answer": "r=(1/4)/(1+(1/2)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49d2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1/2 ودليله x=1، ومثله.",
+      "answer": "r=(1/2)/(1+(1/2)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49d3",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اكتب المعادلة القطبية لقطع بؤرته القطب، e=1/2 ودليله x=3، ومثله.",
+      "answer": "r=(3/2)/(1+(1/2)cosθ)",
+      "steps": [
+        "اختر cosθ للدليل الرأسي وsinθ للأفقي.",
+        "البسط ed الموجب حيث d هو مقدار بعد الدليل؛ إشارة المقام توافق جهة الدليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49e",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "عند e=1/2 كيف يتغير الرسم إذا ضاعفنا d؟",
+      "answer": "يتضاعف كل بعد عن القطب؛ الشكل مماثل ومقياسه يتغير.",
+      "steps": [
+        "r يتناسب خطياً مع d."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49f",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "استنتج العلاقة بين d وطولي المحورين عند e ثابت للقطع الناقص.",
+      "answer": "a=ed/(1−e²)، b=ed/√(1−e²)؛ كلاهما يتناسب مع d.",
+      "steps": [
+        "استعمل نصف الوتر البؤري a(1−e²)=ed."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اشتق r=ed/(1−ecosθ) لقطع بؤرته الأصل ودليله x=−d.",
+      "answer": "r=ed/(1−ecosθ)",
+      "steps": [
+        "استعمل |r|=e·|فرق الإحداثي عن الدليل|.",
+        "اكتب العلاقة الموجهة r=e(d+rcosθ) ثم حل لـr."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اشتق r=ed/(1+esinθ) لقطع بؤرته الأصل ودليله y=+d.",
+      "answer": "r=ed/(1+esinθ)",
+      "steps": [
+        "استعمل |r|=e·|فرق الإحداثي عن الدليل|.",
+        "اكتب العلاقة الموجهة r=e(d−rsinθ) ثم حل لـr."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اشتق r=ed/(1−esinθ) لقطع بؤرته الأصل ودليله y=−d.",
+      "answer": "r=ed/(1−esinθ)",
+      "steps": [
+        "استعمل |r|=e·|فرق الإحداثي عن الدليل|.",
+        "اكتب العلاقة الموجهة r=e(d+rsinθ) ثم حل لـr."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "اذكر تعريفين هندسيين للقطع المخروطي.",
+      "answer": "تقاطع سطح مخروط مع مستوى؛ أو محل نقاط تحقق نسبة ثابتة بين المسافتين إلى البؤرة والدليل (لغير الدائرة في هذه الصيغة).",
+      "steps": [
+        "الاختلاف المركزي يميز الناقص والمكافئ والزائد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "لماذا لا تعطي r=ed/(1+e sinθ) دائرة غير منعدمة عندما d ثابت محدود؟",
+      "answer": "الدائرة تتطلب e=0، وعندها يكون البسط ed=0؛ للحصول على دائرة حدية يجب تثبيت البسط وترك d يزداد.",
+      "steps": [
+        "لا تخلط الدائرة كحالة حدية مع صيغة الدليل المحدود."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "بؤرة عند القطب، والرأسان [('3', 0), ('-9', 0)]؛ e=1/2. اكتب المعادلة القطبية.",
+      "answer": "r=9/2/(1+(1/2)cosθ)",
+      "steps": [
+        "استعمل قيم θ على طرفي المحور؛ v₁=N/(1+B)، v₂=−N/(1−B).",
+        "بحل العلاقتين نحصل على e=1/2 ودليل x=9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.ellipse_vertex_radius"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "بؤرة عند القطب، والرأسان [(0, '10'), (0, '-4')]؛ e=3/7. اكتب المعادلة القطبية.",
+      "answer": "r=40/7/(1+(-3/7)sinθ)",
+      "steps": [
+        "استعمل قيم θ على طرفي المحور؛ v₁=N/(1+B)، v₂=−N/(1−B).",
+        "بحل العلاقتين نحصل على e=3/7 ودليل y=-40/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.ellipse_vertex_radius"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "كيف تجد بعد نقطة على القطع عن البؤرة عند القطب إذا علمت إحداثياتها؟",
+      "answer": "في القطبية |r|؛ وفي الديكارتية √(x²+y²).",
+      "steps": [
+        "المسافة غير سالبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-1.732,1.732).",
+      "answer": "(2.449,2.356) و(-2.449,5.498)",
+      "steps": [
+        "r=√(x²+y²)؛ الزوايا بالراديان ضمن [0,2π)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-3,-5).",
+      "answer": "(5.831,4.172) و(-5.831,1.030)",
+      "steps": [
+        "r=√(x²+y²)؛ الزوايا بالراديان ضمن [0,2π)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (9,-12).",
+      "answer": "(15.000,5.356) و(-15.000,2.214)",
+      "steps": [
+        "r=√(x²+y²)؛ الزوايا بالراديان ضمن [0,2π)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "صنف r=4+4cosθ.",
+      "answer": "منحنى قلبي",
+      "steps": [
+        "طبق خصائص النوع؛ للناقص a²=b²+c²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "صنف r=−3sin3θ.",
+      "answer": "وردة ثلاث بتلات",
+      "steps": [
+        "طبق خصائص النوع؛ للناقص a²=b²+c²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "صنف r=3θ/2، θ≥0.",
+      "answer": "حلزون أرخميدس",
+      "steps": [
+        "طبق خصائص النوع؛ للناقص a²=b²+c²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "قطع ناقص مركزه (5,4) ورأسا محوره الأصغر (5,1),(5,7) وبؤرتاه (1,4),(9,4). أوجد المعادلة.",
+      "answer": "(x−5)²/25+(y−4)²/9=1",
+      "steps": [
+        "طبق خصائص النوع؛ للناقص a²=b²+c²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "قطع ناقص نهايتا محوره الأكبر (−3,4),(9,4)، ومحوره الأصغر (3,1),(3,7).",
+      "answer": "(x−3)²/36+(y−4)²/9=1",
+      "steps": [
+        "طبق خصائص النوع؛ للناقص a²=b²+c²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "قطع ناقص بؤرتاه (0,−1),(8,−1) ومحوره الأصغر 6.",
+      "answer": "(x−4)²/25+(y+1)²/9=1",
+      "steps": [
+        "طبق خصائص النوع؛ للناقص a²=b²+c²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "في نموذج ميداليات، أوزان الذهب والفضة والبرونز (3,2,1). قارن الفرق (40,30,25) و(35,40,30).",
+      "answer": "الفريق الثاني:215 مقابل 205",
+      "steps": [
+        "اضرب نقطياً في متجه الأوزان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "sinθ=3/5 في الربع الأول. جد cos2θ,sin2θ,tan2θ.",
+      "answer": "7/25،24/25،24/7",
+      "steps": [
+        "cosθ=4/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "tanθ=−4/3 في الربع الثاني. جد cos2θ,sin2θ,tan2θ.",
+      "answer": "−7/25،−24/25،24/7",
+      "steps": [
+        "sinθ=4/5، cosθ=−3/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "sinθ=−3/5 في الربع الثالث. جد cos2θ,sin2θ,tan2θ.",
+      "answer": "7/25،24/25،24/7",
+      "steps": [
+        "cosθ=−4/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "تقاربات y=sec(x+π/4).",
+      "answer": "x=π/4+kπ",
+      "steps": [
+        "cos(x+π/4)=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "تقاربات y=3cot(x/3).",
+      "answer": "x=3kπ",
+      "steps": [
+        "sin(x/3)=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "تقاربات y=2cot((x−π)/2)+1.",
+      "answer": "x=π+2kπ",
+      "steps": [
+        "المقام صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "secθ=2 في الربع الأول؛ جد القيم الباقية.",
+      "answer": "cos=1/2، sin=√3/2، tan=√3، csc=2√3/3، cot=√3/3",
+      "steps": [
+        "مثلث 30-60-90."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "cscθ=√5 في الربع الأول؛ جد القيم الباقية.",
+      "answer": "sin=1/√5، cos=2/√5، tan=1/2، sec=√5/2، cot=2",
+      "steps": [
+        "هوية فيثاغورس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "بكرتان متصلتان بحزام دون انزلاق قطر الأولى 12 cm والثانية 8 cm، الأولى 100 rpm. جد الثانية.",
+      "answer": "150 rpm",
+      "steps": [
+        "السرعة الخطية متساوية؛ 12×100/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "أوجد مركبات ومقدار المتجه من (2,3,−1) إلى (−4,1,2).",
+      "answer": "(−6,−2,3)،7",
+      "steps": [
+        "مجموع المربعات 49."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "جد e للقطع x²/36+y²/20=1.",
+      "answer": "2/3",
+      "steps": [
+        "c²=16؛ a=6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "حدد الاختلاف المركزي ونوع القطع والدليل لـ r=(4)/(3+(-1)cosθ).",
+      "answer": "e=1/3؛ قطع ناقص؛ x=-4.",
+      "steps": [
+        "اقسم البسط والمقام على ثابت المقام A؛ e=|B/A|.",
+        "الدليل x=N/B؛ إشارة معامل الدالة تحدد جهته."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "ما نوع r=6/(1+2cosθ)؟",
+      "answer": "قطع زائد",
+      "steps": [
+        "e=2>1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u15.l04.polar_conic_context",
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "قطع ناقص",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 185,
+      "printedPage": 512,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "ما دليل r=4/(1−0.5sinθ)؟",
+      "answer": "y=−8",
+      "steps": [
+        "البسط 4=ed؛ d=8 والإشارة سالبة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u15.l04.polar_conic_context",
+        "uae.g11.unified.u15.l04.eccentricity_directrix_exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "y=8",
+        "x=−8"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "topic": "الصور القطبية للقطوع المخروطية",
+      "prompt": "للقطع r=6/(1−0.5cosθ)، ما بعد الرأس عند θ=0؟",
+      "answer": "12",
+      "steps": [
+        "6/(1−0.5)=12."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u15.l04.polar_conic_context",
+        "uae.g11.unified.u15.l04.ellipse_vertex_radius"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "4",
+        "6"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 184,
+      "printedPage": 511,
+      "item": "T1",
+      "group": "T1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 185,
+      "printedPage": 512,
+      "item": "T2",
+      "group": "T2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 186,
+      "printedPage": 513,
+      "item": "G1C",
+      "group": "G1C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 187,
+      "printedPage": 514,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "item": "E3a",
+      "group": "E3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "item": "E3b",
+      "group": "E3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 188,
+      "printedPage": 515,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q9a",
+      "group": "Q9a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q9b",
+      "group": "Q9b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q38a",
+      "group": "Q38a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q38b",
+      "group": "Q38b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 189,
+      "printedPage": 516,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46a",
+      "group": "Q46a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46b",
+      "group": "Q46b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c1",
+      "group": "Q46c1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c2",
+      "group": "Q46c2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c3",
+      "group": "Q46c3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c4",
+      "group": "Q46c4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c5",
+      "group": "Q46c5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c6",
+      "group": "Q46c6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c7",
+      "group": "Q46c7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46c8",
+      "group": "Q46c8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q46d",
+      "group": "Q46d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49a1",
+      "group": "Q49a1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49a2",
+      "group": "Q49a2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49a3",
+      "group": "Q49a3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49a4",
+      "group": "Q49a4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49b",
+      "group": "Q49b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49c",
+      "group": "Q49c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49d1",
+      "group": "Q49d1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49d2",
+      "group": "Q49d2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49d3",
+      "group": "Q49d3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49e",
+      "group": "Q49e",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q49f",
+      "group": "Q49f",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 190,
+      "printedPage": 517,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 191,
+      "printedPage": 518,
+      "item": "Q77",
+      "group": "Q77",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 186,
+      "printedPage": 513,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 185,
+      "printedPage": 512,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 187,
+      "printedPage": 514,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1a — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E1b — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E2a — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "E2b — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "G2A — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "G2B — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "E3a — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "E3b — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q2 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q4 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q5 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q10 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q11 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q12 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q13 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q14 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q15 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q16 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q17 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q18 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q19 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "Q20 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q26 — دوران القطع",
+      "expected": "نافذة محدودة لتمثيل المنحنى المدور.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "Q27 — دوران القطع",
+      "expected": "نافذة محدودة لتمثيل المنحنى المدور.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "Q28 — دوران القطع",
+      "expected": "نافذة محدودة لتمثيل المنحنى المدور.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
+    },
+    {
+      "group": "Q29 — دوران القطع",
+      "expected": "نافذة محدودة لتمثيل المنحنى المدور.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "Q30 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
+    },
+    {
+      "group": "Q31 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "Q32 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "Q33 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "Q34 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q35 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "Q36 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "Q37 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "Q49a1 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    },
+    {
+      "group": "Q49a2 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    },
+    {
+      "group": "Q49a3 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+      ]
+    },
+    {
+      "group": "Q49a4 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "Q49d1 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+      ]
+    },
+    {
+      "group": "Q49d2 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+      ]
+    },
+    {
+      "group": "Q49d3 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
+      ]
+    },
+    {
+      "group": "Q55 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "Q56 — قطع مخروطي",
+      "expected": "البؤرة عند القطب؛ الفروع غير المحدودة مقصوصة عند نافذة الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-099-M2-184-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 184,
+        "printedPage": 511
+      },
+      "expectedMathematics": "البؤرة والدليل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-099-M2-184-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 184,
+        "printedPage": 511
+      },
+      "expectedMathematics": "تصنيف الاختلاف المركزي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-099-M2-185-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 185,
+        "printedPage": 512
+      },
+      "expectedMathematics": "الصورة القطبية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-099-M2-186-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 186,
+        "printedPage": 513
+      },
+      "expectedMathematics": "إيجاد الدليل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-099-M2-187-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 187,
+        "printedPage": 514
+      },
+      "expectedMathematics": "الرؤوس وكتابة المعادلة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-099-M2-188-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 188,
+        "printedPage": 515
+      },
+      "expectedMathematics": "التحويل للديكارتية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-099-M2-190-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 190,
+        "printedPage": 517
+      },
+      "expectedMathematics": "العلاقات الهندسية والمدار",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-099-M2-190-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 190,
+        "printedPage": 517
+      },
+      "expectedMathematics": "الرسم وتغير المعاملات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:8-4 (ص PDF 184)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF184, direct visual review PDF184–191."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "632be22e5b5a2590d89862f4389012ca83fb41c159f29af640880ac9f3c78d0f",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}
