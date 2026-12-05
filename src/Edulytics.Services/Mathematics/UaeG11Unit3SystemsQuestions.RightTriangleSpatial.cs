@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11IdSupports(f))return G11IdPrompt(f,p);
         if(G11IvSupports(f))return G11IvPrompt(f,p);
         if(G11StSupports(f))return G11StPrompt(f,p);
         if(G11OgSupports(f))return G11OgPrompt(f,p);
@@ -524,6 +525,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11IdSupports(f))return G11IdSolve(f,p);
         if(G11IvSupports(f))return G11IvSolve(f,p);
         if(G11StSupports(f))return G11StSolve(f,p);
         if(G11OgSupports(f))return G11OgSolve(f,p);
@@ -551,6 +553,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11IdSupports(f))return G11IdVerify(f,p,raw);
         if(G11IvSupports(f))return G11IvVerify(f,p,raw);
         if(G11StSupports(f))return G11StVerify(f,p,raw);
         if(G11OgSupports(f))return G11OgVerify(f,p,raw);
@@ -1702,5 +1705,126 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(z.Length!=2||!LogPropParse(z[0],out long n0,out long d0)||!LogPropParse(z[1],out long n1,out long d1)||d0<=0||d1<=0)return false;
         int sg=t%2==0?1:-1,ss=a%2==0?1:-1;
         return m%2==0?UaeG10TrigScalar.Matches(ss,4,z[0])&&UaeG10TrigScalar.Matches(sg,4,z[1]):UaeG10TrigScalar.Matches(-sg*ss,4,z[0])&&UaeG10TrigScalar.Matches(1,4,z[1]);
+    }
+
+    private const string G11IdPrefix="uae.g11.unified.u10.l01.";
+    private static bool G11IdSupports(string? f)=>f is not null&&f.StartsWith(G11IdPrefix,StringComparison.Ordinal)&&f[G11IdPrefix.Length..] is "signed_ratio_target" or "signed_ratio_pair" or "cofunction_shift_value" or "symbolic_identity_choice" or "identity_context_value";
+    private static string G11IdName(string f)=>f[G11IdPrefix.Length..];
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11IdBank=[
+        ("secθ cscθ−cotθ","tanθ","cotθ","sinθ"),
+        ("secθ−tanθ sinθ","cosθ","secθ","sinθ"),
+        ("sin²θ cosθ−sin(π/2−θ)","−cos³θ","−sin³θ","cos³θ"),
+        ("−csc(π/2−θ)−tan²θ secθ","−sec³θ","−secθ","−csc³θ"),
+        ("sinθ cosθ/(1−sinθ)−(1+sinθ)/cosθ","−cosθ","cosθ","−sinθ"),
+        ("cosθ/(1+sinθ)+(1+sinθ)/cosθ","2secθ","2cscθ","secθ"),
+        ("cscθ/(1+secθ)+cscθ/(1−secθ)","−2cot²θ cscθ","2cot²θ cscθ","−2tan²θ cscθ"),
+        ("cos²θ/(1−sinθ)","1+sinθ","1−sinθ","1+cosθ"),
+        ("cscθ secθ−tanθ","cotθ","tanθ","cscθ"),
+        ("cscθ−cosθ cotθ","sinθ","cosθ","cscθ"),
+        ("secθ cotθ−sinθ","cos²θ cscθ","sin²θ secθ","cosθ cscθ"),
+        ("(tanθ+sinθ secθ)/(cscθ tanθ)","2sinθ","2cosθ","2tanθ"),
+        ("(1−sin²θ)/(csc²θ−1)","sin²θ","cos²θ","tan²θ"),
+        ("(cscθ cosθ+cotθ)/(secθ cotθ)","2cosθ","2sinθ","2secθ"),
+        ("(secθ cscθ−tanθ)/(secθ cscθ)","cos²θ","sin²θ","sec²θ"),
+        ("sec²θ/(cot²θ+1)","tan²θ","cot²θ","sec²θ"),
+        ("cotθ−csc²θ cotθ","−cot³θ","−tan³θ","cot³θ"),
+        ("cotθ−cos³θ cscθ","cosθ sinθ","cos²θ","sinθ"),
+        ("cosθ/(secθ+1)+cosθ/(secθ−1)","2cot²θ","2tan²θ","cot²θ"),
+        ("(1−cosθ)/tanθ+sinθ/(1+cosθ)","sinθ","cosθ","tanθ"),
+        ("1/(secθ+1)+1/(secθ−1)","2cosθ csc²θ","2sinθ sec²θ","2cotθ"),
+        ("sinθ/(cscθ+1)+sinθ/(cscθ−1)","2tan²θ","2cot²θ","tan²θ"),
+        ("sinθ/(cscθ−cotθ)","1+cosθ","1−cosθ","1+sinθ"),
+        ("cscθ/(1−sinθ)","sec²θ(cscθ+1)","sec²θ(cscθ−1)","csc²θ(secθ+1)"),
+        ("cotθ/(secθ−tanθ)","cscθ+1","cscθ−1","secθ+1"),
+        ("cotθ/(1+sinθ)","secθ(cscθ−1)","secθ(cscθ+1)","cscθ(secθ−1)"),
+        ("3tanθ/(1−cosθ)","3cscθ(secθ+1)","3cscθ(secθ−1)","3secθ(cscθ+1)"),
+        ("2sinθ/(cotθ+cscθ)","2(1−cosθ)","2(1+cosθ)","2(1−sinθ)"),
+        ("sinθ/(1−secθ)","−cotθ(1+cosθ)","cotθ(1+cosθ)","−cotθ(1−cosθ)"),
+        ("cot²θ cosθ/(cscθ−1)","cotθ(1+sinθ)","cotθ(1−sinθ)","tanθ(1+sinθ)"),
+        ("sinθ tanθ/(cosθ+1)","secθ−1","secθ+1","cscθ−1"),
+        ("tanθ−cscθ secθ","−cotθ","cotθ","−tanθ"),
+        ("cosθ+tanθ sinθ","secθ","cscθ","cosθ"),
+        ("cscθ tan²θ−sec²θ cscθ","−cscθ","cscθ","−secθ"),
+        ("secθ cscθ−cosθ cscθ","tanθ","cotθ","secθ"),
+        ("sinθ cscθ/cotθ","tanθ","cotθ","secθ"),
+        ("(tan²θ csc²θ−1)/sec²θ","sin²θ","cos²θ","tan²θ"),
+        ("secθ(1−cos²θ)/sinθ","tanθ","cotθ","sinθ"),
+        ("tanθ cos²θ","sinθ cosθ","sin²θ","cos²θ"),
+        ("csc²θ−cot²θ","1","−1","sin²θ"),
+        ("cosθ cscθ/tanθ","cot²θ","tan²θ","cotθ"),
+        ("secθ tan²θ+secθ","sec³θ","sec²θ","csc³θ"),
+        ("cos(π/2−θ)cotθ","cosθ","sinθ","cotθ"),
+        ("cotθ secθ","cscθ","secθ","tanθ"),
+        ("sinθ(1+cot²θ)","cscθ","secθ","sinθ"),
+        ("sin(π/2−θ)secθ","1","−1","tanθ"),
+        ("cos(−θ)/sin(−θ)","−cotθ","cotθ","−tanθ"),
+        ("(1−sin²θ)/sin²θ","cot²θ","tan²θ","sec²θ"),
+        ("tanθ cscθ","secθ","cscθ","cotθ"),
+        ("1/sin²θ−cos²θ/sin²θ","1","−1","cot²θ"),
+        ("3(csc²θ−cot²θ)","3","1","−3"),
+        ("(1+sinθ)(1−sinθ)","cos²θ","sin²θ","1"),
+        ("3−3sin²θ","3cos²θ","3sin²θ","cos²θ"),
+        ("tan(π/2−θ)secθ/(1−csc²θ)","−sinθ sec²θ","−cosθ csc²θ","sinθ sec²θ"),
+        ("(cos(π/2−θ)−1)/(1+sin(−θ))","−1","1","tanθ"),
+        ("(secθ sinθ+cos(π/2−θ))/(1+secθ)","sinθ","cosθ","tanθ"),
+        ("cotθ cosθ/(tan(−θ)sin(π/2−θ))","−cot²θ","cot²θ","−tan²θ"),
+        ("sec²θ−tan²θ","1","−1","tan²θ")
+    ];
+    private static int G11IdIndex(int a,int b,int m,int t)=>(a*13+b*7+m+t)%G11IdBank.Length;
+    private static (int J,int K,int L) G11IdIndices(int a,int b,int m,int t)
+    {
+        int j=m,k=(j+1+t%5)%6,l=(k+1+a%5)%6;
+        if(l==j)l=(l+1)%6;
+        if(l==k)l=(l+1)%6;
+        if(l==j)l=(l+1)%6;
+        return(j,k,l);
+    }
+    private static string G11IdPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];
+        var q=G11GtPoint(a,b,m);var r=G11GtSquares(q.X,q.Y,q.R);var j=G11IdIndices(a,b,m,t);
+        int qd=q.X>0?(q.Y>0?1:4):(q.Y>0?2:3),i=G11IdIndex(a,b,m,t),rot=(a+b+t)%3;var z=G11IdBank[i];var choices=new[]{z.Answer,z.D1,z.D2};
+        int cof=new[]{1,0,5,4,3,2}[m],sg=(m is 0 or 2 or 3 or 5)?-1:1;
+        string raw=G11GtRender(r[cof]);
+        return G11IdName(f) switch{
+          "signed_ratio_target"=>$"إذا {G11RtNames[j.J]}θ={G11GtRender(r[j.J])} وكانت θ في الربع {qd}، أوجد {G11RtNames[j.K]}θ بدقة.",
+          "signed_ratio_pair"=>$"إذا {G11RtNames[j.J]}θ={G11GtRender(r[j.J])} وكانت θ في الربع {qd}، أوجد {G11RtNames[j.K]}θ ثم {G11RtNames[j.L]}θ بدقة.",
+          "cofunction_shift_value"=>$"إذا {G11RtNames[cof]}θ={raw}، أوجد {G11RtNames[m]}(θ−π/2) بدقة.",
+          "symbolic_identity_choice"=>$"اختر التعبير المكافئ لـ {z.Expr} على المجال الأصلي؛ 1: {choices[(3-rot)%3]}؛ 2: {choices[(4-rot)%3]}؛ 3: {choices[(5-rot)%3]}. أدخل رقم الاختيار.",
+          _=>m switch{
+            0=>$"في نموذج I=I₀−I₀/csc²θ، إذا θ=60° فأوجد I/I₀ بدقة.",
+            1=>$"في نموذج B=F cscθ/(Iℓ)، حيث B={a}, I={b}, ℓ={t}, sinθ=1/2، أوجد F.",
+            2=>$"إذا e=W secθ/(AS)، حيث e=1/2، A={a}, S={b}, cosθ=1/2، أوجد W.",
+            3=>$"إذا mg sinθ−μN=0 وN=mg cosθ وtanθ={a}/{b}، أوجد μ.",
+            4=>$"إذا secθ=I/(ER²)، وI={a*b}, R={b}, cosθ=1/2، أوجد E بدقة.",
+            _=>$"في نموذج h=({a}+{b})/(1+tan²θ)، حيث cosθ=1/2، أوجد h بدقة."}};
+    }
+    private static string G11IdSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];var q=G11GtPoint(a,b,m);var r=G11GtSquares(q.X,q.Y,q.R);var j=G11IdIndices(a,b,m,t);
+        int cof=new[]{1,0,5,4,3,2}[m],sg=(m is 0 or 2 or 3 or 5)?-1:1;
+        var v=r[cof];string Q(long n,long d)=>UaeG10TrigScalar.Rational(n,d);
+        return G11IdName(f) switch{
+          "signed_ratio_target"=>G11GtRender(r[j.K]),
+          "signed_ratio_pair"=>G11GtRender(r[j.K])+","+G11GtRender(r[j.L]),
+          "cofunction_shift_value"=>G11GtRender((v.N,v.D,sg*v.S)),
+          "symbolic_identity_choice"=>((a+b+t)%3+1).ToString(CultureInfo.InvariantCulture),
+          _=>m switch{0=>"1/4",1=>Q((long)a*b*t,2),2=>Q(a*b,4),3=>Q(a,b),4=>Q(a,2*b),_=>Q(a+b,4)}};
+    }
+    private static bool G11IdVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        int a=p["a"],b=p["b"],m=p["m"],t=p["t"];var q=G11GtPoint(a,b,m);var r=G11GtSquares(q.X,q.Y,q.R);var j=G11IdIndices(a,b,m,t);var z=G11RtSlots(raw);
+        bool E(long n,long d=1)=>z.Length==1&&UaeG10TrigScalar.Matches(n,d,z[0]);
+        int cof=new[]{1,0,5,4,3,2}[m],sg=(m is 0 or 2 or 3 or 5)?-1:1;var v=r[cof];
+        switch(G11IdName(f)){
+          case "signed_ratio_target":return z.Length==1&&G11GtMatch(z[0],r[j.K]);
+          case "signed_ratio_pair":return z.Length==2&&G11GtMatch(z[0],r[j.K])&&G11GtMatch(z[1],r[j.L]);
+          case "cofunction_shift_value":return z.Length==1&&G11GtMatch(z[0],(v.N,v.D,sg*v.S));
+          case "symbolic_identity_choice":
+            int rot=(a+b+t)%3;
+            for(int i=1;i<=3;i++)if(E(i))return (i-1+3-rot)%3==0;
+            return false;
+          default:return m switch{0=>E(1,4),1=>E((long)a*b*t,2),2=>E((long)a*b,4),3=>E(a,b),4=>E((long)a*b,2L*b*b),_=>E(a+b,4)};
+        }
     }
 }

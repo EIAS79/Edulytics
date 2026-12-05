@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:01",
+  "status": "A_C_IN_PROGRESS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M1",
+      "file": "01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/01.pdf",
+      "sha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+      "edition": "2026–2027",
+      "start": 239,
+      "count": 8,
+      "printedStart": 220,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "M4",
+      "file": "01-1.pdf",
+      "location": "Grade_11/01_Student_Books/01-1.pdf",
+      "sha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+      "edition": "2025–2026",
+      "start": 239,
+      "count": 8,
+      "printedStart": 220,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G3",
+      "file": "03 عام.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+      "sha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+      "edition": "2019–2020",
+      "start": 177,
+      "count": 7,
+      "printedStart": 733,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G6",
+      "file": "الوحده 11 عام.pdf",
+      "location": "Grade_11/01_Student_Books/الوحده 11 عام.pdf",
+      "sha256": "1ce877297aa817a7ea96f1b9335eb63ce9dd3c76c86288e38fec387291c6e777",
+      "edition": "edition pending cover review",
+      "start": 4,
+      "count": 7,
+      "printedStart": 781,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": false,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [
+    "Related unit study guide, mid-unit and chapter-test identity items still require local source reconciliation. Exact response parity for open symbolic expressions, compound source items and mixed-review mappings not independently complete; keep A_C_IN_PROGRESS."
+  ],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-063",
+  "stageA": "DIRECT_INDEXED_BODY_REVIEW; EXPLICIT_SOURCE_GAPS_REMAIN",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "16_CANDIDATE_FAMILIES; 314_BOUNDED_COMPANIONS; 90_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 2,
+    "supplementaryBodySources": 2,
+    "sourceParentLocationsRecorded": 370,
+    "sourceLearningActionsRecorded": 404,
+    "candidateExactCompanionActions": 314,
+    "explicitTeacherReviewActions": 90,
+    "nativeWorkedExamples": 188,
+    "nativeVisualEntries": 11,
+    "instructionalConceptCrosswalkEntries": 40,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "Direct local body review of M1/M4 PDF239–246 and G3 PDF177–183 / G6 PDF4–10. All numbered body questions 1–90 and 1–67 represented by original equivalents; the older advanced/general page sequences were visually compared. Existing Grade 10 identity teaching reused, structured missing response families added to shared engine. Source-specific proofs, algebraic expressions, graphs and open reasoning retain teacher rubrics.",
+  "firstIncompleteLessonOrdinal": 63,
+  "nextEligibleLessonOrdinal": 63,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l01-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-source-evidence.md",
+    "canonicalBodySha256": "f51977e63dfc29940ee424acd695738d22e8ed4d37de5ac06b85497508716121",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson063IdentityTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-05T00:18:17.403640+00:00",
+  "endUtc": "2026-12-05T00:18:20.383117+00:00",
+  "timingNote": "Authoring script start/end only; local source reading preceded script."
+}
