@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11ViewsSupports(f))return G11ViewsPrompt(f,p);
         if(G11DilSupports(f))return G11DilPrompt(f,p);
         if(G11SymSupports(f))return G11SymPrompt(f,p);
         if(G11CompSupports(f))return G11CompPrompt(f,p);
@@ -535,6 +536,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11ViewsSupports(f))return G11ViewsSolve(f,p);
         if(G11DilSupports(f))return G11DilSolve(f,p);
         if(G11SymSupports(f))return G11SymSolve(f,p);
         if(G11CompSupports(f))return G11CompSolve(f,p);
@@ -573,6 +575,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11ViewsSupports(f))return G11ViewsVerify(f,p,raw);
         if(G11DilSupports(f))return G11DilVerify(f,p,raw);
         if(G11SymSupports(f))return G11SymVerify(f,p,raw);
         if(G11CompSupports(f))return G11CompVerify(f,p,raw);
@@ -3352,5 +3355,105 @@ internal static partial class UaeG11Unit3SystemsQuestions
             if(d*((System.Numerics.BigInteger)nx-h*(System.Numerics.BigInteger)dx)!=n*(pp[i].X-h)*(System.Numerics.BigInteger)dx||d*((System.Numerics.BigInteger)ny-v*(System.Numerics.BigInteger)dy)!=n*(pp[i].Y-v)*(System.Numerics.BigInteger)dy)return false;
         }
         return true;
+    }
+
+    private const string G11ViewsPrefix="uae.g11.unified.u12.l01.";
+    private static bool G11ViewsSupports(string? f)=>f==G11ViewsPrefix+"proof_step_choice"||G11ViewsProfile(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11ViewsBank=[
+        ("ما المجسم الناتج من إزاحة مثلث أفقي بمتجه عمودي على مستواه؟","منشور ثلاثي قائم","هرم","كرة"),
+        ("ما المجسم الناتج من إزاحة قرص أفقي بمتجه عمودي على مستواه؟","أسطوانة دائرية قائمة","هرم","كرة"),
+        ("ما المجسم الناتج من إزاحة مستطيل رأسي بمتجه عمودي على مستواه؟","منشور مستطيل قائم","هرم","كرة"),
+        ("ما المجسم الناتج من إزاحة مثلث رأسي بمتجه عمودي على مستواه؟","منشور ثلاثي قائم","هرم","كرة"),
+        ("ما المجسم الناتج من إزاحة قرص رأسي بمتجه عمودي على مستواه؟","أسطوانة قائمة","هرم","كرة"),
+        ("هل الإزاحة الأفقية العمودية على مستوى قاعدة رأسية تنتج مجسماً قائماً؟","نعم؛ المتجه عمودي على القاعدة","لا لأن القاعدة رأسية","لا لأن الإزاحة أفقية"),
+        ("أزيح مثلث أفقي بمتجه مائل غير موازٍ وغير عمودي على مستواه. ما المجسم؟","منشور ثلاثي مائل","هرم منتظم","كرة"),
+        ("أزيح قرص أفقي بمتجه مائل غير موازٍ وغير عمودي على مستواه. ما المجسم؟","أسطوانة مائلة","هرم منتظم","كرة"),
+        ("صنّف هرم مربع قائم رأسه فوق مركز القاعدة إلى قائم أو مائل أو لا ينطبق التصنيف.","قائم","مائل","ليست قائمة ولا مائلة بهذا التصنيف"),
+        ("صنّف كرة إلى قائم أو مائل أو لا ينطبق التصنيف.","ليست قائمة ولا مائلة بهذا التصنيف","قائم","مائل"),
+        ("صنّف منشور ذو أحرف جانبية غير عمودية على القاعدة إلى قائم أو مائل أو لا ينطبق التصنيف.","مائل","قائم","ليست قائمة ولا مائلة بهذا التصنيف"),
+        ("ما شكل مقطع هرم مربع بمستوى موازٍ للقاعدة؟","مربع","دائرة","مثلث"),
+        ("هرم مربع قاعدته z=0 وحدوده عند z هي |x|,|y|≤2−z/2 (0≤z≤4). اقطعه بالمستوى x=1. ما المقطع؟","شبه منحرف","دائرة","مثلث"),
+        ("ما شكل مقطع هرم مربع بمستوى يمر بالرأس وقطر القاعدة؟","مثلث","دائرة","مستطيل"),
+        ("ما شكل مقطع منشور مثلث قائم بمستوى يحتوي ضلعاً من القاعدة وموازٍ لحواف المنشور الجانبية؟","مستطيل","دائرة","مثلث"),
+        ("ما شكل مقطع منشور مثلث قائم بمستوى موازٍ للقاعدة المثلثة؟","مثلث","دائرة","مستطيل"),
+        ("ما شكل مقطع منشور سداسي قائم بمستوى موازٍ لمحوره ويقطع القاعدتين؟","مستطيل","دائرة","مثلث"),
+        ("ما شكل مقطع مخروط دائري قائم بمستوى يمر بمحوره وقاعدته؟","مثلث","دائرة","مستطيل"),
+        ("ما شكل مقطع منشور مستطيل بمستوى رأسي موازٍ لأحد أوجهه الجانبية؟","مستطيل","دائرة","مثلث"),
+        ("ما شكل مقطع منشور سداسي قائم بمستوى رأسي يقطع القاعدتين؟","مستطيل","دائرة","مثلث"),
+        ("ما شكل مقطع منشور سداسي بمستوى موازٍ للقاعدة؟","سداسي","دائرة","مثلث"),
+        ("ما شكل مقطع مخروط دائري قائم بمستوى عمودي على المحور بين الرأس والقاعدة؟","دائرة","مثلث","مستطيل"),
+        ("ما شكل مقطع مكعب ضلع 2 بمستوى x+y+z=3؟","سداسي","دائرة","مثلث"),
+        ("أسطوانة عجين قائمة: صف مقطعاً بمستوى موازٍ للقاعدة.","دائرة","مثلث","سداسي"),
+        ("أسطوانة عجين قائمة: صف مقطعاً بمستوى يحتوي المحور.","مستطيل بأقصى عرض 2r","مثلث","سداسي"),
+        ("أسطوانة عجين قائمة: صف مقطعاً بمستوى مائل إلى القاعدة ويقاطع السطح الجانبي فقط في منحنى مغلق.","شكل بيضاوي","مثلث","سداسي"),
+        ("أسطوانة عجين قائمة: صف مقطعاً بمستوى موازٍ للمحور لا يحتويه ويقطع القاعدتين.","مستطيل عرضه أصغر من 2r","مثلث","سداسي"),
+        ("بلورة نموذجية منشورية محورها رأسي ومقطعها منتظم في حالة ترتيب دوراني 4. ما أصغر زاوية دوران؟","90°","45°","360°"),
+        ("بلورة نموذجية منشورية محورها رأسي ومقطعها منتظم في حالة ترتيب دوراني 6. ما أصغر زاوية دوران؟","60°","45°","360°"),
+        ("بلورة نموذجية منشورية محورها رأسي ومقطعها منتظم في حالة ترتيب دوراني 2. ما أصغر زاوية دوران؟","180°","45°","360°"),
+        ("هل اتفاق المناظر المتعامدة الأربعة (أمام وخلف ويمين ويسار) يثبت أن مجسمين متماثلان؟","لا؛ قد تختلف المواضع الداخلية والمكعبات المخفية","نعم دائماً","نعم إذا تساوت الارتفاعات فقط"),
+        ("شبكة مؤلفة من أربعة مثلثات متساوية الأضلاع، أحدها مركزي والثلاثة الباقية متصلة بأضلاعه. ما المجسم؟","هرم ثلاثي منتظم","منشور ثلاثي","مكعب"),
+        ("حوض دائري محيطه 20π م، يحيط به مربع عرضه الداخلي 20م، ويضاف شريط عرضه 2م من كل جهة. ما المحيط الخارجي ومساحة الأرضية خارج الحوض؟","96م؛ 576−100π م²","80م؛ 400−100π م²","96م؛ 576−400π م²"),
+        ("حد متباينة مرسوم بخط متقطع y=2x/3−1 والتظليل أسفله. ما المتباينة؟","y<2x/3−1","y≤2x/3−1","y>2x/3−1"),
+        ("بسّط (3√7)².","63","9√7","21"),
+        ("شاشة رادار قطبية مركزها الأصل، تفصل الحلقات 8كم. ما معادلة الحلقة الخامسة؟","r=40 كم","r=5 كم","r=8 كم"),
+        ("مثلث قائم وتره 10 وزاوية 60°. أوجد الضلع المقابل والمجاور بدقة.","5√3، 5","10،10","5،5"),
+        ("مثلث قائم وتره 20 وزاوية 30°. أوجد الضلع المقابل والمجاور بدقة.","10، 10√3","20،20","10،10"),
+        ("صنّف العبارة «كل متوازي أضلاع مربع» إلى دائماً أو أحياناً أو أبداً.","أحياناً","دائماً","أبداً"),
+        ("صنّف العبارة «كل مربع معين» إلى دائماً أو أحياناً أو أبداً.","دائماً","أحياناً","أبداً"),
+        ("صنّف العبارة «كل مستطيل متوازي أضلاع» إلى دائماً أو أحياناً أو أبداً.","دائماً","أحياناً","أبداً"),
+        ("صنّف العبارة «كل معين مستطيل لكنه ليس مربعاً» إلى دائماً أو أحياناً أو أبداً.","أبداً","دائماً","أحياناً"),
+        ("صنّف العبارة «كل معين مربع» إلى دائماً أو أحياناً أو أبداً.","أحياناً","دائماً","أبداً"),
+        ("احسب محيط ومساحة مستطيل 7×12 سم لأقرب عُشر إن لزم.","38 سم؛ 84 سم²","10؛20","20؛10"),
+        ("احسب محيط ومساحة دائرة نصف قطرها 5 سم لأقرب عُشر إن لزم.","31.4 سم؛ 78.5 سم²","10؛20","20؛10"),
+        ("احسب محيط ومساحة مثلث قائم أضلاعه 5،12،13 م لأقرب عُشر إن لزم.","30 م؛ 30 م²","10؛20","20؛10"),
+        ("خريطة كنتور خطوطها 200،250،300م. ما الفاصل الرأسي؟","50م","100م","250م"),
+        ("أدنى خط 150م وأعلى خط 650م. ما الفرق؟","500م","800م","50م"),
+        ("كيف تتغير خطوط الكنتور قرب قمة تل؟","حلقات مغلقة ذات ارتفاعات متزايدة نحو الداخل","تنتهي جميعها في نقطة واحدة","تتقاطع عشوائياً"),
+        ("منحدر خطوطه متقاربة أكثر من جانب آخر، والفاصل الرأسي نفسه. أيهما أشد؟","الجانب ذو الخطوط المتقاربة","الجانب ذو الخطوط المتباعدة","الانحداران متساويان دائماً"),
+        ("ما شكل مقطع أسطوانة قائمة بمستوى يحتوي المحور؟","مستطيل","دائرة","مثلث"),
+        ("ما شكل مقطع أسطوانة قائمة بمستوى موازٍ للقاعدة؟","دائرة","مثلث","مستطيل"),
+        ("ما شكل مقطع مخروط قائم بمستوى يحتوي المحور؟","مثلث","دائرة","مستطيل"),
+        ("ما شكل مقطع أسطوانة قائمة بمستوى عمودي على المحور؟","دائرة","مثلث","مستطيل"),
+        ("ما شكل مقطع قالب كعك أسطواني بمستوى يمر بمحوره؟","مستطيل","دائرة","مثلث"),
+        ("ما شكل مقطع أسطوانة قائمة طويلة بمستوى مائل إلى القاعدة ويقطع السطح الجانبي فقط؟","شكل بيضاوي","دائرة","مثلث"),
+        ("ما شكل مقطع مخروط قائم بمستوى موازٍ للقاعدة؟","دائرة","مثلث","مستطيل"),
+        ("خطوط كنتور متقاربة وأخرى متباعدة بفاصل ارتفاع واحد. أين المنحدر الأشد؟","عند المتقاربة","عند المتباعدة","كلاهما متساو")
+    ];
+    private static int G11ViewsIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11ViewsBank.Length;
+    private static int G11ViewsRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11ViewsPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11ViewsProfile(f))return G11ViewsProfilePrompt(p);var z=G11ViewsBank[G11ViewsIndex(p)];int r=G11ViewsRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11ViewsSolve(string f,IReadOnlyDictionary<string,int> p)=>G11ViewsProfile(f)?G11ViewsProfileSolve(p):(G11ViewsRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11ViewsVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11ViewsProfile(f))return G11ViewsProfileVerify(p,raw);var z=G11RtSlots(raw);int r=G11ViewsRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11ViewsProfile(string? f)=>f==G11ViewsPrefix+"orthographic_profile";
+    private static int[,] G11ViewsData(IReadOnlyDictionary<string,int> p)=>new int[,]{{1+p["a"]%4,p["b"]%4,1+p["m"]%3},{p["t"]%4,1+p["b"]%3,p["a"]%3}};
+    private static string G11ViewsProfilePrompt(IReadOnlyDictionary<string,int> p)
+    {
+        var h=G11ViewsData(p);
+        return $"ارتفاعات أعمدة مكعبات الوحدة، الصف الأمامي ({h[0,0]},{h[0,1]},{h[0,2]}) والخلفي ({h[1,0]},{h[1,1]},{h[1,2]}). أدخل عدد المربعات في العلوي ثم الأمامي ثم الأيسر ثم عدد المكعبات، مفصولة بفواصل.";
+    }
+    private static string G11ViewsProfileSolve(IReadOnlyDictionary<string,int> p)
+    {
+        var h=G11ViewsData(p);int t=0,f=0,s=0,n=0;
+        for(int i=0;i<2;i++){int m=0;for(int j=0;j<3;j++){int x=h[i,j];if(x>0)t++;n+=x;m=Math.Max(m,x);}s+=m;}
+        for(int j=0;j<3;j++)f+=Math.Max(h[0,j],h[1,j]);
+        return $"{t},{f},{s},{n}";
+    }
+    private static bool G11ViewsProfileVerify(IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var h=G11ViewsData(p);var top=new HashSet<(int,int)>();var front=new HashSet<(int,int)>();var side=new HashSet<(int,int)>();var cube=new HashSet<(int,int,int)>();
+        for(int i=0;i<2;i++)for(int j=0;j<3;j++)for(int k=0;k<h[i,j];k++){top.Add((i,j));front.Add((j,k));side.Add((i,k));cube.Add((i,j,k));}
+        var vals=new[]{top.Count,front.Count,side.Count,cube.Count};var z=G11RtSlots(raw);
+        return z.Length==4&&Enumerable.Range(0,4).All(i=>UaeG10TrigScalar.Matches(vals[i],1,z[i]));
     }
 }
