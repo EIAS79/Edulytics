@@ -1,0 +1,3304 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 29,
+      "count": 8,
+      "printedStart": 356,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-085",
+  "title": "القطع الزائد",
+  "sections": [
+    {
+      "title": "التعريف",
+      "explanation": "القطع الزائد محل نقاط يكون المقدار المطلق لفرق بعديها عن بؤرتين ثابتتين مقداراً ثابتاً موجباً أصغر من المسافة بين البؤرتين.",
+      "example": "c=5,a=3 ⇒ الفرق 6."
+    },
+    {
+      "title": "المحوران",
+      "explanation": "المحور القاطع يمر بالرأسين والبؤرتين؛ المحور المرافق عمودي عليه عند المركز.",
+      "example": "a=3,b=4 ⇒ c=5."
+    },
+    {
+      "title": "الأفقي",
+      "explanation": "الحد الموجب هو مربع الإحداثي الأفقي.",
+      "example": "x²/9−y²/16=1."
+    },
+    {
+      "title": "الرأسي",
+      "explanation": "الحد الموجب هو مربع الإحداثي الرأسي.",
+      "example": "y²/9−x²/16=1."
+    },
+    {
+      "title": "التقارب والرسم",
+      "explanation": "ارسم مستطيلاً مساعداً حول المركز، ثم قطريه وخطي امتدادهما. ارسم الفرعين من الرأسين مقتربين من الخطين.",
+      "example": "a=3,b=4 أفقي ⇒ الميل ±4/3."
+    },
+    {
+      "title": "إكمال المربع",
+      "explanation": "أكمل مربع كل متغير مع معامله الموجب أو السالب، ثم طبّع الطرف الأيمن إلى 1.",
+      "example": "9x²−4y²=36 ⇒ x²/4−y²/9=1."
+    },
+    {
+      "title": "تطبيقات",
+      "explanation": "فرق أزمنة وصول إشارة بسرعة ثابتة يعطي فرق مسافات ثابتاً. يصف القطع الزائد محل المواقع الممكنة؛ تحديد موقع وحيد يحتاج معلومات إضافية.",
+      "example": "c=5، فرق المسافات 6 ⇒ a=3,b=4."
+    },
+    {
+      "title": "القطع المستطيل",
+      "explanation": "المعادلة xy=K غير الصفري تمثل قطعاً زائداً مدوراً وخطا تقاربه متعامدان.",
+      "example": "xy=9 رأسان (±3,±3) بالإشارتين المتوافقتين."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0±3,0) والبؤرتان (0±5,0).",
+      "answer": "(x−(0))²/9−(y−(0))²/16=1",
+      "steps": [
+        "المركز (0,0)؛ a²=9 وb²=16.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/9−(x−(0))²/16=1",
+        "(x−(1))²/9−(y−(0))²/16=1"
+      ]
+    },
+    {
+      "id": "G1",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0±5,0) والبؤرتان (0±7,0).",
+      "answer": "(x−(0))²/25−(y−(0))²/24=1",
+      "steps": [
+        "المركز (0,0)؛ a²=25 وb²=24.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/25−(x−(0))²/24=1",
+        "(x−(1))²/25−(y−(0))²/24=1"
+      ]
+    },
+    {
+      "id": "E2",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±6) وخطا التقارب y−(0)=±(6/4)(x−(0)).",
+      "answer": "(y−(0))²/36−(x−(0))²/16=1",
+      "steps": [
+        "المركز (0,0)؛ a²=36 وb²=16.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²/36−(y−(0))²/16=1",
+        "(y−(0))²/36−(x−(1))²/16=1"
+      ]
+    },
+    {
+      "id": "G2",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0±7,0) وخطا التقارب y−(0)=±(5/7)(x−(0)).",
+      "answer": "(x−(0))²/49−(y−(0))²/25=1",
+      "steps": [
+        "المركز (0,0)؛ a²=49 وb²=25.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/49−(x−(0))²/25=1",
+        "(x−(1))²/49−(y−(0))²/25=1"
+      ]
+    },
+    {
+      "id": "E3",
+      "physicalPage": 31,
+      "printedPage": 358,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(2))²/9−(y−(-3))²/16=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(2))²/9−(y−(-3))²/16=1؛ الرأسـان (2±3,-3)؛ البؤرتان (2±5,-3)؛ y−(-3)=±(4/3)(x−(2))",
+      "steps": [
+        "المركز (2,-3)؛ a²=9، b²=16.",
+        "c²=a²+b²=25.",
+        "الرأسان (2±3,-3) والبؤرتان (2±5,-3).",
+        "ميلا التقارب ±4/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 31,
+      "printedPage": 358,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(4))²/16−(x−(-2))²/9=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(4))²/16−(x−(-2))²/9=1؛ الرأسـان (-2,4±4)؛ البؤرتان (-2,4±5)؛ y−(4)=±(4/3)(x−(-2))",
+      "steps": [
+        "المركز (-2,4)؛ a²=16، b²=9.",
+        "c²=a²+b²=25.",
+        "الرأسان (-2,4±4) والبؤرتان (-2,4±5).",
+        "ميلا التقارب ±4/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 32,
+      "printedPage": 359,
+      "topic": "القطع الزائد",
+      "prompt": "محطتان عند (±65,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 30. اكتب معادلة محلها.",
+      "answer": "(x−(0))²/225−(y−(0))²/4000=1",
+      "steps": [
+        "c=65، a=15، b²=4000."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/225−(x−(0))²/4000=1",
+        "(x−(0))²/4225−(y−(0))²/225=1"
+      ]
+    },
+    {
+      "id": "G4",
+      "physicalPage": 32,
+      "printedPage": 359,
+      "topic": "القطع الزائد",
+      "prompt": "محطتان عند (±75,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 70. اكتب معادلة محلها.",
+      "answer": "(x−(0))²/1225−(y−(0))²/4400=1",
+      "steps": [
+        "c=75، a=35، b²=4400."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/1225−(x−(0))²/4400=1",
+        "(x−(0))²/5625−(y−(0))²/1225=1"
+      ]
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±5) والبؤرتان (0,0±7).",
+      "answer": "(y−(0))²/25−(x−(0))²/24=1",
+      "steps": [
+        "المركز (0,0)؛ a²=25 وb²=24.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²/25−(y−(0))²/24=1",
+        "(y−(0))²/25−(x−(1))²/24=1"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0±4,0) والبؤرتان (0±6,0).",
+      "answer": "(x−(0))²/16−(y−(0))²/20=1",
+      "steps": [
+        "المركز (0,0)؛ a²=16 وb²=20.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/16−(x−(0))²/20=1",
+        "(x−(1))²/16−(y−(0))²/20=1"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0±7,0) وخطا التقارب y−(0)=±(4/7)(x−(0)).",
+      "answer": "(x−(0))²/49−(y−(0))²/16=1",
+      "steps": [
+        "المركز (0,0)؛ a²=49 وb²=16.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/49−(x−(0))²/16=1",
+        "(x−(1))²/49−(y−(0))²/16=1"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±6) وخطا التقارب y−(0)=±(6/8)(x−(0)).",
+      "answer": "(y−(0))²/36−(x−(0))²/64=1",
+      "steps": [
+        "المركز (0,0)؛ a²=36 وb²=64.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²/36−(y−(0))²/64=1",
+        "(y−(0))²/36−(x−(1))²/64=1"
+      ]
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (2±4,-4) والبؤرتان (2±5,-4).",
+      "answer": "(x−(2))²/16−(y−(-4))²/9=1",
+      "steps": [
+        "المركز (2,-4)؛ a²=16 وb²=9.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(-4))²/16−(x−(2))²/9=1",
+        "(x−(3))²/16−(y−(-4))²/9=1"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (-6,3±3) والبؤرتان (-6,3±5).",
+      "answer": "(y−(3))²/9−(x−(-6))²/16=1",
+      "steps": [
+        "المركز (-6,3)؛ a²=9 وb²=16.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-6))²/9−(y−(3))²/16=1",
+        "(y−(3))²/9−(x−(-5))²/16=1"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (-3,-4±4) وخطا التقارب y−(-4)=±(4/6)(x−(-3)).",
+      "answer": "(y−(-4))²/16−(x−(-3))²/36=1",
+      "steps": [
+        "المركز (-3,-4)؛ a²=16 وb²=36.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-3))²/16−(y−(-4))²/36=1",
+        "(y−(-4))²/16−(x−(-2))²/36=1"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (-1±3,5) وخطا التقارب y−(5)=±(7/3)(x−(-1)).",
+      "answer": "(x−(-1))²/9−(y−(5))²/49=1",
+      "steps": [
+        "المركز (-1,5)؛ a²=9 وb²=49.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(5))²/9−(x−(-1))²/49=1",
+        "(x−(0))²/9−(y−(5))²/49=1"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(0))²/49−(y−(0))²/36=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(0))²/49−(y−(0))²/36=1؛ الرأسـان (0±7,0)؛ البؤرتان (0±√(85),0)؛ y−(0)=±(6/7)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=49، b²=36.",
+        "c²=a²+b²=85.",
+        "الرأسان (0±7,0) والبؤرتان (0±√(85),0).",
+        "ميلا التقارب ±6/7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(0))²/25−(x−(0))²/48=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(0))²/25−(x−(0))²/48=1؛ الرأسـان (0,0±5)؛ البؤرتان (0,0±√(73))؛ y−(0)=±(5/√(48))(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=25، b²=48.",
+        "c²=a²+b²=73.",
+        "الرأسان (0,0±5) والبؤرتان (0,0±√(73)).",
+        "ميلا التقارب ±5/√(48)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (-16)x²+(9)y²+(64)x+(18)y+(-199)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(-1))²/16−(x−(2))²/9=1؛ الرأسـان (2,-1±4)؛ البؤرتان (2,-1±5)؛ y−(-1)=±(4/3)(x−(2))",
+      "steps": [
+        "المركز (2,-1)؛ a²=16، b²=9.",
+        "c²=a²+b²=25.",
+        "الرأسان (2,-1±4) والبؤرتان (2,-1±5).",
+        "ميلا التقارب ±4/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (25)x²+(-9)y²+(150)x+(36)y+(-36)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(-3))²/9−(y−(2))²/25=1؛ الرأسـان (-3±3,2)؛ البؤرتان (-3±√(34),2)؛ y−(2)=±(5/3)(x−(-3))",
+      "steps": [
+        "المركز (-3,2)؛ a²=9، b²=25.",
+        "c²=a²+b²=34.",
+        "الرأسان (-3±3,2) والبؤرتان (-3±√(34),2).",
+        "ميلا التقارب ±5/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(0))²/25−(y−(0))²/4=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(0))²/25−(y−(0))²/4=1؛ الرأسـان (0±5,0)؛ البؤرتان (0±√(29),0)؛ y−(0)=±(2/5)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=25، b²=4.",
+        "c²=a²+b²=29.",
+        "الرأسان (0±5,0) والبؤرتان (0±√(29),0).",
+        "ميلا التقارب ±2/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(0))²/16−(x−(0))²/49=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(0))²/16−(x−(0))²/49=1؛ الرأسـان (0,0±4)؛ البؤرتان (0,0±√(65))؛ y−(0)=±(4/7)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=16، b²=49.",
+        "c²=a²+b²=65.",
+        "الرأسان (0,0±4) والبؤرتان (0,0±√(65)).",
+        "ميلا التقارب ±4/7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(0))²/49−(x−(0))²/16=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(0))²/49−(x−(0))²/16=1؛ الرأسـان (0,0±7)؛ البؤرتان (0,0±√(65))؛ y−(0)=±(7/4)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=49، b²=16.",
+        "c²=a²+b²=65.",
+        "الرأسان (0,0±7) والبؤرتان (0,0±√(65)).",
+        "ميلا التقارب ±7/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(0))²/25−(y−(0))²/25=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(0))²/25−(y−(0))²/25=1؛ الرأسـان (0±5,0)؛ البؤرتان (0±√(50),0)؛ y−(0)=±(5/5)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=25، b²=25.",
+        "c²=a²+b²=50.",
+        "الرأسان (0±5,0) والبؤرتان (0±√(50),0).",
+        "ميلا التقارب ±5/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(2))²/9−(y−(-1))²/4=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(2))²/9−(y−(-1))²/4=1؛ الرأسـان (2±3,-1)؛ البؤرتان (2±√(13),-1)؛ y−(-1)=±(2/3)(x−(2))",
+      "steps": [
+        "المركز (2,-1)؛ a²=9، b²=4.",
+        "c²=a²+b²=13.",
+        "الرأسان (2±3,-1) والبؤرتان (2±√(13),-1).",
+        "ميلا التقارب ±2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(-4))²/16−(x−(-3))²/25=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(-4))²/16−(x−(-3))²/25=1؛ الرأسـان (-3,-4±4)؛ البؤرتان (-3,-4±√(41))؛ y−(-4)=±(4/5)(x−(-3))",
+      "steps": [
+        "المركز (-3,-4)؛ a²=16، b²=25.",
+        "c²=a²+b²=41.",
+        "الرأسان (-3,-4±4) والبؤرتان (-3,-4±√(41)).",
+        "ميلا التقارب ±4/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (-9)x²+(16)y²+(36)x+(-96)y+(-36)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(3))²/9−(x−(2))²/16=1؛ الرأسـان (2,3±3)؛ البؤرتان (2,3±5)؛ y−(3)=±(3/4)(x−(2))",
+      "steps": [
+        "المركز (2,3)؛ a²=9، b²=16.",
+        "c²=a²+b²=25.",
+        "الرأسان (2,3±3) والبؤرتان (2,3±5).",
+        "ميلا التقارب ±3/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (9)x²+(-16)y²+(72)x+(32)y+(-16)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(-4))²/16−(y−(1))²/9=1؛ الرأسـان (-4±4,1)؛ البؤرتان (-4±5,1)؛ y−(1)=±(3/4)(x−(-4))",
+      "steps": [
+        "المركز (-4,1)؛ a²=16، b²=9.",
+        "c²=a²+b²=25.",
+        "الرأسان (-4±4,1) والبؤرتان (-4±5,1).",
+        "ميلا التقارب ±3/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (4)x²+(-25)y²+(-8)x+(-250)y+(-721)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(1))²/25−(y−(-5))²/4=1؛ الرأسـان (1±5,-5)؛ البؤرتان (1±√(29),-5)؛ y−(-5)=±(2/5)(x−(1))",
+      "steps": [
+        "المركز (1,-5)؛ a²=25، b²=4.",
+        "c²=a²+b²=29.",
+        "الرأسان (1±5,-5) والبؤرتان (1±√(29),-5).",
+        "ميلا التقارب ±2/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (-16)x²+(81)y²+(-64)x+(-648)y+(-64)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(4))²/16−(x−(-2))²/81=1؛ الرأسـان (-2,4±4)؛ البؤرتان (-2,4±√(97))؛ y−(4)=±(4/9)(x−(-2))",
+      "steps": [
+        "المركز (-2,4)؛ a²=16، b²=81.",
+        "c²=a²+b²=97.",
+        "الرأسان (-2,4±4) والبؤرتان (-2,4±√(97)).",
+        "ميلا التقارب ±4/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "topic": "القطع الزائد",
+      "prompt": "محطتان عند (±70,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 50. اكتب معادلة محلها.",
+      "answer": "(x−(0))²/625−(y−(0))²/4275=1",
+      "steps": [
+        "c=70، a=25، b²=4275."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/625−(x−(0))²/4275=1",
+        "(x−(0))²/4900−(y−(0))²/625=1"
+      ]
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "محطتان عند (±90,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 70. اكتب معادلة محلها.",
+      "answer": "(x−(0))²/1225−(y−(0))²/6875=1",
+      "steps": [
+        "c=90، a=35، b²=6875."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/1225−(x−(0))²/6875=1",
+        "(x−(0))²/8100−(y−(0))²/1225=1"
+      ]
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "صنف 4x²−3y²=12.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملان تربيعيان متعاكسا الإشارة للزائد، ومتماثلا الإشارة للناقص بعد التأكد من وجود نقاط حقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع ناقص",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "صنف 5x²+2y²=20.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملان تربيعيان متعاكسا الإشارة للزائد، ومتماثلا الإشارة للناقص بعد التأكد من وجود نقاط حقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع زائد",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "صنف −3x²−5y²=−15.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملان تربيعيان متعاكسا الإشارة للزائد، ومتماثلا الإشارة للناقص بعد التأكد من وجود نقاط حقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع زائد",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "صنف 3y²−2x²=6.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملان تربيعيان متعاكسا الإشارة للزائد، ومتماثلا الإشارة للناقص بعد التأكد من وجود نقاط حقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع ناقص",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "صنف −4x²−7y²=−28.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملان تربيعيان متعاكسا الإشارة للزائد، ومتماثلا الإشارة للناقص بعد التأكد من وجود نقاط حقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع زائد",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "صنف 2x²+3y²=18.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملان تربيعيان متعاكسا الإشارة للزائد، ومتماثلا الإشارة للناقص بعد التأكد من وجود نقاط حقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع زائد",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "قطع زائد أفقي مركزه الأصل يمر بـ (4,0) و(5,3). اكتب معادلته.",
+      "answer": "(x−(0))²/16−(y−(0))²/16=1",
+      "steps": [
+        "a=4؛ 25/16−9/b²=1؛ b²=16."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²/16−(y−(0))²/9=1",
+        "(y−(0))²/16−(x−(0))²/16=1"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "مقطع برج x²/25−y²/100=1، وارتفاع قمته عن أضيق نقطة 30 م. أوجد العرض عند القمة وعند الوسط لأقرب جزء من مئة.",
+      "answer": "31.62؛ 10.00 م",
+      "steps": [
+        "x²=A(1+y²/B)؛ العرض 2|x|؛ الوسط y=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33a",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "أنشئ جدولاً لـ xy=9 عند x=−9,−3,−1,1,3,9.",
+      "answer": "y=−1,−3,−9,9,3,1",
+      "steps": [
+        "y=9/x؛ x≠0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33b",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "ارسم xy=9.",
+      "answer": "فرعان في الربعين الأول والثالث.",
+      "steps": [
+        "استعمل الجدول والتناظر حول الأصل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33c",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حدد خطي تقارب xy=9.",
+      "answer": "x=0 وy=0",
+      "steps": [
+        "y=9/x يقترب من صفر عند كبر |x|؛ x=0 خارج المجال."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "y=x وy=−x",
+        "x=9 وy=9"
+      ]
+    },
+    {
+      "id": "Q33d",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "ما زاوية تقاطع خطي تقارب xy=9؟",
+      "answer": "90°",
+      "steps": [
+        "هما المحوران."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "45°",
+        "0°"
+      ]
+    },
+    {
+      "id": "Q33e",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "حدد رأسي xy=49 وxy=64.",
+      "answer": "(7,7),(−7,−7)؛ (8,8),(−8,−8)",
+      "steps": [
+        "أقرب النقاط للأصل تقع على y=x، ومن ثم x²=49 أو 64."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "محطتان عند (±110,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 60. اكتب معادلة محلها.",
+      "answer": "(x−(0))²/900−(y−(0))²/11200=1",
+      "steps": [
+        "c=110، a=30، b²=11200."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/900−(x−(0))²/11200=1",
+        "(x−(0))²/12100−(y−(0))²/900=1"
+      ]
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "topic": "القطع الزائد",
+      "prompt": "محطتان عند (±2000,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 3000. اكتب معادلة محلها.",
+      "answer": "(x−(0))²/2250000−(y−(0))²/1750000=1",
+      "steps": [
+        "c=2000، a=1500، b²=1750000."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/2250000−(x−(0))²/1750000=1",
+        "(x−(0))²/4000000−(y−(0))²/2250000=1"
+      ]
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "مقطع برج x²/1/4−y²/4=1، وارتفاع قمته عن أضيق نقطة 2 م. أوجد العرض عند القمة وعند الوسط لأقرب جزء من مئة.",
+      "answer": "1.41؛ 1.00 م",
+      "steps": [
+        "x²=A(1+y²/B)؛ العرض 2|x|؛ الوسط y=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع أفقي طوله 2×7 والمرافق 2×9.",
+      "answer": "(x−(0))²/49−(y−(0))²/81=1",
+      "steps": [
+        "المركز (0,0)؛ a²=49 وb²=81.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/49−(x−(0))²/81=1",
+        "(x−(1))²/49−(y−(0))²/81=1"
+      ]
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع رأسي طوله 2×5 والمرافق 2×10.",
+      "answer": "(y−(0))²/25−(x−(0))²/100=1",
+      "steps": [
+        "المركز (0,0)؛ a²=25 وb²=100.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²/25−(y−(0))²/100=1",
+        "(y−(0))²/25−(x−(1))²/100=1"
+      ]
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (2±3,-1) والبؤرتان (2±5,-1).",
+      "answer": "(x−(2))²/9−(y−(-1))²/16=1",
+      "steps": [
+        "المركز (2,-1)؛ a²=9 وb²=16.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(-1))²/9−(x−(2))²/16=1",
+        "(x−(3))²/9−(y−(-1))²/16=1"
+      ]
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (-2,-1±5) والبؤرتان (-2,-1±7).",
+      "answer": "(y−(-1))²/25−(x−(-2))²/24=1",
+      "steps": [
+        "المركز (-2,-1)؛ a²=25 وb²=24.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-2))²/25−(y−(-1))²/24=1",
+        "(y−(-1))²/25−(x−(-1))²/24=1"
+      ]
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع أفقي طوله 2×6 والمرافق 2×2.",
+      "answer": "(x−(0))²/36−(y−(0))²/4=1",
+      "steps": [
+        "المركز (0,0)؛ a²=36 وb²=4.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/36−(x−(0))²/4=1",
+        "(x−(1))²/36−(y−(0))²/4=1"
+      ]
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع رأسي طوله 2×8 والمرافق 2×5.",
+      "answer": "(y−(0))²/64−(x−(0))²/25=1",
+      "steps": [
+        "المركز (0,0)؛ a²=64 وb²=25.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²/64−(y−(0))²/25=1",
+        "(y−(0))²/64−(x−(1))²/25=1"
+      ]
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "ثلاث محطات A=(0,0)، B=(6,0)، C=(0,8). نقطة P في الربع الأول تبعد عن A مسافة 5، وعن B مسافة 5، وعن C مسافة 5. حدد P وفسر كيف تحدد فروق أزمنة وصول الصوت قطعاً زائدة أو منصفات عمودية عند تساوي الزمن.",
+      "answer": "P=(3,4)",
+      "steps": [
+        "من تساوي المسافتين إلى A وB نحصل على x=3، وإلى A وC على y=4.",
+        "تحقق من المسافات الثلاث √(9+16)=5.",
+        "فرق زمن غير صفري عند سرعة ثابتة يعطي فرق مسافة ثابتاً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "أي رسم يناسب y²/36−x²/9=1: فرعان رأسيان رأساها (0,±6)، أم أفقيان رأساها (±6,0)؟",
+      "answer": "رأسيان عند (0,±6)",
+      "steps": [
+        "الحد الموجب y²؛ a=6."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "أفقيان عند (±6,0)",
+        "رأسيان عند (0,±3)"
+      ]
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "قطع زائد أفقي خطا تقاربه y=x−4 وy=−x+2 ويمر بالنقطة (0,0). اكتب المعادلة.",
+      "answer": "(x−3)²/8−(y+1)²/8=1",
+      "steps": [
+        "التقاطع (3,−1)؛ ميلا التقارب ±1 ⇒ a=b.",
+        "بالتعويض (0,0): (9−1)/a²=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "عند ثبات b وتناقص a>0، ماذا يحدث لبعد البؤرتين عن المركز؟",
+      "answer": "يتناقص مقترباً من b.",
+      "steps": [
+        "c=√(a²+b²)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "يزداد بلا حد",
+        "يبقى ثابتاً"
+      ]
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "قارن y²/36−x²/16=1 مع y²/9−x²/16=1.",
+      "answer": "الرأسان يقتربان من المركز من 6 إلى 3؛ c من √52 إلى 5؛ ميل التقارب من 3/2 إلى 3/4.",
+      "steps": [
+        "a يتناقص وb=4 ثابت."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب قطعاً زائداً إحدى بؤرتيه الأصل.",
+      "answer": "مثال (x−5)²/9−y²/16=1",
+      "steps": [
+        "c=5؛ المركز (5,0)، البؤرتان (0,0),(10,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "topic": "القطع الزائد",
+      "prompt": "متى يناسب قطع زائد نموذج بيانات أكثر من كثيرة حدود؟",
+      "answer": "عندما تدل المعطيات على فرق مسافات ثابت أو فرعين وخطي تقارب.",
+      "steps": [
+        "تحقق من بنية العلاقة لا من شكل عدد قليل من النقاط فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "عدد قطع فئة 10 فلوس يزيد 5 على عدد قطع فئة 25 فلساً، والمجموع 4 دراهم. كم من فئة 10؟",
+      "answer": "15",
+      "steps": [
+        "10(n+5)+25n=400؛ n=10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "عمود طوله ثلاثة أمثال شجرة ويزيد عليها 18 سم. طول الشجرة؟",
+      "answer": "9 سم",
+      "steps": [
+        "3x−x=18."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "مستطيل 8×6؛ زد البعدين x فأصبحت المساحة 80. جد x>0.",
+      "answer": "√81−7=2",
+      "steps": [
+        "x²+14x−32=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "صنف y=3x²−4.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "حد تربيعي واحد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "قطع ناقص رأسان (2,±5) ومرافقان (2±3,0).",
+      "answer": "(x−2)²/9+y²/25=1",
+      "steps": [
+        "المركز (2,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "قطع ناقص رأساه (0,±10) وبؤرتاه (0,±6).",
+      "answer": "x²/64+y²/100=1",
+      "steps": [
+        "b²=100−36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−2)²+y²=9.",
+      "answer": "(2,0)، r=3",
+      "steps": [
+        "الصيغة القياسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "حلل x²+y²−4y−5=0.",
+      "answer": "(0,2)، r=3",
+      "steps": [
+        "أكمل مربع y."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "حلل x²+y²+6x−8y=0.",
+      "answer": "(−3,4)، r=5",
+      "steps": [
+        "أكمل المربعين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59a",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "مثل p(x)=(6+x)/(10+x) لنسبة نجاح بعد x نجاحات إضافية.",
+      "answer": "منحنى متزايد يقترب من 1",
+      "steps": [
+        "p=1−4/(10+x)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59b",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "ما المجال المناسب لسياق عدد المحاولات؟",
+      "answer": "x عدد صحيح غير سالب",
+      "steps": [
+        "عدد المحاولات لا يكون سالباً أو كسرياً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59c",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "فسر p(0).",
+      "answer": "0.6",
+      "steps": [
+        "النسبة الابتدائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59d",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "حدد التقارب الأفقي.",
+      "answer": "p=1",
+      "steps": [
+        "النسبة تقترب من 100% ولا تبلغها لهذه البيانات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "حل (1/5)^(y−2)=125.",
+      "answer": "−1",
+      "steps": [
+        "5^(2−y)=5³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "حل 10^(x−1)=100^(x−3).",
+      "answer": "5",
+      "steps": [
+        "x−1=2x−6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "حل 36^(2p)=216^(p−1).",
+      "answer": "−3",
+      "steps": [
+        "6^(4p)=6^(3p−3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "مثل y≥√(3x−6).",
+      "answer": "x≥2 والمنطقة فوق الحد المشمول",
+      "steps": [
+        "مجال الجذر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "مثل y≥√(x−2)+3.",
+      "answer": "x≥2 والمنطقة فوق الحد المشمول",
+      "steps": [
+        "ترجمة الجذر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "مثل y<√(2x−4)+1.",
+      "answer": "x≥2 والمنطقة تحت الحد غير المشمول",
+      "steps": [
+        "حد متقطع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "قطع مكافئ رأسه الأصل ويمر (2,−6) ومحوره رأسي.",
+      "answer": "y=−3x²/2",
+      "steps": [
+        "a=−6/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "topic": "القطع الزائد",
+      "prompt": "قطع مكافئ رأسه (−2,−3) يفتح للأعلى ويقطع محور y عند 5.",
+      "answer": "y=2(x+2)²−3",
+      "steps": [
+        "5=4a−3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "RV6",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "topic": "القطع الزائد",
+      "prompt": "ما محورا تماثل القطع الزائد؟",
+      "answer": "القاطع والمرافق",
+      "steps": [
+        "متعامدان عند المركز."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "الأكبر والأصغر فقط",
+        "خطان متوازيان"
+      ]
+    },
+    {
+      "id": "RV8",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "topic": "القطع الزائد",
+      "prompt": "ما الخاصية الثابتة للقطع الزائد؟",
+      "answer": "القيمة المطلقة لفرق المسافتين إلى البؤرتين.",
+      "steps": [
+        "تساوي 2a."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "مجموع المسافتين",
+        "حاصل ضرب المسافتين"
+      ]
+    },
+    {
+      "id": "RE4",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (4)x²+(-9)y²+(-16)x+(-18)y+(-29)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(2))²/9−(y−(-1))²/4=1؛ الرأسـان (2±3,-1)؛ البؤرتان (2±√(13),-1)؛ y−(-1)=±(2/3)(x−(2))",
+      "steps": [
+        "المركز (2,-1)؛ a²=9، b²=4.",
+        "c²=a²+b²=13.",
+        "الرأسان (2±3,-1) والبؤرتان (2±√(13),-1).",
+        "ميلا التقارب ±2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R39",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(0))²/16−(x−(0))²/9=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(0))²/16−(x−(0))²/9=1؛ الرأسـان (0,0±4)؛ البؤرتان (0,0±5)؛ y−(0)=±(4/3)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=16، b²=9.",
+        "c²=a²+b²=25.",
+        "الرأسان (0,0±4) والبؤرتان (0,0±5).",
+        "ميلا التقارب ±4/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R40",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(2))²/4−(y−(-3))²/9=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(2))²/4−(y−(-3))²/9=1؛ الرأسـان (2±2,-3)؛ البؤرتان (2±√(13),-3)؛ y−(-3)=±(3/2)(x−(2))",
+      "steps": [
+        "المركز (2,-3)؛ a²=4، b²=9.",
+        "c²=a²+b²=13.",
+        "الرأسان (2±2,-3) والبؤرتان (2±√(13),-3).",
+        "ميلا التقارب ±3/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R41",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(-2))²/25−(x−(3))²/16=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(-2))²/25−(x−(3))²/16=1؛ الرأسـان (3,-2±5)؛ البؤرتان (3,-2±√(41))؛ y−(-2)=±(5/4)(x−(3))",
+      "steps": [
+        "المركز (3,-2)؛ a²=25، b²=16.",
+        "c²=a²+b²=41.",
+        "الرأسان (3,-2±5) والبؤرتان (3,-2±√(41)).",
+        "ميلا التقارب ±5/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R42",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (4)x²+(-9)y²+(0)x+(0)y+(-36)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(0))²/9−(y−(0))²/4=1؛ الرأسـان (0±3,0)؛ البؤرتان (0±√(13),0)؛ y−(0)=±(2/3)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=9، b²=4.",
+        "c²=a²+b²=13.",
+        "الرأسان (0±3,0) والبؤرتان (0±√(13),0).",
+        "ميلا التقارب ±2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R43",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (-16)x²+(9)y²+(-32)x+(36)y+(-124)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(-2))²/16−(x−(-1))²/9=1؛ الرأسـان (-1,-2±4)؛ البؤرتان (-1,-2±5)؛ y−(-2)=±(4/3)(x−(-1))",
+      "steps": [
+        "المركز (-1,-2)؛ a²=16، b²=9.",
+        "c²=a²+b²=25.",
+        "الرأسان (-1,-2±4) والبؤرتان (-1,-2±5).",
+        "ميلا التقارب ±4/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R44",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "topic": "القطع الزائد",
+      "prompt": "في قطع زائد رأسي y²/16−x²/9=1، حدد البؤرتين وفسر خاصية انعكاس المرآة المثالية.",
+      "answer": "(0,±5)؛ الشعاع المتجه نحو إحدى البؤرتين ينعكس على امتداد خط يمر بالأخرى.",
+      "steps": [
+        "c²=16+9.",
+        "ميّز اتجاه الشعاع وامتداده."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T9",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (9)x²+(-16)y²+(18)x+(64)y+(-199)=0 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(-1))²/16−(y−(2))²/9=1؛ الرأسـان (-1±4,2)؛ البؤرتان (-1±5,2)؛ y−(2)=±(3/4)(x−(-1))",
+      "steps": [
+        "المركز (-1,2)؛ a²=16، b²=9.",
+        "c²=a²+b²=25.",
+        "الرأسان (-1±4,2) والبؤرتان (-1±5,2).",
+        "ميلا التقارب ±3/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T14",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (y−(0))²/9−(x−(0))²/25=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(y−(0))²/9−(x−(0))²/25=1؛ الرأسـان (0,0±3)؛ البؤرتان (0,0±√(34))؛ y−(0)=±(3/5)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=9، b²=25.",
+        "c²=a²+b²=34.",
+        "الرأسان (0,0±3) والبؤرتان (0,0±√(34)).",
+        "ميلا التقارب ±3/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T17",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت المركز (1,-2)، المحور القاطع أفقي طوله 2×4 والمرافق 2×3.",
+      "answer": "(x−(1))²/16−(y−(-2))²/9=1",
+      "steps": [
+        "المركز (1,-2)؛ a²=16 وb²=9.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(-2))²/16−(x−(1))²/9=1",
+        "(x−(2))²/16−(y−(-2))²/9=1"
+      ]
+    },
+    {
+      "id": "T25a",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "القطع الزائد",
+      "prompt": "محطتان عند (±4,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 2. اكتب معادلة محلها.",
+      "answer": "(x−(0))²/1−(y−(0))²/15=1",
+      "steps": [
+        "c=4، a=1، b²=15."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(y−(0))²/1−(x−(0))²/15=1",
+        "(x−(0))²/16−(y−(0))²/1=1"
+      ]
+    },
+    {
+      "id": "T25b",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(0))²/1−(y−(0))²/15=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(0))²/1−(y−(0))²/15=1؛ الرأسـان (0±1,0)؛ البؤرتان (0±4,0)؛ y−(0)=±(√(15)/1)(x−(0))",
+      "steps": [
+        "المركز (0,0)؛ a²=1، b²=15.",
+        "c²=a²+b²=16.",
+        "الرأسان (0±1,0) والبؤرتان (0±4,0).",
+        "ميلا التقارب ±√(15)/1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 31,
+      "printedPage": 358,
+      "topic": "القطع الزائد",
+      "prompt": "حلل (x−(1))²/9−(y−(2))²/16=1 وحدد الرأسين والبؤرتين وخطي التقارب ثم ارسم.",
+      "answer": "(x−(1))²/9−(y−(2))²/16=1؛ الرأسـان (1±3,2)؛ البؤرتان (1±5,2)؛ y−(2)=±(4/3)(x−(1))",
+      "steps": [
+        "المركز (1,2)؛ a²=9، b²=16.",
+        "c²=a²+b²=25.",
+        "الرأسان (1±3,2) والبؤرتان (1±5,2).",
+        "ميلا التقارب ±4/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_features"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "topic": "القطع الزائد",
+      "prompt": "اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±4) والبؤرتان (0,0±5).",
+      "answer": "(y−(0))²/16−(x−(0))²/9=1",
+      "steps": [
+        "المركز (0,0)؛ a²=16 وb²=9.",
+        "استعمل c²=a²+b² أو ميل التقارب أو طولي المحورين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "(x−(0))²/16−(y−(0))²/9=1",
+        "(y−(0))²/16−(x−(1))²/9=1"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 32,
+      "printedPage": 359,
+      "topic": "القطع الزائد",
+      "prompt": "إذا كانت البؤرتان عند (±13,0) والفرق الثابت 10، جد b².",
+      "answer": "144",
+      "steps": [
+        "a=5؛ b²=169−25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l04.hyperbola_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "194",
+        "25"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 30,
+      "printedPage": 357,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 31,
+      "printedPage": 358,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 31,
+      "printedPage": 358,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 32,
+      "printedPage": 359,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 32,
+      "printedPage": 359,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 33,
+      "printedPage": 360,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q33a",
+      "group": "Q33a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q33b",
+      "group": "Q33b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q33c",
+      "group": "Q33c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q33d",
+      "group": "Q33d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q33e",
+      "group": "Q33e",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 34,
+      "printedPage": 361,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 35,
+      "printedPage": 362,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q59a",
+      "group": "Q59a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q59b",
+      "group": "Q59b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q59c",
+      "group": "Q59c",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q59d",
+      "group": "Q59d",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 36,
+      "printedPage": 363,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "item": "RV6",
+      "group": "RV6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "item": "RV8",
+      "group": "RV8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "item": "RE4",
+      "group": "RE4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "item": "R39",
+      "group": "R39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "item": "R40",
+      "group": "R40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "item": "R41",
+      "group": "R41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "item": "R42",
+      "group": "R42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "item": "R43",
+      "group": "R43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 72,
+      "printedPage": 399,
+      "item": "R44",
+      "group": "R44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T9",
+      "group": "T9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T14",
+      "group": "T14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T17",
+      "group": "T17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T25a",
+      "group": "T25a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T25b",
+      "group": "T25b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 31,
+      "printedPage": 358,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 30,
+      "printedPage": 357,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 32,
+      "printedPage": 359,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1 — قطع زائد",
+      "expected": "(x−(0))²/9−(y−(0))²/16=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E2 — قطع زائد",
+      "expected": "(y−(0))²/36−(x−(0))²/16=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E3 — قطع زائد",
+      "expected": "(x−(2))²/9−(y−(-3))²/16=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G3 — قطع زائد",
+      "expected": "(y−(4))²/16−(x−(-2))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q1 — قطع زائد",
+      "expected": "(y−(0))²/25−(x−(0))²/24=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q2 — قطع زائد",
+      "expected": "(x−(0))²/16−(y−(0))²/20=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q12 — قطع زائد",
+      "expected": "(y−(-4))²/16−(x−(-3))²/36=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q13 — قطع زائد",
+      "expected": "(x−(-1))²/9−(y−(5))²/49=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q5 — قطع زائد",
+      "expected": "(x−(0))²/49−(y−(0))²/36=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q6 — قطع زائد",
+      "expected": "(y−(0))²/25−(x−(0))²/48=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q17 — قطع زائد",
+      "expected": "(x−(0))²/25−(y−(0))²/25=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q20 — قطع زائد",
+      "expected": "(y−(3))²/9−(x−(2))²/16=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q22 — قطع زائد",
+      "expected": "(x−(1))²/25−(y−(-5))²/4=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q33 — قطع زائد مستطيل",
+      "expected": "xy=9؛ التقارب المحوران.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "T25b — قطع زائد",
+      "expected": "(x−(0))²/1−(y−(0))²/15=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-085-M2-29-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 29,
+        "printedPage": 356
+      },
+      "expectedMathematics": "التعريف",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-085-M2-29-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 29,
+        "printedPage": 356
+      },
+      "expectedMathematics": "المحوران",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-085-M2-29-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 29,
+        "printedPage": 356
+      },
+      "expectedMathematics": "الأفقي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-085-M2-31-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 31,
+        "printedPage": 358
+      },
+      "expectedMathematics": "الرأسي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-085-M2-31-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 31,
+        "printedPage": 358
+      },
+      "expectedMathematics": "التقارب والرسم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-085-M2-34-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 34,
+        "printedPage": 361
+      },
+      "expectedMathematics": "إكمال المربع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-085-M2-32-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 32,
+        "printedPage": 359
+      },
+      "expectedMathematics": "تطبيقات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-085-M2-34-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 34,
+        "printedPage": 361
+      },
+      "expectedMathematics": "القطع المستطيل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:6-4 (ص PDF 29)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF29, direct visual review PDF29–36."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l04-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "53d7f808a915d8f5654f32c6b9fbd54ed14a22775cd8edb35f78d11893e0297f",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

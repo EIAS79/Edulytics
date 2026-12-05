@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f) || G11EllipseSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f) || G11EllipseSupports(f) || G11L85Supports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -498,6 +498,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11ParabolaSupports(f))return G11ParabolaPrompt(f,p);
         if(G11CircleContextSupports(f))return G11CircleContextPrompt(f,p);
         if(G11EllipseSupports(f))return G11EllipsePrompt(f,p);
+        if(G11L85Supports(f))return G11L85Prompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -553,6 +554,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11ParabolaSupports(f))return G11ParabolaSolve(f,p);
         if(G11CircleContextSupports(f))return G11CircleContextSolve(f,p);
         if(G11EllipseSupports(f))return G11EllipseSolve(f,p);
+        if(G11L85Supports(f))return G11L85Solve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -602,6 +604,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11ParabolaSupports(f))return G11ParabolaVerify(f,p,raw);
         if(G11CircleContextSupports(f))return G11CircleContextVerify(f,p,raw);
         if(G11EllipseSupports(f))return G11EllipseVerify(f,p,raw);
+        if(G11L85Supports(f))return G11L85Verify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -4281,4 +4284,63 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static int[] G11EllipseValues(IReadOnlyDictionary<string,int> p){var(h,k,a,b,c,hor)=G11EllipseData(p);return [h,k,2*a,2*b,hor?h+c:h,hor?k:k+c];}
     private static string G11EllipseSolve(string f,IReadOnlyDictionary<string,int> p)=>f==G11EllipseC?(G11EllipseRotation(p)+1).ToString(CultureInfo.InvariantCulture):string.Join(";",G11EllipseValues(p));
     private static bool G11EllipseVerify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw);int[] a=f==G11EllipseC?[G11EllipseRotation(p)+1]:G11EllipseValues(p);return z.Length==a.Length&&Enumerable.Range(0,a.Length).All(i=>UaeG10TrigScalar.Matches(a[i],1,z[i]));}
+
+    private const string G11L85C="uae.g11.unified.u13.l04.hyperbola_context";
+    private static bool G11L85Supports(string? f)=>f==G11L85C || f==G11L85F;
+    private static readonly (string Q,string A,string D1,string D2)[] G11L85Bank=[
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0±3,0) والبؤرتان (0±5,0).","(x−(0))²/9−(y−(0))²/16=1","(y−(0))²/9−(x−(0))²/16=1","(x−(1))²/9−(y−(0))²/16=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0±5,0) والبؤرتان (0±7,0).","(x−(0))²/25−(y−(0))²/24=1","(y−(0))²/25−(x−(0))²/24=1","(x−(1))²/25−(y−(0))²/24=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±6) وخطا التقارب y−(0)=±(6/4)(x−(0)).","(y−(0))²/36−(x−(0))²/16=1","(x−(0))²/36−(y−(0))²/16=1","(y−(0))²/36−(x−(1))²/16=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0±7,0) وخطا التقارب y−(0)=±(5/7)(x−(0)).","(x−(0))²/49−(y−(0))²/25=1","(y−(0))²/49−(x−(0))²/25=1","(x−(1))²/49−(y−(0))²/25=1"),
+        ("محطتان عند (±65,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 30. اكتب معادلة محلها.","(x−(0))²/225−(y−(0))²/4000=1","(y−(0))²/225−(x−(0))²/4000=1","(x−(0))²/4225−(y−(0))²/225=1"),
+        ("محطتان عند (±75,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 70. اكتب معادلة محلها.","(x−(0))²/1225−(y−(0))²/4400=1","(y−(0))²/1225−(x−(0))²/4400=1","(x−(0))²/5625−(y−(0))²/1225=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±5) والبؤرتان (0,0±7).","(y−(0))²/25−(x−(0))²/24=1","(x−(0))²/25−(y−(0))²/24=1","(y−(0))²/25−(x−(1))²/24=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0±4,0) والبؤرتان (0±6,0).","(x−(0))²/16−(y−(0))²/20=1","(y−(0))²/16−(x−(0))²/20=1","(x−(1))²/16−(y−(0))²/20=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0±7,0) وخطا التقارب y−(0)=±(4/7)(x−(0)).","(x−(0))²/49−(y−(0))²/16=1","(y−(0))²/49−(x−(0))²/16=1","(x−(1))²/49−(y−(0))²/16=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±6) وخطا التقارب y−(0)=±(6/8)(x−(0)).","(y−(0))²/36−(x−(0))²/64=1","(x−(0))²/36−(y−(0))²/64=1","(y−(0))²/36−(x−(1))²/64=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (2±4,-4) والبؤرتان (2±5,-4).","(x−(2))²/16−(y−(-4))²/9=1","(y−(-4))²/16−(x−(2))²/9=1","(x−(3))²/16−(y−(-4))²/9=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (-6,3±3) والبؤرتان (-6,3±5).","(y−(3))²/9−(x−(-6))²/16=1","(x−(-6))²/9−(y−(3))²/16=1","(y−(3))²/9−(x−(-5))²/16=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (-3,-4±4) وخطا التقارب y−(-4)=±(4/6)(x−(-3)).","(y−(-4))²/16−(x−(-3))²/36=1","(x−(-3))²/16−(y−(-4))²/36=1","(y−(-4))²/16−(x−(-2))²/36=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (-1±3,5) وخطا التقارب y−(5)=±(7/3)(x−(-1)).","(x−(-1))²/9−(y−(5))²/49=1","(y−(5))²/9−(x−(-1))²/49=1","(x−(0))²/9−(y−(5))²/49=1"),
+        ("محطتان عند (±70,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 50. اكتب معادلة محلها.","(x−(0))²/625−(y−(0))²/4275=1","(y−(0))²/625−(x−(0))²/4275=1","(x−(0))²/4900−(y−(0))²/625=1"),
+        ("محطتان عند (±90,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 70. اكتب معادلة محلها.","(x−(0))²/1225−(y−(0))²/6875=1","(y−(0))²/1225−(x−(0))²/6875=1","(x−(0))²/8100−(y−(0))²/1225=1"),
+        ("صنف 4x²−3y²=12.","قطع زائد","قطع ناقص","قطع مكافئ"),
+        ("صنف 5x²+2y²=20.","قطع ناقص","قطع زائد","قطع مكافئ"),
+        ("صنف −3x²−5y²=−15.","قطع ناقص","قطع زائد","قطع مكافئ"),
+        ("صنف 3y²−2x²=6.","قطع زائد","قطع ناقص","قطع مكافئ"),
+        ("صنف −4x²−7y²=−28.","قطع ناقص","قطع زائد","قطع مكافئ"),
+        ("صنف 2x²+3y²=18.","قطع ناقص","قطع زائد","قطع مكافئ"),
+        ("قطع زائد أفقي مركزه الأصل يمر بـ (4,0) و(5,3). اكتب معادلته.","(x−(0))²/16−(y−(0))²/16=1","(x−(0))²/16−(y−(0))²/9=1","(y−(0))²/16−(x−(0))²/16=1"),
+        ("حدد خطي تقارب xy=9.","x=0 وy=0","y=x وy=−x","x=9 وy=9"),
+        ("ما زاوية تقاطع خطي تقارب xy=9؟","90°","45°","0°"),
+        ("محطتان عند (±110,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 60. اكتب معادلة محلها.","(x−(0))²/900−(y−(0))²/11200=1","(y−(0))²/900−(x−(0))²/11200=1","(x−(0))²/12100−(y−(0))²/900=1"),
+        ("محطتان عند (±2000,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 3000. اكتب معادلة محلها.","(x−(0))²/2250000−(y−(0))²/1750000=1","(y−(0))²/2250000−(x−(0))²/1750000=1","(x−(0))²/4000000−(y−(0))²/2250000=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع أفقي طوله 2×7 والمرافق 2×9.","(x−(0))²/49−(y−(0))²/81=1","(y−(0))²/49−(x−(0))²/81=1","(x−(1))²/49−(y−(0))²/81=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع رأسي طوله 2×5 والمرافق 2×10.","(y−(0))²/25−(x−(0))²/100=1","(x−(0))²/25−(y−(0))²/100=1","(y−(0))²/25−(x−(1))²/100=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (2±3,-1) والبؤرتان (2±5,-1).","(x−(2))²/9−(y−(-1))²/16=1","(y−(-1))²/9−(x−(2))²/16=1","(x−(3))²/9−(y−(-1))²/16=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (-2,-1±5) والبؤرتان (-2,-1±7).","(y−(-1))²/25−(x−(-2))²/24=1","(x−(-2))²/25−(y−(-1))²/24=1","(y−(-1))²/25−(x−(-1))²/24=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع أفقي طوله 2×6 والمرافق 2×2.","(x−(0))²/36−(y−(0))²/4=1","(y−(0))²/36−(x−(0))²/4=1","(x−(1))²/36−(y−(0))²/4=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت المركز (0,0)، المحور القاطع رأسي طوله 2×8 والمرافق 2×5.","(y−(0))²/64−(x−(0))²/25=1","(x−(0))²/64−(y−(0))²/25=1","(y−(0))²/64−(x−(1))²/25=1"),
+        ("أي رسم يناسب y²/36−x²/9=1: فرعان رأسيان رأساها (0,±6)، أم أفقيان رأساها (±6,0)؟","رأسيان عند (0,±6)","أفقيان عند (±6,0)","رأسيان عند (0,±3)"),
+        ("عند ثبات b وتناقص a>0، ماذا يحدث لبعد البؤرتين عن المركز؟","يتناقص مقترباً من b.","يزداد بلا حد","يبقى ثابتاً"),
+        ("ما محورا تماثل القطع الزائد؟","القاطع والمرافق","الأكبر والأصغر فقط","خطان متوازيان"),
+        ("ما الخاصية الثابتة للقطع الزائد؟","القيمة المطلقة لفرق المسافتين إلى البؤرتين.","مجموع المسافتين","حاصل ضرب المسافتين"),
+        ("اكتب معادلة القطع الزائد إذا علمت المركز (1,-2)، المحور القاطع أفقي طوله 2×4 والمرافق 2×3.","(x−(1))²/16−(y−(-2))²/9=1","(y−(-2))²/16−(x−(1))²/9=1","(x−(2))²/16−(y−(-2))²/9=1"),
+        ("محطتان عند (±4,0)، والقيمة المطلقة لفرق بعدي نقطة عنهما 2. اكتب معادلة محلها.","(x−(0))²/1−(y−(0))²/15=1","(y−(0))²/1−(x−(0))²/15=1","(x−(0))²/16−(y−(0))²/1=1"),
+        ("اكتب معادلة القطع الزائد إذا علمت الرأسان (0,0±4) والبؤرتان (0,0±5).","(y−(0))²/16−(x−(0))²/9=1","(x−(0))²/16−(y−(0))²/9=1","(y−(0))²/16−(x−(1))²/9=1"),
+        ("إذا كانت البؤرتان عند (±13,0) والفرق الثابت 10، جد b².","144","194","25")
+    ];
+    private static int G11L85Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11L85Prompt(string f,IReadOnlyDictionary<string,int> p){
+        if(f==G11L85F){var(h,k,a,b,c,hor)=G11L85Data(p);string e=hor?$"(x−({h}))²/{a*a}−(y−({k}))²/{b*b}=1":$"(y−({k}))²/{a*a}−(x−({h}))²/{b*b}=1";return $"للقطع {e} أدخل إحداثيي المركز ثم الرأس ثم البؤرة على الجانب ذي الإحداثي الأكبر، ستة أعداد مفصولة بفاصلة منقوطة.";}
+        var q=G11L85Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L85Bank.Length];var z=G11L85Rotation(p);var v=new[]{q.A,q.D1,q.D2};
+        return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11L85Solve(string f,IReadOnlyDictionary<string,int> p){if(f==G11L85F)return string.Join(";",G11L85Values(p)); return (G11L85Rotation(p)+1).ToString(CultureInfo.InvariantCulture);}
+    private static bool G11L85Verify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw); if(f==G11L85F){var a=G11L85Values(p);return z.Length==a.Length&&Enumerable.Range(0,a.Length).All(i=>UaeG10TrigScalar.Matches(a[i],1,z[i]));} return z.Length==1&&UaeG10TrigScalar.Matches(G11L85Rotation(p)+1,1,z[0]);}
+
+    private const string G11L85F="uae.g11.unified.u13.l04.hyperbola_features";
+    private static (int H,int K,int A,int B,int C,bool Hor) G11L85Data(IReadOnlyDictionary<string,int> p){int j=p["t"]%4+1;return(p["a"]-11,p["b"]-11,3*j,4*j,5*j,p["m"]%2==0);}
+    private static int[] G11L85Values(IReadOnlyDictionary<string,int> p){var(h,k,a,b,c,hor)=G11L85Data(p);return [h,k,hor?h+a:h,hor?k:k+a,hor?h+c:h,hor?k:k+c];}
+
 }
