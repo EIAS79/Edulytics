@@ -1,0 +1,121 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u15.l02.polar_graph_context",
+    "uae.g11.unified.u15.l02.rose_petals"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u15.l02.polar_graph_context",
+      "skillId": "supporting.geometry.analytic",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-097-M2-164-L11-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u15.l02.rose_petals",
+      "skillId": "supporting.geometry.analytic",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-097-M2-164-LABb-ACTION-1",
+        "G11-097-M2-164-L4-ACTION-1",
+        "G11-097-M2-164-L5-ACTION-1",
+        "G11-097-M2-164-L6-ACTION-1",
+        "G11-097-M2-164-L10a-ACTION-1",
+        "G11-097-M2-164-L11-ACTION-1",
+        "G11-097-M2-168-E4-ACTION-1",
+        "G11-097-M2-168-G4A-ACTION-1",
+        "G11-097-M2-168-G4B-ACTION-1",
+        "G11-097-M2-170-G5B-ACTION-1",
+        "G11-097-M2-171-Q17-ACTION-1",
+        "G11-097-M2-171-Q18-ACTION-1",
+        "G11-097-M2-171-Q19-ACTION-1",
+        "G11-097-M2-171-Q20-ACTION-1",
+        "G11-097-M2-171-Q21-ACTION-1",
+        "G11-097-M2-171-Q22-ACTION-1",
+        "G11-097-M2-171-Q23-ACTION-1",
+        "G11-097-M2-171-Q24-ACTION-1",
+        "G11-097-M2-171-Q25a-ACTION-1",
+        "G11-097-M2-171-Q25b-ACTION-1",
+        "G11-097-M2-171-Q28-ACTION-1",
+        "G11-097-M2-171-Q37-ACTION-1",
+        "G11-097-M2-171-Q38-ACTION-1",
+        "G11-097-M2-171-Q41a-ACTION-1",
+        "G11-097-M2-171-Q41b-ACTION-1",
+        "G11-097-M2-171-Q47a-ACTION-1",
+        "G11-097-M2-171-Q47b-ACTION-1",
+        "G11-097-M2-171-Q47c-ACTION-1",
+        "G11-097-M2-172-Q68-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [],
+  "reusedFamilySourceActions": [],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u15.l02.polar_graph_context",
+    "uae.g11.unified.u15.l02.rose_petals"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson097SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-097-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-097-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l02-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}
