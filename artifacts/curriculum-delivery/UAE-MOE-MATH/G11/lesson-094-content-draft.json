@@ -1,0 +1,3572 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 119,
+      "count": 7,
+      "printedStart": 446,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-094",
+  "title": "الضرب النقطي والضرب المتجهي للمتجهات في الفضاء",
+  "sections": [
+    {
+      "title": "الضرب النقطي في الفضاء",
+      "explanation": "اضرب المركبات المتناظرة الثلاث واجمع. الناتج عدد، ويكشف التعامد للمتجهين غير الصفريين.",
+      "example": "(1,2,3)·(2,−1,0)=0."
+    },
+    {
+      "title": "الزاوية",
+      "explanation": "لغير الصفريين نحسب جيب تمام الزاوية من حاصل الضرب النقطي مقسوماً على حاصل ضرب المقدارين.",
+      "example": "الناتج صفر يعني زاوية قائمة."
+    },
+    {
+      "title": "الضرب المتجهي",
+      "explanation": "ناتج ضرب متجهين في الفضاء متجه عمودي على كليهما؛ ترتيبه مهم وقاعدة اليد اليمنى تحدد الاتجاه.",
+      "example": "i×j=k؛ j×i=−k."
+    },
+    {
+      "title": "العزم",
+      "explanation": "العزم حول نقطة هو ضرب متجه الموضع من النقطة إلى موضع القوة في القوة.",
+      "example": "r=(2,0,0),F=(0,3,0) ⇒ T=(0,0,6)."
+    },
+    {
+      "title": "المساحة",
+      "explanation": "مقدار الضرب المتجهي يساوي مساحة متوازي الأضلاع؛ مساحة المثلث نصفه.",
+      "example": "(2,0,0)×(0,3,0) مقداره 6."
+    },
+    {
+      "title": "الحجم",
+      "explanation": "الضرب الثلاثي القياسي يعطي حجماً موقعاً؛ الحجم الهندسي غير سالب.",
+      "example": "أضلاع (2,0,0),(0,3,0),(0,0,4) ⇒ 24."
+    },
+    {
+      "title": "التوازي والتعامد",
+      "explanation": "المتجهان غير الصفريين متوازيان إذا كان ضربهما المتجهي صفراً، ومتعامدان إذا كان النقطي صفراً.",
+      "example": "اختبر النوع الصحيح من الضرب."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (-6,2,-3) و(4,15,2) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (2,-2,2) و(3,5,2) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (2,-4,3) و(4,5,4) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (3,-2,-2) و(2,5,-2) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (2,3,-1) و(-3,4,-2) لأقرب عُشر درجة.",
+      "answer": "66.6°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (-3,2,1) و(4,0,2) لأقرب عُشر درجة.",
+      "answer": "126.7°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 120,
+      "printedPage": 447,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(2,-3,1) وv=(-2,4,1).",
+      "answer": "(-7,-4,2)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-7,-4,2).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 120,
+      "printedPage": 447,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(3,2,-1) وv=(4,1,3).",
+      "answer": "(7,-13,-5)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (7,-13,-5).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 120,
+      "printedPage": 447,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(-2,-3,-1) وv=(4,1,3).",
+      "answer": "(-8,2,10)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-8,2,10).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 121,
+      "printedPage": 448,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "ذراع القوة r=(3/10,0,-2/5) m والقوة F=(0,0,-20) N. أوجد متجه العزم ومقداره.",
+      "answer": "(0,6,0) N·m؛ 6 N·m",
+      "steps": [
+        "T=r×F؛ استخدم قاعدة اليد اليمنى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4",
+      "physicalPage": 121,
+      "printedPage": 448,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "ذراع القوة r=(3/10,0,2/5) m والقوة F=(0,0,-20) N. أوجد متجه العزم ومقداره.",
+      "answer": "(0,6,0) N·m؛ 6 N·m",
+      "steps": [
+        "T=r×F؛ استخدم قاعدة اليد اليمنى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(2,3,-4) وv=(1,-4,3).",
+      "answer": "√(270)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-7,-10,-11).",
+        "|u×v|=√(270)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(-5,-2,3) وv=(4,2,1).",
+      "answer": "√(357)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-8,17,-2).",
+        "|u×v|=√(357)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (3,-2,-1)، (2,3,-4)، (1,-4,3).",
+      "answer": "10",
+      "steps": [
+        "u×v=(-7,-10,-11)؛ t·(u×v)=10.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G6",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (0,2,-4)، (-5,-2,3)، (4,2,1).",
+      "answer": "42",
+      "steps": [
+        "u×v=(-8,17,-2)؛ t·(u×v)=42.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (2,-8,5) و(-7,2,6) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (4,0,-3) و(5,-1,3) وحدد التعامد.",
+      "answer": "11؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 11."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (3,-7,-6) و(4,8,-6) وحدد التعامد.",
+      "answer": "-8؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (-6,-2,1) و(-3,4,-10) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (9,3,-2) و(-1,2,7) وحدد التعامد.",
+      "answer": "-17؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -17."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (5,-2,-4) و(2,-2,5) وحدد التعامد.",
+      "answer": "-6؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (2,-9,1) و(6,2,-1) وحدد التعامد.",
+      "answer": "-7؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (8,-8,5) و(5,3,-2) وحدد التعامد.",
+      "answer": "6؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (1,1,-1) و(-1,-1,-1) لأقرب عُشر درجة.",
+      "answer": "109.5°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (2,-3,2) و(1,3,-6) لأقرب عُشر درجة.",
+      "answer": "132.8°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (5,-4,1) و(-7,-8,4) لأقرب عُشر درجة.",
+      "answer": "89.2°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (-7,1,10) و(-5,3,2) لأقرب عُشر درجة.",
+      "answer": "39.8°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (9,0,-7) و(3,-1,-10) لأقرب عُشر درجة.",
+      "answer": "35.8°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (-2,2,8) و(3,3,-9) لأقرب عُشر درجة.",
+      "answer": "148.5°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (-5,2,4) و(-3,2,5) لأقرب عُشر درجة.",
+      "answer": "19.4°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(-2,3,4) وv=(2,-5,-3).",
+      "answer": "(11,2,4)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (11,2,4).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(3,6,-2) وv=(-4,8,1).",
+      "answer": "(22,5,48)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (22,5,48).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(2,-5,2) وv=(1,4,-7).",
+      "answer": "(27,16,13)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (27,16,13).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(4,-7,0) وv=(-3,-2,6).",
+      "answer": "(-42,-24,-29)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-42,-24,-29).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(-2,-3,4) وv=(6,1,-5).",
+      "answer": "(11,14,16)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (11,14,16).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(-3,1,7) وv=(3,-3,-2).",
+      "answer": "(19,15,6)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (19,15,6).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "ذراع القوة r=(0,4/5,0) m والقوة F=(-40,0,0) N. أوجد متجه العزم ومقداره.",
+      "answer": "(0,0,32) N·m؛ 32 N·m",
+      "steps": [
+        "T=r×F؛ استخدم قاعدة اليد اليمنى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23a",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "ذراع القوة r=(3/10,0,-1/10) m والقوة F=(0,0,200) N. أوجد متجه العزم ومقداره.",
+      "answer": "(0,-60,0) N·m؛ 60 N·m",
+      "steps": [
+        "T=r×F؛ استخدم قاعدة اليد اليمنى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23b",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "للعزم (0,−60,0) N·m ما المقدار والاتجاه؟",
+      "answer": "60 N·m نحو محور y السالب",
+      "steps": [
+        "الجذر التربيعي لمجموع مربعات المركبات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(2,-4,3) وv=(3,5,-1).",
+      "answer": "√(726)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-11,11,22).",
+        "|u×v|=√(726)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(-8,1,2) وv=(5,-4,3).",
+      "answer": "√(2006)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (11,34,27).",
+        "|u×v|=√(2006)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(3,2,-1) وv=(6,2,-2).",
+      "answer": "√(40)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-2,0,-6).",
+        "|u×v|=√(40)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(5,-2,4) وv=(4,-3,-7).",
+      "answer": "√(3326)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (26,51,-7).",
+        "|u×v|=√(3326)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(1,3,-7) وv=(-2,2,-6).",
+      "answer": "√(480)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-4,20,8).",
+        "|u×v|=√(480)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد مساحة متوازي الأضلاع بضلعين متجاورين u=(-2,-4,3) وv=(3,-1,5).",
+      "answer": "√(846)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-17,19,14).",
+        "|u×v|=√(846)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (-1,-8,2)، (3,-6,-4)، (2,-2,5).",
+      "answer": "234",
+      "steps": [
+        "u×v=(-38,-23,6)؛ t·(u×v)=234.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (-5,3,-7)، (-2,-1,5)، (2,4,-6).",
+      "answer": "106",
+      "steps": [
+        "u×v=(-14,-2,-6)؛ t·(u×v)=106.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (2,-2,-1)، (3,-5,3)، (-8,4,-3).",
+      "answer": "64",
+      "steps": [
+        "u×v=(3,-15,-28)؛ t·(u×v)=64.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (-3,1,2)، (4,6,-5)، (2,-2,-4).",
+      "answer": "68",
+      "steps": [
+        "u×v=(-34,6,-20)؛ t·(u×v)=68.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (1,1,-3)، (-2,2,6)، (2,-5,7).",
+      "answer": "52",
+      "steps": [
+        "u×v=(44,26,6)؛ t·(u×v)=52.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد حجم متوازي السطوح بالأضلاع (4,-2,5)، (2,-4,6)، (7,-1,3).",
+      "answer": "34",
+      "steps": [
+        "u×v=(-6,36,26)؛ t·(u×v)=34.",
+        "الحجم القيمة المطلقة للناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أعط متجهاً غير صفري عمودياً على (2,-7,4).",
+      "answer": "(7,2,0)",
+      "steps": [
+        "اختر (−y,x,0)؛ ناتج الضرب النقطي صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أعط متجهاً غير صفري عمودياً على (-1,-3,4).",
+      "answer": "(3,-1,0)",
+      "steps": [
+        "اختر (−y,x,0)؛ ناتج الضرب النقطي صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أعط متجهاً غير صفري عمودياً على (5,-1/2,-3).",
+      "answer": "(1/2,5,0)",
+      "steps": [
+        "اختر (−y,x,0)؛ ناتج الضرب النقطي صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أعط متجهاً غير صفري عمودياً على (6,0,7).",
+      "answer": "(0,6,0)",
+      "steps": [
+        "اختر (−y,x,0)؛ ناتج الضرب النقطي صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "صف جميع المتجهات u التي تحقق u·(2,-3,-5)=-20.",
+      "answer": "(s,t,(-20−(2)s−(-3)t)/(-5))، s,t∈ℝ",
+      "steps": [
+        "معادلة خطية واحدة بثلاثة مجاهيل، اختر مركبتين حرتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "صف جميع المتجهات u التي تحقق u·(1/2,0,3)=12.",
+      "answer": "(s,t,(12−(1/2)s−(0)t)/(3))، s,t∈ℝ",
+      "steps": [
+        "معادلة خطية واحدة بثلاثة مجاهيل، اختر مركبتين حرتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "صف جميع المتجهات u التي تحقق u·(-2,-5,-4)=30.",
+      "answer": "(s,t,(30−(-2)s−(-5)t)/(-4))، s,t∈ℝ",
+      "steps": [
+        "معادلة خطية واحدة بثلاثة مجاهيل، اختر مركبتين حرتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "هل النقاط (-1,6,6)،(-3,8,10)،(-5,10,14) على استقامة واحدة؟",
+      "answer": "على استقامة واحدة",
+      "steps": [
+        "احسب AB×AC=(0,0,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "ليست على استقامة واحدة",
+        "لا يمكن تحديدها"
+      ]
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "هل النقاط (10,7,-1)،(16,5,-6)،(7,10,4) على استقامة واحدة؟",
+      "answer": "ليست على استقامة واحدة",
+      "steps": [
+        "احسب AB×AC=(5,-15,12)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "على استقامة واحدة",
+        "لا يمكن تحديدها"
+      ]
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "صنف (2,-8,6) و(3,-12,9) من حيث التوازي.",
+      "answer": "متوازيان",
+      "steps": [
+        "u×v=(0,0,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متوازيين",
+        "لا يمكن تحديد ذلك"
+      ]
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "صنف (6,3,-6) و(-4,-2,3) من حيث التوازي.",
+      "answer": "غير متوازيين",
+      "steps": [
+        "u×v=(-3,6,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متوازيان",
+        "لا يمكن تحديد ذلك"
+      ]
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "صنف (-3/2,3/4,-9/8) و(-4,2,-3) من حيث التوازي.",
+      "answer": "متوازيان",
+      "steps": [
+        "u×v=(0,0,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متوازيين",
+        "لا يمكن تحديد ذلك"
+      ]
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "متجه في yz مقداره 10 وزاويته 60° فوق y الموجب. اكتب مركباته.",
+      "answer": "(0,5,5√3)",
+      "steps": [
+        "المركبة x صفر؛ y=10cos60° وz=10sin60°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "متجه في xy مقداره 12 وزاويته 30° من x السالب نحو y الموجب. اكتب مركباته.",
+      "answer": "(−6√3,6,0)",
+      "steps": [
+        "زاويته القياسية 150°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حدد هل ABCD متوازي أضلاع وهل هو مستطيل إذا الرؤوس ((2, 0, -1), (0, 3, -1), (0, 3, 4), (2, 0, 4)).",
+      "answer": "متوازي أضلاع؛ مستطيل",
+      "steps": [
+        "تحقق من AB=DC وAD=BC ثم AB·AD=0 للمستطيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حدد هل ABCD متوازي أضلاع وهل هو مستطيل إذا الرؤوس ((5, 4, 5), (2, 3, 4), (2, 5, 2), (5, 6, 3)).",
+      "answer": "متوازي أضلاع؛ مستطيل",
+      "steps": [
+        "تحقق من AB=DC وAD=BC ثم AB·AD=0 للمستطيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جسمان ينتقلان في زمن متساوٍ بمتجهي إزاحة (6,−8,12) و(3,−4,6). هل المساران متوازيان؟",
+      "answer": "نعم",
+      "steps": [
+        "الأول ضعف الثاني."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "لا؛ لأن المقدارين مختلفان",
+        "لا يمكن معرفة التوازي"
+      ]
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا u=(3,2,−2)، v=(−4,4,5)، أوجد u·(u×v) إن أمكن.",
+      "answer": "0",
+      "steps": [
+        "الناتج المتجهي متعامد مع u."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا u=(3,2,−2)، v=(−4,4,5)، أوجد v×(u·v) إن أمكن.",
+      "answer": "غير معرف",
+      "steps": [
+        "u·v عدد وليس متجهاً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا u=(3,2,−2)، v=(−4,4,5)، أوجد (u×u)×v إن أمكن.",
+      "answer": "(0,0,0)",
+      "steps": [
+        "u×u=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا u=(3,2,−2)، v=(−4,4,5)، أوجد (v·v)u إن أمكن.",
+      "answer": "(171,114,−114)",
+      "steps": [
+        "|v|²=57؛ اضرب u=(3,2,−2) في 57."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57a",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "سلك يحمل تياراً 20 A ومتجه طوله L=(0,1,0) m في مجال B=(2,0,0) T. احسب F=I(L×B).",
+      "answer": "(0,0,−40) N",
+      "steps": [
+        "L×B=(0,0,−2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57b",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا I=10 A و|L|=2 m و|B|=0.5 T و|F|=5 N، جد زاوية حادة ممكنة بين L وB.",
+      "answer": "30°",
+      "steps": [
+        "sinθ=5/(10×2×0.5)=1/2؛ الزاوية المنفرجة المكملة ممكنة أيضاً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا u=(c,−2,1)، v=(0,1,0)، w=(0,0,2)، والحجم 8، جد c.",
+      "answer": "c=±4",
+      "steps": [
+        "v×w=(2,0,0)؛ |2c|=8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا u=(3,c,0)، v=(0,4,4)، w=(4,0,4)، والحجم 96، جد c.",
+      "answer": "c=3 أو −9",
+      "steps": [
+        "v×w=(16,16,−16)؛ |48+16c|=96."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "برهن قانون حجم متوازي السطوح بالضرب الثلاثي القياسي.",
+      "answer": "V=|u·(v×w)|",
+      "steps": [
+        "مساحة القاعدة |v×w|، والارتفاع |u·n| حيث n=(v×w)/|v×w|؛ اضربهما."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "هل يوجد متجه غير صفري عمودي على متجهين غير متوازيين في الفضاء؟",
+      "answer": "نعم؛ u×v",
+      "steps": [
+        "الضرب المتجهي غير صفري في هذه الحالة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "كم متجهاً غير صفرياً عمودياً على متجهين غير صفريين متوازيين؟",
+      "answer": "عدد لا نهائي",
+      "steps": [
+        "جميع المتجهات غير الصفرية في المستوى العمودي على اتجاههما."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا u=(4,6,c)، v=(−3,−2,5)، وu×v=(34,−26,10)، جد c وتحقق.",
+      "answer": "2",
+      "steps": [
+        "المركبة الأولى 30+2c=34؛ الثانية −3c−20=−26؛ الثالثة 10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "لماذا لا يكون الضرب المتجهي المعتاد لمتجهين مستويين غير متوازيين متجهاً في المستوى نفسه؟",
+      "answer": "الناتج في الفضاء عمودي على المستوى؛ غير صفري في هذه الحالة.",
+      "steps": [
+        "يمكن تضمين متجهي المستوى في الفضاء بإضافة مركبة z=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "قارن اختبار التوازي واختبار التعامد لمتجهين غير صفريين.",
+      "answer": "التوازي: u×v=0؛ التعامد: u·v=0.",
+      "steps": [
+        "الأول متجه صفري والثاني عدد صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "التوازي: u·v=0؛ التعامد: u×v=0",
+        "كلاهما u·v=0"
+      ]
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد المسافة والمنتصف بين (1, 8, 12) و(-2, 20, -5).",
+      "answer": "√(442)؛ (-1/2,14,7/2)",
+      "steps": [
+        "مربع المسافة مجموع مربعات الفروق؛ المنتصف متوسط الإحداثيات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد المسافة والمنتصف بين (10, -1, -12) و(19, 17, -20).",
+      "answer": "√(469)؛ (29/2,8,-16)",
+      "steps": [
+        "مربع المسافة مجموع مربعات الفروق؛ المنتصف متوسط الإحداثيات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد المسافة والمنتصف بين (-20, 22, -8) و(9, 8, 3).",
+      "answer": "√(1158)؛ (-11/2,15,-5/2)",
+      "steps": [
+        "مربع المسافة مجموع مربعات الفروق؛ المنتصف متوسط الإحداثيات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (-7,-6) و(1,3) وحدد التعامد.",
+      "answer": "-25؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (-3,-5) و(6,4) وحدد التعامد.",
+      "answer": "-38؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -38."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (5,-2) و(-2,4) وحدد التعامد.",
+      "answer": "-18؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -18."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حدود إنتاج x,y≥0، x+y≤100، x≤60. حقق أكبر ربح 3x+2y.",
+      "answer": "260 عند (60,40)",
+      "steps": [
+        "افحص رؤوس المنطقة: (0,0),(60,0),(60,40),(0,100)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حلل (2m+8)/(m²−4) إلى كسور جزئية.",
+      "answer": "3/(m−2)−1/(m+2)",
+      "steps": [
+        "اجمع وتحقق من البسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أثبت tan²θ+cos²θ+sin²θ=sec²θ.",
+      "answer": "tan²θ+1=sec²θ",
+      "steps": [
+        "هوية فيثاغورس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أثبت sec²θcot²θ−cot²θ=1 حيث تعرف الدوال.",
+      "answer": "cot²θtan²θ=1",
+      "steps": [
+        "استعمل sec²θ−1=tan²θ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أثبت tan²θ−sin²θ=tan²θsin²θ.",
+      "answer": "sin²θ(1/cos²θ−1)=sin²θtan²θ",
+      "steps": [
+        "وحّد المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "مثلث a=10,c=14,B=60°. جد b.",
+      "answer": "√156",
+      "steps": [
+        "قانون جيب التمام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "مثلث A=30°,B=60°,a=5. جد b,c.",
+      "answer": "5√3،10",
+      "steps": [
+        "قانون الجيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "مثلث أضلاعه 3,4,5. جد أكبر زاوية.",
+      "answer": "90°",
+      "steps": [
+        "فيثاغورس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حول −72.75° إلى درجات ودقائق وثوان.",
+      "answer": "−72°45′0″",
+      "steps": [
+        "0.75×60=45."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حول 29°30′ إلى درجات عشرية.",
+      "answer": "29.5°",
+      "steps": [
+        "30/60."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حول 132°18′36″ إلى درجات عشرية.",
+      "answer": "132.31°",
+      "steps": [
+        "18/60+36/3600."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q83",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "حل |x+1|>1.",
+      "answer": "x<−2 أو x>0",
+      "steps": [
+        "حل فرعي القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q84",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(2,7,0) وv=(-3,2,5).",
+      "answer": "(35,-10,25)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (35,-10,25).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q85a",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "كرة بسرعة 20 m/s عند زاوية 30° فوق الأفقي. جد مقداري مركبتي السرعة.",
+      "answer": "10√3،10 m/s",
+      "steps": [
+        "استعمل الجيب وجيب التمام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q85b",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "هل مقدارا المركبتين في السؤال السابق عددان أم متجهان؟",
+      "answer": "عددان",
+      "steps": [
+        "المركبة المتجهة تحتاج اتجاهاً كذلك."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q85c",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا قذفت الكرة السابقة من الأرض وg=10 m/s²، جد المدى.",
+      "answer": "20√3 m",
+      "steps": [
+        "T=2؛ اضرب في 10√3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q85d",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا تحركت أفقياً نحو N30°W لمسافة 20√3 m، اكتب متجه الإزاحة شرقاً وشمالاً.",
+      "answer": "(−10√3,30)",
+      "steps": [
+        "المركبة الشرقية سالبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q85e",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد متجه وحدة باتجاه N30°W.",
+      "answer": "(−1/2,√3/2)",
+      "steps": [
+        "طبع المتجه أو استعمل الزاوية مباشرة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q85f",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "لاعب عند (0,15) والكرة تهبط عند (−10√3,30). جد اتجاه الإزاحة إلى الكرة.",
+      "answer": "N arctan(2√3/3)°W (الزاوية بالراديان أو بالدرجات حسب وضع الآلة)",
+      "steps": [
+        "متجه الإزاحة (−10√3,15)؛ نسبة الغرب إلى الشمال 2√3/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RE5",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(-3,2,-2) وv=(6,10,2).",
+      "answer": "(24,-6,-42)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (24,-6,-42).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R49",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (2,4,2) و(7,2,-11) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R50",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (4,0,-5) و(-5,1,3) وحدد التعامد.",
+      "answer": "-35؛ غير متعامدين",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: -35."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R51",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(1,-2,-2) وv=(2,3,-2).",
+      "answer": "(10,-2,7)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (10,-2,7).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R52",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(3,1,-2) وv=(4,-3,-1).",
+      "answer": "(-7,-5,-13)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-7,-5,-13).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T16",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (-2,3,5) و(3,6,10) لأقرب عُشر درجة.",
+      "answer": "33.4°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T17",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "جد الزاوية بين (-8,4,10) و(-4,-6,-5) لأقرب عُشر درجة.",
+      "answer": "110.9°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)؛ θ ضمن [0°,180°]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T18",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(1,6,3) وv=(8,4,10).",
+      "answer": "(48,14,-44)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (48,14,-44).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T19",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(-5,2,-1) وv=(4,-3,-2).",
+      "answer": "(-7,-14,7)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (-7,-14,7).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T20",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "ذراع القوة r=(3/4,1/4,0) m والقوة F=(0,40,0) N. أوجد متجه العزم ومقداره.",
+      "answer": "(0,0,30) N·m؛ 30 N·m",
+      "steps": [
+        "T=r×F؛ استخدم قاعدة اليد اليمنى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد الضرب النقطي للمتجهين (1,2,3) و(2,-1,0) وحدد التعامد.",
+      "answer": "0؛ متعامدان",
+      "steps": [
+        "اضرب المركبات الثلاث المتناظرة واجمع: 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.triple_dot_exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 120,
+      "printedPage": 447,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "أوجد u×v وتحقق من تعامده مع u وv، إذا u=(1,0,0) وv=(0,2,0).",
+      "answer": "(0,0,2)",
+      "steps": [
+        "المحدد بإشارات +،−،+ يعطي (0,0,2).",
+        "الضرب النقطي للناتج مع كل من المتجهين صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "topic": "الضرب النقطي والضرب المتجهي في الفضاء",
+      "prompt": "إذا كان الضرب الثلاثي القياسي −24، فما الحجم؟",
+      "answer": "24",
+      "steps": [
+        "الحجم قيمة مطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l05.cross_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "−24",
+        "0"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 119,
+      "printedPage": 446,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 120,
+      "printedPage": 447,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 120,
+      "printedPage": 447,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 120,
+      "printedPage": 447,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 121,
+      "printedPage": 448,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 121,
+      "printedPage": 448,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "item": "E6",
+      "group": "E6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 122,
+      "printedPage": 449,
+      "item": "G6",
+      "group": "G6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q23a",
+      "group": "Q23a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q23b",
+      "group": "Q23b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 123,
+      "printedPage": 450,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q57a",
+      "group": "Q57a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q57b",
+      "group": "Q57b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 124,
+      "printedPage": 451,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q77",
+      "group": "Q77",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q83",
+      "group": "Q83",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q84",
+      "group": "Q84",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q85a",
+      "group": "Q85a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q85b",
+      "group": "Q85b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q85c",
+      "group": "Q85c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q85d",
+      "group": "Q85d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q85e",
+      "group": "Q85e",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 125,
+      "printedPage": 452,
+      "item": "Q85f",
+      "group": "Q85f",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "RE5",
+      "group": "RE5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R49",
+      "group": "R49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R50",
+      "group": "R50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R51",
+      "group": "R51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R52",
+      "group": "R52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T16",
+      "group": "T16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T17",
+      "group": "T17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T18",
+      "group": "T18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T19",
+      "group": "T19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T20",
+      "group": "T20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 119,
+      "printedPage": 446,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 120,
+      "printedPage": 447,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 122,
+      "printedPage": 449,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E3 — اتجاه الضرب المتجهي",
+      "expected": "إسقاط مائل للفضاء؛ التعامد الحقيقي يثبت بالضرب النقطي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E5 — اتجاه الضرب المتجهي",
+      "expected": "إسقاط مائل للفضاء؛ التعامد الحقيقي يثبت بالضرب النقطي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "Q16 — اتجاه الضرب المتجهي",
+      "expected": "إسقاط مائل للفضاء؛ التعامد الحقيقي يثبت بالضرب النقطي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "Q19 — اتجاه الضرب المتجهي",
+      "expected": "إسقاط مائل للفضاء؛ التعامد الحقيقي يثبت بالضرب النقطي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q24 — اتجاه الضرب المتجهي",
+      "expected": "إسقاط مائل للفضاء؛ التعامد الحقيقي يثبت بالضرب النقطي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-094-M2-119-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 119,
+        "printedPage": 446
+      },
+      "expectedMathematics": "الضرب النقطي في الفضاء",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-094-M2-119-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 119,
+        "printedPage": 446
+      },
+      "expectedMathematics": "الزاوية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-094-M2-120-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 120,
+        "printedPage": 447
+      },
+      "expectedMathematics": "الضرب المتجهي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-094-M2-121-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 121,
+        "printedPage": 448
+      },
+      "expectedMathematics": "العزم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-094-M2-122-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 122,
+        "printedPage": 449
+      },
+      "expectedMathematics": "المساحة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-094-M2-122-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 122,
+        "printedPage": 449
+      },
+      "expectedMathematics": "الحجم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-094-M2-124-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 124,
+        "printedPage": 451
+      },
+      "expectedMathematics": "التوازي والتعامد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:7-5 (ص PDF 119)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF119, direct visual review PDF119–125."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "bb40705ba2532fc299b8618385ce1ab7b268d44b546e59716f25488e009752ff",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}
