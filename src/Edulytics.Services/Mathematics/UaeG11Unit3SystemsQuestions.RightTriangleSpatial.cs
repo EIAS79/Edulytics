@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SymSupports(f))return G11SymPrompt(f,p);
         if(G11CompSupports(f))return G11CompPrompt(f,p);
         if(G11RotSupports(f))return G11RotPrompt(f,p);
         if(G11TlSupports(f))return G11TlPrompt(f,p);
@@ -533,6 +534,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SymSupports(f))return G11SymSolve(f,p);
         if(G11CompSupports(f))return G11CompSolve(f,p);
         if(G11RotSupports(f))return G11RotSolve(f,p);
         if(G11TlSupports(f))return G11TlSolve(f,p);
@@ -569,6 +571,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11SymSupports(f))return G11SymVerify(f,p,raw);
         if(G11CompSupports(f))return G11CompVerify(f,p,raw);
         if(G11RotSupports(f))return G11RotVerify(f,p,raw);
         if(G11TlSupports(f))return G11TlVerify(f,p,raw);
@@ -3176,5 +3179,79 @@ internal static partial class UaeG11Unit3SystemsQuestions
             if(!ok)return false;
         }
         return true;
+    }
+
+    private const string G11SymPrefix="uae.g11.unified.u11.l05.";
+    private static bool G11SymSupports(string? f)=>f==G11SymPrefix+"proof_step_choice"||G11SymProfile(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11SymBank=[
+        ("اعتبر منشور قائم ذو قاعدة على شكل L غير متناظرة مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","مستوى انعكاس فقط","لا أحد منهما","محور دوران فقط"),
+        ("اعتبر منشور قائم خماسي منتظم مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("اعتبر كرة بيضوية دورانية (كرة رياضية دون علامات) مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("اعتبر قفاز غير متماثل الشكل ولا يتطابق مع صورته مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","لا أحد منهما","كلاهما","مستوى انعكاس فقط"),
+        ("اعتبر قناع مثالي بنصفين متطابقين بالانعكاس دون تناظر دوراني مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","مستوى انعكاس فقط","لا أحد منهما","محور دوران فقط"),
+        ("اعتبر مضرب دائري المقطع بمحور طولي مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("اعتبر متوازي مستطيلات مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("اعتبر هرم مربع منتظم مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("اعتبر ثماني أوجه منتظم مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("اعتبر مجسم غير منتظم جميع أوجهه غير متطابقة ولا تناظر فيه مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","لا أحد منهما","كلاهما","مستوى انعكاس فقط"),
+        ("اعتبر هرم ثلاثي منتظم مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("اعتبر منشور خماسي منتظم مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط"),
+        ("قبة مثالية لها 24 عموداً متساوي التباعد، ونوافذ في ثلاثة مستويات محاذية للأعمدة. احسب ترتيب التناظر الدوراني ومقداره، وعدد مستويات الانعكاس الرأسية إذا تماثلت الزخارف حول كل عمود وبين عمودين.","24؛ 15°؛ 24 مستوى رأسياً","12؛ 30°؛ 12 مستوى","24؛ 30°؛ 48 مستوى"),
+        ("مثلث رؤوسه (−3,2),(−3,−2),(2,0). ما محور تناظره؟","y=0","x=0","y=x"),
+        ("شكل يطابق نفسه بعد دوران 180° حول الأصل. أي تناظر مثبت؟","تناظر نقطي حول (0,0)","تناظر محوري حول x بالضرورة","تناظر محوري حول y بالضرورة"),
+        ("سداسي منتظم رؤوسه A,B,C,D,E,F بالترتيب مع عقارب الساعة. أين تنتقل A بعد دوران 120° مع عقارب الساعة؟","C","B","E"),
+        ("أي الأشكال لا يملك أربعة محاور تناظر بالضبط: مربع أم صليب بأذرع متساوية أم مستطيل غير مربع؟","المستطيل غير المربع","المربع","الصليب متساوي الأذرع"),
+        ("ما مجموع الزوايا الداخلية لمضلع محدب ذي 8 أضلاع في زخرفة؟","1080°","1440°","720°"),
+        ("حدد التناظر في مكعب حول مستقيم يصل مركزي وجهين متقابلين. ما أصغر زاوية دوران موجبة حول المحور المذكور؟","كلاهما؛ 90°","لا تناظر","كلاهما؛ 60°"),
+        ("حدد التناظر في منشور معين قائم غير مربع حول محور مركزي طولي. ما أصغر زاوية دوران موجبة حول المحور المذكور؟","كلاهما؛ 180°","لا تناظر","كلاهما؛ 60°"),
+        ("حدد التناظر في منشور مستطيل قائم غير مربع حول محور مركزي طولي. ما أصغر زاوية دوران موجبة حول المحور المذكور؟","كلاهما؛ 180°","لا تناظر","كلاهما؛ 60°"),
+        ("صندوق فارغ كتلته 20كغ؛ يحتوي c جهازاً كتلة كل منها لا تزيد على 8كغ. ما متباينة الكتلة الكلية w؟","w≤20+8c","w≥20+8c","c≤20+8w"),
+        ("ما ميل المستقيم 6x−4y=12؟","3/2","−3/2","2/3"),
+        ("طول ضلع أصلي 8 وطول صورته 4. حدد نوع تغيير الأبعاد ومعامل القياس.","تصغير؛ 1/2","تكبير؛ 8","تصغير؛ 1/8"),
+        ("طول ضلع أصلي 8 وطول صورته 12. حدد نوع تغيير الأبعاد ومعامل القياس.","تكبير؛ 3/2","تكبير؛ 8","تصغير؛ 1/8"),
+        ("طول ضلع أصلي 8 وطول صورته 24. حدد نوع تغيير الأبعاد ومعامل القياس.","تكبير؛ 3","تكبير؛ 8","تصغير؛ 1/8"),
+        ("ما اسم الخط الذي يقسم الشكل إلى نصفين يطابق أحدهما انعكاس الآخر؟","محور التناظر","مركز الدوران","متجه الإزاحة"),
+        ("ما اسم إعادة الشكل على نفسه بالدوران بزاوية بين 0 و360°؟","تناظر دوراني","تناظر محوري فقط","تمدد"),
+        ("زخرفة مربعة، كل جانب منها مطابق للآخر وتنعكس حول القطرين ومنتصفي الأضلاع. كم محوراً؟","4","2","8"),
+        ("نمط دائري مثالي من 18 رمزاً متطابقاً متساوي التباعد. ما ترتيب الدوران وأصغر زاوية؟","18؛ 20°","9؛ 40°","36؛ 10°"),
+        ("اعتبر هرم مربع منتظم مثالياً دون علامات إضافية. هل له مستوى انعكاس أو محور دوران غير تام أم كلاهما؟","كلاهما","لا أحد منهما","مستوى انعكاس فقط")
+    ];
+    private static int G11SymIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11SymBank.Length;
+    private static int G11SymRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11SymPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11SymProfile(f))return G11SymProfilePrompt(p);var z=G11SymBank[G11SymIndex(p)];int r=G11SymRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11SymSolve(string f,IReadOnlyDictionary<string,int> p)=>G11SymProfile(f)?G11SymProfileSolve(p):(G11SymRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11SymVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11SymProfile(f))return G11SymProfileVerify(p,raw);var z=G11RtSlots(raw);int r=G11SymRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11SymProfile(string? f)=>f==G11SymPrefix+"symmetry_profile";
+    private static (int Mode,int N) G11SymData(IReadOnlyDictionary<string,int> p)=>(p["m"]%6,3+p["a"]%10);
+    private static string G11SymProfilePrompt(IReadOnlyDictionary<string,int> p)
+    {
+        var(m,n)=G11SymData(p);
+        string s=m switch{0=>$"مضلع منتظم له {n} أضلاع",1=>"مستطيل غير مربع",2=>"معين غير مربع",3=>"متوازي أضلاع ليس مستطيلاً ولا معيناً",4=>"مثلث متساوي الساقين غير متساوي الأضلاع",_=>"مثلث مختلف الأضلاع"};
+        return $"للشكل {s}، أدخل عدد محاور الانعكاس، ثم ترتيب الدوران (الهوية مرة واحدة)، ثم أصغر زاوية دوران موجبة بالدرجات. افصل بفواصل واستخدم 360 عند عدم وجود دوران غير تام.";
+    }
+    private static string G11SymProfileSolve(IReadOnlyDictionary<string,int> p)
+    {
+        var(m,n)=G11SymData(p);int a=m switch{0=>n,1 or 2=>2,3 or 5=>0,_=>1};int o=m switch{0=>n,1 or 2 or 3=>2,_=>1};
+        return $"{a},{o},{LogPropRat(360,o)}";
+    }
+    private static bool G11SymProfileVerify(IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);if(z.Length!=3)return false;
+        if(!LogPropParse(z[0],out long a,out long ad)||!LogPropParse(z[1],out long o,out long od)||!LogPropParse(z[2],out long t,out long td)||ad<=0||od<=0||td<=0||a%ad!=0||o%od!=0)return false;
+        a/=ad;o/=od;if(a<0||o<1||o>12)return false;
+        var(m,n)=G11SymData(p);
+        bool structure=m switch{0=>a==n&&o==n,1 or 2=>a==2&&o==2,3=>a==0&&o==2,4=>a==1&&o==1,_=>a==0&&o==1};
+        return structure&&(System.Numerics.BigInteger)t*o==360*(System.Numerics.BigInteger)td;
     }
 }
