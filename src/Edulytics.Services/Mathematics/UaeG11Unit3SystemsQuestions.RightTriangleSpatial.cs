@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f) || G11EllipseSupports(f) || G11L85Supports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f) || G11EllipseSupports(f) || G11L85Supports(f) || G11L86Supports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -499,6 +499,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11CircleContextSupports(f))return G11CircleContextPrompt(f,p);
         if(G11EllipseSupports(f))return G11EllipsePrompt(f,p);
         if(G11L85Supports(f))return G11L85Prompt(f,p);
+        if(G11L86Supports(f))return G11L86Prompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -555,6 +556,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11CircleContextSupports(f))return G11CircleContextSolve(f,p);
         if(G11EllipseSupports(f))return G11EllipseSolve(f,p);
         if(G11L85Supports(f))return G11L85Solve(f,p);
+        if(G11L86Supports(f))return G11L86Solve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -605,6 +607,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11CircleContextSupports(f))return G11CircleContextVerify(f,p,raw);
         if(G11EllipseSupports(f))return G11EllipseVerify(f,p,raw);
         if(G11L85Supports(f))return G11L85Verify(f,p,raw);
+        if(G11L86Supports(f))return G11L86Verify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -4342,5 +4345,75 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private const string G11L85F="uae.g11.unified.u13.l04.hyperbola_features";
     private static (int H,int K,int A,int B,int C,bool Hor) G11L85Data(IReadOnlyDictionary<string,int> p){int j=p["t"]%4+1;return(p["a"]-11,p["b"]-11,3*j,4*j,5*j,p["m"]%2==0);}
     private static int[] G11L85Values(IReadOnlyDictionary<string,int> p){var(h,k,a,b,c,hor)=G11L85Data(p);return [h,k,hor?h+a:h,hor?k:k+a,hor?h+c:h,hor?k:k+c];}
+
+
+    private const string G11L86C="uae.g11.unified.u13.l05.conic_context";
+    private static bool G11L86Supports(string? f)=>f==G11L86C || f==G11L86F;
+    private static readonly (string Q,string A,string D1,string D2)[] G11L86Bank=[
+        ("دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-72)x+(104)y+(16)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-4)x+(1)y+(5)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(120)x+(-40)y+(-56)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-364)x+(248)y+(452)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(-2)x+(8)y+(-31)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-4)x+(-8)y+(-36)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-6)x+(2)y+(-6)=0.","دائرة","قطع مكافئ","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(0)x+(1)y+(1)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(340)x+(-280)y+(-516)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-510)x+(320)y+(889)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (9)x²+(24)xy+(16)y²+(20)x+(35)y+(19)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("مسار y=−(x−100)²/100+120؛ يبدأ الصعود عند x=0 وينتهي الهبوط عند الارتفاع الابتدائي. ما الإزاحة الأفقية؟","200 قدم","100 قدم","120 قدم"),
+        ("ما أقصى ارتفاع للمسار y=−(x−100)²/100+120؟","120 قدم","100 قدم","20 قدم"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-8)x+(1)y+(17)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(0)x+(2)y+(-15)=0.","دائرة","قطع مكافئ","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-2)x+(-8)y+(-39)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(-4)x+(8)y+(-28)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-510)x+(320)y+(889)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(560)x+(-520)y+(-1416)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(0)x+(2)y+(-15)=0.","دائرة","قطع مكافئ","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-364)x+(248)y+(452)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(450)x+(-400)y+(-911)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("أي قطع يناسب حدود شبكة لاسلكية ذات مدى ثابت من نقطة واحدة في مستوى؟","دائرة","قطع مكافئ","قطع ناقص"),
+        ("أي قطع يناسب مسار مغلق بيضاوي على جهاز رياضي؟","قطع ناقص","دائرة","قطع مكافئ"),
+        ("أي قطع يناسب محل نقاط فرق المسافتين عن برجين مقدار ثابت موجب؟","قطع زائد","دائرة","قطع مكافئ"),
+        ("أي قطع يناسب ارتفاع كرة مع الزمن في نموذج تسارع ثابت؟","قطع مكافئ","دائرة","قطع ناقص"),
+        ("كابل جسر مكافئ رأسه الأصل، ويعلو عند طرفيه بمقدار 100 م على بعد أفقي 250 م من المركز. اكتب المعادلة.","y=x²/625","y=x²/250","y=−x²/625"),
+        ("ما مجموعة حلول 3x²+5y²=0؟","نقطة الأصل فقط","قطع ناقص غير منحل","دائرة نصف قطرها 3"),
+        ("هل A=C وحده يكفي ليكون القطع دائرة؟","لا؛ يجب B=0 وتحقق نصف قطر حقيقي موجب.","نعم دائماً","لا يمكن أن تكون دائرة عند A=C"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(-2)x+(8)y+(-31)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-4)x+(-8)y+(-36)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(0)x+(1)y+(1)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-2)x+(2)y+(-14)=0.","دائرة","قطع مكافئ","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-6)x+(2)y+(-6)=0.","دائرة","قطع مكافئ","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(0)x+(8)y+(-32)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-2)x+(-8)y+(-39)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-4)x+(1)y+(5)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-6)x+(1)y+(10)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(0)x+(8)y+(-32)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-2)x+(2)y+(-14)=0.","دائرة","قطع مكافئ","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-4)x+(-8)y+(-36)=0.","قطع زائد","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-6)x+(1)y+(10)=0.","قطع مكافئ","دائرة","قطع ناقص"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(0)x+(8)y+(-32)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-364)x+(248)y+(452)=0.","قطع ناقص","دائرة","قطع مكافئ"),
+        ("دون إكمال المربع، صنف القطع غير المنحل (9)x²+(24)xy+(16)y²+(2)x+(11)y+(8)=0.","قطع مكافئ","دائرة","قطع ناقص")
+    ];
+    private static int G11L86Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11L86Prompt(string f,IReadOnlyDictionary<string,int> p){
+        if(f==G11L86F){var(a,b,c,d,e,k)=G11L86Data(p);return $"للقطع غير المنحل ({a})x²+({b})xy+({c})y²+({d})x+({e})y+({k})=0 أدخل المميز B²−4AC ثم رقم النوع: 1 دائرة، 2 مكافئ، 3 ناقص، 4 زائد. افصل بفاصلة منقوطة.";}
+        var q=G11L86Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L86Bank.Length];var z=G11L86Rotation(p);var v=new[]{q.A,q.D1,q.D2};
+        return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11L86Solve(string f,IReadOnlyDictionary<string,int> p){if(f==G11L86F)return string.Join(";",G11L86Values(p)); return (G11L86Rotation(p)+1).ToString(CultureInfo.InvariantCulture);}
+    private static bool G11L86Verify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw); if(f==G11L86F){var a=G11L86Values(p);return z.Length==a.Length&&Enumerable.Range(0,a.Length).All(i=>UaeG10TrigScalar.Matches(a[i],1,z[i]));} return z.Length==1&&UaeG10TrigScalar.Matches(G11L86Rotation(p)+1,1,z[0]);}
+
+    private const string G11L86F="uae.g11.unified.u13.l05.discriminant_classification";
+    private static (int A,int B,int C,int D,int E,int K) G11L86Data(IReadOnlyDictionary<string,int> p){
+        int j=p["a"],t=p["m"]%4;
+        return t switch{0=>(j,0,j,0,0,-25*j),1=>(9*j,24*j,16*j,-4,3,0),2=>(73*j,-48*j,52*j,0,0,-100*j),_=>(-55*j,120*j,-20*j,0,0,-100*j)};
+    }
+    private static int[] G11L86Values(IReadOnlyDictionary<string,int> p){var(a,b,c,_,_,_)=G11L86Data(p);int d=b*b-4*a*c;return [d,d>0?4:d==0?2:a==c&&b==0?1:3];}
 
 }
