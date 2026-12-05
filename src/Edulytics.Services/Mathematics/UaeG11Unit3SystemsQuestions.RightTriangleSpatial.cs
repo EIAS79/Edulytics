@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -493,6 +493,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         if(G11PCVSupports(f))return G11PCVPrompt(f,p);
         if(G11SphereSupports(f))return G11SpherePrompt(f,p);
+        if(G11SphericalSupports(f))return G11SphericalPrompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -543,6 +544,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         if(G11PCVSupports(f))return G11PCVSolve(f,p);
         if(G11SphereSupports(f))return G11SphereSolve(f,p);
+        if(G11SphericalSupports(f))return G11SphericalSolve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -587,6 +589,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         if(G11PCVSupports(f))return G11PCVVerify(f,p,raw);
         if(G11SphereSupports(f))return G11SphereVerify(f,p,raw);
+        if(G11SphericalSupports(f))return G11SphericalVerify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -3885,5 +3888,102 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(f==G11SphereChoice)return UaeG10TrigScalar.Matches(G11SphereRotation(p)+1,1,z[0]);
         // Exact comparison against the requested rounded tenth, not an arbitrary floating tolerance.
         return UaeG10TrigScalar.Matches(G11SphereTenths(p),10,z[0]);
+    }
+
+    private const string G11SphericalChoice="uae.g11.unified.u12.l07.spherical_incidence_choice";
+    private const string G11SphericalArc="uae.g11.unified.u12.l07.spherical_arc_pair";
+    private static bool G11SphericalSupports(string? f)=>f is G11SphericalChoice or G11SphericalArc;
+    private static readonly (string Q,string A,string D1,string D2)[] G11SphericalBank=[
+        ("على سطح كرة، الدوائر الكبرى u وv وw متعامدة مثنى مثنى؛ A تقاطع u وv، وB تقاطع u وw، وN تقاطع v وw. تقع M داخل القوس الأقصر AB، والنقطة A′ مقابلة لـ A قطبياً. سمّ مستقيمين كرويين يمران بـ A.","u وv","u وw","v وw"),
+        ("على سطح كرة، الدوائر الكبرى u وv وw متعامدة مثنى مثنى؛ A تقاطع u وv، وB تقاطع u وw، وN تقاطع v وw. تقع M داخل القوس الأقصر AB، والنقطة A′ مقابلة لـ A قطبياً. أي قطعة كروية قصيرة تحتوي M في داخلها؟","AB","AN","BN"),
+        ("على سطح كرة، الدوائر الكبرى u وv وw متعامدة مثنى مثنى؛ A تقاطع u وv، وB تقاطع u وw، وN تقاطع v وw. تقع M داخل القوس الأقصر AB، والنقطة A′ مقابلة لـ A قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","ABN","AMB","AA′B"),
+        ("على سطح كرة، الدوائر الكبرى u وv وw متعامدة مثنى مثنى؛ A تقاطع u وv، وB تقاطع u وw، وN تقاطع v وw. تقع M داخل القوس الأقصر AB، والنقطة A′ مقابلة لـ A قطبياً. سمّ مستقيمين كرويين يمران بـ B.","u وw","u وv","v وw"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. أي قطعة كروية قصيرة تحتوي J في داخلها؟","DE","DF","EF"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","DEF","DJE","DD′E"),
+        ("كرة نصف قطرها 10 سم، مستوى شريط زخرفي دائري يبعد 3 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","لا، دائرة صغرى","نعم، دائرة كبرى","التقاطع نقطة واحدة"),
+        ("كرة نصف قطرها 10 سم، مستوى حلقة أخرى يبعد 0 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","نعم، دائرة كبرى","لا، دائرة صغرى","التقاطع نقطة واحدة"),
+        ("هل تمر دائرة كبرى واحدة فقط عبر أي نقطتين مختلفتين على سطح كرة؟","ليس دائماً؛ واحدة للنقطتين غير المتقابلتين قطبياً، وعدد لا نهائي للنقطتين المتقابلتين.","دائرة واحدة في كل الحالات","لا توجد دائرة كبرى بين أي نقطتين"),
+        ("هل يوجد مستقيم كروي يوازي دائرة كبرى معطاة ويمر بنقطة خارجها؟","لا؛ كل دائرتين كبريين مختلفتين تتقاطعان عند نقطتين متقابلتين قطبياً.","يوجد واحد فقط","يوجد عدد لا نهائي من المستقيمات الموازية"),
+        ("أي مسار على سطح الكرة هو الأقصر بين نقطتين مختلفتين غير متقابلتين قطبياً؟","القوس الأصغر على الدائرة الكبرى المارة بهما.","الوتر المستقيم داخل الكرة","القوس على أي دائرة صغرى"),
+        ("هل توجد قطعة كروية أقصر وحيدة بين نقطتين متقابلتين قطبياً؟","لا؛ أنصاف دوائر كبرى عديدة لها الطول πR نفسه.","نعم، وتر واحد داخل الكرة","لا توجد أي قطعة كروية"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. سمّ مستقيمين كرويين يمران بـ D.","g وh","g وk","h وk"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. أي قطعة كروية قصيرة تحتوي J في داخلها؟","DE","DF","EF"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","DEF","DJE","DD′E"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. اختر قطعتين كرويتين على الدائرة الكبرى نفسها.","DJ وJE","DF وFE","DE وEF"),
+        ("كرة نصف قطرها 12 سم، مستوى الخط المرسوم على نموذج كرة يبعد 4 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","لا، دائرة صغرى","نعم، دائرة كبرى","التقاطع نقطة واحدة"),
+        ("كرة نصف قطرها 12 سم، مستوى خط ثان يبعد 0 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","نعم، دائرة كبرى","لا، دائرة صغرى","التقاطع نقطة واحدة"),
+        ("هل تصلح مسلمة المسطرة الإقليدية، بمعنى إحداثي خطي واحد يحفظ المسافة مع جميع الأعداد الحقيقية، لدائرة كبرى كاملة؟","لا؛ الدائرة الكبرى مغلقة ومحيطها محدود. يمكن استعمال إحداثي على قوس مختار فقط.","نعم؛ المحيط غير محدود","نعم؛ لأن وتر الكرة خط على السطح"),
+        ("كم نقطة تقاطع للدائرتين الكبريين المتعامدتين؟","2، نقطتان متقابلتان قطبياً.","1","4"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. سمّ مستقيمين كرويين يمران بـ Q.","a وc","a وb","b وc"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. أي قطعة كروية قصيرة تحتوي T في داخلها؟","PQ","PR","QR"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","PQR","PTQ","PP′Q"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. سمّ مستقيمين كرويين يمران بـ L.","x وz","x وy","y وz"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. أي قطعة كروية قصيرة تحتوي U في داخلها؟","KL","KZ","LZ"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","KLZ","KUL","KK′L"),
+        ("كرة نصف قطرها 15 سم، مستوى حلقة تمتد من قطب إلى القطب المقابل يبعد 0 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","نعم، دائرة كبرى","لا، دائرة صغرى","التقاطع نقطة واحدة"),
+        ("كرة نصف قطرها 15 سم، مستوى حزام أفقي على قبة كروية يبعد 6 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","لا، دائرة صغرى","نعم، دائرة كبرى","التقاطع نقطة واحدة"),
+        ("في نموذج الأرض الكروي، هل خط الطول وحده دائرة كبرى كاملة؟ وما الذي يكملها؟","خط الطول نصف دائرة كبرى؛ خط الطول المقابل الذي يبعد 180° يكمل الدائرة.","كل خط طول دائرة صغرى","خط الطول وخط الاستواء يكملان دائرة واحدة"),
+        ("أي دائرة من دوائر العرض دائرة كبرى؟","خط الاستواء فقط.","كل دوائر العرض","لا واحدة منها"),
+        ("هل يستمر المستقيم الكروي بلا نهاية كما في المستوى الإقليدي؟","يمكن السير عليه في الاتجاهين، لكنه دائرة مغلقة طولها 2πR وتعود إلى البداية.","لا يمكن السير في اتجاهين","هو خط لا يعود إلى البداية"),
+        ("دائرتان كبريان متعامدتان. كم زاوية قائمة تتكون محلياً عند كل نقطة تقاطع؟","أربع زوايا عند كل تقاطع؛ ثمانٍ عند التقاطعين معاً.","زاويتان عند كل تقاطع","أربع زوايا في التقاطعين معاً"),
+        ("هل يجب أن تكون واحدة من ثلاث نقاط على دائرة كبرى بين النقطتين الأخريين على أقصر قوس؟","لا؛ نقاط بزوايا 0° و120° و240° مثال مضاد.","نعم في جميع الحالات","نعم إذا كانت النقاط موزعة بالتساوي"),
+        ("إذا كانت M منتصف القوس الأقصر AB حيث A وB غير متقابلتين قطبياً، فهل AM وMB متطابقان؟","نعم، طولاهما القوسيان متساويان.","لا لأن السطح منحني","فقط إذا كان A وB متقابلتين قطبياً"),
+        ("في نموذج أرض كروي نصف قطره 6400 كم، نقطتان على خط طول 40°E وعرضيهما 28°N و43°N. أوجد المسافة الأقصر على السطح لأقرب عُشر.","1675.5 كم","6400.0 كم","15.0 كم"),
+        ("نقطتان على دائرة العرض 35°N لكن بطولين مختلفين. هل يكفي ضرب فرق الطول بالراديان في R لإيجاد المسافة الأقصر؟","لا؛ دائرة العرض غير الاستواء ليست دائرة كبرى. طول القوس على الموازي يستعمل R cos35°، والمسار الأقصر يتبع دائرة كبرى.","نعم لأي دائرة عرض","لا يمكن قياس أي مسافة بينهما"),
+        ("ثبتت نقطة P على كرة، وحددت مسافة سطحية d حيث 0<d<πR. كم نقطة تبعد d عن P؟","عدد لا نهائي؛ دائرة من النقاط على سطح الكرة.","نقطة واحدة","نقطتان فقط"),
+        ("ما تخمينك لمجموع زوايا مثلث كروي غير منحل ذي أضلاع أقواس صغرى؟","أكبر من 180°، بخلاف المثلث الإقليدي.","يساوي 180° دائماً","أقل من 180° دائماً"),
+        ("هل يوجد مستطيل كروي غير منحل بأربعة أضلاع من الأقواس الصغرى وأربع زوايا قائمة؟","لا؛ مجموع زوايا رباعي كروي موجب المساحة أكبر من 360°.","نعم دائماً","نعم إذا كانت كل الأضلاع متساوية"),
+        ("قارن مجموع زوايا مثلث جيوديسي في سطح كروي موجب الانحناء، ومستوى إقليدي، وسطح زائد ثابت سالب الانحناء.","الكروي >180°؛ الإقليدي =180°؛ الزائد <180°.","الكروي =180°؛ الإقليدي >180°؛ الزائد <180°","الكروي <180°؛ الإقليدي =180°؛ الزائد >180°"),
+        ("هل الهندسة الكروية مجموعة جزئية من الهندسة الإقليدية بمعنى أن مسلمات الخطوط كلها تبقى صحيحة؟","لا؛ يمكن تمثيل الكرة داخل فراغ إقليدي، لكن خطوطها الداخلية هي دوائر كبرى وتخالف مسلمة التوازي.","نعم، كل المسلمات نفسها","لا، لأنه لا يمكن رسم كرة في فراغ إقليدي"),
+        ("مستويان يبعد كل منهما 3 سم عن مركز كرة نصف قطرها 5 سم. ما العلاقة بين دائرتي المقطع؟ وهل هما مستقيمان كرويان؟","دائرتان متطابقتان، نصف قطر كل منهما 4 سم؛ ليستا دائرتين كبريين.","دائرتان كبريان نصف قطرهما 5","دائرتان مختلفتا نصف القطر"),
+        ("أي عبارة خاطئة عن الدوائر الكبرى؟","الدائرة الكبرى لا تعود أبداً إلى نقطة البداية.","دائرتان كبريان مختلفتان تتقاطعان في نقطتين","القوس الأصغر يحقق المسافة السطحية الأقصر"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. سمّ مستقيمين كرويين يمران بـ Z.","y وz","x وy","x وz"),
+        ("مواقع افتراضية: A عند 35°20′N,70°15′W؛ B عند 25°30′S,110°E؛ C عند 50°N,15°E. حدد نصفي الكرة لكل موقع.","A شمالي غربي؛ B جنوبي شرقي؛ C شمالي شرقي.","A شمالي شرقي؛ B جنوبي غربي؛ C شمالي غربي","A جنوبي غربي؛ B شمالي شرقي؛ C جنوبي شرقي"),
+        ("نموذج أرض كروي نصف قطره 6400 كم. احسب محيط دائرة كبرى لأقرب كيلومتر.","40212 كم","20106 كم","12800 كم"),
+        ("في نموذج R=6400 كم، قدّر المسافة بين خطي عرض يفصل بينهما 1° على خط طول واحد لأقرب عُشر.","111.7 كم","55.9 كم","223.4 كم"),
+        ("مواقع افتراضية F(2°S,50°W)، G(15°N,100°E)، H(40°S,170°E). حدد نصفي الكرة.","F جنوبي غربي؛ G شمالي شرقي؛ H جنوبي شرقي.","F شمالي غربي؛ G جنوبي شرقي؛ H شمالي شرقي","F جنوبي شرقي؛ G شمالي غربي؛ H جنوبي غربي"),
+        ("على موازي عرض 30° في نموذج R=6400 كم، ما طول قوس الموازي لكل درجة طول لأقرب عُشر؟ وما طول قوسه بين خطي طول يفصل بينهما 20°؟","96.7 كم؛ 1934.7 كم","111.7 كم؛ 2234.0 كم","48.4 كم؛ 967.4 كم"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. سمّ مستقيمين كرويين يمران بـ P.","a وb","a وc","b وc"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. أي قطعة كروية قصيرة تحتوي T في داخلها؟","PQ","PR","QR"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. سمّ مستقيمين كرويين يمران بـ E.","g وk","g وh","h وk"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. أي قطعة كروية قصيرة تحتوي T في داخلها؟","PQ","PR","QR"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","DEF","DJE","DD′E"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. سمّ مستقيمين كرويين يمران بـ Z.","y وz","x وy","x وz"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. أي قطعة كروية قصيرة تحتوي U في داخلها؟","KL","KZ","LZ"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","KLZ","KUL","KK′L"),
+        ("كرة نصف قطرها 9 سم، مستوى مسار مرسوم على كرة يبعد 2 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","لا، دائرة صغرى","نعم، دائرة كبرى","التقاطع نقطة واحدة"),
+        ("على سطح كرة، الدوائر الكبرى x وy وz متعامدة مثنى مثنى؛ K تقاطع x وy، وL تقاطع x وz، وZ تقاطع y وz. تقع U داخل القوس الأقصر KL، والنقطة K′ مقابلة لـ K قطبياً. سمّ مستقيمين كرويين يمران بـ K.","x وy","x وz","y وz"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. أي قطعة كروية قصيرة تحتوي T في داخلها؟","PQ","PR","QR"),
+        ("على سطح كرة، الدوائر الكبرى a وb وc متعامدة مثنى مثنى؛ P تقاطع a وb، وQ تقاطع a وc، وR تقاطع b وc. تقع T داخل القوس الأقصر PQ، والنقطة P′ مقابلة لـ P قطبياً. اختر مثلثاً كروياً غير منحل، أضلاعه أقواس صغرى.","PQR","PTQ","PP′Q"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. سمّ مستقيمين كرويين يمران بـ F.","h وk","g وh","g وk"),
+        ("على سطح كرة، الدوائر الكبرى g وh وk متعامدة مثنى مثنى؛ D تقاطع g وh، وE تقاطع g وk، وF تقاطع h وk. تقع J داخل القوس الأقصر DE، والنقطة D′ مقابلة لـ D قطبياً. أي قطعة كروية قصيرة تحتوي J في داخلها؟","DE","DF","EF"),
+        ("كرة نصف قطرها 11 سم، مستوى حلقة تمر بمركز الكرة يبعد 0 سم عن مركزها. هل دائرة التقاطع مستقيم في الهندسة الكروية؟","نعم، دائرة كبرى","لا، دائرة صغرى","التقاطع نقطة واحدة"),
+        ("مثلث كروي رأسه قطب شمالي وقاعدته قوس من الاستواء بين خطي طول يفصل بينهما 50°. أوجد مجموع الزوايا.","230°","180°","280°")
+    ];
+    private static int G11SphericalIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11SphericalBank.Length;
+    private static int G11SphericalRotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static (int R,int Theta) G11SphericalData(IReadOnlyDictionary<string,int> p)=>(2+p["a"]%19,10+5*(p["t"]%34));
+    private static string G11SphericalPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(f==G11SphericalChoice){var q=G11SphericalBank[G11SphericalIndex(p)];int z=G11SphericalRotation(p);var v=new[]{q.A,q.D1,q.D2};return $"اختر الإجابة: {q.Q}؛ 1: {v[(3-z)%3]}؛ 2: {v[(4-z)%3]}؛ 3: {v[(5-z)%3]}. أدخل رقم الاختيار.";}
+        var(r,a)=G11SphericalData(p);
+        return $"على دائرة كبرى لكرة نصف قطرها {r} سم، قياس الزاوية المركزية للقوس الأصغر {a}°. أوجد طولي القوس الأصغر ثم الأكبر بالسم لأقرب جزء من عشرة. افصل العددين بفاصلة منقوطة.";
+    }
+    private static (int Short,int Long) G11SphericalTenths(IReadOnlyDictionary<string,int> p)
+    {
+        var(r,a)=G11SphericalData(p);double shortArc=Math.PI*r*a/180.0,longArc=Math.PI*r*(360-a)/180.0;
+        return ((int)Math.Round(shortArc*10,MidpointRounding.AwayFromZero),(int)Math.Round(longArc*10,MidpointRounding.AwayFromZero));
+    }
+    private static string G11SphericalSolve(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(f==G11SphericalChoice)return (G11SphericalRotation(p)+1).ToString(CultureInfo.InvariantCulture);
+        var(s,l)=G11SphericalTenths(p);return (s/10m).ToString("0.0",CultureInfo.InvariantCulture)+";"+(l/10m).ToString("0.0",CultureInfo.InvariantCulture);
+    }
+    private static bool G11SphericalVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);
+        if(f==G11SphericalChoice)return z.Length==1&&UaeG10TrigScalar.Matches(G11SphericalRotation(p)+1,1,z[0]);
+        if(z.Length!=2)return false;var(s,l)=G11SphericalTenths(p);
+        return UaeG10TrigScalar.Matches(s,10,z[0])&&UaeG10TrigScalar.Matches(l,10,z[1]);
     }
 }
