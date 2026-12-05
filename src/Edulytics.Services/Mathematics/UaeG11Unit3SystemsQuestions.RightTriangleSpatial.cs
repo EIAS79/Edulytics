@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -492,6 +492,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
         if(G11PCVSupports(f))return G11PCVPrompt(f,p);
+        if(G11SphereSupports(f))return G11SpherePrompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -541,6 +542,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
         if(G11PCVSupports(f))return G11PCVSolve(f,p);
+        if(G11SphereSupports(f))return G11SphereSolve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -584,6 +586,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
         if(G11PCVSupports(f))return G11PCVVerify(f,p,raw);
+        if(G11SphereSupports(f))return G11SphereVerify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -3807,5 +3810,80 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(z.Length!=1)return false;
         for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
         return false;
+    }
+
+    private const string G11SphereMeasure="uae.g11.unified.u12.l06.source_measurement";
+    private const string G11SphereChoice="uae.g11.unified.u12.l06.sphere_context_choice";
+    private static bool G11SphereSupports(string? f)=>f is G11SphereMeasure or G11SphereChoice;
+    private static readonly (string Q,string A,string D1,string D2)[] G11SphereBank=[
+        ("بالون كروي حجمه 288π م³. أوجد محيط دائرته الكبرى بدلالة π.","12π م","6π م","24π م"),
+        ("زاد محيط بالون كروي من 12π سم إلى 16π سم. احسب الحجم المضاف بدلالة π.","1184π/3 سم³","296π سم³","2048π/3 سم³"),
+        ("كرة تدريب محيط دائرتها الكبرى 24 سم. احسب مساحة سطحها لأقرب عُشر. ","183.3 سم²","24.0 سم²","576.0 سم²"),
+        ("نموذج بالون قطره بعد النفخ 8 سم، ومساحة سطحه بعد النفخ ضعف مساحته قبله. احسب المساحة قبل النفخ بدلالة π.","32π سم²","64π سم²","16π سم²"),
+        ("قبة نصف كروية مساحتها المنحنية 72π م². احسب حجمها.","144π م³","288π م³","216π م³"),
+        ("كرة عرض قطرها 4.5 م وحجمها ثلاثة أمثال حجم نموذج أصغر. احسب قطر النموذج الأصغر لأقرب عُشر.","3.1 م","1.5 م","2.6 م"),
+        ("أسطوانة مغلقة من الأسفل نصف قطرها 3 سم وارتفاعها 7 سم، تعلوها قبة نصف كروية بالقاعدة نفسها. احسب المساحة الخارجية والحجم بدلالة π.","69π سم²؛ 81π سم³","78π سم²؛ 81π سم³","69π سم²؛ 99π سم³"),
+        ("صندوق مصمت قاعدته مربعة 12×12 سم وارتفاعه 15 سم، حُفر فيه تجويف نصف كروي نصف قطره 5 سم من الوجه العلوي. أوجد المساحة الكلية الظاهرة والحجم المتبقي.","1008+25π سم²؛ 2160−250π/3 سم³","1008−25π سم²؛ 2160−250π/3 سم³","1008+50π سم²؛ 2160−500π/3 سم³"),
+        ("مجسم من مخروط قائم نصف قطره 5 سم وارتفاعه 12 سم، ونصف كرة بالقاعدة المشتركة. ما المساحة الخارجية والحجم؟","115π سم²؛ 550π/3 سم³","140π سم²؛ 550π/3 سم³","115π سم²؛ 800π/3 سم³"),
+        ("مجسم مساحته الخارجية 115π سم² وحجمه 550π/3 سم³. إذا صنعنا نسخة بأبعاد خطية تساوي نصف الأصل، فما المساحة والحجم؟","115π/4 سم²؛ 275π/12 سم³","115π/2 سم²؛ 275π/3 سم³","115π/8 سم²؛ 275π/6 سم³"),
+        ("بالون كروي حجمه 900 سم³ يرفع كتلة 6 غ. بافتراض ثبات كتلة الرفع لكل وحدة حجم، ما حجم بالون يرفع 30 كغ؟","4500000 سم³ = 4.5 م³","4500 سم³","450000 سم³"),
+        ("في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ وتراً لا يمر بالمركز.","CD","OA","ℓ"),
+        ("في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ نصف قطر.","OA","CD","AB"),
+        ("في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ قطراً.","AB","CD","OA"),
+        ("في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ خطاً مماساً للكرة.","ℓ","OA","CD"),
+        ("في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ الدائرة الكبرى.","Γ","CD","ℓ"),
+        ("قارن حجم كرة نصف قطرها 3 م بأسطوانة نصف قطرها 2 م وارتفاعها 8 م.","الكرة؛ 36π > 32π","الأسطوانة؛ 32π > 36π","الحجمان متساويان"),
+        ("كرة نصف قطرها R. ما نصف قطر القرص القاطع عند ارتفاع x عن المركز، حيث |x|≤R؟","√(R²−x²)","R−x","√(R²+x²)"),
+        ("مقطع كرة نصف قطرها R عند ارتفاع x عن المركز، حيث |x|≤R، له نصف قطر √(R²−x²). ما الحجم التقريبي لشريحة رقيقة سمكها Δx؟","π(R²−x²)Δx","πR²Δx","πx²Δx"),
+        ("أسطوانة نصف قطرها R وارتفاعها 2R أزيل منها مخروطان قاعدتاهما قاعدتا الأسطوانة ورأساهما عند مركزها. ما مساحة مقطع المادة المتبقية عند ارتفاع x عن المركز حيث |x|≤R؟","π(R²−x²)","π(R²+x²)","π(R−x)²"),
+        ("اشتق حجم الكرة من أسطوانة ارتفاعها 2R ناقص مخروطين ارتفاع كل منهما R.","4πR³/3","2πR³/3","2πR³"),
+        ("إذا ضرب نصف قطر كرة في 3، فما عامل تغير مساحة السطح والحجم؟","9؛ 27","3؛ 9","27؛ 9"),
+        ("إذا قسم نصف قطر كرة على 4، فما عامل تغير مساحة السطح والحجم؟","1/16؛ 1/64","1/4؛ 1/16","1/64؛ 1/16"),
+        ("مكعب طول ضلعه 8 سم داخل كرة تمس رؤوسه الثمانية. أوجد حجم الكرة بدلالة π.","256√3π سم³","64√3π سم³","256π سم³"),
+        ("هل يمكن إنشاء مخروط نصف قطره R وحجمه يساوي حجم كرة نصف قطرها R؟ برر.","نعم، بارتفاع 4R.","لا يمكن","نعم، بارتفاع 2R"),
+        ("قارن حجم كرة نصف قطرها R بحجم أسطوانة نصف قطرها R وارتفاعها 2R.","2:3","1:3","3:2"),
+        ("مساحة دائرة كبرى لكرة 48 م². أوجد مساحة سطح الكرة.","192 م²","96 م²","2304 م²"),
+        ("ما الأجسام المكونة لغلاف نقاط الفراغ على بعد ثابت موجب من قطعة مستقيمة طولها موجب؟","أسطوانة ونصفا كرة","أسطوانة ومخروطان","كرة واحدة"),
+        ("في غلاف نقاط الفراغ على بعد 6 وحدات من قطعة مستقيمة طولها 20، ما نصف قطر وقطر كل نصف كرة عند الطرفين؟","6؛ 12","12؛ 24","3؛ 6"),
+        ("في غلاف نقاط الفراغ على بعد 6 وحدات من قطعة مستقيمة طولها 20، ما قطر الجزء الأسطواني وطوله؟","12؛ 20","6؛ 20","12؛ 32"),
+        ("ما شكل تقاطع السطحين الكرويين المتطابقين المتداخلين؟","دائرة","كرة","خط مستقيم"),
+        ("صف محل نقاط سطحين كرويين متطابقين r=10 والمسافة بين مركزيهما 12.","دائرة نصف قطرها 8 في المستوى المنصف العمودي","دائرة نصف قطرها 10","كرة نصف قطرها 8"),
+        ("انطلقت جسيمات ضوئية من نقطة على ارتفاع 300 م وسلك كل جسيم مسافة 80 م في اتجاه مختلف. صف محل نهاياتها في النموذج الهندسي.","سطح كرة نصف قطرها 80 م ومركزها نقطة الانطلاق.","قرص نصف قطره 80 م","أسطوانة ارتفاعها 80 م"),
+        ("كرة نصف قطرها 9 سم. أوجد المساحة والحجم بدلالة π.","324π سم²؛ 972π سم³","81π سم²؛ 972π سم³","324π سم²؛ 243π سم³"),
+        ("نموذج كروي نصف قطره 6000 كم. أوجد المساحة والحجم بدلالة π.","144000000π كم²؛ 288000000000π كم³","36000000π كم²؛ 288000000000π كم³","144000000π كم²؛ 864000000000π كم³"),
+        ("صهرت كرتان مصمتتان نصفا قطريهما 2 و6 سم في كرة واحدة دون فقد مادة. أوجد نصف قطرها لأقرب عُشر.","6.1 سم","8.0 سم","4.0 سم"),
+        ("تضاعف نصف قطر نموذج كروي. كم مرة تصبح مساحته وحجمه؟","4؛ 8","2؛ 4","8؛ 4")
+    ];
+    private static int G11SphereIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11SphereBank.Length;
+    private static int G11SphereRotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static (int K,int G,double X,double R) G11SphereData(IReadOnlyDictionary<string,int> p)
+    {
+        int k=p["m"]%4,g=(p["t"]+p["m"])%6;
+        double x=p["a"]+p["b"]/10.0;
+        double r=g switch{0=>x,1=>x/2,2=>x/2,3=>Math.Sqrt(x),4=>x/(2*Math.PI),_=>Math.Sqrt(x/Math.PI)};
+        return(k,g,x,r);
+    }
+    private static string G11SpherePrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(f==G11SphereChoice){var q=G11SphereBank[G11SphereIndex(p)];int z=G11SphereRotation(p);var v=new[]{q.A,q.D1,q.D2};return $"اختر الإجابة: {q.Q}؛ 1: {v[(3-z)%3]}؛ 2: {v[(4-z)%3]}؛ 3: {v[(5-z)%3]}. أدخل رقم الاختيار.";}
+        var(k,g,x,r)=G11SphereData(p);string v0=x.ToString("0.0",CultureInfo.InvariantCulture);
+        string solid=k is 0 or 2?"كرة":"نصف كرة مغلق";
+        string given=g switch{0=>$"نصف القطر {v0} سم",1=>$"القطر {v0} سم",2=>$"محيط الدائرة الكبرى {v0}π سم",3=>$"مساحة الدائرة الكبرى {v0}π سم²",4=>$"محيط الدائرة الكبرى {v0} سم",_=>$"مساحة الدائرة الكبرى {v0} سم²"};
+        string target=k<2?"مساحة السطح الكلية بالسم²":"الحجم بالسم³";
+        return $"{solid}، {given}. احسب {target} لأقرب جزء من عشرة. أدخل العدد دون الوحدة.";
+    }
+    private static int G11SphereTenths(IReadOnlyDictionary<string,int> p)
+    {
+        var(k,g,x,r)=G11SphereData(p);
+        double value=k switch{0=>4*Math.PI*r*r,1=>3*Math.PI*r*r,2=>4*Math.PI*r*r*r/3,_=>2*Math.PI*r*r*r/3};
+        return (int)Math.Round(value*10,MidpointRounding.AwayFromZero);
+    }
+    private static string G11SphereSolve(string f,IReadOnlyDictionary<string,int> p)=>f==G11SphereChoice?(G11SphereRotation(p)+1).ToString(CultureInfo.InvariantCulture):(G11SphereTenths(p)/10m).ToString("0.0",CultureInfo.InvariantCulture);
+    private static bool G11SphereVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);if(z.Length!=1)return false;
+        if(f==G11SphereChoice)return UaeG10TrigScalar.Matches(G11SphereRotation(p)+1,1,z[0]);
+        // Exact comparison against the requested rounded tenth, not an arbitrary floating tolerance.
+        return UaeG10TrigScalar.Matches(G11SphereTenths(p),10,z[0]);
     }
 }
