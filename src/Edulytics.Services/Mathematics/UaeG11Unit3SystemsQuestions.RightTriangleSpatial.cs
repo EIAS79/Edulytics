@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f) || G11PCVSupports(f) || G11SphereSupports(f) || G11SphericalSupports(f) || G11SolidSimilaritySupports(f) || G11ParabolaSupports(f) || G11CircleContextSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -496,6 +496,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11SphericalSupports(f))return G11SphericalPrompt(f,p);
         if(G11SolidSimilaritySupports(f))return G11SolidSimilarityPrompt(f,p);
         if(G11ParabolaSupports(f))return G11ParabolaPrompt(f,p);
+        if(G11CircleContextSupports(f))return G11CircleContextPrompt(f,p);
         if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
@@ -549,6 +550,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11SphericalSupports(f))return G11SphericalSolve(f,p);
         if(G11SolidSimilaritySupports(f))return G11SolidSimilaritySolve(f,p);
         if(G11ParabolaSupports(f))return G11ParabolaSolve(f,p);
+        if(G11CircleContextSupports(f))return G11CircleContextSolve(f,p);
         if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
@@ -596,6 +598,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(G11SphericalSupports(f))return G11SphericalVerify(f,p,raw);
         if(G11SolidSimilaritySupports(f))return G11SolidSimilarityVerify(f,p,raw);
         if(G11ParabolaSupports(f))return G11ParabolaVerify(f,p,raw);
+        if(G11CircleContextSupports(f))return G11CircleContextVerify(f,p,raw);
         if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
@@ -4139,4 +4142,77 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static int[] G11ParabolaValues(IReadOnlyDictionary<string,int> p){var(h,k,r,hor)=G11ParabolaData(p);return [h,k,hor?h+r:h,hor?k:k+r,hor?h-r:k-r,Math.Abs(4*r)];}
     private static string G11ParabolaSolve(string f,IReadOnlyDictionary<string,int> p)=>f==G11ParabolaC?(G11ParabolaRotation(p)+1).ToString(CultureInfo.InvariantCulture):string.Join(";",G11ParabolaValues(p));
     private static bool G11ParabolaVerify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw);int[] a=f==G11ParabolaC?[G11ParabolaRotation(p)+1]:G11ParabolaValues(p);return z.Length==a.Length&&Enumerable.Range(0,a.Length).All(i=>UaeG10TrigScalar.Matches(a[i],1,z[i]));}
+
+    private const string G11CircleC="uae.g11.unified.u13.l02.circle_context";
+    private static bool G11CircleContextSupports(string? f)=>f==G11CircleC;
+    private static readonly (string Q,string A,string D1,string D2)[] G11CircleContextBank=[
+        ("إذا تحرك محيط دائرة إلى الخارج دون تحريك المركز، فما أثره في معادلتها؟","يزداد الطرف r² فقط","يتغير المركز فقط","ينقص r²"),
+        ("إذا تحرك المركز أفقياً دون تغير نصف القطر، فما أثره في المعادلة؟","يتغير h فقط","يتغير r فقط","يتغير k فقط"),
+        ("اكتب معادلة دائرة مركزها (3,2) ونصف قطرها 4.","(x−(3))²+(y−(2))²=16","(x−(3))²+(y−(2))²=32","(x−(4))²+(y−(2))²=16"),
+        ("اكتب معادلة دائرة مركزها (-2,1) ونصف قطرها 7.","(x−(-2))²+(y−(1))²=49","(x−(-2))²+(y−(1))²=98","(x−(-1))²+(y−(1))²=49"),
+        ("اكتب معادلة دائرة مركزها (-5,-4) ونصف قطرها 5/2.","(x−(-5))²+(y−(-4))²=25/4","(x−(-5))²+(y−(-4))²=25/2","(x−(-4))²+(y−(-4))²=25/4"),
+        ("اكتب صيغة الدائرة ذات المركز (h,k) ونصف القطر r.","(x−h)²+(y−k)²=r²","(x+h)²+(y+k)²=r","x²+y²=r"),
+        ("مركز خدمة عند (12,30) ومدى التوصيل 7 كم. اكتب معادلة حدود التوصيل.","(x−(12))²+(y−(30))²=49","(x−(12))²+(y−(30))²=98","(x−(13))²+(y−(30))²=49"),
+        ("مرسل يبعد 4 كم غرباً و3 كم جنوباً عن الأصل، ومداه 8 كم. اكتب معادلة حدود المدى.","(x−(-4))²+(y−(-3))²=64","(x−(-4))²+(y−(-3))²=128","(x−(-3))²+(y−(-3))²=64"),
+        ("يمثل الرسم دائرة مركزها (-2,1) وتمر بالنقطة (2,4). اكتب معادلتها.","(x−(-2))²+(y−(1))²=25","(x−(-2))²+(y−(1))²=50","(x−(-1))²+(y−(1))²=25"),
+        ("يمثل الرسم دائرة مركزها (0,0) وتمر بالنقطة (2,5). اكتب معادلتها.","(x−(0))²+(y−(0))²=29","(x−(0))²+(y−(0))²=58","(x−(1))²+(y−(0))²=29"),
+        ("يمثل الرسم دائرة مركزها (-1,4) وتمر بالنقطة (-5,6). اكتب معادلتها.","(x−(-1))²+(y−(4))²=20","(x−(-1))²+(y−(4))²=40","(x−(0))²+(y−(4))²=20"),
+        ("طرفا قطر دائرة (-1,-5) و(5,3). اكتب المعادلة.","(x−(2))²+(y−(-1))²=25","(x−(2))²+(y−(-1))²=50","(x−(3))²+(y−(-1))²=25"),
+        ("طرفا قطر دائرة (-1,-1) و(3,5). اكتب المعادلة.","(x−(1))²+(y−(2))²=13","(x−(1))²+(y−(2))²=26","(x−(2))²+(y−(2))²=13"),
+        ("عين عاصفة قطرها 60 م ومركزها (30,20) على خريطة بوحدة المتر. اكتب معادلة الحدود.","(x−(30))²+(y−(20))²=900","(x−(30))²+(y−(20))²=1800","(x−(31))²+(y−(20))²=900"),
+        ("اكتب معادلة دائرة مركزها (-3,-5) ونصف قطرها 6.","(x−(-3))²+(y−(-5))²=36","(x−(-3))²+(y−(-5))²=72","(x−(-2))²+(y−(-5))²=36"),
+        ("اكتب معادلة دائرة مركزها (2,-4) ونصف قطرها 2.","(x−(2))²+(y−(-4))²=4","(x−(2))²+(y−(-4))²=8","(x−(3))²+(y−(-4))²=4"),
+        ("يمثل الرسم دائرة مركزها (2,-3) وتمر بالنقطة (2,-7). اكتب معادلتها.","(x−(2))²+(y−(-3))²=16","(x−(2))²+(y−(-3))²=32","(x−(3))²+(y−(-3))²=16"),
+        ("يمثل الرسم دائرة مركزها (-4,-2) وتمر بالنقطة (2,1). اكتب معادلتها.","(x−(-4))²+(y−(-2))²=45","(x−(-4))²+(y−(-2))²=90","(x−(-3))²+(y−(-2))²=45"),
+        ("طرفا قطر دائرة (-1,-5) و(0,0). اكتب المعادلة.","(x−(-1/2))²+(y−(-5/2))²=13/2","(x−(-1/2))²+(y−(-5/2))²=13","(x−(1/2))²+(y−(-5/2))²=13/2"),
+        ("طرفا قطر دائرة (-3,-5) و(3,-1). اكتب المعادلة.","(x−(0))²+(y−(-3))²=13","(x−(0))²+(y−(-3))²=26","(x−(1))²+(y−(-3))²=13"),
+        ("اكتب معادلة دائرة مركزها (5,8) ونصف قطرها 7.","(x−(5))²+(y−(8))²=49","(x−(5))²+(y−(8))²=98","(x−(6))²+(y−(8))²=49"),
+        ("اكتب معادلة دائرة مركزها (-4,2) ونصف قطرها 5.","(x−(-4))²+(y−(2))²=25","(x−(-4))²+(y−(2))²=50","(x−(-3))²+(y−(2))²=25"),
+        ("اكتب معادلة دائرة مركزها (-6,-2) ونصف قطرها 10.","(x−(-6))²+(y−(-2))²=100","(x−(-6))²+(y−(-2))²=200","(x−(-5))²+(y−(-2))²=100"),
+        ("اكتب معادلة دائرة مركزها (-3,-2) ونصف قطرها 8.","(x−(-3))²+(y−(-2))²=64","(x−(-3))²+(y−(-2))²=128","(x−(-2))²+(y−(-2))²=64"),
+        ("اكتب معادلة دائرة مركزها (2,0) ونصف قطرها √(21).","(x−(2))²+(y−(0))²=21","(x−(2))²+(y−(0))²=42","(x−(3))²+(y−(0))²=21"),
+        ("اكتب معادلة دائرة مركزها (0,-5) ونصف قطرها √(48).","(x−(0))²+(y−(-5))²=48","(x−(0))²+(y−(-5))²=96","(x−(1))²+(y−(-5))²=48"),
+        ("رادار مركزه (6,12) ومداه 15 كم. اكتب معادلة الحد الخارجي لمنطقة الكشف.","(x−(6))²+(y−(12))²=225","(x−(6))²+(y−(12))²=450","(x−(7))²+(y−(12))²=225"),
+        ("يمثل الرسم دائرة مركزها (2,2) وتمر بالنقطة (5,2). اكتب معادلتها.","(x−(2))²+(y−(2))²=9","(x−(2))²+(y−(2))²=18","(x−(3))²+(y−(2))²=9"),
+        ("يمثل الرسم دائرة مركزها (5,-2) وتمر بالنقطة (2,2). اكتب معادلتها.","(x−(5))²+(y−(-2))²=25","(x−(5))²+(y−(-2))²=50","(x−(6))²+(y−(-2))²=25"),
+        ("يمثل الرسم دائرة مركزها (0,-5) وتمر بالنقطة (-3,1). اكتب معادلتها.","(x−(0))²+(y−(-5))²=45","(x−(0))²+(y−(-5))²=90","(x−(1))²+(y−(-5))²=45"),
+        ("يمثل الرسم دائرة مركزها (3,-4) وتمر بالنقطة (-5,4). اكتب معادلتها.","(x−(3))²+(y−(-4))²=128","(x−(3))²+(y−(-4))²=256","(x−(4))²+(y−(-4))²=128"),
+        ("طرفا قطر دائرة (2,-4) و(2,3). اكتب المعادلة.","(x−(2))²+(y−(-1/2))²=49/4","(x−(2))²+(y−(-1/2))²=49/2","(x−(3))²+(y−(-1/2))²=49/4"),
+        ("طرفا قطر دائرة (-3,-8) و(3,-8). اكتب المعادلة.","(x−(0))²+(y−(-8))²=9","(x−(0))²+(y−(-8))²=18","(x−(1))²+(y−(-8))²=9"),
+        ("طرفا قطر دائرة (-2,-8) و(3,-6). اكتب المعادلة.","(x−(1/2))²+(y−(-7))²=29/4","(x−(1/2))²+(y−(-7))²=29/2","(x−(3/2))²+(y−(-7))²=29/4"),
+        ("طرفا قطر دائرة (-4,4) و(4,8). اكتب المعادلة.","(x−(0))²+(y−(6))²=20","(x−(0))²+(y−(6))²=40","(x−(1))²+(y−(6))²=20"),
+        ("طرفا قطر دائرة (1,-3) و(5,3). اكتب المعادلة.","(x−(3))²+(y−(0))²=13","(x−(3))²+(y−(0))²=26","(x−(4))²+(y−(0))²=13"),
+        ("طرفا قطر دائرة (-13,-10) و(12,6). اكتب المعادلة.","(x−(-1/2))²+(y−(-2))²=881/4","(x−(-1/2))²+(y−(-2))²=881/2","(x−(1/2))²+(y−(-2))²=881/4"),
+        ("طرفا قطر دائرة (-6,8) و(6,-8). اكتب المعادلة.","(x−(0))²+(y−(0))²=100","(x−(0))²+(y−(0))²=200","(x−(1))²+(y−(0))²=100"),
+        ("مرش يروي قرصاً دائرياً نصف قطره 10 م. ما المساحة؟","100π م²","20π م²","10π م²"),
+        ("مركز جرم عند الأصل ونصف قطره 1500 كم؛ مدار دائري على ارتفاع 100 كم عن سطحه. اكتب معادلة المدار.","(x−(0))²+(y−(0))²=2560000","(x−(0))²+(y−(0))²=5120000","(x−(1))²+(y−(0))²=2560000"),
+        ("قمر صناعي على ارتفاع 9000 كم فوق سطح كوكب قطره 6000 كم؛ المركز عند الأصل. اكتب معادلة المدار.","(x−(0))²+(y−(0))²=144000000","(x−(0))²+(y−(0))²=288000000","(x−(1))²+(y−(0))²=144000000"),
+        ("محطة بث في الأصل بمدى 100 كم. اكتب معادلة الحدود.","(x−(0))²+(y−(0))²=10000","(x−(0))²+(y−(0))²=20000","(x−(1))²+(y−(0))²=10000"),
+        ("برج جديد يقع 30 كم شرقاً و20 كم جنوباً من الأصل، ومدى البرج نفسه 60 كم. اكتب معادلة حدوده.","(x−(30))²+(y−(-20))²=3600","(x−(30))²+(y−(-20))²=7200","(x−(31))²+(y−(-20))²=3600"),
+        ("دائرة مركزها (−1,3) ونصف قطرها 4. اكتب معادلة دائرة متحدة المركز نصف قطرها أكبر بثلاث وحدات.","(x−(-1))²+(y−(3))²=49","(x−(-1))²+(y−(3))²=98","(x−(0))²+(y−(3))²=49"),
+        ("دائرة مركزها (−1,3) ونصف قطرها 4. اكتب معادلة دائرة متحدة المركز نصف قطرها أصغر بوحدتين.","(x−(-1))²+(y−(3))²=4","(x−(-1))²+(y−(3))²=8","(x−(0))²+(y−(3))²=4"),
+        ("محطة رصد عند (−20,30)، ومركز هزة على بعد 40 كم منها. اكتب معادلة المحل الهندسي المحتمل.","(x−(-20))²+(y−(30))²=1600","(x−(-20))²+(y−(30))²=3200","(x−(-19))²+(y−(30))²=1600"),
+        ("يمثل الرسم دائرة مركزها (8,-7) وتمر بالنقطة (13,3). اكتب معادلتها.","(x−(8))²+(y−(-7))²=125","(x−(8))²+(y−(-7))²=250","(x−(9))²+(y−(-7))²=125"),
+        ("دائرة مركزها (−√7,5) تمر بالأصل. اكتب المعادلة.","(x+√7)²+(y−5)²=32","(x−√7)²+(y−5)²=32","(x+√7)²+(y−5)²=12"),
+        ("دائرة مركزها (6,−5) تمس محور y. اكتب معادلتها.","(x−(6))²+(y−(-5))²=36","(x−(6))²+(y−(-5))²=72","(x−(7))²+(y−(-5))²=36"),
+        ("دائرة مركزها (3,5) تمس محور x. اكتب معادلتها.","(x−(3))²+(y−(5))²=25","(x−(3))²+(y−(5))²=50","(x−(4))²+(y−(5))²=25"),
+        ("دائرة مركزها في الربع الأول وتمس المحورين والمستقيم x=6. اكتب معادلتها.","(x−(3))²+(y−(3))²=9","(x−(3))²+(y−(3))²=18","(x−(4))²+(y−(3))²=9"),
+        ("دائرة مركزها في الربع الأول تمس y=1 وy=7 ومحور y. اكتب معادلتها.","(x−(3))²+(y−(4))²=9","(x−(3))²+(y−(4))²=18","(x−(4))²+(y−(4))²=9"),
+        ("اجمع الفرعين y=±√(16−x²) في معادلة واحدة.","x²+y²=16","x²−y²=16","x+y=4"),
+        ("هل (x−1)²+(y+2)²=25 تكافئ (x−1)+(y+2)=5؟","لا؛ الأولى دائرة والثانية مستقيم","نعم بأخذ الجذر","نعم عند كل x"),
+        ("لماذا يشترط تعريف الدائرة أن تكون النقاط في مستوى؟","في الفراغ المحل الهندسي لنقاط على بعد ثابت من نقطة هو سطح كرة.","لأن الدائرة لا مركز لها","لأن المسافات لا تعرف في الفراغ"),
+        ("دائرتان نصف قطر كل منهما 4 ومتلامستان خارجياً. ما أكبر مسافة بين نقطة من الأولى وأخرى من الثانية؟","16","8","12"),
+        ("ما اسم النقطة التي تبعد جميع نقاط الدائرة عنها مسافة واحدة؟","المركز","البؤرة الثانية","الدليل"),
+        ("ما اسم المسافة من المركز إلى نقطة على المحيط؟","نصف القطر","القطر","المحيط"),
+        ("اكتب معادلة دائرة مركزها (-2,5) ونصف قطرها 4.","(x−(-2))²+(y−(5))²=16","(x−(-2))²+(y−(5))²=32","(x−(-1))²+(y−(5))²=16"),
+        ("طرفا قطر دائرة (0,0) و(2,4). اكتب المعادلة.","(x−(1))²+(y−(2))²=5","(x−(1))²+(y−(2))²=10","(x−(2))²+(y−(2))²=5"),
+        ("طرفا قطر دائرة (-3,-8) و(3,0). اكتب المعادلة.","(x−(0))²+(y−(-4))²=25","(x−(0))²+(y−(-4))²=50","(x−(1))²+(y−(-4))²=25"),
+        ("مكبر صوت عند (40,25)، وحدود مدى السماع على بعد 20 م. اكتب المعادلة.","(x−(40))²+(y−(25))²=400","(x−(40))²+(y−(25))²=800","(x−(41))²+(y−(25))²=400"),
+        ("اكتب معادلة دائرة مركزها (3,-2) ونصف قطرها 5.","(x−(3))²+(y−(-2))²=25","(x−(3))²+(y−(-2))²=50","(x−(4))²+(y−(-2))²=25"),
+        ("طرفا قطر دائرة (-1,-1) و(3,5). اكتب المعادلة.","(x−(1))²+(y−(2))²=13","(x−(1))²+(y−(2))²=26","(x−(2))²+(y−(2))²=13")
+    ];
+    private static int G11CircleContextRotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11CircleContextPrompt(string f,IReadOnlyDictionary<string,int> p){var q=G11CircleContextBank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11CircleContextBank.Length];var z=G11CircleContextRotation(p);var v=new[]{q.A,q.D1,q.D2};return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";}
+    private static string G11CircleContextSolve(string f,IReadOnlyDictionary<string,int> p)=>(G11CircleContextRotation(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11CircleContextVerify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw);return z.Length==1&&UaeG10TrigScalar.Matches(G11CircleContextRotation(p)+1,1,z[0]);}
 }
