@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11CompSupports(f))return G11CompPrompt(f,p);
         if(G11RotSupports(f))return G11RotPrompt(f,p);
         if(G11TlSupports(f))return G11TlPrompt(f,p);
         if(G11RfSupports(f))return G11RfPrompt(f,p);
@@ -532,6 +533,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11CompSupports(f))return G11CompSolve(f,p);
         if(G11RotSupports(f))return G11RotSolve(f,p);
         if(G11TlSupports(f))return G11TlSolve(f,p);
         if(G11RfSupports(f))return G11RfSolve(f,p);
@@ -567,6 +569,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11CompSupports(f))return G11CompVerify(f,p,raw);
         if(G11RotSupports(f))return G11RotVerify(f,p,raw);
         if(G11TlSupports(f))return G11TlVerify(f,p,raw);
         if(G11RfSupports(f))return G11RfVerify(f,p,raw);
@@ -3071,6 +3074,106 @@ internal static partial class UaeG11Unit3SystemsQuestions
             long xx=nx/dx,yy=ny/dy;if(xx < -1000||xx>1000||yy < -1000||yy>1000)return false;
             if(p["t"]%2==0){var image=G11RotTransform(pp[j].X,pp[j].Y,p,false);var candidate=G11RotTransform((int)xx,(int)yy,p,false);if(image!=candidate)return false;}
             else {var original=G11RotTransform((int)xx,(int)yy,p,true);if(original!=pp[j])return false;}
+        }
+        return true;
+    }
+
+    private const string G11CompPrefix="uae.g11.unified.u11.l04.";
+    private static bool G11CompSupports(string? f)=>f==G11CompPrefix+"proof_step_choice"||G11CompCoord(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11CompBank=[
+        ("انعكس الشكل حول خط زاويته 0° ثم خط زاويته 40° حول نقطة التقاطع P. ما التحويل المكافئ؟","دوران 80° عكس الساعة حول P","دوران 40° حول P","إزاحة 40 وحدة"),
+        ("انعكس الشكل حول خط زاويته 0° ثم خط زاويته 35° حول نقطة التقاطع P. ما التحويل المكافئ؟","دوران 70° عكس الساعة حول P","دوران 35° حول P","إزاحة 35 وحدة"),
+        ("انعكس الشكل حول خط زاويته 0° ثم خط زاويته 55° حول نقطة التقاطع P. ما التحويل المكافئ؟","دوران 110° عكس الساعة حول P","دوران 55° حول P","إزاحة 55 وحدة"),
+        ("يتكرر رمز زهرة كل 5 وحدات أفقياً دون تغير اتجاهه. ما التحويل؟","إزاحة (5,0)","انعكاس حول x","دوران 90°"),
+        ("يتناوب نمط رموز فوق خط أفقي وتحته مع تقدم 3 وحدات يميناً. ما التحويل؟","انعكاس انزلاقي","تمدد","انعكاس مركزي فقط"),
+        ("نقش نجمي يتكرر حول مركز كل 45°. ما التحويل المتكرر؟","دوران 45°","إزاحة 45 وحدة","تمدد 45"),
+        ("لوح مربعات متناوبة، ما التحويل الذي ينقل مربعاً ملوناً إلى التالي في صفه؟","إزاحة وحدتين","إزاحة وحدة واحدة","تمدد بمعامل 2"),
+        ("مبنى نموذجي قاعدته صندوق، وفوقها برج صندوقي وسقف هرمي. ما المجسمات؟","منشوران مستطيلان وهرم","كرتان وأسطوانة","مخروط فقط"),
+        ("دوران 90° ثم انعكاس حول y: هل يظل المثلث مطابقاً للأصل؟","نعم ويعكس التوجيه","لا لأن الدوران يغيّر الأطوال","نعم ويحفظ التوجيه دائماً"),
+        ("رؤوس شكل تقع في الربعين الأول والثاني؛ انعكاس حول x ثم y. أين تقع الصورة؟","الثالث والرابع","الأول والثاني","الثاني والثالث"),
+        ("الشكل (1,1),(3,1),(2,3) صار (−1,3),(−3,3),(−2,5). حدد التركيب.","انعكاس حول y ثم إزاحة (0,2)","تمدد بمعامل 2","إزاحة (0,2) فقط"),
+        ("A=(−2,0),B=(2,2),C=(4,0). مدد بمعامل 2 حول الأصل ثم أزح ليبقى منتصف AB ثابتاً. ما C′؟","(8,−1)","(4,−1)","(8,1)"),
+        ("أي تحويل يختلف عن نصف دورة حول الأصل؟","انعكاس حول x وحده","انعكاس حول x ثم y","انعكاس حول y ثم x"),
+        ("مثلثان متطابقان، ينقل الأول إلى الثاني انعكاس حول خط وإزاحة موازية. ما التحويل؟","انعكاس انزلاقي","تمدد","دوران فقط"),
+        ("مثلث في الربع الثاني، أزيح رأسياً إلى أعلى ثم عكس حول y. أين صورته؟","الربع الأول","الثالث","الرابع"),
+        ("انعكاس (x,y) حول y ثم إزاحة رأسية a>0. ما الصورة؟","(−x,y+a)","(x+a,−y)","(−x+a,y)"),
+        ("إزاحة (2,3) ثم انعكاس حول y=1: هل يطابق تعريف الانعكاس الانزلاقي بالنسبة لهذا المحور؟","لا؛ المتجه غير موازٍ للمحور المحدد","نعم دائماً","لا؛ التركيب لا يحفظ الأطوال"),
+        ("هل للانعكاس الانزلاقي غير الصفري نقطة ثابتة؟","لا","نعم كل نقاط المحور","نعم الأصل دائماً"),
+        ("حول x ثم y=x مقارنةً بعكس الترتيب: هل النتيجتان متساويتان عموماً؟","لا؛ دوران +90° مقابل −90°","نعم دائماً","كلاهما إزاحة"),
+        ("متى يتبادل دورانان في المستوى؟","إذا اتحد المركز، تجمع الزاويتان","دائماً ولو اختلف المركز","أبداً"),
+        ("العلاقة بين الانعكاس الانزلاقي وتركيب التحويلات؟","الانعكاس الانزلاقي نوع خاص من التركيب","كل تركيب انعكاس انزلاقي","لا علاقة"),
+        ("انعكاسان متوازيان يفصل بينهما 4 وحدات. ما طول الإزاحة؟","8","4","16"),
+        ("إذا زادت المسافة بين مرآتين متوازيتين من 2 إلى 5، ما طول الإزاحة الجديد؟","10","5","7"),
+        ("انعكس حول x=1 ثم x=4 ثم x=6. ما التحويل المكافئ؟","انعكاس حول x=3","إزاحة (6,0)","دوران 90°"),
+        ("انعكاسان حول محورين متعامدين. ما النتيجة؟","دوران 180° حول التقاطع","انعكاس واحد","إزاحة غير صفرية"),
+        ("انعكس حول x=0 ثم y=0 ثم x=2. ما النتيجة؟","انعكاس حول y=0 ثم إزاحة (4,0)","دوران 180° فقط","إزاحة (0,4) فقط"),
+        ("بسّط (2x²−8)/(x²+x−6).","2(x+2)/(x+3)، x≠2,−3","2(x−2)/(x+3)","2x+4"),
+        ("إذا f(x)=x³−2x²+x، فما f(−2)؟","−18","−10","2"),
+        ("مثلث فيه ضلع 8م يقابل 40° وزاوية أخرى 55°. احسب المحيط لأقرب عُشر.","30.6م","8م","24م"),
+        ("مثلث أضلاعه 3 و4 و5. ما أصغر زاوية لأقرب درجة؟","37°","53°","90°"),
+        ("هل مضلع منتظم له 6 أضلاع يبلّط المستوى بمفرده؟ احسب زاويته الداخلية وعدد المضلعات حول الرأس.","نعم؛ الزاوية 120°؛ 360/α=3.","نعم؛ الزاوية 90° دائماً","لا؛ مجموع الزوايا حول الرأس 180°"),
+        ("هل مضلع منتظم له 10 أضلاع يبلّط المستوى بمفرده؟ احسب زاويته الداخلية وعدد المضلعات حول الرأس.","لا؛ الزاوية 144°؛ 360/α=5/2.","نعم؛ الزاوية 90° دائماً","لا؛ مجموع الزوايا حول الرأس 180°"),
+        ("هل مضلع منتظم له 3 أضلاع يبلّط المستوى بمفرده؟ احسب زاويته الداخلية وعدد المضلعات حول الرأس.","نعم؛ الزاوية 60°؛ 360/α=6.","نعم؛ الزاوية 90° دائماً","لا؛ مجموع الزوايا حول الرأس 180°"),
+        ("هل مضلع منتظم له 5 أضلاع يبلّط المستوى بمفرده؟ احسب زاويته الداخلية وعدد المضلعات حول الرأس.","لا؛ الزاوية 108°؛ 360/α=10/3.","نعم؛ الزاوية 90° دائماً","لا؛ مجموع الزوايا حول الرأس 180°"),
+        ("هل مضلع منتظم له 16 أضلاع يبلّط المستوى بمفرده؟ احسب زاويته الداخلية وعدد المضلعات حول الرأس.","لا؛ الزاوية 315/2°؛ 360/α=16/7.","نعم؛ الزاوية 90° دائماً","لا؛ مجموع الزوايا حول الرأس 180°"),
+        ("نمط يغطي المستوى بمثلثات ومربعات وسداسيات منتظمة؛ تختلف دورات الرؤوس. صنّفه.","شبه منتظمة غير موحدة","منتظمة موحدة","ليس فسيفساء"),
+        ("توجد فجوات بين خماسيات مرصوصة. صنّف.","ليس فسيفساء","منتظمة","شبه منتظمة"),
+        ("أشباه منحرف متطابقة تغطي المستوى بلا فجوات أو تداخل وبترتيب واحد عند كل رأس. صنّف.","فسيفساء موحدة غير منتظمة ولا شبه منتظمة","منتظمة","ليست فسيفساء"),
+        ("نمط فيه فراغات صغيرة بين المربعات والمثلثات. صنف.","ليس فسيفساء","موحدة منتظمة","شبه منتظمة"),
+        ("قطع غير منتظمة تغطي المستوى دون فجوات، وترتيب الرؤوس متغير. صنف.","فسيفساء غير موحدة وغير منتظمة","منتظمة موحدة","ليس فسيفساء"),
+        ("مربعات متطابقة تغطي المستوى وتلتقي أربعة عند كل رأس. صنف.","فسيفساء منتظمة موحدة","غير موحدة","ليست فسيفساء"),
+        ("نمط يتناوب أعلى وأسفل خط أفقي ويتقدم يميناً. ما التحويل؟","انعكاس انزلاقي","دوران حول مركز واحد","تمدد"),
+        ("ماذا نسمي تطبيق تحويل ثم آخر على صورته؟","تركيب التحويلات","مركز الدوران","مقياس التشابه"),
+        ("إزاحة موازية لمحور الانعكاس ثم انعكاس. ما اسم التحويل؟","انعكاس انزلاقي","تمدد","دوران"),
+        ("هل مضلع منتظم له 8 أضلاع يبلّط المستوى بمفرده؟ احسب زاويته الداخلية وعدد المضلعات حول الرأس.","لا؛ الزاوية 135°؛ 360/α=8/3.","نعم؛ الزاوية 90° دائماً","لا؛ مجموع الزوايا حول الرأس 180°")
+    ];
+    private static int G11CompIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11CompBank.Length;
+    private static int G11CompRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11CompPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11CompCoord(f))return G11CompCoordPrompt(p);var z=G11CompBank[G11CompIndex(p)];int r=G11CompRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11CompSolve(string f,IReadOnlyDictionary<string,int> p)=>G11CompCoord(f)?G11CompCoordSolve(p):(G11CompRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11CompVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11CompCoord(f))return G11CompCoordVerify(p,raw);var z=G11RtSlots(raw);int r=G11CompRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11CompCoord(string? f)=>f==G11CompPrefix+"composition_coordinates";
+    private static (int X,int Y)[] G11CompPoints(IReadOnlyDictionary<string,int> p)
+    {
+        int x=p["a"]-11,y=p["b"]-11;
+        return p["t"]%2==0?[(x,y)]:[(x,y),(x+3,y+1),(x+1,y+4)];
+    }
+    private static (int Mode,int A,int B) G11CompData(IReadOnlyDictionary<string,int> p)=>(p["m"]+6*(p["t"]%2),1+p["a"]%5,p["b"]%7-3);
+    private static string G11CompRules(IReadOnlyDictionary<string,int> p)
+    {
+        var(m,a,b)=G11CompData(p);
+        return m switch{0=>$"إزاحة ({a},0) ثم انعكاس حول x",1=>$"إزاحة (0,{a}) ثم انعكاس حول y",2=>"انعكاس حول x ثم دوران 90° عكس الساعة حول الأصل",3=>"انعكاس حول y ثم دوران 90° عكس الساعة حول الأصل",4=>$"انعكاس حول x={b} ثم حول x={b+a}",5=>"انعكاس حول x ثم حول y=x",6=>$"إزاحة ({a},{b}) ثم انعكاس حول y",7=>$"تمدد 2 حول الأصل ثم إزاحة ({a},{b})",8=>$"إزاحة ({a},{b}) ثم تمدد 2 حول الأصل",9=>"تمدد 3/2 حول الأصل ثم انعكاس حول y ثم إزاحة (-2,0)",10=>$"إزاحة ({a},{b}) ثم انعكاس حول y={b} ثم دوران 90° عكس الساعة حول الأصل",_=>$"دوران 180° حول الأصل ثم إزاحة ({a},{b})"};
+    }
+    private static string G11CompCoordPrompt(IReadOnlyDictionary<string,int> p)=>$"أوجد الصورة النهائية للنقاط بالترتيب {string.Join("؛ ",G11CompPoints(p).Select(z=>$"({z.X},{z.Y})"))} بعد {G11CompRules(p)}. أدخل x ثم y لكل نقطة، مفصولة بفواصل.";
+    private static (long X,long Y,long D) G11CompForward(int x,int y,IReadOnlyDictionary<string,int> p)
+    {
+        var(m,a,b)=G11CompData(p);
+        return m switch{0=>(x+a,-y,1),1=>(-x,y+a,1),2=>(y,x,1),3=>(-y,-x,1),4=>(x+2*a,y,1),5=>(-y,x,1),6=>(-x-a,y+b,1),7=>(2*x+a,2*y+b,1),8=>(2*(x+a),2*(y+b),1),9=>(-3*x-4,3*y,2),10=>(y-b,x+a,1),_=>(-x+a,-y+b,1)};
+    }
+    private static string G11CompCoordSolve(IReadOnlyDictionary<string,int> p)=>string.Join(",",G11CompPoints(p).SelectMany(z=>{var q=G11CompForward(z.X,z.Y,p);return new[]{LogPropRat(q.X,q.D),LogPropRat(q.Y,q.D)};}));
+    private static bool G11CompCoordVerify(IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var pp=G11CompPoints(p);var z=G11RtSlots(raw);if(z.Length!=pp.Length*2)return false;
+        var(m,a,b)=G11CompData(p);
+        for(int i=0;i<pp.Length;i++)
+        {
+            if(!LogPropParse(z[2*i],out long nx,out long dx)||!LogPropParse(z[2*i+1],out long ny,out long dy)||dx<=0||dy<=0)return false;
+            var X=(System.Numerics.BigInteger)nx*dy;var Y=(System.Numerics.BigInteger)ny*dx;var D=(System.Numerics.BigInteger)dx*dy;
+            var(u,v)=pp[i];var U=u*D;var V=v*D;
+            // Undo each affine operation in reverse order by cross-multiplied equalities.
+            bool ok=m switch{0=>X-a*D==U&&-Y==V,1=>-X==U&&Y-a*D==V,2=>Y==U&&X==V,3=>-Y==U&&-X==V,4=>X-2*a*D==U&&Y==V,5=>Y==U&&-X==V,6=>-X-a*D==U&&Y-b*D==V,7=>X-a*D==2*U&&Y-b*D==2*V,8=>X==2*(U+a*D)&&Y==2*(V+b*D),9=>-2*(X+2*D)==3*U&&2*Y==3*V,10=>Y-a*D==U&&X+b*D==V,_=>a*D-X==U&&b*D-Y==V};
+            if(!ok)return false;
         }
         return true;
     }
