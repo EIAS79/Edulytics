@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 108,
+      "count": 10,
+      "printedStart": 95,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-077",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "12_CANDIDATE_FAMILIES; 96_BOUNDED_COMPANIONS; 16_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 0,
+    "sourceParentLocationsRecorded": 112,
+    "sourceLearningActionsRecorded": 112,
+    "candidateExactCompanionActions": 96,
+    "explicitTeacherReviewActions": 16,
+    "nativeWorkedExamples": 115,
+    "nativeVisualEntries": 38,
+    "instructionalConceptCrosswalkEntries": 10,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "T1 PDF108–117 visual source review (prism and cylinder volumes, Cavalieri, composite solids, density, inverse dimensions, scale lab and mid-unit test), related review PDF150 and test PDF152. Original source-equivalent Arabic tasks, earlier shared volume families reused; new exact composite and inverse extension. Tests written not executed.",
+  "firstIncompleteLessonOrdinal": 78,
+  "nextEligibleLessonOrdinal": 78,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-077-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-077-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-077-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-077-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-077-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-077-source-evidence.md",
+    "canonicalBodySha256": "5e49cc833a12ebd1b6ad4c1f9bee165fdb3cf01fcacdace01ee2f033785df378",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson077PrismCylinderVolumeTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-05T13:25:39.317564+00:00",
+  "endUtc": "2026-12-05T13:25:40.142296+00:00",
+  "timingNote": "Authoring script start/end only; local source reading preceded script."
+}

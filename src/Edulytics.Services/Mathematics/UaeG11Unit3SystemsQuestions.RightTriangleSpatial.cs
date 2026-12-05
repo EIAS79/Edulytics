@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f) || G11DhSupports(f) || G11TeSupports(f) || G11RfSupports(f) || G11TlSupports(f) || G11RotSupports(f) || G11CompSupports(f) || G11SymSupports(f) || G11DilSupports(f) || G11ViewsSupports(f) || G11PrSaSupports(f) || G11PySaSupports(f) || G11PrVolSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PrVolSupports(f))return G11PrVolPrompt(f,p);
         if(G11PySaSupports(f))return G11PySaPrompt(f,p);
         if(G11PrSaSupports(f))return G11PrSaPrompt(f,p);
         if(G11ViewsSupports(f))return G11ViewsPrompt(f,p);
@@ -538,6 +539,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PrVolSupports(f))return G11PrVolSolve(f,p);
         if(G11PySaSupports(f))return G11PySaSolve(f,p);
         if(G11PrSaSupports(f))return G11PrSaSolve(f,p);
         if(G11ViewsSupports(f))return G11ViewsSolve(f,p);
@@ -579,6 +581,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11PrVolSupports(f))return G11PrVolVerify(f,p,raw);
         if(G11PySaSupports(f))return G11PySaVerify(f,p,raw);
         if(G11PrSaSupports(f))return G11PrSaVerify(f,p,raw);
         if(G11ViewsSupports(f))return G11ViewsVerify(f,p,raw);
@@ -3605,5 +3608,110 @@ internal static partial class UaeG11Unit3SystemsQuestions
         else if(m==4){l=4*(6*a+2*a)*(3*a+h)/2;bases=(6*a)*(6*a)+(2*a)*(2*a);}
         else{l=(3*a+a)*(3*a+h);bases=(3*a)*(3*a)+a*a;}
         var z=G11RtSlots(raw);return z.Length==2&&UaeG10TrigScalar.Matches(l,1,z[0])&&UaeG10TrigScalar.Matches(l+bases,1,z[1]);
+    }
+
+    private const string G11PrVolPrefix="uae.g11.unified.u12.l04.";
+    private static bool G11PrVolSupports(string? f)=>f==G11PrVolPrefix+"proof_step_choice"||G11PrVolExtra(f);
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11PrVolBank=[
+        ("منشوران مستطيلان لهما العرض نفسه 5سم والطول المجهول نفسه x، ارتفاعاهما 11سم و7سم، والفرق بين حجميهما 180سم³. أوجد x.","9سم","36سم","5سم"),
+        ("أسطوانتان ارتفاعهما واحد وقطراهما 12 و18سم. ما نسبة حجم الكبرى إلى الصغرى؟","9/4","3/2","27/8"),
+        ("حوض مستطيل طوله 9م وعرضه4م وعمق الماء1.5م. كم لتراً من الماء يحتاج؟","54000 لتر","540 لتر","54 لتر"),
+        ("حوض تربة مستطيل داخله 20×15سم وارتفاعه12سم، تُترك مسافة 2سم خالية عند الحافة. احسب حجم التربة.","3000سم³","3600سم³","600سم³"),
+        ("صندوق 20×10×15سم يحوي أسطوانتين متجاورتين، قطر كل منهما10سم وارتفاعها15سم. احسب حجم الفراغ بدلالة π.","3000−750π سم³","3000−1500π سم³","750π سم³"),
+        ("أسطوانة طولها 2 قدم، يجب أن تحتوي 12π قدم³ من الرمل. ما قطرها بدقة؟","2√6 قدم","√6 قدم","6 قدم"),
+        ("شبكة تمثل أسطوانة مائلة قاعدتها دائرة نصف قطرها2م، والمسافة العمودية بين القاعدتين 5م؛ طول المحور المائل 6م. احسب الحجم.","20π م³","24π م³","10π م³"),
+        ("علبة أسطوانية ارتفاعها25سم؛ تريد الشركة زيادة حجمها 20% مع ثبات نصف القطر. ما ارتفاع العلبة الجديدة؟","30سم","27سم","45سم"),
+        ("أسطوانة r=4,h=9. ما عامل تغير الحجم عند مضاعفة الارتفاع فقط؟","2","4","8"),
+        ("أسطوانة r=4,h=9. ما عامل تغير الحجم عند ضرب نصف القطر في3 فقط؟","9","3","27"),
+        ("أسطوانة r=4,h=9. ما عامل تغير الحجم عند ضرب نصف القطر والارتفاع في3؟","27","9","6"),
+        ("أسطوانة r=4,h=9. ما عامل تغير الحجم عند تبديل r=4,h=9 إلى r=9,h=4؟","9/4","4/9","1"),
+        ("وعاء أسطواني نصف قطره8سم وارتفاعه20سم، كتلة الوعاء مع التربة 1.4كغ والفارغ 0.8كغ. احسب كثافة التربة غ/سم³ لأقرب ثلاثة أجزاء عشرية.","0.149 غ/سم³","0.600 غ/سم³","1.400 غ/سم³"),
+        ("كثافة التربة 0.15غ/سم³. ما كتلة 0.08م³ منها بالكيلوغرام؟","12كغ","0.012كغ","12000كغ"),
+        ("مجسم على شكل درج: صندوق سفلي 12×4×5سم، وصندوق فوقه 4×4×6سم، لا تداخل. احسب الحجم.","336سم³","240سم³","480سم³"),
+        ("مجسم صندوق 8×5×4م، فوقه منشور ثلاثي قائم، قاعدته مثلث قاعدته5م وارتفاعه3م وطول امتداده8م. ما الحجم؟","220م³","160م³","280م³"),
+        ("مقطع مجسم أفقي على هيئة مستطيل 6×4سم ونصفي دائرة قطرها4سم عند الطرفين؛ ارتفاع المجسم8سم. أوجد حجمه بدلالة π.","192+32π سم³","192+64π سم³","24+4π سم³"),
+        ("حامل أسطواني عازل: نصف القطر الخارجي5سم والداخلي4سم، الارتفاع الخارجي12سم والعمق الداخلي11سم. أوجد حجم المادة بدلالة π.","124π سم³","108π سم³","300π سم³"),
+        ("علبة أسطوانية حجمها 400π سم³ وقطرها10سم. ما ارتفاعها؟","16سم","8سم","40سم"),
+        ("أسطوانة مغلقة مساحة سطحها 120π سم² وارتفاعها7سم. أوجد حجمها.","175π سم³","350π سم³","60π سم³"),
+        ("منشور مستطيل مساحته الكلية 472سم² وعرضه10سم وارتفاعه6سم. أوجد حجمه.","660سم³","600سم³","720سم³"),
+        ("عمودان أسطوانيان ارتفاعهما 400سم، وقطراهما 30 و90سم. أوجد فرق حجميهما بدلالة π.","720000π سم³","180000π سم³","900000π سم³"),
+        ("مسبح عرضه5م وطوله10م. العمق 2م في أول4م، ثم ينخفض خطياً إلى 1م في آخر6م. احسب حجم الماء عند امتلائه.","85م³","100م³","60م³"),
+        ("علبة لها قاعدة ثابتة وارتفاعها12سم؛ يراد زيادة الحجم25%. ما الارتفاع؟","15سم","9سم","27سم"),
+        ("منشور قائم قاعدته خماسي منتظم طول ضلعه10سم وعمود القاعدة 6.9سم تقريباً؛ ارتفاعه8سم. قسّم القاعدة إلى خمسة مثلثات واحسب الحجم.","1380سم³ تقريباً","276سم³","690سم³"),
+        ("فناء 18×10م، سماكة خرسانته5سم. عرض أول 5400 درهم شاملاً كل شيء؛ عرض ثان 480 درهماً لكل م³ إضافة إلى 600 درهم. أيهما أقل وكم الفرق؟","الثاني؛ 480 درهماً","الأول؛ 480 درهماً","الثاني؛ 4320 درهماً"),
+        ("منشور مربع ضلع قاعدته6م وارتفاعه8م، وأسطوانة قطرها6م وارتفاعها8م. أيهما أكبر حجماً؟","المنشور؛ 288>72π","الأسطوانة؛ 72π>288","متساويان"),
+        ("منشور ثلاثي حجمُه 1440سم³، قاعدته مثلث قائم ضلعاه 12 و16سم. أوجد ارتفاع المنشور.","15سم","30سم","7.5سم"),
+        ("خزان أسطواني حجمُه 90000π سم³ وارتفاعه 100سم. أوجد نصف قطره.","30سم","60سم","900سم"),
+        ("دائرة نصف قطرها 3x (x>0) محاطة بمربع. ما نسبة مساحة الدائرة إلى المربع؟","π/4","π/2","4/π"),
+        ("ضريبة 0.5% على قيمة 96000 درهم. ما مبلغها؟","480 درهماً","4800 درهم","48 درهماً"),
+        ("صينية مفتوحة من الأعلى أبعاد قاعدتها 14×10 بوصات، وارتفاع جوانبها3 بوصات. ما مساحة الطلاء الداخلي؟","284 بوصة²","424 بوصة²","144 بوصة²"),
+        ("أوجد قطر دائرة مساحتها60م² لأقرب عُشر.","8.7","17.5","4.4"),
+        ("أوجد قطر دائرة مساحتها120سم² لأقرب عُشر.","12.4","24.7","6.2"),
+        ("أوجد نصف قطر دائرة مساحتها200م² لأقرب عُشر.","8.0","16.0","4.0"),
+        ("أوجد نصف قطر دائرة مساحتها300سم² لأقرب عُشر.","9.8","19.5","4.9"),
+        ("أوجد مساحة طائرة ورقية قطراها 14 و22سم.","154","308","77.0"),
+        ("أوجد مساحة شبه منحرف قاعدتاه18،26م وارتفاعه16م.","352","704","176.0"),
+        ("أوجد مساحة معين قطراه20،24م.","240","480","120.0"),
+        ("منشور 2×3×4؛ ما المساحات عند مضاعفة الارتفاع، ثم العرض والارتفاع، ثم الأبعاد كلها؟","92،152،208","104،208،416","52،104،208"),
+        ("للمنشور السابق ما الأحجام عند مضاعفة بعد واحد ثم بعدين ثم الأبعاد الثلاثة؟","48،96،192","48،72،96","24،48،72"),
+        ("ما عامل المساحة عند ضرب الأبعاد الثلاثة في3؟","9","3","27"),
+        ("ما عامل الحجم عند ضرب الأبعاد الثلاثة في3؟","27","9","3"),
+        ("إذا ضربت كل الأبعاد في5، ما نسبة S′/S وV′/V؟","25،125","5،25","125،25"),
+        ("إذا ضُربت جميع الأبعاد في k>0، ما القاعدتان العامتان؟","S′=k²S؛ V′=k³V","S′=kS؛ V′=k²V","S′=k³S؛ V′=k²V"),
+        ("كابل أسطواني قطره4سم وطوله50م. ما مساحة سطحه الجانبي لأقرب عُشر بالمتر المربع؟","6.3م²","200πم²","0.2م²"),
+        ("قمر صناعي نموذج أسطوانة طولها 40 بوصة وقطرها18 بوصة. احسب حجمها لأقرب عُشر.","10178.8 بوصة³","720π بوصة³","12960π بوصة³"),
+        ("أسطوانة V=180π سم³ وh=5سم. ما نصف قطرها؟","6سم","12سم","36سم"),
+        ("حيز شاحنة داخلي ارتفاعه 110سم وعرضه2.2م وطوله5م. ما حجمه بالمتر المكعب؟","12.1م³","121م³","1210م³"),
+        ("أسطوانة حجمها 150π وارتفاعها6. ما نصف قطرها؟","5","25","10")
+    ];
+    private static int G11PrVolIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11PrVolBank.Length;
+    private static int G11PrVolRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11PrVolPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        if(G11PrVolExtra(f))return G11PrVolPrompt2(p);var z=G11PrVolBank[G11PrVolIndex(p)];int r=G11PrVolRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر الإجابة الصحيحة: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11PrVolSolve(string f,IReadOnlyDictionary<string,int> p)=>G11PrVolExtra(f)?G11PrVolSolve2(p):(G11PrVolRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11PrVolVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        if(G11PrVolExtra(f))return G11PrVolVerify2(p,raw);var z=G11RtSlots(raw);int r=G11PrVolRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private static bool G11PrVolExtra(string? f)=>f==G11PrVolPrefix+"composite_and_inverse_volume";
+    private static (int M,int A,int B,int H) G11PrVolData(IReadOnlyDictionary<string,int> p)=>(p["m"]%6,2+p["a"]%6,2+p["b"]%7,3+p["t"]%8);
+    private static string G11PrVolPrompt2(IReadOnlyDictionary<string,int> p)
+    {
+        var(m,a,b,h)=G11PrVolData(p);
+        return m switch{0=>$"صندوق أبعاده {2*a}×{2*b}×{h+1} حُفر فيه فراغ مستطيل أبعاده {a}×{b}×{h}. احسب الحجم المتبقي.",
+        1=>$"أسطوانة خارجية نصف قطرها {a+2} وارتفاعها {h+1}، وفراغها الداخلي أسطوانة نصف قطرها {a} وارتفاعها {h}. أدخل معامل π لحجم المادة.",
+        2=>$"منشور قائم قاعدته شبه منحرف قاعدتاه {2*a} و{4*a} وارتفاعه {b}؛ ارتفاع المنشور {h}. احسب الحجم.",
+        3=>$"مسبح عرضه {b} وطوله {2*a}، عمقه {h} على النصف الأول، ثم يتغير خطياً إلى {h-2} على النصف الثاني. احسب الحجم.",
+        4=>$"أسطوانة مغلقة مساحتها {2*a*(a+h)}π وارتفاعها {h}. أدخل معامل π لحجمها.",
+        _=>$"منشور مستطيل عرضه {b} وارتفاعه {h} ومساحة سطحه {2*(a*b+a*h+b*h)}. احسب الحجم."};
+    }
+    private static string G11PrVolSolve2(IReadOnlyDictionary<string,int> p)
+    {
+        var(m,a,b,h)=G11PrVolData(p);
+        long v=m switch{0=>4*a*b*(h+1)-a*b*h,1=>(a+2)*(a+2)*(h+1)-a*a*h,2=>3*a*b*h,3=>a*b*(2*h-1),4=>a*a*h,_=>a*b*h};
+        return v.ToString(CultureInfo.InvariantCulture);
+    }
+    private static bool G11PrVolVerify2(IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var(m,a,b,h)=G11PrVolData(p);var z=G11RtSlots(raw);
+        if(z.Length!=1||!LogPropParse(z[0],out long n,out long d)||d<=0||n<0)return false;
+        var N=(System.Numerics.BigInteger)n;var D=(System.Numerics.BigInteger)d;
+        if(m==0)return N+D*a*b*h==D*(2*a)*(2*b)*(h+1);
+        if(m==1)return N+D*a*a*h==D*(a+2)*(a+2)*(h+1);
+        if(m==2)return 2*N==D*(2*a+4*a)*b*h;
+        if(m==3)return 2*N==D*b*a*(2*h+h+h-2);
+        if(m==4){ // Recover r² from submitted volume, enforce positive radius and S/(2π)=r²+hr.
+            var q=D*a*(a+h)*h-N;
+            return q>0&&q*q==N*D*h*h*h;
+        }
+        // Recover length V/(bh) and enforce given total area.
+        return 2*N*(b+h)==D*(2*(a*b+a*h+b*h)-2*b*h)*b*h;
     }
 }
