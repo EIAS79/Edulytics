@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PrSupports(f))return G11PrPrompt(f,p);
         if(G11IdSupports(f))return G11IdPrompt(f,p);
         if(G11IvSupports(f))return G11IvPrompt(f,p);
         if(G11StSupports(f))return G11StPrompt(f,p);
@@ -525,6 +526,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11PrSupports(f))return G11PrSolve(f,p);
         if(G11IdSupports(f))return G11IdSolve(f,p);
         if(G11IvSupports(f))return G11IvSolve(f,p);
         if(G11StSupports(f))return G11StSolve(f,p);
@@ -553,6 +555,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11PrSupports(f))return G11PrVerify(f,p,raw);
         if(G11IdSupports(f))return G11IdVerify(f,p,raw);
         if(G11IvSupports(f))return G11IvVerify(f,p,raw);
         if(G11StSupports(f))return G11StVerify(f,p,raw);
@@ -1885,5 +1888,207 @@ internal static partial class UaeG11Unit3SystemsQuestions
           case "review_subset_relation":var setB=new HashSet<int>{a,m%2==0?a+b:a+b+1,a+b+2};return E(new[]{a,a+b}.All(setB.Contains)?1:0);
           default:return m switch{0=>E(1,4),1=>E((long)a*b*t,2),2=>E((long)a*b,4),3=>E(a,b),4=>E((long)a*b,2L*b*b),_=>E(a+b,4)};
         }
+    }
+
+    private const string G11PrPrefix="uae.g11.unified.u10.l02.";
+    private static bool G11PrSupports(string? f)=>f==G11PrPrefix+"proof_step_choice";
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11PrBank=[
+        ("بسّط 2((csc²θ−1)/csc²θ)","2(cos²θ)","−(2(cos²θ))","(2(cos²θ))+1"),
+        ("بسّط 2(sec²θ cot²θ−1)","2(cot²θ)","−(2(cot²θ))","(2(cot²θ))+1"),
+        ("بسّط 2(secθ cscθ tanθ−1)","2(tan²θ)","−(2(tan²θ))","(2(tan²θ))+1"),
+        ("بسّط 2(1/(cscθ+cotθ)+1/(cscθ−cotθ))","2(2cscθ)","−(2(2cscθ))","(2(2cscθ))+1"),
+        ("بسّط 2(cosθ/(1+sinθ)+cosθ/(1−sinθ))","2(2secθ)","−(2(2secθ))","(2(2secθ))+1"),
+        ("بسّط 2(sinθ/(1−cosθ))","2(cscθ+cotθ)","−(2(cscθ+cotθ))","(2(cscθ+cotθ))+1"),
+        ("بسّط 2(tanθ/(secθ+1))","2(cscθ−cotθ)","−(2(cscθ−cotθ))","(2(cscθ−cotθ))+1"),
+        ("بسّط 2(cotθ secθ csc²θ−cot³θ secθ)","2(cscθ)","−(2(cscθ))","(2(cscθ))+1"),
+        ("بسّط 2(sin²θ tan²θ csc²θ+cos²θ tan²θ csc²θ)","2(sec²θ)","−(2(sec²θ))","(2(sec²θ))+1"),
+        ("بسّط 2(tan²θ/(1+secθ))","2((1−cosθ)/cosθ)","−(2((1−cosθ)/cosθ))","(2((1−cosθ)/cosθ))+1"),
+        ("بسّط 2(sec⁴θ−sec²θ)","2(tan⁴θ+tan²θ)","−(2(tan⁴θ+tan²θ))","(2(tan⁴θ+tan²θ))+1"),
+        ("بسّط 2(cosθ/(secθ−1))","2((cosθ+1)/tan²θ)","−(2((cosθ+1)/tan²θ))","(2((cosθ+1)/tan²θ))+1"),
+        ("بسّط 2((cotθ tan²θ+cotθ)/secθ)","2(cscθ)","−(2(cscθ))","(2(cscθ))+1"),
+        ("هل (cosθ+1)/tan²θ=cosθ/(secθ+1) متطابقة؟","لا؛ توجد قيمة مضادة في المجال","نعم لكل θ في المجال","نعم لأن الطرفين مربعان"),
+        ("هل (cosθ+1)/sec²θ=cosθ/(secθ−1) متطابقة؟","لا؛ توجد قيمة مضادة في المجال","نعم لكل θ في المجال","نعم لأن الطرفين مربعان"),
+        ("بسّط 2((sec²θ−1)cos²θ)","2(sin²θ)","−(2(sin²θ))","(2(sin²θ))+1"),
+        ("بسّط 3(sec²θ(1−cos²θ))","3(tan²θ)","−(3(tan²θ))","(3(tan²θ))+1"),
+        ("بسّط sinθ−sinθ cos²θ","sin³θ","−(sin³θ)","(sin³θ)+1"),
+        ("بسّط 2(cscθ−cosθ cotθ)","2(sinθ)","−(2(sinθ))","(2(sinθ))+1"),
+        ("بسّط 3(cot²θ csc²θ−cot²θ)","3(cot⁴θ)","−(3(cot⁴θ))","(3(cot⁴θ))+1"),
+        ("بسّط tanθ csc²θ−tanθ","cotθ","−(cotθ)","(cotθ)+1"),
+        ("بسّط 2(secθ/sinθ−sinθ/cosθ)","2(cotθ)","−(2(cotθ))","(2(cotθ))+1"),
+        ("بسّط 3(sinθ/(1−cosθ)+(1−cosθ)/sinθ)","3(2cscθ)","−(3(2cscθ))","(3(2cscθ))+1"),
+        ("بسّط cosθ/(1+sinθ)+tanθ","secθ","−(secθ)","(secθ)+1"),
+        ("بسّط 2(sinθ/(1−cotθ)+cosθ/(1−tanθ))","2(sinθ+cosθ)","−(2(sinθ+cosθ))","(2(sinθ+cosθ))+1"),
+        ("بسّط 3(1/(1−tan²θ)+1/(1−cot²θ))","3(1)","−(3(1))","(3(1))+1"),
+        ("بسّط 1/(cscθ+1)+1/(cscθ−1)","2sec²θ sinθ","−(2sec²θ sinθ)","(2sec²θ sinθ)+1"),
+        ("بسّط 2((cscθ−cotθ)(cscθ+cotθ))","2(1)","−(2(1))","(2(1))+1"),
+        ("بسّط 3(cos⁴θ−sin⁴θ)","3(cos²θ−sin²θ)","−(3(cos²θ−sin²θ))","(3(cos²θ−sin²θ))+1"),
+        ("بسّط 1/(1−sinθ)+1/(1+sinθ)","2sec²θ","−(2sec²θ)","(2sec²θ)+1"),
+        ("بسّط 2(cosθ/(1+sinθ)+cosθ/(1−sinθ))","2(2secθ)","−(2(2secθ))","(2(2secθ))+1"),
+        ("بسّط 3(csc⁴θ−cot⁴θ)","3(2cot²θ+1)","−(3(2cot²θ+1))","(3(2cot²θ+1))+1"),
+        ("بسّط (csc²θ+2cscθ−3)/(csc²θ−1)","(cscθ+3)/(cscθ+1)","−((cscθ+3)/(cscθ+1))","((cscθ+3)/(cscθ+1))+1"),
+        ("بسّط 3((cscθ+cotθ)(1−cosθ))","3(sinθ)","−(3(sinθ))","(3(sinθ))+1"),
+        ("بسّط tan²θ−sin²θ","sin²θ tan²θ","−(sin²θ tan²θ)","(sin²θ tan²θ)+1"),
+        ("بسّط 2((1−tan²θ)/(1−cot²θ))","2((cos²θ−1)/cos²θ)","−(2((cos²θ−1)/cos²θ))","(2((cos²θ−1)/cos²θ))+1"),
+        ("بسّط 3((1+cscθ)/secθ)","3(cosθ+cotθ)","−(3(cosθ+cotθ))","(3(cosθ+cotθ))+1"),
+        ("بسّط (cscθ−cotθ)²","(1−cosθ)/(1+cosθ)","−((1−cosθ)/(1+cosθ))","((1−cosθ)/(1+cosθ))+1"),
+        ("بسّط 2((1+tan²θ)/(1−tan²θ))","2(1/(2cos²θ−1))","−(2(1/(2cos²θ−1)))","(2(1/(2cos²θ−1)))+1"),
+        ("بسّط 3(tan²θ cos²θ)","3(1−cos²θ)","−(3(1−cos²θ))","(3(1−cos²θ))+1"),
+        ("بسّط secθ−cosθ","tanθ sinθ","−(tanθ sinθ)","(tanθ sinθ)+1"),
+        ("بسّط 2(1−tan⁴θ)","2(2sec²θ−sec⁴θ)","−(2(2sec²θ−sec⁴θ))","(2(2sec²θ−sec⁴θ))+1"),
+        ("بسّط 3((cscθ−cotθ)²)","3((1−cosθ)/(1+cosθ))","−(3((1−cosθ)/(1+cosθ)))","(3((1−cosθ)/(1+cosθ)))+1"),
+        ("بسّط (1+tanθ)/(sinθ+cosθ)","secθ","−(secθ)","(secθ)+1"),
+        ("بسّط 2((2+cscθ secθ)/(cscθ secθ))","2((sinθ+cosθ)²)","−(2((sinθ+cosθ)²))","(2((sinθ+cosθ)²))+1"),
+        ("بسّط 2((tanθ+1)/(tanθ−1))","2((1+cotθ)/(1−cotθ))","−(2((1+cotθ)/(1−cotθ)))","(2((1+cotθ)/(1−cotθ)))+1"),
+        ("بسّط 3(secθ+tanθ)","3(1/(secθ−tanθ))","−(3(1/(secθ−tanθ)))","(3(1/(secθ−tanθ)))+1"),
+        ("بسّط sec²θ−2secθ tanθ+tan²θ","(1−sinθ)/(1+sinθ)","−((1−sinθ)/(1+sinθ))","((1−sinθ)/(1+sinθ))+1"),
+        ("بسّط 2((cot²θ−1)/(1+cot²θ))","2(1−2sin²θ)","−(2(1−2sin²θ))","(2(1−2sin²θ))+1"),
+        ("بسّط (cotθ−tanθ)/(tanθ+cotθ)","cos²θ−sin²θ","−(cos²θ−sin²θ)","(cos²θ−sin²θ)+1"),
+        ("بسّط 2(√(sinθ tanθ/secθ))","2(|sinθ|)","−(2(|sinθ|))","(2(|sinθ|))+1"),
+        ("بسّط 3(√((secθ−1)/(secθ+1)))","3(|(secθ−1)/tanθ|)","−(3(|(secθ−1)/tanθ|))","(3(|(secθ−1)/tanθ|))+1"),
+        ("بسّط ln|cscθ+cotθ|+ln|cscθ−cotθ|","0","2","−2"),
+        ("بسّط 2(ln|cotθ|+ln|tanθ cosθ|)","2(ln|cosθ|)","−(2(ln|cosθ|))","(2(ln|cosθ|))+1"),
+        ("بسّط 3(sec⁴θ−tan⁴θ)","3(sec²θ+tan²θ)","−(3(sec²θ+tan²θ))","(3(sec²θ+tan²θ))+1"),
+        ("بسّط sin⁴θ−cos⁴θ−1","−2cos²θ","−(−2cos²θ)","(−2cos²θ)+1"),
+        ("بسّط 2(sec⁴θ−tan⁴θ−sec²θ)","2(sec²θ sin²θ)","−(2(sec²θ sin²θ))","(2(sec²θ sin²θ))+1"),
+        ("بسّط 3(sec⁶θ−tan⁶θ)","3(3sec²θ tan²θ+1)","−(3(3sec²θ tan²θ+1))","(3(3sec²θ tan²θ+1))+1"),
+        ("بسّط sec⁴θ","1+2tan²θ+tan⁴θ","−(1+2tan²θ+tan⁴θ)","(1+2tan²θ+tan⁴θ)+1"),
+        ("بسّط 2(sec²θ csc²θ)","2(sec²θ+csc²θ)","−(2(sec²θ+csc²θ))","(2(sec²θ+csc²θ))+1"),
+        ("بسّط cosh²x−sinh²x","1","2","−2"),
+        ("بسّط 2(sinh(−x))","2(−sinh x)","−(2(−sinh x))","(2(−sinh x))+1"),
+        ("بسّط 3(1−tanh²x)","3(sech²x)","−(3(sech²x))","(3(sech²x))+1"),
+        ("بسّط cosh(−x)","cosh x","−(cosh x)","(cosh x)+1"),
+        ("بسّط 2(secθ/cosθ−tanθ secθ/cscθ)","2(1)","−(2(1))","(2(1))+1"),
+        ("بسّط (tanθ+secθ)(1−sinθ)","cosθ","−(cosθ)","(cosθ)+1"),
+        ("هل (tanθ−secθ)/(tanθ+secθ)=(tan²θ−1)/sec²θ متطابقة؟","لا؛ توجد قيمة مضادة في المجال","نعم لكل θ في المجال","نعم لأن الطرفين مربعان"),
+        ("هل secθ−cos²θ cscθ=tanθ secθ متطابقة؟","لا؛ توجد قيمة مضادة في المجال","نعم لكل θ في المجال","نعم لأن الطرفين مربعان"),
+        ("هل secθ cosθ/cot²θ−1/(tan²θ−sin²θ tan²θ)=−1 متطابقة؟","لا؛ توجد قيمة مضادة في المجال","نعم لكل θ في المجال","نعم لأن الطرفين مربعان"),
+        ("tan²θ/sec²θ","sin²θ","cos²θ","tan²θ"),
+        ("بسّط 2(2p(1−sin²θ)secθ)","2(2p cosθ)","−(2(2p cosθ))","(2(2p cosθ))+1"),
+        ("بسّط 2(I₀−I₀/(1+cot²θ))","2(I₀cos²θ)","−(2(I₀cos²θ))","(2(I₀cos²θ))+1"),
+        ("cosθ cscθ","cotθ","(cotθ)+1","(cotθ)−1"),
+        ("tanθ cotθ","1","(1)+1","(1)−1"),
+        ("sinθ cotθ","cosθ","(cosθ)+1","(cosθ)−1"),
+        ("cosθ cscθ/tanθ","cot²θ","(cot²θ)+1","(cot²θ)−1"),
+        ("sinθ cscθ/cotθ","tanθ","(tanθ)+1","(tanθ)−1"),
+        ("(1−cos²θ)/sin²θ","1","(1)+1","(1)−1"),
+        ("(secθ+cscθ)/(1+tanθ)","cscθ","(cscθ)+1","(cscθ)−1"),
+        ("(1−sin²θ)/cosθ","cosθ","(cosθ)+1","(cosθ)−1"),
+        ("sinθ+cotθ cosθ","cscθ","(cscθ)+1","(cscθ)−1"),
+        ("بسّط 3(sin²θ/(1−cosθ))","3(1+cosθ)","−(3(1+cosθ))","(3(1+cosθ))+1"),
+        ("بسّط 3(cot²θ−cos²θ)","3(cot²θ cos²θ)","−(3(cot²θ cos²θ))","(3(cot²θ cos²θ))+1"),
+        ("بسّط 3(cosθ cscθ/tanθ)","3(cot²θ)","−(3(cot²θ))","(3(cot²θ))+1"),
+        ("بسّط 3(tan²θ(cot²θ−cos²θ))","3(cos²θ)","−(3(cos²θ))","(3(cos²θ))+1"),
+        ("بسّط 3(1−tan⁴θ)","3(2sec²θ−sec⁴θ)","−(3(2sec²θ−sec⁴θ))","(3(2sec²θ−sec⁴θ))+1"),
+        ("بسّط 3(csc²θ−cot²θ)","3(cotθ tanθ)","−(3(cotθ tanθ))","(3(cotθ tanθ))+1"),
+        ("بسّط 2(cotθ+tanθ)","2(sec²θ/tanθ)","−(2(sec²θ/tanθ))","(2(sec²θ/tanθ))+1"),
+        ("بسّط 3(cos²θ)","3((1+sinθ)(1−sinθ))","−(3((1+sinθ)(1−sinθ)))","(3((1+sinθ)(1−sinθ)))+1"),
+        ("بسّط secθ/(tanθ+cotθ)","sinθ","−(sinθ)","(sinθ)+1"),
+        ("بسّط 2(tan²θ)","2((1−cos²θ)/cos²θ)","−(2((1−cos²θ)/cos²θ))","(2((1−cos²θ)/cos²θ))+1"),
+        ("بسّط 3(tan²θ csc²θ)","3(1+tan²θ)","−(3(1+tan²θ))","(3(1+tan²θ))+1"),
+        ("بسّط tan²θ","(secθ+1)(secθ−1)","−((secθ+1)(secθ−1))","((secθ+1)(secθ−1))+1"),
+        ("بسّط 2((tan²θ+1)/tan²θ)","2(csc²θ)","−(2(csc²θ))","(2(csc²θ))+1"),
+        ("بسّط 3(cos²θ+tan²θ cos²θ)","3(1)","−(3(1))","(3(1))+1"),
+        ("بسّط cotθ(cotθ+tanθ)","csc²θ","−(csc²θ)","(csc²θ)+1"),
+        ("بسّط 2(1+sec²θ sin²θ)","2(sec²θ)","−(2(sec²θ))","(2(sec²θ))+1"),
+        ("بسّط 3(sinθ secθ cotθ)","3(1)","−(3(1))","(3(1))+1"),
+        ("بسّط (1−cosθ)/(1+cosθ)","(cscθ−cotθ)²","−((cscθ−cotθ)²)","((cscθ−cotθ)²)+1"),
+        ("بسّط 2((1−2cos²θ)/(sinθ cosθ))","2(tanθ−cotθ)","−(2(tanθ−cotθ))","(2(tanθ−cotθ))+1"),
+        ("بسّط 3(secθ/cscθ)","3(tanθ)","−(3(tanθ))","(3(tanθ))+1"),
+        ("بسّط sinθ cotθ","cosθ","−(cosθ)","(cosθ)+1"),
+        ("بسّط 2((sinθ−1)(tanθ+secθ))","2(−cosθ)","−(2(−cosθ))","(2(−cosθ))+1"),
+        ("بسّط 3(cosθ cos(−θ)−sinθ sin(−θ))","3(1)","−(3(1))","(3(1))+1"),
+        ("بسّط 2(secθ−tanθ)","2((1−sinθ)/cosθ)","−(2((1−sinθ)/cosθ))","(2((1−sinθ)/cosθ))+1"),
+        ("بسّط 3((1+tanθ)/(sinθ+cosθ))","3(secθ)","−(3(secθ))","(3(secθ))+1"),
+        ("بسّط secθ cscθ","tanθ+cotθ","−(tanθ+cotθ)","(tanθ+cotθ)+1"),
+        ("بسّط 2((2sin²θ−1)/(sinθ−cosθ))","2(sinθ+cosθ)","−(2(sinθ+cosθ))","(2(sinθ+cosθ))+1"),
+        ("بسّط 3((2+secθ cscθ)/(secθ cscθ))","3((sinθ+cosθ)²)","−(3((sinθ+cosθ)²))","(3((sinθ+cosθ)²))+1"),
+        ("بسّط cosθ/(1−sinθ)","(1+sinθ)/cosθ","−((1+sinθ)/cosθ)","((1+sinθ)/cosθ)+1"),
+        ("بسّط 2(cot²θ/(cscθ+1))","2(cscθ−1)","−(2(cscθ−1))","(2(cscθ−1))+1"),
+        ("بسّط 3(cosθ cotθ)","3(cscθ−sinθ)","−(3(cscθ−sinθ))","(3(cscθ−sinθ))+1"),
+        ("بسّط sinθ cosθ tanθ+cos²θ","1","2","−2"),
+        ("بسّط 2((cscθ−cotθ)²)","2((1−cosθ)/(1+cosθ))","−(2((1−cosθ)/(1+cosθ)))","(2((1−cosθ)/(1+cosθ)))+1"),
+        ("بسّط 3(cot²θ+sinθ cscθ)","3(csc²θ)","−(3(csc²θ))","(3(csc²θ))+1"),
+        ("بسّط (secθ−cscθ)/(cscθ secθ)","sinθ−cosθ","−(sinθ−cosθ)","(sinθ−cosθ)+1"),
+        ("بسّط 2(sin²θ+cos²θ)","2(sec²θ−tan²θ)","−(2(sec²θ−tan²θ))","(2(sec²θ−tan²θ))+1"),
+        ("بسّط 3(secθ−cosθ)","3(tanθ sinθ)","−(3(tanθ sinθ))","(3(tanθ sinθ))+1"),
+        ("بسّط (3sinθ+2cosθ)/(sinθ cosθ)","3secθ+2cscθ","−(3secθ+2cscθ)","(3secθ+2cscθ)+1"),
+        ("بسّط g tanθ/(ω² sinθ)","g secθ/ω²","−(g secθ/ω²)","(g secθ/ω²)+1"),
+        ("tanθ إذا sinθ=1/4 وθ حادة","1/√15","√15","1/4"),
+        ("cot(−θ)tan(−θ)","1","(1)+1","(1)−1"),
+        ("sinθ csc(−θ)","−1","(−1)+1","(−1)−1"),
+        ("sin²(−θ)+cos²(−θ)","1","(1)+1","(1)−1"),
+        ("sec(−θ)cos(−θ)","1","(1)+1","(1)−1"),
+        ("sec²(−θ)−tan²(−θ)","1","(1)+1","(1)−1"),
+        ("cot(−θ)cot(π/2−θ)","−1","(−1)+1","(−1)−1"),
+        ("tan(π/2−θ)cscθ/csc²θ","cosθ","(cosθ)+1","(cosθ)−1"),
+        ("(1+tanθ)/(1+cotθ)","tanθ","(tanθ)+1","(tanθ)−1"),
+        ("(sec²θ+csc²θ)−(tan²θ+cot²θ)","2","(2)+1","(2)−1"),
+        ("(sec²θ−tan²θ)/(cos²θ+sin²θ)","1","(1)+1","(1)−1"),
+        ("tanθ cosθ","sinθ","(sinθ)+1","(sinθ)−1"),
+        ("cotθ tanθ","1","(1)+1","(1)−1"),
+        ("secθ sin(π/2−θ)","1","(1)+1","(1)−1"),
+        ("(1+tan²θ)/csc²θ","tan²θ","(tan²θ)+1","(tan²θ)−1"),
+        ("بسّط −gx²/(2v₀²cos²θ)+x sinθ/cosθ","−gx²(1+tan²θ)/(2v₀²)+x tanθ","−(−gx²(1+tan²θ)/(2v₀²)+x tanθ)","(−gx²(1+tan²θ)/(2v₀²)+x tanθ)+1"),
+        ("sin²θ","1−cos²θ","1+cos²θ","cos²θ"),
+        ("tan²θ/sec²θ","sin²θ","cos²θ","tan²θ"),
+        ("x/√(1+9x²) إذا x=tanθ/3 وcosθ>0","sinθ/3","cosθ/3","tanθ/3"),
+        ("√(1−cos²θ)","|sinθ|","sinθ لكل θ","cosθ"),
+        ("بسّط 2(sinθ/(1+cosθ)+(1+cosθ)/sinθ)","2(2cscθ)","−(2(2cscθ))","(2(2cscθ))+1"),
+        ("بسّط 2(sinθ/(1−cosθ)+sinθ/(1+cosθ))","2(2cscθ)","−(2(2cscθ))","(2(2cscθ))+1"),
+        ("بسّط 2(cosθ/secθ+sinθ/cscθ)","2(1)","−(2(1))","(2(1))+1"),
+        ("بسّط 2(cotθ/(1+cscθ)+(1+cscθ)/cotθ)","2(2secθ)","−(2(2secθ))","(2(2secθ))+1"),
+        ("بسّط 2(cosθ/(1−sinθ))","2((1+sinθ)/cosθ)","−(2((1+sinθ)/cosθ))","(2((1+sinθ)/cosθ))+1"),
+        ("بسّط 2(cot²θ/(1+cscθ))","2(cscθ−1)","−(2(cscθ−1))","(2(cscθ−1))+1"),
+        ("بسّط 2(secθ/tanθ+cscθ/cotθ)","2(secθ+cscθ)","−(2(secθ+cscθ))","(2(secθ+cscθ))+1"),
+        ("بسّط 2((secθ+cscθ)/(1+tanθ))","2(cscθ)","−(2(cscθ))","(2(cscθ))+1"),
+        ("بسّط 2(cotθ cscθ+secθ)","2(csc²θ secθ)","−(2(csc²θ secθ))","(2(csc²θ secθ))+1"),
+        ("بسّط 2(sinθ/(sinθ+cosθ))","2(tanθ/(1+tanθ))","−(2(tanθ/(1+tanθ)))","(2(tanθ/(1+tanθ)))+1"),
+        ("بسّط 2(cos⁴θ−sin⁴θ)","2((1−tan²θ)/sec²θ)","−(2((1−tan²θ)/sec²θ))","(2((1−tan²θ)/sec²θ))+1"),
+        ("بسّط 2((1+cosθ)/sinθ)","2(sinθ/(1−cosθ))","−(2(sinθ/(1−cosθ)))","(2(sinθ/(1−cosθ)))+1"),
+        ("بسّط 2((1+sinθ)/sinθ)","2(cot²θ/(cscθ−1))","−(2(cot²θ/(cscθ−1)))","(2(cot²θ/(cscθ−1)))+1"),
+        ("بسّط 2((1+tanθ)/(1+cotθ))","2(sinθ/cosθ)","−(2(sinθ/cosθ))","(2(sinθ/cosθ))+1"),
+        ("بسّط 2(1/sec²θ+1/csc²θ)","2(1)","−(2(1))","(2(1))+1"),
+        ("بسّط 2(cosθ/(1+sinθ)−cosθ/(1−sinθ))","2(−2tanθ)","−(2(−2tanθ))","(2(−2tanθ))+1"),
+        ("بسّط 2(csc²θ−sin²θ−cos²θ−cot²θ)","2(0)","−(2(0))","(2(0))+1"),
+        ("بسّط 2(sinθ+cosθ/tanθ)","2(cscθ)","−(2(cscθ))","(2(cscθ))+1"),
+        ("بسّط 2(cosθ/(1+sinθ))","2(secθ−tanθ)","−(2(secθ−tanθ))","(2(secθ−tanθ))+1"),
+        ("بسّط 2(cscθ/sinθ+cotθ/cosθ)","2(cot²θ+cscθ+1)","−(2(cot²θ+cscθ+1))","(2(cot²θ+cscθ+1))+1"),
+        ("بسّط 2((1+sinθ)/sinθ+sinθ/(1−sinθ))","2(cscθ/(1−sinθ))","−(2(cscθ/(1−sinθ)))","(2(cscθ/(1−sinθ)))+1"),
+        ("بسّط 2((csc²θ−1)/csc²θ+(sec²θ−1)/sec²θ)","2(1)","−(2(1))","(2(1))+1"),
+        ("بسّط 2(cosθ/(1+sinθ)+(1−sinθ)/cosθ)","2(2cosθ/(1+sinθ))","−(2(2cosθ/(1+sinθ)))","(2(2cosθ/(1+sinθ)))+1"),
+        ("بسّط 2(1/(1+cosθ)+1/(1−cosθ))","2(2csc²θ)","−(2(2csc²θ))","(2(2csc²θ))+1"),
+        ("بسّط 2(−sec²θ sin²θ)","2((cos²θ−1)/cos²θ)","−(2((cos²θ−1)/cos²θ))","(2((cos²θ−1)/cos²θ))+1"),
+        ("بسّط 2(sin⁴θ−cos⁴θ)","2(2sin²θ−1)","−(2(2sin²θ−1))","(2(2sin²θ−1))+1"),
+        ("بسّط 2((cosθ+1)/sinθ)","2(cotθ+cscθ)","−(2(cotθ+cscθ))","(2(cotθ+cscθ))+1"),
+        ("بسّط 2(tanθ cosθ+cotθ sinθ)","2(sinθ+cosθ)","−(2(sinθ+cosθ))","(2(sinθ+cosθ))+1"),
+        ("بسّط 2(cosθ/cotθ+sinθ/tanθ)","2(sinθ+cosθ)","−(2(sinθ+cosθ))","(2(sinθ+cosθ))+1"),
+        ("بسّط 2(sec²θ−1)","2(sin²θ/(1−sin²θ))","−(2(sin²θ/(1−sin²θ)))","(2(sin²θ/(1−sin²θ)))+1"),
+        ("بسّط 2(sinθ(cotθ+tanθ))","2(secθ)","−(2(secθ))","(2(secθ))+1"),
+        ("بسّط 2(cos²θ/(1−sinθ))","2(cosθ/(secθ−tanθ))","−(2(cosθ/(secθ−tanθ)))","(2(cosθ/(secθ−tanθ)))+1"),
+        ("بسّط 2((tanθ+cotθ)²)","2(csc²θ sec²θ)","−(2(csc²θ sec²θ))","(2(csc²θ sec²θ))+1"),
+        ("بسّط 2((1+secθ)/secθ)","2(sin²θ/(1−cosθ))","−(2(sin²θ/(1−cosθ)))","(2(sin²θ/(1−cosθ)))+1"),
+        ("بسّط 2(sinθ/(1−cosθ))","2(cscθ+cotθ)","−(2(cscθ+cotθ))","(2(cscθ+cotθ))+1"),
+        ("بسّط 2(sin(270°−θ))","2(−cosθ)","−(2(−cosθ))","(2(−cosθ))+1"),
+        ("بسّط 2(cos(90°+θ))","2(−sinθ)","−(2(−sinθ))","(2(−sinθ))+1"),
+        ("بسّط 2(cos(90°−θ))","2(sinθ)","−(2(sinθ))","(2(sinθ))+1"),
+        ("بسّط 2(sin(90°−θ))","2(cosθ)","−(2(cosθ))","(2(cosθ))+1"),
+        ("بسّط 3(secθ−cosθ)","3(sin²θ/cosθ)","−(3(sin²θ/cosθ))","(3(sin²θ/cosθ))+1"),
+        ("هل sinθ=√(1−cos²θ) متطابقة؟","لا؛ توجد قيمة مضادة في المجال","نعم لكل θ في المجال","نعم لأن الطرفين مربعان"),
+        ("بسّط 2(1/(1+sinθ)+1/(1−sinθ))","2(2sec²θ)","−(2(2sec²θ))","(2(2sec²θ))+1")
+    ];
+    private static int G11PrIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11PrBank.Length;
+    private static int G11PrRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11PrPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        var z=G11PrBank[G11PrIndex(p)];int r=G11PrRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر خطوة أو نتيجة البرهان الصحيحة على المجال المشترك: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11PrSolve(string f,IReadOnlyDictionary<string,int> p)=>(G11PrRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11PrVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);int r=G11PrRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
     }
 }
