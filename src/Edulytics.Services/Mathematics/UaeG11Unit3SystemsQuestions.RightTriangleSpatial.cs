@@ -472,7 +472,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
       G11RtSide=G11RtPrefix+"arbitrary_angle_side_rounded",G11RtSolveFamily=G11RtPrefix+"solve_right_triangle_rounded",
       G11RtSpecial=G11RtPrefix+"special_angle_six_exact",G11RtInverse=G11RtPrefix+"inverse_angle_rounded",G11RtArea=G11RtPrefix+"right_triangle_area_perimeter_rounded",
       G11RtTwo=G11RtPrefix+"two_angle_triples",G11RtFive=G11RtPrefix+"remaining_five_ratios",G11RtApprox=G11RtPrefix+"six_ratios_rounded",G11RtOne=G11RtPrefix+"single_ratio_exact_or_rounded",G11RtSpecialInv=G11RtPrefix+"special_angle_from_ratio",G11RtCompare=G11RtPrefix+"special_ratio_comparison",G11RtMulti=G11RtPrefix+"compound_right_triangle",G11RtComplete=G11RtPrefix+"solve_from_varied_givens",G11RtIso=G11RtPrefix+"isosceles_area_perimeter",G11RtSym=G11RtPrefix+"symbolic_right_triangle_system",G11RtMid=G11RtPrefix+"midpoint_two_angles",G11RtExtreme=G11RtPrefix+"extreme_acute_ratio",G11RtVertical=G11RtPrefix+"vertical_observation",G11RtContext=G11RtPrefix+"right_triangle_context_outputs",G11RtAlgebra=G11RtPrefix+"special_triangle_algebra",G11RtMissing=G11RtPrefix+"six_ratios_missing_side",G11RtPair=G11RtPrefix+"two_selected_ratios";
-    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f);
+    private static bool G11RtSupports(string? f)=>f is G11RtSix or G11RtSide or G11RtSolveFamily or G11RtSpecial or G11RtInverse or G11RtArea or G11RtTwo or G11RtFive or G11RtApprox or G11RtOne or G11RtSpecialInv or G11RtCompare or G11RtMulti or G11RtComplete or G11RtIso or G11RtSym or G11RtMid or G11RtExtreme or G11RtVertical or G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair || G11ElSupports(f) || G11SineSupports(f) || G11CosSupports(f) || G11CosReviewSupports(f) || G11AmSupports(f) || G11AmMoreSupports(f) || G11AmFinalSupports(f) || G11GtSupports(f) || G11GtMoreSupports(f) || G11PdSupports(f) || G11SgSupports(f) || G11OgSupports(f) || G11StSupports(f) || G11IvSupports(f) || G11IdSupports(f) || G11PrSupports(f) || G11SdSupports(f);
     private static bool G11RtValid(IReadOnlyDictionary<string,int> p)=>p.Count==4&&p.TryGetValue("a",out int a)&&a is >=2 and <=20
         &&p.TryGetValue("b",out int b)&&b is >=2 and <=20&&p.TryGetValue("m",out int m)&&m is >=0 and <=5&&p.TryGetValue("t",out int t)&&t is >=16 and <=74;
     private static readonly string[] G11RtNames=["sin","cos","tan","csc","sec","cot"];
@@ -491,6 +491,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SdSupports(f))return G11SdPrompt(f,p);
         if(G11PrSupports(f))return G11PrPrompt(f,p);
         if(G11IdSupports(f))return G11IdPrompt(f,p);
         if(G11IvSupports(f))return G11IvPrompt(f,p);
@@ -526,6 +527,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11RtSolve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(G11SdSupports(f))return G11SdSolve(f,p);
         if(G11PrSupports(f))return G11PrSolve(f,p);
         if(G11IdSupports(f))return G11IdSolve(f,p);
         if(G11IvSupports(f))return G11IvSolve(f,p);
@@ -555,6 +557,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static bool G11RtVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
+        if(G11SdSupports(f))return G11SdVerify(f,p,raw);
         if(G11PrSupports(f))return G11PrVerify(f,p,raw);
         if(G11IdSupports(f))return G11IdVerify(f,p,raw);
         if(G11IvSupports(f))return G11IvVerify(f,p,raw);
@@ -2087,6 +2090,191 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool G11PrVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
     {
         var z=G11RtSlots(raw);int r=G11PrRot(p);
+        if(z.Length!=1)return false;
+        for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
+        return false;
+    }
+
+    private const string G11SdPrefix="uae.g11.unified.u10.l03.";
+    private static bool G11SdSupports(string? f)=>f==G11SdPrefix+"proof_step_choice";
+    private static readonly (string Expr,string Answer,string D1,string D2)[] G11SdBank=[
+        ("نموذج تيار i(t)=4sin(75°t). احسب i(1) بدقة مع تفكيك الزاوية.","4((√6+√2)/4) أمبير","0 أمبير","4 أمبير"),
+        ("نموذج تيار i(t)=5sin(195°t). احسب i(1) بدقة مع تفكيك الزاوية.","5(−((√6−√2)/4)) أمبير","0 أمبير","5 أمبير"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: (tan 24° + tan 21°)/(1 − tan 24° tan 21°)","1","0","2"),
+        ("بسّط sin 2x sin 3x−cos 2x cos 3x","−cos 5x","−(−cos 5x)","(−cos 5x)+1"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: cos 105° cos 45° + sin 105° sin 45°","1/2","0","2"),
+        ("بسّط (tan 4x−tan 6x)/(1+tan 4x tan 6x)","−tan 2x","−(−tan 2x)","(−tan 2x)+1"),
+        ("أعد كتابة sin(arctan 1+arcsin x) بدلالة x دون دوال مثلثية، وحدد المجال.","(√(1−x²)+x)/√2؛ −1≤x≤1","x","−((√(1−x²)+x)/√2)"),
+        ("أعد كتابة cos(arcsin 3x+arccos x) بدلالة x دون دوال مثلثية، وحدد المجال.","x√(1−9x²)−3x√(1−x²)؛ |x|≤1/3","x","−(x√(1−9x²)−3x√(1−x²))"),
+        ("أعد كتابة sin(arctan x−arccos(√3/2)) بدلالة x دون دوال مثلثية، وحدد المجال.","(√3 x−1)/(2√(1+x²))؛ x حقيقي","x","−((√3 x−1)/(2√(1+x²)))"),
+        ("بسّط sin(π/2−x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط cos(π/2−x)","sin x","−(sin x)","(sin x)+1"),
+        ("بسّط csc(π/2−x)","sec x","−(sec x)","(sec x)+1"),
+        ("بسّط sin(x+3π/2)","−cos x","−(−cos x)","(−cos x)+1"),
+        ("بسّط tan(x−π)","tan x","−(tan x)","(tan x)+1"),
+        ("بسّط cos(2π−x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط sin(x+π/2)","cos x","−(cos x)","(cos x)+1"),
+        ("بعد التبسيط: cos(π/3+x)+cos(π/3−x)=√3/2","cos x=√3/2","sin x=2","cos x=2"),
+        ("بعد التبسيط: cos(x+π)+sin(x−π)=0","cos x+sin x=0","sin x=2","cos x=2"),
+        ("وسّع 3sin(x+-90°) إلى دالتي الجيب وجيب التمام.","3[0 sin x + −(1) cos x]","3sin x","3(sin x+1)"),
+        ("اجمع y₁=8sin(x+45°) وy₂=8sin(x+225°). صف التداخل وارسم.","0 (تداخل هدام)","مجموع السعتين دون مراعاة الطور","موجة ذات تردد مضاعف"),
+        ("متوسط درجتي الحرارة الدورية f=30sin x+54 وg=26sin x+34: اكتب المتوسط وفسّر.","28sin x+44؛ متوسط النموذجين عند كل x.","56sin x+88","2sin x+10"),
+        ("نموذج تيار i(t)=24sin(165°t). احسب i(1) بدقة مع تفكيك الزاوية.","24((√6−√2)/4) أمبير","0 أمبير","24 أمبير"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: (tan 53° − tan 23°)/(1 + tan 53° tan 23°)","√3/3","0","2"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: cos 75° cos 15° + sin 75° sin 15°","1/2","0","2"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: sin 30° cos 60° + cos 30° sin 60°","1","0","2"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: sin 75° cos 30° − cos 75° sin 30°","√2/2","0","2"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: cos 35° cos 25° − sin 35° sin 25°","1/2","0","2"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: (tan 28° + tan 17°)/(1 − tan 28° tan 17°)","1","0","2"),
+        ("بسّط (tan 3x−tan x)/(1+tan 3x tan x)","tan 2x","−(tan 2x)","(tan 2x)+1"),
+        ("بسّط cos π cos x+sin π sin x","−cos x","−(−cos x)","(−cos x)+1"),
+        ("بسّط sin 2y cos y+cos 2y sin y","sin 3y","−(sin 3y)","(sin 3y)+1"),
+        ("بسّط cos 3x sin x−sin 3x cos x","−sin 2x","−(−sin 2x)","(−sin 2x)+1"),
+        ("بسّط cos x cos 3x+sin x sin 3x","cos 2x","−(cos 2x)","(cos 2x)+1"),
+        ("بسّط (tan 4x+tan x)/(tan 4x tan x−1)","−tan 5x","−(−tan 5x)","(−tan 5x)+1"),
+        ("بسّط 5cos(x+π/2)","−5sin x","−(−5sin x)","(−5sin x)+1"),
+        ("أعد كتابة sin(arcsin x+arccos x) بدلالة x دون دوال مثلثية، وحدد المجال.","1؛ |x|≤1","x","−(1)"),
+        ("أعد كتابة cos(arcsin x+arccos(3x)) بدلالة x دون دوال مثلثية، وحدد المجال.","3x√(1−x²)−x√(1−9x²)؛ |x|≤1/3","x","−(3x√(1−x²)−x√(1−9x²))"),
+        ("أعد كتابة cos(arcsin x−arctan 1) بدلالة x دون دوال مثلثية، وحدد المجال.","(√(1−x²)+x)/√2؛ |x|≤1","x","−((√(1−x²)+x)/√2)"),
+        ("أعد كتابة sin(arcsin(1/2)−arctan x) بدلالة x دون دوال مثلثية، وحدد المجال.","(1−√3 x)/(2√(1+x²))؛ x حقيقي","x","−((1−√3 x)/(2√(1+x²)))"),
+        ("أعد كتابة cos(arctan 1−arccos x) بدلالة x دون دوال مثلثية، وحدد المجال.","(x+√(1−x²))/√2؛ |x|≤1","x","−((x+√(1−x²))/√2)"),
+        ("أعد كتابة tan(arccos x+arctan x) بدلالة x دون دوال مثلثية، وحدد المجال.","(√(1−x²)+x²)/(x−x√(1−x²))؛ |x|≤1 وx≠0","x","−((√(1−x²)+x²)/(x−x√(1−x²)))"),
+        ("أعد كتابة tan(arcsin(√2/2)−arccos x) بدلالة x دون دوال مثلثية، وحدد المجال.","(x−√(1−x²))/(x+√(1−x²))؛ |x|≤1 وx≠−√2/2","x","−((x−√(1−x²))/(x+√(1−x²)))"),
+        ("أعد كتابة tan(arcsin x+π/4) بدلالة x دون دوال مثلثية، وحدد المجال.","(x+√(1−x²))/(√(1−x²)−x)؛ |x|≤1 وx≠√2/2","x","−((x+√(1−x²))/(√(1−x²)−x))"),
+        ("بسّط tan(π/2−x)","cot x","−(cot x)","(cot x)+1"),
+        ("بسّط sec(π/2−x)","csc x","−(csc x)","(csc x)+1"),
+        ("بسّط cot(π/2−x)","tan x","−(tan x)","(tan x)+1"),
+        ("بسّط cos(π−x)","−cos x","−(−cos x)","(−cos x)+1"),
+        ("بسّط cos(4π+x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط sin(π−x)","sin x","−(sin x)","(sin x)+1"),
+        ("بسّط sin(90°+x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط cos(270°−x)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("بعد التبسيط: cos(π/2+x)+sin(π/2+x)=0","cos x−sin x=0","sin x=2","cos x=2"),
+        ("بعد التبسيط: cos(π+x)+cos(π+x)=−1","cos x=1/2","sin x=2","cos x=2"),
+        ("بعد التبسيط: cos(π/6+x)−sin(π/3+x)=0","−sin x=0","sin x=2","cos x=2"),
+        ("بعد التبسيط: sin(π/6+x)+sin(π/6−x)=−1/2","cos x=−1/2","sin x=2","cos x=2"),
+        ("بعد التبسيط: sin(3π/2+x)+sin(3π/2+x)=0","cos x=0","sin x=2","cos x=2"),
+        ("بعد التبسيط: tan(π+x)+tan(π+x)=−2","tan x=−1","sin x=2","cos x=2"),
+        ("بسّط tan x−tan y","sin(x−y)/(cos x cos y)","−(sin(x−y)/(cos x cos y))","(sin(x−y)/(cos x cos y))+1"),
+        ("بسّط cot a−tan b","cos(a+b)/(sin a cos b)","−(cos(a+b)/(sin a cos b))","(cos(a+b)/(sin a cos b))+1"),
+        ("بسّط (tan u−tan v)/(tan u+tan v)","sin(u−v)/sin(u+v)","−(sin(u−v)/sin(u+v))","(sin(u−v)/sin(u+v))+1"),
+        ("بسّط sin(a+b)+sin(a−b)","2sin a cos b","−(2sin a cos b)","(2sin a cos b)+1"),
+        ("بسّط cos(x+y) إذا x+y+z=π","−cos z","−(−cos z)","(−cos z)+1"),
+        ("بسّط sin z إذا x+y+z=π","sin x cos y+cos x sin y","−(sin x cos y+cos x sin y)","(sin x cos y+cos x sin y)+1"),
+        ("بسّط tan x+tan y+tan z إذا x+y+z=π","tan x tan y tan z","−(tan x tan y tan z)","(tan x tan y tan z)+1"),
+        ("ارسم ثم أثبت تبسيط (sin(x+4π)+sin(x−4π))/2","sin x","0","−1"),
+        ("ارسم ثم أثبت تبسيط cos²(x+π/4)+cos²(x−π/4)","1","0","−1"),
+        ("أوجد خارج القسمة للدالة sin x عند زيادة h ثم قارن رسومه لـ h=1,0.5,0.1. ما النهاية عند h→0؟","sin x(cos h−1)/h+cos x sin h/h؛ النهاية cos x.","sin x","−cos x"),
+        ("أثبت m=tan θ لمستقيم غير رأسي، واستنتج زاوية الميل بين مستقيمين m₁=1/√3 وm₂=1.","tan(θ₂−θ₁)=(m₂−m₁)/(1+m₁m₂)؛ الفرق 15°.","45°","75°"),
+        ("بسّط tan(a+b)","(tan a+tan b)/(1−tan a tan b)","−((tan a+tan b)/(1−tan a tan b))","((tan a+tan b)/(1−tan a tan b))+1"),
+        ("بسّط tan(a−b)","(tan a−tan b)/(1+tan a tan b)","−((tan a−tan b)/(1+tan a tan b))","((tan a−tan b)/(1+tan a tan b))+1"),
+        ("بسّط sin(a+b)","sin a cos b+cos a sin b","−(sin a cos b+cos a sin b)","(sin a cos b+cos a sin b)+1"),
+        ("بسّط sin(a−b)","sin a cos b−cos a sin b","−(sin a cos b−cos a sin b)","(sin a cos b−cos a sin b)+1"),
+        ("بسّط sin(x+y+z)","(sin x cos y+cos x sin y)cos z+(cos x cos y−sin x sin y)sin z","−((sin x cos y+cos x sin y)cos z+(cos x cos y−sin x sin y)sin z)","((sin x cos y+cos x sin y)cos z+(cos x cos y−sin x sin y)sin z)+1"),
+        ("بعد التبسيط: sin 4x cos 2x=cos 4x sin 2x","sin 2x=0","sin x=2","cos x=2"),
+        ("بسّط (sin(x+h)−sin x)/h","sin x(cos h−1)/h+cos x sin h/h","−(sin x(cos h−1)/h+cos x sin h/h)","(sin x(cos h−1)/h+cos x sin h/h)+1"),
+        ("بسّط (cos(x+h)−cos x)/h","cos x(cos h−1)/h−sin x sin h/h","−(cos x(cos h−1)/h−sin x sin h/h)","(cos x(cos h−1)/h−sin x sin h/h)+1"),
+        ("بسّط tan(x+π)","tan x","−(tan x)","(tan x)+1"),
+        ("بسّط cos x/(1−sin²x)","sec x","−(sec x)","(sec x)+1"),
+        ("بسّط sec x/sin x−sin x/cos x","cot x","−(cot x)","(cot x)+1"),
+        ("احسب arcsin(−1/2) في المجال الرئيسي.","−π/6","0","π/2"),
+        ("احسب arctan(1) في المجال الرئيسي.","π/4","0","π/2"),
+        ("احسب tan(arcsin(5/13)) في المجال الرئيسي.","5/12","0","π/2"),
+        ("رصيد 2000 بفائدة اسمية 3% مركبة ربعياً؛ صيغة A(t)","2000(1+0.03/4)^(4t)","2000(1+0.03)^t","2000+60t"),
+        ("بسّط cos x(cot²x+1)/csc x","cot x","−(cot x)","(cot x)+1"),
+        ("قارن زاوية نقطة على دائرة الوحدة وإحداثيها الأفقي.","x=cos θ","لا يتغير الرسم","تتضاعف السعة"),
+        ("قارن cos(π−θ) وcos θ عند تدوير النقطة.","cos(π−θ)=−cos θ","لا يتغير الرسم","تتضاعف السعة"),
+        ("بدّل π−θ إلى π+θ.","cos(π+θ)=−cos θ","لا يتغير الرسم","تتضاعف السعة"),
+        ("حوّل رسم sin x إلى cos x.","إزاحة π/2 يساراً","لا يتغير الرسم","تتضاعف السعة"),
+        ("حوّل cos(x−π) إلى sin x.","إزاحة π/2 يساراً","لا يتغير الرسم","تتضاعف السعة"),
+        ("ما أثر الانعكاس الرأسي لجيب التمام؟","−cos x=cos(x+π)","لا يتغير الرسم","تتضاعف السعة"),
+        ("بسّط cos(90°−x)","sin x","−(sin x)","(sin x)+1"),
+        ("بسّط cos(3π/2−x)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("بسّط cos x","−sin(x−π/2)","−(−sin(x−π/2))","(−sin(x−π/2))+1"),
+        ("بسّط cot x","−tan(x+90°)","−(−tan(x+90°))","(−tan(x+90°))+1"),
+        ("بسّط sec x","−sec(x−180°)","−(−sec(x−180°))","(−sec(x−180°))+1"),
+        ("بسّط csc x","−sec(x+π/2)","−(−sec(x+π/2))","(−sec(x+π/2))+1"),
+        ("أوجد a الموجب بحيث sin(ax)=2sin x cos x","a=2","a=3","a=4"),
+        ("أوجد a الموجب بحيث cos(4ax)=cos²x−sin²x","a=1/2","a=3","a=4"),
+        ("أوجد a الموجب بحيث a sin²x=1−cos 2x","a=2","a=3","a=4"),
+        ("أوجد a الموجب بحيث 1+cos(6ax)=2cos²x","a=1/3","a=3","a=4"),
+        ("نموذج تيار i(t)=6sin(75°t). احسب i(1) بدقة مع تفكيك الزاوية.","6((√6+√2)/4) أمبير","0 أمبير","6 أمبير"),
+        ("بسّط cos(90°−x)","sin x","−(sin x)","(sin x)+1"),
+        ("بسّط sin(x+π/2)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط sin(90°−x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط cos(90°+x)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("sec(255°)","1/(−((√6−√2)/4))","0","غير معرّف"),
+        ("csc(5/12π)","1/((√6+√2)/4)","0","غير معرّف"),
+        ("cot(13/12π)","1/(2−√3)","0","غير معرّف"),
+        ("اجمع y₁=12sin(x+30°) وy₂=12sin(x+210°). صف التداخل وارسم.","0 (تداخل هدام)","مجموع السعتين دون مراعاة الطور","موجة ذات تردد مضاعف"),
+        ("بسّط sin(90°+x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط cos(3π/2−x)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("بسّط tan(x+π/2)","−cot x","−(−cot x)","(−cot x)+1"),
+        ("بسّط sin(x+π)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("بسّط cos(π/2+x)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("بسّط cos(60°+x)","sin(30°−x)","−(sin(30°−x))","(sin(30°−x))+1"),
+        ("بسّط cos(180°+x)","−cos x","−(−cos x)","(−cos x)+1"),
+        ("بسّط tan(x+45°)","(tan x+1)/(1−tan x)","−((tan x+1)/(1−tan x))","((tan x+1)/(1−tan x))+1"),
+        ("نموذج تيار i(t)=3sin(105°t). احسب i(1) بدقة مع تفكيك الزاوية.","3((√6+√2)/4) أمبير","0 أمبير","3 أمبير"),
+        ("متوسط درجتي الحرارة الدورية f=30sin x+54 وg=26sin x+34: اكتب المتوسط وفسّر.","28sin x+44؛ متوسط النموذجين عند كل x.","56sin x+88","2sin x+10"),
+        ("بسّط (sin a+tan b cos a)/(cos a−tan b sin a)","tan(a+b)","−(tan(a+b))","(tan(a+b))+1"),
+        ("زاوية مركبة من مثلثين قائمين؛ a=30° وb=45°. أوجد sin(a+b) وcos(a+b) والزاوية؛ هل المثلث قائم؟","(√6+√2)/4؛ (√6−√2)/4؛ 75°؛ ليست هذه الزاوية قائمة.","90°","15°"),
+        ("في نموذج منشور n=sin((a+b)/2)/sin(b/2)، إذا b=60° فأعد الكتابة بدلالة a/2، ثم احسب عند a=30°.","n=√3 sin(a/2)+cos(a/2)؛ n=√2.","2","1"),
+        ("قارن sin(a+b) مع sin a+sin b عند a=30° وb=60°، ثم ارسم عند b=a−15°. هل cos(a+b)=cos a+cos b؟","1 مقابل (1+√3)/2؛ ليست متطابقة. كذلك cos(0+0)=1 لا يساوي 2.","متطابقتان","المجموع يساوي صفرًا"),
+        ("بسّط (tan a+tan b)/(sec a sec b)","sin(a+b)","−(sin(a+b))","(sin(a+b))+1"),
+        ("بسّط (1−tan a tan b)/(sec a sec b)","cos(a+b)","−(cos(a+b))","(cos(a+b))+1"),
+        ("بسّط sec a sec b/(1+tan a tan b)","sec(a−b)","−(sec(a−b))","(sec(a−b))+1"),
+        ("بسّط sin(a+b)sin(a−b)","sin²a−sin²b","−(sin²a−sin²b)","(sin²a−sin²b)+1"),
+        ("بسّط sin(π/3−x)cos(π/3+x)−cos(π/3−x)sin(π/3+x)","−sin 2x","−(−sin 2x)","(−sin 2x)+1"),
+        ("بسّط cot(a+b)","(cot a cot b−1)/(cot a+cot b)","−((cot a cot b−1)/(cot a+cot b))","((cot a cot b−1)/(cot a+cot b))+1"),
+        ("اجمع y₁=5sin(x+15°) وy₂=5sin(x+15°). صف التداخل وارسم.","10sin(x+15°) (تداخل بناء)","مجموع السعتين دون مراعاة الطور","موجة ذات تردد مضاعف"),
+        ("أوجد مربع المسافة بين نقطتين على دائرة الوحدة زاويتاهما a,b بدلالة فرق الزاويتين.","2−2cos(a−b)","2+2cos(a−b)","cos(a+b)"),
+        ("بسّط tan A+tan B+tan C لمثلث ذي ظلال معرفة","tan A tan B tan C","−(tan A tan B tan C)","(tan A tan B tan C)+1"),
+        ("متوسط سبعة أعداد 2 ومجموع ثلاثة منها −8؛ مجموع الباقية؟","22","6","14"),
+        ("متتابعة تبدأ 3،8؛ كل حد تالٍ ضعف السابق مضافاً إليه الأسبق. أوجد الحد السادس.","268","191","111"),
+        ("12 أصفر و8 أخضر؛ احتمال أصفر ثم أخضر دون إرجاع","24/95","6/25","12/19"),
+        ("بسّط sin x/tan x+cos x/cot x","cos x+sin x","−(cos x+sin x)","(cos x+sin x)+1"),
+        ("بسّط sec x(sec x−cos x)","tan²x","−(tan²x)","(tan²x)+1"),
+        ("بسّط sin x csc x−cos²x","sin²x","−(sin²x)","(sin²x)+1"),
+        ("بسّط cos²x sec x csc x","cot x","−(cot x)","(cot x)+1"),
+        ("بسّط cos x+sin x tan x","sec x","−(sec x)","(sec x)+1"),
+        ("cot(15°)","1/(2−√3)","0","غير معرّف"),
+        ("بسّط cos30° cos x+sin30° sin x","sin60° cos x+cos60° sin x","−(sin60° cos x+cos60° sin x)","(sin60° cos x+cos60° sin x)+1"),
+        ("بسّط sin(x+π/2)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط cos(x+π)","−cos x","−(−cos x)","(−cos x)+1"),
+        ("بسّط tan(x−π)","tan x","−(tan x)","(tan x)+1"),
+        ("بسّط cos(π/2−x)","sin x","−(sin x)","(sin x)+1"),
+        ("بسّط sin 2x cos x+cos 2x sin x","sin 3x","−(sin 3x)","(sin 3x)+1"),
+        ("بسّط cos 2x cos x−sin 2x sin x","cos 3x","−(cos 3x)","(cos 3x)+1"),
+        ("بسّط sin(x+π)+sin x","0","1","2"),
+        ("بسّط cos(x+π/2)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("اجمع y₁=7sin(x+60°) وy₂=7sin(x+240°). صف التداخل وارسم.","0 (تداخل هدام)","مجموع السعتين دون مراعاة الطور","موجة ذات تردد مضاعف"),
+        ("بسّط sin(π/2+x)","cos x","−(cos x)","(cos x)+1"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: (tan 37° + tan 8°)/(1 − tan 37° tan 8°)","1","0","2"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: cos 75° cos 30° + sin 75° sin 30°","√2/2","0","2"),
+        ("بسّط sin(90°+x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط cos(180°−x)","−cos x","−(−cos x)","(−cos x)+1"),
+        ("بسّط tan(x+π)","tan x","−(tan x)","(tan x)+1"),
+        ("بسّط sin(π/2−x)","cos x","−(cos x)","(cos x)+1"),
+        ("بسّط cos(x+π/2)","−sin x","−(−sin x)","(−sin x)+1"),
+        ("أكمل صيغة sin(a+b).","sin a cos b+cos a sin b","sin a+sin b","sin a cos b−cos a sin b"),
+        ("حدّد القانون المناسب لحساب sin(a−b).","قانون فرق الجيب","قانون ضعف الزاوية","قانون فيثاغورس"),
+        ("حدّد القانون المناسب لحساب sin(a−b).","قانون فرق الجيب","قانون ضعف الزاوية","قانون فيثاغورس"),
+        ("حدّد القانون المناسب لحساب sin(a−b).","قانون فرق الجيب","قانون ضعف الزاوية","قانون فيثاغورس"),
+        ("بسّط sin(x+π/2)","cos x","−(cos x)","(cos x)+1"),
+        ("حوّل إلى نسبة واحدة ثم احسب القيمة الدقيقة: (tan 40° + tan 5°)/(1 − tan 40° tan 5°)","1","0","2")
+    ];
+    private static int G11SdIndex(IReadOnlyDictionary<string,int> p)=>(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11SdBank.Length;
+    private static int G11SdRot(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
+    private static string G11SdPrompt(string f,IReadOnlyDictionary<string,int> p)
+    {
+        var z=G11SdBank[G11SdIndex(p)];int r=G11SdRot(p);var v=new[]{z.Answer,z.D1,z.D2};
+        return $"اختر خطوة أو نتيجة البرهان الصحيحة على المجال المشترك: {z.Expr}؛ 1: {v[(3-r)%3]}؛ 2: {v[(4-r)%3]}؛ 3: {v[(5-r)%3]}. أدخل رقم الاختيار.";
+    }
+    private static string G11SdSolve(string f,IReadOnlyDictionary<string,int> p)=>(G11SdRot(p)+1).ToString(CultureInfo.InvariantCulture);
+    private static bool G11SdVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);int r=G11SdRot(p);
         if(z.Length!=1)return false;
         for(int i=1;i<=3;i++)if(UaeG10TrigScalar.Matches(i,1,z[0]))return (i-1+3-r)%3==0;
         return false;
