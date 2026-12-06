@@ -67,7 +67,9 @@ public sealed class UaeG11UnifiedOptimizationTests
         var p=P(m:1,u:1,v:2);
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"nonlinear_extrema",p,"-7,65/8,-1,3,1/4,-63/16"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"nonlinear_extrema",p,"-7,8,-1,3,0,-4"));
-        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"nonlinear_extrema",P(m:1,u:1,v:2,mode:1),"-65/8,7,1/4,-63/16,1,3"));
+        // Reverse objective is -x+2y, so (1,3) gives 5, not 7.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+"nonlinear_extrema",P(m:1,u:1,v:2,mode:1),"-65/8,5,1/4,-63/16,1,3"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"nonlinear_extrema",P(m:1,u:1,v:2,mode:1),"-65/8,7,1/4,-63/16,1,3"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"nonlinear_extrema",P(m:1,u:2,v:2),"0,0,0,0,0,0"));
     }
 

@@ -21,10 +21,14 @@ public sealed class UaeG11UnifiedSpecialFunctionsTests
     [InlineData("piecewise_rule",3,0,"0,-8;(-∞,-4];1/4,5/4;[-2,4];3,6;(6,∞)")]
     [InlineData("floor_profile",0,0,"-8,2,0")]
     [InlineData("floor_profile",1,0,"-5,1,0")]
-    [InlineData("floor_profile",2,0,"-8,2,0")]
-    [InlineData("floor_profile",3,0,"-5,1,0")]
-    [InlineData("absolute_floor",0,0,"-4,1,0")]
-    [InlineData("absolute_floor",1,0,"6,2,0")]
+    // At x=-5/6: floor(3x+4)-5=-4; 2floor(x/2+4)=6.
+    // The corresponding ranges are Z and 2Z; both have residue zero.
+    [InlineData("floor_profile",2,0,"-4,1,0")]
+    [InlineData("floor_profile",3,0,"6,2,0")]
+    // |floor(x/2)|=1 and |floor(3x)|=3 at x=-5/6.
+    // Both ranges have minimum zero and consecutive difference one.
+    [InlineData("absolute_floor",0,0,"1,0,1")]
+    [InlineData("absolute_floor",1,0,"3,0,1")]
     [InlineData("absolute_profile",0,0,"0,5;-6,6;[5,∞)")]
     [InlineData("absolute_profile",1,0,"-4/3,5;-6,6;[5,∞)")]
     [InlineData("absolute_profile",2,0,"-4/3,5;6,-6;(-∞,5]")]
@@ -47,6 +51,15 @@ public sealed class UaeG11UnifiedSpecialFunctionsTests
     {
         Assert.True(ExactSkillContractQuestionEngine.Verify(Prefix+family,P(mode,op),expected));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+family,P(mode,op),"999999"));
+    }
+    [Theory]
+    [InlineData("floor_profile",2,"-8,2,0")]
+    [InlineData("floor_profile",3,"-5,1,0")]
+    [InlineData("absolute_floor",0,"-4,1,0")]
+    [InlineData("absolute_floor",1,"6,2,0")]
+    public void RejectsMathematicallyIncorrectLegacyGoldens(string family,int mode,string incorrect)
+    {
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+family,P(mode),incorrect));
     }
     [Fact]
     public void BoundariesAndArabicDigits()

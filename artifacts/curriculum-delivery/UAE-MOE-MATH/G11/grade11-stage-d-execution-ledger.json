@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-06T17:10:14.714342+00:00",
+  "updatedAtUtc": "2026-12-06T20:25:00Z",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -190,7 +190,8 @@
     47672263356,
     47675221154,
     47675933622,
-    47676716972
+    47676716972,
+    47677474764
   ],
   "lessons": [
     {
@@ -5054,6 +5055,29 @@
         146168098489,
         146168098508
       ]
+    },
+    {
+      "candidateSha": "2d6d91fea5f42b1664c7a4ae3e80f369e0527ca2",
+      "runId": 47677474764,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1829,
+        "failed": 120,
+        "total": 1949
+      },
+      "relatedRegressions": {
+        "passed": 15020,
+        "failed": 149,
+        "total": 15169
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        146170518922,
+        146170519070,
+        146170519553
+      ]
     }
   ],
   "latestRepair": {
@@ -5061,7 +5085,11 @@
     "retest": "REQUIRED",
     "sourceDenominatorChanged": false,
     "gradingCriteriaChanged": false,
-    "precedingLessonRepair": "G11-005 37 examples; pending compiled runtime verification"
+    "precedingLessonRepair": "G11-005 37 examples; pending compiled runtime verification",
+    "binomialExactFractionCommit": "146829235599c77a4adbadafd179edc6158ae1ab",
+    "binomialRunId": 47698152098,
+    "binomialValidation": "IN_PROGRESS",
+    "goldenFixtureCorrection": "4 floor/absolute-floor fixtures and 1 reversed objective value independently recalculated; legacy incorrect answers explicitly rejected; CI pending"
   },
   "ownerAcademicApproval": {
     "status": "OWNER_ACADEMIC_APPROVAL_DECLARED",
