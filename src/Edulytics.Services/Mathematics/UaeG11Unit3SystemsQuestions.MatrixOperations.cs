@@ -67,7 +67,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(!MatrixOpsSupports(f)||!OpsRead(p,out var d)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         string normalized=Normalize(raw).Trim();
         if(f==MatrixOpsPrefix+"matrix_linear_combination"&&d.Cols!=d.OtherCols)
-            return normalized.Equals("undefined",StringComparison.OrdinalIgnoreCase)||normalized=="غير معرفة"||normalized=="غير معرّفة"||normalized=="مستحيلة";
+            return IsUndefinedMatrixAnswer(normalized);
         var q=normalized.Trim('(',')','[',']').Split(',');
         if(f==MatrixOpsPrefix+"matrix_operation_defined")
             return q.Length==3&&q.All(v=>Eq(v,d.Cols==d.OtherCols?1:0));

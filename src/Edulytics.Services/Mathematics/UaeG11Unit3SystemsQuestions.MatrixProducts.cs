@@ -100,11 +100,17 @@ internal static partial class UaeG11Unit3SystemsQuestions
         return string.Join(",",Enumerable.Range(0,s.Length).SelectMany(i=>Enumerable.Range(0,s.Length)
             .Select(j=>N(d.Den*((i+j)%2==0?1L:-1L)*ProductDet(ProductMinor(s,j,i)),det))));
     }
+    private static bool IsUndefinedMatrixAnswer(string raw)
+    {
+        var normalized=Normalize(raw);
+        return normalized is "غيرمعرف" or "غيرمعرّف" or "غيرمعرفة" or "غيرمعرّفة" or "مستحيلة"
+            || normalized.Equals("undefined",StringComparison.OrdinalIgnoreCase);
+    }
     private static bool VerifyMatrixProduct(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
         if(!MatrixProductSupports(f)||!ProductRead(p,out var d,f==MatrixProductPrefix+"matrix_product_dimensions"?10:4)||string.IsNullOrWhiteSpace(raw)||raw.Length>2048)return false;
         var normalized=Normalize(raw).Trim();
-        bool undef=normalized is "غير معرف" or "غير معرّف" or "غير معرفة" || normalized.Equals("undefined",StringComparison.OrdinalIgnoreCase);
+        bool undef=IsUndefinedMatrixAnswer(normalized);
         var q=normalized.Trim('(',')','[',']').Split(',');
         if(f==MatrixProductPrefix+"matrix_product_dimensions")
             return d.K!=d.P?undef:q.Length==2&&Eq(q[0],d.M)&&Eq(q[1],d.N);

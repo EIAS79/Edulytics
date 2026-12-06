@@ -319,7 +319,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         }
         if(f==MatrixProductPrefix+"matrix_expression")
         {
-            if(d.Mode==1)return Normalize(raw).Trim() is "غير معرف" or "غير معرفة" or "غير معرّف" || Normalize(raw).Trim().Equals("undefined",StringComparison.OrdinalIgnoreCase);
+            if(d.Mode==1)return IsUndefinedMatrixAnswer(raw);
             if(q.Length!=d.M*d.N)return false;
             var a=TaskExprA(d);var b=TaskExprB(d);var c=TaskExprC(d);
             for(int i=0;i<d.M;i++)for(int j=0;j<d.N;j++)
@@ -374,7 +374,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             return q.Length==1&&Eq(q[0],choose*ReviewFactorial(n-k));
         }
         // Six unisolvent points independently determine a bivariate quadratic, including rectangular and chained products.
-        if(d.Mode==1)return Normalize(raw).Trim() is "غير معرف" or "غير معرفة" or "غير معرّف" || Normalize(raw).Trim().Equals("undefined",StringComparison.OrdinalIgnoreCase);
+        if(d.Mode==1)return IsUndefinedMatrixAnswer(raw);
         var left=TaskSymbolicA(d);var rightM=TaskSymbolicB(d);
         int rows=left.Length,cols=d.Mode==3?1:rightM[0].Length;
         if(q.Length!=6*rows*cols)return false;
