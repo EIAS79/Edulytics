@@ -1,0 +1,2892 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:03",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 176,
+      "count": 7,
+      "printedStart": 163,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-112",
+  "title": "الاحتمالات الهندسية",
+  "sections": [
+    {
+      "title": "نموذج الاختيار المنتظم",
+      "explanation": "الاحتمال الهندسي يستخدم القياس النسبي عندما تكون كل المواضع متساوية الكثافة؛ لا تفترض ذلك في الواقع دون تصريح.",
+      "example": "النتيجة بين 0 و1."
+    },
+    {
+      "title": "الطول",
+      "explanation": "إذا اختيرت نقطة بانتظام على قطعة، تكون النسبة طول الجزء المطلوب إلى الطول الكلي.",
+      "example": "5 من 20 يعطي 1/4."
+    },
+    {
+      "title": "الزمن",
+      "explanation": "الانتظار أو موضع القطع يمكن تمثيله بفترة عددية مستمرة.",
+      "example": "انتظار أقل من 3 من 12 دقيقة: 1/4."
+    },
+    {
+      "title": "المساحة",
+      "explanation": "الاختيار المنتظم داخل منطقة يجعل الاحتمال نسبة المساحات؛ الأجزاء المستبعدة تطرح.",
+      "example": "مستطيل 10×8، جزء 4×5: 1/4."
+    },
+    {
+      "title": "الحلقات",
+      "explanation": "لدوائر متحدة المركز، استخدم مربعات أنصاف الأقطار، لا الأطوال.",
+      "example": "حلقة 2 إلى 4 في قرص نصف قطره 4: 3/4."
+    },
+    {
+      "title": "القطاعات",
+      "explanation": "مساحة القطاع تتناسب مع زاويته المركزية، إذا كان نصف القطر نفسه.",
+      "example": "72° يعطي 1/5."
+    },
+    {
+      "title": "المتمم والاتحاد",
+      "explanation": "اطرح من الواحد للمتمم؛ اجمع المناطق غير المتداخلة أو اطرح التقاطع.",
+      "example": "إذا P(E)=0.3 فمتممه 0.7."
+    },
+    {
+      "title": "نماذج متعددة الأبعاد",
+      "explanation": "الحجم النسبي يصلح للاختيار المنتظم في مجسم؛ ولزمنين مستقلين منتظمين يمكن استخدام مساحة مستطيل الإمكانات.",
+      "example": "منطقتان حجماهما 20 و80: احتمال الأولى 1/5."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 176,
+      "printedPage": 163,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام على JM حيث JK=4، KL=6، LM=6. ما احتمال وقوعها على KL؟",
+      "answer": "3/8",
+      "steps": [
+        "القياس المفضل 6 والقياس الكلي 16.",
+        "P=6/16=3/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1a",
+      "physicalPage": 176,
+      "printedPage": 163,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام على JM حيث JK=4، KL=6، LM=6. ما احتمال وقوعها على LM؟",
+      "answer": "3/8",
+      "steps": [
+        "القياس المفضل 6 والقياس الكلي 16.",
+        "P=6/16=3/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1b",
+      "physicalPage": 176,
+      "printedPage": 163,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام على JM حيث JK=4، KL=6، LM=6. ما احتمال وقوعها على KM؟",
+      "answer": "3/4",
+      "steps": [
+        "القياس المفضل 12 والقياس الكلي 16.",
+        "P=12/16=3/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 177,
+      "printedPage": 164,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "حافلة تصل كل 20 دقيقة؛ إذا كان وصول الراكب منتظماً على الفترة، ما احتمال انتظاره 8 دقائق أو أكثر؟",
+      "answer": "3/5",
+      "steps": [
+        "القياس المفضل 12 والقياس الكلي 20.",
+        "P=12/20=3/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2a",
+      "physicalPage": 177,
+      "printedPage": 164,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في نموذج محتوى إناء موزع بانتظام بين 0 و10 لتر، ما احتمال أن يكون أقل من 3 لتر؟",
+      "answer": "3/10",
+      "steps": [
+        "القياس المفضل 3 والقياس الكلي 10.",
+        "P=3/10=3/10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2b",
+      "physicalPage": 177,
+      "printedPage": 164,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في النموذج نفسه، ما احتمال أن يكون المحتوى بين 3 و5 لتر؟",
+      "answer": "1/5",
+      "steps": [
+        "القياس المفضل 2 والقياس الكلي 10.",
+        "P=2/10=1/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام في قرص نصف قطره 6. ما احتمال أن تكون المسافة عن المركز بين 0 و2؟",
+      "answer": "1/9",
+      "steps": [
+        "المساحة المفضلة π(2²−0²)؛ الكلية π6².",
+        "النسبة 1/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3a",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام في قرص نصف قطره 6. ما احتمال أن تكون المسافة عن المركز بين 4 و6؟",
+      "answer": "5/9",
+      "steps": [
+        "المساحة المفضلة π(6²−4²)؛ الكلية π6².",
+        "النسبة 5/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3b",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام في قرص نصف قطره 6. ما احتمال أن تكون المسافة عن المركز بين 2 و4؟",
+      "answer": "1/3",
+      "steps": [
+        "المساحة المفضلة π(4²−2²)؛ الكلية π6².",
+        "النسبة 1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4a",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص عادل الاتجاهات؛ ما احتمال حدث مجموع زوايا قطاعاته 50°؟",
+      "answer": "5/36",
+      "steps": [
+        "القياس المفضل 50 والقياس الكلي 360.",
+        "P=50/360=5/36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4b",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص عادل الاتجاهات؛ ما احتمال حدث مجموع زوايا قطاعاته 100°؟",
+      "answer": "5/18",
+      "steps": [
+        "القياس المفضل 100 والقياس الكلي 360.",
+        "P=100/360=5/18."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4c",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص عادل الاتجاهات؛ ما احتمال حدث مجموع زوايا قطاعاته 220°؟",
+      "answer": "11/18",
+      "steps": [
+        "القياس المفضل 220 والقياس الكلي 360.",
+        "P=220/360=11/18."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4a",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص عادل الاتجاهات؛ ما احتمال حدث مجموع زوايا قطاعاته 80°؟",
+      "answer": "2/9",
+      "steps": [
+        "القياس المفضل 80 والقياس الكلي 360.",
+        "P=80/360=2/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4b",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص عادل الاتجاهات؛ ما احتمال حدث مجموع زوايا قطاعاته 290°؟",
+      "answer": "29/36",
+      "steps": [
+        "القياس المفضل 290 والقياس الكلي 360.",
+        "P=290/360=29/36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "على AD حيث AB=4، BC=6، CD=2، اختر نقطة بانتظام. ما P(BD)؟",
+      "answer": "2/3",
+      "steps": [
+        "القياس المفضل 8 والقياس الكلي 12.",
+        "P=8/12=2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في القطعة السابقة ما P(BC)؟",
+      "answer": "1/2",
+      "steps": [
+        "القياس المفضل 6 والقياس الكلي 12.",
+        "P=6/12=1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "وزعت 45 بطاقة فيها بطاقة مميزة على أربعة لاعبين، 10 لكل لاعب، والباقي في كومة. إذا لم يحصل اللاعب الأول عليها، جد احتمال وجودها مع لاعب ثان محدد، أو في الكومة.",
+      "answer": "2/7؛ 1/7",
+      "steps": [
+        "بعد استبعاد يد اللاعب الأول بقي 35 موضعاً متساوياً.",
+        "10/35 و5/35."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام في قرص نصف قطره 10. ما احتمال أن تكون المسافة عن المركز بين 0 و1؟",
+      "answer": "1/100",
+      "steps": [
+        "المساحة المفضلة π(1²−0²)؛ الكلية π10².",
+        "النسبة 1/100."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختير اتجاه بانتظام؛ ما احتمال أن يقع بين الشمال والشمال الشرقي (45°)؟",
+      "answer": "1/8",
+      "steps": [
+        "القياس المفضل 45 والقياس الكلي 360.",
+        "P=45/360=1/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام على FK حيث FG=5،GH=8،HJ=12،JK=5. ما احتمال وقوعها FH؟",
+      "answer": "13/30",
+      "steps": [
+        "القياس المفضل 13 والقياس الكلي 30.",
+        "P=13/30=13/30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام على FK حيث FG=5،GH=8،HJ=12،JK=5. ما احتمال وقوعها GJ؟",
+      "answer": "2/3",
+      "steps": [
+        "القياس المفضل 20 والقياس الكلي 30.",
+        "P=20/30=2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام على FK حيث FG=5،GH=8،HJ=12،JK=5. ما احتمال وقوعها خارج FH؟",
+      "answer": "17/30",
+      "steps": [
+        "القياس المفضل 17 والقياس الكلي 30.",
+        "P=17/30=17/30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام على FK حيث FG=5،GH=8،HJ=12،JK=5. ما احتمال وقوعها FG؟",
+      "answer": "1/6",
+      "steps": [
+        "القياس المفضل 5 والقياس الكلي 30.",
+        "P=5/30=1/6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "على سلك تفصل أربعة طيور مسافات 5،9،6 cm. اختير موضع بانتظام بين الأول والرابع. ما احتمال وقوعه بين الثالث والرابع؟",
+      "answer": "3/10",
+      "steps": [
+        "القياس المفضل 6 والقياس الكلي 20.",
+        "P=6/20=3/10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "يعرض إعلان مرة في وقت موزع بانتظام خلال ساعتين. تشاهد برنامجاً مدته 20 دقيقة داخل الفترة. ما احتمال مشاهدته؟",
+      "answer": "1/6",
+      "steps": [
+        "القياس المفضل 20 والقياس الكلي 120.",
+        "P=20/120=1/6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "شبكة من 16 مربعاً متطابقاً، 6 منها مميزة. ما احتمال نقطة في المربعات المميزة؟",
+      "answer": "3/8",
+      "steps": [
+        "القياس المفضل 6 والقياس الكلي 16.",
+        "P=6/16=3/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرصان متحدا المركز؛ المنطقة المفضلة نصف القرص الداخلي ونصف الحلقة الخارجية من الجهة المقابلة. ما احتمالها؟",
+      "answer": "1/2",
+      "steps": [
+        "كل نصف يساوي نصف مساحة منطقته؛ اجمعهما."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "سداسي منتظم ضلعه 10 يحتوي أربعة سداسيات منتظمة غير متداخلة ضلع كل منها 3. جد احتمال نقطة خارجة عن السداسيات الصغيرة.",
+      "answer": "16/25",
+      "steps": [
+        "المساحة تتناسب مع مربع الضلع؛ 1−4×9/100=64/100."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص قطاعات الأصفر 40° والأزرق 80° والأخضر 120° والأحمر 90° والبنفسجي 30°. جد احتمال الأصفر.",
+      "answer": "1/9",
+      "steps": [
+        "القياس المفضل 40 والقياس الكلي 360.",
+        "P=40/360=1/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص قطاعات الأصفر 40° والأزرق 80° والأخضر 120° والأحمر 90° والبنفسجي 30°. جد احتمال الأزرق.",
+      "answer": "2/9",
+      "steps": [
+        "القياس المفضل 80 والقياس الكلي 360.",
+        "P=80/360=2/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص قطاعات الأصفر 40° والأزرق 80° والأخضر 120° والأحمر 90° والبنفسجي 30°. جد احتمال الأخضر.",
+      "answer": "1/3",
+      "steps": [
+        "القياس المفضل 120 والقياس الكلي 360.",
+        "P=120/360=1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص قطاعات الأصفر 40° والأزرق 80° والأخضر 120° والأحمر 90° والبنفسجي 30°. جد احتمال الأحمر.",
+      "answer": "1/4",
+      "steps": [
+        "القياس المفضل 90 والقياس الكلي 360.",
+        "P=90/360=1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص قطاعات الأصفر 40° والأزرق 80° والأخضر 120° والأحمر 90° والبنفسجي 30°. جد احتمال لا الأحمر ولا الأصفر.",
+      "answer": "23/36",
+      "steps": [
+        "القياس المفضل 230 والقياس الكلي 360.",
+        "P=230/360=23/36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في نموذج ثلاث إشارات متساوية المدة، صف حدثاً احتمالُه 1/3.",
+      "answer": "ظهور الأحمر في لحظة مختارة بانتظام.",
+      "steps": [
+        "مدة الأحمر ثلث الدورة؛ في الواقع المدد ليست بالضرورة متساوية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام من [0,30]. أعط فترة احتمالها 1/3، مثل [0,10].",
+      "answer": "1/3",
+      "steps": [
+        "القياس المفضل 10 والقياس الكلي 30.",
+        "P=10/30=1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص مقسم إلى ستة قطاعات متساوية. ما احتمال إصابة قطاعين محددين؟",
+      "answer": "1/3",
+      "steps": [
+        "القياس المفضل 2 والقياس الكلي 6.",
+        "P=2/6=1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مربع ضلعه 8، مربع داخلي رؤوسه منتصفات أضلاعه. ما احتمال نقطة خارج الداخلي؟",
+      "answer": "1/2",
+      "steps": [
+        "القياس المفضل 32 والقياس الكلي 64.",
+        "P=32/64=1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مثلث متساوي الأضلاع ضلعه 15؛ حذفت ثلاثة مثلثات ركنية متساوية الأضلاع ضلع كل منها 4. جد احتمال المنطقة الباقية.",
+      "answer": "59/75",
+      "steps": [
+        "نسبة المحذوف=3×16/225؛ الباقي 177/225."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص نصف قطره 5، بداخله مثلثان قائمان غير متداخلين مساحتاهما 6 و8. جد احتمال خارج المثلثين.",
+      "answer": "1−14/(25π)",
+      "steps": [
+        "اطرح المساحتين من 25π واقسم على 25π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26a",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مزرعة 10×8 خلايا متطابقة؛ الذرة 18 خلية والسبانخ 14. جد مساحتهما بوحدات الخلايا.",
+      "answer": "32",
+      "steps": [
+        "18+14."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26b",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "إذا خصصت 12 من 80 خلية لفول الصويا، ما احتمال أن تكون الخلية المختارة له؟",
+      "answer": "3/20",
+      "steps": [
+        "القياس المفضل 12 والقياس الكلي 80.",
+        "P=12/80=3/20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "برهن أن احتمال إصابة قطاع زاويته θ في قرص منتظم الاختيار يساوي θ/360.",
+      "answer": "Aقطاع=(θ/360)πr²؛ بقسمة المساحتين نحصل على θ/360.",
+      "steps": [
+        "القطاع جزء متناسب من مساحة الدائرة؛ اختزل πr²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28a",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في الرسم Q28 مساحة الإطار 100. جد احتمال الدائرة.",
+      "answer": "π/25",
+      "steps": [
+        "مساحة الدائرة 4π.",
+        "اقسم المساحة المفضلة على 100."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28b",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في الرسم Q28 مساحة الإطار 100. جد احتمال شبه المنحرف.",
+      "answer": "9/100",
+      "steps": [
+        "مساحة شبه المنحرف (4+2)×3/2=9.",
+        "اقسم المساحة المفضلة على 100."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28c",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في الرسم Q28 مساحة الإطار 100. جد احتمال اتحاد الأشكال الثلاثة.",
+      "answer": "(17+4π)/100",
+      "steps": [
+        "مساحة المربع بقطرين 4 و4 هي 8؛ المناطق متباينة.",
+        "اقسم المساحة المفضلة على 100."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "خماسي منتظم مرسوم داخل قرص نصف قطره 6. جد احتمال خارج الخماسي داخل القرص.",
+      "answer": "1−5sin(72°)/(2π)",
+      "steps": [
+        "قسّم الخماسي إلى خمسة مثلثات ضلعاهما 6 وزاويتهما 72°؛ اقسم المساحة على 36π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مستطيل 12×8 يحوي ست دوائر متماسة نصف قطر كل منها 2. جد احتمال خارج الدوائر.",
+      "answer": "1−π/4",
+      "steps": [
+        "المجموع 24π؛ المستطيل 96."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "سداسي منتظم محاط بدائرة نصف قطرها 10؛ مستطيل رؤوسه أربعة رؤوس متقابلة من السداسي، أبعاده 10 و10√3. ما احتمال داخل السداسي وخارج المستطيل؟",
+      "answer": "√3/(2π)",
+      "steps": [
+        "مساحة السداسي 150√3؛ المستطيل 100√3؛ اقسم الفرق على 100π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختيرت نقطة بانتظام في 0≤y≤x≤6. جد احتمال x²+y²≥16.",
+      "answer": "1−π/9",
+      "steps": [
+        "المثلث مساحته 18؛ القطاع داخل نصف قطر 4 بزاوية 45° مساحته 2π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "حوض عرضه ثابت؛ مقطعه الطولي ضحل بطول 5 وعمق 2، ومنحدر طوله الأفقي 6 من عمق 2 إلى 6، وعميق بطول 9 وعمق 6. مع اختيار منتظم في الحجم، جد احتمال المنطقة المنحدرة.",
+      "answer": "3/11",
+      "steps": [
+        "الحجوم تتناسب مع مساحات المقاطع 10،24،54؛ 24/88=3/11."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34a",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "زمن انتظار مركبتي A وB مستقل ومنتظم على [0,8] و[0,12] دقيقة. ما احتمال ألا يتجاوز كلا الانتظارين 4 دقائق؟",
+      "answer": "1/6",
+      "steps": [
+        "مستطيل الإمكانات 96؛ المنطقة 16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34b",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في النموذج السابق ما احتمال أن يكون انتظار واحدة على الأقل ≤4 دقائق؟",
+      "answer": "2/3",
+      "steps": [
+        "المتمم: (4/8)(8/12)=1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34c",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "إذا لم يمكنك تجاوز مهلة 4 دقائق ووصلت B أولاً قبل المهلة، فما القرار الذي يضمن عدم تجاوزها؟",
+      "answer": "اركب B؛ لا يوجد ضمان لوصول A قبل انتهاء المهلة.",
+      "steps": [
+        "القرار مبني على شرط المهلة لا على أفضلية A."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "ثلاثة مربعات متجاورة ضلع كل منها 2r؛ المنطقة البيضاء تشمل دائرة كاملة في الوسط ونصف دائرة ونصف مربع في كل من الطرفين. جد نسبة المساحة المتبقية.",
+      "answer": "(8−2π)/12 ≈14.3%",
+      "steps": [
+        "الكل 12r²؛ الأبيض 2πr²+4r²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختر بالتساوي من المثلثات متساوية الساقين ذات الأضلاع الصحيحة والمحيط 28. ما احتمال أن يكون مربع المساحة 1344؟",
+      "answer": "1/6",
+      "steps": [
+        "الساق a=8…13؛ القاعدة 28−2a.",
+        "مربع المساحة b²(4a²−b²)/16؛ افحص القيم: 8: 1008،9: 1400،10: 1344،11: 1008،12: 560،13: 168."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "هل نتائج مسابقة رياضية متساوية الاحتمال دائماً؟",
+      "answer": "لا؛ قد تختلف المهارة والظروف؛ يلزم نموذج أو بيانات.",
+      "steps": [
+        "العشوائية لا تعني تساوي الاحتمالات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مثل احتمال 20% باستعمال قطعة ومستطيل وقرص.",
+      "answer": "قطعة 2 من 10؛ مستطيل مساحته 4 من 20؛ قطاع 72° من 360°.",
+      "steps": [
+        "النسبة 1/5 في كل تمثيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مربع ضلعه 1، إطار حول مربع داخلي ضلعه 0.8. ومربع آخر مساحته 1 فيه منطقة مساحتها 0.36. لماذا احتمال إصابة المنطقتين متساوٍ؟",
+      "answer": "1−0.8²=0.36؛ نفس نسبة المساحتين.",
+      "steps": [
+        "الشكل لا يحدد الاحتمال وحده؛ القياس النسبي هو المحدد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "داخل مربع ضلعه 10 دائرة نصف قطرها 4. ما احتمال داخل الدائرة؟",
+      "answer": "4π/25",
+      "steps": [
+        "16π/100."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "بسط نسبة المساحتين (x²+7x+12)/(x²+5x+6) حيث x>0.",
+      "answer": "(x+4)/(x+2)",
+      "steps": [
+        "حلل إلى (x+3)(x+4) و(x+3)(x+2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q42a",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص من عشرة قطاعات متساوية؛ جد احتمال إصابة 1 قطاع محدد.",
+      "answer": "1/10",
+      "steps": [
+        "القياس المفضل 1 والقياس الكلي 10.",
+        "P=1/10=1/10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42b",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص من عشرة قطاعات متساوية؛ جد احتمال إصابة 5 قطاع محدد.",
+      "answer": "1/2",
+      "steps": [
+        "القياس المفضل 5 والقياس الكلي 10.",
+        "P=5/10=1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "صندوق فيه 8 زرقاء و5 حمراء و4 بيضاء و3 سوداء. ما احتمال الحمراء؟",
+      "answer": "1/4",
+      "steps": [
+        "القياس المفضل 5 والقياس الكلي 20.",
+        "P=5/20=1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "خمسة أصدقاء في مقاعد مميزة. احتمال شخص معين في المقعد القريب من الباب؟",
+      "answer": "1/5",
+      "steps": [
+        "خمسة مواضع متساوية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "اختر في كل من عامين آلة P أو G. اكتب القائمة والجدول والشجرة.",
+      "answer": "PP،PG،GP،GG",
+      "steps": [
+        "جدول 2×2؛ فرعان ثم فرعان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "حذاء بلون B أو R ونوع F أو H؛ مثل الفضاء.",
+      "answer": "BF،BH،RF،RH",
+      "steps": [
+        "جدول 2×2؛ شجرة ثنائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "ثمانية أقواس صغيرة متساوية في دائرة؛ ما قياس الواحد؟",
+      "answer": "45°",
+      "steps": [
+        "استعمل الزاوية المركزية وتساوي أنصاف الأقطار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "نقطتان على دائرة بينهما قوس 90°، ما نوع المثلث مع المركز؟",
+      "answer": "قائم متساوي الساقين",
+      "steps": [
+        "استعمل الزاوية المركزية وتساوي أنصاف الأقطار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "أربع نقاط تفصل بينها أقواس 90°؛ ما نوع الرباعي؟",
+      "answer": "مربع",
+      "steps": [
+        "استعمل الزاوية المركزية وتساوي أنصاف الأقطار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "دور الشكل السابق 45°؛ ما نوعه؟",
+      "answer": "مربع",
+      "steps": [
+        "استعمل الزاوية المركزية وتساوي أنصاف الأقطار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مربع داخلي ضلعه 8 محاط بدائرة؛ مساحة خارج المربع؟",
+      "answer": "36.5",
+      "steps": [
+        "اطرح مساحة الشكل الداخلي من الخارجي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مربع ضلعه 12 فيه أربع دوائر نصف قطر كل منها 3؛ مساحة الخارج؟",
+      "answer": "30.9",
+      "steps": [
+        "اطرح مساحة الشكل الداخلي من الخارجي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مثلث متساوي الأضلاع داخل دائرة نصف قطرها 5؛ مساحة الخارج؟",
+      "answer": "46.1",
+      "steps": [
+        "اطرح مساحة الشكل الداخلي من الخارجي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "T7",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "مستطيل 18×12 يحتوي دائرة قطرها 12. جد احتمال خارج الدائرة.",
+      "answer": "1−π/6",
+      "steps": [
+        "216−36π ثم اقسم على 216."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T8a",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "حبل 240 m يقطع بانتظام عشوائياً؛ احتمال القطع في أول 40 m؟",
+      "answer": "1/6",
+      "steps": [
+        "القياس المفضل 40 والقياس الكلي 240.",
+        "P=40/240=1/6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T8b",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "في الحبل السابق، احتمال القطع على مسافة لا تزيد على 15 m من أي طرف؟",
+      "answer": "1/8",
+      "steps": [
+        "القياس المفضل 30 والقياس الكلي 240.",
+        "P=30/240=1/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T9",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قطعة طولها 24؛ احتمال نقطة في جزء طوله 10؟",
+      "answer": "5/12",
+      "steps": [
+        "القياس المفضل 10 والقياس الكلي 24.",
+        "P=10/24=5/12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T10",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قطعة طولها 24؛ احتمال نقطة في جزء طوله 15؟",
+      "answer": "5/8",
+      "steps": [
+        "القياس المفضل 15 والقياس الكلي 24.",
+        "P=15/24=5/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T11",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قطعة طولها 24؛ احتمال نقطة في جزء طوله 19؟",
+      "answer": "19/24",
+      "steps": [
+        "القياس المفضل 19 والقياس الكلي 24.",
+        "P=19/24=19/24."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T12",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قطعة طولها 24؛ احتمال نقطة في جزء طوله 9؟",
+      "answer": "3/8",
+      "steps": [
+        "القياس المفضل 9 والقياس الكلي 24.",
+        "P=9/24=3/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T13",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص بقطاع زاويته 200°؛ احتمال إصابته؟",
+      "answer": "5/9",
+      "steps": [
+        "القياس المفضل 200 والقياس الكلي 360.",
+        "P=200/360=5/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T14",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص بقطاع زاويته 40°؛ احتمال إصابته؟",
+      "answer": "1/9",
+      "steps": [
+        "القياس المفضل 40 والقياس الكلي 360.",
+        "P=40/360=1/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T15",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص بقطاع زاويته 120°؛ احتمال إصابته؟",
+      "answer": "1/3",
+      "steps": [
+        "القياس المفضل 120 والقياس الكلي 360.",
+        "P=120/360=1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T16a",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "لوح مستطيل 30×20 مقسم إلى أربع مناطق مساحاتها 120،240،80،160. ما احتمال المنطقة ذات المساحة 120؟",
+      "answer": "1/5",
+      "steps": [
+        "القياس المفضل 120 والقياس الكلي 600.",
+        "P=120/600=1/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T16b",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "لوح مستطيل 30×20 مقسم إلى أربع مناطق مساحاتها 120،240،80،160. ما احتمال المنطقة ذات المساحة 240؟",
+      "answer": "2/5",
+      "steps": [
+        "القياس المفضل 240 والقياس الكلي 600.",
+        "P=240/600=2/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T16c",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "لوح مستطيل 30×20 مقسم إلى أربع مناطق مساحاتها 120،240،80،160. ما احتمال المنطقة ذات المساحة 80؟",
+      "answer": "2/15",
+      "steps": [
+        "القياس المفضل 80 والقياس الكلي 600.",
+        "P=80/600=2/15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T16d",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "لوح مستطيل 30×20 مقسم إلى أربع مناطق مساحاتها 120،240،80،160. ما احتمال المنطقة ذات المساحة 160؟",
+      "answer": "4/15",
+      "steps": [
+        "القياس المفضل 160 والقياس الكلي 600.",
+        "P=160/600=4/15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_rectangle_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 176,
+      "printedPage": 163,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قطعة طولها 18، الجزء المفضل 5. ما الاحتمال؟",
+      "answer": "5/18",
+      "steps": [
+        "5/18."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l03.geometric_segment_probability"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص نصف قطره 8 وقرص مركزي نصف قطره 4. ما احتمال إصابة الداخلي؟",
+      "answer": "1/4",
+      "steps": [
+        "4²/8²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "topic": "الاحتمال الهندسي",
+      "prompt": "قرص دوار ذو قطاع 108°. ما احتمال إصابته؟",
+      "answer": "3/10",
+      "steps": [
+        "108/360."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 176,
+      "printedPage": 163,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 176,
+      "printedPage": 163,
+      "item": "G1a",
+      "group": "G1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 176,
+      "printedPage": 163,
+      "item": "G1b",
+      "group": "G1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 177,
+      "printedPage": 164,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 177,
+      "printedPage": 164,
+      "item": "G2a",
+      "group": "G2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 177,
+      "printedPage": 164,
+      "item": "G2b",
+      "group": "G2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "G3a",
+      "group": "G3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "G3b",
+      "group": "G3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "E4a",
+      "group": "E4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "E4b",
+      "group": "E4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "E4c",
+      "group": "E4c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "G4a",
+      "group": "G4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "G4b",
+      "group": "G4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 179,
+      "printedPage": 166,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q26a",
+      "group": "Q26a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q26b",
+      "group": "Q26b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q28a",
+      "group": "Q28a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q28b",
+      "group": "Q28b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q28c",
+      "group": "Q28c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 180,
+      "printedPage": 167,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q34a",
+      "group": "Q34a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q34b",
+      "group": "Q34b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q34c",
+      "group": "Q34c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 181,
+      "printedPage": 168,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q42a",
+      "group": "Q42a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q42b",
+      "group": "Q42b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 182,
+      "printedPage": 169,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T7",
+      "group": "T7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T8a",
+      "group": "T8a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T8b",
+      "group": "T8b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T9",
+      "group": "T9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T10",
+      "group": "T10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T11",
+      "group": "T11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T12",
+      "group": "T12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T13",
+      "group": "T13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T14",
+      "group": "T14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T15",
+      "group": "T15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T16a",
+      "group": "T16a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T16b",
+      "group": "T16b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T16c",
+      "group": "T16c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 183,
+      "printedPage": 170,
+      "item": "T16d",
+      "group": "T16d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 176,
+      "printedPage": 163,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 178,
+      "printedPage": 165,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1",
+      "expected": "نقاط على قطعة مستقيمة؛ المسافات بالإحداثيات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E3",
+      "expected": "دوائر متحدة المركز؛ المنطقة المطلوبة بين نصفي القطر المحددين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "G3a",
+      "expected": "دوائر متحدة المركز؛ المنطقة المطلوبة بين نصفي القطر المحددين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G3b",
+      "expected": "دوائر متحدة المركز؛ المنطقة المطلوبة بين نصفي القطر المحددين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "E4",
+      "expected": "قرص دوار؛ زوايا القطاعات بالترتيب: 50،100،80،60،70",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q1–2",
+      "expected": "نقاط على قطعة مستقيمة؛ المسافات بالإحداثيات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q4",
+      "expected": "دوائر متحدة المركز؛ المنطقة المطلوبة بين نصفي القطر المحددين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q6–9",
+      "expected": "نقاط على قطعة مستقيمة؛ المسافات بالإحداثيات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q12",
+      "expected": "شبكة 4×4؛ الخلايا ذات العلامة هي الحدث المفضل.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q13",
+      "expected": "نصف القرص الداخلي ونصف الحلقة المقابلة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q15–19",
+      "expected": "قرص دوار؛ زوايا القطاعات بالترتيب: 40،80،120،90،30",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q23",
+      "expected": "مربع داخلي رؤوسه منتصفات أضلاع مربع خارجي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q28",
+      "expected": "مربع الإطار [-5,5]²، دائرة وشبه منحرف ومربع منفصلة داخله.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q29",
+      "expected": "خماسي منتظم داخل دائرة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-112-T1-176-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 176,
+        "printedPage": 163
+      },
+      "expectedMathematics": "نموذج الاختيار المنتظم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-112-T1-176-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 176,
+        "printedPage": 163
+      },
+      "expectedMathematics": "الطول",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-112-T1-177-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 177,
+        "printedPage": 164
+      },
+      "expectedMathematics": "الزمن",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-112-T1-177-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 177,
+        "printedPage": 164
+      },
+      "expectedMathematics": "المساحة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-112-T1-178-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 178,
+        "printedPage": 165
+      },
+      "expectedMathematics": "الحلقات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-112-T1-178-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 178,
+        "printedPage": 165
+      },
+      "expectedMathematics": "القطاعات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-112-T1-180-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 180,
+        "printedPage": 167
+      },
+      "expectedMathematics": "المتمم والاتحاد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-112-T1-181-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 181,
+        "printedPage": 168
+      },
+      "expectedMathematics": "نماذج متعددة الأبعاد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:3-3 (ص PDF 176)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index T1 PDF176, direct visual review PDF176–182."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "3c9757250564867b447fc51ace2eacc68576d7077adf82cee7f2c66445718af6",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}
