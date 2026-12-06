@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ordinal": 7,
   "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:01",
-  "status": "D_REPAIR_PREPARED_NOT_APPLIED",
+  "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
   "parentSha": "81aa88df676b2b3081571f88a6fa7b58c8d03785",
   "richV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l01-ar.rich-lesson-v2.json",
   "canonicalPackPath": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
@@ -12,8 +12,8 @@
   "workedExampleCount": 168,
   "preparedRepairCount": 116,
   "remainingShortInPreparedNative": 0,
-  "remainingShortInBranch": 116,
-  "blocker": "GitHub connector h2 protocol error when uploading full 5M-character canonical pack; do not activate Rich V2 alone. Atomic native and canonical update with hash verification required.",
+  "remainingShortInBranch": 0,
+  "blocker": "Atomic content repair validated; compiled runtime retest pending. Source and release gates unchanged.",
   "scope": "Original item-specific mathematical derivations, preserving titles/questions/answers and unchanged examples. Prepared static content, no runtime or source parity certification.",
   "patches": [
     {
@@ -1892,5 +1892,9 @@
       ],
       "newCheck": "مثلًا y²=x عند x=4 يعطي y=±2، فلا يمثل دالة؛ المطلوب مخرج واحد لكل x في المجال."
     }
-  ]
+  ],
+  "appliedRepairCount": 116,
+  "canonicalPackBlob": "8b88d2e208dee251350c2d9271f724756afc18ae",
+  "appliedViaRunId": 47703780729,
+  "appliedAtUtc": "2026-12-06T21:25:51.882770+00:00"
 }
