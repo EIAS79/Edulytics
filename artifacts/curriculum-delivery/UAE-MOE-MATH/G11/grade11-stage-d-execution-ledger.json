@@ -193,7 +193,8 @@
     47676716972,
     47677474764,
     47698152098,
-    47698526446
+    47698526446,
+    47699306675
   ],
   "lessons": [
     {
@@ -430,11 +431,13 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 116 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 116 worked examples have fewer than 3 explicit steps",
+        "RICH_V2: item-specific derivations prepared; canonical pack upload transport error blocks atomic application"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-stage-d-worked-example-patch-pending.json"
       ],
       "dStatus": "D_PENDING",
       "updatedAtUtc": "2026-12-06T16:18:46.529Z"
@@ -5126,6 +5129,29 @@
         146236964705,
         146236964753
       ]
+    },
+    {
+      "candidateSha": "81aa88df676b2b3081571f88a6fa7b58c8d03785",
+      "runId": 47699306675,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1855,
+        "failed": 107,
+        "total": 1962
+      },
+      "relatedRegressions": {
+        "passed": 15046,
+        "failed": 136,
+        "total": 15182
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        146239442443,
+        146239442731,
+        146239442742
+      ]
     }
   ],
   "latestRepair": {
@@ -5140,7 +5166,16 @@
     "goldenFixtureCorrection": "4 floor/absolute-floor fixtures and 1 reversed objective value independently recalculated; legacy incorrect answers explicitly rejected; CI pending",
     "goldenFixtureValidation": "RETEST_COMPLETED_5_PREVIOUS_FAILURES_REMOVED",
     "nextRepair": "G11-004 exact-rational renderer; modulo switch precedence in G11-052/G11-060; large exact discriminants and series fractions; new independent fixtures",
-    "nextRepairValidation": "NOT_RUN"
+    "nextRepairValidation": "RETEST_COMPLETED_5_PREVIOUS_FAILURES_REMOVED",
+    "lesson007WorkedExamples": {
+      "total": 168,
+      "prepared": 116,
+      "applied": 0,
+      "remainingShortInBranch": 116,
+      "status": "D_REPAIR_PREPARED_NOT_APPLIED",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-stage-d-worked-example-patch-pending.json",
+      "preparedNativeBlob": "51a7a7239564c07c34fea4af2655040e748177a4"
+    }
   },
   "ownerAcademicApproval": {
     "status": "OWNER_ACADEMIC_APPROVAL_DECLARED",
@@ -5210,5 +5245,6 @@
     },
     "sourceEditionM2": "UNKNOWN; approved index explicitly records no cover proving year",
     "acceptance": "unchanged; sequential ledger closure; no D_VERIFIED or release without source/runtime gates"
-  }
+  },
+  "latestCompletedTechnicalRunAtUtc": "2026-12-06T20:47:53Z"
 }
