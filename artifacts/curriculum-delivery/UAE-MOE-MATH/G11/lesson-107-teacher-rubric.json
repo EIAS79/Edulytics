@@ -1,0 +1,3233 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:07",
+  "status": "READY_FOR_STAGE_D",
+  "items": [
+    {
+      "groupId": "E1",
+      "expected": "7/64",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 2.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 2.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 7/64"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G1",
+      "expected": "x^8 + 8x^7y + 28x^6y^2 + 56x^5y^3 + 70x^4y^4 + 56x^3y^5 + 28x^2y^6 + 8xy^7 + y^8",
+      "steps": [
+        "الحد رقم k+1: C(8,k)(x)^(8−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 8، 28، 56، 70، 56، 28، 8، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(8,k)(x)^(8−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 8، 28، 56، 70، 56، 28، 8، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^8 + 8x^7y + 28x^6y^2 + 56x^5y^3 + 70x^4y^4 + 56x^3y^5 + 28x^2y^6 + 8xy^7 + y^8"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E2",
+      "expected": "x^6 + 6x^5y + 15x^4y^2 + 20x^3y^3 + 15x^2y^4 + 6xy^5 + y^6",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 6، 15، 20، 15، 6، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 6، 15، 20، 15، 6، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^6 + 6x^5y + 15x^4y^2 + 20x^3y^3 + 15x^2y^4 + 6xy^5 + y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2",
+      "expected": "x^9 + 9x^8y + 36x^7y^2 + 84x^6y^3 + 126x^5y^4 + 126x^4y^5 + 84x^3y^6 + 36x^2y^7 + 9xy^8 + y^9",
+      "steps": [
+        "الحد رقم k+1: C(9,k)(x)^(9−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 9، 36، 84، 126، 126، 84، 36، 9، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(9,k)(x)^(9−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 9، 36، 84، 126، 126، 84، 36، 9، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^9 + 9x^8y + 36x^7y^2 + 84x^6y^3 + 126x^5y^4 + 126x^4y^5 + 84x^3y^6 + 36x^2y^7 + 9xy^8 + y^9"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E3",
+      "expected": "256x^4 − 768x^3y + 864x^2y^2 − 432xy^3 + 81y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(4x)^(4−k)(-3y)^k.",
+        "المعاملات بالترتيب: 256، -768، 864، -432، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(4x)^(4−k)(-3y)^k.",
+        "المعاملات بالترتيب: 256، -768، 864، -432، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 256x^4 − 768x^3y + 864x^2y^2 − 432xy^3 + 81y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G3",
+      "expected": "32x^5 + 240x^4y + 720x^3y^2 + 1080x^2y^3 + 810xy^4 + 243y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(3y)^k.",
+        "المعاملات بالترتيب: 32، 240، 720، 1080، 810، 243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(3y)^k.",
+        "المعاملات بالترتيب: 32، 240، 720، 1080، 810، 243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 32x^5 + 240x^4y + 720x^3y^2 + 1080x^2y^3 + 810xy^4 + 243y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E4",
+      "expected": "120x^7y^3",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(10,3)=120؛ المعامل = 120×(1)^7×(1)^3=120."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(10,3)=120؛ المعامل = 120×(1)^7×(1)^3=120.",
+        "النتيجة المطلوبة: 120x^7y^3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G4",
+      "expected": "126x^4y^5",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(9,5)=126؛ المعامل = 126×(1)^4×(1)^5=126."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(9,5)=126؛ المعامل = 126×(1)^4×(1)^5=126.",
+        "النتيجة المطلوبة: 126x^4y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q1",
+      "expected": "x^4 + 4x^3y + 6x^2y^2 + 4xy^3 + y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 4، 6، 4، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 4، 6، 4، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^4 + 4x^3y + 6x^2y^2 + 4xy^3 + y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q2",
+      "expected": "x^6 + 6x^5y + 15x^4y^2 + 20x^3y^3 + 15x^2y^4 + 6xy^5 + y^6",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 6، 15، 20، 15، 6، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 6، 15، 20، 15، 6، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^6 + 6x^5y + 15x^4y^2 + 20x^3y^3 + 15x^2y^4 + 6xy^5 + y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q3",
+      "expected": "x^6 − 18x^5 + 135x^4 − 540x^3 + 1215x^2 − 1458x + 729",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(-3)^k.",
+        "المعاملات بالترتيب: 1، -18، 135، -540، 1215، -1458، 729.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(-3)^k.",
+        "المعاملات بالترتيب: 1، -18، 135، -540، 1215، -1458، 729.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^6 − 18x^5 + 135x^4 − 540x^3 + 1215x^2 − 1458x + 729"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q4",
+      "expected": "32x^5 + 80x^4y + 80x^3y^2 + 40x^2y^3 + 10xy^4 + y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(y)^k.",
+        "المعاملات بالترتيب: 32، 80، 80، 40، 10، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(y)^k.",
+        "المعاملات بالترتيب: 32، 80، 80، 40، 10، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 32x^5 + 80x^4y + 80x^3y^2 + 40x^2y^3 + 10xy^4 + y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q5",
+      "expected": "x^5 + 20x^4 + 160x^3 + 640x^2 + 1280x + 1024",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(x)^(5−k)(4)^k.",
+        "المعاملات بالترتيب: 1، 20، 160، 640، 1280، 1024.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(x)^(5−k)(4)^k.",
+        "المعاملات بالترتيب: 1، 20، 160، 640، 1280، 1024.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^5 + 20x^4 + 160x^3 + 640x^2 + 1280x + 1024"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q6",
+      "expected": "81x^4 − 216x^3y + 216x^2y^2 − 96xy^3 + 16y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(3x)^(4−k)(-2y)^k.",
+        "المعاملات بالترتيب: 81، -216، 216، -96، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(3x)^(4−k)(-2y)^k.",
+        "المعاملات بالترتيب: 81، -216، 216، -96، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 81x^4 − 216x^3y + 216x^2y^2 − 96xy^3 + 16y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q7",
+      "expected": "21/128",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 5.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 5.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 21/128"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q8",
+      "expected": "56x^5y^3",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(1)^5×(1)^3=56."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(1)^5×(1)^3=56.",
+        "النتيجة المطلوبة: 56x^5y^3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q9",
+      "expected": "5103x^2y^5",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(7,5)=21؛ المعامل = 21×(1)^2×(3)^5=5103."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(7,5)=21؛ المعامل = 21×(1)^2×(3)^5=5103.",
+        "النتيجة المطلوبة: 5103x^2y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q10",
+      "expected": "2160x^4y^2",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(6,2)=15؛ المعامل = 15×(2)^4×(-3)^2=2160."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(6,2)=15؛ المعامل = 15×(2)^4×(-3)^2=2160.",
+        "النتيجة المطلوبة: 2160x^4y^2"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q11",
+      "expected": "20xy^4",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(5,4)=5؛ المعامل = 5×(4)^1×(1)^4=20."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(5,4)=5؛ المعامل = 5×(4)^1×(1)^4=20.",
+        "النتيجة المطلوبة: 20xy^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q12",
+      "expected": "x^8",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=0.",
+        "C(8,0)=1؛ المعامل = 1×(1)^8×(-4)^0=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=0.",
+        "C(8,0)=1؛ المعامل = 1×(1)^8×(-4)^0=1.",
+        "النتيجة المطلوبة: x^8"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q13",
+      "expected": "2187y^7",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=7.",
+        "C(7,7)=1؛ المعامل = 1×(2)^0×(3)^7=2187."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=7.",
+        "C(7,7)=1؛ المعامل = 1×(2)^0×(3)^7=2187.",
+        "النتيجة المطلوبة: 2187y^7"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q14",
+      "expected": "400",
+      "steps": [
+        "النتائج RR، Rw، wR، ww متساوية الاحتمال في النموذج.",
+        "احتمال Rw يساوي 1/2؛ العدد المتوقع 800×1/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
+      "sourceSpecificCriteriaAr": [
+        "النتائج RR، Rw، wR، ww متساوية الاحتمال في النموذج.",
+        "احتمال Rw يساوي 1/2؛ العدد المتوقع 800×1/2.",
+        "النتيجة المطلوبة: 400"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q15",
+      "expected": "x^5 + 5x^4y + 10x^3y^2 + 10x^2y^3 + 5xy^4 + y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(x)^(5−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 5، 10، 10، 5، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(x)^(5−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 5، 10، 10، 5، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^5 + 5x^4y + 10x^3y^2 + 10x^2y^3 + 5xy^4 + y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q16",
+      "expected": "x^7 − 7x^6y + 21x^5y^2 − 35x^4y^3 + 35x^3y^4 − 21x^2y^5 + 7xy^6 − y^7",
+      "steps": [
+        "الحد رقم k+1: C(7,k)(x)^(7−k)(−y)^k.",
+        "المعاملات بالترتيب: 1، -7، 21، -35، 35، -21، 7، -1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(7,k)(x)^(7−k)(−y)^k.",
+        "المعاملات بالترتيب: 1، -7، 21، -35، 35، -21، 7، -1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^7 − 7x^6y + 21x^5y^2 − 35x^4y^3 + 35x^3y^4 − 21x^2y^5 + 7xy^6 − y^7"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q17",
+      "expected": "64x^6 + 576x^5y + 2160x^4y^2 + 4320x^3y^3 + 4860x^2y^4 + 2916xy^5 + 729y^6",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(2x)^(6−k)(3y)^k.",
+        "المعاملات بالترتيب: 64، 576، 2160، 4320، 4860، 2916، 729.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(2x)^(6−k)(3y)^k.",
+        "المعاملات بالترتيب: 64، 576، 2160، 4320، 4860، 2916، 729.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 64x^6 + 576x^5y + 2160x^4y^2 + 4320x^3y^3 + 4860x^2y^4 + 2916xy^5 + 729y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q18",
+      "expected": "x^4 − 20x^3y + 150x^2y^2 − 500xy^3 + 625y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(-5y)^k.",
+        "المعاملات بالترتيب: 1، -20، 150، -500، 625.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(-5y)^k.",
+        "المعاملات بالترتيب: 1، -20، 150، -500، 625.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^4 − 20x^3y + 150x^2y^2 − 500xy^3 + 625y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q19",
+      "expected": "256x^4 − 512x^3y + 384x^2y^2 − 128xy^3 + 16y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(4x)^(4−k)(-2y)^k.",
+        "المعاملات بالترتيب: 256، -512، 384، -128، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(4x)^(4−k)(-2y)^k.",
+        "المعاملات بالترتيب: 256، -512، 384، -128، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 256x^4 − 512x^3y + 384x^2y^2 − 128xy^3 + 16y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q20",
+      "expected": "243x^5 + 810x^4y + 1080x^3y^2 + 720x^2y^3 + 240xy^4 + 32y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(2y)^k.",
+        "المعاملات بالترتيب: 243، 810، 1080، 720، 240، 32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(2y)^k.",
+        "المعاملات بالترتيب: 243، 810، 1080، 720، 240، 32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 243x^5 + 810x^4y + 1080x^3y^2 + 720x^2y^3 + 240xy^4 + 32y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q21",
+      "expected": "105/512",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 6.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 6.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 105/512"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q22",
+      "expected": "11/2048",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 10.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 10.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 11/2048"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q23",
+      "expected": "120x^7y^3",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(10,3)=120؛ المعامل = 120×(1)^7×(1)^3=120."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(10,3)=120؛ المعامل = 120×(1)^7×(1)^3=120.",
+        "النتيجة المطلوبة: 120x^7y^3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q24",
+      "expected": "2160x^4y^2",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(6,2)=15؛ المعامل = 15×(2)^4×(3)^2=2160."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(6,2)=15؛ المعامل = 15×(2)^4×(3)^2=2160.",
+        "النتيجة المطلوبة: 2160x^4y^2"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q25",
+      "expected": "112x^2y^6",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=6.",
+        "C(8,6)=28؛ المعامل = 28×(2)^2×(-1)^6=112."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=6.",
+        "C(8,6)=28؛ المعامل = 28×(2)^2×(-1)^6=112.",
+        "النتيجة المطلوبة: 112x^2y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q26",
+      "expected": "-193536x^2y^5",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(7,5)=21؛ المعامل = 21×(3)^2×(-4)^5=-193536."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(7,5)=21؛ المعامل = 21×(3)^2×(-4)^5=-193536.",
+        "النتيجة المطلوبة: -193536x^2y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q27",
+      "expected": "5376x^6y^3",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(9,3)=84؛ المعامل = 84×(1)^6×(4)^3=5376."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(9,3)=84؛ المعامل = 84×(1)^6×(4)^3=5376.",
+        "النتيجة المطلوبة: 5376x^6y^3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q28",
+      "expected": "64x^6",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=0.",
+        "C(6,0)=1؛ المعامل = 1×(2)^6×(-3)^0=64."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=0.",
+        "C(6,0)=1؛ المعامل = 1×(2)^6×(-3)^0=64.",
+        "النتيجة المطلوبة: 64x^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q29",
+      "expected": "1/16x^4 + 1/2x^3y + 3/2x^2y^2 + 2xy^3 + y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(1/2x)^(4−k)(y)^k.",
+        "المعاملات بالترتيب: 1/16، 1/2، 3/2، 2، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(1/2x)^(4−k)(y)^k.",
+        "المعاملات بالترتيب: 1/16، 1/2، 3/2، 2، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 1/16x^4 + 1/2x^3y + 3/2x^2y^2 + 2xy^3 + y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q30",
+      "expected": "x^5 − 5/3x^4y + 10/9x^3y^2 − 10/27x^2y^3 + 5/81xy^4 − 1/243y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(x)^(5−k)(-1/3y)^k.",
+        "المعاملات بالترتيب: 1، -5/3، 10/9، -10/27، 5/81، -1/243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(x)^(5−k)(-1/3y)^k.",
+        "المعاملات بالترتيب: 1، -5/3، 10/9، -10/27، 5/81، -1/243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^5 − 5/3x^4y + 10/9x^3y^2 − 10/27x^2y^3 + 5/81xy^4 − 1/243y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q31",
+      "expected": "16/81x^4 + 64/27x^3y + 32/3x^2y^2 + 64/3xy^3 + 16y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(2/3x)^(4−k)(2y)^k.",
+        "المعاملات بالترتيب: 16/81، 64/27، 32/3، 64/3، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(2/3x)^(4−k)(2y)^k.",
+        "المعاملات بالترتيب: 16/81، 64/27، 32/3، 64/3، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 16/81x^4 + 64/27x^3y + 32/3x^2y^2 + 64/3xy^3 + 16y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q32",
+      "expected": "243x^5 + 405/2x^4y + 135/2x^3y^2 + 45/4x^2y^3 + 15/16xy^4 + 1/32y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(1/2y)^k.",
+        "المعاملات بالترتيب: 243، 405/2، 135/2، 45/4، 15/16، 1/32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(1/2y)^k.",
+        "المعاملات بالترتيب: 243، 405/2، 135/2، 45/4، 15/16، 1/32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 243x^5 + 405/2x^4y + 135/2x^3y^2 + 45/4x^2y^3 + 15/16xy^4 + 1/32y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q33a",
+      "expected": "155649627/1000000000",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 8.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 8.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 155649627/1000000000"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q33b",
+      "expected": "419904/1953125",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 7.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 7.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 419904/1953125"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q33c",
+      "expected": "64827/200000",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 2.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 2.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 64827/200000"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q34",
+      "expected": "56x^(5/2)y^(3/2)",
+      "steps": [
+        "k=3؛ C(8,3)=56.",
+        "الأس الأول (8−3)/2 والثاني 3/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
+      "sourceSpecificCriteriaAr": [
+        "k=3؛ C(8,3)=56.",
+        "الأس الأول (8−3)/2 والثاني 3/2.",
+        "النتيجة المطلوبة: 56x^(5/2)y^(3/2)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q35",
+      "expected": "في الطرح تتناوب الإشارات؛ الحد ذو أس y فردي سالب.",
+      "steps": [
+        "عامل (−y)^k يحمل (−1)^k."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
+      "sourceSpecificCriteriaAr": [
+        "عامل (−y)^k يحمل (−1)^k.",
+        "النتيجة المطلوبة: في الطرح تتناوب الإشارات؛ الحد ذو أس y فردي سالب."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q36",
+      "expected": "نعم؛ كلاهما 28",
+      "steps": [
+        "k=2 و6؛ C(8,2)=C(8,6)=28."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
+      "sourceSpecificCriteriaAr": [
+        "k=2 و6؛ C(8,2)=C(8,6)=28.",
+        "النتيجة المطلوبة: نعم؛ كلاهما 28"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q37",
+      "expected": "(x+3y)^5",
+      "steps": [
+        "الحد الثاني 5x^4(3y)=15x^4y."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
+      "sourceSpecificCriteriaAr": [
+        "الحد الثاني 5x^4(3y)=15x^4y.",
+        "النتيجة المطلوبة: (x+3y)^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q38",
+      "expected": "1، 7، 21، 35، 35، 21، 7، 1؛ المجموع 128.",
+      "steps": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
+      "sourceSpecificCriteriaAr": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n.",
+        "النتيجة المطلوبة: 1، 7، 21، 35، 35، 21، 7، 1؛ المجموع 128."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q39",
+      "expected": "5/12",
+      "steps": [
+        "اقسم عدد الحالات المناسبة على عدد الحالات المشروطة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
+      "sourceSpecificCriteriaAr": [
+        "اقسم عدد الحالات المناسبة على عدد الحالات المشروطة.",
+        "النتيجة المطلوبة: 5/12"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q40",
+      "expected": "2 h",
+      "steps": [
+        "السرعة النسبية 9؛ الزمن 18/9."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49",
+      "sourceSpecificCriteriaAr": [
+        "السرعة النسبية 9؛ الزمن 18/9.",
+        "النتيجة المطلوبة: 2 h"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q41",
+      "expected": "48π",
+      "steps": [
+        "2πr²+2πrh."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50",
+      "sourceSpecificCriteriaAr": [
+        "2πr²+2πrh.",
+        "النتيجة المطلوبة: 48π"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q42",
+      "expected": "f",
+      "steps": [
+        "أس المتغير 1 فقط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51",
+      "sourceSpecificCriteriaAr": [
+        "أس المتغير 1 فقط.",
+        "النتيجة المطلوبة: f"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q43",
+      "expected": "3، 7، 15، 31",
+      "steps": [
+        "كرر التعويض."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52",
+      "sourceSpecificCriteriaAr": [
+        "كرر التعويض.",
+        "النتيجة المطلوبة: 3، 7، 15، 31"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q44",
+      "expected": "4، 10، 28، 82",
+      "steps": [
+        "كرر التعويض."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "sourceSpecificCriteriaAr": [
+        "كرر التعويض.",
+        "النتيجة المطلوبة: 4، 10، 28، 82"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q45",
+      "expected": "8، -15، 31، -61",
+      "steps": [
+        "كرر التعويض."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54",
+      "sourceSpecificCriteriaAr": [
+        "كرر التعويض.",
+        "النتيجة المطلوبة: 8، -15، 31، -61"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q46",
+      "expected": "6",
+      "steps": [
+        "تحقق من |r|<1 ثم استعمل a₁/(1−r) إن تقاربت."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55",
+      "sourceSpecificCriteriaAr": [
+        "تحقق من |r|<1 ثم استعمل a₁/(1−r) إن تقاربت.",
+        "النتيجة المطلوبة: 6"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q47",
+      "expected": "4",
+      "steps": [
+        "تحقق من |r|<1 ثم استعمل a₁/(1−r) إن تقاربت."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56",
+      "sourceSpecificCriteriaAr": [
+        "تحقق من |r|<1 ثم استعمل a₁/(1−r) إن تقاربت.",
+        "النتيجة المطلوبة: 4"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q48",
+      "expected": "متباعدة",
+      "steps": [
+        "تحقق من |r|<1 ثم استعمل a₁/(1−r) إن تقاربت."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57",
+      "sourceSpecificCriteriaAr": [
+        "تحقق من |r|<1 ثم استعمل a₁/(1−r) إن تقاربت.",
+        "النتيجة المطلوبة: متباعدة"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q49",
+      "expected": "40 km/h",
+      "steps": [
+        "60/v+60/(v+20)=2.5؛ الحل الموجب 40."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
+      "sourceSpecificCriteriaAr": [
+        "60/v+60/(v+20)=2.5؛ الحل الموجب 40.",
+        "النتيجة المطلوبة: 40 km/h"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q50",
+      "expected": "صحيحة",
+      "steps": [
+        "عوض n=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59",
+      "sourceSpecificCriteriaAr": [
+        "عوض n=1.",
+        "النتيجة المطلوبة: صحيحة"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q51",
+      "expected": "خاطئة",
+      "steps": [
+        "عوض n=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60",
+      "sourceSpecificCriteriaAr": [
+        "عوض n=1.",
+        "النتيجة المطلوبة: خاطئة"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q52",
+      "expected": "صحيحة",
+      "steps": [
+        "عوض n=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
+      "sourceSpecificCriteriaAr": [
+        "عوض n=1.",
+        "النتيجة المطلوبة: صحيحة"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "LAB1",
+      "expected": "1، 5، 10، 10، 5، 1؛ المجموع 32.",
+      "steps": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
+      "sourceSpecificCriteriaAr": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n.",
+        "النتيجة المطلوبة: 1، 5، 10، 10، 5، 1؛ المجموع 32."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB2",
+      "expected": "1، 6، 15، 20، 15، 6، 1؛ المجموع 64.",
+      "steps": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
+      "sourceSpecificCriteriaAr": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n.",
+        "النتيجة المطلوبة: 1، 6، 15، 20، 15، 6، 1؛ المجموع 64."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB3",
+      "expected": "1، 8، 28، 56، 70، 56، 28، 8، 1؛ المجموع 256.",
+      "steps": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
+      "sourceSpecificCriteriaAr": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n.",
+        "النتيجة المطلوبة: 1، 8، 28، 56، 70، 56، 28، 8، 1؛ المجموع 256."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2C1",
+      "expected": "1، 6، 15، 20، 15، 6، 1؛ المجموع 64.",
+      "steps": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
+      "sourceSpecificCriteriaAr": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n.",
+        "النتيجة المطلوبة: 1، 6، 15، 20، 15، 6، 1؛ المجموع 64."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2C2",
+      "expected": "243/1024",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 243/1024"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E1a",
+      "expected": "x^6 + 6x^5y + 15x^4y^2 + 20x^3y^3 + 15x^2y^4 + 6xy^5 + y^6",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 6، 15، 20، 15، 6، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 6، 15، 20، 15، 6، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^6 + 6x^5y + 15x^4y^2 + 20x^3y^3 + 15x^2y^4 + 6xy^5 + y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E1b",
+      "expected": "16x^4 + 96x^3 + 216x^2 + 216x + 81",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(2x)^(4−k)(3)^k.",
+        "المعاملات بالترتيب: 16، 96، 216، 216، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(2x)^(4−k)(3)^k.",
+        "المعاملات بالترتيب: 16، 96، 216، 216، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 16x^4 + 96x^3 + 216x^2 + 216x + 81"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G1a",
+      "expected": "x^7 + 7x^6y + 21x^5y^2 + 35x^4y^3 + 35x^3y^4 + 21x^2y^5 + 7xy^6 + y^7",
+      "steps": [
+        "الحد رقم k+1: C(7,k)(x)^(7−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 7، 21، 35، 35، 21، 7، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(7,k)(x)^(7−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 7، 21، 35، 35، 21، 7، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^7 + 7x^6y + 21x^5y^2 + 35x^4y^3 + 35x^3y^4 + 21x^2y^5 + 7xy^6 + y^7"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G1b",
+      "expected": "243x^5 + 810x^4 + 1080x^3 + 720x^2 + 240x + 32",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(2)^k.",
+        "المعاملات بالترتيب: 243، 810، 1080، 720، 240، 32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(2)^k.",
+        "المعاملات بالترتيب: 243، 810، 1080، 720، 240، 32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 243x^5 + 810x^4 + 1080x^3 + 720x^2 + 240x + 32"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E2",
+      "expected": "32x^5 − 240x^4y + 720x^3y^2 − 1080x^2y^3 + 810xy^4 − 243y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(-3y)^k.",
+        "المعاملات بالترتيب: 32، -240، 720، -1080، 810، -243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(-3y)^k.",
+        "المعاملات بالترتيب: 32، -240، 720، -1080، 810، -243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 32x^5 − 240x^4y + 720x^3y^2 − 1080x^2y^3 + 810xy^4 − 243y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G2a",
+      "expected": "x^4 − 8x^3y + 24x^2y^2 − 32xy^3 + 16y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(-2y)^k.",
+        "المعاملات بالترتيب: 1، -8، 24، -32، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(-2y)^k.",
+        "المعاملات بالترتيب: 1، -8، 24، -32، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^4 − 8x^3y + 24x^2y^2 − 32xy^3 + 16y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G2b",
+      "expected": "243x^5 − 1620x^4y + 4320x^3y^2 − 5760x^2y^3 + 3840xy^4 − 1024y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(-4y)^k.",
+        "المعاملات بالترتيب: 243، -1620، 4320، -5760، 3840، -1024.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/73",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(-4y)^k.",
+        "المعاملات بالترتيب: 243، -1620، 4320، -5760، 3840، -1024.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 243x^5 − 1620x^4y + 4320x^3y^2 − 5760x^2y^3 + 3840xy^4 − 1024y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E3",
+      "expected": "495",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(12,4)=495؛ المعامل = 495×(1)^8×(1)^4=495."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/74",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(12,4)=495؛ المعامل = 495×(1)^8×(1)^4=495.",
+        "النتيجة المطلوبة: 495"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G3a",
+      "expected": "56",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(1)^5×(1)^3=56."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/75",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(1)^5×(1)^3=56.",
+        "النتيجة المطلوبة: 56"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G3b",
+      "expected": "210",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=6.",
+        "C(10,6)=210؛ المعامل = 210×(1)^4×(1)^6=210."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/76",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=6.",
+        "C(10,6)=210؛ المعامل = 210×(1)^4×(1)^6=210.",
+        "النتيجة المطلوبة: 210"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E4",
+      "expected": "15120",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(7,4)=35؛ المعامل = 35×(3)^3×(-2)^4=15120."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(7,4)=35؛ المعامل = 35×(3)^3×(-2)^4=15120.",
+        "النتيجة المطلوبة: 15120"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G4a",
+      "expected": "-4320",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(6,3)=20؛ المعامل = 20×(2)^3×(-3)^3=-4320."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(6,3)=20؛ المعامل = 20×(2)^3×(-3)^3=-4320.",
+        "النتيجة المطلوبة: -4320"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G4b",
+      "expected": "640",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(5,2)=10؛ المعامل = 10×(4)^3×(1)^2=640."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(5,2)=10؛ المعامل = 10×(4)^3×(1)^2=640.",
+        "النتيجة المطلوبة: 640"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E5",
+      "expected": "344064/1953125",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 3.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 3.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 344064/1953125"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G5a",
+      "expected": "35/128",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 4.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/81",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 4.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 35/128"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G5b",
+      "expected": "7/64",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 6.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/82",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 6.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 7/64"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E6",
+      "expected": "16x^4 + 32x^3q^2 + 24x^2q^4 + 8xq^6 + q^8",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(2x)^(4−k)(q^2)^k.",
+        "المعاملات بالترتيب: 16، 32، 24، 8، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/83",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(2x)^(4−k)(q^2)^k.",
+        "المعاملات بالترتيب: 16، 32، 24، 8، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 16x^4 + 32x^3q^2 + 24x^2q^4 + 8xq^6 + q^8"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G6a",
+      "expected": "243x^5 − 810x^4y + 1080x^3y^2 − 720x^2y^3 + 240xy^4 − 32y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(-2y)^k.",
+        "المعاملات بالترتيب: 243، -810، 1080، -720، 240، -32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(-2y)^k.",
+        "المعاملات بالترتيب: 243، -810، 1080، -720، 240، -32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 243x^5 − 810x^4y + 1080x^3y^2 − 720x^2y^3 + 240xy^4 − 32y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G6b",
+      "expected": "16x^8 + 96x^6y + 216x^4y^2 + 216x^2y^3 + 81y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(2x^2)^(4−k)(3y)^k.",
+        "المعاملات بالترتيب: 16، 96، 216، 216، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/85",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(2x^2)^(4−k)(3y)^k.",
+        "المعاملات بالترتيب: 16، 96، 216، 216، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 16x^8 + 96x^6y + 216x^4y^2 + 216x^2y^3 + 81y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2E7",
+      "expected": "Σ من k=0 إلى 5: C(5,k)(2x)^(5−k)(3y)^k",
+      "steps": [
+        "حدود الجمع من صفر إلى n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/86",
+      "sourceSpecificCriteriaAr": [
+        "حدود الجمع من صفر إلى n.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 5: C(5,k)(2x)^(5−k)(3y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2G7",
+      "expected": "Σ من k=0 إلى 7: C(7,k)(3x)^(7−k)(-1y)^k",
+      "steps": [
+        "حدود الجمع من صفر إلى n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/87",
+      "sourceSpecificCriteriaAr": [
+        "حدود الجمع من صفر إلى n.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 7: C(7,k)(3x)^(7−k)(-1y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q1",
+      "expected": "16x^4 + 64x^3y + 96x^2y^2 + 64xy^3 + 16y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(2x)^(4−k)(2y)^k.",
+        "المعاملات بالترتيب: 16، 64، 96، 64، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/88",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(2x)^(4−k)(2y)^k.",
+        "المعاملات بالترتيب: 16، 64، 96، 64، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 16x^4 + 64x^3y + 96x^2y^2 + 64xy^3 + 16y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q2",
+      "expected": "243x^5 + 1215x^4y + 2430x^3y^2 + 2430x^2y^3 + 1215xy^4 + 243y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(3y)^k.",
+        "المعاملات بالترتيب: 243، 1215، 2430، 2430، 1215، 243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/89",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(3y)^k.",
+        "المعاملات بالترتيب: 243، 1215، 2430، 2430، 1215، 243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 243x^5 + 1215x^4y + 2430x^3y^2 + 2430x^2y^3 + 1215xy^4 + 243y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q3",
+      "expected": "x^6 − 24x^5y + 240x^4y^2 − 1280x^3y^3 + 3840x^2y^4 − 6144xy^5 + 4096y^6",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(-4y)^k.",
+        "المعاملات بالترتيب: 1، -24، 240، -1280، 3840، -6144، 4096.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/90",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(x)^(6−k)(-4y)^k.",
+        "المعاملات بالترتيب: 1، -24، 240، -1280، 3840، -6144، 4096.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^6 − 24x^5y + 240x^4y^2 − 1280x^3y^3 + 3840x^2y^4 − 6144xy^5 + 4096y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q4",
+      "expected": "128x^7 + 448x^6 + 672x^5 + 560x^4 + 280x^3 + 84x^2 + 14x + 1",
+      "steps": [
+        "الحد رقم k+1: C(7,k)(2x)^(7−k)(1)^k.",
+        "المعاملات بالترتيب: 128، 448، 672، 560، 280، 84، 14، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(7,k)(2x)^(7−k)(1)^k.",
+        "المعاملات بالترتيب: 128، 448، 672، 560، 280، 84، 14، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 128x^7 + 448x^6 + 672x^5 + 560x^4 + 280x^3 + 84x^2 + 14x + 1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q5",
+      "expected": "27x^3 + 54x^2y + 36xy^2 + 8y^3",
+      "steps": [
+        "الحد رقم k+1: C(3,k)(3x)^(3−k)(2y)^k.",
+        "المعاملات بالترتيب: 27، 54، 36، 8.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/92",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(3,k)(3x)^(3−k)(2y)^k.",
+        "المعاملات بالترتيب: 27، 54، 36، 8.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 27x^3 + 54x^2y + 36xy^2 + 8y^3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q6",
+      "expected": "x^4 − 12x^3y + 54x^2y^2 − 108xy^3 + 81y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(-3y)^k.",
+        "المعاملات بالترتيب: 1، -12، 54، -108، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(x)^(4−k)(-3y)^k.",
+        "المعاملات بالترتيب: 1، -12، 54، -108، 81.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^4 − 12x^3y + 54x^2y^2 − 108xy^3 + 81y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q7",
+      "expected": "32x^5 + 320x^4y + 1280x^3y^2 + 2560x^2y^3 + 2560xy^4 + 1024y^5",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(4y)^k.",
+        "المعاملات بالترتيب: 32، 320، 1280، 2560، 2560، 1024.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(4y)^k.",
+        "المعاملات بالترتيب: 32، 320، 1280، 2560، 2560، 1024.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 32x^5 + 320x^4y + 1280x^3y^2 + 2560x^2y^3 + 2560xy^4 + 1024y^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q8",
+      "expected": "729x^6 + 1458x^5 + 1215x^4 + 540x^3 + 135x^2 + 18x + 1",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(3x)^(6−k)(1)^k.",
+        "المعاملات بالترتيب: 729، 1458، 1215، 540، 135، 18، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/95",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(3x)^(6−k)(1)^k.",
+        "المعاملات بالترتيب: 729، 1458، 1215، 540، 135، 18، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 729x^6 + 1458x^5 + 1215x^4 + 540x^3 + 135x^2 + 18x + 1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q9",
+      "expected": "x^7 − 14x^6y + 84x^5y^2 − 280x^4y^3 + 560x^3y^4 − 672x^2y^5 + 448xy^6 − 128y^7",
+      "steps": [
+        "الحد رقم k+1: C(7,k)(x)^(7−k)(-2y)^k.",
+        "المعاملات بالترتيب: 1، -14، 84، -280، 560، -672، 448، -128.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/96",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(7,k)(x)^(7−k)(-2y)^k.",
+        "المعاملات بالترتيب: 1، -14، 84، -280، 560، -672، 448، -128.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^7 − 14x^6y + 84x^5y^2 − 280x^4y^3 + 560x^3y^4 − 672x^2y^5 + 448xy^6 − 128y^7"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q10",
+      "expected": "8x^3 + 36x^2y + 54xy^2 + 27y^3",
+      "steps": [
+        "الحد رقم k+1: C(3,k)(2x)^(3−k)(3y)^k.",
+        "المعاملات بالترتيب: 8، 36، 54، 27.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/97",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(3,k)(2x)^(3−k)(3y)^k.",
+        "المعاملات بالترتيب: 8، 36، 54، 27.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 8x^3 + 36x^2y + 54xy^2 + 27y^3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q11",
+      "expected": "81648",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(3)^5×(4)^2=81648."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/98",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(3)^5×(4)^2=81648.",
+        "النتيجة المطلوبة: 81648"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q12",
+      "expected": "-56",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(1)^5×(-1)^3=-56."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(1)^5×(-1)^3=-56.",
+        "النتيجة المطلوبة: -56"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q13",
+      "expected": "64512",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(9,4)=126؛ المعامل = 126×(2)^5×(2)^4=64512."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/100",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(9,4)=126؛ المعامل = 126×(2)^5×(2)^4=64512.",
+        "النتيجة المطلوبة: 64512"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q14",
+      "expected": "-14880348",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(10,5)=252؛ المعامل = 252×(3)^5×(-3)^5=-14880348."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(10,5)=252؛ المعامل = 252×(3)^5×(-3)^5=-14880348.",
+        "النتيجة المطلوبة: -14880348"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q15",
+      "expected": "24",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=1.",
+        "C(6,1)=6؛ المعامل = 6×(1)^5×(4)^1=24."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/102",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=1.",
+        "C(6,1)=6؛ المعامل = 6×(1)^5×(4)^1=24.",
+        "النتيجة المطلوبة: 24"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q16",
+      "expected": "672",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(2)^5×(-1)^2=672."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/103",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(2)^5×(-1)^2=672.",
+        "النتيجة المطلوبة: 672"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q17",
+      "expected": "108864",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(3)^5×(2)^3=108864."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(3)^5×(2)^3=108864.",
+        "النتيجة المطلوبة: 108864"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q18",
+      "expected": "10206",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(9,4)=126؛ المعامل = 126×(1)^5×(-3)^4=10206."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/105",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(9,4)=126؛ المعامل = 126×(1)^5×(-3)^4=10206.",
+        "النتيجة المطلوبة: 10206"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q19",
+      "expected": "8257536",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(10,5)=252؛ المعامل = 252×(2)^5×(4)^5=8257536."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/106",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(10,5)=252؛ المعامل = 252×(2)^5×(4)^5=8257536.",
+        "النتيجة المطلوبة: 8257536"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q20",
+      "expected": "-1458",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=1.",
+        "C(6,1)=6؛ المعامل = 6×(3)^5×(-1)^1=-1458."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/107",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=1.",
+        "C(6,1)=6؛ المعامل = 6×(3)^5×(-1)^1=-1458.",
+        "النتيجة المطلوبة: -1458"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q21",
+      "expected": "84",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(1)^5×(2)^2=84."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/108",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(1)^5×(2)^2=84.",
+        "النتيجة المطلوبة: 84"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q22",
+      "expected": "-48384",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(2)^5×(-3)^3=-48384."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=3.",
+        "C(8,3)=56؛ المعامل = 56×(2)^5×(-3)^3=-48384.",
+        "النتيجة المطلوبة: -48384"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q23",
+      "expected": "3024",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(9,4)=126؛ المعامل = 126×(3/2)^5×(4/3)^4=3024."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/110",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=4.",
+        "C(9,4)=126؛ المعامل = 126×(3/2)^5×(4/3)^4=3024.",
+        "النتيجة المطلوبة: 3024"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q24",
+      "expected": "-7/216",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(10,5)=252؛ المعامل = 252×(1/2)^5×(-1/3)^5=-7/216."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/111",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=5.",
+        "C(10,5)=252؛ المعامل = 252×(1/2)^5×(-1/3)^5=-7/216.",
+        "النتيجة المطلوبة: -7/216"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q25",
+      "expected": "4",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=1.",
+        "C(6,1)=6؛ المعامل = 6×(1)^5×(2/3)^1=4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/112",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=1.",
+        "C(6,1)=6؛ المعامل = 6×(1)^5×(2/3)^1=4.",
+        "النتيجة المطلوبة: 4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q26",
+      "expected": "5103/32",
+      "steps": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(3/2)^5×(-1)^2=5103/32."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/113",
+      "sourceSpecificCriteriaAr": [
+        "رقم الحد = k+1؛ إذن k=2.",
+        "C(7,2)=21؛ المعامل = 21×(3/2)^5×(-1)^2=5103/32.",
+        "النتيجة المطلوبة: 5103/32"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q273",
+      "expected": "56",
+      "steps": [
+        "اختر مواقع الإجابات الصح؛ C(8,k)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/114",
+      "sourceSpecificCriteriaAr": [
+        "اختر مواقع الإجابات الصح؛ C(8,k).",
+        "النتيجة المطلوبة: 56"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q275",
+      "expected": "56",
+      "steps": [
+        "اختر مواقع الإجابات الصح؛ C(8,k)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
+      "sourceSpecificCriteriaAr": [
+        "اختر مواقع الإجابات الصح؛ C(8,k).",
+        "النتيجة المطلوبة: 56"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q28a",
+      "expected": "177147/4194304",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 177147/4194304"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q28b",
+      "expected": "360855/2097152",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 4.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 4.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 360855/2097152"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q28c",
+      "expected": "4455/4194304",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 8.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 8.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 4455/4194304"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q29a",
+      "expected": "16777216/244140625",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/119",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 16777216/244140625"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q29b",
+      "expected": "11534336/48828125",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 3.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/120",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 3.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 11534336/48828125"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q29c",
+      "expected": "811008/244140625",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 7.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/121",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 7.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 811008/244140625"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q30",
+      "expected": "82944/1953125",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 3.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/122",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 3.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 82944/1953125"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q31",
+      "expected": "64x^12 + 384x^10y + 960x^8y^2 + 1280x^6y^3 + 960x^4y^4 + 384x^2y^5 + 64y^6",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(2x^2)^(6−k)(2y)^k.",
+        "المعاملات بالترتيب: 64، 384، 960، 1280، 960، 384، 64.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/123",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(2x^2)^(6−k)(2y)^k.",
+        "المعاملات بالترتيب: 64، 384، 960، 1280، 960، 384، 64.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 64x^12 + 384x^10y + 960x^8y^2 + 1280x^6y^3 + 960x^4y^4 + 384x^2y^5 + 64y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q32",
+      "expected": "27x^3 − 81x^2y^2 + 81xy^4 − 27y^6",
+      "steps": [
+        "الحد رقم k+1: C(3,k)(3x)^(3−k)(-3y^2)^k.",
+        "المعاملات بالترتيب: 27، -81، 81، -27.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/124",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(3,k)(3x)^(3−k)(-3y^2)^k.",
+        "المعاملات بالترتيب: 27، -81، 81، -27.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 27x^3 − 81x^2y^2 + 81xy^4 − 27y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q33",
+      "expected": "x^8 + 4x^6y + 6x^4y^2 + 4x^2y^3 + y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(x^2)^(4−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 4، 6، 4، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/125",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(x^2)^(4−k)(y)^k.",
+        "المعاملات بالترتيب: 1، 4، 6، 4، 1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^8 + 4x^6y + 6x^4y^2 + 4x^2y^3 + y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q34",
+      "expected": "32x^5 − 160x^4y^2 + 320x^3y^4 − 320x^2y^6 + 160xy^8 − 32y^10",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(-2y^2)^k.",
+        "المعاملات بالترتيب: 32، -160، 320، -320، 160، -32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/126",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(2x)^(5−k)(-2y^2)^k.",
+        "المعاملات بالترتيب: 32، -160، 320، -320، 160، -32.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 32x^5 − 160x^4y^2 + 320x^3y^4 − 320x^2y^6 + 160xy^8 − 32y^10"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q35",
+      "expected": "729x^12 + 4374x^10y + 10935x^8y^2 + 14580x^6y^3 + 10935x^4y^4 + 4374x^2y^5 + 729y^6",
+      "steps": [
+        "الحد رقم k+1: C(6,k)(3x^2)^(6−k)(3y)^k.",
+        "المعاملات بالترتيب: 729، 4374، 10935، 14580، 10935، 4374، 729.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/127",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(6,k)(3x^2)^(6−k)(3y)^k.",
+        "المعاملات بالترتيب: 729، 4374، 10935، 14580، 10935، 4374، 729.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 729x^12 + 4374x^10y + 10935x^8y^2 + 14580x^6y^3 + 10935x^4y^4 + 4374x^2y^5 + 729y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q36",
+      "expected": "x^3 − 3x^2y^2 + 3xy^4 − y^6",
+      "steps": [
+        "الحد رقم k+1: C(3,k)(x)^(3−k)(−y^2)^k.",
+        "المعاملات بالترتيب: 1، -3، 3، -1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/128",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(3,k)(x)^(3−k)(−y^2)^k.",
+        "المعاملات بالترتيب: 1، -3، 3، -1.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: x^3 − 3x^2y^2 + 3xy^4 − y^6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q37",
+      "expected": "16x^8 + 64x^6y + 96x^4y^2 + 64x^2y^3 + 16y^4",
+      "steps": [
+        "الحد رقم k+1: C(4,k)(2x^2)^(4−k)(2y)^k.",
+        "المعاملات بالترتيب: 16، 64، 96، 64، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/129",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(4,k)(2x^2)^(4−k)(2y)^k.",
+        "المعاملات بالترتيب: 16، 64، 96، 64، 16.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 16x^8 + 64x^6y + 96x^4y^2 + 64x^2y^3 + 16y^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q38",
+      "expected": "243x^5 − 1215x^4y^2 + 2430x^3y^4 − 2430x^2y^6 + 1215xy^8 − 243y^10",
+      "steps": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(-3y^2)^k.",
+        "المعاملات بالترتيب: 243، -1215، 2430، -2430، 1215، -243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/130",
+      "sourceSpecificCriteriaAr": [
+        "الحد رقم k+1: C(5,k)(3x)^(5−k)(-3y^2)^k.",
+        "المعاملات بالترتيب: 243، -1215، 2430، -2430، 1215، -243.",
+        "اجمع الحدود بالترتيب التنازلي لأس الحد الأول.",
+        "النتيجة المطلوبة: 243x^5 − 1215x^4y^2 + 2430x^3y^4 − 2430x^2y^6 + 1215xy^8 − 243y^10"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q39",
+      "expected": "Σ من k=0 إلى 8: C(8,k)(4x)^(8−k)(-2/3y)^k",
+      "steps": [
+        "اكتب الحد العام وحدود الجمع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/131",
+      "sourceSpecificCriteriaAr": [
+        "اكتب الحد العام وحدود الجمع.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 8: C(8,k)(4x)^(8−k)(-2/3y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q40",
+      "expected": "Σ من k=0 إلى 4: C(4,k)(1x)^(4−k)(2/3y)^k",
+      "steps": [
+        "اكتب الحد العام وحدود الجمع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/132",
+      "sourceSpecificCriteriaAr": [
+        "اكتب الحد العام وحدود الجمع.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 4: C(4,k)(1x)^(4−k)(2/3y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q41",
+      "expected": "Σ من k=0 إلى 5: C(5,k)(2x)^(5−k)(-2/3y)^k",
+      "steps": [
+        "اكتب الحد العام وحدود الجمع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/133",
+      "sourceSpecificCriteriaAr": [
+        "اكتب الحد العام وحدود الجمع.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 5: C(5,k)(2x)^(5−k)(-2/3y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q42",
+      "expected": "Σ من k=0 إلى 6: C(6,k)(3x)^(6−k)(2/3y)^k",
+      "steps": [
+        "اكتب الحد العام وحدود الجمع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/134",
+      "sourceSpecificCriteriaAr": [
+        "اكتب الحد العام وحدود الجمع.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 6: C(6,k)(3x)^(6−k)(2/3y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q43",
+      "expected": "Σ من k=0 إلى 7: C(7,k)(4x)^(7−k)(-2/3y)^k",
+      "steps": [
+        "اكتب الحد العام وحدود الجمع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/135",
+      "sourceSpecificCriteriaAr": [
+        "اكتب الحد العام وحدود الجمع.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 7: C(7,k)(4x)^(7−k)(-2/3y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q44",
+      "expected": "Σ من k=0 إلى 8: C(8,k)(1x)^(8−k)(2/3y)^k",
+      "steps": [
+        "اكتب الحد العام وحدود الجمع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/136",
+      "sourceSpecificCriteriaAr": [
+        "اكتب الحد العام وحدود الجمع.",
+        "النتيجة المطلوبة: Σ من k=0 إلى 8: C(8,k)(1x)^(8−k)(2/3y)^k"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q45a",
+      "expected": "1955078125/39182082048",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 9.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/137",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 9.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 1955078125/39182082048"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q45b",
+      "expected": "7568359375/13060694016",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 12، 13، 14.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/138",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 12، 13، 14.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 7568359375/13060694016"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q46a",
+      "expected": "15504",
+      "steps": [
+        "C(20,15)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/139",
+      "sourceSpecificCriteriaAr": [
+        "C(20,15).",
+        "النتيجة المطلوبة: 15504"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q46b",
+      "expected": "277/65536",
+      "steps": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0، 1، 2.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/140",
+      "sourceSpecificCriteriaAr": [
+        "استعمل C(n,j)p^j(1−p)^(n−j).",
+        "قيم j المطلوبة: 0، 1، 2.",
+        "اجمع الاحتمالات المطلوبة دون تقريب وسيط.",
+        "النتيجة المطلوبة: 277/65536"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q47",
+      "expected": "1·x^(2)·y^(0) + 8·x^(3/2)·y^(1/3) + 24·x^(1)·y^(2/3) + 32·x^(1/2)·y^(1) + 16·x^(0)·y^(4/3)",
+      "steps": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/141",
+      "sourceSpecificCriteriaAr": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية.",
+        "النتيجة المطلوبة: 1·x^(2)·y^(0) + 8·x^(3/2)·y^(1/3) + 24·x^(1)·y^(2/3) + 32·x^(1/2)·y^(1) + 16·x^(0)·y^(4/3)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q48",
+      "expected": "1·x^(5/2)·y^(0) + -5·x^(2)·y^(1/3) + 10·x^(3/2)·y^(2/3) + -10·x^(1)·y^(1) + 5·x^(1/2)·y^(4/3) + -1·x^(0)·y^(5/3)",
+      "steps": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/142",
+      "sourceSpecificCriteriaAr": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية.",
+        "النتيجة المطلوبة: 1·x^(5/2)·y^(0) + -5·x^(2)·y^(1/3) + 10·x^(3/2)·y^(2/3) + -10·x^(1)·y^(1) + 5·x^(1/2)·y^(4/3) + -1·x^(0)·y^(5/3)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q49",
+      "expected": "1·x^(3/2)·y^(0) + 6·x^(1)·y^(1/3) + 12·x^(1/2)·y^(2/3) + 8·x^(0)·y^(1)",
+      "steps": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/143",
+      "sourceSpecificCriteriaAr": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية.",
+        "النتيجة المطلوبة: 1·x^(3/2)·y^(0) + 6·x^(1)·y^(1/3) + 12·x^(1/2)·y^(2/3) + 8·x^(0)·y^(1)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q50",
+      "expected": "1·x^(3)·y^(0) + -6·x^(5/2)·y^(1/3) + 15·x^(2)·y^(2/3) + -20·x^(3/2)·y^(1) + 15·x^(1)·y^(4/3) + -6·x^(1/2)·y^(5/3) + 1·x^(0)·y^(2)",
+      "steps": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/144",
+      "sourceSpecificCriteriaAr": [
+        "استخدم نظرية ذات الحدين وحول الجذور إلى أسس كسرية.",
+        "النتيجة المطلوبة: 1·x^(3)·y^(0) + -6·x^(5/2)·y^(1/3) + 15·x^(2)·y^(2/3) + -20·x^(3/2)·y^(1) + 15·x^(1)·y^(4/3) + -6·x^(1/2)·y^(5/3) + 1·x^(0)·y^(2)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q51",
+      "expected": "-448",
+      "steps": [
+        "المعامل = C(n,k)(−2)^k."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/145",
+      "sourceSpecificCriteriaAr": [
+        "المعامل = C(n,k)(−2)^k.",
+        "النتيجة المطلوبة: -448"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q52",
+      "expected": "-8064",
+      "steps": [
+        "المعامل = C(n,k)(−2)^k."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/146",
+      "sourceSpecificCriteriaAr": [
+        "المعامل = C(n,k)(−2)^k.",
+        "النتيجة المطلوبة: -8064"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q53",
+      "expected": "560",
+      "steps": [
+        "المعامل = C(n,k)(−2)^k."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/147",
+      "sourceSpecificCriteriaAr": [
+        "المعامل = C(n,k)(−2)^k.",
+        "النتيجة المطلوبة: 560"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q54",
+      "expected": "144",
+      "steps": [
+        "المعامل = C(n,k)(−2)^k."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/148",
+      "sourceSpecificCriteriaAr": [
+        "المعامل = C(n,k)(−2)^k.",
+        "النتيجة المطلوبة: 144"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q55",
+      "expected": "-7+(24)i",
+      "steps": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/149",
+      "sourceSpecificCriteriaAr": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4.",
+        "النتيجة المطلوبة: -7+(24)i"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q56",
+      "expected": "41+(38)i",
+      "steps": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/150",
+      "sourceSpecificCriteriaAr": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4.",
+        "النتيجة المطلوبة: 41+(38)i"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q57",
+      "expected": "-9+(46)i",
+      "steps": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/151",
+      "sourceSpecificCriteriaAr": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4.",
+        "النتيجة المطلوبة: -9+(46)i"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q58",
+      "expected": "-119+(120)i",
+      "steps": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/152",
+      "sourceSpecificCriteriaAr": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4.",
+        "النتيجة المطلوبة: -119+(120)i"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q59",
+      "expected": "117+(44)i",
+      "steps": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/153",
+      "sourceSpecificCriteriaAr": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4.",
+        "النتيجة المطلوبة: 117+(44)i"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q60",
+      "expected": "52+(47)i",
+      "steps": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/154",
+      "sourceSpecificCriteriaAr": [
+        "طبق نظرية ذات الحدين ثم اختزل قوى i بترديد 4.",
+        "النتيجة المطلوبة: 52+(47)i"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q61",
+      "expected": "x^3 + 6x^2 + 12x + 8؛ انتقال أفقي 2 وحدة يساراً",
+      "steps": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/155",
+      "sourceSpecificCriteriaAr": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين.",
+        "النتيجة المطلوبة: x^3 + 6x^2 + 12x + 8؛ انتقال أفقي 2 وحدة يساراً"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q62",
+      "expected": "x^4 + -4x^3 + 6x^2 + -4x + 1؛ انتقال أفقي 1 وحدة يميناً",
+      "steps": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/156",
+      "sourceSpecificCriteriaAr": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين.",
+        "النتيجة المطلوبة: x^4 + -4x^3 + 6x^2 + -4x + 1؛ انتقال أفقي 1 وحدة يميناً"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q63",
+      "expected": "x^5 + 5x^4 + 10x^3 + 10x^2 + 5x + 1؛ انتقال أفقي 1 وحدة يساراً",
+      "steps": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/157",
+      "sourceSpecificCriteriaAr": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين.",
+        "النتيجة المطلوبة: x^5 + 5x^4 + 10x^3 + 10x^2 + 5x + 1؛ انتقال أفقي 1 وحدة يساراً"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q64",
+      "expected": "x^3 + -9x^2 + 27x + -27؛ انتقال أفقي 3 وحدة يميناً",
+      "steps": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/158",
+      "sourceSpecificCriteriaAr": [
+        "استبدل x بـ x+h؛ وسع باستخدام معاملات ذات الحدين.",
+        "النتيجة المطلوبة: x^3 + -9x^2 + 27x + -27؛ انتقال أفقي 3 وحدة يميناً"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65a2",
+      "expected": "2·x^1·h^0 + 1·x^0·h^1",
+      "steps": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
+      "sourceSpecificCriteriaAr": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h.",
+        "النتيجة المطلوبة: 2·x^1·h^0 + 1·x^0·h^1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65a3",
+      "expected": "3·x^2·h^0 + 3·x^1·h^1 + 1·x^0·h^2",
+      "steps": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/160",
+      "sourceSpecificCriteriaAr": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h.",
+        "النتيجة المطلوبة: 3·x^2·h^0 + 3·x^1·h^1 + 1·x^0·h^2"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65a4",
+      "expected": "4·x^3·h^0 + 6·x^2·h^1 + 4·x^1·h^2 + 1·x^0·h^3",
+      "steps": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/161",
+      "sourceSpecificCriteriaAr": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h.",
+        "النتيجة المطلوبة: 4·x^3·h^0 + 6·x^2·h^1 + 4·x^1·h^2 + 1·x^0·h^3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65a5",
+      "expected": "5·x^4·h^0 + 10·x^3·h^1 + 10·x^2·h^2 + 5·x^1·h^3 + 1·x^0·h^4",
+      "steps": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/162",
+      "sourceSpecificCriteriaAr": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h.",
+        "النتيجة المطلوبة: 5·x^4·h^0 + 10·x^3·h^1 + 10·x^2·h^2 + 5·x^1·h^3 + 1·x^0·h^4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65a6",
+      "expected": "6·x^5·h^0 + 15·x^4·h^1 + 20·x^3·h^2 + 15·x^2·h^3 + 6·x^1·h^4 + 1·x^0·h^5",
+      "steps": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/163",
+      "sourceSpecificCriteriaAr": [
+        "وسع؛ احذف الحد x^n؛ اقسم كل حد متبق على h.",
+        "النتيجة المطلوبة: 6·x^5·h^0 + 15·x^4·h^1 + 20·x^3·h^2 + 15·x^2·h^3 + 6·x^1·h^4 + 1·x^0·h^5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65b",
+      "expected": "4.1،4.01،4.001",
+      "steps": [
+        "فرق القسمة 2x+h."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/164",
+      "sourceSpecificCriteriaAr": [
+        "فرق القسمة 2x+h.",
+        "النتيجة المطلوبة: 4.1،4.01،4.001"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65c",
+      "expected": "مستقيمان y=2x+1 وy=2x+0.1؛ يقتربان من y=2x عند h→0.",
+      "steps": [
+        "ثبت h في كل رسم."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/165",
+      "sourceSpecificCriteriaAr": [
+        "ثبت h في كل رسم.",
+        "النتيجة المطلوبة: مستقيمان y=2x+1 وy=2x+0.1؛ يقتربان من y=2x عند h→0."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q65d",
+      "expected": "nx^(n−1)",
+      "steps": [
+        "بعد القسمة الحد الأول nx^(n−1)، وبقية الحدود تحتوي قوة موجبة من h فتؤول للصفر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/166",
+      "sourceSpecificCriteriaAr": [
+        "بعد القسمة الحد الأول nx^(n−1)، وبقية الحدود تحتوي قوة موجبة من h فتؤول للصفر.",
+        "النتيجة المطلوبة: nx^(n−1)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q66",
+      "expected": "a=2، b=3",
+      "steps": [
+        "a^4=16؛ 4a³b=96."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/167",
+      "sourceSpecificCriteriaAr": [
+        "a^4=16؛ 4a³b=96.",
+        "النتيجة المطلوبة: a=2، b=3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q67",
+      "expected": "الطرفان 1، التماثل، والجمع من الصف السابق؛ التوثيق التاريخي يراجعه المعلم.",
+      "steps": [
+        "استخرج النمط من الصفوف؛ لا تنسب اكتشافاً تاريخياً دون مصدر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/168",
+      "sourceSpecificCriteriaAr": [
+        "استخرج النمط من الصفوف؛ لا تنسب اكتشافاً تاريخياً دون مصدر.",
+        "النتيجة المطلوبة: الطرفان 1، التماثل، والجمع من الصف السابق؛ التوثيق التاريخي يراجعه المعلم."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q68",
+      "expected": "C(9,3)=84",
+      "steps": [
+        "الحد الرابع يقابل k=3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/169",
+      "sourceSpecificCriteriaAr": [
+        "الحد الرابع يقابل k=3.",
+        "النتيجة المطلوبة: C(9,3)=84"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q69",
+      "expected": "x³+y³+z³+3x²y+3x²z+3xy²+3y²z+3xz²+3yz²+6xyz",
+      "steps": [
+        "اكتب ((x+y)+z)^3 ثم وسع مرة ثانية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "sourceSpecificCriteriaAr": [
+        "اكتب ((x+y)+z)^3 ثم وسع مرة ثانية.",
+        "النتيجة المطلوبة: x³+y³+z³+3x²y+3x²z+3xy²+3y²z+3xz²+3yz²+6xyz"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q70",
+      "expected": "ضع x=y=1 في نظرية ذات الحدين.",
+      "steps": [
+        "(1+1)^n=Σ C(n,k)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
+      "sourceSpecificCriteriaAr": [
+        "(1+1)^n=Σ C(n,k).",
+        "النتيجة المطلوبة: ضع x=y=1 في نظرية ذات الحدين."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q71",
+      "expected": "1، 8، 28، 56، 70، 56، 28، 8، 1؛ المجموع 256.",
+      "steps": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/172",
+      "sourceSpecificCriteriaAr": [
+        "الطرفان 1؛ كل عنصر داخلي مجموع العنصرين فوقه.",
+        "مجموع الصف 2^n.",
+        "النتيجة المطلوبة: 1، 8، 28، 56، 70، 56، 28، 8، 1؛ المجموع 256."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q72",
+      "expected": "نعم؛ C(7,3)=C(7,4)=35",
+      "steps": [
+        "تناظر الصف."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/173",
+      "sourceSpecificCriteriaAr": [
+        "تناظر الصف.",
+        "النتيجة المطلوبة: نعم؛ C(7,3)=C(7,4)=35"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q73",
+      "expected": "4320",
+      "steps": [
+        "أس x هو 6−2k؛ k=3؛ C(6,3)2³3³."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/174",
+      "sourceSpecificCriteriaAr": [
+        "أس x هو 6−2k؛ k=3؛ C(6,3)2³3³.",
+        "النتيجة المطلوبة: 4320"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q74",
+      "expected": "تثبت عند n=0؛ بالضرب في (x+y) تتجمع المعاملات وفق C(n,k)+C(n,k−1)=C(n+1,k).",
+      "steps": [
+        "اذكر قاعدة البداية، فرض الاستقراء، الخطوة، ومعاملات الطرفين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/175",
+      "sourceSpecificCriteriaAr": [
+        "اذكر قاعدة البداية، فرض الاستقراء، الخطوة، ومعاملات الطرفين.",
+        "النتيجة المطلوبة: تثبت عند n=0؛ بالضرب في (x+y) تتجمع المعاملات وفق C(n,k)+C(n,k−1)=C(n+1,k)."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2Q75",
+      "expected": "10=10",
+      "steps": [
+        "عوض."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/176",
+      "sourceSpecificCriteriaAr": [
+        "عوض.",
+        "النتيجة المطلوبة: 10=10"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q76",
+      "expected": "صحيحة",
+      "steps": [
+        "3^n فردي دائماً؛ ناقص 1 زوجي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/177",
+      "sourceSpecificCriteriaAr": [
+        "3^n فردي دائماً؛ ناقص 1 زوجي.",
+        "النتيجة المطلوبة: صحيحة"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q77",
+      "expected": "64",
+      "steps": [
+        "2⁶."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/178",
+      "sourceSpecificCriteriaAr": [
+        "2⁶.",
+        "النتيجة المطلوبة: 64"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q78",
+      "expected": "قطع ناقص؛ نصفا المحورين 4 و3",
+      "steps": [
+        "قارن الصورة القياسية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/179",
+      "sourceSpecificCriteriaAr": [
+        "قارن الصورة القياسية.",
+        "النتيجة المطلوبة: قطع ناقص؛ نصفا المحورين 4 و3"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q79",
+      "expected": "قطع مكافئ؛ الرأس (0,0)",
+      "steps": [
+        "قارن الصورة القياسية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/180",
+      "sourceSpecificCriteriaAr": [
+        "قارن الصورة القياسية.",
+        "النتيجة المطلوبة: قطع مكافئ؛ الرأس (0,0)"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q80",
+      "expected": "قطع زائد؛ المحور الحقيقي أفقي",
+      "steps": [
+        "قارن الصورة القياسية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/181",
+      "sourceSpecificCriteriaAr": [
+        "قارن الصورة القياسية.",
+        "النتيجة المطلوبة: قطع زائد؛ المحور الحقيقي أفقي"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q81",
+      "expected": "100،110،121،133.1؛ P=100(1.1)^t",
+      "steps": [
+        "اضرب في 1.1 كل سنة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/182",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في 1.1 كل سنة.",
+        "النتيجة المطلوبة: 100،110،121،133.1؛ P=100(1.1)^t"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q82",
+      "expected": "(5,5)",
+      "steps": [
+        "اجمع المتجهين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/183",
+      "sourceSpecificCriteriaAr": [
+        "اجمع المتجهين.",
+        "النتيجة المطلوبة: (5,5)"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q83",
+      "expected": "126",
+      "steps": [
+        "9!/(4!5!)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/184",
+      "sourceSpecificCriteriaAr": [
+        "9!/(4!5!).",
+        "النتيجة المطلوبة: 126"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q84",
+      "expected": "24",
+      "steps": [
+        "4!."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/185",
+      "sourceSpecificCriteriaAr": [
+        "4!.",
+        "النتيجة المطلوبة: 24"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "G2Q85",
+      "expected": "8x³−36x²+54x−27",
+      "steps": [
+        "معاملات 1،3،3،1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/186",
+      "sourceSpecificCriteriaAr": [
+        "معاملات 1،3،3،1.",
+        "النتيجة المطلوبة: 8x³−36x²+54x−27"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "CD1",
+      "expected": "21",
+      "steps": [
+        "7×6/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/187",
+      "sourceSpecificCriteriaAr": [
+        "7×6/2.",
+        "النتيجة المطلوبة: 21"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "groupId": "CD2",
+      "expected": "216",
+      "steps": [
+        "6×4×9."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/188",
+      "sourceSpecificCriteriaAr": [
+        "6×4×9.",
+        "النتيجة المطلوبة: 216"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "groupId": "CD3",
+      "expected": "3/8",
+      "steps": [
+        "C(4,2)/16."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/189",
+      "sourceSpecificCriteriaAr": [
+        "C(4,2)/16.",
+        "النتيجة المطلوبة: 3/8"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}
