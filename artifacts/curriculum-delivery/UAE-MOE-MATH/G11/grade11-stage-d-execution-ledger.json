@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-06T17:02:33.505758+00:00",
+  "updatedAtUtc": "2026-12-06T17:06:47.235563+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -355,11 +355,12 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 37 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 37 explicit-step repairs written; compiled runtime retest pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING",
       "updatedAtUtc": "2026-12-06T16:18:46.529Z"
@@ -5032,15 +5033,11 @@
     }
   ],
   "latestRepair": {
-    "kind": "MATRIX_UNDEFINED_NORMALIZATION",
+    "kind": "G11-005_EXPLICIT_MATHEMATICAL_STEPS",
+    "repairedCount": 37,
     "retest": "REQUIRED",
     "sourceDenominatorChanged": false,
-    "gradingCriteriaChanged": false,
-    "files": [
-      "src\\Edulytics.Services\\Mathematics\\UaeG11Unit3SystemsQuestions.MatrixOperations.cs",
-      "src\\Edulytics.Services\\Mathematics\\UaeG11Unit3SystemsQuestions.MatrixProducts.cs",
-      "src\\Edulytics.Services\\Mathematics\\UaeG11Unit3SystemsQuestions.MatrixProducts.SourceTasks.cs"
-    ]
+    "gradingCriteriaChanged": false
   },
   "ownerAcademicApproval": {
     "status": "OWNER_ACADEMIC_APPROVAL_DECLARED",
@@ -5090,6 +5087,13 @@
     "lessonCount": 130,
     "affectedLessons": 123,
     "shortExampleCount": 9899,
-    "note": "Counts are structural defects, not evidence that every other example is mathematically correct. Do not pad examples or lower validator minimum."
+    "note": "Counts are structural defects, not evidence that every other example is mathematically correct. Do not pad examples or lower validator minimum.",
+    "subsequentRepair": {
+      "lessonOrdinal": 5,
+      "repaired": 37,
+      "remainingShortExamplesStatic": 9862,
+      "remainingAffectedLessonsStatic": 122,
+      "runtimeRetest": "NOT_RUN"
+    }
   }
 }
