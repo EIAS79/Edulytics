@@ -1,0 +1,134 @@
+name: UAE Grade 11 - one-time G11-007 atomic content repair
+on:
+  push:
+    branches: [feat/uae-g11-unified-arabic-abc-v2]
+    paths: [.github/workflows/uae-g11-stage-d-apply-007-once.yml]
+permissions:
+  contents: write
+jobs:
+  apply-verified-patch:
+    if: github.repository == 'EIAS79/Edulytics' && github.ref == 'refs/heads/feat/uae-g11-unified-arabic-abc-v2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Validate exact predecessor, repair and content hashes
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 9447f316c0b05cb27314f0a3c439f161f0cc2fbf
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/uae-g11-stage-d-apply-007-once.yml"
+          python3 - <<'PY'
+          import copy, datetime, hashlib, json, os, pathlib, subprocess
+          d = pathlib.Path('artifacts/curriculum-delivery/UAE-MOE-MATH/G11')
+          pp = d/'lesson-007-stage-d-worked-example-patch-pending.json'
+          lp = d/'grade11-stage-d-execution-ledger.json'
+          patch = json.loads(pp.read_text(encoding='utf-8'))
+          assert patch['status'] == 'D_REPAIR_PREPARED_NOT_APPLIED'
+          assert patch['lessonCode'] == 'PED:UAE-MOE-MATH:L11:UNIFIED:02:01'
+          assert patch['ordinal'] == 7
+          np = pathlib.Path(patch['richV2Path'])
+          cp = pathlib.Path(patch['canonicalPackPath'])
+          def blob(p):
+              return subprocess.check_output(['git','hash-object',str(p)], text=True).strip()
+          assert blob(np) == 'd039fcee7b14d59b26e25512b684afcec9dfd477'
+          assert blob(cp) == '5a94f9692a5f9d8ae69f2c9b7074c2234a8124ed'
+          nr = np.read_bytes().decode('utf-8')
+          cr = cp.read_bytes().decode('utf-8')
+          native = json.loads(nr)
+          canonical = json.loads(cr)
+          orig = copy.deepcopy(canonical)
+          assert len(canonical['Lessons']) == 130
+          assert len(native['Lessons']) == 1
+          lesson = native['Lessons'][0]
+          assert lesson['LessonCode'] == patch['lessonCode']
+          assert lesson['CultureCode'] == 'ar'
+          examples = lesson['WorkedExamples']
+          cl = [v for v in canonical['Lessons'] if v['LessonCode'] == patch['lessonCode']]
+          assert len(cl) == 1
+          cl = cl[0]
+          assert len(cl['Translations']) == 1
+          t = cl['Translations'][0]
+          assert t['CultureCode'] == 'ar'
+          def bodyhash(t):
+              return hashlib.sha256(('\n'.join(t.values())+'\n').encode('utf-8')).hexdigest()
+          assert bodyhash(t) == cl['CanonicalBodySha256'] == patch['previousCanonicalBodySha256']
+          old_steps = t['StepByStepSolutions']
+          new_steps = old_steps
+          assert len(examples) == patch['workedExampleCount'] == 168
+          assert len(patch['patches']) == patch['preparedRepairCount'] == 116
+          assert sum(len(e['Steps']) < 3 for e in examples) == 116
+          assert len({x['index'] for x in patch['patches']}) == 116
+          for x in patch['patches']:
+              e = examples[x['index']]
+              assert e['Title'] == x['title'] and e['Question'] == x['expectedQuestion'] and e['Answer'] == x['expectedAnswer']
+              assert e['Steps'] == x['expectedOldSteps'] and e['Check'] == x['expectedOldCheck']
+              assert len(e['Steps']) < 3 <= len(x['newSteps'])
+              assert all(isinstance(s,str) and s.strip() for s in x['newSteps'])
+              before = '\n'.join([e['Title'],*e['Steps'],e['Check']])
+              after = '\n'.join([e['Title'],*x['newSteps'],x['newCheck']])
+              assert new_steps.count(before) == 1
+              new_steps = new_steps.replace(before,after,1)
+              e['Steps'] = x['newSteps']
+              e['Check'] = x['newCheck']
+          assert all(len(e['Steps']) >= 3 for e in examples)
+          t['StepByStepSolutions'] = new_steps
+          assert bodyhash(t) == patch['preparedCanonicalBodySha256']
+          cl['CanonicalBodySha256'] = bodyhash(t)
+          def replace_once(s,a,b):
+              assert s.count(a) == 1
+              return s.replace(a,b,1)
+          cr2 = replace_once(cr,json.dumps(old_steps,ensure_ascii=False),json.dumps(new_steps,ensure_ascii=False))
+          cr2 = replace_once(cr2,patch['previousCanonicalBodySha256'],patch['preparedCanonicalBodySha256'])
+          assert json.loads(cr2) == canonical
+          assert all(a == b for a,b in zip(orig['Lessons'],canonical['Lessons']) if a['LessonCode'] != patch['lessonCode'])
+          def native_blob(s):
+              b=s.encode('utf-8')
+              return hashlib.sha1(f'blob {len(b)}\0'.encode()+b).hexdigest()
+          variants = [json.dumps(native,ensure_ascii=False,indent=i)+end for i in [2,4] for end in ['\n','']]
+          variants += [v.replace('\n','\r\n') for v in variants]
+          valid = [v for v in variants if native_blob(v) == patch['preparedNativeBlob']]
+          assert valid, 'Prepared native blob hash not reproduced; no content update'
+          np.write_bytes(valid[0].encode('utf-8'))
+          cp.write_bytes(cr2.encode('utf-8'))
+          assert blob(np) == patch['preparedNativeBlob']
+          assert json.loads(np.read_text(encoding='utf-8')) == native
+          assert json.loads(cp.read_text(encoding='utf-8')) == canonical
+          now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          patch.update(status='D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI',remainingShortInBranch=0,appliedRepairCount=116,canonicalPackBlob=blob(cp),appliedViaRunId=int(os.environ['GITHUB_RUN_ID']),appliedAtUtc=now)
+          patch['blocker']='Atomic content repair validated; compiled runtime retest pending. Source and release gates unchanged.'
+          pp.write_text(json.dumps(patch,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          ledger=json.loads(lp.read_text(encoding='utf-8'))
+          assert ledger['verifiedLessons']==0 and ledger['firstIncompleteLessonOrdinal']==1
+          assert len(ledger['lessons'])==130
+          run=47700524490
+          if run not in ledger['actionsRunIds']:
+              ledger['actionsRunIds'].append(run)
+              ledger['technicalRuns'].append(dict(candidateSha='9447f316c0b05cb27314f0a3c439f161f0cc2fbf',runId=run,structural='PASS',sourceGate='FAIL',build='PASS',grade11Contracts=dict(passed=1855,failed=107,total=1962),relatedRegressions=dict(passed=15046,failed=136,total=15182),authenticatedE2E='NOT_RUN',jobs=[146243289711,146243289964,146243289974]))
+          l=next(v for v in ledger['lessons'] if v['lessonOrdinal']==7)
+          l['openDefects']=[s for s in l['openDefects'] if not s.startswith('RICH_V2:')]+['RICH_V2: 116 item-specific derivations applied in both content representations; compiled runtime retest pending']
+          l['updatedAtUtc']=now
+          repair=ledger['latestRepair']['lesson007WorkedExamples']
+          repair.update(applied=116,remainingShortInBranch=0,status=patch['status'],canonicalPackBlob=blob(cp),applicationRunId=int(os.environ['GITHUB_RUN_ID']))
+          ledger['updatedAtUtc']=now
+          lp.write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          paths=[str(np),str(cp),str(pp),str(lp)]
+          subprocess.run(['git','add','--',*paths],check=True)
+          actual=subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines()
+          assert sorted(actual)==sorted(paths)
+          subprocess.run(['git','diff','--cached','--check'],check=True)
+          print('Validated 116/116 repairs; 168 examples; 0 short examples; 129 other lessons unchanged; both prepared hashes match. No runtime or source gate claimed.')
+          PY
+      - name: Save atomic change to draft branch (normal fast-forward only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          target=refs/heads/feat/uae-g11-unified-arabic-abc-v2
+          test "$(git ls-remote origin "$target" | cut -f1)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "fix(g11): atomically apply 116 verified G11-007 worked-example derivations"
+          git push origin "HEAD:$target"
