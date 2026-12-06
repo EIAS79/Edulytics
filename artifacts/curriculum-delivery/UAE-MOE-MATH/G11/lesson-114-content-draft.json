@@ -1,0 +1,2551 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 192,
+      "count": 6,
+      "printedStart": 179,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-114",
+  "title": "الاحتمال والفرص",
+  "sections": [
+    {
+      "title": "الاحتمال",
+      "explanation": "لنتائج متساوية الاحتمال، احتمال الحدث نسبة عدد النتائج المفضلة إلى عدد النتائج الكلي.",
+      "example": "6 من 15 =2/5."
+    },
+    {
+      "title": "النجاح والفشل",
+      "explanation": "نجاح الحدث يعني وقوعه، وفشله يعني وقوع متممه.",
+      "example": "P(E)=0.7 ⇒ P(Eᶜ)=0.3."
+    },
+    {
+      "title": "حدود الاحتمال",
+      "explanation": "المستحيل احتماله صفر والمؤكد احتماله واحد.",
+      "example": "سحب كرة خضراء من صندوق لا يحتوي خضراء: 0."
+    },
+    {
+      "title": "السحب دون إعادة",
+      "explanation": "عند اختيار مجموعة دون ترتيب من فئتين، عد الحالات المفضلة بالتوافيق.",
+      "example": "من 10 بينها 4 مميزة: احتمال اختيار اثنتين مميزتين C(4,2)/C(10,2)."
+    },
+    {
+      "title": "واحدة على الأقل",
+      "explanation": "أسهل طريقة أحياناً حساب احتمال عدم وقوع أي نجاح ثم طرحه من 1.",
+      "example": "اختيار r دون إعادة: 1−C(n−k,r)/C(n,r)."
+    },
+    {
+      "title": "الفرص",
+      "explanation": "الفرص مع الحدث نسبة النجاح إلى الفشل؛ ضده تعكس الطرفين.",
+      "example": "6:9=2:3."
+    },
+    {
+      "title": "التحويل",
+      "explanation": "الفرص a:b تعطي احتمال a/(a+b). الاحتمال p يعطي p:(1−p).",
+      "example": "3:2 ⇒ 3/5."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 192,
+      "printedPage": 179,
+      "topic": "الاحتمال والفرص",
+      "prompt": "اختيرت 400 أسرة بانتظام من 80000. ما احتمال اختيار أسرة معينة؟",
+      "answer": "1/200",
+      "steps": [
+        "عدد النتائج المفضلة 400 من 80000؛ P=400/80000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 192,
+      "printedPage": 179,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 6 كرات حمراء و8 زرقاء و2 بيضاء؛ احتمال الحمراء؟",
+      "answer": "3/8",
+      "steps": [
+        "عدد النتائج المفضلة 6 من 16؛ P=6/16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 192,
+      "printedPage": 179,
+      "topic": "الاحتمال والفرص",
+      "prompt": "في الصندوق السابق احتمال غير البيضاء؟",
+      "answer": "7/8",
+      "steps": [
+        "عدد النتائج المفضلة 14 من 16؛ P=14/16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 193,
+      "printedPage": 180,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 24 عناصر، منها 5 من الفئة A. نسحب 3 دون إعادة وبانتظام. جد احتمال اختيار 3 من A بالضبط.",
+      "answer": "5/1012",
+      "steps": [
+        "المفضل C(5,3)C(19,0)=10؛ الكلي C(24,3)=2024.",
+        "عدد النتائج المفضلة 10 من 2024؛ P=10/2024."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 193,
+      "printedPage": 180,
+      "topic": "الاحتمال والفرص",
+      "prompt": "من 40 قطعة بينها 12 معيبة، اختيرت 4 دون إعادة. احتمال وجود معيبة واحدة على الأقل؟",
+      "answer": "1091/1406",
+      "steps": [
+        "متمم الحدث هو اختيار أربع سليمة؛ اطرح C(28,4)/C(40,4) من 1.",
+        "عدد النتائج المفضلة 70915 من 91390؛ P=70915/91390."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.at_least_one_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5a",
+      "physicalPage": 194,
+      "printedPage": 181,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 7 بطاقات خضراء و5 برتقالية. احتمال البرتقالية؟",
+      "answer": "5/12",
+      "steps": [
+        "عدد النتائج المفضلة 5 من 12؛ P=5/12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5b",
+      "physicalPage": 194,
+      "printedPage": 181,
+      "topic": "الاحتمال والفرص",
+      "prompt": "في الصندوق السابق ما فرص البرتقالية مع الحدث؟",
+      "answer": "5:7",
+      "steps": [
+        "الفرص مع الحدث = 5:7؛ بسط الطرفين بالقاسم المشترك 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.odds_from_counts"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6",
+      "physicalPage": 194,
+      "printedPage": 181,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 25 عناصر، منها 11 من الفئة A. نسحب 6 دون إعادة وبانتظام. جد فرص اختيار 3 من A بالضبط.",
+      "answer": "39:76",
+      "steps": [
+        "المفضل C(11,3)C(14,3)=60060؛ الكلي C(25,6)=177100.",
+        "الفرص مع الحدث = 60060:117040؛ بسط الطرفين بالقاسم المشترك 1540."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "فسر P(E)=1/2.",
+      "answer": "الحدث ومتممه متساويا الاحتمال.",
+      "steps": [
+        "لا يعني أن الحدث يقع حتماً كل محاولتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صف مثالين لاستعمال الاحتمال في تقارير البيانات.",
+      "answer": "تقدير نسبة تأخر الرحلات من عينة؛ تقدير نسبة إجابة في استطلاع عشوائي.",
+      "steps": [
+        "حدد العينة والحدث والافتراضات؛ لا تدّع الاطلاع على تقرير بعينه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "قارن احتمال النجاح والفرص معه.",
+      "answer": "الاحتمال s/(s+f)؛ الفرص s:f.",
+      "steps": [
+        "المقام مختلف؛ الفرص قد تتجاوز 1 كنسبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "إذا كانت فرص نجاح مشروع 4:3، فما احتمال نجاحه؟",
+      "answer": "4/7",
+      "steps": [
+        "اجمع 4+3 في المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.probability_from_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "هل قول إن فرص النجاح 4:3 تعني احتمال 4/3 صحيح؟",
+      "answer": "لا؛ الاحتمال 4/7.",
+      "steps": [
+        "الاحتمال لا يتجاوز 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.probability_from_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 5 بيضاء و8 زرقاء و7 حمراء. احتمال زرقاء؟",
+      "answer": "2/5",
+      "steps": [
+        "عدد النتائج المفضلة 8 من 20؛ P=8/20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 5 بيضاء و8 زرقاء و7 حمراء. احتمال غير الحمراء؟",
+      "answer": "13/20",
+      "steps": [
+        "عدد النتائج المفضلة 13 من 20؛ P=13/20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 5 بيضاء و8 زرقاء و7 حمراء. احتمال سوداء؟",
+      "answer": "0",
+      "steps": [
+        "عدد النتائج المفضلة 0 من 20؛ P=0/20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "بين 15 موظفاً 9 ذوو خبرة. احتمال اختيار أحدهم؟",
+      "answer": "3/5",
+      "steps": [
+        "عدد النتائج المفضلة 9 من 15؛ P=9/15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 9 عناصر، منها 5 من الفئة A. نسحب 3 دون إعادة وبانتظام. جد فرص اختيار 3 من A بالضبط.",
+      "answer": "5:37",
+      "steps": [
+        "المفضل C(5,3)C(4,0)=10؛ الكلي C(9,3)=84.",
+        "الفرص مع الحدث = 10:74؛ بسط الطرفين بالقاسم المشترك 2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 9 عناصر، منها 5 من الفئة A. نسحب 3 دون إعادة وبانتظام. جد فرص اختيار 1 من A بالضبط.",
+      "answer": "5:9",
+      "steps": [
+        "المفضل C(5,1)C(4,2)=30؛ الكلي C(9,3)=84.",
+        "الفرص مع الحدث = 30:54؛ بسط الطرفين بالقاسم المشترك 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 9 عناصر، منها 5 من الفئة A. نسحب 3 دون إعادة وبانتظام. جد فرص اختيار 2 من A بالضبط.",
+      "answer": "10:11",
+      "steps": [
+        "المفضل C(5,2)C(4,1)=40؛ الكلي C(9,3)=84.",
+        "الفرص مع الحدث = 40:44؛ بسط الطرفين بالقاسم المشترك 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "في نموذج احتمال المطر 75%، ما الفرص مع عدم المطر؟",
+      "answer": "1:3",
+      "steps": [
+        "الفرص مع الحدث = 25:75؛ بسط الطرفين بالقاسم المشترك 25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.odds_from_decimal"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة قياسية من 52 بطاقة؛ احتمال صورة (J,Q,K)؟",
+      "answer": "3/13",
+      "steps": [
+        "عدد النتائج المفضلة 12 من 52؛ P=12/52."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة قياسية من 52 بطاقة؛ احتمال رقم من 2 إلى 6؟",
+      "answer": "5/13",
+      "steps": [
+        "عدد النتائج المفضلة 20 من 52؛ P=20/52."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة قياسية من 52 بطاقة؛ احتمال سوداء غير صورة؟",
+      "answer": "5/13",
+      "steps": [
+        "عدد النتائج المفضلة 20 من 52؛ P=20/52."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة قياسية من 52 بطاقة؛ احتمال غير صورة؟",
+      "answer": "10/13",
+      "steps": [
+        "عدد النتائج المفضلة 40 من 52؛ P=40/52."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "باقة 6 حمراء و3 بيضاء و4 وردية؛ احتمال حمراء؟",
+      "answer": "6/13",
+      "steps": [
+        "عدد النتائج المفضلة 6 من 13؛ P=6/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "باقة 6 حمراء و3 بيضاء و4 وردية؛ احتمال بيضاء؟",
+      "answer": "3/13",
+      "steps": [
+        "عدد النتائج المفضلة 3 من 13؛ P=3/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "باقة 6 حمراء و3 بيضاء و4 وردية؛ احتمال غير وردية؟",
+      "answer": "9/13",
+      "steps": [
+        "عدد النتائج المفضلة 9 من 13؛ P=9/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "باقة 6 حمراء و3 بيضاء و4 وردية؛ احتمال حمراء أو وردية؟",
+      "answer": "10/13",
+      "steps": [
+        "عدد النتائج المفضلة 10 من 13؛ P=10/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 30 عناصر، منها 6 من الفئة A. نسحب 2 دون إعادة وبانتظام. جد احتمال اختيار 2 من A بالضبط.",
+      "answer": "1/29",
+      "steps": [
+        "المفضل C(6,2)C(24,0)=15؛ الكلي C(30,2)=435.",
+        "عدد النتائج المفضلة 15 من 435؛ P=15/435."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 30 عناصر، منها 9 من الفئة A. نسحب 2 دون إعادة وبانتظام. جد احتمال اختيار 2 من A بالضبط.",
+      "answer": "12/145",
+      "steps": [
+        "المفضل C(9,2)C(21,0)=36؛ الكلي C(30,2)=435.",
+        "عدد النتائج المفضلة 36 من 435؛ P=36/435."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة 8 أقراص A و12 B و10 C؛ اختيار اثنين دون إعادة. احتمال واحد A وواحد B؟",
+      "answer": "32/145",
+      "steps": [
+        "عدد النتائج المفضلة 96 من 435؛ P=96/435."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "في المجموعة السابقة احتمال ألا يكون أي من الاثنين B؟",
+      "answer": "51/145",
+      "steps": [
+        "عدد النتائج المفضلة 153 من 435؛ P=153/435."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مكعب عادل يرمى مرتين باستقلال. احتمال ظهور 4 في المرتين؟",
+      "answer": "1/36",
+      "steps": [
+        "عدد النتائج المفضلة 1 من 36؛ P=1/36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.repeated_result_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 2 خضراء و3 صفراء و4 حمراء، اختيار اثنتين دون إعادة؛ فرص حمراوين؟",
+      "answer": "1:5",
+      "steps": [
+        "الفرص مع الحدث = 6:30؛ بسط الطرفين بالقاسم المشترك 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 2 خضراء و3 صفراء و4 حمراء، اختيار اثنتين دون إعادة؛ فرص لا صفراء؟",
+      "answer": "5:7",
+      "steps": [
+        "الفرص مع الحدث = 15:21؛ بسط الطرفين بالقاسم المشترك 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 2 خضراء و3 صفراء و4 حمراء، اختيار اثنتين دون إعادة؛ فرص خضراء وحمراء؟",
+      "answer": "2:7",
+      "steps": [
+        "الفرص مع الحدث = 8:28؛ بسط الطرفين بالقاسم المشترك 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صندوق 2 خضراء و3 صفراء و4 حمراء، اختيار اثنتين دون إعادة؛ فرص لونين مختلفين؟",
+      "answer": "13:5",
+      "steps": [
+        "الفرص مع الحدث = 26:10؛ بسط الطرفين بالقاسم المشترك 2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة 10 من A و12 من B و4 من C؛ اختر 3 دون إعادة. فرص ثلاث من A؟",
+      "answer": "3:62",
+      "steps": [
+        "الفرص مع الحدث = 120:2480؛ بسط الطرفين بالقاسم المشترك 40."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة 10 من A و12 من B و4 من C؛ اختر 3 دون إعادة. فرص اثنتان B وواحدة A؟",
+      "answer": "33:97",
+      "steps": [
+        "الفرص مع الحدث = 660:1940؛ بسط الطرفين بالقاسم المشترك 20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة 10 من A و12 من B و4 من C؛ اختر 3 دون إعادة. فرص لا واحدة B؟",
+      "answer": "7:43",
+      "steps": [
+        "الفرص مع الحدث = 364:2236؛ بسط الطرفين بالقاسم المشترك 52."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة 10 من A و12 من B و4 من C؛ اختر 3 دون إعادة. فرص واحدة C فقط؟",
+      "answer": "231:419",
+      "steps": [
+        "الفرص مع الحدث = 924:1676؛ بسط الطرفين بالقاسم المشترك 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "الفرص مع حدث 1:199. ما احتمال وقوعه؟",
+      "answer": "1/200",
+      "steps": [
+        "P=1/(1+199)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.probability_from_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "topic": "الاحتمال والفرص",
+      "prompt": "احتمال قبول في نموذج 7/10. ما الفرص معه؟",
+      "answer": "7:3",
+      "steps": [
+        "الفرص مع الحدث = 7:3؛ بسط الطرفين بالقاسم المشترك 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.odds_from_decimal"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36b",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "اختر 5 من أربع فئات كل منها 13 بطاقة. ما فرص ثلاث من فئة واحدة واثنتين من فئة أخرى (الفئتان غير محددتين)؟",
+      "answer": "429:3736",
+      "steps": [
+        "الفرص مع الحدث = 267696:2331264؛ بسط الطرفين بالقاسم المشترك 624."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.two_suit_pattern_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "الفرص مع حدث في نموذج 2:5. جد الاحتمال.",
+      "answer": "2/7",
+      "steps": [
+        "2/(2+5)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.probability_from_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "إذا قدر احتمال نجاح محاولة بـ0.28، فما الفرص معه؟",
+      "answer": "7:18",
+      "steps": [
+        "الفرص مع الحدث = 28:72؛ بسط الطرفين بالقاسم المشترك 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.odds_from_decimal"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39a",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "اختيار ترتيب عشوائي من ثلاث بطاقات مختلفة مأخوذة من 0…9. ما احتمال ترتيب محدد؟",
+      "answer": "1/720",
+      "steps": [
+        "عدد النتائج المفضلة 1 من 720؛ P=1/720."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.ordered_pattern_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39b",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "اختيار ثلاث خانات عشوائية مستقلة من 0…9 مع السماح بالتكرار. ما الفرص ضد ترتيب محدد؟",
+      "answer": "999:1",
+      "steps": [
+        "الفرص ضد الحدث = 999:1؛ بسط الطرفين بالقاسم المشترك 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.odds_from_counts"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40a",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "اختير جنسان في نموذج مستقل متساوي الاحتمال. احتمال أن تكون النتيجتان A؟",
+      "answer": "1/4",
+      "steps": [
+        "عدد النتائج المفضلة 1 من 4؛ P=1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40b",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "في النموذج السابق إذا عرفت أن الأولى A، ما فرص أن تكون الثانية A؟",
+      "answer": "1:1",
+      "steps": [
+        "الفرص مع الحدث = 1:1؛ بسط الطرفين بالقاسم المشترك 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.odds_from_counts"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41a",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 18 عناصر، منها 14 من الفئة A. نسحب 8 دون إعادة وبانتظام. جد احتمال اختيار 8 من A بالضبط.",
+      "answer": "7/102",
+      "steps": [
+        "المفضل C(14,8)C(4,0)=3003؛ الكلي C(18,8)=43758.",
+        "عدد النتائج المفضلة 3003 من 43758؛ P=3003/43758."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41b",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 18 عناصر، منها 14 من الفئة A. نسحب 8 دون إعادة وبانتظام. جد فرص اختيار 6 من A بالضبط.",
+      "answer": "7:10",
+      "steps": [
+        "المفضل C(14,6)C(4,2)=18018؛ الكلي C(18,8)=43758.",
+        "الفرص مع الحدث = 18018:25740؛ بسط الطرفين بالقاسم المشترك 2574."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42a",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "بيانات افتراضية لفئات أربع غير متداخلة بأعداد 180،150،80،10. احتمال اختيار إحدى الفئتين الأوليين؟",
+      "answer": "11/14",
+      "steps": [
+        "عدد النتائج المفضلة 330 من 420؛ P=330/420."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.data_union_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42b",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "في البيانات السابقة ما الفرص ضد اختيار الفئة الثانية؟",
+      "answer": "9:5",
+      "steps": [
+        "الفرص ضد الحدث = 270:150؛ بسط الطرفين بالقاسم المشترك 30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.data_category_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "قطعت قطعة طولها 1 عند نقطة منتظمة x. احتمال أن تكون القطعة الطويلة على الأقل 5 أمثال القصيرة؟",
+      "answer": "1/3",
+      "steps": [
+        "إذا x≤1/2 فـ1−x≥5x ⇒ x≤1/6؛ وبالتناظر x≥5/6.",
+        "مجموع الطولين 1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.uniform_cut_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44a",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "وردتان لمنحنى قطبي ذي بتلتين بطول كل منهما 4 من المركز إلى الطرف؛ أعط مثالاً لمعادلة.",
+      "answer": "r=4cosθ يرسم دائرة لا وردة؛ مثال منحنى لِمنِسكات r²=16cos(2θ).",
+      "steps": [
+        "اللمنسكات له فصان؛ طول كل فص 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q44b",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "أعط معادلة لمنحنى لِمنِسكات طوله الكلي بين الطرفين 10.",
+      "answer": "r²=25cos(2θ)",
+      "steps": [
+        "أقصى r=5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صف الرسم القطبي θ=π/3.",
+      "answer": "مستقيم عبر الأصل بزاوية π/3 عند السماح بـ r سالب",
+      "steps": [
+        "حول x=r cosθ وy=r sinθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صف الرسم القطبي r=2.",
+      "answer": "دائرة مركزها الأصل ونصف قطرها 2",
+      "steps": [
+        "حول x=r cosθ وy=r sinθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صف الرسم القطبي θ=−π/6.",
+      "answer": "مستقيم عبر الأصل بزاوية −π/6 عند السماح بـ r سالب",
+      "steps": [
+        "حول x=r cosθ وy=r sinθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد الضرب الاتجاهي (2, 3, -1)×(-1, 4, 2) وتحقق من التعامد.",
+      "answer": "(10, -3, 11)",
+      "steps": [
+        "استخدم المحدد؛ الضرب القياسي مع كل متجه صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد الضرب الاتجاهي (3, 1, 2)×(1, -2, 4) وتحقق من التعامد.",
+      "answer": "(8, -10, -7)",
+      "steps": [
+        "استخدم المحدد؛ الضرب القياسي مع كل متجه صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد الضرب الاتجاهي (4, 0, -1)×(-2, 3, 1) وتحقق من التعامد.",
+      "answer": "(3, -2, 12)",
+      "steps": [
+        "استخدم المحدد؛ الضرب القياسي مع كل متجه صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد AB ومقداره ومتجه الوحدة إذا A=(1, 2, 3),B=(3, 5, 9).",
+      "answer": "(2, 3, 6)؛ 7؛ (2, 3, 6)/7",
+      "steps": [
+        "اطرح A من B ثم اقسم على المقدار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد AB ومقداره ومتجه الوحدة إذا A=(5, 2, -1),B=(2, 8, 1).",
+      "answer": "(-3, 6, 2)؛ 7؛ (-3, 6, 2)/7",
+      "steps": [
+        "اطرح A من B ثم اقسم على المقدار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد AB ومقداره ومتجه الوحدة إذا A=(2, -4, 1),B=(6, -2, 5).",
+      "answer": "(4, 2, 4)؛ 6؛ (4, 2, 4)/6",
+      "steps": [
+        "اطرح A من B ثم اقسم على المقدار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "وعاء 5 تفاحات و4 موزات و3 برتقالات؛ اختر اثنتين دون إعادة. فرص موزة وبرتقالة؟",
+      "answer": "2:9",
+      "steps": [
+        "الفرص مع الحدث = 12:54؛ بسط الطرفين بالقاسم المشترك 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_odds"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "بيانات (x,y): [(1, 40), (2, 37), (3, 35), (4, 30), (5, 27), (6, 25)]؛ ارسم الانتشار، جد معامل الارتباط وخط الانحدار وقدر y عند x=7.",
+      "answer": "r=-0.993؛ y=43.333+(-3.143)x؛ التقدير 21.33؛ استقراء خارج العينة.",
+      "steps": [
+        "احسب Sxy وSxx وSyy؛ الميل Sxy/Sxx."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "وسع (2a+b/2)^4.",
+      "answer": "16a⁴+16a³b+6a²b²+ab³+b⁴/16",
+      "steps": [
+        "معاملات باسكال 1،4،6،4،1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "قطع مكافئ بؤرته الأصل ودليله y=−4. اكتب معادلة قطبية.",
+      "answer": "r=4/(1−sinθ)",
+      "steps": [
+        "المسافة إلى الدليل y+4، تساوي r؛ استبدل y=r sinθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "قطع زائد بؤرته الأصل ودليله x=2 واختلافه المركزي 2. اكتب علاقة قطبية.",
+      "answer": "r=2|r cosθ−2|",
+      "steps": [
+        "من r=e×المسافة إلى الدليل؛ يمكن فصل الفروع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد الزاوية بين (2, 3, -1) و(-1, 4, 2).",
+      "answer": "62.2°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "جد الزاوية بين (1, -2, 3) و(4, 2, 1).",
+      "answer": "79.9°",
+      "steps": [
+        "cosθ=(u·v)/(|u||v|)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صنف المخروط x²−4xy+y²=1.",
+      "answer": "قطع زائد",
+      "steps": [
+        "B²−4AC=12>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صنف x²−2xy+y²+4x+4y=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "B²−4AC=0؛ الحد الخطي في اتجاه المحور غير صفري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مثلث قائم قاعدته 8 وارتفاعه 4؛ عند x=2 من الطرف المرتفع ارتفاع الخط 3. جد مساحة شبه المنحرف إلى x=2.",
+      "answer": "7",
+      "steps": [
+        "(4+3)×2/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "إذا f(x)=x²+2 عندما x≠0 وf(0)=1، جد lim(x→0)f(x).",
+      "answer": "2",
+      "steps": [
+        "القيمة عند النقطة لا تحدد النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "صف السلوك الطرفي لـ 3x⁶−x⁵.",
+      "answer": "إلى +∞ عند الطرفين",
+      "steps": [
+        "درجة زوجية ومعامل رئيس موجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "topic": "الاحتمال والفرص",
+      "prompt": "ما نوع الانقطاع في f(x)=1/x² عند 0؟",
+      "answer": "لا نهائي",
+      "steps": [
+        "من الجانبين تتجه الدالة إلى +∞."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 192,
+      "printedPage": 179,
+      "topic": "الاحتمال والفرص",
+      "prompt": "حدث له 6 نتائج مفضلة و9 غير مفضلة. جد احتماله.",
+      "answer": "2/5",
+      "steps": [
+        "عدد النتائج المفضلة 6 من 15؛ P=6/15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 194,
+      "printedPage": 181,
+      "topic": "الاحتمال والفرص",
+      "prompt": "حدث له 6 نتائج مفضلة و9 غير مفضلة. جد الفرص معه.",
+      "answer": "2:3",
+      "steps": [
+        "الفرص مع الحدث = 6:9؛ بسط الطرفين بالقاسم المشترك 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.odds_from_counts"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 193,
+      "printedPage": 180,
+      "topic": "الاحتمال والفرص",
+      "prompt": "مجموعة من 10 عناصر، منها 4 من الفئة A. نسحب 2 دون إعادة وبانتظام. جد احتمال اختيار 2 من A بالضبط.",
+      "answer": "2/15",
+      "steps": [
+        "المفضل C(4,2)C(6,0)=6؛ الكلي C(10,2)=45.",
+        "عدد النتائج المفضلة 6 من 45؛ P=6/45."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.hypergeometric_probability"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 192,
+      "printedPage": 179,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 192,
+      "printedPage": 179,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 192,
+      "printedPage": 179,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 193,
+      "printedPage": 180,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 193,
+      "printedPage": 180,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 194,
+      "printedPage": 181,
+      "item": "E5a",
+      "group": "E5a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 194,
+      "printedPage": 181,
+      "item": "E5b",
+      "group": "E5b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 194,
+      "printedPage": 181,
+      "item": "E6",
+      "group": "E6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 195,
+      "printedPage": 182,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q36b",
+      "group": "Q36b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q39a",
+      "group": "Q39a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q39b",
+      "group": "Q39b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q40a",
+      "group": "Q40a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q40b",
+      "group": "Q40b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q41a",
+      "group": "Q41a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q41b",
+      "group": "Q41b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q42a",
+      "group": "Q42a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q42b",
+      "group": "Q42b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q44a",
+      "group": "Q44a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q44b",
+      "group": "Q44b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 196,
+      "printedPage": 183,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 197,
+      "printedPage": 184,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": null,
+      "physicalPage": 192,
+      "printedPage": 179,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 194,
+      "printedPage": 181,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 193,
+      "printedPage": 180,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "Q55",
+      "expected": "بيانات افتراضية واستخدام نموذج انحدار خطي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-114-T1-192-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 192,
+        "printedPage": 179
+      },
+      "expectedMathematics": "الاحتمال",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-114-T1-193-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 193,
+        "printedPage": 180
+      },
+      "expectedMathematics": "النجاح والفشل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-114-T1-192-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 192,
+        "printedPage": 179
+      },
+      "expectedMathematics": "حدود الاحتمال",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-114-T1-193-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 193,
+        "printedPage": 180
+      },
+      "expectedMathematics": "السحب دون إعادة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-114-T1-193-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 193,
+        "printedPage": 180
+      },
+      "expectedMathematics": "واحدة على الأقل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-114-T1-194-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 194,
+        "printedPage": 181
+      },
+      "expectedMathematics": "الفرص",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-114-T1-194-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 194,
+        "printedPage": 181
+      },
+      "expectedMathematics": "التحويل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:3-5 (ص PDF 192)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index T1 PDF192, direct visual review PDF192–197."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l05-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "ad4de96f810c05fafa8e4f9d88772afb80be5f2b22024e0895562c6d7229b453",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}
