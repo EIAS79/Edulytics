@@ -318,7 +318,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             1=>$"أوجد المسافة بين y=({GeomRatio(-a,b)})x+({GeomRatio(s,b)}) و{a}x+{b}y={s+2*a}."+exact,
             2=>$"أوجد المسافة بين y=({GeomRatio(-a,b)})x+({GeomRatio(s,b)}) وy=({GeomRatio(-a,b)})x+({GeomRatio(s+2*a,b)})."+exact,
             _=>$"أوجد المسافة بين {a}x+{b}y={s} وy=({GeomRatio(-a,b)})x+({GeomRatio(s+2*a,b)})."+exact};
-        if(f==PyArea)return m%3 switch{0=>$"مثلث قائم ساقاه {3*a} و{4*a}. أوجد المحيط ثم المساحة، مفصولين بفاصلة.",
+        if(f==PyArea)return (m%3) switch{0=>$"مثلث قائم ساقاه {3*a} و{4*a}. أوجد المحيط ثم المساحة، مفصولين بفاصلة.",
             1=>$"مثلث متساوي الساقين قاعدته {6*a} وطولا ساقيه {5*a}. أوجد المحيط ثم المساحة، مفصولين بفاصلة.",
             _=>$"شبه منحرف قائم قاعدتاه {6*a} و{3*a} وارتفاعه {4*a}. أوجد المحيط ثم المساحة، مفصولين بفاصلة."};
         if(f==PyInterval)return $"أطوال مثلث هي {3*a} و{4*a} وx، وx هو أحد أطول أضلاعه. اكتب طرفي مجال x الذي يجعل المثلث حادًا (الطرف الأدنى مشمول والأعلى غير مشمول)، مفصولين بفاصلة.";
@@ -345,7 +345,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(f==PyCoord)return (m==0?2:m==2?3:1).ToString(CultureInfo.InvariantCulture);
         if(f==PyShift)return m%2==0?GeomRatio(a*a+b*b,2*a):a.ToString(CultureInfo.InvariantCulture);
         if(f==PyParallel)return GeomRadical(4*a*a,a*a+b*b);
-        if(f==PyArea)return m%3 switch{0=>$"{12*a},{6*a*a}",1=>$"{16*a},{12*a*a}",_=>$"{18*a},{18*a*a}"};
+        if(f==PyArea)return (m%3) switch{0=>$"{12*a},{6*a*a}",1=>$"{16*a},{12*a*a}",_=>$"{18*a},{18*a*a}"};
         if(f==PyInterval)return $"{4*a},{5*a}";
         if(f==PyRadLinear)return m switch{0 or 2=>GeomRadical((long)s*s*b),1=>s.ToString(CultureInfo.InvariantCulture),_=>GeomRadical((long)s*s,b)};
         var (u,v,w)=PySides(a,b,m);
@@ -413,7 +413,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             int from=m%3;string[] names=m<3?["الساق الأولى","الساق الثانية","الوتر"]:["الساق القصيرة","الساق الطويلة","الوتر"];
             return $"مثلث {(m<3?"45°–45°–90°":"30°–60°–90°")}، طول {names[from]}={GeomRadical(SpGiven(a,b,s))}. أوجد {string.Join(" ثم ",names.Where((_,i)=>i!=from))}."+exact;
         }
-        if(f==SpEqui)return m%4 switch{0=>$"مثلث متساوي الأضلاع ضلعه {a}؛ أوجد ارتفاعه."+exact,
+        if(f==SpEqui)return (m%4) switch{0=>$"مثلث متساوي الأضلاع ضلعه {a}؛ أوجد ارتفاعه."+exact,
             1=>$"مثلث متساوي الأضلاع ارتفاعه {a}؛ أوجد طول ضلعه."+exact,
             2=>$"مربع ضلعه {a}؛ أوجد طول قطره."+exact,
             _=>$"مربع قطره {a}؛ أوجد طول ضلعه."+exact};
@@ -431,7 +431,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     {
         long a=p["a"],b=p["b"];int s=p["s"],m=p["m"];
         if(f==SpExact){var r=SpRatios(m);int from=m%3;return string.Join(",",Enumerable.Range(0,3).Where(i=>i!=from).Select(i=>GeomRadical(SpGiven(a,b,s)*r[i],r[from])));}
-        if(f==SpEqui)return m%4 switch{0=>GeomRadical(3*a*a,4),1=>GeomRadical(4*a*a,3),2=>GeomRadical(2*a*a),_=>GeomRadical(a*a,2)};
+        if(f==SpEqui)return (m%4) switch{0=>GeomRadical(3*a*a,4),1=>GeomRadical(4*a*a,3),2=>GeomRadical(2*a*a),_=>GeomRadical(a*a,2)};
         if(f==SpCoord)
         {
             string v=m<3?GeomRadical(b*b):m%3==0?GeomRadical(3*b*b):GeomRadical(b*b,3);
@@ -451,7 +451,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             var targets=Enumerable.Range(0,3).Where(i=>i!=from).ToArray();
             return GeomExactPositiveRoot(z[0],SpGiven(a,b,s)*r[targets[0]],r[from])&&GeomExactPositiveRoot(z[1],SpGiven(a,b,s)*r[targets[1]],r[from]);
         }
-        if(f==SpEqui)return m%4 switch{0=>GeomExactPositiveRoot(raw,3*a*a,4),1=>GeomExactPositiveRoot(raw,4*a*a,3),2=>GeomExactPositiveRoot(raw,2*a*a),_=>GeomExactPositiveRoot(raw,a*a,2)};
+        if(f==SpEqui)return (m%4) switch{0=>GeomExactPositiveRoot(raw,3*a*a,4),1=>GeomExactPositiveRoot(raw,4*a*a,3),2=>GeomExactPositiveRoot(raw,2*a*a),_=>GeomExactPositiveRoot(raw,a*a,2)};
         if(f==SpCoord)
         {
             var z=GeomSlots(raw);if(z.Length!=2||!PySignedMatches(z[1],-a,1,1))return false;
@@ -836,7 +836,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(f==G11RtTwo||f==G11RtFive||f==G11RtOne)
         {
             (long N,long D)[] q=f==G11RtTwo?[(A,C),(B,C),(A,B),(B,C),(A,C),(B,A)]:[(A,C),(B,C),(A,B),(C,A),(C,B),(B,A)];
-            if(f==G11RtOne){double v=Math.Sqrt((double)q[m].N/q[m].D);if(t%3==0)return GeomExactPositiveRoot(raw,q[m].N,q[m].D);if(t%3==1)return G11RtRoundMatches(raw,v);var dual=G11RtSlots(raw);return dual.Length==2&&GeomExactPositiveRoot(dual[0],q[m].N,q[m].D)&&G11RtRoundMatches(dual[1],v);}
+            if(f==G11RtOne){double v=Math.Sqrt((double)q[m].N/q[m].D);if(t%3==0)return GeomExactPositiveRoot(raw,q[m].N,q[m].D);if(t%3==1)return G11RtRoundMatches(raw,v);var exactAndRounded=G11RtSlots(raw);return exactAndRounded.Length==2&&GeomExactPositiveRoot(exactAndRounded[0],q[m].N,q[m].D)&&G11RtRoundMatches(exactAndRounded[1],v);}
             var z=G11RtSlots(raw);var indices=Enumerable.Range(0,6).Where(i=>f==G11RtTwo||i!=m).ToArray();
             int count=indices.Length;bool dual=f==G11RtTwo&&t%2!=0;return z.Length==(dual?2*count:count)&&indices.Select((i,j)=>GeomExactPositiveRoot(z[j],q[i].N,q[i].D)).All(v=>v)&&(!dual||indices.Select((i,j)=>G11RtRoundMatches(z[count+j],Math.Sqrt((double)q[i].N/q[i].D))).All(v=>v));
         }
@@ -907,8 +907,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
             var z=G11RtSlots(raw);if(z.Length!=5)return false;
             var vals=new long[5];
             for(int i=0;i<5;i++)if(!LogPropParse(z[i],out long nn,out long dd)||dd==0||nn%dd!=0||(vals[i]=nn/dd)<=0)return false;
-            long x=vals[0],y=vals[1],opp=vals[2],adj=vals[3],hyp=vals[4];
-            return 4*x+180-4*b==180&&opp==2*y+2*a&&adj==y+2*a&&hyp==3*y+2*a&&opp*opp+adj*adj==hyp*hyp;
+            long angleParameter=vals[0],sideParameter=vals[1],opp=vals[2],adj=vals[3],hyp=vals[4];
+            return 4*angleParameter+180-4*b==180&&opp==2*sideParameter+2*a&&adj==sideParameter+2*a&&hyp==3*sideParameter+2*a&&opp*opp+adj*adj==hyp*hyp;
         }
         if(f==G11RtMid)
         {
@@ -1124,7 +1124,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             "review_signed_coordinate_ratios"=>$"ضلع انتهاء θ يمر بالنقطة ({G11CrX(a,m)},{G11CrY(b,m)}). أوجد sin,cos,tan,csc,sec,cot بالترتيب بدقة دون تقريب، مفصولة بفواصل.",
             "review_five_number_summary"=>$"البيانات التالية: {string.Join("،",G11CrData(a,b).Reverse())}. اكتب الحد الأدنى وQ1 والوسيط وQ3 والحد الأعلى بالترتيب؛ استبعد الوسيط عند تقسيم النصفين.",
             "review_revenue_price"=>$"الإيراد الأول {price*qty} درهم. بعد تخفيض سعر الوحدة {discount} دراهم وبيع {more} وحدة إضافية، أصبح الإيراد {(price-discount)*(qty+more)} درهم. أوجد السعر الأول الموجب.",
-            _=>m%3 switch{
+            _=>(m%3) switch{
                 0=>$"اكتب x²+y²+({-2*h})x+({-2*k})y+({h*h+k*k-t*t})=0 بالصورة (x−H)²+(y−K)²=R². أدخل H,K,R.",
                 1=>$"اكتب 4x²−9y²+({-8*h})x+({18*k})y+({4*h*h-9*k*k-36})=0 بالصورة (x−H)²/U−(y−K)²/V=1. أدخل H,K,U,V.",
                 _=>$"اكتب y²+({-2*k})y−4x+({k*k+4*h})=0 بالصورة (y−K)²=4(x−H). أدخل H,K."}};
@@ -1141,7 +1141,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             "review_signed_coordinate_ratios"=>string.Join(",",new[]{G11CrSignedRoot(y*y,r,y),G11CrSignedRoot(x*x,r,x),G11CrSignedRoot(y*y,x*x,x*y),G11CrSignedRoot(r,y*y,y),G11CrSignedRoot(r,x*x,x),G11CrSignedRoot(x*x,y*y,x*y)}),
             "review_five_number_summary"=>string.Join(",",new[]{a.ToString(CultureInfo.InvariantCulture),GeomRatio(2*a+3*b,2),(a+4*b).ToString(CultureInfo.InvariantCulture),GeomRatio(2*a+14*b,2),(a+11*b).ToString(CultureInfo.InvariantCulture)}),
             "review_revenue_price"=>(20+2*a).ToString(CultureInfo.InvariantCulture),
-            _=>m%3 switch{0=>$"{h},{k},{t}",1=>$"{h},{k},9,4",_=>$"{h},{k}"}};
+            _=>(m%3) switch{0=>$"{h},{k},{t}",1=>$"{h},{k},9,4",_=>$"{h},{k}"}};
     }
     private static bool G11CrMatchSigned(string raw,long n,long d,long sign)
     {
@@ -1170,7 +1170,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 if(!LogPropParse(raw,out long N,out long D)||D<=0||(BigInteger)N<=5*(BigInteger)D)return false;
                 return ((BigInteger)N-5*D)*((BigInteger)rev*D+more*N)==(BigInteger)next*N*D;
             default:
-                return m%3 switch{0=>z.Length==3&&M(h,1,z[0])&&M(k,1,z[1])&&M(t,1,z[2]),1=>z.Length==4&&M(h,1,z[0])&&M(k,1,z[1])&&M(9,1,z[2])&&M(4,1,z[3]),_=>z.Length==2&&M(h,1,z[0])&&M(k,1,z[1])};
+                return (m%3) switch{0=>z.Length==3&&M(h,1,z[0])&&M(k,1,z[1])&&M(t,1,z[2]),1=>z.Length==4&&M(h,1,z[0])&&M(k,1,z[1])&&M(9,1,z[2])&&M(4,1,z[3]),_=>z.Length==2&&M(h,1,z[0])&&M(k,1,z[1])};
         }
     }
 
@@ -1441,7 +1441,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "review_circle_diameter"=>$"نهايتا قطر دائرة ({a},{b}) و({-a},{b+2*t}). اكتب المعادلة (x−H)²+(y−K)²=S؛ أدخل H,K,S.",
           "review_rational_sum_domain"=>G11GtRationalPrompt(a,b,t,m),
           "review_exponential_precision"=>$"حل {a}^(x+{m})={b+21} لأقرب جزء من عشرة آلاف.",
-          "trig_indirect_context"=>m%4 switch{0=>$"قطعة طولها {a} م تصنع زاوية {90+t}° من الأفقي الموجب. أوجد زاوية المرجع ثم البعد الأفقي الموجب لأقرب جزء من مائة.",1=>$"هدف ارتفاعه {a} م ومسار إليه يصنع زاوية {180-t}° من الأفقي الموجب. أوجد زاوية المرجع ثم البعد الأفقي لأقرب جزء من مائة.",2=>$"مدى رشاش {a} م وزاويته {90+t}°. أوجد المسافة الأفقية إلى يساره لأقرب جزء من مائة.",_=>$"عجلة نصف قطرها {a} م وأدنى نقطة ترتفع {b} م. تبدأ من أدنى نقطة وتدور {180+t}° عكس عقارب الساعة. أوجد الارتفاع النهائي لأقرب جزء من مائة."},
+          "trig_indirect_context"=>(m%4) switch{0=>$"قطعة طولها {a} م تصنع زاوية {90+t}° من الأفقي الموجب. أوجد زاوية المرجع ثم البعد الأفقي الموجب لأقرب جزء من مائة.",1=>$"هدف ارتفاعه {a} م ومسار إليه يصنع زاوية {180-t}° من الأفقي الموجب. أوجد زاوية المرجع ثم البعد الأفقي لأقرب جزء من مائة.",2=>$"مدى رشاش {a} م وزاويته {90+t}°. أوجد المسافة الأفقية إلى يساره لأقرب جزء من مائة.",_=>$"عجلة نصف قطرها {a} م وأدنى نقطة ترتفع {b} م. تبدأ من أدنى نقطة وتدور {180+t}° عكس عقارب الساعة. أوجد الارتفاع النهائي لأقرب جزء من مائة."},
           "line_through_origin_ratios"=>G11GtLinePrompt(a,b,m),
           "parameter_periodic_set"=>m%2==0?$"حل cos(n+({t}/180)π)=0 لكل n حقيقي. اكتب n=(U+Vk)π، k∈ℤ؛ 0≤U<V. أدخل U,V.":$"حدد متى تكون csc(n−({t}/180)π) غير معرّفة. اكتب n=(U+Vk)π، k∈ℤ؛ 0≤U<V. أدخل U,V.",
           "review_tangent_angle_ratio"=>$"مماسان من نقطة خارجية يصنعان زاوية x°، والزاوية المركزية الصغرى بين نقطتي التماس تساوي {m+2}x°. أوجد x بدقة.",
@@ -1462,7 +1462,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "review_circle_diameter"=>$"0,{b+t},{a*a+t*t}",
           "review_rational_sum_domain"=>G11GtRationalSolve(a,b,t,m),
           "review_exponential_precision"=>(Math.Log(b+21,a)-m).ToString("F4",CultureInfo.InvariantCulture),
-          "trig_indirect_context"=>m%4 switch{0=>$"{90-t},"+R(a*Math.Sin(t*rad)),1=>$"{t},"+R(a/Math.Tan(t*rad)),2=>R(a*Math.Sin(t*rad)),_=>R(b+a+a*Math.Cos(t*rad))},
+          "trig_indirect_context"=>(m%4) switch{0=>$"{90-t},"+R(a*Math.Sin(t*rad)),1=>$"{t},"+R(a/Math.Tan(t*rad)),2=>R(a*Math.Sin(t*rad)),_=>R(b+a+a*Math.Cos(t*rad))},
           "line_through_origin_ratios"=>G11GtLineAnswer((int)a,(int)b,m),
           "parameter_periodic_set"=>Q(m%2==0?90-t:t,180)+",1",
           "review_tangent_angle_ratio"=>Q(180,m+3),
@@ -1493,7 +1493,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             return z.Length==6&&E(0,(f1+fm-2*f0)/2)&&E(1,(f1-fm)/2)&&E(2,f0)&&E(3,-a-b)&&E(4,-a)&&E(5,t);
           case "review_exponential_precision":
             return z.Length==1&&double.TryParse(CNLogNorm(raw),NumberStyles.Float,CultureInfo.InvariantCulture,out double v)&&Math.Abs(v-Math.Round(Math.Log(b+21)/Math.Log(a)-m,4))<1e-8;
-          case "trig_indirect_context":return m%4 switch{0=>z.Length==2&&E(0,90-t)&&R(1,Math.Abs(a*Math.Cos((90+t)*rad))),1=>z.Length==2&&E(0,t)&&R(1,a*Math.Cos(t*rad)/Math.Sin(t*rad)),2=>z.Length==1&&R(0,Math.Abs(a*Math.Cos((90+t)*rad))),_=>z.Length==1&&R(0,b+a+a*Math.Sin((90+t)*rad))};
+          case "trig_indirect_context":return (m%4) switch{0=>z.Length==2&&E(0,90-t)&&R(1,Math.Abs(a*Math.Cos((90+t)*rad))),1=>z.Length==2&&E(0,t)&&R(1,a*Math.Cos(t*rad)/Math.Sin(t*rad)),2=>z.Length==1&&R(0,Math.Abs(a*Math.Cos((90+t)*rad))),_=>z.Length==1&&R(0,b+a+a*Math.Sin((90+t)*rad))};
           case "line_through_origin_ratios":var q=G11GtPoint((int)b,(int)a,m);var rr=G11GtSquares(q.X,q.Y,q.R);return z.Length==6&&z.Select((s0,i)=>G11GtMatch(s0,rr[i])).All(ok=>ok);
           case "parameter_periodic_set":return z.Length==2&&E(0,m%2==0?90-t:t,180)&&E(1,1);
           case "review_tangent_angle_ratio":return z.Length==1&&E(0,180,m+3);
@@ -1540,10 +1540,10 @@ internal static partial class UaeG11Unit3SystemsQuestions
         string expr=m switch{0=>$"{a}cos45°−{b}cos30°",1=>t%2==0?$"{a}sin30°sin60°":$"{a}cos45°cos210°",2=>$"{a}sin240°−{b}cos330°",3=>t%2==0?$"cos(−120°)+({a}/{b})sin540°":"cos270°·sin270°",4=>$"{a}(sin45°)²+{b}(cos45°)²",_=>$"{a}cos30°cos150°/sin315°"};
         return G11PdName(f) switch{
           "unit_circle_pair"=>$"النقطة P=({G11GtRender(x[1])},{G11GtRender(x[0])}) على دائرة الوحدة. أوجد cosθ ثم sinθ بدقة.",
-          "period_from_rate"=>m%3 switch{0=>$"عجلة تدور {a} دورة/ثانية. أوجد الفترة بالثواني بدقة.",1=>$"عجلة تدور {a} دورة/دقيقة. أوجد الفترة بالثواني بدقة.",_=>$"أرجوحة تستغرق {b}/2 ثانية من أعلى نقطة عند أحد الطرفين إلى أدنى نقطة. أوجد زمن الذهاب والعودة إلى الطرف نفسه، ثم فترة الارتفاع بالثواني."},
+          "period_from_rate"=>(m%3) switch{0=>$"عجلة تدور {a} دورة/ثانية. أوجد الفترة بالثواني بدقة.",1=>$"عجلة تدور {a} دورة/دقيقة. أوجد الفترة بالثواني بدقة.",_=>$"أرجوحة تستغرق {b}/2 ثانية من أعلى نقطة عند أحد الطرفين إلى أدنى نقطة. أوجد زمن الذهاب والعودة إلى الطرف نفسه، ثم فترة الارتفاع بالثواني."},
           "exact_sin_cos_combination"=>$"أوجد القيمة الدقيقة لـ {expr} بالصورة U+V√2+W√3+Z√6. أدخل U,V,W,Z بالترتيب (أصفار عند غياب الحدود).",
           "unit_circle_inverse_angle"=>$"النقطة P=({G11GtRender(sp[1])},{G11GtRender(sp[0])}) على دائرة الوحدة. أوجد θ بالدرجات في {(m%2==0?"[0,360)":"[-360,0)")}.",
-          "review_binomial_probability"=>m%3 switch{0=>$"عدد المحاولات المستقلة {n} واحتمال النجاح {a}/{a+b}. أوجد احتمال فشل {k} محاولات بالضبط، في صورة كسر دقيق.",1=>$"عدد المحاولات المستقلة {n} واحتمال النجاح {a}/{a+b}. أوجد احتمال {k} نجاحات على الأقل، في صورة كسر دقيق.",_=>$"عدد المحاولات {n} واحتمال النجاح {a}/{a+b}. أوجد العدد المتوقع للنجاحات بدقة."},
+          "review_binomial_probability"=>(m%3) switch{0=>$"عدد المحاولات المستقلة {n} واحتمال النجاح {a}/{a+b}. أوجد احتمال فشل {k} محاولات بالضبط، في صورة كسر دقيق.",1=>$"عدد المحاولات المستقلة {n} واحتمال النجاح {a}/{a+b}. أوجد احتمال {k} نجاحات على الأقل، في صورة كسر دقيق.",_=>$"عدد المحاولات {n} واحتمال النجاح {a}/{a+b}. أوجد العدد المتوقع للنجاحات بدقة."},
           "review_distinct_mean_max"=>$"متوسط ثلاثة أعداد صحيحة موجبة مختلفة {a+b}. أوجد أكبر قيمة ممكنة لأحدها.",
           "review_nonlinear_system"=>m%2==0?$"حل النظام y=x+{t} وy=x²+({a-b+1})x+({t-a*b}). أدخل x,y لكل حل بالترتيب التصاعدي لـ x.":$"حل {c}x+y²={c*b} و{c}x²+y²={c*b*b}. أدخل x,y لكل حل مرتبًا حسب x ثم y.",
           _=>$"بسّط {a+t}/|{t}−{t*a+(m%2==0?b:-b)}/{a}| بدقة."};
@@ -1555,10 +1555,10 @@ internal static partial class UaeG11Unit3SystemsQuestions
         long Weight(int i)=>G11PdChoose(n,i)*G11PdPow(a,i)*G11PdPow(b,n-i);
         return G11PdName(f) switch{
           "unit_circle_pair"=>G11GtRender(x[1])+","+G11GtRender(x[0]),
-          "period_from_rate"=>m%3 switch{0=>Q(1,a),1=>Q(60,a),_=>$"{2*b},{b}"},
+          "period_from_rate"=>(m%3) switch{0=>Q(1,a),1=>Q(60,a),_=>$"{2*b},{b}"},
           "exact_sin_cos_combination"=>m switch{0=>"0,"+Q(a,2)+","+Q(-b,2)+",0",1=>t%2==0?"0,0,"+Q(a,4)+",0":"0,0,0,"+Q(-a,4),2=>"0,0,"+Q(-a-b,2)+",0",3=>t%2==0?"-1/2,0,0,0":"0,0,0,0",4=>Q(a+b,2)+",0,0,0",_=>"0,"+Q(3*a,4)+",0,0"},
           "unit_circle_inverse_angle"=>(m%2==0?u:u-360).ToString(CultureInfo.InvariantCulture),
-          "review_binomial_probability"=>m%3 switch{0=>Q(Weight(n-k),G11PdPow(a+b,n)),1=>Q(Enumerable.Range(k,n-k+1).Sum(Weight),G11PdPow(a+b,n)),_=>Q(n*a,a+b)},
+          "review_binomial_probability"=>(m%3) switch{0=>Q(Weight(n-k),G11PdPow(a+b,n)),1=>Q(Enumerable.Range(k,n-k+1).Sum(Weight),G11PdPow(a+b,n)),_=>Q(n*a,a+b)},
           "review_distinct_mean_max"=>(3*(a+b)-3).ToString(CultureInfo.InvariantCulture),
           "review_nonlinear_system"=>m%2==0?$"{-a},{t-a},{b},{t+b}":$"{1-b},{-c},{1-b},{c},{b},0",
           _=>Q((a+t)*a,b)};
@@ -1570,7 +1570,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         bool E(int i,long v,long w=1)=>i<z.Length&&UaeG10TrigScalar.Matches(v,w,z[i]);
         switch(G11PdName(f)){
           case "unit_circle_pair":return z.Length==2&&G11GtMatch(z[0],x[1])&&G11GtMatch(z[1],x[0]);
-          case "period_from_rate":return m%3 switch{0=>z.Length==1&&E(0,1,a),1=>z.Length==1&&E(0,60,a),_=>z.Length==2&&E(0,4*b,2)&&E(1,2*b,2)};
+          case "period_from_rate":return (m%3) switch{0=>z.Length==1&&E(0,1,a),1=>z.Length==1&&E(0,60,a),_=>z.Length==2&&E(0,4*b,2)&&E(1,2*b,2)};
           case "exact_sin_cos_combination":
             if(z.Length!=4)return false;
             return m switch{0=>E(0,0)&&E(1,a,2)&&E(2,-b,2)&&E(3,0),1=>E(0,0)&&E(1,0)&&(t%2==0?E(2,a,4)&&E(3,0):E(2,0)&&E(3,-a,4)),2=>E(0,0)&&E(1,0)&&E(2,-(a+b),2)&&E(3,0),3=>E(0,t%2==0?-1:0,2)&&E(1,0)&&E(2,0)&&E(3,0),4=>E(0,a+b,2)&&E(1,0)&&E(2,0)&&E(3,0),_=>E(0,0)&&E(1,3*a,4)&&E(2,0)&&E(3,0)};
@@ -1584,7 +1584,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             long[] w=new long[n+1];w[0]=1;
             for(int j=1;j<=n;j++)for(int i=j;i>=0;i--)w[i]=(i>0?w[i-1]*a:0)+w[i]*b;
             long total=w.Sum();
-            return m%3 switch{0=>E(0,w[n-k],total),1=>E(0,w.Skip(k).Sum(),total),_=>E(0,w.Select((z0,i)=>z0*i).Sum(),total)};
+            return (m%3) switch{0=>E(0,w[n-k],total),1=>E(0,w.Skip(k).Sum(),total),_=>E(0,w.Select((z0,i)=>z0*i).Sum(),total)};
           case "review_distinct_mean_max":return z.Length==1&&E(0,3L*(a+b)-1-2);
           case "review_nonlinear_system":
             if(z.Length!=(m%2==0?4:6))return false;
@@ -1648,7 +1648,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private const string G11OgPrefix="uae.g11.unified.u09.l05.";
     private static bool G11OgSupports(string? f)=>f is not null&&f.StartsWith(G11OgPrefix,StringComparison.Ordinal)&&f[G11OgPrefix.Length..] is "reciprocal_graph_profile" or "variable_envelope" or "damped_motion_model" or "reciprocal_distance_tension" or "reciprocal_trig_equation";
     private static string G11OgName(string f)=>f[G11OgPrefix.Length..];
-    private static string G11OgFun(int m)=>m%4 switch{0=>"tan",1=>"cot",2=>"sec",_=>"csc"};
+    private static string G11OgFun(int m)=>(m%4) switch{0=>"tan",1=>"cot",2=>"sec",_=>"csc"};
     private static double G11OgEnvelope(int m,int a,double x)=>m switch{0=>a*x,1=>a*x*x,2=>a/x,3=>a*Math.Pow(2,x),4=>a*Math.Abs(x),_=>a*Math.Log(x)};
     private static string G11OgPrompt(string f,IReadOnlyDictionary<string,int> p)
     {
@@ -1659,7 +1659,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "reciprocal_graph_profile"=>$"للدالة y={c}{fn}({b}(x−({h})π/4))+({d})، أدخل معامل π للدور ومعاملي π لخطي التقارب المحيطين بالفرع الذي يبدأ عند x=({h})π/4 أو يتمركز حوله بحسب نوع الدالة، ثم قيمة y في منتصف الفرع. "+(m%4>=2?"أضف حدي فجوة المدى (الأصغر ثم الأكبر).":"المدى ℝ؛ لا سعة."),
           "variable_envelope"=>$"للدالة y=({env})sin({b}x)، أدخل قيمة الحد السفلي −|f(x)| والحد العلوي |f(x)| ثم قيمة y عند x={x} راديان، لأقرب جزء من مائة.",
           "damped_motion_model"=>$"اهتزاز يبدأ عند الإزاحة الموجبة العظمى K={a}/2، ثابت التضاؤل c={b}/10، وتردد الطور {t} Hz. اكتب y=K e^(−ct)cos(Bπt). أدخل K,c,B ثم الزمن بالثواني لأقرب جزء من مائة الذي يضمن |y|≤K/{m+2}.",
-          "reciprocal_distance_tension"=>m%3 switch{0=>$"ارتفاع ثابت {a*10} م وزاوية ارتفاع {t}°. أوجد طول خط النظر لأقرب جزء من مائة.",1=>$"بعد أفقي {a} م وزاوية ارتفاع {t}°. أوجد طول خط النظر لأقرب جزء من مائة.",_=>$"وزن جسم {a*100} N معلق بحبلين متناظرين بينهما زاوية {2*t}°. أوجد شد كل حبل لأقرب جزء من مائة."},
+          "reciprocal_distance_tension"=>(m%3) switch{0=>$"ارتفاع ثابت {a*10} م وزاوية ارتفاع {t}°. أوجد طول خط النظر لأقرب جزء من مائة.",1=>$"بعد أفقي {a} م وزاوية ارتفاع {t}°. أوجد طول خط النظر لأقرب جزء من مائة.",_=>$"وزن جسم {a*100} N معلق بحبلين متناظرين بينهما زاوية {2*t}°. أوجد شد كل حبل لأقرب جزء من مائة."},
           _=>$"حل {form} في 0<θ<180°؛ أدخل جميع الحلول بالدرجات تصاعديًا لأقرب جزء من مائة، مفصولة بفواصل."};
     }
     private static double[] G11OgRoots(int a,int m)
@@ -1732,7 +1732,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         return G11StName(f) switch{
           "translation_profile_and_equation"=>m<4?$"للدالة y={sg*a}{fn}(({b}/2)(x−({h}°)))+({k})، أدخل السعة، الدور بالدرجات، الإزاحة الأفقية بالدرجات، خط المنتصف، الصغرى، الكبرى.":$"انقل y={unit}x أفقيًا بمقدار {h} وحدة ورأسيًا بمقدار {k} وحدة. اكتبها y={unit}(x−H)+K بإدخال H,K.",
           "translated_extremum"=>m==5?$"هل لـ y={a}tan({b}(x−π/4))+({k}) قيمة عظمى؟ أدخل 0 إذا لا، أو 1 إذا نعم.":$"للدالة y={sg*a}{fn}({b}(x−π/4))+({k})، أوجد معامل π لأصغر x≥0 عند قيمة عظمى، ثم القيمة العظمى.",
-          "translation_equivalence"=>m%3 switch{0=>$"هل y={a}sin({b}x−π/2)+{k} وy=−{a}cos({b}x)+{k} متطابقتان؟ 1 نعم، 0 لا.",1=>$"هل y={a}tan({b}x+π)+{k} وy={a}tan({b}x)+{k} متطابقتان حيث تعرفان؟ 1 نعم، 0 لا.",_=>$"هل y={a}sin({b}x+π/2)+{k} وy=−{a}cos({b}x)+{k} متطابقتان؟ 1 نعم، 0 لا."},
+          "translation_equivalence"=>(m%3) switch{0=>$"هل y={a}sin({b}x−π/2)+{k} وy=−{a}cos({b}x)+{k} متطابقتان؟ 1 نعم، 0 لا.",1=>$"هل y={a}tan({b}x+π)+{k} وy={a}tan({b}x)+{k} متطابقتان حيث تعرفان؟ 1 نعم، 0 لا.",_=>$"هل y={a}sin({b}x+π/2)+{k} وy=−{a}cos({b}x)+{k} متطابقتان؟ 1 نعم، 0 لا."},
           "review_arithmetic_budget_limit"=>$"الغرامة في اليوم الأول {100*a} درهم، وتزيد {100*b} درهم كل يوم. ما أقصى عدد أيام صحيح إذا لم يتجاوز مجموعها {100*(a*t+b*t)} درهم؟",
           "review_binomial_fourth"=>$"وسع ({a}x−{b}y)^4. أدخل معاملات x⁴,x³y,x²y²,xy³,y⁴ بالترتيب.",
           _=>m<3?$"ارتفاع دوري يتغير بين {t-a} و{t+a}، دوره {4*b} ثانية، ويبدأ من خط المنتصف صعودًا. في y=D+A sin(Bπt)، أدخل A,D,B ثم الارتفاع عند t={b*(m+1)} ثانية.":$"ارتفاع دوري يتغير بين {t-a} و{t+a}، دوره {4*b} ثانية، ويبدأ من القمة. في y=D+A cos(Bπt)، أدخل A,D,B ثم الارتفاع عند t={b*(m-2)} ثانية."};
@@ -4106,7 +4106,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
 
     private const string G11SolidClass="uae.g11.unified.u12.l08.solid_classification";
     private const string G11SolidContext="uae.g11.unified.u12.l08.solid_similarity_context_choice";
-    private static bool G11SolidSimilaritySupports(string f)=>f==G11SolidClass || f==G11SolidContext;
+    private static bool G11SolidSimilaritySupports(string? f)=>f==G11SolidClass || f==G11SolidContext;
     private static readonly (string Q,string Correct,string Wrong1,string Wrong2)[] G11SolidBank=[
         ("هرمان رباعيان قائمان منتظمان، الأبعاد المتناظرة (ضلع القاعدة، الارتفاع) للأول (10, 5) وللثاني (16, 8) بالوحدة نفسها. صنف الزوج.", "متشابهان غير متطابقين", "متطابقان", "غير متشابهين"),
         ("منشوران مستطيلان، الأبعاد المتناظرة (الطول، العرض، الارتفاع) للأول (4, 6, 8) وللثاني (6, 9, 13) بالوحدة نفسها. صنف الزوج.", "غير متشابهين", "متطابقان", "متشابهان غير متطابقين"),
@@ -4529,7 +4529,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     ];
     private static int G11L87Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
     private static string G11L87Prompt(string f,IReadOnlyDictionary<string,int> p){
-        if(f==G11L87F){var d=G11L87Data(p);int a=d[0],b=d[1],m=d[2],t=d[3];string q=p["m"]%2==0?$"y=({m})x+({t})، y=x²+({m+a-b})x+({t-a*b})":$"x²+y²={a*a+b*b}، x²−y²={a*a-b*b}";return $"حل النظام {q}. أدخل جميع الأزواج x ثم y مرتبة تصاعدياً حسب x ثم y، مفصولة بفاصلة منقوطة.";}
+        if(f==G11L87F){var d=G11L87Data(p);int a=d[0],b=d[1],m=d[2],t=d[3];string taskData=p["m"]%2==0?$"y=({m})x+({t})، y=x²+({m+a-b})x+({t-a*b})":$"x²+y²={a*a+b*b}، x²−y²={a*a-b*b}";return $"حل النظام {taskData}. أدخل جميع الأزواج x ثم y مرتبة تصاعدياً حسب x ثم y، مفصولة بفاصلة منقوطة.";}
     if(f==G11L87M){var d=G11L87Data(p);return $"هل النقطة ({d[0]-3},{d[1]-3}) تحقق x²+y²≤{(2+p["t"]%4)*(2+p["t"]%4)} وy≥|x|−1؟ أدخل 1 لنعم و0 للا.";}
         var q=G11L87Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L87Bank.Length];var z=G11L87Rotation(p);var v=new[]{q.A,q.D1,q.D2};
         return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
@@ -4693,7 +4693,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     ];
     private static int G11L91Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
     private static string G11L91Prompt(string f,IReadOnlyDictionary<string,int> p){
-        if(f==G11L91F){var d=G11L91Data(p);string q=(p["m"]%3) switch{0=>$"أوجد مركبتي المتجه من A({d[0]},{d[1]}) إلى B({d[2]},{d[3]})",1=>$"إذا a=({d[0]},{d[1]}) وb=({d[2]},{d[3]})، أوجد a+{d[4]}b",_=>$"إذا a=({d[0]},{d[1]}) وb=({d[2]},{d[3]})، أوجد a−{d[4]}b"};return q+". أدخل المركبة الأفقية ثم الرأسية مفصولتين بفاصلة منقوطة.";}
+        if(f==G11L91F){var d=G11L91Data(p);string taskData=(p["m"]%3) switch{0=>$"أوجد مركبتي المتجه من A({d[0]},{d[1]}) إلى B({d[2]},{d[3]})",1=>$"إذا a=({d[0]},{d[1]}) وb=({d[2]},{d[3]})، أوجد a+{d[4]}b",_=>$"إذا a=({d[0]},{d[1]}) وb=({d[2]},{d[3]})، أوجد a−{d[4]}b"};return taskData+". أدخل المركبة الأفقية ثم الرأسية مفصولتين بفاصلة منقوطة.";}
     if(f==G11L91U){var(x,y,r)=G11L91Unit(p);return $"أوجد متجه الوحدة في اتجاه ({x},{y}). أدخل مركبتيه ككسرين مفصولين بفاصلة منقوطة.";}
         var q=G11L91Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L91Bank.Length];var z=G11L91Rotation(p);var v=new[]{q.A,q.D1,q.D2};
         return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
@@ -4752,7 +4752,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     ];
     private static int G11L93Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
     private static string G11L93Prompt(string f,IReadOnlyDictionary<string,int> p){
-        if(f==G11L93F||f==G11L93D){var q=G11L93Data(p);return $"للنقطتين A({q[0]},{q[1]},{q[2]}) وB({q[3]},{q[4]},{q[5]})، "+(f==G11L93F?"أوجد مركبات AB الثلاث مفصولة بفاصلة منقوطة.":"أوجد مربع المسافة بينهما.");}
+        if(f==G11L93F||f==G11L93D){var taskData=G11L93Data(p);return $"للنقطتين A({taskData[0]},{taskData[1]},{taskData[2]}) وB({taskData[3]},{taskData[4]},{taskData[5]})، "+(f==G11L93F?"أوجد مركبات AB الثلاث مفصولة بفاصلة منقوطة.":"أوجد مربع المسافة بينهما.");}
         var q=G11L93Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L93Bank.Length];var z=G11L93Rotation(p);var v=new[]{q.A,q.D1,q.D2};
         return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
     }
@@ -4780,7 +4780,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     ];
     private static int G11L94Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
     private static string G11L94Prompt(string f,IReadOnlyDictionary<string,int> p){
-        if(f==G11L94F||f==G11L94D){var q=G11L94Data(p);return $"إذا u=({q[0]},{q[1]},{q[2]}) وv=({q[3]},{q[4]},{q[5]})، "+(f==G11L94F?"أوجد مركبات u×v مفصولة بفاصلة منقوطة.":"أوجد u·v.");}
+        if(f==G11L94F||f==G11L94D){var taskData=G11L94Data(p);return $"إذا u=({taskData[0]},{taskData[1]},{taskData[2]}) وv=({taskData[3]},{taskData[4]},{taskData[5]})، "+(f==G11L94F?"أوجد مركبات u×v مفصولة بفاصلة منقوطة.":"أوجد u·v.");}
         var q=G11L94Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L94Bank.Length];var z=G11L94Rotation(p);var v=new[]{q.A,q.D1,q.D2};
         return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
     }
@@ -4825,7 +4825,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     ];
     private static int G11L96Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
     private static string G11L96Prompt(string f,IReadOnlyDictionary<string,int> p){
-        if(f==G11L96F||f==G11L96D){var q=G11L96Data(p);return f==G11L96F?$"حوّل النقطة (−{q[0]},{q[1]}°) إلى تمثيل بنصف قطر موجب وزاوية 0≤θ<360 درجة. أدخل r ثم θ مفصولين بفاصلة منقوطة.":$"أوجد مربع المسافة بين ({q[0]},0°) و({q[2]},90°).";}
+        if(f==G11L96F||f==G11L96D){var taskData=G11L96Data(p);return f==G11L96F?$"حوّل النقطة (−{taskData[0]},{taskData[1]}°) إلى تمثيل بنصف قطر موجب وزاوية 0≤θ<360 درجة. أدخل r ثم θ مفصولين بفاصلة منقوطة.":$"أوجد مربع المسافة بين ({taskData[0]},0°) و({taskData[2]},90°).";}
         var q=G11L96Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L96Bank.Length];var z=G11L96Rotation(p);var v=new[]{q.A,q.D1,q.D2};
         return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
     }
@@ -4866,7 +4866,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     ];
     private static int G11L98Rotation(IReadOnlyDictionary<string,int> p)=>(p["a"]+p["b"]+p["t"])%3;
     private static string G11L98Prompt(string f,IReadOnlyDictionary<string,int> p){
-        if(f==G11L98F||f==G11L98R){var q=G11L98Data(p);int r=q[3]==0?q[0]:-q[0];return f==G11L98F?$"حوّل النقطة القطبية ({r},{90*q[1]}°) إلى ديكارتية. أدخل x ثم y مفصولين بفاصلة منقوطة.":$"لدائرة r={2*q[2]}{(q[3]==0?"cos":"sin")}θ، أدخل إحداثيي المركز ثم نصف القطر، مفصولة بفاصلة منقوطة.";}
+        if(f==G11L98F||f==G11L98R){var taskData=G11L98Data(p);int r=taskData[3]==0?taskData[0]:-taskData[0];return f==G11L98F?$"حوّل النقطة القطبية ({r},{90*taskData[1]}°) إلى ديكارتية. أدخل x ثم y مفصولين بفاصلة منقوطة.":$"لدائرة r={2*taskData[2]}{(taskData[3]==0?"cos":"sin")}θ، أدخل إحداثيي المركز ثم نصف القطر، مفصولة بفاصلة منقوطة.";}
         var q=G11L98Bank[(p["a"]*13+p["b"]*7+p["m"]+p["t"])%G11L98Bank.Length];var z=G11L98Rotation(p);var v=new[]{q.A,q.D1,q.D2};
         return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
     }

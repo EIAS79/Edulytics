@@ -76,8 +76,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(f==ELPowIneq)
         {
             int sign=Math.Sign(p["k"]-p["l"])*Math.Sign(p["b"]-p["d"]);
-            bool upper=(p["op"]<2)==(sign>0),closed=(p["op"]&1)!=0;
-            if(upper)return s[0]=='('&&s[^1]==(closed?']':')')&&z[0]=="-∞"&&Boundary(z[1]);
+            bool upperInterval=(p["op"]<2)==(sign>0),closed=(p["op"]&1)!=0;
+            if(upperInterval)return s[0]=='('&&s[^1]==(closed?']':')')&&z[0]=="-∞"&&Boundary(z[1]);
             return s[0]==(closed?'[':'(')&&s[^1]==')'&&z[1]=="∞"&&Boundary(z[0]);
         }
         double logb=ELPowLnBase(p);bool increasing=p["m"]*logb>0;
