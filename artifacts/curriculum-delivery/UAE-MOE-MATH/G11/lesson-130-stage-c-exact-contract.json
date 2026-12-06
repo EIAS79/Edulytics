@@ -1,0 +1,67 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:08",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [],
+  "implementedFamilies": [],
+  "reusedFamilies": [
+    "calculus.polynomial.definite_integral.exact",
+    "supporting.calculus.definite_integral_linear"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "calculus.polynomial.definite_integral.exact",
+      "sourceActionIds": [
+        "G11-130-M3-227-E4a-ACTION-1",
+        "G11-130-M3-227-E4b-ACTION-1",
+        "G11-130-M3-227-G4a-ACTION-1",
+        "G11-130-M3-227-G4b-ACTION-1",
+        "G11-130-M3-228-E5b-ACTION-1",
+        "G11-130-M3-228-G5b-ACTION-1",
+        "G11-130-M3-229-Q14-ACTION-1",
+        "G11-130-M3-229-Q15-ACTION-1",
+        "G11-130-M3-229-Q16-ACTION-1",
+        "G11-130-M3-229-Q18-ACTION-1",
+        "G11-130-M3-229-Q19-ACTION-1",
+        "G11-130-M3-229-Q24-ACTION-1",
+        "G11-130-M3-229-Q26-ACTION-1",
+        "G11-130-M3-229-Q27-ACTION-1",
+        "G11-130-M3-229-Q28-ACTION-1",
+        "G11-130-M3-229-Q29-ACTION-1",
+        "G11-130-M3-229-Q30-ACTION-1",
+        "G11-130-M3-229-Q31-ACTION-1",
+        "G11-130-M3-230-Q53-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "supporting.calculus.definite_integral_linear",
+      "sourceActionIds": [
+        "G11-130-M3-228-E6-ACTION-1",
+        "G11-130-M3-228-G6a-ACTION-1",
+        "G11-130-M3-228-G6b-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "calculus.polynomial.definite_integral.exact",
+    "supporting.calculus.definite_integral_linear"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson130SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-130-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-130-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l08-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}
