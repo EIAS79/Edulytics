@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 157,
+      "count": 7,
+      "printedStart": 484,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-096",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "3_CANDIDATE_FAMILIES; 62_BOUNDED_COMPANIONS; 111_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 0,
+    "sourceParentLocationsRecorded": 111,
+    "sourceLearningActionsRecorded": 111,
+    "candidateExactCompanionActions": 62,
+    "explicitTeacherReviewActions": 111,
+    "cumulativeReviewActions": 19,
+    "nativeWorkedExamples": 114,
+    "nativeVisualEntries": 28,
+    "instructionalConceptCrosswalkEntries": 7,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "M2 PDF157–163; related unit review PDF",
+  "firstIncompleteLessonOrdinal": 97,
+  "nextEligibleLessonOrdinal": 97,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l01-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-source-evidence.md",
+    "canonicalBodySha256": "9c8c21eb363b8215853bf856eda5e56d722f4376c7917b5146885e1b74723e78",
+    "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson096SourceContractsTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-05T23:14:55.522149+00:00",
+  "endUtc": "2026-12-05T23:14:55.736400+00:00",
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+}

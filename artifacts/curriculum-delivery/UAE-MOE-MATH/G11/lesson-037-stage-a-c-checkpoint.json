@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-037",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:05",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 38,
+  "nextEligibleLessonOrdinal": 38,
+  "sourceCounts": {
+    "numberedBodyLocations": 196,
+    "labNumberedLocations": 20,
+    "midpointReviewLocations": 0,
+    "unitReviewLocations": 36,
+    "unitTestLocations": 34,
+    "instructionalLocations": 42,
+    "sharedGroups": 163,
+    "nativeVisualEntries": 11,
+    "sourceLearningActions": 342,
+    "printedMultipartChildren": 24,
+    "visualFunctions": 20
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "8f7024e3e250b4fc0b81f1d78617fb7c3009b97d",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l05-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "d6566d4cb3932e63e0b9fa5f30eb607a8e132ca8b0bba057f38887f88871d47b",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PowerRadical.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalEquationInequalityTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-037-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-037-EDITION-COMPARE",
+      "reason": "Two visible editions share matching exercise functions; no pixel-identity claim.",
+      "status": "VISIBLE_EDITION_SCOPE_REVIEWED",
+      "alternative": "Separate source locators, shared original equivalents."
+    },
+    {
+      "id": "G11-037-UNIT-SCOPE",
+      "reason": "Unit-wide and cumulative material belongs to several lesson skills.",
+      "status": "DIRECTLY_RELATED_SCOPE_REVIEWED",
+      "alternative": "Include lesson body, graphing lab, vocabulary Q6/Q8, lesson review Q66–81, unit test Q10–17 and Q32–40. Other unit material is not assigned here."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent measured source coverage",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-02T03:34:16.367477+00:00",
+    "endUtc": "2026-12-02T03:34:16.530806+00:00",
+    "timingNote": "Local integration interval only; full elapsed time not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalEquationInequalityTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  }
+}

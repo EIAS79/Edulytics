@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-012",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:06",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l06.graph_value",
+    "uae.g11.unified.u02.l06.graph_domain_range",
+    "uae.g11.unified.u02.l06.graph_zeros",
+    "uae.g11.unified.u02.l06.relation_symmetry",
+    "uae.g11.unified.u02.l06.function_parity",
+    "uae.g11.unified.u02.l06.graph_context",
+    "uae.g11.unified.u02.l06.finite_graph_read",
+    "uae.g11.unified.u02.l06.near_asymptote",
+    "uae.g11.unified.u02.l06.symmetry_points",
+    "uae.g11.unified.u02.l06.parity_reasoning",
+    "uae.g11.unified.u02.l06.parity_composition"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic families",
+    "unrelated prerequisite review used as current mastery",
+    "text-only substitute falsely scored as free graph reading"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "UaeG11U01L06CompoundInequalities.EquivalentInterval",
+    "unit2-function-graph-v1",
+    "StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l06.graph_value",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–7: radical, cubic, absolute, piecewise and rational three-value evaluation, undefined input",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact rational comparison of original substitutions; graph estimate remains teacher-scored.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.graph_domain_range",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–7: full real domain, finite open/closed intervals, gaps, union and isolated values, excluded denominator zeros",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Shared exact interval-membership equivalence at critical points and cells; original algebraic range rules.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.graph_zeros",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–10: radical, factored polynomial, repeated zero, cubic, rational, absolute; op=1 roots only, 2 intercept only, else both",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact rational candidates and complete root set; denominator exclusions retained.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.relation_symmetry",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–5: explicit/implicit polynomial relations, centered and shifted conics",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent monomial parity test allowing common sign factor.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.function_parity",
+      "skillId": "supporting.functions.core",
+      "answerType": "enum_text",
+      "ranges": "0–5: even, odd, mixed powers, asymmetric domain, reciprocal-square and zero",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Algebraic parity plus natural-domain symmetry; zero function satisfies both.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.graph_context",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–4: contextual cubic/quartic, inverse threshold on nonnegative monotone domain, restricted maximum",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact arithmetic using original model; estimates/interpretation rubric.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.finite_graph_read",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "Five distinct x values, possibly repeated y, one zero",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact sets of original point coordinates and actual x where y=0.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.near_asymptote",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "Reciprocal with signed approaching values and missing center",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact reciprocal samples, both one-sided signs, undefined center.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.symmetry_points",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–2: y-axis, x-axis and origin reflections",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact coordinate sign transformation; actual free graph construction teacher-scored.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.parity_reasoning",
+      "skillId": "supporting.functions.core",
+      "answerType": "enum_text",
+      "ranges": "0–4: counterexamples, rotation, simultaneous parity",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Truth of determinate statement; proof/counterexample teacher rubric.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l06.parity_composition",
+      "skillId": "supporting.functions.core",
+      "answerType": "enum_text",
+      "ranges": "0–4: composition and powers of odd functions",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Guaranteed parity under sign substitution; zero case acknowledged.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l06-ar.rich-lesson-v2.json",
+    "required": [
+      "actual coordinate plots for evaluations and zeros",
+      "exact open/closed points and arrows for domains/ranges",
+      "multiple graph series and finite scatter",
+      "numerical symmetry tables and three reflection forms",
+      "even/odd graph symmetry and asymmetric natural domain",
+      "near-excluded point table and disconnected branches",
+      "two graph windows, contextual models and open construction"
+    ],
+    "freeDrawing": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedGraphAnalysisTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

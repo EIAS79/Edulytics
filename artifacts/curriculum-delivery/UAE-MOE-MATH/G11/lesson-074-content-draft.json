@@ -1,0 +1,3115 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 82,
+      "count": 9,
+      "printedStart": 69,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-074",
+  "title": "تمثيلات الأشكال ثلاثية الأبعاد",
+  "sections": [
+    {
+      "title": "المنظور المتساوي القياس",
+      "explanation": "الرسم المتساوي القياس يبين ثلاثة أبعاد في صورة واحدة، باستخدام شبكة نقاط ومحاور تتباعد بزاوية ١٢٠°. ارسم القاعدة ثم الأحرف الرأسية المتوازية وأكمل الأوجه المناظرة، ولا تستنتج طولًا من المظهر وحده.",
+      "example": "منشور مستطيل 4×3×2؛ ارسم القاعدة ثم ارفع رؤوسها وحدتين."
+    },
+    {
+      "title": "المناظر المتعامدة",
+      "explanation": "المناظر المتعامدة تبين المجسم كما يُرى من الأمام والأعلى والجانب. المنظر العلوي يظهر مواضع الأعمدة المشغولة، والأمامي يظهر أكبر ارتفاع في كل عمود عند النظر على امتداد العمق، والجانبي أكبر ارتفاع في كل صف. قد تخفي المناظر مكعبات؛ لذلك لا يساوي عدد المربعات المرئية حجم المجسم.",
+      "example": "مصفوفة ارتفاعات [[2,1],[0,3]]: العلوي 3، الأمامي 5، الجانبي 5."
+    },
+    {
+      "title": "إعادة بناء المجسم",
+      "explanation": "يمكن بناء نموذج من مكعبات وحدة ثم رسم مناظره. وعند إعطاء المناظر الثلاثة نتحقق من توافق الطول والعرض والارتفاع؛ وقد يكون هناك أكثر من نموذج صحيح. الرسم اليدوي على ورقة متساوية القياس يراجعه المعلم.",
+      "example": "إذا كان ارتفاع أكبر عمود في المنظر الأمامي 4 فلا يمكن أن يكون أقصى ارتفاع المنظر الجانبي 3."
+    },
+    {
+      "title": "المقطع العرضي",
+      "explanation": "المقطع العرضي هو شكل مستو ينتج من تقاطع مستوى مع مجسم. قطع منشور موازٍ لقاعدته ينتج شكلًا مطابقًا للقاعدة؛ وقطع أسطوانة قائمة عموديًا على محورها ينتج دائرة، وعبر محورها مستطيل. الهرم الرباعي يعطي مربعًا عند قطع موازٍ للقاعدة المربعة ومثلثًا عند قطع يمر بالرأس ويقطع القاعدة في قطعة مستقيمة. قطع الكرة بمستوى يمر بمركزها يعطي دائرة عظمى.",
+      "example": "هرم مربع: مقطع موازٍ للقاعدة مربع، ومقطع يمر بالرأس والقاعدة مثلث."
+    },
+    {
+      "title": "مجسمات الإزاحة",
+      "explanation": "إزاحة منطقة مستوية مسافة ثابتة في اتجاه عمودي على مستواها تولّد منشوراً قائماً أو أسطوانة قائمة. المتجه غير العمودي يولّد مجسماً مائلاً؛ المقطع الموازي للقاعدة مطابق لها. الهرم لا ينتج بإزاحة ثابتة للقاعدة؛ مقاطعه الموازية تتناقص.",
+      "example": "مستطيل 3×5 يزاح عمودياً 2 وحدتين ينتج منشوراً مستطيلاً 3×5×2."
+    },
+    {
+      "title": "خرائط التضاريس",
+      "explanation": "خط الكنتور يصل نقاطاً لها الارتفاع نفسه. الفاصل الرأسي هو فرق ارتفاع خطين متتاليين، وتقارب الخطوط يعني انحداراً أشد عند ثبات الفاصل. المنظر الجانبي على مسار يرسم الارتفاع بدلالة المسافة. أشكال V في الأودية تشير عادةً إلى جهة المنبع.",
+      "example": "خطوط 100،120،140م؛ الفاصل 20م. مقياس 1:20000 يعني 1سم=200م."
+    },
+    {
+      "title": "تطبيقات المناظر والمقاطع",
+      "explanation": "تُستخدم المقاطع والمناظر في التصميم المعماري والهندسة والتصوير الطبي. نقارن اتجاه المستوى وموضعه قبل تسمية المقطع؛ ولا نفترض أن جميع المقاطع في المجسم الواحد متطابقة. مراجعة سابقة: للمجسم متعدد الأوجه المحدب علاقة أويلر V−E+F=2.",
+      "example": "لمنشور ثلاثي 6 رؤوس و9 أحرف و5 أوجه: 6−9+5=2."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "LAB-A1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور مستطيل قائم، ضلعا القاعدة 4 و3، والارتفاع العمودي 2.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 4،3.",
+        "ارفع القاعدة 2 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "LAB-Q1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "topic": "حساب وتحليل",
+      "prompt": "ما المجسم الناتج من إزاحة مثلث أفقي بمتجه عمودي على مستواه؟",
+      "answer": "منشور ثلاثي قائم",
+      "steps": [
+        "المقطع الموازي للقاعدة ثابت ومطابق؛ المتجه عمودي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q2",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "topic": "حساب وتحليل",
+      "prompt": "ما المجسم الناتج من إزاحة قرص أفقي بمتجه عمودي على مستواه؟",
+      "answer": "أسطوانة دائرية قائمة",
+      "steps": [
+        "المقطع الموازي للقاعدة ثابت ومطابق؛ المتجه عمودي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q3",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "topic": "حساب وتحليل",
+      "prompt": "ما المجسم الناتج من إزاحة مستطيل رأسي بمتجه عمودي على مستواه؟",
+      "answer": "منشور مستطيل قائم",
+      "steps": [
+        "المقطع الموازي للقاعدة ثابت ومطابق؛ المتجه عمودي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q4",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "topic": "حساب وتحليل",
+      "prompt": "ما المجسم الناتج من إزاحة مثلث رأسي بمتجه عمودي على مستواه؟",
+      "answer": "منشور ثلاثي قائم",
+      "steps": [
+        "المقطع الموازي للقاعدة ثابت ومطابق؛ المتجه عمودي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q5",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "topic": "حساب وتحليل",
+      "prompt": "ما المجسم الناتج من إزاحة قرص رأسي بمتجه عمودي على مستواه؟",
+      "answer": "أسطوانة قائمة",
+      "steps": [
+        "المقطع الموازي للقاعدة ثابت ومطابق؛ المتجه عمودي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q6",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "topic": "حساب وتحليل",
+      "prompt": "هل الإزاحة الأفقية العمودية على مستوى قاعدة رأسية تنتج مجسماً قائماً؟",
+      "answer": "نعم؛ المتجه عمودي على القاعدة",
+      "steps": [
+        "المعيار عمودية الأحرف أو المحور على مستوى القاعدة، لا الاتجاه الرأسي للصفحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-A2",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور مستطيل مائل، ضلعا القاعدة 4 و3، والارتفاع العمودي 3، مع إزاحة أفقية للقاعدة العليا 2.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 4،3.",
+        "ارفع القاعدة 3 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "LAB-Q7",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "topic": "حساب وتحليل",
+      "prompt": "أزيح مثلث أفقي بمتجه مائل غير موازٍ وغير عمودي على مستواه. ما المجسم؟",
+      "answer": "منشور ثلاثي مائل",
+      "steps": [
+        "القاعدتان متطابقتان ومتوازيتان، والأحرف أو المحور مائلة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q8",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "topic": "حساب وتحليل",
+      "prompt": "أزيح قرص أفقي بمتجه مائل غير موازٍ وغير عمودي على مستواه. ما المجسم؟",
+      "answer": "أسطوانة مائلة",
+      "steps": [
+        "القاعدتان متطابقتان ومتوازيتان، والأحرف أو المحور مائلة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q9",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف هرم مربع قائم رأسه فوق مركز القاعدة إلى قائم أو مائل أو لا ينطبق التصنيف.",
+      "answer": "قائم",
+      "steps": [
+        "افحص الارتفاع العمودي والمحور أو الأحرف بالنسبة إلى القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q10",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف كرة إلى قائم أو مائل أو لا ينطبق التصنيف.",
+      "answer": "ليست قائمة ولا مائلة بهذا التصنيف",
+      "steps": [
+        "افحص الارتفاع العمودي والمحور أو الأحرف بالنسبة إلى القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q11",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف منشور ذو أحرف جانبية غير عمودية على القاعدة إلى قائم أو مائل أو لا ينطبق التصنيف.",
+      "answer": "مائل",
+      "steps": [
+        "افحص الارتفاع العمودي والمحور أو الأحرف بالنسبة إلى القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q12",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "topic": "إنشاء واستدلال",
+      "prompt": "هل يمكن صنع هرم مربع بإزاحة مربع ثابت الحجم عمودياً؟ برر.",
+      "answer": "لا؛ الإزاحة تعطي قاعدة ثانية مطابقة، لكن مقاطع الهرم الموازية للقاعدة تتناقص حتى الرأس.",
+      "steps": [
+        "قارن مساحات المقاطع عند ارتفاعات مختلفة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "EX1",
+      "physicalPage": 84,
+      "printedPage": 71,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور ثلاثي قائم قاعدته مثلث قائم، ضلعا القاعدة 3 و4، والارتفاع العمودي 4.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 3،4.",
+        "ارفع القاعدة 4 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "G1",
+      "physicalPage": 84,
+      "printedPage": 71,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور مستطيل قائم، ضلعا القاعدة 5 و3، والارتفاع العمودي 2.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 5،3.",
+        "ارفع القاعدة 2 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "EX2",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1؛ 1,1؛ ارتفاعات الأمامي 3,1؛ ارتفاعات الأيسر 3,3. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 3,1؛ 3,1، وعدد المكعبات في هذا الحل 8.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "G2",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1,1؛ 1,0,0؛ 1,0,0؛ ارتفاعات الأمامي 3,2,2؛ ارتفاعات الأيسر 3,3,1. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 3,2,2؛ 3,0,0؛ 1,0,0، وعدد المكعبات في هذا الحل 11.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "EX3a",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع هرم مربع بمستوى موازٍ للقاعدة؟",
+      "answer": "مربع",
+      "steps": [
+        "حدد تقاطع المستوى مع أوجه الهرم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "EX3b",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "topic": "مقطع عرضي",
+      "prompt": "هرم مربع قاعدته z=0 وحدوده عند z هي |x|,|y|≤2−z/2 (0≤z≤4). اقطعه بالمستوى x=1. ما المقطع؟",
+      "answer": "شبه منحرف",
+      "steps": [
+        "عند z=0 العرض4، وعند z=2 العرض2؛ ضلعان متوازيان بطولين مختلفين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "EX3c",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع هرم مربع بمستوى يمر بالرأس وقطر القاعدة؟",
+      "answer": "مثلث",
+      "steps": [
+        "حدد تقاطع المستوى مع أوجه الهرم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "G3",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "topic": "إنشاء واستدلال",
+      "prompt": "نصف كرة نصف قطرها 4. صف مقطعاً أفقياً عند ارتفاع 2 ومقطعاً رأسياً يمر بالمحور.",
+      "answer": "الأفقي دائرة نصف قطرها √12؛ الرأسي نصف دائرة نصف قطرها 4.",
+      "steps": [
+        "استعمل فيثاغورس للمقطع الأفقي؛ المقطع الرأسي يمر بالقطر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور ثلاثي قائم قاعدته مثلث قائم، ضلعا القاعدة 4 و3، والارتفاع العمودي 3.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 4،3.",
+        "ارفع القاعدة 3 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور مستطيل قائم، ضلعا القاعدة 5 و4، والارتفاع العمودي 3.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 5،4.",
+        "ارفع القاعدة 3 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1,1؛ 0,0,1؛ ارتفاعات الأمامي 3,2,3؛ ارتفاعات الأيسر 3,3. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 3,2,2؛ 0,0,3، وعدد المكعبات في هذا الحل 10.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1,1؛ 1,1,0؛ 1,1,1؛ ارتفاعات الأمامي 3,3,3؛ ارتفاعات الأيسر 3,3,3. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 3,3,2؛ 3,2,0؛ 3,3,3، وعدد المكعبات في هذا الحل 22.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1؛ 1,1؛ ارتفاعات الأمامي 3,1؛ ارتفاعات الأيسر 3,2. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 3,1؛ 2,1، وعدد المكعبات في هذا الحل 7.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1؛ 1,1؛ 1,1؛ ارتفاعات الأمامي 1,2؛ ارتفاعات الأيسر 2,2,1. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 1,2؛ 1,2؛ 1,1، وعدد المكعبات في هذا الحل 8.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1,1,1؛ ارتفاعات الأمامي 3,3,3,3؛ ارتفاعات الأيسر 3. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 3,3,3,3، وعدد المكعبات في هذا الحل 12.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1؛ 1,1؛ ارتفاعات الأمامي 4,4؛ ارتفاعات الأيسر 4,4. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 4,2؛ 1,4، وعدد المكعبات في هذا الحل 11.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q5a",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع منشور مثلث قائم بمستوى يحتوي ضلعاً من القاعدة وموازٍ لحواف المنشور الجانبية؟",
+      "answer": "مستطيل",
+      "steps": [
+        "صف اتجاه مستوى القطع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q5b",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع منشور مثلث قائم بمستوى موازٍ للقاعدة المثلثة؟",
+      "answer": "مثلث",
+      "steps": [
+        "صف اتجاه مستوى القطع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q5c",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "إنشاء واستدلال",
+      "prompt": "منشور قائم قاعدته مثلث، كيف تحصل على مقطع شبه منحرف؟",
+      "answer": "اختر مستوى مائلاً يقطع وجهين جانبيين والقاعدتين في أربع قطع بحيث يكون الضلعان على القاعدتين متوازيين وغير متساويين.",
+      "steps": [
+        "ارسم مثالاً يحدد المستوى ويتحقق من تقاطع الأوجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع منشور سداسي قائم بمستوى موازٍ لمحوره ويقطع القاعدتين؟",
+      "answer": "مستطيل",
+      "steps": [
+        "القاعدتان تعطيان ضلعين متوازيين متساويين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع مخروط دائري قائم بمستوى يمر بمحوره وقاعدته؟",
+      "answer": "مثلث",
+      "steps": [
+        "المقطع المحوري مثلث متساوي الساقين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور مستطيل قائم، ضلعا القاعدة 4 و4، والارتفاع العمودي 4.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 4،4.",
+        "ارفع القاعدة 4 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور ثلاثي قائم قاعدته مثلث قائم، ضلعا القاعدة 4 و2، والارتفاع العمودي 5.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 4،2.",
+        "ارفع القاعدة 5 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم منشور ثلاثي قائم قاعدته مثلث قائم، ضلعا القاعدة 3 و7، والارتفاع العمودي 4.",
+      "answer": "ارسم قاعدتين متطابقتين ومتوازيتين ووصل الرؤوس المتناظرة.",
+      "steps": [
+        "حدد القاعدة بأبعادهـا 3،7.",
+        "ارفع القاعدة 4 وحدات وأضف الإزاحة الأفقية المحددة إن وجدت.",
+        "تحقق من الأحرف المتوازية وبيّن الأحرف المخفية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q15a",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع منشور مستطيل بمستوى رأسي موازٍ لأحد أوجهه الجانبية؟",
+      "answer": "مستطيل",
+      "steps": [
+        "موازاة الوجه تعطي المقطع نفسه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q15b",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "إنشاء واستدلال",
+      "prompt": "كيف تقطع صندوقاً مستطيلاً بمستوى ليكون المقطع مثلثاً؟",
+      "answer": "اقطع قرب رأس بمستوى يلتقي الأحرف الثلاثة الخارجة منه فقط.",
+      "steps": [
+        "مثال x+y+z=1 في مكعب ضلع 3؛ التقاطعات (1,0,0),(0,1,0),(0,0,1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع منشور سداسي قائم بمستوى رأسي يقطع القاعدتين؟",
+      "answer": "مستطيل",
+      "steps": [
+        "تتبّع حدود التقاطع مع الأوجه أو السطح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع منشور سداسي بمستوى موازٍ للقاعدة؟",
+      "answer": "سداسي",
+      "steps": [
+        "تتبّع حدود التقاطع مع الأوجه أو السطح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع مخروط دائري قائم بمستوى عمودي على المحور بين الرأس والقاعدة؟",
+      "answer": "دائرة",
+      "steps": [
+        "تتبّع حدود التقاطع مع الأوجه أو السطح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع مكعب ضلع 2 بمستوى x+y+z=3؟",
+      "answer": "سداسي",
+      "steps": [
+        "تتبّع حدود التقاطع مع الأوجه أو السطح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "إنشاء واستدلال",
+      "prompt": "منزل صندوق 6×4 وارتفاع 3، سقف جملوني يرتفع 2 على امتداد الطول 6. ارسم المناظر العلوي والأمامي من طرف الجملون والجانبي.",
+      "answer": "علوي 6×4؛ أمامي مستطيل 4×3 فوقه مثلث ارتفاعه 2؛ جانبي مستطيل 6×5 مع خط السقف عند 3.",
+      "steps": [
+        "حدد اتجاه النظر من الطرف القصير؛ لا تخلط العمق مع الارتفاع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "أسطوانة عجين قائمة: صف مقطعاً بمستوى موازٍ للقاعدة.",
+      "answer": "دائرة",
+      "steps": [
+        "افحص اتجاه القطع وموقعه؛ في القطع الطولي العرض وتر في القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "أسطوانة عجين قائمة: صف مقطعاً بمستوى يحتوي المحور.",
+      "answer": "مستطيل بأقصى عرض 2r",
+      "steps": [
+        "افحص اتجاه القطع وموقعه؛ في القطع الطولي العرض وتر في القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "أسطوانة عجين قائمة: صف مقطعاً بمستوى مائل إلى القاعدة ويقاطع السطح الجانبي فقط في منحنى مغلق.",
+      "answer": "شكل بيضاوي",
+      "steps": [
+        "افحص اتجاه القطع وموقعه؛ في القطع الطولي العرض وتر في القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "مقطع عرضي",
+      "prompt": "أسطوانة عجين قائمة: صف مقطعاً بمستوى موازٍ للمحور لا يحتويه ويقطع القاعدتين.",
+      "answer": "مستطيل عرضه أصغر من 2r",
+      "steps": [
+        "افحص اتجاه القطع وموقعه؛ في القطع الطولي العرض وتر في القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "إنشاء واستدلال",
+      "prompt": "مجسم أسطوانة نصف قطرها 2 وطولها 4، يتصل بها مخروط قاعدته مطابقة وارتفاعه 3. ارسم مقطعه المحوري.",
+      "answer": "مستطيل 4×4 يتصل بمثلث متساوي الساقين قاعدته4 وارتفاعه3.",
+      "steps": [
+        "ارسم مقطع كل مجسم ثم احذف الحد المشترك الداخلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "إنشاء واستدلال",
+      "prompt": "مجسم على هيئة درج: منشور قاعدته (0,0),(4,0),(4,1),(1,1),(1,3),(0,3)، امتد 2 في العمق. صف مقطعاً موازياً للقاعدة.",
+      "answer": "مضلع مقعر على شكل L بنفس الإحداثيات.",
+      "steps": [
+        "المنشور يحفظ القاعدة عند أي مقطع موازٍ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "إنشاء واستدلال",
+      "prompt": "منشور قاعدته صليب بأذرع متساوية، امتد 5. صف مقطعاً موازياً للقاعدة.",
+      "answer": "صليب مطابق للقاعدة.",
+      "steps": [
+        "لا تغير الأبعاد لأن المنشور ثابت المقطع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q28a",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "تناظر البلورات",
+      "prompt": "بلورة نموذجية منشورية محورها رأسي ومقطعها منتظم في حالة ترتيب دوراني 4. ما أصغر زاوية دوران؟",
+      "answer": "90°",
+      "steps": [
+        "360°/الترتيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g11.unified.u11.l05.symmetry_profile"
+      ]
+    },
+    {
+      "id": "Q28b",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "تناظر البلورات",
+      "prompt": "بلورة نموذجية منشورية محورها رأسي ومقطعها منتظم في حالة ترتيب دوراني 6. ما أصغر زاوية دوران؟",
+      "answer": "60°",
+      "steps": [
+        "360°/الترتيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g11.unified.u11.l05.symmetry_profile"
+      ]
+    },
+    {
+      "id": "Q28c",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "تناظر البلورات",
+      "prompt": "بلورة نموذجية منشورية محورها رأسي ومقطعها منتظم في حالة ترتيب دوراني 2. ما أصغر زاوية دوران؟",
+      "answer": "180°",
+      "steps": [
+        "360°/الترتيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g11.unified.u11.l05.symmetry_profile"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم صندوقين بالمنظور ذي نقطة تلاشي واحدة، أحدهما فوق خط الأفق والآخر تحته. قارن الأوجه الظاهرة.",
+      "answer": "فوق الأفق يظهر الوجه السفلي عند النظر من أسفل، وتحت الأفق يظهر العلوي؛ حواف العمق تتجه لنقطة التلاشي.",
+      "steps": [
+        "ارسم خط الأفق ونقطة التلاشي، وحدد مستطيلاً أمامياً لكل صندوق، ثم صل الحواف المناسبة نحو النقطة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "ارتفاعات أعمدة مكعبات الوحدة في صفوف من الأمام إلى الخلف: 1,1؛ 3,3. احسب عدد المربعات في المناظر العلوي والأمامي والأيسر وعدد المكعبات، وارسم المناظر.",
+      "answer": "العلوي 4، الأمامي 6، الأيسر 4، المجموع 8.",
+      "steps": [
+        "العلوي عدد المواضع ذات الارتفاع الموجب؛ الأمامي يأخذ أكبر ارتفاع في كل عمود؛ الأيسر أكبر ارتفاع في كل صف.",
+        "اجمع كل الارتفاعات لحساب عدد المكعبات."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "ارتفاعات أعمدة مكعبات الوحدة في صفوف من الأمام إلى الخلف: 3,2,1؛ 3,2,1. احسب عدد المربعات في المناظر العلوي والأمامي والأيسر وعدد المكعبات، وارسم المناظر.",
+      "answer": "العلوي 6، الأمامي 6، الأيسر 6، المجموع 12.",
+      "steps": [
+        "العلوي عدد المواضع ذات الارتفاع الموجب؛ الأمامي يأخذ أكبر ارتفاع في كل عمود؛ الأيسر أكبر ارتفاع في كل صف.",
+        "اجمع كل الارتفاعات لحساب عدد المكعبات."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "ارتفاعات أعمدة مكعبات الوحدة في صفوف من الأمام إلى الخلف: 3,3,3؛ 1,0,0. احسب عدد المربعات في المناظر العلوي والأمامي والأيسر وعدد المكعبات، وارسم المناظر.",
+      "answer": "العلوي 4، الأمامي 9، الأيسر 4، المجموع 10.",
+      "steps": [
+        "العلوي عدد المواضع ذات الارتفاع الموجب؛ الأمامي يأخذ أكبر ارتفاع في كل عمود؛ الأيسر أكبر ارتفاع في كل صف.",
+        "اجمع كل الارتفاعات لحساب عدد المكعبات."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "إنشاء واستدلال",
+      "prompt": "مجسم مستطيل طويل ينتهي من جهة بقبة نصف أسطوانية. ارسم مجسماً من مناظره ووصف طريقتين للحصول على مقطع مستطيل، وبيّن الفرق بين المنظر والمقطع.",
+      "answer": "منشور مستطيل مع جزء نصف أسطواني؛ مستويان داخل الجزء المنشوري، أحدهما موازٍ لقاعدته والآخر عمودي على محوره، يعطيان مستطيلين. المنظر إسقاط خارجي، والمقطع تقاطع داخلي.",
+      "steps": [
+        "راعِ توافق الأبعاد؛ حدّد المستويين داخل الجزء المنشوري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "ارتفاعات أعمدة مكعبات الوحدة في صفوف من الأمام إلى الخلف: 1,2,3؛ 1,2,3. احسب عدد المربعات في المناظر العلوي والأمامي والأيسر وعدد المكعبات، وارسم المناظر.",
+      "answer": "العلوي 6، الأمامي 6، الأيسر 6، المجموع 12.",
+      "steps": [
+        "العلوي عدد المواضع ذات الارتفاع الموجب؛ الأمامي يأخذ أكبر ارتفاع في كل عمود؛ الأيسر أكبر ارتفاع في كل صف.",
+        "اجمع كل الارتفاعات لحساب عدد المكعبات."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q34c",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "إنشاء واستدلال",
+      "prompt": "هل عدد المكعبات يساوي دائماً عدد الأوجه المربعة الظاهرة في رسم متساوي القياس؟",
+      "answer": "لا؛ المكعبات الداخلية تخفى، والمكعب الواحد قد يظهر له أكثر من وجه.",
+      "steps": [
+        "قارن مكعباً منفرداً ومكعباً 3×3×3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "إنشاء واستدلال",
+      "prompt": "أوجد مجسماً يعطي مقطع نصف دائرة. صف القطع.",
+      "answer": "نصف كرة يقطعها مستوى رأسي يمر بالمركز ومحورها الرأسي؛ يعطي نصف دائرة.",
+      "steps": [
+        "ارسم القاعدة والمستوى الذي يمر بالقطر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "حساب وتحليل",
+      "prompt": "هل اتفاق المناظر المتعامدة الأربعة (أمام وخلف ويمين ويسار) يثبت أن مجسمين متماثلان؟",
+      "answer": "لا؛ قد تختلف المواضع الداخلية والمكعبات المخفية",
+      "steps": [
+        "قد يختلف ترتيب الأعمدة الداخلية مع بقاء الإسقاطات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1,1؛ 1,1,1؛ ارتفاعات الأمامي 2,2,2؛ ارتفاعات الأيسر 2,2. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 2,2,2؛ 2,2,2، وعدد المكعبات في هذا الحل 12.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "إنشاء واستدلال",
+      "prompt": "جدار مكعبات: في كل صف أمامي وخلفي أعمدة عند x=0,1,2. طبقتا z=0 وz=2 ممتلئتان؛ في z=1 يوجد مكعبان فقط عند x=0,2 في الصف الأمامي. ارسم المنظر العلوي والأيسر.",
+      "answer": "علوي 2×3 ممتلئ؛ الأيسر صفان في العمق بثلاث طبقات، والطبقة الوسطى مشغولة في الأمامي فقط.",
+      "steps": [
+        "الإسقاط العلوي يهمل الارتفاع؛ الجانبي يختبر وجود مكعب على خط النظر في كل طبقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "topic": "إنشاء واستدلال",
+      "prompt": "هرم سداسي منتظم، اقطع بمستوى يمر بالرأس ومركز القاعدة ويقسمه نصفين متطابقين. هل يمكن وجود أكثر من مقطع كهذا؟",
+      "answer": "نعم؛ كل مستوى يضم محور الهرم ومحور تناظر القاعدة يقسمه نصفين. المقطع مثلث؛ يمكن أن يختلف طول قاعدة المقطع بحسب مرور المستوى برأسين أو منتصفي ضلعين.",
+      "steps": [
+        "حدد محاور تناظر السداسي؛ تحقق من تطابق النصفين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "شبكة مؤلفة من أربعة مثلثات متساوية الأضلاع، أحدها مركزي والثلاثة الباقية متصلة بأضلاعه. ما المجسم؟",
+      "answer": "هرم ثلاثي منتظم",
+      "steps": [
+        "تلتقي المثلثات لتكوين أربعة أوجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "حوض دائري محيطه 20π م، يحيط به مربع عرضه الداخلي 20م، ويضاف شريط عرضه 2م من كل جهة. ما المحيط الخارجي ومساحة الأرضية خارج الحوض؟",
+      "answer": "96م؛ 576−100π م²",
+      "steps": [
+        "نصف قطر الحوض10؛ ضلع الخارج24؛ المساحة مربع ناقص دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "حد متباينة مرسوم بخط متقطع y=2x/3−1 والتظليل أسفله. ما المتباينة؟",
+      "answer": "y<2x/3−1",
+      "steps": [
+        "الحد غير مشمول؛ اختر الإشارة وفق جهة التظليل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "بسّط (3√7)².",
+      "answer": "63",
+      "steps": [
+        "ربع المعامل واضرب في 7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "شاشة رادار قطبية مركزها الأصل، تفصل الحلقات 8كم. ما معادلة الحلقة الخامسة؟",
+      "answer": "r=40 كم",
+      "steps": [
+        "المسافة من المركز ثابتة وتساوي 5×8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "مثلث قائم وتره 10 وزاوية 60°. أوجد الضلع المقابل والمجاور بدقة.",
+      "answer": "5√3، 5",
+      "steps": [
+        "استعمل sin وcos للزاوية الخاصة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "مثلث قائم وتره 20 وزاوية 30°. أوجد الضلع المقابل والمجاور بدقة.",
+      "answer": "10، 10√3",
+      "steps": [
+        "استعمل sin وcos للزاوية الخاصة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف العبارة «كل متوازي أضلاع مربع» إلى دائماً أو أحياناً أو أبداً.",
+      "answer": "أحياناً",
+      "steps": [
+        "قارن التعريفات؛ قدم مثالاً أو مثالاً مضاداً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف العبارة «كل مربع معين» إلى دائماً أو أحياناً أو أبداً.",
+      "answer": "دائماً",
+      "steps": [
+        "قارن التعريفات؛ قدم مثالاً أو مثالاً مضاداً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف العبارة «كل مستطيل متوازي أضلاع» إلى دائماً أو أحياناً أو أبداً.",
+      "answer": "دائماً",
+      "steps": [
+        "قارن التعريفات؛ قدم مثالاً أو مثالاً مضاداً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف العبارة «كل معين مستطيل لكنه ليس مربعاً» إلى دائماً أو أحياناً أو أبداً.",
+      "answer": "أبداً",
+      "steps": [
+        "قارن التعريفات؛ قدم مثالاً أو مثالاً مضاداً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "صنّف العبارة «كل معين مربع» إلى دائماً أو أحياناً أو أبداً.",
+      "answer": "أحياناً",
+      "steps": [
+        "قارن التعريفات؛ قدم مثالاً أو مثالاً مضاداً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "احسب محيط ومساحة مستطيل 7×12 سم لأقرب عُشر إن لزم.",
+      "answer": "38 سم؛ 84 سم²",
+      "steps": [
+        "P=2(7+12)، A=7×12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "احسب محيط ومساحة دائرة نصف قطرها 5 سم لأقرب عُشر إن لزم.",
+      "answer": "31.4 سم؛ 78.5 سم²",
+      "steps": [
+        "C=2πr، A=πr²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "topic": "حساب وتحليل",
+      "prompt": "احسب محيط ومساحة مثلث قائم أضلاعه 5،12،13 م لأقرب عُشر إن لزم.",
+      "answer": "30 م؛ 30 م²",
+      "steps": [
+        "المحيط مجموع الأضلاع؛ المساحة نصف حاصل ضرب ضلعي القائمة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "MAP-Q1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "topic": "خرائط التضاريس",
+      "prompt": "خريطة كنتور خطوطها 200،250،300م. ما الفاصل الرأسي؟",
+      "answer": "50م",
+      "steps": [
+        "اطرح ارتفاعي خطين متجاورين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "MAP-Q2",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "topic": "خرائط التضاريس",
+      "prompt": "أدنى خط 150م وأعلى خط 650م. ما الفرق؟",
+      "answer": "500م",
+      "steps": [
+        "650−150=500."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "MAP-Q3",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "topic": "خرائط التضاريس",
+      "prompt": "كيف تتغير خطوط الكنتور قرب قمة تل؟",
+      "answer": "حلقات مغلقة ذات ارتفاعات متزايدة نحو الداخل",
+      "steps": [
+        "تتبع ارتفاع كل حلقة؛ القمم ارتفاعها أعلى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "MAP-Q4",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "topic": "خرائط التضاريس",
+      "prompt": "منحدر خطوطه متقاربة أكثر من جانب آخر، والفاصل الرأسي نفسه. أيهما أشد؟",
+      "answer": "الجانب ذو الخطوط المتقاربة",
+      "steps": [
+        "فرق الارتفاع نفسه موزع على مسافة أفقية أقل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    },
+    {
+      "id": "MAP-Q5",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "topic": "إنشاء واستدلال",
+      "prompt": "كيف تحول منظراً جانبياً لتل إلى خريطة كنتور؟",
+      "answer": "عيّن مستويات ارتفاع ثابتة، وحدد مساقط تقاطعاتها مع المنحدرات، وارسم حلقات أو خطوطاً متوافقة مع المعطيات. منظر واحد لا يحدد الشكل ثلاثي الأبعاد بصورة فريدة.",
+      "steps": [
+        "اختر فاصل ارتفاع؛ لا تدّع أن خريطة واحدة هي الوحيدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "MAP-Q6",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "topic": "إنشاء واستدلال",
+      "prompt": "منظر جانبي ارتفاعاته عند مسافات 0،1،2،3،4،5 كم: 100،180،160،260،200،100م. أنشئ خريطة كنتور ممكنة بفاصل 20م.",
+      "answer": "خريطة ممكنة بتلين، والثاني أعلى؛ تقاطعات خطوط الكنتور مع المسار توافق مستويات 120،140،160،... عند المسافات المستنتجة بالاستيفاء.",
+      "steps": [
+        "ارسم خط المسار؛ عيّن نقاط تقاطع مستويات الارتفاع مع الملف؛ صل بخطوط مغلقة مناسبة من دون تقاطع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "MAP-Q7",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "topic": "إنشاء واستدلال",
+      "prompt": "على مسار A–B تقطع خطوط كنتور ارتفاعاتها 50،70،90،70،60،80،60،50م عند مسافات متساوية. ارسم الملف الجانبي.",
+      "answer": "ملف بتلين، الأول يصل إلى90 والثاني80، والوادي بينهما60.",
+      "steps": [
+        "ضع الارتفاع فوق كل نقطة قطع؛ صل وفق ترتيب المسار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "REV-E1a",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع أسطوانة قائمة بمستوى يحتوي المحور؟",
+      "answer": "مستطيل",
+      "steps": [
+        "القطر والارتفاع ضلعا المقطع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "REV-E1b",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع أسطوانة قائمة بمستوى موازٍ للقاعدة؟",
+      "answer": "دائرة",
+      "steps": [
+        "المقطع يطابق القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "REV-Q11",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع مخروط قائم بمستوى يحتوي المحور؟",
+      "answer": "مثلث",
+      "steps": [
+        "المقطع المحوري مثلث."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "REV-Q12",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع أسطوانة قائمة بمستوى عمودي على المحور؟",
+      "answer": "دائرة",
+      "steps": [
+        "المقطع يطابق القاعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "REV-Q13",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع قالب كعك أسطواني بمستوى يمر بمحوره؟",
+      "answer": "مستطيل",
+      "steps": [
+        "العرض القطر، والارتفاع ارتفاع القالب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "TEST-Q1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "المناظر المعطاة: علوي 1,1,1؛ 1,1,1؛ 1,1,1؛ ارتفاعات الأمامي 3,3,3؛ ارتفاعات الأيسر 3,2,3. أنشئ نموذجاً متوافقاً وارسمه.",
+      "answer": "حل ممكن بمصفوفة الارتفاعات 3,3,3؛ 2,2,1؛ 1,3,3، وعدد المكعبات في هذا الحل 21.",
+      "steps": [
+        "ضع الأعمدة في المواضع المشغولة فقط.",
+        "اضبط ارتفاعاتها حتى تتفق أكبر الارتفاعات لكل صف وعمود؛ يمكن قبول نموذج آخر متوافق."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "TEST-Q2",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع أسطوانة قائمة طويلة بمستوى مائل إلى القاعدة ويقطع السطح الجانبي فقط؟",
+      "answer": "شكل بيضاوي",
+      "steps": [
+        "لا يقطع القاعدتين، فيكون المقطع إهليلجياً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "COOLDOWN-1",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "المناظر المتعامدة وإعادة البناء",
+      "prompt": "ارتفاعات أعمدة مكعبات الوحدة في صفوف من الأمام إلى الخلف: 2,1؛ 0,3. احسب عدد المربعات في المناظر العلوي والأمامي والأيسر وعدد المكعبات، وارسم المناظر.",
+      "answer": "العلوي 3، الأمامي 5، الأيسر 5، المجموع 6.",
+      "steps": [
+        "العلوي عدد المواضع ذات الارتفاع الموجب؛ الأمامي يأخذ أكبر ارتفاع في كل عمود؛ الأيسر أكبر ارتفاع في كل صف.",
+        "اجمع كل الارتفاعات لحساب عدد المكعبات."
+      ],
+      "printedParts": [
+        "profile",
+        "construction"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.orthographic_profile",
+        "uae.g10.general.u15.l01.front_view_count",
+        "uae.g10.general.u15.l01.side_view_count",
+        "uae.g10.general.u15.l01.top_view_count"
+      ]
+    },
+    {
+      "id": "COOLDOWN-2",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "مقطع عرضي",
+      "prompt": "ما شكل مقطع مخروط قائم بمستوى موازٍ للقاعدة؟",
+      "answer": "دائرة",
+      "steps": [
+        "كل مقطع أفقي داخل المخروط دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice",
+        "uae.g10.general.u15.l01.cross_section_choice"
+      ]
+    },
+    {
+      "id": "COOLDOWN-3",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "حساب وتحليل",
+      "prompt": "خطوط كنتور متقاربة وأخرى متباعدة بفاصل ارتفاع واحد. أين المنحدر الأشد؟",
+      "answer": "عند المتقاربة",
+      "steps": [
+        "الارتفاع نفسه في مسافة أفقية أقصر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l01.proof_step_choice"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "item": "ACTIVITY1",
+      "group": "LAB-A1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "item": "Q1",
+      "group": "LAB-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "item": "Q2",
+      "group": "LAB-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "item": "Q3",
+      "group": "LAB-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "item": "Q4",
+      "group": "LAB-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "item": "Q5",
+      "group": "LAB-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 82,
+      "printedPage": 69,
+      "item": "Q6",
+      "group": "LAB-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "item": "ACTIVITY2",
+      "group": "LAB-A2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "item": "Q7",
+      "group": "LAB-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "item": "Q8",
+      "group": "LAB-Q8",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "item": "Q9",
+      "group": "LAB-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "item": "Q10",
+      "group": "LAB-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "item": "Q11",
+      "group": "LAB-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 83,
+      "printedPage": 70,
+      "item": "Q12",
+      "group": "LAB-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 84,
+      "printedPage": 71,
+      "item": "EX1",
+      "group": "EX1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 84,
+      "printedPage": 71,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "item": "EX2",
+      "group": "EX2",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "item": "EX3a",
+      "group": "EX3a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "item": "EX3b",
+      "group": "EX3b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "item": "EX3c",
+      "group": "EX3c",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 85,
+      "printedPage": 72,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q5a",
+      "group": "Q5a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q5b",
+      "group": "Q5b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q5c",
+      "group": "Q5c",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 86,
+      "printedPage": 73,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q15a",
+      "group": "Q15a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q15b",
+      "group": "Q15b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q28a",
+      "group": "Q28a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q28b",
+      "group": "Q28b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q28c",
+      "group": "Q28c",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 87,
+      "printedPage": 74,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q34c",
+      "group": "Q34c",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 88,
+      "printedPage": 75,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 89,
+      "printedPage": 76,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "item": "MAP-Q1",
+      "group": "MAP-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "item": "MAP-Q2",
+      "group": "MAP-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "item": "MAP-Q3",
+      "group": "MAP-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "item": "MAP-Q4",
+      "group": "MAP-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "item": "MAP-Q5",
+      "group": "MAP-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "item": "MAP-Q6",
+      "group": "MAP-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 90,
+      "printedPage": 77,
+      "item": "MAP-Q7",
+      "group": "MAP-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "item": "EX1a",
+      "group": "REV-E1a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "item": "EX1b",
+      "group": "REV-E1b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "item": "Q11",
+      "group": "REV-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "item": "Q12",
+      "group": "REV-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 149,
+      "printedPage": 136,
+      "item": "Q13",
+      "group": "REV-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "Q1",
+      "group": "TEST-Q1",
+      "printedParts": [
+        "profile",
+        "construction"
+      ]
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "Q2",
+      "group": "TEST-Q2",
+      "printedParts": []
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "COOLDOWN-1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/47",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
+      ]
+    },
+    {
+      "group": "EX1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "EX2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/9",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "G1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "G2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/11",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "G3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "LAB-A1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "LAB-A2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "LAB-Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "LAB-Q2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "LAB-Q3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "LAB-Q4",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "LAB-Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "MAP-Q6",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
+      ]
+    },
+    {
+      "group": "MAP-Q7",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
+      ]
+    },
+    {
+      "group": "Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q10",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/20",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/22",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/24",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "Q14",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/26",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "Q2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q20",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "Q3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/16",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q30",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/32",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "Q31",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/34",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    },
+    {
+      "group": "Q32",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/36",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "Q34",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/38",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+      ]
+    },
+    {
+      "group": "Q37",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/40",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "Q38",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+      ]
+    },
+    {
+      "group": "Q4",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/18",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q8",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "Q9",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "TEST-Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/45",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-074-T1-84-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 84,
+        "printedPage": 71
+      },
+      "expectedMathematics": "المنظور المتساوي القياس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-074-T1-85-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 85,
+        "printedPage": 72
+      },
+      "expectedMathematics": "المناظر المتعامدة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-074-T1-85-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 85,
+        "printedPage": 72
+      },
+      "expectedMathematics": "إعادة بناء المجسم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-074-T1-85-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 85,
+        "printedPage": 72
+      },
+      "expectedMathematics": "المقطع العرضي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-074-T1-82-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 82,
+        "printedPage": 69
+      },
+      "expectedMathematics": "مجسمات الإزاحة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-074-T1-83-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 83,
+        "printedPage": 70
+      },
+      "expectedMathematics": "مجسمات الإزاحة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-074-T1-90-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 90,
+        "printedPage": 77
+      },
+      "expectedMathematics": "خرائط التضاريس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-074-T1-89-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 89,
+        "printedPage": 76
+      },
+      "expectedMathematics": "تطبيقات المناظر والمقاطع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:2-1 (ص PDF 84)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Explicit indexed body locator"
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l01-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "5e892c7d9a6bd35643ec731912bc5b03945499a7ef65f1a1bad7f14bf87f5da8",
+  "cooldown": {
+    "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
+    "items": [
+      {
+        "id": "COOLDOWN-1",
+        "prompt": "ارتفاعات أعمدة مكعبات الوحدة في صفوف من الأمام إلى الخلف: 2,1؛ 0,3. احسب عدد المربعات في المناظر العلوي والأمامي والأيسر وعدد المكعبات، وارسم المناظر.",
+        "answer": "العلوي 3، الأمامي 5، الأيسر 5، المجموع 6."
+      },
+      {
+        "id": "COOLDOWN-2",
+        "prompt": "ما شكل مقطع مخروط قائم بمستوى موازٍ للقاعدة؟",
+        "answer": "دائرة"
+      },
+      {
+        "id": "COOLDOWN-3",
+        "prompt": "خطوط كنتور متقاربة وأخرى متباعدة بفاصل ارتفاع واحد. أين المنحدر الأشد؟",
+        "answer": "عند المتقاربة"
+      }
+    ]
+  }
+}

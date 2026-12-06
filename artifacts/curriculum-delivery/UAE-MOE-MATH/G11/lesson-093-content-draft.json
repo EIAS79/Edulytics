@@ -1,0 +1,4302 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 111,
+      "count": 8,
+      "printedStart": 438,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-093",
+  "title": "المتجهات في الفضاء ثلاثي الأبعاد",
+  "sections": [
+    {
+      "title": "الإحداثيات الثلاثية",
+      "explanation": "نحدد النقطة بثلاثة إحداثيات مرتبة (x,y,z)؛ المستويات الإحداثية تقسم الفضاء إلى ثمانية أثمان.",
+      "example": "(2,3,0) تقع في xy."
+    },
+    {
+      "title": "المسافة والمنتصف",
+      "explanation": "المسافة بين نقطتين تستعمل فيثاغورس مرتين، والمنتصف متوسط الإحداثيات.",
+      "example": "(0,0,0) إلى (2,3,6) طولها 7."
+    },
+    {
+      "title": "المتجه في الفضاء",
+      "explanation": "متجه الوضع القياسي يبدأ من الأصل؛ متجه AB مركباته فروق إحداثيات النهاية والبداية.",
+      "example": "(1,2,3) إلى (3,1,5) يعطي (2,−1,2)."
+    },
+    {
+      "title": "المقدار ومتجه الوحدة",
+      "explanation": "المقدار جذر مجموع مربعات المركبات. التطبيع بالقسمة على المقدار يقتضي متجهاً غير صفري.",
+      "example": "(2,3,6) ⇒ u=(2/7,3/7,6/7)."
+    },
+    {
+      "title": "العمليات",
+      "explanation": "نجمع ونطرح المركبات المتناظرة ونضرب كل مركبة في العدد نفسه.",
+      "example": "(1,2,3)+(2,−1,4)=(3,1,7)."
+    },
+    {
+      "title": "التطبيقات ثلاثية الأبعاد",
+      "explanation": "حلل السرعة إلى إسقاط أفقي ومركبة رأسية ثم حلل الإسقاط أفقياً. اجمع تأثير الريح أو التيار بعد توحيد المرجع.",
+      "example": "اتجاه شمالي أفقي: β=0، φ=0."
+    },
+    {
+      "title": "الكرة والتحويلات",
+      "explanation": "معادلة الكرة من قانون المسافة؛ يمكن تمثيل المتجه بعمود وتطبيق مصفوفة 3×3.",
+      "example": "A=2I يحول v إلى 2v."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (3,5,2) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=3 ثم y=5 ثم z=2؛ الإشارات (+,+,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-2,3,-4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-2 ثم y=3 ثم z=-4؛ الإشارات (−,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-4,-2,3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-4 ثم y=-2 ثم z=3؛ الإشارات (−,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (2,4,-3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=2 ثم y=4 ثم z=-3؛ الإشارات (+,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1C",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (4,-3,-2) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=4 ثم y=-3 ثم z=-2؛ الإشارات (+,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(5,10,40) وB=(35,50,20)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(2900)؛ المنتصف (20,30,30)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(30,40,-20)؛ مجموع مربعات الفروق 2900.",
+        "المسافة √(2900)؛ متوسط الإحداثيات (20,30,30)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(5,10,40) وB=(35,50,20)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(2900)؛ المنتصف (20,30,30)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(30,40,-20)؛ مجموع مربعات الفروق 2900.",
+        "المسافة √(2900)؛ متوسط الإحداثيات (20,30,30)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(100,200,3000) وB=(400,-200,3200)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(290000)؛ المنتصف (250,0,3100)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(300,-400,200)؛ مجموع مربعات الفروق 290000.",
+        "المسافة √(290000)؛ متوسط الإحداثيات (250,0,3100)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(100,200,3000) وB=(400,-200,3200)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(290000)؛ المنتصف (250,0,3100)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(300,-400,200)؛ مجموع مربعات الفروق 290000.",
+        "المسافة √(290000)؛ متوسط الإحداثيات (250,0,3100)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (2,4,-3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=2 ثم y=4 ثم z=-3؛ الإشارات (+,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-3,1,-4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-3 ثم y=1 ثم z=-4؛ الإشارات (−,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-2,-3,5) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-2 ثم y=-3 ثم z=5؛ الإشارات (−,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-3,-1,2) وB=(3,7,-4)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(6,8,-6)؛ المقدار √(136)؛ متجه الوحدة (6/(√(136)),8/(√(136)),-6/(√(136)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(6,8,-6)؛ مجموع مربعات الفروق 136.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4A",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-2,-4,-3) وB=(1,2,-1)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(3,6,2)؛ المقدار 7؛ متجه الوحدة (3/(7),6/(7),2/(7))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(3,6,2)؛ مجموع مربعات الفروق 49.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4B",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-1,4,5) وB=(3,2,8)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(4,-2,3)؛ المقدار √(29)؛ متجه الوحدة (4/(√(29)),-2/(√(29)),3/(√(29)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(4,-2,3)؛ مجموع مربعات الفروق 29.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5a",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (4)a+(0)b+(2)c.",
+      "answer": "(14,-8,26)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5b",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (3)a+(2)b+(-1)c.",
+      "answer": "(-5,-9,3)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5A",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (0)a+(4)b+(-8)c.",
+      "answer": "(-40,-12,-48)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5B",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (3)a+(-6)b+(3)c.",
+      "answer": "(39,-9,39)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "جسم يتحرك بسرعة 180 وحدة/زمن، اتجاهه الأفقي الحقيقي 000° وميله الرأسي 60°، وتيار أفقي سرعته 8 نحو 135°. أوجد مركبات السرعة الناتجة (شرق، شمال، أعلى).",
+      "answer": "(5.66,84.34,155.88)",
+      "steps": [
+        "المركبة الأفقية r cos(el) والرأسية r sin(el).",
+        "حلل الأفقية إلى شرق وشمال باستعمال الاتجاه الحقيقي، ثم اجمع متجه التيار الأفقي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G6",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "جسم يتحرك بسرعة 240 وحدة/زمن، اتجاهه الأفقي الحقيقي 090° وميله الرأسي 20°، وتيار أفقي سرعته 12 نحو 225°. أوجد مركبات السرعة الناتجة (شرق، شمال، أعلى).",
+      "answer": "(217.04,-8.49,82.08)",
+      "steps": [
+        "المركبة الأفقية r cos(el) والرأسية r sin(el).",
+        "حلل الأفقية إلى شرق وشمال باستعمال الاتجاه الحقيقي، ثم اجمع متجه التيار الأفقي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (2,-3,-5) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=2 ثم y=-3 ثم z=-5؛ الإشارات (+,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (3,2,4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=3 ثم y=2 ثم z=4؛ الإشارات (+,+,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-4,-3,-1) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-4 ثم y=-3 ثم z=-1؛ الإشارات (−,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-1,-5,2) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-1 ثم y=-5 ثم z=2؛ الإشارات (−,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-6,2,3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-6 ثم y=2 ثم z=3؛ الإشارات (−,+,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (3,-2,4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=3 ثم y=-2 ثم z=4؛ الإشارات (+,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (5,-9,-3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=5 ثم y=-9 ثم z=-3؛ الإشارات (+,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-12,10,-8) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-12 ثم y=10 ثم z=-8؛ الإشارات (−,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-3,8,4) وB=(2,0,8)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(105)؛ المنتصف (-1/2,4,6)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(5,-8,4)؛ مجموع مربعات الفروق 105.",
+        "المسافة √(105)؛ متوسط الإحداثيات (-1/2,4,6)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-5,5,3) وB=(-8,-1,-2)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(70)؛ المنتصف (-13/2,2,1/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-3,-6,-5)؛ مجموع مربعات الفروق 70.",
+        "المسافة √(70)؛ متوسط الإحداثيات (-13/2,2,1/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(5,2,8) وB=(-7,-9,-3)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(386)؛ المنتصف (-1,-7/2,5/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-12,-11,-11)؛ مجموع مربعات الفروق 386.",
+        "المسافة √(386)؛ متوسط الإحداثيات (-1,-7/2,5/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(7,3,4) وB=(-3,-6,5)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(182)؛ المنتصف (2,-3/2,9/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-10,-9,1)؛ مجموع مربعات الفروق 182.",
+        "المسافة √(182)؛ متوسط الإحداثيات (2,-3/2,9/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-2,2,7) وB=(8,5,0)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(158)؛ المنتصف (3,7/2,7/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(10,3,-7)؛ مجموع مربعات الفروق 158.",
+        "المسافة √(158)؛ متوسط الإحداثيات (3,7/2,7/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-6,2,-4) وB=(-1,-4,-7)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(70)؛ المنتصف (-7/2,-1,-11/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(5,-6,-3)؛ مجموع مربعات الفروق 70.",
+        "المسافة √(70)؛ متوسط الإحداثيات (-7/2,-1,-11/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "موضعان في نموذج إحداثي محلي بالمتر (100,200,300) و(300,500,700). أوجد المنتصف الإحداثي.",
+      "answer": "(200,350,500)",
+      "steps": [
+        "خذ متوسط كل مركبة؛ لا تعامل درجات خطوط الطول والعرض كمسافات مترية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16a",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(600,-100,19000) وB=(-200,700,16000)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(10280000)؛ المنتصف (200,300,17500)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-800,800,-3000)؛ مجموع مربعات الفروق 10280000.",
+        "المسافة √(10280000)؛ متوسط الإحداثيات (200,300,17500)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16b",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(600,-100,19000) وB=(-200,700,16000)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(10280000)؛ المنتصف (200,300,17500)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-800,800,-3000)؛ مجموع مربعات الفروق 10280000.",
+        "المسافة √(10280000)؛ متوسط الإحداثيات (200,300,17500)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (0,-3,5) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=0 ثم y=-3 ثم z=5؛ الإشارات (0,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-2,-4,-3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-2 ثم y=-4 ثم z=-3؛ الإشارات (−,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-2,3,-5) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-2 ثم y=3 ثم z=-5؛ الإشارات (−,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (5,-3,-2) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=5 ثم y=-3 ثم z=-2؛ الإشارات (+,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (5,7,-3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=5 ثم y=7 ثم z=-3؛ الإشارات (+,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-8,0,4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-8 ثم y=0 ثم z=4؛ الإشارات (−,0,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (6,-4,5) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=6 ثم y=-4 ثم z=5؛ الإشارات (+,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (2,-5,-7) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=2 ثم y=-5 ثم z=-7؛ الإشارات (+,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-4,-5,-8) وB=(8,-2,-1)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(12,3,7)؛ المقدار √(202)؛ متجه الوحدة (12/(√(202)),3/(√(202)),7/(√(202)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(12,3,7)؛ مجموع مربعات الفروق 202.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-3,0,-2) وB=(-3,-6,8)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(0,-6,10)؛ المقدار √(136)؛ متجه الوحدة (0/(√(136)),-6/(√(136)),10/(√(136)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(0,-6,10)؛ مجموع مربعات الفروق 136.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(2,4,1) وB=(0,0,-8)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(-2,-4,-9)؛ المقدار √(101)؛ متجه الوحدة (-2/(√(101)),-4/(√(101)),-9/(√(101)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-2,-4,-9)؛ مجموع مربعات الفروق 101.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-2,-6,-10) وB=(-6,2,7)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(-4,8,17)؛ المقدار √(369)؛ متجه الوحدة (-4/(√(369)),8/(√(369)),17/(√(369)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-4,8,17)؛ مجموع مربعات الفروق 369.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(1,-4,3) وB=(2,2,-5)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(1,6,-8)؛ المقدار √(101)؛ متجه الوحدة (1/(√(101)),6/(√(101)),-8/(√(101)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(1,6,-8)؛ مجموع مربعات الفروق 101.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(7,10,6) وB=(1,-2,10)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(-6,-12,4)؛ المقدار 14؛ متجه الوحدة (-6/(14),-12/(14),4/(14))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-6,-12,4)؛ مجموع مربعات الفروق 196.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(2,12,-4) وB=(6,-1,0)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(4,-13,4)؛ المقدار √(201)؛ متجه الوحدة (4/(√(201)),-13/(√(201)),4/(√(201)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(4,-13,4)؛ مجموع مربعات الفروق 201.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(2,-12,-11) وB=(18,12,21)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(16,24,32)؛ المقدار √(1856)؛ متجه الوحدة (16/(√(1856)),24/(√(1856)),32/(√(1856)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(16,24,32)؛ مجموع مربعات الفروق 1856.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-4,10,16) وB=(5,-9,3)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(9,-19,-13)؛ المقدار √(611)؛ متجه الوحدة (9/(√(611)),-19/(√(611)),-13/(√(611)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(9,-19,-13)؛ مجموع مربعات الفروق 611.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(8,2,6) وB=(-4,-6,1)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(-12,-8,-5)؛ المقدار √(233)؛ متجه الوحدة (-12/(√(233)),-8/(√(233)),-5/(√(233)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-12,-8,-5)؛ مجموع مربعات الفروق 233.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "كرة عند (3,4,6) مربوطة بحبل إلى (0,0,10) بالمتر. جد طول الحبل المستقيم.",
+      "answer": "√41 m",
+      "steps": [
+        "فرق الإحداثيات (3,4,−4)؛ مجموع المربعات 41."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (6)a+(-7)b+(8)c.",
+      "answer": "(64,-9,78)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (7)a+(-5)b+(0)c.",
+      "answer": "(34,-26,38)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (2)a+(5)b+(-9)c.",
+      "answer": "(-43,-19,-47)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (-4)a+(6)b+(4)c.",
+      "answer": "(-20,26,-8)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (8)a+(-5)b+(-1)c.",
+      "answer": "(33,-31,37)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (-6)a+(1)b+(7)c.",
+      "answer": "(5,33,9)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (7)a+(6)b+(0)c.",
+      "answer": "(-10,-15,16)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (3)a+(-5)b+(3)c.",
+      "answer": "(35,-8,37)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (4)a+(3)b+(2)c.",
+      "answer": "(2,-5,20)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (-8)a+(-2)b+(5)c.",
+      "answer": "(7,32,-3)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (0)a+(-6)b+(-9)c.",
+      "answer": "(-3,-24,-33)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (-1)a+(-4)b+(-1)c.",
+      "answer": "(11,-3,-1)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "جسم يتحرك بسرعة 140 وحدة/زمن، اتجاهه الأفقي الحقيقي 000° وميله الرأسي 25°، وتيار أفقي سرعته 10 نحو 045°. أوجد مركبات السرعة الناتجة (شرق، شمال، أعلى).",
+      "answer": "(7.07,133.95,59.17)",
+      "steps": [
+        "المركبة الأفقية r cos(el) والرأسية r sin(el).",
+        "حلل الأفقية إلى شرق وشمال باستعمال الاتجاه الحقيقي، ثم اجمع متجه التيار الأفقي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "جسم يتحرك بسرعة 20 وحدة/زمن، اتجاهه الأفقي الحقيقي 180° وميله الرأسي 40°، وتيار أفقي سرعته 15 نحو 160°. أوجد مركبات السرعة الناتجة (شرق، شمال، أعلى).",
+      "answer": "(5.13,-29.42,12.86)",
+      "steps": [
+        "المركبة الأفقية r cos(el) والرأسية r sin(el).",
+        "حلل الأفقية إلى شرق وشمال باستعمال الاتجاه الحقيقي، ثم اجمع متجه التيار الأفقي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "جسم يتحرك بسرعة 24 وحدة/زمن، اتجاهه الأفقي الحقيقي 270° وميله الرأسي -50°، وتيار أفقي سرعته 5 نحو 200°. أوجد مركبات السرعة الناتجة (شرق، شمال، أعلى).",
+      "answer": "(-17.14,-4.70,-18.39)",
+      "steps": [
+        "المركبة الأفقية r cos(el) والرأسية r sin(el).",
+        "حلل الأفقية إلى شرق وشمال باستعمال الاتجاه الحقيقي، ثم اجمع متجه التيار الأفقي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا M=(2,3,4) وN=(4,1,2) منتصف MP، فأوجد P.",
+      "answer": "(6,-1,0)",
+      "steps": [
+        "P=2N−M."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا M=(-2,-3,-8) وN=(-1,2,-4) منتصف MP، فأوجد P.",
+      "answer": "(0,7,0)",
+      "steps": [
+        "P=2N−M."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا M=(6,2,4) وN=(4,1/2,5) منتصف MP، فأوجد P.",
+      "answer": "(2,-1,6)",
+      "steps": [
+        "P=2N−M."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا M=(1/2,-4,8) وN=(-3,-11/2,9/2) منتصف MP، فأوجد P.",
+      "answer": "(-13/2,-7,1)",
+      "steps": [
+        "P=2N−M."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "بالون عند (0,0,10) ويد الشخص عند (3,4,1) بالمتر. ما طول الخيط المستقيم؟",
+      "answer": "√106≈10.30 m",
+      "steps": [
+        "فرق الإحداثيات (3,4,−9)؛ 9+16+81=106."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "صنف مثلث الرؤوس (2,1,2)، (4,-1,1)، (0,3,1) بحسب أطوال أضلاعه.",
+      "answer": "متساوي الساقين",
+      "steps": [
+        "مربعات الأطوال: 9، 9، 32."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l04.space_context",
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متساوي الأضلاع",
+        "مختلف الأضلاع"
+      ]
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "صنف مثلث الرؤوس (3,3,4)، (3,5,4)، (3,3,6) بحسب أطوال أضلاعه.",
+      "answer": "متساوي الساقين",
+      "steps": [
+        "مربعات الأطوال: 4، 4، 8."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l04.space_context",
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متساوي الأضلاع",
+        "مختلف الأضلاع"
+      ]
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "صنف مثلث الرؤوس (-1,3,2)، (2,4,1)، (0,-5,5) بحسب أطوال أضلاعه.",
+      "answer": "مختلف الأضلاع",
+      "steps": [
+        "مربعات الأطوال: 11، 74، 101."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l04.space_context",
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متساوي الأضلاع",
+        "متساوي الساقين"
+      ]
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "صنف مثلث الرؤوس (-3/2,4,5)، (1,8,15)، (3,13,5) بحسب أطوال أضلاعه.",
+      "answer": "مختلف الأضلاع",
+      "steps": [
+        "مربعات الأطوال: 489/4، 405/4، 129."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l04.space_context",
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متساوي الأضلاع",
+        "متساوي الساقين"
+      ]
+    },
+    {
+      "id": "Q60a",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حبلان يشدان جسماً بقوتين متساويتين 2000 N، اتجاهان أفقيان N25°E وN25°W، وكلاهما يميل 10° لأسفل. اكتب متجهي القوة.",
+      "answer": "(832.40,1785.08,-347.30) و(-832.40,1785.08,-347.30)",
+      "steps": [
+        "حلل القوة إلى مركبة أفقية ورأسية ثم إلى شرق وشمال."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60b",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "جد محصلة القوتين السابقتين.",
+      "answer": "(0,3570.16,-694.59) N",
+      "steps": [
+        "المركبتان الشرقيتان تتلاشيان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60c",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا كان طول كل حبل 100 m وبالاتجاهين السابقين، فما المسافة بين طرفيهما الخارجيين؟",
+      "answer": "83.24 m",
+      "steps": [
+        "فرق مركبتي الشرق فقط؛ الشمال والارتفاع متساويان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "اشتق معادلة الكرة مركزها (h,k,l) ونصف قطرها r.",
+      "answer": "(x−h)²+(y−k)²+(z−l)²=r²",
+      "steps": [
+        "كل نقطة على سطح الكرة تبعد r عن المركز؛ مربع قانون المسافة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "اكتب معادلة كرة مركزها (-3,-2,4) ونصف قطرها 4.",
+      "answer": "(x−(-3))²+(y−(-2))²+(z−(4))²=16",
+      "steps": [
+        "استعمل مربع المسافة إلى المركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "اكتب معادلة كرة مركزها (5,0,-2) ونصف قطرها 1/2.",
+      "answer": "(x−(5))²+(y−(0))²+(z−(-2))²=1/4",
+      "steps": [
+        "استعمل مربع المسافة إلى المركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "اكتب معادلة كرة مركزها (4,-3,5) ونصف قطرها √(3).",
+      "answer": "(x−(4))²+(y−(-3))²+(z−(5))²=3",
+      "steps": [
+        "استعمل مربع المسافة إلى المركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "اكتب معادلة كرة مركزها (0,6,-2) ونصف قطرها 10.",
+      "answer": "(x−(0))²+(y−(6))²+(z−(-2))²=100",
+      "steps": [
+        "استعمل مربع المسافة إلى المركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "برهن قانون المسافة في الفضاء.",
+      "answer": "d²=(Δx)²+(Δy)²+(Δz)²",
+      "steps": [
+        "في المستوى xy طول الإسقاط الأفقي مربعه Δx²+Δy²؛ طبق فيثاغورس ثانية مع Δz."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67a",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "سرعة ثلاثية المركبات (3,40,160). احسب مقدارها.",
+      "answer": "164.95",
+      "steps": [
+        "الجذر التربيعي لمجموع المربعات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67b",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "أوجد اتجاه الإسقاط الأفقي للسرعة (3,40,160).",
+      "answer": "N4.29°E",
+      "steps": [
+        "الشرق موجب والشمال موجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67c",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "أوجد زاوية ارتفاع متجه السرعة (3,40,160) عن الأفقي.",
+      "answer": "75.93°",
+      "steps": [
+        "tanθ=160/√(3²+40²)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "خيط طوله 12 m نحو N40°E وارتفاعه يصنع زاوية 30° مع الأفقي. اكتب المتجه من اليد إلى الطائرة الورقية.",
+      "answer": "(6.680,7.961,6.000)",
+      "steps": [
+        "المحور x شرقاً وy شمالاً وz أعلى؛ حلل الطول أفقياً ورأسياً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "متى يلزم استخدام ثلاث إحداثيات بدلاً من اثنتين؟",
+      "answer": "عندما لا تكون المواقع أو الحركة مقيدة بمستوى واحد، مثل اختلاف ارتفاع الطائرات.",
+      "steps": [
+        "خريطة أفقية فقط تكفي لمسألة مستوية ولا تصف الارتفاع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حلل (5,7) إلى مسقط على (2,-1) وباقٍ متعامد.",
+      "answer": "(6/5,-3/5) + (19/5,38/5)",
+      "steps": [
+        "k=(u·v)/(v·v)؛ الباقي u−kv."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حلل (-2,4) إلى مسقط على (4,1) وباقٍ متعامد.",
+      "answer": "(-16/17,-4/17) + (-18/17,72/17)",
+      "steps": [
+        "k=(u·v)/(v·v)؛ الباقي u−kv."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حلل (4,3) إلى مسقط على (3,-2) وباقٍ متعامد.",
+      "answer": "(18/13,-12/13) + (34/13,51/13)",
+      "steps": [
+        "k=(u·v)/(v·v)؛ الباقي u−kv."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "أوجد مركبات AB ومقداره من (5,-3) إلى (-6,-6).",
+      "answer": "(-11,-3)؛ √(130)",
+      "steps": [
+        "اطرح ثم احسب المقدار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "أوجد مركبات AB ومقداره من (-3,-7) إلى (2,5).",
+      "answer": "(5,12)؛ 13",
+      "steps": [
+        "اطرح ثم احسب المقدار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "أوجد مركبات AB ومقداره من (-4,-10) إلى (2,5).",
+      "answer": "(6,15)؛ √(261)",
+      "steps": [
+        "اطرح ثم احسب المقدار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76a",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "جسم قذف رأسياً من الأرض وبلغ ارتفاع 30 m عند t=2 s، g=10. جد سرعته الابتدائية.",
+      "answer": "25 m/s",
+      "steps": [
+        "30=2v−5×4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76b",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا كانت سرعته الأفقية 5 m/s، فما إزاحته الأفقية بعد ثانيتين؟",
+      "answer": "10 m",
+      "steps": [
+        "x=5t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77a",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "نصف قطع ناقص عرضه 10 وارتفاعه 3. جد البؤرتين على المحور الأفقي.",
+      "answer": "(±4,0)",
+      "steps": [
+        "c²=25−9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77b",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "ما طول الخيط اللازم لرسم القطع الناقص السابق؟",
+      "answer": "10",
+      "steps": [
+        "مجموع المسافتين 2a."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حل cscθ+2cotθ=0.",
+      "answer": "θ=2π/3+2kπ أو 4π/3+2kπ",
+      "steps": [
+        "اضرب في sinθ≠0؛ cosθ=−1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حل sec²θ=4.",
+      "answer": "θ=kπ±π/3",
+      "steps": [
+        "cosθ=±1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حل 2cscθ−3=5sinθ.",
+      "answer": "sinθ=2/5 أو −1؛ θ=arcsin(2/5)+2kπ أو π−arcsin(2/5)+2kπ أو 3π/2+2kπ",
+      "steps": [
+        "5s²+3s−2=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حدد مجال y=arccos(x−1).",
+      "answer": "[0,2]",
+      "steps": [
+        "−1≤x−1≤1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حدد مدى y=3+arccos x.",
+      "answer": "[3,3+π]",
+      "steps": [
+        "إزاحة رأسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q83",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "حدد مجال y=arcsin(2x).",
+      "answer": "[−1/2,1/2]",
+      "steps": [
+        "|2x|≤1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q84",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مستطيل قُسّم قطراه إلى أربعة مثلثات. ما حصة مثلث واحد من المساحة؟",
+      "answer": "25%",
+      "steps": [
+        "الأقطار تنصف بعضها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q85",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إزاحة 60 km نحو N30°E. ما المركبة الشمالية؟",
+      "answer": "30√3 km",
+      "steps": [
+        "60cos30°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q87",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "سرعة غرباً 80 m/s ورياح من الجنوب 60 m/s. جد المقدار.",
+      "answer": "100 m/s",
+      "steps": [
+        "مركبتان متعامدتان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q86",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "قوة مركباتها (120,300,−80) N. ما مقدارها؟",
+      "answer": "√(110800) N",
+      "steps": [
+        "مجموع مربعات المركبات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "طبق مصفوفة التحويل [(2, 0, 0), (0, 2, 0), (0, 0, 2)] على عمود المتجه (2,-1,3) وفسر التحويل.",
+      "answer": "(4,-2,6)؛ تمدد بمعامل 2",
+      "steps": [
+        "اضرب كل صف في عمود المتجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L1",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "طبق مصفوفة التحويل [(Fraction(1, 2), 0, 0), (0, Fraction(1, 2), 0), (0, 0, Fraction(1, 2))] على عمود المتجه (4,2,8) وفسر التحويل.",
+      "answer": "(2,1,4)؛ تمدد بنصف",
+      "steps": [
+        "اضرب كل صف في عمود المتجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L2",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "طبق مصفوفة التحويل [(3, 0, 0), (0, 3, 0), (0, 0, 3)] على عمود المتجه (4,2,-7) وفسر التحويل.",
+      "answer": "(12,6,-21)؛ تمدد بمعامل 3",
+      "steps": [
+        "اضرب كل صف في عمود المتجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L3",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "طبق مصفوفة التحويل [(2, 0, 0), (0, -2, 0), (0, 0, 2)] على عمود المتجه (1,6,-3) وفسر التحويل.",
+      "answer": "(2,-12,-6)؛ انعكاس حول المستوى xz وتمدد بمعامل 2",
+      "steps": [
+        "اضرب كل صف في عمود المتجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L4",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "طبق مصفوفة التحويل [(0, 0, 1), (0, 1, 0), (-1, 0, 0)] على عمود المتجه (2,-3,4) وفسر التحويل.",
+      "answer": "(4,-3,-2)؛ دوران 90° حول محور y الموجب",
+      "steps": [
+        "اضرب كل صف في عمود المتجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RE4",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-2,3,-5) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-2 ثم y=3 ثم z=-5؛ الإشارات (−,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R37",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (2,3,-4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=2 ثم y=3 ثم z=-4؛ الإشارات (+,+,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R38",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (4,5,2) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=4 ثم y=5 ثم z=2؛ الإشارات (+,+,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R39",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (5,-2,-3) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=5 ثم y=-2 ثم z=-3؛ الإشارات (+,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R40",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "عين النقطة (-3,-2,-4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-3 ثم y=-2 ثم z=-4؛ الإشارات (−,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R41",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-3,8,4) وB=(2,0,7)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(98)؛ المنتصف (-1/2,4,11/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(5,-8,3)؛ مجموع مربعات الفروق 98.",
+        "المسافة √(98)؛ متوسط الإحداثيات (-1/2,4,11/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R42",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(-4,5,3) وB=(-8,-2,-1)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "9؛ المنتصف (-6,3/2,1)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-4,-7,-4)؛ مجموع مربعات الفروق 81.",
+        "المسافة 9؛ متوسط الإحداثيات (-6,3/2,1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R43",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(2,3,0) وB=(-7,-8,3)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(211)؛ المنتصف (-5/2,-5/2,3/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-9,-11,3)؛ مجموع مربعات الفروق 211.",
+        "المسافة √(211)؛ متوسط الإحداثيات (-5/2,-5/2,3/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R44",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(7,2,3) وB=(-3,-5,5)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(153)؛ المنتصف (2,-3/2,4)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-10,-7,2)؛ مجموع مربعات الفروق 153.",
+        "المسافة √(153)؛ متوسط الإحداثيات (2,-3/2,4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R45",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (0,-2,5) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=0 ثم y=-2 ثم z=5؛ الإشارات (0,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R46",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-2,3,1) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-2 ثم y=3 ثم z=1؛ الإشارات (−,+,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R47",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-3,-2,4) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-3 ثم y=-2 ثم z=4؛ الإشارات (−,−,+).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R48",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "مثل متجه الوضع القياسي (-5,-4,-2) في الفضاء، وصف اتجاه مركباتها.",
+      "answer": "الانتقال x=-5 ثم y=-4 ثم z=-2؛ الإشارات (−,−,−).",
+      "steps": [
+        "ابدأ من الأصل، انتقل موازياً لمحور x ثم y في المستوى xy، ثم موازياً لمحور z.",
+        "إذا كان متجهاً فارسم سهماً من الأصل إلى النقطة النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T13",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (2)a+(5)b+(-3)c.",
+      "answer": "(-25,-7,-17)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T14",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (-6)a+(1)b+(2)c.",
+      "answer": "(-10,23,-16)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T15a",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(10,20,30) وB=(-20,10,5)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(1625)؛ المنتصف (-5,15,35/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-30,-10,-25)؛ مجموع مربعات الفروق 1625.",
+        "المسافة √(1625)؛ متوسط الإحداثيات (-5,15,35/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T15b",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(10,20,30) وB=(-20,10,5)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "√(1625)؛ المنتصف (-5,15,35/2)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(-30,-10,-25)؛ مجموع مربعات الفروق 1625.",
+        "المسافة √(1625)؛ متوسط الإحداثيات (-5,15,35/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T15c",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(0,0,0) وB=(10,20,30)، أوجد مركبات AB ومقداره ومتجه الوحدة في اتجاهه.",
+      "answer": "(10,20,30)؛ المقدار √(1400)؛ متجه الوحدة (10/(√(1400)),20/(√(1400)),30/(√(1400)))",
+      "steps": [
+        "اطرح الإحداثيات: AB=(10,20,30)؛ مجموع مربعات الفروق 1400.",
+        "اقسم كل مركبة على المقدار الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "في أي مستوى تقع النقطة (2,−3,0)؟",
+      "answer": "xy",
+      "steps": [
+        "z=0."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l04.space_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "xz",
+        "yz"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "للنقطتين A=(0,0,0) وB=(2,3,6)، أوجد المسافة ونقطة المنتصف.",
+      "answer": "7؛ المنتصف (1,3/2,3)",
+      "steps": [
+        "اطرح الإحداثيات: AB=(2,3,6)؛ مجموع مربعات الفروق 49.",
+        "المسافة 7؛ متوسط الإحداثيات (1,3/2,3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_distance_squared",
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "topic": "المتجهات في الفضاء ثلاثي الأبعاد",
+      "prompt": "إذا a=(2,−3,4)، b=(−4,1,−2)، c=(3,2,5)، أوجد (2)a+(-1)b+(0)c.",
+      "answer": "(8,-7,10)",
+      "steps": [
+        "اضرب كل مركبة في معامل متجهها ثم اجمع المتناظرات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l04.space_components"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 111,
+      "printedPage": 438,
+      "item": "G1C",
+      "group": "G1C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 112,
+      "printedPage": 439,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "item": "G4A",
+      "group": "G4A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 113,
+      "printedPage": 440,
+      "item": "G4B",
+      "group": "G4B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "item": "E5a",
+      "group": "E5a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "item": "E5b",
+      "group": "E5b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "item": "G5A",
+      "group": "G5A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "item": "G5B",
+      "group": "G5B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "item": "E6",
+      "group": "E6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 114,
+      "printedPage": 441,
+      "item": "G6",
+      "group": "G6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q16a",
+      "group": "Q16a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q16b",
+      "group": "Q16b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 115,
+      "printedPage": 442,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q60a",
+      "group": "Q60a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q60b",
+      "group": "Q60b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q60c",
+      "group": "Q60c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q67a",
+      "group": "Q67a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q67b",
+      "group": "Q67b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q67c",
+      "group": "Q67c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 116,
+      "printedPage": 443,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q76a",
+      "group": "Q76a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q76b",
+      "group": "Q76b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q77a",
+      "group": "Q77a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q77b",
+      "group": "Q77b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q83",
+      "group": "Q83",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q84",
+      "group": "Q84",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q85",
+      "group": "Q85",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q87",
+      "group": "Q87",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 117,
+      "printedPage": 444,
+      "item": "Q86",
+      "group": "Q86",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "item": "LAB",
+      "group": "LAB",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "item": "L1",
+      "group": "L1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "item": "L2",
+      "group": "L2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "item": "L3",
+      "group": "L3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 118,
+      "printedPage": 445,
+      "item": "L4",
+      "group": "L4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "RE4",
+      "group": "RE4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R37",
+      "group": "R37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R38",
+      "group": "R38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R39",
+      "group": "R39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R40",
+      "group": "R40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R41",
+      "group": "R41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R42",
+      "group": "R42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R43",
+      "group": "R43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R44",
+      "group": "R44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R45",
+      "group": "R45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R46",
+      "group": "R46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R47",
+      "group": "R47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 150,
+      "printedPage": 477,
+      "item": "R48",
+      "group": "R48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T13",
+      "group": "T13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T14",
+      "group": "T14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T15a",
+      "group": "T15a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T15b",
+      "group": "T15b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T15c",
+      "group": "T15c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 111,
+      "printedPage": 438,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 112,
+      "printedPage": 439,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 114,
+      "printedPage": 441,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1a — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E1b — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "G1A — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G1B — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "G1C — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "E2a — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "E3 — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "E4 — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q1 — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q4 — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q17 — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q21 — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "RE4 — رسم إسقاطي للفضاء",
+      "expected": "تمثيل مائل لمحاور x,y,z؛ الأبعاد الحقيقية تُستخرج من الإحداثيات لا أطوال الرسم.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-093-M2-111-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 111,
+        "printedPage": 438
+      },
+      "expectedMathematics": "الإحداثيات الثلاثية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-093-M2-112-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 112,
+        "printedPage": 439
+      },
+      "expectedMathematics": "المسافة والمنتصف",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-093-M2-113-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 113,
+        "printedPage": 440
+      },
+      "expectedMathematics": "المتجه في الفضاء",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-093-M2-113-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 113,
+        "printedPage": 440
+      },
+      "expectedMathematics": "المقدار ومتجه الوحدة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-093-M2-114-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 114,
+        "printedPage": 441
+      },
+      "expectedMathematics": "العمليات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-093-M2-114-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 114,
+        "printedPage": 441
+      },
+      "expectedMathematics": "التطبيقات ثلاثية الأبعاد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-093-M2-118-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 118,
+        "printedPage": 445
+      },
+      "expectedMathematics": "الكرة والتحويلات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:7-4 (ص PDF 111)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF111, direct visual review PDF111–118."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l04-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "3aeea30abe8e79ceda99fa7c94e399b0b8b10db5e47bddcc359eb879762b3826",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+name: UAE Grade 11 Unified Arabic Stage D - baseline verification
+
+on:
+  push:
+    branches: [feat/uae-g11-unified-arabic-abc-v2]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uae-g11-stage-d-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  g11-structural:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run exact scope and Arabic identity checks
+        run: python3 tools/curriculum/uae_g11_stage_d_preflight.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g11-static-preflight-${{ github.sha }}
+          path: artifacts/g11-stage-d-ci/preflight.json
+          if-no-files-found: error
+  g11-source-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fail closed on recorded source gaps
+        run: python3 tools/curriculum/uae_g11_stage_d_preflight.py --require-source-gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g11-source-gate-${{ github.sha }}
+          path: artifacts/g11-stage-d-ci/preflight.json
+          if-no-files-found: error
+  g11-compiled-math:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      CI: 'true'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.200'
+      - name: Shared restore and build
+        id: build
+        run: |
+          dotnet restore Edulytics.sln
+          dotnet build Edulytics.sln -c Release --no-restore
+      - name: Execute Grade 11 prepared contracts
+        run: |
+          dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11|FullyQualifiedName~UaeGrade11" --logger "trx;LogFileName=g11-contracts.trx" --results-directory "${{ runner.temp }}/g11-results"
+      - name: Require actual executed passing tests
+        run: |
+          python3 - <<'PY'
+          import os,pathlib,xml.etree.ElementTree as ET
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'g11-results'/'g11-contracts.trx'
+          c=ET.parse(p).getroot().find('.//{*}Counters')
+          assert c is not None
+          print(c.attrib)
+          assert int(c.attrib['executed'])>0
+          assert int(c.attrib['failed'])==0 and int(c.attrib['passed'])==int(c.attrib['executed'])
+          PY
+      - name: Run related compiled regressions
+        if: ${{ !cancelled() && steps.build.outcome != 'failure' }}
+        run: |
+          dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG1|FullyQualifiedName~UaeGrade1|FullyQualifiedName~UaeG2|FullyQualifiedName~UaeGrade2|FullyQualifiedName~UaeG7|FullyQualifiedName~UaeG8|FullyQualifiedName~UaeG9|FullyQualifiedName~UaeG10|FullyQualifiedName~UsCcss" --logger "trx;LogFileName=shared-regression.trx" --results-directory "${{ runner.temp }}/g11-results"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g11-compiled-results-${{ github.sha }}
+          path: ${{ runner.temp }}/g11-results/*.trx
+          if-no-files-found: warn

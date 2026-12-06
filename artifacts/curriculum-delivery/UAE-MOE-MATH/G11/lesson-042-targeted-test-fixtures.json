@@ -1,0 +1,756 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:01",
+  "status": "WRITTEN_NOT_RUN",
+  "testsRun": "NOT_RUN",
+  "fixtures": [
+    {
+      "id": "EX1a",
+      "input": {
+        "b": 4,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": true,
+        "root": null
+      }
+    },
+    {
+      "id": "EX1b",
+      "input": {
+        "b": 0.2,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "G1a",
+      "input": {
+        "b": 0.25,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "G1b",
+      "input": {
+        "b": 7,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": true,
+        "root": null
+      }
+    },
+    {
+      "id": "G1c",
+      "input": {
+        "b": 0.5,
+        "a": 1,
+        "h": 0,
+        "k": 2
+      },
+      "expected": {
+        "yIntercept": 3,
+        "asymptote": 2,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "EX4",
+      "input": {
+        "P": 750,
+        "r": 0.05,
+        "t": 12,
+        "ns": [
+          2,
+          12,
+          365
+        ]
+      },
+      "expected": [
+        1356.54,
+        1364.89,
+        1366.53,
+        1366.59
+      ]
+    },
+    {
+      "id": "G4",
+      "input": {
+        "P": 1800,
+        "r": 0.065,
+        "t": 7,
+        "ns": [
+          2,
+          4,
+          365
+        ]
+      },
+      "expected": [
+        2816.65,
+        2826.75,
+        2837,
+        2837.11
+      ]
+    },
+    {
+      "id": "EX5",
+      "input": {
+        "P": 1200,
+        "r": 0.048,
+        "t": 11,
+        "ns": [
+          1,
+          12
+        ]
+      },
+      "expected": [
+        2009.81,
+        2032.5,
+        2034.65
+      ]
+    },
+    {
+      "id": "G5",
+      "input": {
+        "P": 950,
+        "r": 0.07,
+        "t": 8,
+        "ns": [
+          4,
+          365
+        ]
+      },
+      "expected": [
+        1655.1,
+        1663.05,
+        1663.14
+      ]
+    },
+    {
+      "id": "EX6a",
+      "input": {
+        "N": 24000,
+        "r": 0.025,
+        "times": [
+          5,
+          12
+        ],
+        "continuous": false
+      },
+      "expected": [
+        27153.797,
+        32277.332
+      ]
+    },
+    {
+      "id": "EX6b",
+      "input": {
+        "N": 24000,
+        "r": 0.025,
+        "times": [
+          5,
+          12
+        ],
+        "continuous": true
+      },
+      "expected": [
+        27195.563,
+        32396.611
+      ]
+    },
+    {
+      "id": "G6a",
+      "input": {
+        "N": 18000,
+        "r": -0.035,
+        "times": [
+          4,
+          9
+        ],
+        "continuous": false
+      },
+      "expected": [
+        15609.24,
+        13062.26
+      ]
+    },
+    {
+      "id": "G6b",
+      "input": {
+        "N": 18000,
+        "r": -0.035,
+        "times": [
+          4,
+          9
+        ],
+        "continuous": true
+      },
+      "expected": [
+        15648.448,
+        13136.2
+      ]
+    },
+    {
+      "id": "Q1",
+      "input": {
+        "b": 0.25,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "Q2",
+      "input": {
+        "b": 4,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": true,
+        "root": null
+      }
+    },
+    {
+      "id": "Q3",
+      "input": {
+        "b": 0.3,
+        "a": 1,
+        "h": -1,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 0.3,
+        "asymptote": 0,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "Q4",
+      "input": {
+        "b": 7,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": true,
+        "root": null
+      }
+    },
+    {
+      "id": "Q5",
+      "input": {
+        "b": 0.2,
+        "a": -1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": -1,
+        "asymptote": 0,
+        "increasing": true,
+        "root": null
+      }
+    },
+    {
+      "id": "Q6",
+      "input": {
+        "b": 10,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": true,
+        "root": null
+      }
+    },
+    {
+      "id": "Q7",
+      "input": {
+        "b": 0.2,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "Q8",
+      "input": {
+        "b": 0.4,
+        "a": 1,
+        "h": 0,
+        "k": 0
+      },
+      "expected": {
+        "yIntercept": 1,
+        "asymptote": 0,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "Q9",
+      "input": {
+        "b": 3,
+        "a": 1,
+        "h": 0,
+        "k": -4
+      },
+      "expected": {
+        "yIntercept": -3,
+        "asymptote": -4,
+        "increasing": true,
+        "root": 1.26186
+      }
+    },
+    {
+      "id": "Q10",
+      "input": {
+        "b": 0.2,
+        "a": 1,
+        "h": 0,
+        "k": 3
+      },
+      "expected": {
+        "yIntercept": 4,
+        "asymptote": 3,
+        "increasing": false,
+        "root": null
+      }
+    },
+    {
+      "id": "Q21",
+      "input": {
+        "P": 850,
+        "r": 0.025,
+        "t": 6,
+        "ns": [
+          1,
+          4,
+          12,
+          365
+        ]
+      },
+      "expected": [
+        985.74,
+        987.1,
+        987.41,
+        987.55,
+        987.56
+      ]
+    },
+    {
+      "id": "Q22",
+      "input": {
+        "P": 1300,
+        "r": 0.048,
+        "t": 9,
+        "ns": [
+          1,
+          4,
+          12,
+          365
+        ]
+      },
+      "expected": [
+        1982.42,
+        1997.29,
+        2000.71,
+        2002.38,
+        2002.44
+      ]
+    },
+    {
+      "id": "Q23",
+      "input": {
+        "P": 1700,
+        "r": 0.055,
+        "t": 14,
+        "ns": [
+          1,
+          4,
+          12,
+          365
+        ]
+      },
+      "expected": [
+        3597.36,
+        3652.39,
+        3665.15,
+        3671.39,
+        3671.6
+      ]
+    },
+    {
+      "id": "Q24",
+      "input": {
+        "P": 4200,
+        "r": 0.065,
+        "t": 25,
+        "ns": [
+          1,
+          4,
+          12,
+          365
+        ]
+      },
+      "expected": [
+        20276.34,
+        21052.57,
+        21236.03,
+        21326.27,
+        21329.36
+      ]
+    },
+    {
+      "id": "Q27",
+      "input": {
+        "N": 12000,
+        "r": -0.035,
+        "times": [
+          5,
+          10,
+          15,
+          20,
+          50
+        ],
+        "continuous": false
+      },
+      "expected": [
+        10041.944,
+        8403.387,
+        7032.196,
+        5884.743,
+        2020.91
+      ]
+    },
+    {
+      "id": "Q28",
+      "input": {
+        "N": 21000,
+        "r": 0.012,
+        "times": [
+          5,
+          10,
+          15,
+          20,
+          50
+        ],
+        "continuous": false
+      },
+      "expected": [
+        22290.605,
+        23660.527,
+        25114.641,
+        26658.122,
+        38128.079
+      ]
+    },
+    {
+      "id": "Q29",
+      "input": {
+        "N": 14000,
+        "r": 0.023,
+        "times": [
+          5,
+          10,
+          15,
+          20,
+          50
+        ],
+        "continuous": true
+      },
+      "expected": [
+        15706.228,
+        17620.4,
+        19767.859,
+        22177.036,
+        44214.701
+      ]
+    },
+    {
+      "id": "Q30",
+      "input": {
+        "N": 8200,
+        "r": -0.045,
+        "times": [
+          5,
+          10,
+          15,
+          20,
+          50
+        ],
+        "continuous": true
+      },
+      "expected": [
+        6547.833,
+        5228.551,
+        4175.083,
+        3333.871,
+        864.274
+      ]
+    },
+    {
+      "id": "Q32",
+      "input": {
+        "N": 42000,
+        "r": 0.028,
+        "times": [
+          5,
+          10,
+          25
+        ],
+        "continuous": false
+      },
+      "expected": [
+        48218.63,
+        55358.006,
+        83767.809
+      ]
+    },
+    {
+      "id": "LAB-ACT1",
+      "input": {
+        "P": 500,
+        "r": 0.06,
+        "n": 4,
+        "t": 12,
+        "kind": "annuity"
+      },
+      "expected": {
+        "value": 34782.61,
+        "total": null
+      }
+    },
+    {
+      "id": "LAB-ACT2",
+      "input": {
+        "P": 145000,
+        "r": 0.045,
+        "n": 12,
+        "t": 25,
+        "kind": "loan"
+      },
+      "expected": {
+        "value": 805.96,
+        "total": 241787.13
+      }
+    },
+    {
+      "id": "LAB-Q1",
+      "input": {
+        "P": 700,
+        "r": 0.035,
+        "n": 2,
+        "t": 10,
+        "kind": "annuity"
+      },
+      "expected": {
+        "value": 16591.13,
+        "total": null
+      }
+    },
+    {
+      "id": "LAB-Q2",
+      "input": {
+        "P": 350,
+        "r": 0.045,
+        "n": 12,
+        "t": 8,
+        "kind": "annuity"
+      },
+      "expected": {
+        "value": 40354.03,
+        "total": null
+      }
+    },
+    {
+      "id": "LAB-Q3",
+      "input": {
+        "P": 250,
+        "r": 0.06,
+        "n": 12,
+        "t": 4,
+        "kind": "annuity"
+      },
+      "expected": {
+        "value": 13524.46,
+        "total": null
+      }
+    },
+    {
+      "id": "LAB-Q4",
+      "input": {
+        "P": 1200,
+        "r": 0.055,
+        "n": 1,
+        "t": 12,
+        "kind": "annuity"
+      },
+      "expected": {
+        "value": 19662.71,
+        "total": null
+      }
+    },
+    {
+      "id": "LAB-Q5",
+      "input": {
+        "P": 400,
+        "r": 0.05,
+        "n": 4,
+        "t": 9,
+        "kind": "annuity"
+      },
+      "expected": {
+        "value": 18046.2,
+        "total": null
+      }
+    },
+    {
+      "id": "LAB-Q6",
+      "input": {
+        "P": 260,
+        "r": 0.04,
+        "n": 24,
+        "t": 16,
+        "kind": "annuity"
+      },
+      "expected": {
+        "value": 139693.45,
+        "total": null
+      }
+    },
+    {
+      "id": "LAB-Q7",
+      "input": {
+        "P": 190000,
+        "r": 0.05,
+        "n": 12,
+        "t": 25,
+        "kind": "loan"
+      },
+      "expected": {
+        "value": 1110.72,
+        "total": 333216.32
+      }
+    },
+    {
+      "id": "LAB-Q8",
+      "input": {
+        "P": 125000,
+        "r": 0.065,
+        "n": 12,
+        "t": 20,
+        "kind": "loan"
+      },
+      "expected": {
+        "value": 931.97,
+        "total": 223671.94
+      }
+    },
+    {
+      "id": "LAB-Q9",
+      "input": {
+        "P": 24000,
+        "r": 0.08,
+        "n": 12,
+        "t": 6,
+        "kind": "loan"
+      },
+      "expected": {
+        "value": 420.8,
+        "total": 30297.44
+      }
+    },
+    {
+      "id": "LAB-Q10",
+      "input": {
+        "P": 7500,
+        "r": 0.04,
+        "n": 12,
+        "t": 4,
+        "kind": "loan"
+      },
+      "expected": {
+        "value": 169.34,
+        "total": 8128.46
+      }
+    },
+    {
+      "id": "LAB-Q11",
+      "input": {
+        "P": 52000,
+        "r": 0.035,
+        "n": 12,
+        "t": 9,
+        "kind": "loan"
+      },
+      "expected": {
+        "value": 561.99,
+        "total": 60694.44
+      }
+    },
+    {
+      "id": "LAB-Q12",
+      "input": {
+        "P": 165000,
+        "r": 0.06,
+        "n": 12,
+        "t": 28,
+        "kind": "loan"
+      },
+      "expected": {
+        "value": 1014.95,
+        "total": 341024.75
+      }
+    }
+  ],
+  "independentRuntimeTests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialTests.cs"
+}

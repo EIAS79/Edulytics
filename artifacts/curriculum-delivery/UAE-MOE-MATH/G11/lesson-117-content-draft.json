@@ -1,0 +1,4396 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M3",
+      "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+      "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+      "edition": "UNKNOWN",
+      "start": 24,
+      "count": 8,
+      "printedStart": 627,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G2",
+      "file": "02-1.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+      "sha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+      "edition": "UNKNOWN",
+      "start": 181,
+      "count": 10,
+      "printedStart": 531,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": false,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-117",
+  "title": "إعداد دراسة",
+  "sections": [
+    {
+      "title": "المجتمع والعينة",
+      "explanation": "المجتمع هو جميع الوحدات المقصودة، والعينة جزء منه؛ المعلمة تصف المجتمع والإحصاء يحسب من العينة.",
+      "example": "متوسط 50 طالباً إحصاء؛ متوسط المدرسة معلمة."
+    },
+    {
+      "title": "تصنيف الدراسة",
+      "explanation": "الاستطلاع يجمع إجابات؛ الرصد (الدراسة الوصفية أو المسحية الرصدية) يسجل دون فرض معالجة؛ التجربة تفرض معالجة وتقارن.",
+      "example": "سؤال عن التفضيل استطلاع؛ تعيين نوع إضاءة تجربة."
+    },
+    {
+      "title": "التحيز",
+      "explanation": "خطأ منهجي في التمثيل أو القياس؛ العينة العشوائية تقلل تحيز الاختيار ولا تلغي جميع مصادره.",
+      "example": "استطلاع مستخدمي المكتبة فقط لا يمثل جميع الطلاب."
+    },
+    {
+      "title": "إعداد الاستطلاع",
+      "explanation": "حدد الهدف والمجتمع والإطار والعينة؛ استخدم أسئلة واضحة محايدة لا تجمع مسألتين.",
+      "example": "كم مرة استعرت كتاباً الشهر الماضي؟"
+    },
+    {
+      "title": "تصميم التجربة",
+      "explanation": "عين مجموعة معالجة وضابطة؛ ثبت الظروف والقياس ووزع عشوائياً.",
+      "example": "قياس فرق نمو نباتات متشابهة."
+    },
+    {
+      "title": "طرق أخذ العينات",
+      "explanation": "قارن الملائمة والطوعية والطبقية والمنتظمة؛ تحقق من التغطية وعدم الاستجابة.",
+      "example": "المنتظمة تبدأ عشوائياً ثم كل k."
+    },
+    {
+      "title": "محاكاة وهامش الخطأ",
+      "explanation": "حاك نسب العينة من نموذج ثابت وقارن التشتت عند تغير الحجم. التقريب المحافظ الشائع للنسب في عينات عشوائية كبيرة قرب 95% هو 100/√n نقطة مئوية.",
+      "example": "n=2500 يعطي نحو ±2 نقطة مئوية."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "تراقب مكتبة استجابة 40 زائراً عشوائياً لثلاثة تصاميم دون فرض معالجة تجريبية. صنف الدراسة.",
+      "answer": "دراسة رصدية",
+      "steps": [
+        "تسجل السلوك دون تدخل؛ العينة 40 زائراً والمجتمع الزوار المستهدفون."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "تجربة"
+      ]
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "بلدية ترسل استبياناً إلى 150 ساكناً اختيروا عشوائياً عن فرز النفايات.",
+      "answer": "استطلاع",
+      "steps": [
+        "تجمع إجابات؛ العينة 150 والمجتمع سكان البلدية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "توزع 30 نبتة عشوائياً على سماد جديد وسماد معتاد ثم تقارن النمو.",
+      "answer": "تجربة",
+      "steps": [
+        "فرض معالجة ومجموعة مقارنة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "تسأل لجنة المكتبة عينة طلاب عن تفضيل نسخة ورقية أو إلكترونية.",
+      "answer": "استطلاع",
+      "steps": [
+        "تطلب آراء الطلاب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "أي تصميم يختبر تأثير مدة الإضاءة على نمو نباتات متماثلة بتغيير الإضاءة؟",
+      "answer": "تجربة",
+      "steps": [
+        "يجب التحكم في الظروف وتعيين المعالجة عشوائياً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "أي تصميم يناسب معرفة وسيلة النقل التي يفضلها سكان حي؟",
+      "answer": "استطلاع",
+      "steps": [
+        "الهدف معرفة التفضيل من الإجابات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "يرصد باحث بيانات نمو النباتات في حدائق تستخدم أصلاً نظامي ري مختلفين دون تغييره.",
+      "answer": "دراسة رصدية",
+      "steps": [
+        "لا يفرض الباحث نظام الري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "تجربة"
+      ]
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "topic": "إعداد دراسة",
+      "prompt": "تسأل مكتبة 180 مشتركاً عشوائياً عن استعدادهم لاستعارة كتب رقمية.",
+      "answer": "استطلاع",
+      "steps": [
+        "الإجابة مباشرة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "E3a",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "topic": "إعداد دراسة",
+      "prompt": "ألا توافق أن تمديد وقت المكتبة قرار رائع؟",
+      "answer": "متحيز",
+      "steps": [
+        "عبارة رائع وألا توافق توجه الإجابة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متحيز وفق الصياغة",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "E3b",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "topic": "إعداد دراسة",
+      "prompt": "كم دقيقة تقرأ عادة في اليوم؟",
+      "answer": "غير متحيز وفق الصياغة",
+      "steps": [
+        "لا يفرض تفضيلاً؛ يمكن تحديد فترة مرجعية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متحيز",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "topic": "إعداد دراسة",
+      "prompt": "كم مرة استعرت كتاباً خلال الشهر الماضي؟",
+      "answer": "غير متحيز وفق الصياغة",
+      "steps": [
+        "سؤال محدد محايد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متحيز",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "topic": "إعداد دراسة",
+      "prompt": "هل تحب الأنشطة المفيدة أم الألعاب المضيعة للوقت؟",
+      "answer": "متحيز",
+      "steps": [
+        "صفات تقويمية وخيارات غير متوازنة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متحيز وفق الصياغة",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "E4",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم استطلاعاً عن رغبة طلاب المدرسة في استخدام مكتبة رقمية.",
+      "answer": "الهدف تقدير الرغبة؛ المجتمع جميع طلاب المدرسة؛ عينة عشوائية.",
+      "steps": [
+        "اسأل: هل يمكنك الوصول إلى الإنترنت؟",
+        "هل تفضل استعارة كتاب رقمي إذا توفر؟ نعم/لا/غير متأكد.",
+        "لا تستبعد غير مستخدمي المكتبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم استطلاعاً عن رغبة معلمي المدرسة ذوي الخبرة خمس سنوات فأكثر في تقديم ورش عن بعد.",
+      "answer": "المجتمع المعلمون المستوفون للشرط؛ اختر عينة عشوائية؛ اسأل عن مدة الخبرة والرغبة في الورش.",
+      "steps": [
+        "حدد الأهلية دون توجيه الإجابة؛ أعط خيار غير متأكد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "topic": "إعداد دراسة",
+      "prompt": "قارن فريقاً متقدماً يستعمل برنامج تدريب جديداً بفريق مبتدئ يستعمل المعتاد، ثم نسب الفرق للبرنامج. ما الخلل؟",
+      "answer": "الخبرة السابقة عامل مربك؛ لا يصح عزل الأثر.",
+      "steps": [
+        "اختر من مستوى مشترك؛ وزع المشاركين عشوائياً على مجموعتين؛ نفس القياس والزمن."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "topic": "إعداد دراسة",
+      "prompt": "اختبرت شركة طلاءً في منطقة رطبة وطلاءً آخر في منطقة جافة؛ كيف تصلح المقارنة؟",
+      "answer": "وزع العينات عشوائياً ضمن ظروف رطوبة متشابهة.",
+      "steps": [
+        "الرطوبة عامل مربك؛ ثبت السطح ومدة الاختبار والقياس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم تجربة لقياس تأثير كمية ماء إضافية على نمو الشتلات خلال أسبوعين.",
+      "answer": "مجموعة معالجة ومجموعة ضابطة من شتلات متقاربة؛ توزيع عشوائي؛ قياس فرق الطول.",
+      "steps": [
+        "حدد المجتمع؛ سجل الطول الأولي؛ غير كمية الماء فقط؛ ثبت التربة والضوء والمدة؛ قارن متوسطات التغير."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G6",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم تجربة صفية لمعرفة أثر نوع الورق على مسافة طيران نموذج ورقي.",
+      "answer": "اختر نماذج متماثلة ووزع نوع الورق عشوائياً؛ قارن متوسط المسافة.",
+      "steps": [
+        "ثبت الشكل وطريقة الإطلاق والمكان؛ كرر القياس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "يسأل مدير 60 طالباً عشوائياً عن نظام الاستراحة.",
+      "answer": "استطلاع",
+      "steps": [
+        "العينة 60؛ المجتمع طلاب المدرسة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "يراقب مصمم 24 زائراً أثناء تصفح واجهة مستخدمة أصلاً دون تغييرها.",
+      "answer": "دراسة رصدية",
+      "steps": [
+        "العينة 24؛ المجتمع المستخدمون المستهدفون."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "تجربة"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "تقارن باحثة درجات طلاب سبق أن التحقوا بنادٍ بآخرين لم يلتحقوا دون تعيينهم.",
+      "answer": "دراسة رصدية",
+      "steps": [
+        "الانضمام السابق ليس معالجة مفروضة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "تجربة"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "يختبر مصنع دوام لون قماش بعد دورات غسل موحدة ومقارنته بغير المعالج.",
+      "answer": "تجربة",
+      "steps": [
+        "توجد معالجة مقارنة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "يسأل متجر 90 عميلاً عشوائياً عن تجربتهم.",
+      "answer": "استطلاع",
+      "steps": [
+        "آراء عينة العملاء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "يقارن باحث درجات 80 طالباً حسب مقرر سابق اختاروه بأنفسهم.",
+      "answer": "دراسة رصدية",
+      "steps": [
+        "لم يفرض المقرر؛ قد توجد عوامل مربكة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "تجربة"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "يختبر باحث نوع إضاءة بتعيين 100 نبتة عشوائياً لمجموعتين.",
+      "answer": "تجربة",
+      "steps": [
+        "تعيين معالجة عشوائي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "تسأل إذاعة عينة مستمعين عن نوع البرامج المفضل.",
+      "answer": "استطلاع",
+      "steps": [
+        "استجابات مباشرة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "تعطي مجلة نسخة تجريبية لمجموعة عشوائية وتقارن اشتراكها بمجموعة لا تتلقاها.",
+      "answer": "تجربة",
+      "steps": [
+        "فرض معالجة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "تسأل وكالة عينة سكان عن وجهة السفر المفضلة.",
+      "answer": "استطلاع",
+      "steps": [
+        "جمع تفضيلات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "تجربة",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "يلاحظ باحث اختيارات وجبات 100 طالب دون تغيير الخيارات.",
+      "answer": "دراسة رصدية",
+      "steps": [
+        "رصد دون تدخل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "تجربة"
+      ]
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "يختبر مهندس صلابة عينات معالجة بطرق مختلفة في ظروف ثابتة.",
+      "answer": "تجربة",
+      "steps": [
+        "مقارنة معالجات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "استطلاع",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "ما النشاط المدرسي الذي تفضله؟",
+      "answer": "غير متحيز وفق الصياغة",
+      "steps": [
+        "لا يوجه إجابة محددة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متحيز",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "منذ كم سنة تدرس في المدرسة الحالية؟",
+      "answer": "غير متحيز وفق الصياغة",
+      "steps": [
+        "واضح ومحايد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متحيز",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "هل تؤيد بناء مختبر جديد وتغيير جدول الحصص؟",
+      "answer": "متحيز",
+      "steps": [
+        "مسألتان في سؤال واحد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متحيز وفق الصياغة",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "هل تفضل الرياضة A أم B؟ مع عدم إتاحة غيرهما لكل الطلاب.",
+      "answer": "متحيز",
+      "steps": [
+        "لا يشمل خيارات أخرى أو عدم التفضيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متحيز وفق الصياغة",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "هل تمارس نشاطاً رياضياً خارج المدرسة؟",
+      "answer": "غير متحيز وفق الصياغة",
+      "steps": [
+        "لا يوجه الإجابة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متحيز",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "ألا تتفق أن الجميع يجب أن يشارك في هذا النادي المميز؟",
+      "answer": "متحيز",
+      "steps": [
+        "توجيه وضغط اجتماعي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متحيز وفق الصياغة",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم استطلاعاً لتقدير الطلب على وسائل النقل المشتركة في مدينة.",
+      "answer": "المجتمع السكان المستهدفون؛ عينة عشوائية؛ أسئلة محايدة عن الاستخدام الحالي والرغبة.",
+      "steps": [
+        "حدد إطار العينة؛ اسأل عدد أيام الاستخدام أسبوعياً وهل يرغب بالخدمة إن توفرت."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "تقارن دراسة أثر برنامج مهارات بين معلمين وطلاب. ما الخلل؟",
+      "answer": "اختلاف العمر والخبرة عامل مربك.",
+      "steps": [
+        "وزع أفراد مجتمع واحد عشوائياً؛ نفس طريقة القياس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم تجربة لمعرفة أثر تمرين تدريبي تعليمي على حل مسائل جديدة.",
+      "answer": "وزع طلاباً متقاربين عشوائياً بين تمرين جديد ومعتاد؛ قارن تغير الدرجات.",
+      "steps": [
+        "نفس الزمن والاختبار والشروط؛ لا تدّع تعميماً خارج المجتمع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم استطلاعاً عن خطط الطلاب بعد الثانوية.",
+      "answer": "المجتمع طلاب السنة الأخيرة؛ عينة عشوائية؛ سؤال عن الخطة الحالية وآخر عن نوع المسار؛ خيار لم أقرر.",
+      "steps": [
+        "لا تفترض أن الجميع يخطط للجامعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "متاجر منطقة A غيرت مكان عرض منتج، ومتاجر منطقة B لم تغيره؛ ما العامل المربك؟",
+      "answer": "اختلاف المنطقة والزبائن؛ وزع المعالجة عشوائياً بين متاجر متشابهة.",
+      "steps": [
+        "قارن مبيعات قبل وبعد، واضبط الموسم والسعر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24a",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم تجربة صفية آمنة لاختبار أثر مدة النقع بالماء على إزالة غبار من عينات بلاستيكية.",
+      "answer": "عينات متشابهة؛ معالجة نقع وضابطة دون نقع؛ قياس موحد لكمية الغبار المتبقي.",
+      "steps": [
+        "وزع عشوائياً؛ ثبت المادة ومساحة السطح ودرجة الحرارة؛ كرر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24b",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "ما العوامل التي تثبتها في تجربة إزالة الغبار؟",
+      "answer": "كمية الغبار الابتدائية ونوع السطح ومساحته وطريقة القياس.",
+      "steps": [
+        "تغيير عامل واحد يجعل المقارنة قابلة للتفسير."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25a",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "حدد العينة والمجتمع في تقرير Q25 إذا اختير 120 طالباً عشوائياً.",
+      "answer": "العينة 120 طالباً؛ المجتمع طلاب الفئات العمرية في المنطقة المحددة.",
+      "steps": [
+        "اقرأ الفئات والوحدات؛ فرّق الإحصاء والمعلمة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25b",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "ما الإحصاء الذي يمثله كل عمود؟",
+      "answer": "متوسط دقائق العينة للفئة والنشاط.",
+      "steps": [
+        "اقرأ الفئات والوحدات؛ فرّق الإحصاء والمعلمة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25c",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "صف الاتجاه في البيانات 12،28،40 للقراءة و5،65،100 للنشاط الرقمي.",
+      "answer": "المتوسطان يرتفعان في الفئات الثلاث؛ لا يثبت الرسم علاقة سببية.",
+      "steps": [
+        "اقرأ الفئات والوحدات؛ فرّق الإحصاء والمعلمة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25d",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "topic": "إعداد دراسة",
+      "prompt": "من قد يستفيد من التقرير؟",
+      "answer": "المخططون للأنشطة التعليمية، مع مراعاة تمثيل العينة وحدود التعميم.",
+      "steps": [
+        "اقرأ الفئات والوحدات؛ فرّق الإحصاء والمعلمة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26a",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "استطلاع افتراضي لأعضاء نادٍ يتوقع أن يختار 65% النشاط A، والنتيجة الفعلية لجميع الأعضاء 40%. العينة من المشاركين في A فقط. صنف الدراسة.",
+      "answer": "استطلاع؛ العينة المشاركون المستجيبون في A؛ المجتمع كل الأعضاء.",
+      "steps": [
+        "حدد إطار العينة وعدم التغطية؛ الحجم وحده لا يضمن التمثيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26b",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "قارن التوقع 65% بالنتيجة 40%.",
+      "answer": "المبالغة 25 نقطة مئوية.",
+      "steps": [
+        "حدد إطار العينة وعدم التغطية؛ الحجم وحده لا يضمن التمثيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26c",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "هل كبر العينة من المشاركين في A يحل المشكلة؟",
+      "answer": "لا؛ تحيز إطار العينة يبقى حتى مع عدد كبير.",
+      "steps": [
+        "حدد إطار العينة وعدم التغطية؛ الحجم وحده لا يضمن التمثيل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q276",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "حاكِ 30 محاولة لمنتج افتراضي احتمال نجاحه 60% باستعمال الأرقام 0…9.",
+      "answer": "مثال مولد: 17/30=17/30.",
+      "steps": [
+        "خصص 0 إلى 5 للنجاح والباقي للإخفاق.",
+        "البيانات المثال: 3,2,2,3,6,2,8,6,1,8,9,5,5,7,0,2,5,6,1,2,6,6,6,6,0,2,6,2,9,2؛ النتيجة الفعلية قد تختلف."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l04.simulation_relative_frequency"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q278",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "حاكِ 30 محاولة لمنتج افتراضي احتمال نجاحه 80% باستعمال الأرقام 0…9.",
+      "answer": "مثال مولد: 25/30=5/6.",
+      "steps": [
+        "خصص 0 إلى 7 للنجاح والباقي للإخفاق.",
+        "البيانات المثال: 7,8,7,6,3,2,5,1,9,1,9,9,0,0,3,5,5,6,4,5,4,6,8,5,3,2,5,0,4,4؛ النتيجة الفعلية قد تختلف."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l04.simulation_relative_frequency"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27c",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "هل فرق 20 نقطة مئوية بين احتمالَي منتجين يكفي وحده لاتخاذ قرار؟",
+      "answer": "لا؛ راع حجم العينة وعدم اليقين والتكلفة.",
+      "steps": [
+        "لا تستنتج فرقاً حقيقياً من محاكاة واحدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27d",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "إذا كانت تكلفة A نصف B فكيف تقارن؟",
+      "answer": "قارن التكلفة لكل نجاح متوقع ضمن النموذج، ثم راع القيود.",
+      "steps": [
+        "إذا A=0.6 وB=0.8 وتكلفتهما 1 و2، التكلفة المتوقعة لكل نجاح 1/0.6 و2/0.8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "هل تستخدم معلمة المجتمع عادة لتقدير إحصاء العينة؟",
+      "answer": "العبارة تعكس هدف الاستدلال المعتاد؛ نستخدم إحصاء العينة لتقدير المعلمة.",
+      "steps": [
+        "المعلمة قد تكون مجهولة؛ الإحصاء محسوب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "هل الدراسة الرصدية وحدها تثبت السببية؟",
+      "answer": "لا؛ التجربة المضبوطة ذات التعيين العشوائي توفر أساساً أقوى للسببية.",
+      "steps": [
+        "الارتباط قد ينتج عن عامل مربك."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "صمم دراسة رصدية عن وقت الانتظار في مكتبة.",
+      "answer": "المجتمع جميع الزيارات في فترة محددة؛ عينة أوقات عشوائية؛ قياس الانتظار دون تغيير الخدمة؛ جدول ومتوسط.",
+      "steps": [
+        "لا تسجل معلومات شخصية؛ حدد بداية ونهاية الانتظار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "ما معايير موثوقية دراسة إحصائية؟",
+      "answer": "تمثيل العينة، جودة القياس، عدم التحيز، حجم العينة، معالجة عدم الاستجابة، وضوح الفرضيات.",
+      "steps": [
+        "افصل بين التحيز والخطأ العشوائي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32a",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "عرّف العينة الملائمة وناقش احتمال التحيز.",
+      "answer": "اختيار المتاحين بسهولة؛ قد لا يمثلون المجتمع.",
+      "steps": [
+        "حدد إطار العينة واحتمالات الاختيار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32b",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "عرّف العينة المختارة ذاتياً وناقش احتمال التحيز.",
+      "answer": "المشاركة تطوعية؛ قد تختلف آراء المستجيبين عن الآخرين.",
+      "steps": [
+        "حدد إطار العينة واحتمالات الاختيار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32c",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "عرّف العينة الطبقية وناقش احتمال التحيز.",
+      "answer": "تقسيم المجتمع إلى طبقات ثم اختيار عشوائي داخل كل طبقة؛ استخدم الأوزان المناسبة.",
+      "steps": [
+        "حدد إطار العينة واحتمالات الاختيار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32d",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "topic": "إعداد دراسة",
+      "prompt": "عرّف العينة المنتظمة وناقش احتمال التحيز.",
+      "answer": "اختيار نقطة بدء عشوائية ثم كل k عنصر؛ دورية القائمة قد تسبب تحيزاً.",
+      "steps": [
+        "حدد إطار العينة واحتمالات الاختيار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "في مثلث ABC، إذا BC>AB و∠C=55° فما علاقة ∠A بـ55°؟",
+      "answer": "∠A>55°",
+      "steps": [
+        "الضلع الأكبر يقابله الزاوية الأكبر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "حل 3^(x²−3x)=3^4.",
+      "answer": "x=4 أو −1",
+      "steps": [
+        "ساو الأسس؛ (x−4)(x+1)=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "قسم رغيف بالتساوي على 4 أشخاص؛ أعطى اثنان نصف حصتهما لشخص خامس. ما نصيب الخامس؟",
+      "answer": "1/4",
+      "steps": [
+        "2×(1/4)(1/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "صنف xy=12.",
+      "answer": "قطع زائد",
+      "steps": [
+        "y=12/x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "برهن أن 7^n−1 يقبل القسمة على 6 لكل n≥1.",
+      "answer": "عند 1؛ 7^(k+1)−1=7(7^k−1)+6.",
+      "steps": [
+        "طبق الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "كم تسلسلاً من 10 نتائج ثنائية يحتوي 7 نجاحات؟",
+      "answer": "120",
+      "steps": [
+        "C(10,7)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "حل النظام y=x+2 وy=x².",
+      "answer": "(−1,1)،(2,4)",
+      "steps": [
+        "بالتعويض أو الطرح ثم تحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "حل النظام x²+y²=25 وy=3.",
+      "answer": "(±4,3)",
+      "steps": [
+        "بالتعويض أو الطرح ثم تحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "حل النظام x²+y²=4 وy=5.",
+      "answer": "لا حل حقيقي",
+      "steps": [
+        "بالتعويض أو الطرح ثم تحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "حل النظام y=4−x² وy=0.",
+      "answer": "(−2,0)،(2,0)",
+      "steps": [
+        "بالتعويض أو الطرح ثم تحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "حل النظام x²+y²=16 وx²+4y²=16.",
+      "answer": "(±4,0)",
+      "steps": [
+        "بالتعويض أو الطرح ثم تحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "حل النظام x²−y²=8 وx²−y²=3.",
+      "answer": "لا حل",
+      "steps": [
+        "بالتعويض أو الطرح ثم تحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "جد المسافة بين (1, 2) و(4, 6).",
+      "answer": "5",
+      "steps": [
+        "الجذر التربيعي لمجموع مربعي الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "جد المسافة بين (-4, -2) و(-3, -1).",
+      "answer": "√(2)",
+      "steps": [
+        "الجذر التربيعي لمجموع مربعي الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "جد المسافة بين (1, -2) و(-5, 6).",
+      "answer": "10",
+      "steps": [
+        "الجذر التربيعي لمجموع مربعي الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "جد المسافة بين (-4, 9) و(1, -3).",
+      "answer": "13",
+      "steps": [
+        "الجذر التربيعي لمجموع مربعي الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "جد المسافة بين (2.5, -1.5) و(-1.5, 1.5).",
+      "answer": "5",
+      "steps": [
+        "الجذر التربيعي لمجموع مربعي الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "جد المسافة بين (0.2, 0.4) و(0.8, -0.4).",
+      "answer": "1",
+      "steps": [
+        "الجذر التربيعي لمجموع مربعي الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "بسط (3cd²)(−2c²d)، المتغيرات في المقامات غير صفرية.",
+      "answer": "−6c³d³",
+      "steps": [
+        "قوانين ضرب القوى وقسمتها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "بسط (2x³y⁻²)(5xy³)، المتغيرات في المقامات غير صفرية.",
+      "answer": "10x⁴y",
+      "steps": [
+        "قوانين ضرب القوى وقسمتها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "بسط a³n⁶/(an⁵)، المتغيرات في المقامات غير صفرية.",
+      "answer": "a²n",
+      "steps": [
+        "قوانين ضرب القوى وقسمتها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "بسط (n⁴)³، المتغيرات في المقامات غير صفرية.",
+      "answer": "n¹²",
+      "steps": [
+        "قوانين ضرب القوى وقسمتها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "بسط y⁵z⁷/(y²z⁵)، المتغيرات في المقامات غير صفرية.",
+      "answer": "y³z²",
+      "steps": [
+        "قوانين ضرب القوى وقسمتها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "بسط (−2r²t)²(3rt²)، المتغيرات في المقامات غير صفرية.",
+      "answer": "12r⁵t⁴",
+      "steps": [
+        "قوانين ضرب القوى وقسمتها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "اكتب معادلة تربيعية بمعاملات صحيحة جذراها -2 و7.",
+      "answer": "1x²+(-5)x+(-14)=0",
+      "steps": [
+        "وسع (x−r₁)(x−r₂) ثم أزل المقامات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "اكتب معادلة تربيعية بمعاملات صحيحة جذراها -1/2 و-2/3.",
+      "answer": "6x²+(7)x+(2)=0",
+      "steps": [
+        "وسع (x−r₁)(x−r₂) ثم أزل المقامات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "اكتب معادلة تربيعية بمعاملات صحيحة جذراها 3 و-4.",
+      "answer": "1x²+(1)x+(-12)=0",
+      "steps": [
+        "وسع (x−r₁)(x−r₂) ثم أزل المقامات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "20 طالباً متوسطهم 82 و10 متوسطهم 73. جد متوسط الجميع.",
+      "answer": "79",
+      "steps": [
+        "(20×82+10×73)/30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "topic": "إعداد دراسة",
+      "prompt": "سافر 4 ساعات بسرعة 60 ثم 6 ساعات بسرعة 70. جد متوسط السرعة.",
+      "answer": "66 km/h",
+      "steps": [
+        "المسافة الكلية/الزمن الكلي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "LAB120",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "topic": "إعداد دراسة",
+      "prompt": "حاكِ 10 عينات مستقلة حجمها 20 لنسبة نظرية 40%.",
+      "answer": "[45.0, 40.0, 5.0, 40.0, 45.0, 25.0, 35.0, 45.0, 30.0, 55.0]",
+      "steps": [
+        "أرقام منتظمة 0…99؛ النجاح 0…39؛ احسب النسبة المئوية. مثال ثابت البذرة 11732."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB150",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "topic": "إعداد دراسة",
+      "prompt": "حاكِ 10 عينات مستقلة حجمها 50 لنسبة نظرية 40%.",
+      "answer": "[40.0, 42.0, 46.0, 36.0, 40.0, 40.0, 44.0, 44.0, 44.0, 42.0]",
+      "steps": [
+        "أرقام منتظمة 0…99؛ النجاح 0…39؛ احسب النسبة المئوية. مثال ثابت البذرة 11732."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB1100",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "topic": "إعداد دراسة",
+      "prompt": "حاكِ 10 عينات مستقلة حجمها 100 لنسبة نظرية 40%.",
+      "answer": "[43.0, 43.0, 45.0, 43.0, 40.0, 37.0, 39.0, 44.0, 28.0, 37.0]",
+      "steps": [
+        "أرقام منتظمة 0…99؛ النجاح 0…39؛ احسب النسبة المئوية. مثال ثابت البذرة 11732."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ1",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "topic": "إعداد دراسة",
+      "prompt": "في عينات الحجم 20 المثال، احذف أبعد نسبة واحدة عن 40%، وجد المدى وأقصى انحراف للباقي.",
+      "answer": "[25,55]؛ 15 نقطة مئوية.",
+      "steps": [
+        "هذه وصف لعينة محاكاة وليست فترة ثقة مضمونة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ2",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "topic": "إعداد دراسة",
+      "prompt": "في عينات الحجم 50 المثال، احذف أبعد نسبة واحدة عن 40%، وجد المدى وأقصى انحراف للباقي.",
+      "answer": "[36,44]؛ 4 نقطة مئوية.",
+      "steps": [
+        "هذه وصف لعينة محاكاة وليست فترة ثقة مضمونة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "topic": "إعداد دراسة",
+      "prompt": "في عينات الحجم 100 المثال، احذف أبعد نسبة واحدة عن 40%، وجد المدى وأقصى انحراف للباقي.",
+      "answer": "[37,45]؛ 5 نقطة مئوية.",
+      "steps": [
+        "هذه وصف لعينة محاكاة وليست فترة ثقة مضمونة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ4",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "topic": "إعداد دراسة",
+      "prompt": "توقع أثر زيادة حجم العينة من 100 إلى 500.",
+      "answer": "ينخفض الخطأ العشوائي المعتاد؛ لا يضمن تقارب كل عينة.",
+      "steps": [
+        "العلاقة التقريبية عكسية مع الجذر التربيعي للحجم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2a",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "احسب هامش الخطأ التقريبي المحافظ 100/√n نقطة مئوية عندما n=1600.",
+      "answer": "±2.5 نقطة مئوية",
+      "steps": [
+        "تقريب شائع لنسبة من عينة عشوائية كبيرة عند مستوى قريب من 95%؛ لا يشمل التحيز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2b",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "احسب هامش الخطأ التقريبي المحافظ 100/√n نقطة مئوية عندما n=100.",
+      "answer": "±10 نقطة مئوية",
+      "steps": [
+        "تقريب شائع لنسبة من عينة عشوائية كبيرة عند مستوى قريب من 95%؛ لا يشمل التحيز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ6",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "احسب هامش الخطأ التقريبي المحافظ 100/√n نقطة مئوية عندما n=500.",
+      "answer": "±4.47 نقطة مئوية",
+      "steps": [
+        "تقريب شائع لنسبة من عينة عشوائية كبيرة عند مستوى قريب من 95%؛ لا يشمل التحيز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ5",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "ما أقل حجم صحيح يعطي 100/√n≤1؟",
+      "answer": "10000",
+      "steps": [
+        "حل n≥(100/m)²؛ قرب للأعلى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2c",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "ما أقل حجم صحيح يعطي 100/√n≤3؟",
+      "answer": "1112",
+      "steps": [
+        "حل n≥(100/m)²؛ قرب للأعلى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2d",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "ما أقل حجم صحيح يعطي 100/√n≤2؟",
+      "answer": "2500",
+      "steps": [
+        "حل n≥(100/m)²؛ قرب للأعلى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ7",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "لماذا قد تختار مؤسسة هامش 3% بدلاً من 2%؟",
+      "answer": "تكلفة وزمن أقل مقابل دقة أقل.",
+      "steps": [
+        "وازن الهدف الإحصائي والموارد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ8",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "تقدير نسبة 40% وحجم 2500؛ ما المجال التقريبي؟",
+      "answer": "38% إلى 42%",
+      "steps": [
+        "100/√2500=2 نقطة مئوية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ9",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "هل يستحيل ظهور 20% في عينة من مجتمع نسبته 40%؟",
+      "answer": "ليس مستحيلاً، لكنه غير معتاد جداً مع عينة عشوائية كبيرة؛ افحص النموذج.",
+      "steps": [
+        "هامش الخطأ ليس حداً يقينياً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ10",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "topic": "إعداد دراسة",
+      "prompt": "محاكاة متكررة لحجم 2500 أعطت نسباً 19–23% مع p مفترضة 40%. كيف تتصرف؟",
+      "answer": "افحص تخصيص الأرقام والبرنامج والفرضية والبيانات؛ النتائج غير متوافقة عادة مع النموذج.",
+      "steps": [
+        "لا تستنتج السبب قبل التحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 24,
+      "printedPage": 627,
+      "topic": "إعداد دراسة",
+      "prompt": "تعيين عشوائي لنوعين من الإضاءة ثم قياس النمو.",
+      "answer": "تجربة",
+      "steps": [
+        "توجد معالجة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "استطلاع",
+        "دراسة رصدية"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "topic": "إعداد دراسة",
+      "prompt": "ألا توافق أن النشاط الممتاز يجب أن يستمر؟",
+      "answer": "متحيز",
+      "steps": [
+        "توجيه صريح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u18.l01.study_design_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "غير متحيز وفق الصياغة",
+        "لا يمكن تحديده من المعطيات"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "topic": "إعداد دراسة",
+      "prompt": "لماذا يوزع المشاركون عشوائياً بين المعالجة والضابطة؟",
+      "answer": "للحد من أثر العوامل المربكة وتحسين قابلية مقارنة المجموعتين.",
+      "steps": [
+        "لا يضمن التعيين العشوائي التطابق في كل عينة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 25,
+      "printedPage": 628,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "item": "E3a",
+      "group": "E3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "item": "E3b",
+      "group": "E3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 26,
+      "printedPage": 629,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "item": "E6",
+      "group": "E6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 27,
+      "printedPage": 630,
+      "item": "G6",
+      "group": "G6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 28,
+      "printedPage": 631,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q24a",
+      "group": "Q24a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q24b",
+      "group": "Q24b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q25a",
+      "group": "Q25a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q25b",
+      "group": "Q25b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q25c",
+      "group": "Q25c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 29,
+      "printedPage": 632,
+      "item": "Q25d",
+      "group": "Q25d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q26a",
+      "group": "Q26a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q26b",
+      "group": "Q26b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q26c",
+      "group": "Q26c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q276",
+      "group": "Q276",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q278",
+      "group": "Q278",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q27c",
+      "group": "Q27c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q27d",
+      "group": "Q27d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q32a",
+      "group": "Q32a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q32b",
+      "group": "Q32b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q32c",
+      "group": "Q32c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 30,
+      "printedPage": 633,
+      "item": "Q32d",
+      "group": "Q32d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 31,
+      "printedPage": 634,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "item": "LAB120",
+      "group": "LAB120",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "item": "LAB150",
+      "group": "LAB150",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "item": "LAB1100",
+      "group": "LAB1100",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "item": "LABQ1",
+      "group": "LABQ1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "item": "LABQ2",
+      "group": "LABQ2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "item": "LABQ3",
+      "group": "LABQ3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 32,
+      "printedPage": 635,
+      "item": "LABQ4",
+      "group": "LABQ4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LAB2a",
+      "group": "LAB2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LAB2b",
+      "group": "LAB2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LABQ6",
+      "group": "LABQ6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LABQ5",
+      "group": "LABQ5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LAB2c",
+      "group": "LAB2c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LAB2d",
+      "group": "LAB2d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LABQ7",
+      "group": "LABQ7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LABQ8",
+      "group": "LABQ8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LABQ9",
+      "group": "LABQ9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 33,
+      "printedPage": 636,
+      "item": "LABQ10",
+      "group": "LABQ10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 24,
+      "printedPage": 627,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 26,
+      "printedPage": 629,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 27,
+      "printedPage": 630,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 182,
+      "printedPage": 532,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 183,
+      "printedPage": 533,
+      "item": "E3a",
+      "group": "E3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 183,
+      "printedPage": 533,
+      "item": "E3b",
+      "group": "E3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 183,
+      "printedPage": 533,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 183,
+      "printedPage": 533,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 183,
+      "printedPage": 533,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 183,
+      "printedPage": 533,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 184,
+      "printedPage": 534,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 184,
+      "printedPage": 534,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 184,
+      "printedPage": 534,
+      "item": "E6",
+      "group": "E6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 184,
+      "printedPage": 534,
+      "item": "G6",
+      "group": "G6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 185,
+      "printedPage": 535,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q24a",
+      "group": "Q24a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q24b",
+      "group": "Q24b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q25a",
+      "group": "Q25a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q25b",
+      "group": "Q25b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q25c",
+      "group": "Q25c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 186,
+      "printedPage": 536,
+      "item": "Q25d",
+      "group": "Q25d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q26a",
+      "group": "Q26a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q26b",
+      "group": "Q26b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q26c",
+      "group": "Q26c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q276",
+      "group": "Q276",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q278",
+      "group": "Q278",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q27c",
+      "group": "Q27c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q27d",
+      "group": "Q27d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q32a",
+      "group": "Q32a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q32b",
+      "group": "Q32b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q32c",
+      "group": "Q32c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 187,
+      "printedPage": 537,
+      "item": "Q32d",
+      "group": "Q32d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 188,
+      "printedPage": 538,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 189,
+      "printedPage": 539,
+      "item": "LAB120",
+      "group": "LAB120",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 189,
+      "printedPage": 539,
+      "item": "LAB150",
+      "group": "LAB150",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 189,
+      "printedPage": 539,
+      "item": "LAB1100",
+      "group": "LAB1100",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 189,
+      "printedPage": 539,
+      "item": "LABQ1",
+      "group": "LABQ1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 189,
+      "printedPage": 539,
+      "item": "LABQ2",
+      "group": "LABQ2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 189,
+      "printedPage": 539,
+      "item": "LABQ3",
+      "group": "LABQ3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 189,
+      "printedPage": 539,
+      "item": "LABQ4",
+      "group": "LABQ4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LAB2a",
+      "group": "LAB2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LAB2b",
+      "group": "LAB2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LABQ6",
+      "group": "LABQ6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LABQ5",
+      "group": "LABQ5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LAB2c",
+      "group": "LAB2c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LAB2d",
+      "group": "LAB2d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LABQ7",
+      "group": "LABQ7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LABQ8",
+      "group": "LABQ8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LABQ9",
+      "group": "LABQ9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 190,
+      "printedPage": 540,
+      "item": "LABQ10",
+      "group": "LABQ10",
+      "printedParts": [],
+      "scope": "LESSON"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "Q25",
+      "expected": "بيانات افتراضية: متوسط الدقائق للقراءة والنشاط الرقمي بحسب العمر.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-117-M3-24-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 24,
+        "printedPage": 627
+      },
+      "expectedMathematics": "المجتمع والعينة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-M3-24-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 24,
+        "printedPage": 627
+      },
+      "expectedMathematics": "تصنيف الدراسة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-M3-24-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 24,
+        "printedPage": 627
+      },
+      "expectedMathematics": "التحيز",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-M3-26-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 26,
+        "printedPage": 629
+      },
+      "expectedMathematics": "إعداد الاستطلاع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-M3-27-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 27,
+        "printedPage": 630
+      },
+      "expectedMathematics": "تصميم التجربة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-M3-30-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 30,
+        "printedPage": 633
+      },
+      "expectedMathematics": "طرق أخذ العينات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-M3-33-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 33,
+        "printedPage": 636
+      },
+      "expectedMathematics": "محاكاة وهامش الخطأ",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-G2-181-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 181,
+        "printedPage": 531
+      },
+      "expectedMathematics": "المجتمع والعينة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-G2-181-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 181,
+        "printedPage": 531
+      },
+      "expectedMathematics": "تصنيف الدراسة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-G2-181-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 181,
+        "printedPage": 531
+      },
+      "expectedMathematics": "التحيز",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-G2-183-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 183,
+        "printedPage": 533
+      },
+      "expectedMathematics": "إعداد الاستطلاع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-G2-184-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 184,
+        "printedPage": 534
+      },
+      "expectedMathematics": "تصميم التجربة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-G2-187-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 187,
+        "printedPage": 537
+      },
+      "expectedMathematics": "طرق أخذ العينات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-117-G2-190-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 190,
+        "printedPage": 540
+      },
+      "expectedMathematics": "محاكاة وهامش الخطأ",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "G2:9-1 (ص PDF 181)",
+      "advanced": "M3:10-1 (ص PDF 24)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index; direct visual review G2 PDF181–190; equivalent groups shared with M3."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M3 PDF24, direct visual review PDF24–31."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M3",
+      "G2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "2a7949b30d4febcb8ac81f9c638e462a5ac8e3f12a6ceee695521a0024940af4",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

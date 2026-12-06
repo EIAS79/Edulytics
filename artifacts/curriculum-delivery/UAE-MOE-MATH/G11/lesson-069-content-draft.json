@@ -1,0 +1,3600 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G3",
+      "file": "03 عام.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+      "sha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+      "edition": "2019–2020",
+      "start": 31,
+      "count": 7,
+      "printedStart": 588,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G4",
+      "file": "03-1.pdf",
+      "location": "Grade_11/01_Student_Books/03-1.pdf",
+      "sha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+      "edition": "edition pending cover review",
+      "start": 13,
+      "count": 7,
+      "printedStart": 540,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-069",
+  "title": "الإزاحة",
+  "sections": [
+    {
+      "title": "تعريف الإزاحة",
+      "explanation": "الإزاحة تحول النقطة (س،ص) إلى (س+أ،ص+ب) وفق متجه إزاحة ثابت (أ،ب). تتحرك كل نقاط الشكل المسافة والاتجاه نفسيهما دون تغيير قياسات الزوايا أو أطوال الأضلاع.",
+      "example": "جميع القطع بين الأصل والصورة متوازية ومتساوية في الطول."
+    },
+    {
+      "title": "قاعدة الإحداثيات",
+      "explanation": "إذا كان متجه الإزاحة (−٣،٤) فإن النقطة (٢،١) تنتقل إلى (−١،٥). يمكن وصف الإزاحة أفقيًا بعدد الوحدات يمينًا أو يسارًا ورأسيًا أعلى أو أسفل.",
+      "example": "(2,−1)+(3,4)=(5,3)."
+    },
+    {
+      "title": "خواص التطابق",
+      "explanation": "الإزاحة تحويل تطابق يحافظ على التوازي واتجاه الشكل والأطوال والمساحات. يمكن تركيب إزاحتين بجمع متجهيهما، كما أن الإزاحة المعاكسة تستعمل المتجه (−أ،−ب).",
+      "example": "الإزاحة تحفظ اتجاه الرؤوس ومحيط الشكل ومساحته."
+    },
+    {
+      "title": "الاستنتاج العكسي",
+      "explanation": "إذا عرفت نقطة وصورتها فإن متجه الإزاحة هو (x′−x,y′−y). ولإيجاد الأصل اطرح المتجه من الصورة. يجب أن يتساوى فرق الإحداثيات لكل زوج من الرؤوس.",
+      "example": "A(−2,5)→A′(3,1)؛ المتجه (5,−4)."
+    },
+    {
+      "title": "الإنشاء",
+      "explanation": "ارسم من كل رأس قطعة موازية لمتجه الإزاحة، بالطول والاتجاه نفسيهما؛ صل نهاياتها بالترتيب.",
+      "example": "الإزاحة الأفقية لا تغير y، والرأسية لا تغير x."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "EX1",
+      "physicalPage": 31,
+      "printedPage": 588,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-2,-1) للنقاط A(-2,-1)، B(1,0)، C(-1,3).",
+      "answer": "A(-4,-2)، B(-1,-1)، C(-3,2)",
+      "steps": [
+        "(x,y)→(x+(-2),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 31,
+      "printedPage": 588,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-1,0) للنقاط A(-1,0)، B(2,1)، C(0,4).",
+      "answer": "A(-2,0)، B(1,1)، C(-1,4)",
+      "steps": [
+        "(x,y)→(x+(-1),y+(0))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 31,
+      "printedPage": 588,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (0,1) للنقاط A(0,1)، B(3,1)، C(4,3)، D(1,4).",
+      "answer": "A(0,2)، B(3,2)، C(4,4)، D(1,5)",
+      "steps": [
+        "(x,y)→(x+(0),y+(1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "EX2A",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (1,2) للنقاط A(1,2)، B(4,3)، C(2,6).",
+      "answer": "A(2,4)، B(5,5)، C(3,8)",
+      "steps": [
+        "(x,y)→(x+(1),y+(2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "EX2B",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (2,-2) للنقاط A(2,-2)، B(5,-2)، C(6,0)، D(3,1).",
+      "answer": "A(4,-4)، B(7,-4)، C(8,-2)، D(5,-1)",
+      "steps": [
+        "(x,y)→(x+(2),y+(-2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (3,-1) للنقاط A(3,-1)، B(6,0)، C(4,3).",
+      "answer": "A(6,-2)، B(9,-1)، C(7,2)",
+      "steps": [
+        "(x,y)→(x+(3),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-3,0) للنقاط A(-3,0)، B(0,0)، C(1,2)، D(-2,3).",
+      "answer": "A(-6,0)، B(-3,0)، C(-2,2)، D(-5,3)",
+      "steps": [
+        "(x,y)→(x+(-3),y+(0))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "EX3A",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(-2,1) والصورة A(-4,2). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(-2,1)؛ (x,y)→(x+(-2),y+(1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "EX3B",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(-1,2) والصورة A(-2,4). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(-1,2)؛ (x,y)→(x+(-1),y+(2))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(0,-2) والصورة A(0,-4). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(0,-2)؛ (x,y)→(x+(0),y+(-2))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(1,-1) والصورة A(2,-2). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(1,-1)؛ (x,y)→(x+(1),y+(-1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-2,-1) للنقاط A(-2,-1)، B(1,0)، C(-1,3).",
+      "answer": "A(-4,-2)، B(-1,-1)، C(-3,2)",
+      "steps": [
+        "(x,y)→(x+(-2),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-1,0) للنقاط A(-1,0)، B(2,0)، C(3,2)، D(0,3).",
+      "answer": "A(-2,0)، B(1,0)، C(2,2)، D(-1,3)",
+      "steps": [
+        "(x,y)→(x+(-1),y+(0))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (0,1) للنقاط A(0,1)، B(3,1)، C(4,3)، D(1,4).",
+      "answer": "A(0,2)، B(3,2)، C(4,4)، D(1,5)",
+      "steps": [
+        "(x,y)→(x+(0),y+(1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (1,2) للنقاط A(1,2)، B(4,2)، C(5,4)، D(2,5).",
+      "answer": "A(2,4)، B(5,4)، C(6,6)، D(3,7)",
+      "steps": [
+        "(x,y)→(x+(1),y+(2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (2,-2) للنقاط A(2,-2)، B(5,-1)، C(3,2).",
+      "answer": "A(4,-4)، B(7,-3)، C(5,0)",
+      "steps": [
+        "(x,y)→(x+(2),y+(-2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (3,-1) للنقاط A(3,-1)، B(6,-1)، C(7,1)، D(4,2).",
+      "answer": "A(6,-2)، B(9,-2)، C(10,0)، D(7,1)",
+      "steps": [
+        "(x,y)→(x+(3),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (1,-1) للنقاط A(1,-1)، B(4,0)، C(2,3).",
+      "answer": "A(2,-2)، B(5,-1)، C(3,2)",
+      "steps": [
+        "(x,y)→(x+(1),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة التي تنقل A إلى محور y وتنقل B إلى الارتفاع y=5 (المتجه (-2,4)) للنقاط A(2,0)، B(5,1)، C(3,4).",
+      "answer": "A(0,4)، B(3,5)، C(1,8)",
+      "steps": [
+        "من A′x=0 ومن B′y=5 استنتج المركبتين.",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-3,2) للنقاط A(-3,2).",
+      "answer": "A(-6,4)",
+      "steps": [
+        "(x,y)→(x+(-3),y+(2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-2,-2) للنقاط A(-2,-2).",
+      "answer": "A(-4,-4)",
+      "steps": [
+        "(x,y)→(x+(-2),y+(-2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (0,-3.5) للنقاط A(-1,-1)، B(2,0)، C(0,3).",
+      "answer": "A(-1,-9/2)، B(2,-7/2)، C(0,-1/2)",
+      "steps": [
+        "(x,y)→(x+(0),y+(-3.5))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-2,0) للنقاط A(-2,0).",
+      "answer": "A(-4,0)",
+      "steps": [
+        "(x,y)→(x+(-2),y+(0))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-1,1) للنقاط A(-1,1).",
+      "answer": "A(-2,2)",
+      "steps": [
+        "(x,y)→(x+(-1),y+(1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (0,2) للنقاط A(0,2).",
+      "answer": "A(0,4)",
+      "steps": [
+        "(x,y)→(x+(0),y+(2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (1,-2) للنقاط A(1,-2)، B(4,-1)، C(2,2).",
+      "answer": "A(2,-4)، B(5,-3)، C(3,0)",
+      "steps": [
+        "(x,y)→(x+(1),y+(-2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-3,1) للنقاط A(-3,1).",
+      "answer": "A(-6,2)",
+      "steps": [
+        "(x,y)→(x+(-3),y+(1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-2,2) للنقاط A(-2,2)، B(1,2)، C(2,4)، D(-1,5).",
+      "answer": "A(-4,4)، B(-1,4)، C(0,6)، D(-3,7)",
+      "steps": [
+        "(x,y)→(x+(-2),y+(2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-1,-2) للنقاط A(-1,-2).",
+      "answer": "A(-2,-4)",
+      "steps": [
+        "(x,y)→(x+(-1),y+(-2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (1,0) للنقاط A(1,0)، B(4,1)، C(2,4).",
+      "answer": "A(2,0)، B(5,1)، C(3,4)",
+      "steps": [
+        "(x,y)→(x+(1),y+(0))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (2,1) للنقاط A(2,1).",
+      "answer": "A(4,2)",
+      "steps": [
+        "(x,y)→(x+(2),y+(1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-2,-1) للنقاط A(-2,-1).",
+      "answer": "A(-4,-2)",
+      "steps": [
+        "(x,y)→(x+(-2),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(-2,1)، B(1,2)، C(-1,5) والصورة A(-4,2)، B(-1,3)، C(-3,6). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(-2,1)؛ (x,y)→(x+(-2),y+(1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(-1,2)، B(2,3)، C(0,6) والصورة A(-2,4)، B(1,5)، C(-1,8). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(-1,2)؛ (x,y)→(x+(-1),y+(2))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(3,1)، B(6,2)، C(4,5) والصورة A(6,2)، B(9,3)، C(7,6). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(3,1)؛ (x,y)→(x+(3),y+(1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(0,0)، B(3,1)، C(1,4) والصورة A(3,0)، B(6,1)، C(4,4). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(3,0)؛ (x,y)→(x+(3),y+(0))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(2,2)، B(5,3)، C(3,6) والصورة A(4,4)، B(7,5)، C(5,8). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(2,2)؛ (x,y)→(x+(2),y+(2))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(3,-2)، B(6,-1)، C(4,2) والصورة A(6,-4)، B(9,-3)، C(7,0). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(3,-2)؛ (x,y)→(x+(3),y+(-2))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(-3,-1)، B(0,0)، C(-2,3) والصورة A(-6,-2)، B(-3,-1)، C(-5,2). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(-3,-1)؛ (x,y)→(x+(-3),y+(-1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(2,-1)، B(5,0)، C(3,3) والصورة A(4,-2)، B(7,-1)، C(5,2). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(2,-1)؛ (x,y)→(x+(2),y+(-1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(3,0)، B(6,1)، C(4,4) والصورة A(6,0)، B(9,1)، C(7,4). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(3,0)؛ (x,y)→(x+(3),y+(0))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(0,-1) والصورة A(0,-2). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(0,-1)؛ (x,y)→(x+(0),y+(-1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(3,2) والصورة A(6,4). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(3,2)؛ (x,y)→(x+(3),y+(2))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(-1,0) والصورة A(-2,0). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(-1,0)؛ (x,y)→(x+(-1),y+(0))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "topic": "الاستدلال والتطبيق",
+      "prompt": "في لعبة شبكة، تتحرك قطعة من (x,y) إلى أسفل 4 وحدات. ما القاعدة؟",
+      "answer": "(x,y−4)",
+      "steps": [
+        "الحركة الرأسية إلى أسفل تنقص y."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "الاستدلال والتطبيق",
+      "prompt": "أضيف 6 إلى y لكل رأس في مثلث. ما العلاقة بين المثلث والصورة؟",
+      "answer": "متطابقان",
+      "steps": [
+        "الإزاحة تحفظ كل المسافات والزوايا."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "topic": "الاستدلال والتطبيق",
+      "prompt": "أي قاعدة تمثل إزاحة تحافظ على اتجاه الشكل؟",
+      "answer": "(x+2,y−3)",
+      "steps": [
+        "متجه ثابت يضاف إلى الإحداثيات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "topic": "الاستدلال والتطبيق",
+      "prompt": "ما الخاصيتان اللتان تحفظهما الإزاحة؟",
+      "answer": "المساحة والتوجيه",
+      "steps": [
+        "الإزاحة تحول تطابق يحفظ اتجاه ترتيب الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "سيارة تقطع 160 و240 و180 و220 كم في أربعة أيام. إذا كان الاستهلاك 32 كم لكل لتر، فكم لتراً تحتاج؟",
+      "answer": "25",
+      "steps": [
+        "مجموع المسافة 800 كم؛ 800÷32=25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "كيس فيه 4 كرات حمراء و3 خضراء و5 زرقاء. سحب كرتين دون إرجاع؛ ما احتمال خضراوين؟",
+      "answer": "1/22",
+      "steps": [
+        "(3/12)(2/11)=1/22."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة الانعكاس",
+      "prompt": "طبّق (−x,y) على A(2,-2).",
+      "answer": "A(-2,-2)",
+      "steps": [
+        "طبّق القاعدة على كل رأس؛ ارسم الصورة."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l01.polygon_coordinates"
+      ]
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة الانعكاس",
+      "prompt": "طبّق (x,−y) على A(3,-1)، B(6,0)، C(4,3).",
+      "answer": "A(3,1)، B(6,0)، C(4,-3)",
+      "steps": [
+        "طبّق القاعدة على كل رأس؛ ارسم الصورة."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l01.polygon_coordinates"
+      ]
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة الانعكاس",
+      "prompt": "طبّق (y,x) على A(-3,0)، B(0,1)، C(-2,4).",
+      "answer": "A(0,-3)، B(1,0)، C(4,-2)",
+      "steps": [
+        "طبّق القاعدة على كل رأس؛ ارسم الصورة."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l01.polygon_coordinates"
+      ]
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة الانعكاس",
+      "prompt": "طبّق (−x,−y) على A(-2,1)، B(1,1)، C(2,3)، D(-1,4).",
+      "answer": "A(2,-1)، B(-1,-1)، C(-2,-3)، D(1,-4)",
+      "steps": [
+        "طبّق القاعدة على كل رأس؛ ارسم الصورة."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l01.polygon_coordinates"
+      ]
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل 2sin θ=1 في 0°≤θ<360°.",
+      "answer": "30°،150°",
+      "steps": [
+        "اعزل النسبة، ثم حدد جميع الأرباع المناسبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل 2cos θ+1=0 في 0°≤θ<360°.",
+      "answer": "120°،240°",
+      "steps": [
+        "اعزل النسبة، ثم حدد جميع الأرباع المناسبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل 4cos² θ−1=0 في 0°≤θ<360°.",
+      "answer": "60°،120°،240°،300°",
+      "steps": [
+        "اعزل النسبة، ثم حدد جميع الأرباع المناسبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل مثلثاً فيه a=6، b=8، C=71° لأقرب عُشر.",
+      "answer": "c=8.3، A=43.2°، B=65.8°",
+      "steps": [
+        "قانون جيب التمام للضلع الثالث، ثم قانون جيب التمام للزاوية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice",
+        "uae.g11.unified.u08.l07.sas_complete"
+      ]
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل مثلثاً أطوال أضلاعه a=6,b=7,c=9 لأقرب درجة.",
+      "answer": "A=42°، B=51°، C=87°",
+      "steps": [
+        "قانون جيب التمام ثم مجموع الزوايا."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل sin θ=0.6 في 0°≤θ<360° لأقرب عُشر.",
+      "answer": "36.9°، 143.1°",
+      "steps": [
+        "أوجد الزاوية المرجعية بالدالة العكسية، ثم اختر الربعين الصحيحين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice",
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل cos θ=0.8 في 0°≤θ<360° لأقرب عُشر.",
+      "answer": "36.9°، 323.1°",
+      "steps": [
+        "أوجد الزاوية المرجعية بالدالة العكسية، ثم اختر الربعين الصحيحين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice",
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "مراجعة المهارات",
+      "prompt": "حل tan θ=0.5 في 0°≤θ<360° لأقرب عُشر.",
+      "answer": "26.6°، 206.6°",
+      "steps": [
+        "أوجد الزاوية المرجعية بالدالة العكسية، ثم اختر الربعين الصحيحين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice",
+        "uae.g11.unified.u08.l04.inverse_angle_rounded"
+      ]
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "قياس الزوايا",
+      "prompt": "ارسم شعاعين من M يحددان زاوية 125°. قسها بمنقلة وصنّفها.",
+      "answer": "125°، منفرجة",
+      "steps": [
+        "اجعل مركز المنقلة عند M وخط الصفر على أحد الشعاعين؛ اقرأ التدريج الصحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "قياس الزوايا",
+      "prompt": "ارسم شعاعين من M يحددان زاوية 30°. قسها بمنقلة وصنّفها.",
+      "answer": "30°، حادة",
+      "steps": [
+        "اجعل مركز المنقلة عند M وخط الصفر على أحد الشعاعين؛ اقرأ التدريج الصحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "قياس الزوايا",
+      "prompt": "ارسم شعاعين من M يحددان زاوية 145°. قسها بمنقلة وصنّفها.",
+      "answer": "145°، منفرجة",
+      "steps": [
+        "اجعل مركز المنقلة عند M وخط الصفر على أحد الشعاعين؛ اقرأ التدريج الصحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "topic": "قياس الزوايا",
+      "prompt": "ارسم شعاعين من M يحددان زاوية 55°. قسها بمنقلة وصنّفها.",
+      "answer": "55°، حادة",
+      "steps": [
+        "اجعل مركز المنقلة عند M وخط الصفر على أحد الشعاعين؛ اقرأ التدريج الصحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "REV-VOC6",
+      "physicalPage": 81,
+      "printedPage": 638,
+      "topic": "الاستدلال والتطبيق",
+      "prompt": "ما اسم المتجه الذي يحدد طول واتجاه حركة جميع الرؤوس؟",
+      "answer": "متجه الإزاحة",
+      "steps": [
+        "تعريف الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "REV-E2",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (2,-1) للنقاط A(2,-1)، B(5,0)، C(3,3).",
+      "answer": "A(4,-2)، B(7,-1)، C(5,2)",
+      "steps": [
+        "(x,y)→(x+(2),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "REV-Q15",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (3,0) للنقاط A(3,0)، B(6,1)، C(4,4).",
+      "answer": "A(6,0)، B(9,1)، C(7,4)",
+      "steps": [
+        "(x,y)→(x+(3),y+(0))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "REV-Q16",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-3,1) للنقاط A(-3,1)، B(0,1)، C(1,3)، D(-2,4).",
+      "answer": "A(-6,2)، B(-3,2)، C(-2,4)، D(-5,5)",
+      "steps": [
+        "(x,y)→(x+(-3),y+(1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "TEST-Q10",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-2,2) للنقاط A(-2,2)، B(1,3)، C(-1,6).",
+      "answer": "A(-4,4)، B(-1,5)، C(-3,8)",
+      "steps": [
+        "(x,y)→(x+(-2),y+(2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "TEST-Q12",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (-1,-2) للنقاط A(-1,-2)، B(2,-1)، C(0,2).",
+      "answer": "A(-2,-4)، B(1,-3)، C(-1,0)",
+      "steps": [
+        "(x,y)→(x+(-1),y+(-2))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "TEST-Q13",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (0,-1) للنقاط A(0,-1)، B(3,-1)، C(4,1)، D(1,2).",
+      "answer": "A(0,-2)، B(3,-2)، C(4,0)، D(1,1)",
+      "steps": [
+        "(x,y)→(x+(0),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "REV-Q17",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "topic": "إزاحات متعددة في عرض",
+      "prompt": "خمسة مؤدين عند (1,5),(3,5),(5,5),(2,3),(4,3). يتحرك الأول (−4,−1) والأربعة الآخرون (0,−2). حدد المواقع الجديدة وارسمها.",
+      "answer": "(−3,4),(3,3),(5,3),(2,1),(4,1)",
+      "steps": [
+        "أضف المتجه المخصص لكل مؤدّ."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    },
+    {
+      "id": "COOLDOWN-1",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (1,-1) للنقاط A(1,-1).",
+      "answer": "A(2,-2)",
+      "steps": [
+        "(x,y)→(x+(1),y+(-1))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.point_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "COOLDOWN-2",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "إحداثيات التحويل",
+      "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (2,0) للنقاط A(2,0)، B(5,1)، C(3,4).",
+      "answer": "A(4,0)، B(7,1)، C(5,4)",
+      "steps": [
+        "(x,y)→(x+(2),y+(0))",
+        "طبّق القاعدة على كل رأس بالترتيب.",
+        "تحقق من حفظ المسافات بين الرؤوس."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.polygon_coordinates",
+        "uae.g10.general.u08.l02.translation_x",
+        "uae.g10.general.u08.l02.translation_y"
+      ]
+    },
+    {
+      "id": "COOLDOWN-3",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "مراجعة المهارات",
+      "prompt": "الأصل A(3,1) والصورة A(6,2). أوجد متجه الإزاحة واكتب القاعدة.",
+      "answer": "(3,1)؛ (x,y)→(x+(3),y+(1))",
+      "steps": [
+        "اطرح إحداثيات كل رأس من إحداثيات صورته؛ تحقق من تساوي جميع الفروق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l02.proof_step_choice"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "G3",
+      "physicalPage": 31,
+      "printedPage": 588,
+      "item": "EX1",
+      "group": "EX1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 13,
+      "printedPage": 540,
+      "item": "EX1",
+      "group": "EX1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 31,
+      "printedPage": 588,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 13,
+      "printedPage": 540,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 31,
+      "printedPage": 588,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 13,
+      "printedPage": 540,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "item": "EX2A",
+      "group": "EX2A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 14,
+      "printedPage": 541,
+      "item": "EX2A",
+      "group": "EX2A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "item": "EX2B",
+      "group": "EX2B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 14,
+      "printedPage": 541,
+      "item": "EX2B",
+      "group": "EX2B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 14,
+      "printedPage": 541,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 32,
+      "printedPage": 589,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 14,
+      "printedPage": 541,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "item": "EX3A",
+      "group": "EX3A",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 15,
+      "printedPage": 542,
+      "item": "EX3A",
+      "group": "EX3A",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "item": "EX3B",
+      "group": "EX3B",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 15,
+      "printedPage": 542,
+      "item": "EX3B",
+      "group": "EX3B",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 15,
+      "printedPage": 542,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 33,
+      "printedPage": 590,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 15,
+      "printedPage": 542,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 34,
+      "printedPage": 591,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 16,
+      "printedPage": 543,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 35,
+      "printedPage": 592,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 17,
+      "printedPage": 544,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 36,
+      "printedPage": 593,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 18,
+      "printedPage": 545,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 37,
+      "printedPage": 594,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 19,
+      "printedPage": 546,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 81,
+      "printedPage": 638,
+      "item": "Q6",
+      "group": "REV-VOC6",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 63,
+      "printedPage": 590,
+      "item": "Q6",
+      "group": "REV-VOC6",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "item": "E2",
+      "group": "REV-E2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 64,
+      "printedPage": 591,
+      "item": "E2",
+      "group": "REV-E2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "item": "Q15",
+      "group": "REV-Q15",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 64,
+      "printedPage": 591,
+      "item": "Q15",
+      "group": "REV-Q15",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "item": "Q16",
+      "group": "REV-Q16",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 64,
+      "printedPage": 591,
+      "item": "Q16",
+      "group": "REV-Q16",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "item": "Q10",
+      "group": "TEST-Q10",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 68,
+      "printedPage": 595,
+      "item": "Q10",
+      "group": "TEST-Q10",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "item": "Q12",
+      "group": "TEST-Q12",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 68,
+      "printedPage": 595,
+      "item": "Q12",
+      "group": "TEST-Q12",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "item": "Q13",
+      "group": "TEST-Q13",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 68,
+      "printedPage": 595,
+      "item": "Q13",
+      "group": "TEST-Q13",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 82,
+      "printedPage": 639,
+      "item": "Q17",
+      "group": "REV-Q17",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 64,
+      "printedPage": 591,
+      "item": "Q17",
+      "group": "REV-Q17",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "COOLDOWN-2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/50"
+      ]
+    },
+    {
+      "group": "COOLDOWN-3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/51"
+      ]
+    },
+    {
+      "group": "EX1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "EX2A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "EX2B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "EX3A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "EX3B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "G1A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "G1B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G2A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "G2B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "G3A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "G3B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "Q16",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q17",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
+    },
+    {
+      "group": "Q19",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "Q2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q20",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "Q21",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "Q25",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "Q26",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q27",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "Q29",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q31",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "Q32",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "Q34",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "Q37",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    },
+    {
+      "group": "Q4",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q40",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    },
+    {
+      "group": "Q41",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+      ]
+    },
+    {
+      "group": "Q42",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "Q43",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+      ]
+    },
+    {
+      "group": "Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q52",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+      ]
+    },
+    {
+      "group": "Q53",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
+      ]
+    },
+    {
+      "group": "Q54",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "Q55",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+      ]
+    },
+    {
+      "group": "Q6",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q8",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "Q9",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
+    },
+    {
+      "group": "REV-E2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
+      ]
+    },
+    {
+      "group": "REV-Q15",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
+      ]
+    },
+    {
+      "group": "REV-Q16",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
+      ]
+    },
+    {
+      "group": "REV-Q17",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
+      ]
+    },
+    {
+      "group": "TEST-Q10",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
+      ]
+    },
+    {
+      "group": "TEST-Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
+      ]
+    },
+    {
+      "group": "TEST-Q13",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-069-G3-31-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 31,
+        "printedPage": 588
+      },
+      "expectedMathematics": "تعريف الإزاحة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G4-13-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 13,
+        "printedPage": 540
+      },
+      "expectedMathematics": "تعريف الإزاحة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G3-32-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 32,
+        "printedPage": 589
+      },
+      "expectedMathematics": "قاعدة الإحداثيات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G4-14-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 14,
+        "printedPage": 541
+      },
+      "expectedMathematics": "قاعدة الإحداثيات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G3-33-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 33,
+        "printedPage": 590
+      },
+      "expectedMathematics": "خواص التطابق",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G4-15-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 15,
+        "printedPage": 542
+      },
+      "expectedMathematics": "خواص التطابق",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G3-33-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 33,
+        "printedPage": 590
+      },
+      "expectedMathematics": "الاستنتاج العكسي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G4-15-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 15,
+        "printedPage": 542
+      },
+      "expectedMathematics": "الاستنتاج العكسي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G3-31-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 31,
+        "printedPage": 588
+      },
+      "expectedMathematics": "الإنشاء",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-069-G4-13-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 13,
+        "printedPage": 540
+      },
+      "expectedMathematics": "الإنشاء",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "G3:10-2 (ص PDF 31)؛ G4:9-2 (ص PDF 13)",
+      "advanced": "—",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Explicit indexed body locator"
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": true,
+        "reason": "Explicit indexed body locator"
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "G3"
+    ],
+    "supplementaryBodySources": [
+      "G4"
+    ],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l02-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "debb93c0f50f21e278c45a90996e5225610af291a0eafe2aa6103c92178875de",
+  "cooldown": {
+    "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
+    "items": [
+      {
+        "id": "COOLDOWN-1",
+        "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (1,-1) للنقاط A(1,-1).",
+        "answer": "A(2,-2)"
+      },
+      {
+        "id": "COOLDOWN-2",
+        "prompt": "أوجد إحداثيات الصورة تحت الإزاحة بالمتجه (2,0) للنقاط A(2,0)، B(5,1)، C(3,4).",
+        "answer": "A(4,0)، B(7,1)، C(5,4)"
+      },
+      {
+        "id": "COOLDOWN-3",
+        "prompt": "الأصل A(3,1) والصورة A(6,2). أوجد متجه الإزاحة واكتب القاعدة.",
+        "answer": "(3,1)؛ (x,y)→(x+(3),y+(1))"
+      }
+    ]
+  }
+}

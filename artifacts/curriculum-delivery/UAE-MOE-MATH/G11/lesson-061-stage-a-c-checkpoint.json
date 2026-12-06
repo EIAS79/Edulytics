@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G3",
+      "file": "03 عام.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+      "sha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+      "edition": "2019–2020",
+      "start": 148,
+      "count": 9,
+      "printedStart": 704,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G5",
+      "file": "الوحده 10 عام.pdf",
+      "location": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+      "sha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+      "edition": "edition pending cover review",
+      "start": 59,
+      "count": 9,
+      "printedStart": 752,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-061",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "15_CANDIDATE_FAMILIES; 244_BOUNDED_COMPANIONS; 166_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 1,
+    "sourceParentLocationsRecorded": 226,
+    "sourceLearningActionsRecorded": 410,
+    "candidateExactCompanionActions": 244,
+    "explicitTeacherReviewActions": 166,
+    "nativeWorkedExamples": 117,
+    "nativeVisualEntries": 86,
+    "instructionalConceptCrosswalkEntries": 16,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "Direct local visual review G3 PDF148–156 and G5 PDF59–67: graph-translation lab activities, E1–4, G1–4, Q1–85, and G3/G5 study guide E11 Q53–58 and test Q23–25. The two Q79 penalty variants are recorded independently. Reused Grade 10 Arabic explanation and 059/060 native graph and bounded contracts; added exact structured degree/profile, extremum, equivalence, budget, fourth-power and temporal-response modes within shared engine. Independent Stage D verification remains pending; no runtime tests or CI.",
+  "firstIncompleteLessonOrdinal": 62,
+  "nextEligibleLessonOrdinal": 62,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l06-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-source-evidence.md",
+    "canonicalBodySha256": "05949ed40dcbcb55c9e3b4867891f1a3df2a54847fa36b811fa60421f62614cb",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson061TrigTranslationTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-04T22:58:20.622893+00:00",
+  "endUtc": "2026-12-04T22:58:21.652637+00:00",
+  "timingNote": "Authoring script start/end only; local source reading preceded script."
+}

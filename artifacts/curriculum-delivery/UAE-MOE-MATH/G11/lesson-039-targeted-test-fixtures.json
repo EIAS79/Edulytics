@@ -1,0 +1,48 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalSumTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "four-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalSumTests.cs",
+      "detail": "21 modes; correct/wrong values, slot length, malformed responses, invalid parameter and Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "EX4",
+          "expected": "y(x+2)/[x(y−x)] with original exclusions"
+        },
+        {
+          "group": "Q13",
+          "expected": "(18x−14)/[(x+2)(x−3)]"
+        },
+        {
+          "group": "Q40",
+          "expected": "88/7"
+        },
+        {
+          "group": "Q60",
+          "expected": "8/15"
+        },
+        {
+          "group": "Q62",
+          "expected": "limit 5"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "preserve all original exclusions"
+        }
+      ]
+    },
+    {
+      "id": "native-visual-and-practice",
+      "detail": "Check LCD, signed numerators, complex fractions, original exclusions and Arabic RTL; Stage D pending."
+    }
+  ],
+  "remaining": []
+}

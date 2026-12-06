@@ -1,0 +1,2768 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:08",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 141,
+      "count": 7,
+      "printedStart": 128,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable in prior source inventory; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-081",
+  "title": "المجسمات المتطابقة والمتشابهة",
+  "sections": [
+    {
+      "title": "تشابه المجسمات",
+      "explanation": "المجسمان المتشابهان لهما الشكل نفسه وتتناسب أطوالهما المتناظرة بنسبة ثابتة موجبة. للمجسمات ذات الشكل المحدد، مثل المخاريط الدائرية القائمة، نقارن جميع الأبعاد اللازمة. لا يكفي تساوي بعد واحد.",
+      "example": "مخروطان نصفا قطريهما 4 و6 وارتفاعاهما 10 و15: k=3/2."
+    },
+    {
+      "title": "التطابق",
+      "explanation": "المجسمان المتطابقان لهما الشكل والحجم نفسيهما؛ تتطابق أوجههما وحوافهما وزواياهما المتناظرة. الدوران لا يغير التطابق. التطابق حالة خاصة من التشابه.",
+      "example": "أسطوانتان لهما نصف القطر 3 والارتفاع 7 متطابقتان."
+    },
+    {
+      "title": "تصنيف الأزواج",
+      "explanation": "نحدد الأبعاد المتناظرة ونوحد الوحدات، ثم نقارن نسبها. إذا اختلفت نسبة واحدة فلا يتحقق التشابه. في المجسمات العامة يجب أيضاً توافق الشكل والزوايا والتناظر.",
+      "example": "4،6،8 إلى 6،9،13: النسبة الثالثة تختلف."
+    },
+    {
+      "title": "نسب المساحات والحجوم",
+      "explanation": "في مجسمين متشابهين، تتغير كل مساحة متناظرة بمربع عامل القياس وكل حجم بمكعبه. تنطبق القاعدة كذلك على المساحة الخارجية والجانبية والقاعدية عند تناظر الشكل.",
+      "example": "نسبة أطوال 2:3 تعطي مساحات 4:9 وحجوماً 8:27."
+    },
+    {
+      "title": "إيجاد عامل القياس من المساحة أو الحجم",
+      "explanation": "نأخذ الجذر التربيعي الموجب لنسبة المساحة أو الجذر التكعيبي لنسبة الحجم، مع مراعاة اتجاه النسبة. نستخدم الناتج لإيجاد طول مجهول.",
+      "example": "حجمان 8:27 يعنيان أطوالاً 2:3."
+    },
+    {
+      "title": "تطبيقات النماذج والمجسمات المركبة",
+      "explanation": "وحد الوحدات أولاً. احسب مساحة السطح الخارجي دون أسطح الالتقاء الداخلية، أو حجم المجسم بجمع أحجام أجزائه غير المتداخلة. عند ثبوت التشابه استخدم قانون التربيع أو التكعيب.",
+      "example": "مجسم حجمه 84π ومقياسه 2 يعطي حجماً 672π."
+    },
+    {
+      "title": "التشابه والتبرير",
+      "explanation": "تشابه القاعدتين وحده لا يكفي لتشابه الهرمين. المقطع الموازي لقاعدة مخروط قائم ينتج مخروطاً مشابهاً عند الرأس. جميع الكرات ذات نصف قطر موجب متشابهة.",
+      "example": "ارتفاع صغير 5 يقابله ارتفاع كبير 15."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "topic": "تشابه المجسمات",
+      "prompt": "هرمان رباعيان قائمان منتظمان، الأبعاد المتناظرة (ضلع القاعدة، الارتفاع) للأول (10, 5) وللثاني (16, 8) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 8/5، 8/5",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 8/5"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "topic": "تشابه المجسمات",
+      "prompt": "منشوران مستطيلان، الأبعاد المتناظرة (الطول، العرض، الارتفاع) للأول (4, 6, 8) وللثاني (6, 9, 13) بالوحدة نفسها. صنف الزوج.",
+      "answer": "غير متشابهين",
+      "steps": [
+        "نسب الثاني إلى الأول: 3/2، 3/2، 13/8",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice",
+        "uae.g10.general.u15.l08.box_similarity"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "متشابهان غير متطابقين"
+      ]
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان دائريتان قائمتان إحداهما مدارة، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (3, 7) وللثاني (3, 7) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متطابقان",
+      "steps": [
+        "نسب الثاني إلى الأول: 1، 1",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 1"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متشابهان غير متطابقين",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "topic": "تشابه المجسمات",
+      "prompt": "مخروطان دائريان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 10) وللثاني (6, 15) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 3/2، 3/2",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 3/2"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "E2",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "topic": "تشابه المجسمات",
+      "prompt": "مخروطان متشابهان نصفا قطريهما 6 و9 سم. ما نسبة مساحة سطح الأول إلى الثاني؟",
+      "answer": "4:9",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 2:3.",
+        "نرفع النسبة للأس 2: 4:9."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.surface_area_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2:3",
+        "8:27"
+      ]
+    },
+    {
+      "id": "G2",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "topic": "تشابه المجسمات",
+      "prompt": "مساحتا سطح منشورين متشابهين 80 و180 سم². ما نسبة ارتفاع الأول إلى الثاني؟",
+      "answer": "2:3",
+      "steps": [
+        "نسبة المساحتين 4:9.",
+        "نأخذ الجذر التربيعي الموجب: 2:3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.length_from_area_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "4:9",
+        "8:27"
+      ]
+    },
+    {
+      "id": "E3",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان متشابهتان حجماهما 128π و432π سم³. ارتفاع الكبرى 15 سم. احسب ارتفاع الصغرى.",
+      "answer": "10 سم",
+      "steps": [
+        "نسبة الحجم 8:27.",
+        "نسبة الطول بالجذر التكعيبي 2:3.",
+        "15×2/3=10 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.length_from_volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "5 سم",
+        "12 سم"
+      ]
+    },
+    {
+      "id": "G3",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "topic": "تشابه المجسمات",
+      "prompt": "محيط الدائرة الكبرى لكرة كبيرة 24π سم، ونسبة مساحتها إلى كرة صغيرة 9:4. أوجد حجم الصغيرة بدلالة π.",
+      "answer": "2048π/3 سم³",
+      "steps": [
+        "نصف قطر الكبيرة 12 سم.",
+        "نسبة نصف القطر صغيرة:كبيرة=2:3؛ نصف قطر الصغيرة 8.",
+        "V=4π×8³/3=2048π/3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "512π سم³",
+        "2304π سم³"
+      ]
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "مخروطان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (3, 8) وللثاني (6, 16) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 2، 2",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 2"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "هرمان رباعيان قائمان منتظمان، الأبعاد المتناظرة (ضلع القاعدة، الارتفاع) للأول (9, 11) وللثاني (9, 11) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متطابقان",
+      "steps": [
+        "نسب الثاني إلى الأول: 1، 1",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 1"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متشابهان غير متطابقين",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان متشابهتان نصفا قطريهما 4 و10 سم. ما نسبة مساحة سطح الصغيرة إلى الكبيرة؟",
+      "answer": "4:25",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 2:5.",
+        "نرفع النسبة للأس 2: 4:25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.surface_area_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2:5",
+        "8:125"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "حجما كرتين 24 و192 سم³. ما نسبة نصف قطر الأولى إلى الثانية؟",
+      "answer": "1:2",
+      "steps": [
+        "نسبة الحجم 1:8.",
+        "الجذر التكعيبي الموجب 1:2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.length_from_volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "1:8",
+        "1:4"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "قطرا كرتين بنسبة صغيرة:كبيرة 3:5، وقطر الصغيرة 18 سم. أوجد حجم الكبيرة لأقرب عُشر.",
+      "answer": "14137.2 سم³",
+      "steps": [
+        "قطر الكبيرة 18×5/3=30؛ نصف القطر 15.",
+        "V=4π×15³/3=4500π≈14137.2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "4500 سم³",
+        "3534.3 سم³"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "منشوران مستطيلان، الأبعاد المتناظرة (الطول، العرض، الارتفاع) للأول (6, 9, 12) وللثاني (10, 15, 20) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 5/3، 5/3، 5/3",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 5/3"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice",
+        "uae.g10.general.u15.l08.box_similarity"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "مخروطان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 12) وللثاني (5, 12) بالوحدة نفسها. صنف الزوج.",
+      "answer": "غير متشابهين",
+      "steps": [
+        "نسب الثاني إلى الأول: 5/4، 1",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "متشابهان غير متطابقين"
+      ]
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان قائمتان قطر الأولى 12 سم وارتفاعها 16 سم، وقطر الثانية 12 سم وقطر مقطعها المحوري المستطيل 20 سم. صنفهما.",
+      "answer": "متطابقتان",
+      "steps": [
+        "ارتفاع الثانية=√(20²−12²)=16 سم.",
+        "القطران والارتفاعان متساويان، ومن ثم التطابق."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متشابهتان غير متطابقتين",
+        "غير متشابهتين"
+      ]
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "كرتان نصفا قطريهما 4.8 و6 سم. ما التصنيف ونسبة طول الأولى إلى الثانية؟",
+      "answer": "متشابهتان غير متطابقتين؛ 4:5",
+      "steps": [
+        "كل الكرات متشابهة.",
+        "4.8/6=4/5 وليس 1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقتان؛ 1:1",
+        "غير متشابهتين"
+      ]
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "هرمان متشابهان ارتفاعاهما المائلان 4 و10 سم. ما نسبة مساحة سطح الصغير إلى الكبير؟",
+      "answer": "4:25",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 2:5.",
+        "نرفع النسبة للأس 2: 4:25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.surface_area_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2:5",
+        "8:125"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان متشابهتان ارتفاعاهما 12 و18 م. ما نسبة حجم الصغيرة إلى الكبيرة؟",
+      "answer": "8:27",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 2:3.",
+        "نرفع النسبة للأس 3: 8:27."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2:3",
+        "4:9"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "مساحتا سطح كرتين بنسبة 9:49. ما نسبة حجميهما بالترتيب نفسه؟",
+      "answer": "27:343",
+      "steps": [
+        "نسبة الطول √(9/49)=3/7.",
+        "نسبة الحجم (3/7)³=27/343."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.length_from_area_ratio",
+        "uae.g10.general.u15.l08.volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "9:49",
+        "3:7"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "حجما منشورين متشابهين بنسبة 8:125. ما نسبة ارتفاعيهما؟",
+      "answer": "2:5",
+      "steps": [
+        "الجذر التكعيبي 8/125 يساوي 2/5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.length_from_volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "8:125",
+        "4:25"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "topic": "تشابه المجسمات",
+      "prompt": "منشوران متشابهان ارتفاعاهما 6 و9 م. حجم الأول 240 م³. ما حجم الثاني؟",
+      "answer": "810 م³",
+      "steps": [
+        "عامل القياس 9/6=3/2.",
+        "V₂=240×(3/2)³=810."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_scaled",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "360 م³",
+        "540 م³"
+      ]
+    },
+    {
+      "id": "Q15a",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "علبتان أسطوانيتان متشابهتان؛ نصفا قطريهما 3 و4.5 سم. ما عامل القياس من الصغيرة إلى الكبيرة؟",
+      "answer": "3/2",
+      "steps": [
+        "4.5÷3=1.5=3/2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2/3",
+        "9/4"
+      ]
+    },
+    {
+      "id": "Q15b",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "علبتان أسطوانيتان متشابهتان؛ الصغيرة نصف قطرها 3 سم وارتفاعها 4 سم، والكبيرة نصف قطرها 4.5 سم. حجم الكبيرة لأقرب عُشر؟",
+      "answer": "381.7 سم³",
+      "steps": [
+        "عامل القياس 1.5؛ ارتفاع الكبيرة 6.",
+        "V=π×4.5²×6=121.5π≈381.7."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_scaled",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "169.6 سم³",
+        "113.1 سم³"
+      ]
+    },
+    {
+      "id": "Q16a",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "حقيبتان منشوران مستطيلان متشابهان، طولاهما 40 و60 سم. ما عامل القياس إلى الكبيرة؟",
+      "answer": "3/2",
+      "steps": [
+        "60/40=3/2."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2/3",
+        "27/8"
+      ]
+    },
+    {
+      "id": "Q16b",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "أبعاد حقيبة 40×30×20 سم. حقيبة مشابهة طولها 60 سم. أوجد حجم الثانية.",
+      "answer": "81000 سم³",
+      "steps": [
+        "الأبعاد الجديدة 60×45×30.",
+        "V=81000؛ أو 24000×(3/2)³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_scaled",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "36000 سم³",
+        "54000 سم³"
+      ]
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "مجسم منحوت طوله 8 م يمثل جسماً طوله 50 سم. أوجد نسبة طول المنحوتة إلى الجسم.",
+      "answer": "16:1",
+      "steps": [
+        "8 م=800 سم.",
+        "800:50=16:1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "8:50",
+        "1:16"
+      ]
+    },
+    {
+      "id": "Q18a",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "هرمان متطابقان قاعدتاهما مثلثان قائمان ضلعاهما القائمان 6 و8 سم. ما محيط قاعدة الأول؟",
+      "answer": "24 سم",
+      "steps": [
+        "الوتر √(36+64)=10.",
+        "المحيط 6+8+10=24."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "14 سم",
+        "48 سم"
+      ]
+    },
+    {
+      "id": "Q18b",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "هرمان متطابقان قاعدتاهما مثلثان قائمان ضلعاهما القائمان 6 و8 سم. ما مساحة قاعدة الثاني؟",
+      "answer": "24 سم²",
+      "steps": [
+        "التطابق ينقل الأبعاد.",
+        "A=6×8/2=24."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "48 سم²",
+        "14 سم²"
+      ]
+    },
+    {
+      "id": "Q18c",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "هرمان متطابقان قاعدتاهما مثلثان قائمان ضلعاهما القائمان 6 و8 سم. ارتفاع الأول العمودي 9 سم. حجم الثاني؟",
+      "answer": "72 سم³",
+      "steps": [
+        "ارتفاع الثاني 9؛ مساحة القاعدة 24.",
+        "V=24×9/3=72."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "216 سم³",
+        "144 سم³"
+      ]
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "منشوران مستطيلان متطابقان؛ حجم الأول 96 سم³ وعرضه 4 سم وعمقه 3 سم. ارتفاع الثاني؟",
+      "answer": "8 سم",
+      "steps": [
+        "96÷(4×3)=8.",
+        "بالتطابق الارتفاعان متساويان."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "12 سم",
+        "24 سم"
+      ]
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "مجسم كبير من منشور مربع ضلع قاعدته 12 سم وارتفاعه 8 سم وسقف هرمي منتظم ارتفاعه المائل 10 سم. مجسم مشابه ضلع قاعدته 9 سم. احسب مساحة سطح الصغير الخارجية بما فيها القاعدة السفلى.",
+      "answer": "432 سم²",
+      "steps": [
+        "مساحة الكبير الخارجية 12²+4×12×8+4×12×10/2=768.",
+        "عامل القياس 9/12=3/4.",
+        "768×(3/4)²=432. لا نعد سطح التقاء الجزأين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.surface_area_scaled",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "576 سم²",
+        "513 سم²"
+      ]
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "مجسم صغير من أسطوانة نصف قطرها 3 سم وارتفاعها 8 سم ومخروط فوقها بالقاعدة نفسها ارتفاعه 4 سم. مجسم مشابه قطر قاعدته 12 سم. أوجد حجم الكبير.",
+      "answer": "672π سم³",
+      "steps": [
+        "حجم الصغير=π×9×8+π×9×4/3=84π.",
+        "قطر الصغير 6؛ عامل القياس 2.",
+        "V الكبير=84π×8=672π."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_scaled",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "168π سم³",
+        "336π سم³"
+      ]
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "topic": "تشابه المجسمات",
+      "prompt": "ارتفاع أسطوانة 25.4 سم وحجمها 500π سم³. ارتفاع أسطوانة مشابهة 8 بوصات. إذا كانت البوصة 2.54 سم، أوجد حجم الثانية.",
+      "answer": "256π سم³",
+      "steps": [
+        "8×2.54=20.32 سم.",
+        "عامل القياس 20.32/25.4=4/5.",
+        "500π×(4/5)³=256π."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_scaled",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "400π سم³",
+        "320π سم³"
+      ]
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تشابه المجسمات",
+      "prompt": "نصف قطر كرة أولى قدمان، وحجم كرة ثانية 0.036π م³. إذا كان 1 قدم=12 بوصة و1 بوصة=2.54 سم، ما عامل القياس من الأولى إلى الثانية لأربع منازل؟",
+      "answer": "0.4921",
+      "steps": [
+        "نصف قطر الأولى 2×12×2.54/100=0.6096 م.",
+        "r₂³=3×0.036/4=0.027، ومن ثم r₂=0.3 م.",
+        "0.3/0.6096≈0.4921."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2.0320",
+        "0.2440"
+      ]
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "جذور وحجم المخروط",
+      "prompt": "مخروطان قائمان متشابهان، ارتفاع كل منهما ثلاثة أمثال نصف قطره. حجماهما 20π و216π سم³. أوجد نصفي القطر والارتفاعين.",
+      "answer": "r₁=∛20، h₁=3∛20، r₂=6، h₂=18 سم",
+      "steps": [
+        "V=πr²(3r)/3=πr³.",
+        "نأخذ الجذر التكعيبي للحجم مقسوماً على π.",
+        "نضرب كل نصف قطر في 3 للحصول على الارتفاع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تشابه المجسمات",
+      "prompt": "خيمتان على هيئة نصفي كرتين متشابهتين، نسبة مساحة أرضيتيهما صغيرة:كبيرة 16:25. قطر الصغيرة 8 م. أوجد حجم الكبيرة لأقرب عُشر.",
+      "answer": "261.8 م³",
+      "steps": [
+        "نسبة الأقطار 4:5؛ قطر الكبيرة 10 ونصف قطرها 5.",
+        "حجم نصف الكرة 2πr³/3=250π/3≈261.8."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "523.6 م³",
+        "209.4 م³"
+      ]
+    },
+    {
+      "id": "Q26a",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان متشابهتان بنسبة ارتفاع صغيرة:كبيرة 2:3. قطر الصغيرة 8 سم، والمساحة الجانبية للكبيرة 144π سم². أوجد ارتفاع الكبيرة.",
+      "answer": "12 سم",
+      "steps": [
+        "نصف قطر الكبيرة 4×3/2=6.",
+        "144π=2π×6×h؛ h=12."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "8 سم",
+        "24 سم"
+      ]
+    },
+    {
+      "id": "Q26b",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "إنشاء هندسي",
+      "prompt": "ارسم أسطوانتين متشابهتين صغيرتهما قطرها 8 وارتفاعها 8 سم، بنسبة أبعاد صغيرة:كبيرة 2:3. علّم الأبعاد المتناظرة.",
+      "answer": "الصغيرة d=8,h=8؛ الكبيرة d=12,h=12 سم.",
+      "steps": [
+        "ارسم مقطعين محوريين أو مجسمين بأسطح منحنية.",
+        "علّم القطر والارتفاع لكليهما وتحقق من النسبة 2:3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26c",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان متشابهتان ارتفاعاهما بنسبة صغيرة:كبيرة 2:3. ما نسبة حجم الكبيرة إلى الصغيرة؟",
+      "answer": "27:8",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 3:2.",
+        "نرفع النسبة للأس 3: 27:8."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "3:2",
+        "9:4"
+      ]
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانة X قطرها 16 سم وارتفاعها 10 سم. أسطوانة Y مشابهة ونصف قطرها 20 سم. أوجد ارتفاع Y وصحح من قارن 16 مباشرة مع 20.",
+      "answer": "25 سم",
+      "steps": [
+        "نصف قطر X=8.",
+        "عامل القياس 20/8=5/2.",
+        "hY=10×5/2=25. يجب مقارنة نصف قطر بنصف قطر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "12.5 سم",
+        "10 سم"
+      ]
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تشابه المجسمات",
+      "prompt": "حجما A وB بنسبة 2:3. A وC متشابهان بنسبة طول A:C=1:2، وB وD متشابهان بنسبة طول B:D=1:3. أوجد نسبة حجمي C:D.",
+      "answer": "16:81",
+      "steps": [
+        "V_C=8V_A، وV_D=27V_B.",
+        "8×2 : 27×3 =16:81."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "4:9",
+        "8:27"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تبرير النسب",
+      "prompt": "منشوران متشابهان ارتفاعاهما 10 و15 سم. اشرح العلاقة بين نسب ارتفاعيهما ومساحتي سطحيهما وحجميهما.",
+      "answer": "الطول 2:3؛ المساحة 4:9؛ الحجم 8:27.",
+      "steps": [
+        "المساحة حاصل ضرب بعدين فترتفع النسبة للتربيع.",
+        "الحجم حاصل ضرب ثلاثة أبعاد فترتفع النسبة للتكعيب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "مثال مضاد",
+      "prompt": "صف هرمين مثلثين قائمين غير متشابهين مع قاعدتين متشابهتين.",
+      "answer": "مثلاً قاعدتان مثلثتان قائمتان بأضلاع 3،4،5 و6،8،10، وارتفاعان عموديان 5 و7 سم فوق مركزَي القاعدتين.",
+      "steps": [
+        "نسبة أضلاع القاعدة الثانية إلى الأولى 2.",
+        "نسبة الارتفاع 7/5 لا تساوي 2، فلا يتشابهان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "تشابه المجسمات",
+      "prompt": "مستوى موازٍ لقاعدة مخروط قائم يقطع مخروطاً صغيراً عند الرأس حجمه 1/27 من الحجم الأصلي. ارتفاع الصغير 5 سم. أوجد ارتفاع الأصلي.",
+      "answer": "15 سم",
+      "steps": [
+        "المخروطان متشابهان لتوازي القاعدتين.",
+        "نسبة الطول صغير:أصلي=∛(1/27)=1/3.",
+        "ارتفاع الأصلي 5×3=15."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.length_from_volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "135 سم",
+        "10 سم"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "topic": "برهان",
+      "prompt": "فسر لماذا تتشابه جميع الكرات ذات أنصاف الأقطار الموجبة.",
+      "answer": "بعد نقل المركزين إلى نقطة واحدة، التحويل بمقياس r₂/r₁ يطابق نقاط الكرة الأولى مع الثانية.",
+      "steps": [
+        "لكل نقطة تبعد r₁ عن المركز، صورتها تبعد r₂.",
+        "التحويل يحفظ الشكل ويضرب جميع الأطوال بالمقياس نفسه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "تشابه المجسمات",
+      "prompt": "نصفا قطر كرتين 3 و8 سم. أوجد نسبة مساحة سطح الأولى إلى الثانية.",
+      "answer": "9:64",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 3:8.",
+        "نرفع النسبة للأس 2: 9:64."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.surface_area_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "3:8",
+        "27:512"
+      ]
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان متشابهتان نصفا قطريهما 3 و9 سم وارتفاعاهما 4 و12 سم. ما عامل القياس من الأولى إلى الثانية؟",
+      "answer": "3",
+      "steps": [
+        "9/3=12/4=3."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "1/3",
+        "9"
+      ]
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "في شبكة إحداثيات، أوجد المسافة بين (−2،−1) و(4،7).",
+      "answer": "10",
+      "steps": [
+        "√(6²+8²)=10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "حل المعادلة (x+1)/2=(x+1)²/8.",
+      "answer": "x=−1 أو x=3",
+      "steps": [
+        "4(x+1)=(x+1)².",
+        "(x+1)(x−3)=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "صنف تقاطع سطح كرة مع يمر المستوى بمركز الكرة إلى دائرة عظمى أو صغرى.",
+      "answer": "دائرة عظمى",
+      "steps": [
+        "الدائرة العظمى ناتجة عن مستوى يمر بالمركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "صنف تقاطع سطح كرة مع مستوى يوازي مستوى الاستواء ولا يمر بالمركز إلى دائرة عظمى أو صغرى.",
+      "answer": "دائرة صغرى",
+      "steps": [
+        "الدائرة العظمى ناتجة عن مستوى يمر بالمركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "صنف تقاطع سطح كرة مع مستوى مائل يمر بمركز الكرة إلى دائرة عظمى أو صغرى.",
+      "answer": "دائرة عظمى",
+      "steps": [
+        "الدائرة العظمى ناتجة عن مستوى يمر بالمركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q40a",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "كرة قطرها 12 م. أوجد حجمها لأقرب متر مكعب.",
+      "answer": "905 م³",
+      "steps": [
+        "r=6؛ V=288π≈904.78."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q40b",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "كرة قطرها 6 سم. أوجد حجمها لأقرب عُشر.",
+      "answer": "113.1 سم³",
+      "steps": [
+        "r=3؛ V=36π≈113.1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q40c",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "تشابه المجسمات",
+      "prompt": "قطر مجسم كروي 12 م، وقطر كرة نموذجية 6 سم. ما نسبة طول المجسم إلى النموذج؟",
+      "answer": "200:1",
+      "steps": [
+        "12 م=1200 سم.",
+        "1200:6=200:1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2:1",
+        "1:200"
+      ]
+    },
+    {
+      "id": "Q40d",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "تشابه المجسمات",
+      "prompt": "عامل القياس من كرة نموذجية إلى مجسم كروي 200. ما نسبة حجم المجسم إلى النموذج؟",
+      "answer": "8000000:1",
+      "steps": [
+        "200³=8000000."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "40000:1",
+        "200:1"
+      ]
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "قاطعان من نقطة خارج دائرة؛ طول الجزء الخارجي للأول x والداخلي x+4، والخارجي للثاني 4 والداخلي x+4. أوجد x.",
+      "answer": "4",
+      "steps": [
+        "x(2x+4)=4(x+8).",
+        "2x²=32، والطول موجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "قاطعان من نقطة خارج دائرة؛ الخارجي x والداخلي 5، والآخر خارجه 2 وداخله 10. أوجد x.",
+      "answer": "3",
+      "steps": [
+        "x(x+5)=2(12)=24.",
+        "(x−3)(x+8)=0؛ x موجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "مماس طوله x وقاطع خارجه 4 وداخله 5 من نقطة واحدة خارج دائرة. أوجد x.",
+      "answer": "6",
+      "steps": [
+        "x²=4(4+5)=36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "قرب 7/12 إلى أقرب جزء من مئة.",
+      "answer": "0.58",
+      "steps": [
+        "اقسم البسط على المقام ثم قرب إلى منزلتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "قرب 13/45 إلى أقرب جزء من مئة.",
+      "answer": "0.29",
+      "steps": [
+        "اقسم البسط على المقام ثم قرب إلى منزلتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "قرب 9/74 إلى أقرب جزء من مئة.",
+      "answer": "0.12",
+      "steps": [
+        "اقسم البسط على المقام ثم قرب إلى منزلتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "مراجعة تراكمية",
+      "prompt": "قرب 41/43 إلى أقرب جزء من مئة.",
+      "answer": "0.95",
+      "steps": [
+        "اقسم البسط على المقام ثم قرب إلى منزلتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "RTERM2",
+      "physicalPage": 148,
+      "printedPage": 135,
+      "topic": "تشابه المجسمات",
+      "prompt": "هل يلزم أن يكون للمجسمين المتشابهين الحجم نفسه؟",
+      "answer": "لا؛ يتساوى الحجم فقط عندما يكون عامل القياس 1.",
+      "steps": [
+        "التشابه يحفظ الشكل ونسب الأبعاد.",
+        "الحجم يتغير بمكعب المقياس."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم دائماً",
+        "لا يمكن أن يتساوى الحجم أبداً"
+      ]
+    },
+    {
+      "id": "R8a",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان قائمتان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 9) وللثاني (4, 9) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متطابقان",
+      "steps": [
+        "نسب الثاني إلى الأول: 1، 1",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 1"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متشابهان غير متطابقين",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "R8b",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "topic": "تشابه المجسمات",
+      "prompt": "مكعبان، الأبعاد المتناظرة (طول الحرف) للأول (5,) وللثاني (8,) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 8/5",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 8/5"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "R38",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "topic": "تشابه المجسمات",
+      "prompt": "مكعبان، الأبعاد المتناظرة (طول الحرف) للأول (3,) وللثاني (6,) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 2",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 2"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "R39",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان قائمتان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (5, 8) وللثاني (5, 8) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متطابقان",
+      "steps": [
+        "نسب الثاني إلى الأول: 1، 1",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 1"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متشابهان غير متطابقين",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "R40",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "topic": "تشابه المجسمات",
+      "prompt": "منشوران مثلثيان قائمان، القاعدتان متشابهتان بنسبة أطوال 2:3، وطولا المنشورين 8 و15 سم. صنفهما.",
+      "answer": "غير متشابهين",
+      "steps": [
+        "نسبة القواعد 2:3.",
+        "نسبة طولي المنشورين 8:15 لا تساويها."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "متشابهان غير متطابقين"
+      ]
+    },
+    {
+      "id": "R41",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "topic": "تشابه المجسمات",
+      "prompt": "منشوران مستطيلان، الأبعاد المتناظرة (الطول، العرض، الارتفاع) للأول (3, 4, 5) وللثاني (6, 8, 11) بالوحدة نفسها. صنف الزوج.",
+      "answer": "غير متشابهين",
+      "steps": [
+        "نسب الثاني إلى الأول: 2، 2، 11/5",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice",
+        "uae.g10.general.u15.l08.box_similarity"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "متشابهان غير متطابقين"
+      ]
+    },
+    {
+      "id": "R42",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "topic": "تشابه المجسمات",
+      "prompt": "مقياس طول نموذج إلى الجسم الحقيقي 1:50، وطول النموذج 24 سم. ما طول الحقيقي بالمتر؟",
+      "answer": "12 م",
+      "steps": [
+        "24×50=1200 سم=12 م."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.scale_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "1.2 م",
+        "120 م"
+      ]
+    },
+    {
+      "id": "T16",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "تشابه المجسمات",
+      "prompt": "مكعبان، الأبعاد المتناظرة (طول الحرف) للأول (7,) وللثاني (11,) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 11/7",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 11/7"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "T17",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "تشابه المجسمات",
+      "prompt": "أسطوانتان متشابهتان ارتفاعاهما 12 و36 سم. ما نسبة حجم الكبيرة إلى الصغيرة؟",
+      "answer": "27:1",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 3:1.",
+        "نرفع النسبة للأس 3: 27:1."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "3:1",
+        "9:1"
+      ]
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "تشابه المجسمات",
+      "prompt": "مخروطان قائمان، الأبعاد المتناظرة (نصف القطر، الارتفاع) للأول (4, 9) وللثاني (8, 18) بالوحدة نفسها. صنف الزوج.",
+      "answer": "متشابهان غير متطابقين",
+      "steps": [
+        "نسب الثاني إلى الأول: 2، 2",
+        "التطابق يتطلب أن تكون جميع النسب 1؛ والتشابه يتطلب نسبة خطية ثابتة.",
+        "عامل القياس من الأول إلى الثاني: 2"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l08.solid_classification",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "متطابقان",
+        "غير متشابهين"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "تشابه المجسمات",
+      "prompt": "مجسمان متشابهان بنسبة أطوال الأول:الثاني 3:7. ما نسبة مساحتي سطحيهما؟",
+      "answer": "9:49",
+      "steps": [
+        "نسبة الأطوال في الاتجاه المطلوب: 3:7.",
+        "نرفع النسبة للأس 2: 9:49."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.surface_area_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "3:7",
+        "27:343"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "topic": "تشابه المجسمات",
+      "prompt": "حجما مجسمين متشابهين بنسبة صغير:كبير 27:64. طول الكبير 20 سم. ما الطول المتناظر في الصغير؟",
+      "answer": "15 سم",
+      "steps": [
+        "الجذر التكعيبي يعطي نسبة الطول 3:4.",
+        "20×3/4=15."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l08.length_from_volume_ratio",
+        "uae.g11.unified.u12.l08.solid_similarity_context_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "8.44 سم",
+        "26.67 سم"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 142,
+      "printedPage": 129,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 143,
+      "printedPage": 130,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 144,
+      "printedPage": 131,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q15a",
+      "group": "Q15a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q15b",
+      "group": "Q15b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q16a",
+      "group": "Q16a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q16b",
+      "group": "Q16b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q18a",
+      "group": "Q18a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q18b",
+      "group": "Q18b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q18c",
+      "group": "Q18c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 145,
+      "printedPage": 132,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q26a",
+      "group": "Q26a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q26b",
+      "group": "Q26b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q26c",
+      "group": "Q26c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 146,
+      "printedPage": 133,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q40a",
+      "group": "Q40a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q40b",
+      "group": "Q40b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q40c",
+      "group": "Q40c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q40d",
+      "group": "Q40d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 148,
+      "printedPage": 135,
+      "item": "RTERM2",
+      "group": "RTERM2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "item": "R8a",
+      "group": "R8a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "item": "R8b",
+      "group": "R8b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "item": "R38",
+      "group": "R38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "item": "R39",
+      "group": "R39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "item": "R40",
+      "group": "R40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "item": "R41",
+      "group": "R41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 151,
+      "printedPage": 138,
+      "item": "R42",
+      "group": "R42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "T16",
+      "group": "T16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "T17",
+      "group": "T17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 147,
+      "printedPage": 134,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1a — هرمان متشابهان",
+      "expected": "مقطعان يبينان نسبة ضلع القاعدة والارتفاع 5:8.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E1b — منشوران غير متشابهين",
+      "expected": "إسقاط تخطيطي لمنشورين؛ 4،6،8 و6،9،13 هي الأبعاد المذكورة في المثال.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "G1A — تطابق الأسطوانتين",
+      "expected": "مقطعان محوريان متطابقان، نصف القطر 3 والارتفاع 7.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G1B — مخروطان متشابهان",
+      "expected": "مقطعان محوريان بنصف قطر 4 و6 وارتفاع 10 و15.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "نسب مكعبين",
+      "expected": "إسقاط مكعبين طول حرفيهما 2 و3؛ المساحة 4:9 والحجم 8:27.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q8 — قطر المقطع المحوري",
+      "expected": "مستطيل قطره 20 وعرضه 12 وارتفاعه 16.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q18 — القاعدة المثلثة",
+      "expected": "مثلث قائم ضلعاه 6 و8 ووتره 10.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q20 — المجسم المركب",
+      "expected": "مقطع منشور وسقف هرمي؛ ضلع القاعدة 12، وارتفاع المنشور 8 والارتفاع المائل للسقف 10.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q21 — أسطوانة ومخروط",
+      "expected": "مقطع محوري للجزء الأسطواني نصف قطره 3 وارتفاعه 8، والمخروط ارتفاعه 4.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q26b — رسم الأسطوانتين",
+      "expected": "مقاطع بالأقطار والارتفاعات 8 و12، نسبة 2:3.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q31 — مستوى موازٍ للقاعدة",
+      "expected": "مقطع مخروط ارتفاعه 15؛ الجزء عند الرأس ارتفاعه 5.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-081-T1-141-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 141,
+        "printedPage": 128
+      },
+      "expectedMathematics": "تشابه المجسمات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-081-T1-141-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 141,
+        "printedPage": 128
+      },
+      "expectedMathematics": "التطابق",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-081-T1-142-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 142,
+        "printedPage": 129
+      },
+      "expectedMathematics": "تصنيف الأزواج",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-081-T1-142-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 142,
+        "printedPage": 129
+      },
+      "expectedMathematics": "نسب المساحات والحجوم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-081-T1-143-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 143,
+        "printedPage": 130
+      },
+      "expectedMathematics": "إيجاد عامل القياس من المساحة أو الحجم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-081-T1-145-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 145,
+        "printedPage": 132
+      },
+      "expectedMathematics": "تطبيقات النماذج والمجسمات المركبة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-081-T1-146-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 146,
+        "printedPage": 133
+      },
+      "expectedMathematics": "التشابه والتبرير",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:2-8 (ص PDF 141)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index T1 PDF141, direct visual review PDF141–147."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable in prior source inventory; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l08-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "09ad6a64e17b8119e22f8d889ade27c66a32249d7f2ee8382efdcaa11b7664cc",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

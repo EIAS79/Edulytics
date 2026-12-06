@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G3",
+      "file": "03 عام.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+      "sha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+      "edition": "2019–2020",
+      "start": 117,
+      "count": 10,
+      "printedStart": 674,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW_117_126_163_165_169_172"
+    },
+    {
+      "book": "G5",
+      "file": "الوحده 10 عام.pdf",
+      "location": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+      "sha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+      "edition": "edition pending cover review",
+      "start": 29,
+      "count": 9,
+      "printedStart": 722,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW_29_37_76_80_83; DISTINCT_MIXED_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run written Stage D tests for Arabic/native canonical parity, exact grading, visuals, fallback and learner flows.",
+    "Independent Stage D source-level verification; no independently certified source parity percentage.",
+    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-054",
+  "stageA": "DIRECT_G3_G5_BODY_AND_RELATED_REVIEW_LOCATORS_RECONCILED",
+  "stageB": "MISSING_ARABIC_CONTENT_AUTHORED; REUSED_EXISTING_REVIEW; NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "8_CANDIDATE_FAMILIES; 140_BOUNDED_COMPANIONS; 14_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 1,
+    "sourceParentLocationsRecorded": 148,
+    "sourceLearningActionsRecorded": 154,
+    "candidateExactCompanionActions": 140,
+    "explicitTeacherReviewActions": 14,
+    "nativeWorkedExamples": 77,
+    "nativeVisualEntries": 78,
+    "reusedExternalGroups": 0,
+    "instructionalConceptCrosswalkEntries": 14,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "G3 PDF117–126 and G5 PDF29–37 directly inspected; all Q1–48, guided items and regular polygon lab represented, G3 p126 duplicate. Mixed review Q49–69 retained as cross-lesson scope with edition-specific differences, not misclassified as sine-rule tasks. Study guide G3 165/G5 76 and G3 test 169/172 and G5 test 80/83 inspected; nine-book inventory retained.",
+  "firstIncompleteLessonOrdinal": 55,
+  "nextEligibleLessonOrdinal": 55,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l06-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-source-evidence.md",
+    "canonicalBodySha256": "c815f4303de6fbe6176e37633e37d539b57db59c9793444ec0515d67cc3c3948",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson054SineRuleTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-04T08:22:34.160229+00:00",
+  "endUtc": "2026-12-04T08:22:34.321180+00:00",
+  "timingNote": "Authoring script start/end only; local source reading preceded script."
+}

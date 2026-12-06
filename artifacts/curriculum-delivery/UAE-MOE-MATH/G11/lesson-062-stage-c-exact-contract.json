@@ -1,0 +1,989 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:07",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u09.l07.principal_exact_pair",
+    "uae.g11.unified.u09.l07.principal_composition",
+    "uae.g11.unified.u09.l07.cross_inverse_composition",
+    "uae.g11.unified.u09.l07.symbolic_inverse_composition",
+    "uae.g11.unified.u09.l07.inverse_graph_profile",
+    "uae.g11.unified.u09.l07.viewing_angle_context",
+    "uae.g11.unified.u09.l07.reciprocal_solution_set",
+    "uae.g11.unified.u09.l07.inverse_identity",
+    "uae.g11.unified.u09.l07.inverse_compound_angle",
+    "uae.g11.unified.u09.l07.review_score_threshold",
+    "uae.g11.unified.u09.l07.composition_domain_range"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u09.l07.principal_exact_pair",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-218-E1a-ACTION-1",
+        "G11-062-M4-218-E1a-ACTION-1",
+        "G11-062-M1-218-E1b-ACTION-1",
+        "G11-062-M4-218-E1b-ACTION-1",
+        "G11-062-M1-218-E1c-ACTION-1",
+        "G11-062-M4-218-E1c-ACTION-1",
+        "G11-062-M1-218-G1a-ACTION-1",
+        "G11-062-M4-218-G1a-ACTION-1",
+        "G11-062-M1-218-G1b-ACTION-1",
+        "G11-062-M4-218-G1b-ACTION-1",
+        "G11-062-M1-218-G1c-ACTION-1",
+        "G11-062-M4-218-G1c-ACTION-1",
+        "G11-062-M1-219-E2a-ACTION-1",
+        "G11-062-M4-219-E2a-ACTION-1",
+        "G11-062-M1-219-E2b-ACTION-1",
+        "G11-062-M4-219-E2b-ACTION-1",
+        "G11-062-M1-219-E2c-ACTION-1",
+        "G11-062-M4-219-E2c-ACTION-1",
+        "G11-062-M1-219-G2a-ACTION-1",
+        "G11-062-M4-219-G2a-ACTION-1",
+        "G11-062-M1-219-G2b-ACTION-1",
+        "G11-062-M4-219-G2b-ACTION-1",
+        "G11-062-M1-219-G2c-ACTION-1",
+        "G11-062-M4-219-G2c-ACTION-1",
+        "G11-062-M1-220-E3a-ACTION-1",
+        "G11-062-M4-220-E3a-ACTION-1",
+        "G11-062-M1-220-E3b-ACTION-1",
+        "G11-062-M4-220-E3b-ACTION-1",
+        "G11-062-M1-220-G3a-ACTION-1",
+        "G11-062-M4-220-G3a-ACTION-1",
+        "G11-062-M1-220-G3b-ACTION-1",
+        "G11-062-M4-220-G3b-ACTION-1",
+        "G11-062-M1-224-G7a-ACTION-1",
+        "G11-062-M4-224-G7a-ACTION-1",
+        "G11-062-M1-225-Q1-ACTION-1",
+        "G11-062-M4-225-Q1-ACTION-1",
+        "G11-062-M1-225-Q2-ACTION-1",
+        "G11-062-M4-225-Q2-ACTION-1",
+        "G11-062-M1-225-Q3-ACTION-1",
+        "G11-062-M4-225-Q3-ACTION-1",
+        "G11-062-M1-225-Q4-ACTION-1",
+        "G11-062-M4-225-Q4-ACTION-1",
+        "G11-062-M1-225-Q5-ACTION-1",
+        "G11-062-M4-225-Q5-ACTION-1",
+        "G11-062-M1-225-Q6-ACTION-1",
+        "G11-062-M4-225-Q6-ACTION-1",
+        "G11-062-M1-225-Q7-ACTION-1",
+        "G11-062-M4-225-Q7-ACTION-1",
+        "G11-062-M1-225-Q8-ACTION-1",
+        "G11-062-M4-225-Q8-ACTION-1",
+        "G11-062-M1-225-Q9-ACTION-1",
+        "G11-062-M4-225-Q9-ACTION-1",
+        "G11-062-M1-225-Q10-ACTION-1",
+        "G11-062-M4-225-Q10-ACTION-1",
+        "G11-062-M1-225-Q11-ACTION-1",
+        "G11-062-M4-225-Q11-ACTION-1",
+        "G11-062-M1-225-Q12-ACTION-1",
+        "G11-062-M4-225-Q12-ACTION-1",
+        "G11-062-M1-225-Q13-ACTION-1",
+        "G11-062-M4-225-Q13-ACTION-1",
+        "G11-062-M1-225-Q14-ACTION-1",
+        "G11-062-M4-225-Q14-ACTION-1",
+        "G11-062-M1-225-Q36-ACTION-1",
+        "G11-062-M4-225-Q36-ACTION-1",
+        "G11-062-G3-158-E1a-ACTION-1",
+        "G11-062-G5-69-E1a-ACTION-1",
+        "G11-062-G3-158-E1b-ACTION-1",
+        "G11-062-G5-69-E1b-ACTION-1",
+        "G11-062-G3-158-G1a-ACTION-1",
+        "G11-062-G5-69-G1a-ACTION-1",
+        "G11-062-G3-158-G1b-ACTION-1",
+        "G11-062-G5-69-G1b-ACTION-1",
+        "G11-062-G3-160-Q1-ACTION-1",
+        "G11-062-G5-71-Q1-ACTION-1",
+        "G11-062-G3-160-Q2-ACTION-1",
+        "G11-062-G5-71-Q2-ACTION-1",
+        "G11-062-G3-160-Q3-ACTION-1",
+        "G11-062-G5-71-Q3-ACTION-1",
+        "G11-062-G3-160-Q12-ACTION-1",
+        "G11-062-G5-71-Q12-ACTION-1",
+        "G11-062-G3-160-Q13-ACTION-1",
+        "G11-062-G5-71-Q13-ACTION-1",
+        "G11-062-G3-160-Q14-ACTION-1",
+        "G11-062-G5-71-Q14-ACTION-1",
+        "G11-062-G3-160-Q15-ACTION-1",
+        "G11-062-G5-71-Q15-ACTION-1",
+        "G11-062-G3-160-Q16-ACTION-1",
+        "G11-062-G5-71-Q16-ACTION-1",
+        "G11-062-G3-160-Q17-ACTION-1",
+        "G11-062-G5-71-Q17-ACTION-1",
+        "G11-062-M1-232-REV-Q53-ACTION-1",
+        "G11-062-M4-232-REV-Q53-ACTION-1",
+        "G11-062-M1-232-REV-Q54-ACTION-1",
+        "G11-062-M4-232-REV-Q54-ACTION-1",
+        "G11-062-M1-232-REV-Q55-ACTION-1",
+        "G11-062-M4-232-REV-Q55-ACTION-1",
+        "G11-062-M1-232-REV-Q56-ACTION-1",
+        "G11-062-M4-232-REV-Q56-ACTION-1",
+        "G11-062-M1-232-REV-Q57-ACTION-1",
+        "G11-062-M4-232-REV-Q57-ACTION-1",
+        "G11-062-M1-232-REV-Q58-ACTION-1",
+        "G11-062-M4-232-REV-Q58-ACTION-1",
+        "G11-062-M1-232-REV-E6-ACTION-1",
+        "G11-062-M4-232-REV-E6-ACTION-1",
+        "G11-062-M1-234-TEST-Q19-ACTION-1",
+        "G11-062-M4-234-TEST-Q19-ACTION-1",
+        "G11-062-M1-234-TEST-Q20-ACTION-1",
+        "G11-062-M4-234-TEST-Q20-ACTION-1",
+        "G11-062-G3-168-REV-E12-ACTION-1",
+        "G11-062-G5-79-REV-E12-ACTION-1",
+        "G11-062-G3-168-REV-Q59-ACTION-1",
+        "G11-062-G5-79-REV-Q59-ACTION-1",
+        "G11-062-G3-168-REV-Q60-ACTION-1",
+        "G11-062-G5-79-REV-Q60-ACTION-1",
+        "G11-062-G3-168-REV-Q61-ACTION-1",
+        "G11-062-G5-79-REV-Q61-ACTION-1",
+        "G11-062-G3-168-REV-Q62-ACTION-1",
+        "G11-062-G5-79-REV-Q62-ACTION-1",
+        "G11-062-G3-168-REV-Q63-ACTION-1",
+        "G11-062-G5-79-REV-Q63-ACTION-1",
+        "G11-062-G3-168-REV-Q64-ACTION-1",
+        "G11-062-G5-79-REV-Q64-ACTION-1",
+        "G11-062-G3-169-TEST-Q15-ACTION-1",
+        "G11-062-G5-80-TEST-Q15-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.principal_composition",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-223-E6b-ACTION-1",
+        "G11-062-M4-223-E6b-ACTION-1",
+        "G11-062-M1-223-E6c-ACTION-1",
+        "G11-062-M4-223-E6c-ACTION-1",
+        "G11-062-M1-223-G6b-ACTION-1",
+        "G11-062-M4-223-G6b-ACTION-1",
+        "G11-062-M1-223-G6c-ACTION-1",
+        "G11-062-M4-223-G6c-ACTION-1",
+        "G11-062-M1-225-Q30-ACTION-1",
+        "G11-062-M4-225-Q30-ACTION-1",
+        "G11-062-M1-225-Q32-ACTION-1",
+        "G11-062-M4-225-Q32-ACTION-1",
+        "G11-062-M1-225-Q34-ACTION-1",
+        "G11-062-M4-225-Q34-ACTION-1",
+        "G11-062-M1-226-Q65-ACTION-1",
+        "G11-062-M1-226-Q65-ACTION-3",
+        "G11-062-M4-226-Q65-ACTION-1",
+        "G11-062-M4-226-Q65-ACTION-3",
+        "G11-062-M1-232-REV-Q59-ACTION-1",
+        "G11-062-M4-232-REV-Q59-ACTION-1",
+        "G11-062-M1-232-REV-Q60-ACTION-1",
+        "G11-062-M4-232-REV-Q60-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.cross_inverse_composition",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-224-E7-ACTION-1",
+        "G11-062-M4-224-E7-ACTION-1",
+        "G11-062-M1-224-G7b-ACTION-1",
+        "G11-062-M4-224-G7b-ACTION-1",
+        "G11-062-M1-225-Q35-ACTION-1",
+        "G11-062-M4-225-Q35-ACTION-1",
+        "G11-062-M1-228-Q85-ACTION-1",
+        "G11-062-M4-228-Q85-ACTION-1",
+        "G11-062-G3-158-E2-ACTION-1",
+        "G11-062-G5-69-E2-ACTION-1",
+        "G11-062-G3-158-G2a-ACTION-1",
+        "G11-062-G5-69-G2a-ACTION-1",
+        "G11-062-G3-158-G2b-ACTION-1",
+        "G11-062-G5-69-G2b-ACTION-1",
+        "G11-062-G3-160-Q4-ACTION-1",
+        "G11-062-G5-71-Q4-ACTION-1",
+        "G11-062-G3-160-Q5-ACTION-1",
+        "G11-062-G5-71-Q5-ACTION-1",
+        "G11-062-G3-160-Q6-ACTION-1",
+        "G11-062-G5-71-Q6-ACTION-1",
+        "G11-062-G3-160-Q18-ACTION-1",
+        "G11-062-G5-71-Q18-ACTION-1",
+        "G11-062-G3-160-Q19-ACTION-1",
+        "G11-062-G5-71-Q19-ACTION-1",
+        "G11-062-G3-160-Q21-ACTION-1",
+        "G11-062-G5-71-Q21-ACTION-1",
+        "G11-062-G3-160-Q23-ACTION-1",
+        "G11-062-G5-71-Q23-ACTION-1",
+        "G11-062-G3-160-Q20-ACTION-1",
+        "G11-062-G5-71-Q20-ACTION-1",
+        "G11-062-G3-160-Q22-ACTION-1",
+        "G11-062-G5-71-Q22-ACTION-1",
+        "G11-062-G3-168-REV-E13-ACTION-1",
+        "G11-062-G5-79-REV-E13-ACTION-1",
+        "G11-062-G3-168-REV-Q66-ACTION-1",
+        "G11-062-G5-79-REV-Q66-ACTION-1",
+        "G11-062-G3-168-REV-Q67-ACTION-1",
+        "G11-062-G5-79-REV-Q67-ACTION-1",
+        "G11-062-G3-168-REV-Q68-ACTION-1",
+        "G11-062-G5-79-REV-Q68-ACTION-1",
+        "G11-062-G3-169-TEST-Q14-ACTION-1",
+        "G11-062-G5-80-TEST-Q14-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.symbolic_inverse_composition",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-224-E8-ACTION-1",
+        "G11-062-M4-224-E8-ACTION-1",
+        "G11-062-M1-224-G8a-ACTION-1",
+        "G11-062-M4-224-G8a-ACTION-1",
+        "G11-062-M1-224-G8b-ACTION-1",
+        "G11-062-M4-224-G8b-ACTION-1",
+        "G11-062-M1-226-Q41-ACTION-1",
+        "G11-062-M4-226-Q41-ACTION-1",
+        "G11-062-M1-226-Q42-ACTION-1",
+        "G11-062-M4-226-Q42-ACTION-1",
+        "G11-062-M1-226-Q43-ACTION-1",
+        "G11-062-M4-226-Q43-ACTION-1",
+        "G11-062-M1-226-Q44-ACTION-1",
+        "G11-062-M4-226-Q44-ACTION-1",
+        "G11-062-M1-226-Q45-ACTION-1",
+        "G11-062-M4-226-Q45-ACTION-1",
+        "G11-062-M1-226-Q46-ACTION-1",
+        "G11-062-M4-226-Q46-ACTION-1",
+        "G11-062-M1-226-Q47-ACTION-1",
+        "G11-062-M4-226-Q47-ACTION-1",
+        "G11-062-M1-226-Q48-ACTION-1",
+        "G11-062-M4-226-Q48-ACTION-1",
+        "G11-062-M1-226-Q61-ACTION-1",
+        "G11-062-M1-226-Q61-ACTION-2",
+        "G11-062-M4-226-Q61-ACTION-1",
+        "G11-062-M4-226-Q61-ACTION-2",
+        "G11-062-M1-226-Q63-ACTION-1",
+        "G11-062-M4-226-Q63-ACTION-1",
+        "G11-062-M1-226-Q64-ACTION-1",
+        "G11-062-M4-226-Q64-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.inverse_graph_profile",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-221-E4-ACTION-1",
+        "G11-062-M4-221-E4-ACTION-1",
+        "G11-062-M1-221-G4a-ACTION-1",
+        "G11-062-M4-221-G4a-ACTION-1",
+        "G11-062-M1-221-G4b-ACTION-1",
+        "G11-062-M4-221-G4b-ACTION-1",
+        "G11-062-M1-225-Q17-ACTION-1",
+        "G11-062-M4-225-Q17-ACTION-1",
+        "G11-062-M1-225-Q18-ACTION-1",
+        "G11-062-M4-225-Q18-ACTION-1",
+        "G11-062-M1-225-Q19-ACTION-1",
+        "G11-062-M4-225-Q19-ACTION-1",
+        "G11-062-M1-225-Q20-ACTION-1",
+        "G11-062-M4-225-Q20-ACTION-1",
+        "G11-062-M1-225-Q21-ACTION-1",
+        "G11-062-M4-225-Q21-ACTION-1",
+        "G11-062-M1-225-Q22-ACTION-1",
+        "G11-062-M4-225-Q22-ACTION-1",
+        "G11-062-M1-225-Q23-ACTION-1",
+        "G11-062-M4-225-Q23-ACTION-1",
+        "G11-062-M1-225-Q24-ACTION-1",
+        "G11-062-M4-225-Q24-ACTION-1",
+        "G11-062-M1-225-Q25-ACTION-1",
+        "G11-062-M4-225-Q25-ACTION-1",
+        "G11-062-M1-225-Q26-ACTION-1",
+        "G11-062-M4-225-Q26-ACTION-1",
+        "G11-062-M1-226-Q49-ACTION-1",
+        "G11-062-M4-226-Q49-ACTION-1",
+        "G11-062-M1-226-Q50-ACTION-1",
+        "G11-062-M4-226-Q50-ACTION-1",
+        "G11-062-M1-226-Q51-ACTION-1",
+        "G11-062-M4-226-Q51-ACTION-1",
+        "G11-062-M1-226-Q52-ACTION-1",
+        "G11-062-M4-226-Q52-ACTION-1",
+        "G11-062-M1-226-Q53-ACTION-1",
+        "G11-062-M4-226-Q53-ACTION-1",
+        "G11-062-M1-226-Q54-ACTION-1",
+        "G11-062-M4-226-Q54-ACTION-1",
+        "G11-062-G3-161-Q40-ACTION-1",
+        "G11-062-G5-72-Q40-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.viewing_angle_context",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-222-E5-ACTION-1",
+        "G11-062-M1-222-E5-ACTION-2",
+        "G11-062-M4-222-E5-ACTION-1",
+        "G11-062-M4-222-E5-ACTION-2",
+        "G11-062-M1-222-G5-ACTION-1",
+        "G11-062-M1-222-G5-ACTION-2",
+        "G11-062-M4-222-G5-ACTION-1",
+        "G11-062-M4-222-G5-ACTION-2",
+        "G11-062-M1-225-Q28-ACTION-1",
+        "G11-062-M1-225-Q28-ACTION-2",
+        "G11-062-M4-225-Q28-ACTION-1",
+        "G11-062-M4-225-Q28-ACTION-2"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.reciprocal_solution_set",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-G3-161-Q34-ACTION-1",
+        "G11-062-G5-72-Q34-ACTION-1",
+        "G11-062-G3-161-Q35-ACTION-1",
+        "G11-062-G5-72-Q35-ACTION-1",
+        "G11-062-G3-161-Q36-ACTION-1",
+        "G11-062-G5-72-Q36-ACTION-1",
+        "G11-062-G3-161-Q37-ACTION-1",
+        "G11-062-G5-72-Q37-ACTION-1",
+        "G11-062-G3-161-Q38-ACTION-1",
+        "G11-062-G5-72-Q38-ACTION-1",
+        "G11-062-G3-161-Q39-ACTION-1",
+        "G11-062-G5-72-Q39-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.inverse_identity",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-223-E6a-ACTION-1",
+        "G11-062-M4-223-E6a-ACTION-1",
+        "G11-062-M1-223-G6a-ACTION-1",
+        "G11-062-M4-223-G6a-ACTION-1",
+        "G11-062-M1-225-Q29-ACTION-1",
+        "G11-062-M4-225-Q29-ACTION-1",
+        "G11-062-M1-225-Q31-ACTION-1",
+        "G11-062-M4-225-Q31-ACTION-1",
+        "G11-062-M1-225-Q33-ACTION-1",
+        "G11-062-M4-225-Q33-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.inverse_compound_angle",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-225-Q37-ACTION-1",
+        "G11-062-M4-225-Q37-ACTION-1",
+        "G11-062-M1-225-Q38-ACTION-1",
+        "G11-062-M4-225-Q38-ACTION-1",
+        "G11-062-M1-225-Q39-ACTION-1",
+        "G11-062-M4-225-Q39-ACTION-1",
+        "G11-062-M1-225-Q40-ACTION-1",
+        "G11-062-M4-225-Q40-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.review_score_threshold",
+      "skillId": "statistics.mean.arithmetic.exact",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-227-Q83-ACTION-1",
+        "G11-062-M4-227-Q83-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u09.l07.composition_domain_range",
+      "skillId": "trigonometry.inverse_trigonometric",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-062-M1-226-Q56-ACTION-1",
+        "G11-062-M1-226-Q56-ACTION-2",
+        "G11-062-M4-226-Q56-ACTION-1",
+        "G11-062-M4-226-Q56-ACTION-2",
+        "G11-062-M1-226-Q57-ACTION-1",
+        "G11-062-M1-226-Q57-ACTION-2",
+        "G11-062-M4-226-Q57-ACTION-1",
+        "G11-062-M4-226-Q57-ACTION-2",
+        "G11-062-M1-226-Q58-ACTION-1",
+        "G11-062-M1-226-Q58-ACTION-2",
+        "G11-062-M4-226-Q58-ACTION-1",
+        "G11-062-M4-226-Q58-ACTION-2",
+        "G11-062-M1-226-Q59-ACTION-1",
+        "G11-062-M1-226-Q59-ACTION-2",
+        "G11-062-M4-226-Q59-ACTION-1",
+        "G11-062-M4-226-Q59-ACTION-2",
+        "G11-062-M1-226-Q60-ACTION-1",
+        "G11-062-M1-226-Q60-ACTION-2",
+        "G11-062-M4-226-Q60-ACTION-1",
+        "G11-062-M4-226-Q60-ACTION-2"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    }
+  ],
+  "reusedFamilies": [
+    "geometry.right_triangle.pythagorean.exact",
+    "uae.g10.general.u05.l05.solve_property_equation",
+    "uae.g10.general.u06.l03.complex_fraction_quotient",
+    "uae.g10.general.u11.l01.proportion_missing_term",
+    "uae.g10.general.u14.l09.inverse_defined",
+    "uae.g10.general.u14.l09.right_triangle_angle_degrees",
+    "uae.g10.general.u14.l09.rounded_angle_degrees",
+    "uae.g11.unified.u02.l08.composition_coefficients",
+    "uae.g11.unified.u02.l08.composition_evaluation",
+    "uae.g11.unified.u03.l09.circle_standard",
+    "uae.g11.unified.u05.l03.nth_radical_normal_form",
+    "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+    "uae.g11.unified.u09.l02.exact_general_special_ratio",
+    "uae.g11.unified.u09.l04.sinusoid_frequency_model",
+    "uae.g11.unified.u09.l04.sinusoid_profile",
+    "uae.g11.unified.u09.l05.reciprocal_graph_profile"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "geometry.right_triangle.pythagorean.exact",
+      "sourceActionIds": [
+        "G11-062-M1-228-Q87-ACTION-1",
+        "G11-062-M4-228-Q87-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u05.l05.solve_property_equation",
+      "sourceActionIds": [
+        "G11-062-G3-162-Q53-ACTION-1",
+        "G11-062-G5-73-Q53-ACTION-1",
+        "G11-062-G3-162-Q54-ACTION-1",
+        "G11-062-G5-73-Q54-ACTION-1",
+        "G11-062-G3-162-Q55-ACTION-1",
+        "G11-062-G5-73-Q55-ACTION-1",
+        "G11-062-G3-162-Q56-ACTION-1",
+        "G11-062-G5-73-Q56-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u06.l03.complex_fraction_quotient",
+      "sourceActionIds": [
+        "G11-062-G3-162-Q47-ACTION-1",
+        "G11-062-G5-73-Q47-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u11.l01.proportion_missing_term",
+      "sourceActionIds": [
+        "G11-062-M1-226-Q55-ACTION-1",
+        "G11-062-M1-226-Q55-ACTION-2",
+        "G11-062-M4-226-Q55-ACTION-1",
+        "G11-062-M4-226-Q55-ACTION-2"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u14.l09.inverse_defined",
+      "sourceActionIds": [
+        "G11-062-G3-160-Q26-ACTION-1",
+        "G11-062-G5-71-Q26-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u14.l09.right_triangle_angle_degrees",
+      "sourceActionIds": [
+        "G11-062-M1-226-Q55-ACTION-1",
+        "G11-062-M1-226-Q55-ACTION-2",
+        "G11-062-M4-226-Q55-ACTION-1",
+        "G11-062-M4-226-Q55-ACTION-2"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u14.l09.rounded_angle_degrees",
+      "sourceActionIds": [
+        "G11-062-M1-225-Q15-ACTION-1",
+        "G11-062-M4-225-Q15-ACTION-1",
+        "G11-062-M1-225-Q16-ACTION-1",
+        "G11-062-M4-225-Q16-ACTION-1",
+        "G11-062-M1-225-Q27-ACTION-1",
+        "G11-062-M1-225-Q27-ACTION-2",
+        "G11-062-M1-225-Q27-ACTION-3",
+        "G11-062-M4-225-Q27-ACTION-1",
+        "G11-062-M4-225-Q27-ACTION-2",
+        "G11-062-M4-225-Q27-ACTION-3",
+        "G11-062-M1-228-Q84-ACTION-1",
+        "G11-062-M4-228-Q84-ACTION-1",
+        "G11-062-G3-159-E3-ACTION-1",
+        "G11-062-G5-70-E3-ACTION-1",
+        "G11-062-G3-159-G3-ACTION-1",
+        "G11-062-G5-70-G3-ACTION-1",
+        "G11-062-G3-159-E4-ACTION-1",
+        "G11-062-G5-70-E4-ACTION-1",
+        "G11-062-G3-159-G4-ACTION-1",
+        "G11-062-G5-70-G4-ACTION-1",
+        "G11-062-G3-160-Q7-ACTION-1",
+        "G11-062-G5-71-Q7-ACTION-1",
+        "G11-062-G3-160-Q8-ACTION-1",
+        "G11-062-G5-71-Q8-ACTION-1",
+        "G11-062-G3-160-Q9-ACTION-1",
+        "G11-062-G5-71-Q9-ACTION-1",
+        "G11-062-G3-160-Q10-ACTION-1",
+        "G11-062-G5-71-Q10-ACTION-1",
+        "G11-062-G3-160-Q24-ACTION-1",
+        "G11-062-G5-71-Q24-ACTION-1",
+        "G11-062-G3-160-Q25-ACTION-1",
+        "G11-062-G5-71-Q25-ACTION-1",
+        "G11-062-G3-160-Q27-ACTION-1",
+        "G11-062-G5-71-Q27-ACTION-1",
+        "G11-062-G3-160-Q28-ACTION-1",
+        "G11-062-G5-71-Q28-ACTION-1",
+        "G11-062-G3-160-Q29-ACTION-1",
+        "G11-062-G5-71-Q29-ACTION-1",
+        "G11-062-G3-160-Q11-ACTION-1",
+        "G11-062-G5-71-Q11-ACTION-1",
+        "G11-062-G3-160-Q30-ACTION-1",
+        "G11-062-G5-71-Q30-ACTION-1",
+        "G11-062-G3-161-Q31-ACTION-1",
+        "G11-062-G5-72-Q31-ACTION-1",
+        "G11-062-G3-161-Q32-ACTION-1",
+        "G11-062-G5-72-Q32-ACTION-1",
+        "G11-062-G3-161-Q33-ACTION-1",
+        "G11-062-G5-72-Q33-ACTION-1",
+        "G11-062-G3-161-Q40-ACTION-3",
+        "G11-062-G5-72-Q40-ACTION-3",
+        "G11-062-G3-168-REV-E14-ACTION-1",
+        "G11-062-G5-79-REV-E14-ACTION-1",
+        "G11-062-G3-168-REV-Q65-ACTION-1",
+        "G11-062-G5-79-REV-Q65-ACTION-1",
+        "G11-062-G3-168-REV-Q69-ACTION-1",
+        "G11-062-G5-79-REV-Q69-ACTION-1",
+        "G11-062-G3-168-REV-Q70-ACTION-1",
+        "G11-062-G5-79-REV-Q70-ACTION-1",
+        "G11-062-G3-168-REV-Q71-ACTION-1",
+        "G11-062-G5-79-REV-Q71-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_coefficients",
+      "sourceActionIds": [
+        "G11-062-M1-227-Q80-ACTION-1",
+        "G11-062-M1-227-Q80-ACTION-2",
+        "G11-062-M1-227-Q80-ACTION-3",
+        "G11-062-M4-227-Q80-ACTION-1",
+        "G11-062-M4-227-Q80-ACTION-2",
+        "G11-062-M4-227-Q80-ACTION-3",
+        "G11-062-M1-227-Q81-ACTION-1",
+        "G11-062-M1-227-Q81-ACTION-2",
+        "G11-062-M1-227-Q81-ACTION-3",
+        "G11-062-M4-227-Q81-ACTION-1",
+        "G11-062-M4-227-Q81-ACTION-2",
+        "G11-062-M4-227-Q81-ACTION-3",
+        "G11-062-M1-227-Q82-ACTION-1",
+        "G11-062-M1-227-Q82-ACTION-2",
+        "G11-062-M1-227-Q82-ACTION-3",
+        "G11-062-M4-227-Q82-ACTION-1",
+        "G11-062-M4-227-Q82-ACTION-2",
+        "G11-062-M4-227-Q82-ACTION-3",
+        "G11-062-G3-162-Q49-ACTION-1",
+        "G11-062-G5-73-Q49-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_evaluation",
+      "sourceActionIds": [
+        "G11-062-M1-227-Q80-ACTION-1",
+        "G11-062-M1-227-Q80-ACTION-2",
+        "G11-062-M1-227-Q80-ACTION-3",
+        "G11-062-M4-227-Q80-ACTION-1",
+        "G11-062-M4-227-Q80-ACTION-2",
+        "G11-062-M4-227-Q80-ACTION-3",
+        "G11-062-M1-227-Q81-ACTION-1",
+        "G11-062-M1-227-Q81-ACTION-2",
+        "G11-062-M1-227-Q81-ACTION-3",
+        "G11-062-M4-227-Q81-ACTION-1",
+        "G11-062-M4-227-Q81-ACTION-2",
+        "G11-062-M4-227-Q81-ACTION-3",
+        "G11-062-M1-227-Q82-ACTION-1",
+        "G11-062-M1-227-Q82-ACTION-2",
+        "G11-062-M1-227-Q82-ACTION-3",
+        "G11-062-M4-227-Q82-ACTION-1",
+        "G11-062-M4-227-Q82-ACTION-2",
+        "G11-062-M4-227-Q82-ACTION-3"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u03.l09.circle_standard",
+      "sourceActionIds": [
+        "G11-062-G3-162-Q48-ACTION-1",
+        "G11-062-G5-73-Q48-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u05.l03.nth_radical_normal_form",
+      "sourceActionIds": [
+        "G11-062-G3-162-Q50-ACTION-1",
+        "G11-062-G5-73-Q50-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+      "sourceActionIds": [
+        "G11-062-M1-227-Q77-ACTION-1",
+        "G11-062-M4-227-Q77-ACTION-1",
+        "G11-062-M1-227-Q78-ACTION-1",
+        "G11-062-M4-227-Q78-ACTION-1",
+        "G11-062-M1-227-Q79-ACTION-1",
+        "G11-062-M4-227-Q79-ACTION-1",
+        "G11-062-M1-228-Q86-ACTION-1",
+        "G11-062-M4-228-Q86-ACTION-1",
+        "G11-062-M1-233-REV-Q75-ACTION-1",
+        "G11-062-M4-233-REV-Q75-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u09.l02.exact_general_special_ratio",
+      "sourceActionIds": [
+        "G11-062-G3-162-Q57-ACTION-1",
+        "G11-062-G5-73-Q57-ACTION-1",
+        "G11-062-G3-162-Q58-ACTION-1",
+        "G11-062-G5-73-Q58-ACTION-1",
+        "G11-062-G3-162-Q59-ACTION-1",
+        "G11-062-G5-73-Q59-ACTION-1",
+        "G11-062-G3-162-Q60-ACTION-1",
+        "G11-062-G5-73-Q60-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u09.l04.sinusoid_frequency_model",
+      "sourceActionIds": [
+        "G11-062-M1-227-Q76-ACTION-1",
+        "G11-062-M4-227-Q76-ACTION-1",
+        "G11-062-G3-162-Q52-ACTION-1",
+        "G11-062-G5-73-Q52-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u09.l04.sinusoid_profile",
+      "sourceActionIds": [
+        "G11-062-G3-162-Q51-ACTION-1",
+        "G11-062-G3-162-Q51-ACTION-2",
+        "G11-062-G5-73-Q51-ACTION-1",
+        "G11-062-G5-73-Q51-ACTION-2"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u09.l05.reciprocal_graph_profile",
+      "sourceActionIds": [
+        "G11-062-M1-227-Q73-ACTION-1",
+        "G11-062-M4-227-Q73-ACTION-1",
+        "G11-062-M1-227-Q74-ACTION-1",
+        "G11-062-M4-227-Q74-ACTION-1",
+        "G11-062-M1-227-Q75-ACTION-1",
+        "G11-062-M4-227-Q75-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "geometry.right_triangle.pythagorean.exact",
+    "uae.g10.general.u05.l05.solve_property_equation",
+    "uae.g10.general.u06.l03.complex_fraction_quotient",
+    "uae.g10.general.u11.l01.proportion_missing_term",
+    "uae.g10.general.u14.l09.inverse_defined",
+    "uae.g10.general.u14.l09.right_triangle_angle_degrees",
+    "uae.g10.general.u14.l09.rounded_angle_degrees",
+    "uae.g11.unified.u02.l08.composition_coefficients",
+    "uae.g11.unified.u02.l08.composition_evaluation",
+    "uae.g11.unified.u03.l09.circle_standard",
+    "uae.g11.unified.u05.l03.nth_radical_normal_form",
+    "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+    "uae.g11.unified.u09.l02.exact_general_special_ratio",
+    "uae.g11.unified.u09.l04.sinusoid_frequency_model",
+    "uae.g11.unified.u09.l04.sinusoid_profile",
+    "uae.g11.unified.u09.l05.reciprocal_graph_profile",
+    "uae.g11.unified.u09.l07.composition_domain_range",
+    "uae.g11.unified.u09.l07.cross_inverse_composition",
+    "uae.g11.unified.u09.l07.inverse_compound_angle",
+    "uae.g11.unified.u09.l07.inverse_graph_profile",
+    "uae.g11.unified.u09.l07.inverse_identity",
+    "uae.g11.unified.u09.l07.principal_composition",
+    "uae.g11.unified.u09.l07.principal_exact_pair",
+    "uae.g11.unified.u09.l07.reciprocal_solution_set",
+    "uae.g11.unified.u09.l07.review_score_threshold",
+    "uae.g11.unified.u09.l07.symbolic_inverse_composition",
+    "uae.g11.unified.u09.l07.viewing_angle_context"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson062InverseTrigTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-062-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-062-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l07-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ]
+}

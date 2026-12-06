@@ -1,0 +1,143 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:06",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u03.l06.matrix_linear_combination",
+    "uae.g11.unified.u03.l06.matrix_scalar_full",
+    "uae.g11.unified.u03.l06.matrix_equation",
+    "uae.g11.unified.u03.l06.matrix_symbolic_coefficients",
+    "uae.g11.unified.u03.l06.matrix_percentage_change",
+    "uae.g11.unified.u03.l06.matrix_operation_defined"
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u03.l05.matrix_sum_entry",
+    "uae.g10.general.u03.l05.matrix_difference_entry",
+    "uae.g10.general.u03.l05.matrix_scalar_entry",
+    "uae.g11.unified.u03.l05.matrix_totals",
+    "uae.g11.unified.u03.l05.matrix_data_order"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l06.matrix_linear_combination",
+      "sourceItems": [
+        "EX2A",
+        "EX2B",
+        "EX2C",
+        "G2A",
+        "G2B",
+        "G2C",
+        "EX4",
+        "G4",
+        "EX5",
+        "G5",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q8",
+        "Q9",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q14",
+        "Q15",
+        "Q17",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22",
+        "Q23",
+        "Q27",
+        "Q28",
+        "Q29",
+        "Q38"
+      ],
+      "ranges": "1–4 rows/columns; bounded signed entries; denominators 1,2,3,4,10",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact per-entry two-matrix combination or scaled sum of three matrices; reject unequal dimensions."
+    },
+    {
+      "family": "uae.g11.unified.u03.l06.matrix_scalar_full",
+      "sourceItems": [
+        "EX3",
+        "G3",
+        "Q6",
+        "Q7",
+        "Q30"
+      ],
+      "ranges": "1–4 rows/columns; bounded signed entries; denominators 1,2,3,4,10",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "each entry multiplied exactly; preserve zero case"
+    },
+    {
+      "family": "uae.g11.unified.u03.l06.matrix_equation",
+      "sourceItems": [
+        "Q33",
+        "Q35"
+      ],
+      "ranges": "1–4 rows/columns; bounded signed entries; denominators 1,2,3,4,10",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "substitute each answer into displayed equation"
+    },
+    {
+      "family": "uae.g11.unified.u03.l06.matrix_symbolic_coefficients",
+      "sourceItems": [
+        "Q24",
+        "Q25",
+        "Q26"
+      ],
+      "ranges": "1–4 rows/columns; bounded signed entries; denominators 1,2,3,4,10",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact per-entry coefficients of one or two multivariate linear expressions."
+    },
+    {
+      "family": "uae.g11.unified.u03.l06.matrix_percentage_change",
+      "sourceItems": [
+        "Q16"
+      ],
+      "ranges": "1–4 rows/columns; bounded signed entries; denominators 1,2,3,4,10",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "exact original price × rate and new price"
+    },
+    {
+      "family": "uae.g11.unified.u03.l06.matrix_operation_defined",
+      "sourceItems": [
+        "EX2B",
+        "G2C",
+        "Q3",
+        "Q10",
+        "Q15",
+        "Q19",
+        "Q34"
+      ],
+      "ranges": "1–4 rows/columns; bounded signed entries; denominators 1,2,3,4,10",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "independent dimension comparison"
+    }
+  ],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixOperationsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remaining": [],
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l06-ar.rich-lesson-v2.json",
+  "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-source-elements.json",
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-022-teacher-rubric.json"
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-044",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:03",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceCounts": {
+    "sourceParentAndInstructionalLocations": 487,
+    "sourceLearningActions": 551,
+    "printedMultipartChildren": 78,
+    "sourceVisualMappings": 77,
+    "sharedGroups": 300,
+    "nativeVisualEntries": 41
+  },
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": true,
+  "firstIncompleteLessonOrdinal": 45,
+  "nextEligibleLessonOrdinal": 45,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "sourceParityPercent": null,
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-044-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Teacher-only original not inspected."
+    },
+    {
+      "id": "G11-044-CHAPTER-REVIEW",
+      "status": "RELEVANT_SCOPE_SELECTED",
+      "reason": "M1/M4 directly related review PDF147,148,150,152 and G2 PDF63,65,67–70. Unrelated lesson review belongs to its own canonical lesson."
+    }
+  ],
+  "stageDOutstanding": [
+    "Execute written targeted tests, generation and verification tests, application integration and RTL/visual rendering audit.",
+    "Independent source-action, visual parity, and open-task rubric validation, including teacher-only cooldown if available. No verified source parity percentage."
+  ],
+  "authoringEvidence": {
+    "parentCommit": "9418af4f3f0d8891ccdf84ed084b1287047cc6d9",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "11be6636d6a167508720c038de31d96d0cc18fb44e4f4cbe7c353d9d76a1d518",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-044-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-044-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-044-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.LogProperties.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogPropertiesTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-044-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-044-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-044-source-evidence.md"
+  },
+  "continuationLog": {
+    "timingNote": "Source retrieval started at 2026-12-02T16:18:32Z; exact integration wall-clock not separately established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogPropertiesTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  }
+}

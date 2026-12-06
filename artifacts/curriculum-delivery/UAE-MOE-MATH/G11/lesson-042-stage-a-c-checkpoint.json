@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-042",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:01",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 43,
+  "nextEligibleLessonOrdinal": 43,
+  "sourceCounts": {
+    "sourceParentAndInstructionalLocations": 324,
+    "sourceLearningActions": 420,
+    "printedMultipartChildren": 150,
+    "sourceVisualMappings": 146,
+    "sharedGroups": 165,
+    "nativeVisualEntries": 75
+  },
+  "remainingGaps": [],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "authoringEvidence": {
+    "parentCommit": "6b077f724842fae432b981aad4469cb197f89999",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "343b4281708adffaf77af53fa439530e648d65679aa41d8797a10236c8f5247a",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-042-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-042-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-042-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.Exponential.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-042-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-042-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-042-source-evidence.md"
+  },
+  "sourceLimitations": [
+    {
+      "id": "G11-042-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Original teacher-only item not inspected; three original tasks authored."
+    },
+    {
+      "id": "G11-042-EDITION",
+      "status": "VISIBLE_EDITION_SCOPE_REVIEWED",
+      "reason": "M1/M4 body PDF93–106 and directly relevant review pages147–154 visually inspected; matching exercise functions, not a byte-identical claim."
+    },
+    {
+      "id": "G11-042-REVIEW",
+      "status": "DIRECTLY_RELATED_SCOPE_REVIEWED",
+      "reason": "Includes vocabulary2,3,6,8,9; review 11–20,47–48, test1–5,12, cross-section review45 and calculus bridge 1–6. Unrelated log/other material not attributed to this lesson."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent source parity and source denominator audit, runtime and RTL visual verification",
+    "Execute written targeted tests, engine and routing verification, CI; no manual run performed"
+  ],
+  "continuationLog": {
+    "endUtc": "2026-12-02T12:51:41.738Z",
+    "timingNote": "Completion recorded at integration; exact start and wall-clock duration not separately established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedExponentialTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  }
+}

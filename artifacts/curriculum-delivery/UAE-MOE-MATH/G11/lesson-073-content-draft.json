@@ -1,0 +1,3286 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G3",
+      "file": "03 عام.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+      "sha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+      "edition": "2019–2020",
+      "start": 71,
+      "count": 10,
+      "printedStart": 628,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G4",
+      "file": "03-1.pdf",
+      "location": "Grade_11/01_Student_Books/03-1.pdf",
+      "sha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+      "edition": "edition pending cover review",
+      "start": 53,
+      "count": 10,
+      "printedStart": 580,
+      "review": "DIRECT_LOCAL_TEXT_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-073",
+  "title": "عمليات تغيير الأبعاد (التمدد)",
+  "sections": [
+    {
+      "title": "تعريف التمدد",
+      "explanation": "التمدد بمركز C ومعامل غير صفري k يعطي P′=C+k(P−C). إذا k موجب تبقى النقطة على الشعاع نفسه؛ وإذا k سالب تقع على الشعاع المقابل. المركز ثابت. في شرح الجسم الأساسي k موجب، ويستكشف المختبر أيضاً المعامل السالب.",
+      "example": "C=(1,2)، P=(5,4)، k=1/2 ⇒ P′=(3,3)."
+    },
+    {
+      "title": "التكبير والتصغير",
+      "explanation": "إذا |k|>1 فتكبير، وإذا 0<|k|<1 فتصغير. |k|=1 يحفظ القياس؛ k=1 هو الهوية وk=−1 دوران نصف دورة.",
+      "example": "k=3/2 يزيد الأطوال بنسبة 50%."
+    },
+    {
+      "title": "الإحداثيات",
+      "explanation": "عند الأصل (x,y)→(kx,ky). عند مركز (h,v) تصبح (h+k(x−h),v+k(y−v)).",
+      "example": "(−4,6) عند الأصل ومعامل 3/2 يصبح (−6,9)."
+    },
+    {
+      "title": "حفظ الزوايا والتناسب",
+      "explanation": "التمدد يحفظ الزوايا والتوازي؛ المستقيم المار بالمركز يبقى نفسه، وغيره ينتقل إلى مستقيم موازٍ. المحيط يتغير بعامل |k| والمساحة بعامل k².",
+      "example": "معامل 3 يؤدي إلى محيط ثلاثة أمثال ومساحة تسعة أمثال."
+    },
+    {
+      "title": "تطبيقات المقياس",
+      "explanation": "في الإسقاط أو المجهر أو نسخ الصور، وحّد وحدات الطول أولاً ثم اقسم طول الصورة على طول الأصل.",
+      "example": "صورة 36 مم لكائن 120 ميكرومتراً: 36/0.12=300."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "EX1",
+      "physicalPage": 73,
+      "printedPage": 630,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-2,-1)، (1,0)، (-1,3) بمعامل 1/2 ومركز (1,2). أوجد الصورة وارسم.",
+      "answer": "(-1/2,1/2)، (1,1)، (0,5/2)",
+      "steps": [
+        "P′=C+1/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 73,
+      "printedPage": 630,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-1,0)، (2,1)، (0,4)، (-2,2) بمعامل 3/2 ومركز (1,-1). أوجد الصورة وارسم.",
+      "answer": "(-2,1/2)، (5/2,2)، (-1/2,13/2)، (-7/2,7/2)",
+      "steps": [
+        "P′=C+3/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 73,
+      "printedPage": 630,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (0,1)، (3,2)، (1,5) بمعامل 3/4 ومركز (2,1). أوجد الصورة وارسم.",
+      "answer": "(1/2,1)، (11/4,7/4)، (5/4,4)",
+      "steps": [
+        "P′=C+3/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "EX3",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (1,2)، (4,3)، (2,6)، (0,4) بمعامل 5/2 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(5/2,5)، (10,15/2)، (5,15)، (0,10)",
+      "steps": [
+        "P′=C+5/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (2,-2)، (5,-1)، (3,2) بمعامل 1/3 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(2/3,-2/3)، (5/3,-1/3)، (1,2/3)",
+      "steps": [
+        "P′=C+1/3(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (3,-1)، (6,0)، (4,3)، (2,1) بمعامل 2 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(6,-2)، (12,0)، (8,6)، (4,2)",
+      "steps": [
+        "P′=C+2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-3,0)، (0,1)، (-2,4) بمعامل 1/4 ومركز (2,3). أوجد الصورة وارسم.",
+      "answer": "(3/4,9/4)، (3/2,5/2)، (1,13/4)",
+      "steps": [
+        "P′=C+1/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-2,1)، (1,2)، (-1,5)، (-3,3) بمعامل 2 ومركز (-1,1). أوجد الصورة وارسم.",
+      "answer": "(-3,1)، (3,3)، (-1,9)، (-5,5)",
+      "steps": [
+        "P′=C+2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-1,2)، (2,3)، (0,6) بمعامل 3/2 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(-3/2,3)، (3,9/2)، (0,9)",
+      "steps": [
+        "P′=C+3/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (0,-2)، (3,-1)، (1,2)، (-1,0) بمعامل 1/2 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(0,-1)، (3/2,-1/2)، (1/2,1)، (-1/2,0)",
+      "steps": [
+        "P′=C+1/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (1,-1)، (4,0)، (2,3)، (0,1) بمعامل 2 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(2,-2)، (8,0)، (4,6)، (0,2)",
+      "steps": [
+        "P′=C+2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (2,0)، (5,1)، (3,4)، (1,2) بمعامل 3/4 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(3/2,0)، (15/4,3/4)، (9/4,3)، (3/4,3/2)",
+      "steps": [
+        "P′=C+3/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (3,1) بمعامل 2 ومركز (0,0). أوجد الصورة.",
+      "answer": "(6,2)",
+      "steps": [
+        "P′=C+2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-3,2) بمعامل 2 ومركز (0,0). أوجد الصورة.",
+      "answer": "(-6,4)",
+      "steps": [
+        "P′=C+2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-2,-2)، (1,-1)، (-1,2) بمعامل 2 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(-4,-4)، (2,-2)، (-2,4)",
+      "steps": [
+        "P′=C+2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-1,1) بمعامل 1/4 ومركز (0,0). أوجد الصورة.",
+      "answer": "(-1/4,1/4)",
+      "steps": [
+        "P′=C+1/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "REV-E6",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (0,-1)، (3,0)، (1,3)، (-1,1) بمعامل 1/2 ومركز (0,0). أوجد الصورة وارسم.",
+      "answer": "(0,-1/2)، (3/2,0)، (1/2,3/2)، (-1/2,1/2)",
+      "steps": [
+        "P′=C+1/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "REV-Q32",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (1,0)، (4,1)، (2,4)، (0,2) بمعامل 5/4 ومركز (1,1). أوجد الصورة وارسم.",
+      "answer": "(1,-1/4)، (19/4,1)، (9/4,19/4)، (-1/4,9/4)",
+      "steps": [
+        "P′=C+5/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "TEST-Q4",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (3,2)، (6,3)، (4,6)، (2,4) بمعامل 3/2 ومركز (1,2). أوجد الصورة وارسم.",
+      "answer": "(4,2)، (17/2,7/2)، (11/2,8)، (5/2,5)",
+      "steps": [
+        "P′=C+3/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "TEST-Q5",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-3,-2)، (0,-1)، (-2,2)، (-4,0) بمعامل 1/3 ومركز (-1,2). أوجد الصورة وارسم.",
+      "answer": "(-5/3,2/3)، (-2/3,1)، (-4/3,2)، (-2,4/3)",
+      "steps": [
+        "P′=C+1/3(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "LAB-A1",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (3,-1)، (6,0)، (4,3) بمعامل 3/2 ومركز (1,0). أوجد الصورة وارسم.",
+      "answer": "(4,-3/2)، (17/2,0)، (11/2,9/2)",
+      "steps": [
+        "P′=C+3/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "LAB-A2",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-3,0)، (0,1)، (-2,4)، (-4,2) بمعامل -1/2 ومركز (-2,1). أوجد الصورة وارسم.",
+      "answer": "(-3/2,3/2)، (-3,1)، (-2,-1/2)، (-1,1/2)",
+      "steps": [
+        "P′=C+-1/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "LAB-Q5",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (0,-2)، (3,-1)، (1,2)، (-1,0) بمعامل 3/4 ومركز (1,2). أوجد الصورة وارسم.",
+      "answer": "(1/4,-1)، (5/2,-1/4)، (1,2)، (-1/2,1/2)",
+      "steps": [
+        "P′=C+3/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "COOLDOWN-1",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (1,-1)، (4,0)، (2,3) بمعامل 3/2 ومركز (1,-1). أوجد الصورة وارسم.",
+      "answer": "(1,-1)، (11/2,1/2)، (5/2,5)",
+      "steps": [
+        "P′=C+3/2(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "EX2",
+      "physicalPage": 74,
+      "printedPage": 631,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مصدر ضوء يبعد 40 مم عن فيلم عرضه 30 مم. يراد عرض صورة 18 سم. ما المسافة من الفيلم إلى الصورة؟",
+      "answer": "200 مم",
+      "steps": [
+        "18 سم=180 مم؛ k=6؛ المسافة من المصدر 240 مم؛ اطرح 40."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "G2",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول من المركز إلى رأس أصلي 4 وإلى صورته 14 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.",
+      "answer": "7/2؛ تكبير؛ 10",
+      "steps": [
+        "معامل القياس=طول الصورة÷طول الأصل؛ المسافة بينهما فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice",
+        "uae.g10.general.u08.l06.dilation_side_length"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول من المركز إلى رأس أصلي 8 وإلى صورته 12 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.",
+      "answer": "3/2؛ تكبير؛ 4",
+      "steps": [
+        "معامل القياس=طول الصورة÷طول الأصل؛ المسافة بينهما فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice",
+        "uae.g10.general.u08.l06.dilation_side_length"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "يبدو كائن دقيق طوله 150 ميكرومتراً في صورة طولها 45 مم. ما معامل التكبير؟",
+      "answer": "300",
+      "steps": [
+        "150 ميكرومتراً=0.15 مم؛ 45÷0.15=300."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "إنشاء واستدلال",
+      "prompt": "A=(0,0), B=(2,1), C=(4,0). مدد B,C بمعامل 2 حول A لتصبح D,E. أثبت DE∥BC.",
+      "answer": "D=(4,2)، E=(8,0)؛ ميل BC=(0−1)/(4−2)=−1/2 وميل DE=−2/4=−1/2.",
+      "steps": [
+        "احسب الإحداثيات ثم قارن الميول."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مثلث قائم أضلاعه 6،8،10 سم؛ مُدد حتى أصبح محيطه 60 سم. ما طول وتر الصورة؟",
+      "answer": "25 سم",
+      "steps": [
+        "محيط الأصل 24؛ k=60/24=5/2؛ الوتر 25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول من المركز إلى رأس أصلي 12 وإلى صورته 8 على الشعاع نفسه. حدّد المعامل والنوع.",
+      "answer": "2/3؛ تصغير",
+      "steps": [
+        "معامل القياس=طول الصورة÷طول الأصل؛ المسافة بينهما فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice",
+        "uae.g10.general.u08.l06.dilation_side_length"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مثلث أضلاعه 8،12،16؛ ما أطوال الصورة عند k=5/4؟",
+      "answer": "10،15،20",
+      "steps": [
+        "اضرب كل ضلع في 5/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "أي تحويل يحفظ الزوايا والتوجيه لكنه يغيّر الأطوال إذا k=2؟",
+      "answer": "تمدد بمعامل 2",
+      "steps": [
+        "التمدد تشابه وليس تطابقاً إذا |k|≠1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مثلث قائم أضلاعه 3،4،5 سم، وصورته محيطها 48 سم. ما مساحة الصورة؟",
+      "answer": "96 سم²",
+      "steps": [
+        "k=48/12=4؛ مساحة الأصل=6؛ مساحة الصورة=6×16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مثلث A(0,0),B(0,6),C(8,0)، وصورته بتمدد مركز A؛ D صورة B عند (0,9). ما طول DE، حيث E صورة C؟",
+      "answer": "15",
+      "steps": [
+        "k=9/6=3/2؛ BC=10؛ DE=15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مربع ضلعه √8، وتمدد بمعامل √2. أوجد طول ضلع الصورة.",
+      "answer": "4",
+      "steps": [
+        "√8×√2=√16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "شبه منحرف ساقاه متساويتان، أحد أضلاع قاعدته طوله 8. بعد التمدد k=1.5 ما طول القاعدة المناظرة؟",
+      "answer": "12",
+      "steps": [
+        "8×1.5=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "علم مستطيل 4×6، صورته 6×9. ما نسبة محيط الأصل إلى الصورة؟",
+      "answer": "2/3",
+      "steps": [
+        "المحيط يتغير بنسبة الأطوال: 4/6=2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول من المركز إلى رأس أصلي 8 وإلى صورته 5 على الشعاع نفسه. حدّد المعامل والنوع.",
+      "answer": "5/8؛ تصغير",
+      "steps": [
+        "معامل القياس=طول الصورة÷طول الأصل؛ المسافة بينهما فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice",
+        "uae.g10.general.u08.l06.dilation_side_length"
+      ]
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "P=(−3,2)، P′=(−12,8)، والمركز الأصل. ما المعامل؟",
+      "answer": "4",
+      "steps": [
+        "−12/−3=8/2=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "شكل وصورته: A(1,1)→A′(1,1)، B(3,1)→B′(5,1)، C(3,3)→C′(5,5). ما مركز التمدد؟",
+      "answer": "(1,1)",
+      "steps": [
+        "المركز ثابت؛ وتلتقي خطوط الرؤوس المتناظرة عند A."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "A=(2,−3)→A′=(6,−9) بتمدد مركز الأصل؛ ما B′ إذا B=(5,−4)؟",
+      "answer": "(15,−12)",
+      "steps": [
+        "k=3، اضرب B في 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "topic": "إنشاء واستدلال",
+      "prompt": "مربع رؤوسه (0,2),(2,0),(0,−2),(−2,0) وصورته رؤوسها (0,6),(6,0),(0,−6),(−6,0). صف التمدد ثم أثر دوران الأصل 90° مع الساعة.",
+      "answer": "تمدد حول الأصل k=3؛ الدوران يعيد المربع الأصلي إلى نفسه مع تبديل الرؤوس.",
+      "steps": [
+        "قارن مسافات الرؤوس من الأصل؛ وطبّق قاعدة (y,−x)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول من المركز إلى رأس أصلي 10 وإلى صورته 4 على الشعاع نفسه. حدّد المعامل والنوع.",
+      "answer": "2/5؛ تصغير",
+      "steps": [
+        "معامل القياس=طول الصورة÷طول الأصل؛ المسافة بينهما فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice",
+        "uae.g10.general.u08.l06.dilation_side_length"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "لديك 80غ محلول ملحي تركيزه 15%. كم غ ماء نقي تضيف للحصول على 10%؟",
+      "answer": "40غ",
+      "steps": [
+        "كتلة الملح 12غ؛ 12/(80+w)=0.1؛ w=40."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "لوحة 0.8م×1.6م، يصغرها مصور إلى ربع القياس. ما أبعاد الورقة اللازمة؟",
+      "answer": "20×40 سم على الأقل",
+      "steps": [
+        "حوّل إلى سم ثم اضرب في 1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "وسّع (x−5)².",
+      "answer": "x²−10x+25",
+      "steps": [
+        "(a−b)²=a²−2ab+b²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "حدد عدد محاور التناظر في مثلث مختلف الأضلاع.",
+      "answer": "0",
+      "steps": [
+        "اختبر الانعكاس عبر كل خط مرشح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l05.symmetry_profile"
+      ]
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "حدد عدد محاور التناظر في شبه منحرف متساوي الساقين.",
+      "answer": "1",
+      "steps": [
+        "اختبر الانعكاس عبر كل خط مرشح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l05.symmetry_profile"
+      ]
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "حدد عدد محاور التناظر في سداسي منتظم.",
+      "answer": "6",
+      "steps": [
+        "اختبر الانعكاس عبر كل خط مرشح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l05.symmetry_profile"
+      ]
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "مراجعة التركيب",
+      "prompt": "طبّق إزاحة (2,3) ثم انعكاس y على (-3,-2)، (0,-1)، (-2,2).",
+      "answer": "(1,1)، (-2,2)، (0,5)",
+      "steps": [
+        "احسب الصورة الوسيطة ثم النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l04.composition_coordinates"
+      ]
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "مراجعة التركيب",
+      "prompt": "طبّق دوران 90° عكس الساعة ثم إزاحة (3,1) على (-2,-1)، (1,0)، (-1,3).",
+      "answer": "(4,-1)، (3,2)، (0,0)",
+      "steps": [
+        "احسب الصورة الوسيطة ثم النهائية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l04.composition_coordinates"
+      ]
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "متغير طبيعي متوسطه 12 وانحرافه 2. أوجد P(X>10)، والعدد المتوقع من 30 مشاهدة يقع بين 11 و13. قرّب النسبة إلى عُشر بالمئة والعدد إلى صحيح.",
+      "answer": "84.1%؛ 11 مشاهدة",
+      "steps": [
+        "حوّل إلى z؛ استخدم مساحة التوزيع الطبيعي؛ العدد المتوقع=30×الاحتمال."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "حل 64.8=2x لأقرب عُشر.",
+      "answer": "32.4",
+      "steps": [
+        "اعزل x بالقسمة أو الضرب؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "حل 90/π=x لأقرب عُشر.",
+      "answer": "28.6",
+      "steps": [
+        "اعزل x بالقسمة أو الضرب؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "حل 180=πx لأقرب عُشر.",
+      "answer": "57.3",
+      "steps": [
+        "اعزل x بالقسمة أو الضرب؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "حل 240/x=π لأقرب عُشر.",
+      "answer": "76.4",
+      "steps": [
+        "اعزل x بالقسمة أو الضرب؛ قرّب في النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q1",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مستقيم ميله 1/2 لا يمر بمركز التمدد. ما ميل صورته عند k=3/2؟",
+      "answer": "1/2",
+      "steps": [
+        "فرق الإحداثيات في البسط والمقام يضرب في k؛ الميل ثابت."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q2",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مستقيم ميله 2/2 لا يمر بمركز التمدد. ما ميل صورته عند k=3/2؟",
+      "answer": "2/2",
+      "steps": [
+        "فرق الإحداثيات في البسط والمقام يضرب في k؛ الميل ثابت."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مستقيم ميله 3/2 لا يمر بمركز التمدد. ما ميل صورته عند k=3/2؟",
+      "answer": "3/2",
+      "steps": [
+        "فرق الإحداثيات في البسط والمقام يضرب في k؛ الميل ثابت."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q4",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "ما صورة مستقيم يمر بمركز التمدد عند k=−1/2؟",
+      "answer": "المستقيم نفسه",
+      "steps": [
+        "كل نقطة تنتقل على المستقيم المار بالمركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q6",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "topic": "إنشاء واستدلال",
+      "prompt": "أثبت الفرق بين صورة مستقيم يمر بالمركز وآخر لا يمر به.",
+      "answer": "عند C الأصل، معادلة ax+by=c تصبح ax′+by′=kc. إذا c=0 بقي المستقيم؛ وإلا يكون موازياً وقد يطابقه عند k=1.",
+      "steps": [
+        "عوّض x=x′/k وy=y′/k؛ المعامل غير صفري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "LAB-A3A",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-2,-2)، (1,-1) بمعامل 3/4 ومركز (1,1). أوجد الصورة وارسم.",
+      "answer": "(-5/4,-5/4)، (1,-1/2)",
+      "steps": [
+        "P′=C+3/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "LAB-A3B",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "إحداثيات التمدد",
+      "prompt": "مدد النقاط (-2,-2)، (1,-1) بمعامل 5/4 ومركز (1,1). أوجد الصورة وارسم.",
+      "answer": "(-11/4,-11/4)، (1,-3/2)",
+      "steps": [
+        "P′=C+5/4(P−C).",
+        "طبّق القاعدة على كل رأس؛ المسافات تتضاعف بمقدار |k|."
+      ],
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.dilation_coordinates"
+      ]
+    },
+    {
+      "id": "LAB-Q7",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "قطعة أصلية طولها 16، احسب طولي صورتيها بمعاملي 3/4 و5/4.",
+      "answer": "12،20",
+      "steps": [
+        "الأطوال تتغير بعامل القيمة المطلقة، والتركيب حول مركز واحد يضرب المعاملات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q8",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "ما نسبتا طولي الصورتين السابقين إلى الأصل؟",
+      "answer": "3/4،5/4",
+      "steps": [
+        "الأطوال تتغير بعامل القيمة المطلقة، والتركيب حول مركز واحد يضرب المعاملات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q9",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "كيف يتغير الطول بمعاملي 3/4 و5/4؟",
+      "answer": "الأولى تصغير 25% والثانية تكبير 25%",
+      "steps": [
+        "الأطوال تتغير بعامل القيمة المطلقة، والتركيب حول مركز واحد يضرب المعاملات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q10",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول 20، ومعاملا التمدد −3/4 و−5/4. ما الطولان؟",
+      "answer": "15،25",
+      "steps": [
+        "الأطوال تتغير بعامل القيمة المطلقة، والتركيب حول مركز واحد يضرب المعاملات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q11",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "ما عامل تغير طول أي قطعة عند معامل k؟",
+      "answer": "|k|",
+      "steps": [
+        "الأطوال تتغير بعامل القيمة المطلقة، والتركيب حول مركز واحد يضرب المعاملات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q12",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "تمدد قطعة بمعامل 3/2 ثم تمدد صورتها بمعامل 2/3 حول المركز نفسه. ما المعامل الكلي؟",
+      "answer": "1",
+      "steps": [
+        "الأطوال تتغير بعامل القيمة المطلقة، والتركيب حول مركز واحد يضرب المعاملات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "REV-Q33",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول من المركز إلى رأس أصلي 20 وإلى صورته 9 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.",
+      "answer": "9/20؛ تصغير؛ 11",
+      "steps": [
+        "معامل القياس=طول الصورة÷طول الأصل؛ المسافة بينهما فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice",
+        "uae.g10.general.u08.l06.dilation_side_length"
+      ]
+    },
+    {
+      "id": "REV-Q34",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "صورة شفافة عرضها 1.5 سم، تُعرض بعرض 18 سم. ما التكبير؟",
+      "answer": "12",
+      "steps": [
+        "18/1.5=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "TEST-Q3",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "صورة 6×8 سم يراد تكبيرها إلى ارتفاع 16 سم، والآلة لا تتجاوز 150% لكل مرة. أعط معاملين صالحين على مرحلتين.",
+      "answer": "4/3 ثم 3/2",
+      "steps": [
+        "حاصل ضرب المعاملين 2، وكل منهما لا يتجاوز 1.5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    },
+    {
+      "id": "COOLDOWN-2",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "طول من المركز إلى رأس أصلي 15 وإلى صورته 9 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.",
+      "answer": "3/5؛ تصغير؛ 6",
+      "steps": [
+        "معامل القياس=طول الصورة÷طول الأصل؛ المسافة بينهما فرق الطولين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice",
+        "uae.g10.general.u08.l06.dilation_side_length"
+      ]
+    },
+    {
+      "id": "COOLDOWN-3",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "التمدد وقياس التشابه",
+      "prompt": "مساحة شكل 20 سم²، ومعامل تمدده 3/2. ما مساحة الصورة؟",
+      "answer": "45 سم²",
+      "steps": [
+        "20×(3/2)²=45."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u11.l06.proof_step_choice"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "G3",
+      "physicalPage": 73,
+      "printedPage": 630,
+      "item": "EX1",
+      "group": "EX1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 55,
+      "printedPage": 582,
+      "item": "EX1",
+      "group": "EX1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 73,
+      "printedPage": 630,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 55,
+      "printedPage": 582,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 73,
+      "printedPage": 630,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 55,
+      "printedPage": 582,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "item": "EX3",
+      "group": "EX3",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 57,
+      "printedPage": 584,
+      "item": "EX3",
+      "group": "EX3",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 57,
+      "printedPage": 584,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 57,
+      "printedPage": 584,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 59,
+      "printedPage": 586,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 59,
+      "printedPage": 586,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 59,
+      "printedPage": 586,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 61,
+      "printedPage": 588,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "item": "E6",
+      "group": "REV-E6",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 67,
+      "printedPage": 594,
+      "item": "E6",
+      "group": "REV-E6",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "item": "Q32",
+      "group": "REV-Q32",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 67,
+      "printedPage": 594,
+      "item": "Q32",
+      "group": "REV-Q32",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "item": "Q4",
+      "group": "TEST-Q4",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 68,
+      "printedPage": 595,
+      "item": "Q4",
+      "group": "TEST-Q4",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "item": "Q5",
+      "group": "TEST-Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 68,
+      "printedPage": 595,
+      "item": "Q5",
+      "group": "TEST-Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-A1",
+      "group": "LAB-A1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-A1",
+      "group": "LAB-A1",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-A2",
+      "group": "LAB-A2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-A2",
+      "group": "LAB-A2",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-Q5",
+      "group": "LAB-Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-Q5",
+      "group": "LAB-Q5",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 74,
+      "printedPage": 631,
+      "item": "EX2",
+      "group": "EX2",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 56,
+      "printedPage": 583,
+      "item": "EX2",
+      "group": "EX2",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 75,
+      "printedPage": 632,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 57,
+      "printedPage": 584,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 76,
+      "printedPage": 633,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 58,
+      "printedPage": 585,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 59,
+      "printedPage": 586,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 59,
+      "printedPage": 586,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 77,
+      "printedPage": 634,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 59,
+      "printedPage": 586,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 60,
+      "printedPage": 587,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 60,
+      "printedPage": 587,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 60,
+      "printedPage": 587,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 60,
+      "printedPage": 587,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 78,
+      "printedPage": 635,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 60,
+      "printedPage": 587,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 61,
+      "printedPage": 588,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 61,
+      "printedPage": 588,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 61,
+      "printedPage": 588,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 61,
+      "printedPage": 588,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 79,
+      "printedPage": 636,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 61,
+      "printedPage": 588,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 80,
+      "printedPage": 637,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 62,
+      "printedPage": 589,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-Q1",
+      "group": "LAB-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-Q1",
+      "group": "LAB-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-Q2",
+      "group": "LAB-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-Q2",
+      "group": "LAB-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-Q3",
+      "group": "LAB-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-Q3",
+      "group": "LAB-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-Q4",
+      "group": "LAB-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-Q4",
+      "group": "LAB-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 71,
+      "printedPage": 628,
+      "item": "LAB-Q6",
+      "group": "LAB-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 53,
+      "printedPage": 580,
+      "item": "LAB-Q6",
+      "group": "LAB-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-A3A",
+      "group": "LAB-A3A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-A3A",
+      "group": "LAB-A3A",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-A3B",
+      "group": "LAB-A3B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-A3B",
+      "group": "LAB-A3B",
+      "printedParts": [
+        "coordinates",
+        "drawing"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-Q7",
+      "group": "LAB-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-Q7",
+      "group": "LAB-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-Q8",
+      "group": "LAB-Q8",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-Q8",
+      "group": "LAB-Q8",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-Q9",
+      "group": "LAB-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-Q9",
+      "group": "LAB-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-Q10",
+      "group": "LAB-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-Q10",
+      "group": "LAB-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-Q11",
+      "group": "LAB-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-Q11",
+      "group": "LAB-Q11",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 72,
+      "printedPage": 629,
+      "item": "LAB-Q12",
+      "group": "LAB-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 54,
+      "printedPage": 581,
+      "item": "LAB-Q12",
+      "group": "LAB-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "item": "Q33",
+      "group": "REV-Q33",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 67,
+      "printedPage": 594,
+      "item": "Q33",
+      "group": "REV-Q33",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 85,
+      "printedPage": 642,
+      "item": "Q34",
+      "group": "REV-Q34",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 67,
+      "printedPage": 594,
+      "item": "Q34",
+      "group": "REV-Q34",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 86,
+      "printedPage": 643,
+      "item": "Q3",
+      "group": "TEST-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G4",
+      "physicalPage": 68,
+      "printedPage": 595,
+      "item": "Q3",
+      "group": "TEST-Q3",
+      "printedParts": []
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "COOLDOWN-1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "EX1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "EX3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "G1A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "G1B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G3A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "G3B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "LAB-A1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "LAB-A2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "LAB-A3A",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "LAB-A3B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "LAB-Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q15",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q6",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q7",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q8",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "REV-E6",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "REV-Q32",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "TEST-Q4",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "TEST-Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-073-G3-73-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 73,
+        "printedPage": 630
+      },
+      "expectedMathematics": "تعريف التمدد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-55-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 55,
+        "printedPage": 582
+      },
+      "expectedMathematics": "تعريف التمدد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-71-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 71,
+        "printedPage": 628
+      },
+      "expectedMathematics": "تعريف التمدد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-53-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 53,
+        "printedPage": 580
+      },
+      "expectedMathematics": "تعريف التمدد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-74-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 74,
+        "printedPage": 631
+      },
+      "expectedMathematics": "التكبير والتصغير",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-56-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 56,
+        "printedPage": 583
+      },
+      "expectedMathematics": "التكبير والتصغير",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-75-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 75,
+        "printedPage": 632
+      },
+      "expectedMathematics": "الإحداثيات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-57-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 57,
+        "printedPage": 584
+      },
+      "expectedMathematics": "الإحداثيات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-71-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 71,
+        "printedPage": 628
+      },
+      "expectedMathematics": "حفظ الزوايا والتناسب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-53-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 53,
+        "printedPage": 580
+      },
+      "expectedMathematics": "حفظ الزوايا والتناسب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-72-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 72,
+        "printedPage": 629
+      },
+      "expectedMathematics": "حفظ الزوايا والتناسب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-54-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 54,
+        "printedPage": 581
+      },
+      "expectedMathematics": "حفظ الزوايا والتناسب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-78-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 78,
+        "printedPage": 635
+      },
+      "expectedMathematics": "حفظ الزوايا والتناسب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-60-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 60,
+        "printedPage": 587
+      },
+      "expectedMathematics": "حفظ الزوايا والتناسب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-74-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 74,
+        "printedPage": 631
+      },
+      "expectedMathematics": "تطبيقات المقياس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-56-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 56,
+        "printedPage": 583
+      },
+      "expectedMathematics": "تطبيقات المقياس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G3-76-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 76,
+        "printedPage": 633
+      },
+      "expectedMathematics": "تطبيقات المقياس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-073-G4-58-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G4",
+        "sourcePdfSha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+        "sourcePdfPath": "Grade_11/01_Student_Books/03-1.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 58,
+        "printedPage": 585
+      },
+      "expectedMathematics": "تطبيقات المقياس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "G3:10-6 (ص PDF 73)؛ G4:9-6 (ص PDF 55)",
+      "advanced": "—",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Explicit indexed body locator"
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": true,
+        "reason": "Explicit indexed body locator"
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "G3"
+    ],
+    "supplementaryBodySources": [
+      "G4"
+    ],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "7e00b5e0d1ce99734d5a64f0f7350d5e64da140eaf98ad0ca65f2634b2ddef09",
+  "cooldown": {
+    "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
+    "items": [
+      {
+        "id": "COOLDOWN-1",
+        "prompt": "مدد النقاط (1,-1)، (4,0)، (2,3) بمعامل 3/2 ومركز (1,-1). أوجد الصورة وارسم.",
+        "answer": "(1,-1)، (11/2,1/2)، (5/2,5)"
+      },
+      {
+        "id": "COOLDOWN-2",
+        "prompt": "طول من المركز إلى رأس أصلي 15 وإلى صورته 9 على الشعاع نفسه. حدّد المعامل والنوع والمسافة بين الرأس وصورته.",
+        "answer": "3/5؛ تصغير؛ 6"
+      },
+      {
+        "id": "COOLDOWN-3",
+        "prompt": "مساحة شكل 20 سم²، ومعامل تمدده 3/2. ما مساحة الصورة؟",
+        "answer": "45 سم²"
+      }
+    ]
+  }
+}

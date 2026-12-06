@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-010",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:04",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l04.line_point",
+    "uae.g11.unified.u02.l04.line_two_points",
+    "uae.g11.unified.u02.l04.line_related",
+    "uae.g11.unified.u02.l04.line_context",
+    "uae.g11.unified.u02.l04.line_crossing",
+    "uae.g11.unified.u02.l04.direct_variation"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic family",
+    "unrelated prerequisite review used as current mastery",
+    "families absent from source"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "unit2-function-graph-v1",
+    "StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l04.line_point",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–2: given intercept, arbitrary point, exact fractional slope and decimal intercept",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check original point and slope via second point, exact cross multiplication.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l04.line_two_points",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–2: integer or decimal coordinate pairs and graph-equivalent coordinates",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check both original coordinates exactly; distinct abscissae.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l04.line_related",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–1: distinct parallel and perpendicular, signed rational reference slope",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check passage through original point and required slope via second point.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l04.line_context",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–6: fixed charge, decimal commission, two-time growth, decline, distribution, two-pay observations, service fee",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check original model values at zero and one and evaluate submitted line at requested x.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l04.line_crossing",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–1: equality of delivery costs or direct variation values",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check equality of the original linear expressions at submitted x by cross multiplication.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l04.direct_variation",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–1: constant and evaluated value from signed exact ratio",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify submitted value from original known ratio by cross multiplication.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l04-ar.rich-lesson-v2.json",
+    "required": [
+      "ميل ومقطع",
+      "نقطتان",
+      "متوازيان ومتعامدان",
+      "تكلفة وعمولة",
+      "مستطيل وقطر",
+      "جداول التغير الطردي والتمثيلات على مقياس مشترك"
+    ],
+    "freeDrawing": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedWriteLinesTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

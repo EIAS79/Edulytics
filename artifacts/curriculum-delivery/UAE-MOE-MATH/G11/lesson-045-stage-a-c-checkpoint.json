@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-045",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:04",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "PRIOR_LOCAL_SOURCE_REVIEW_REUSED; SCOPED NUMBERED SOURCE_ACTION_LEDGER_STATICALLY_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "EXISTING FOUR SHARED ENGINE EXTENSIONS REGISTERED; REUSED FAMILIES BOUND; TESTS WRITTEN NOT RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceCounts": {
+    "sourceParentAndInstructionalLocations": 246,
+    "sourceLearningActions": 275,
+    "printedMultipartChildren": 46,
+    "sourceVisualMappings": 14,
+    "sharedGroups": 249,
+    "nativeVisualEntries": 14
+  },
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": true,
+  "firstIncompleteLessonOrdinal": 46,
+  "nextEligibleLessonOrdinal": 46,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "sourceParityPercent": null,
+  "productionRouting": false,
+  "sourceLimitations": [
+    "G2 PDF49: printed even-power logarithm inequality includes the center where the argument is zero; original worked equivalent explicitly excludes that point.",
+    "Source PDF checksum carried forward from inventory; not rehashed this session.",
+    "Original environmental example is treated only as mathematical modelling with fictional values, not water safety advice.",
+    {
+      "id": "G11-045-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Teacher-only original not inspected; 3 original items retained."
+    },
+    {
+      "id": "G11-045-ACCESS",
+      "status": "PRIOR_LOCAL_REVIEW_REUSED",
+      "reason": "Our-CS offline; library file named 02-1.pdf was rejected (76 pages, different checksum). Used prior saved local G2 source review and did not substitute the mismatched file."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent source-action and visual parity audit, including source review denominator; fresh G2 pages not available this session.",
+    "Execute written tests and verify runtime, integration, and RTL/visual rendering. No tests or CI manually executed."
+  ],
+  "authoringEvidence": {
+    "parentCommit": "a966a2ae4fa1ae64753c9b8476363b33ce1ef356",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l04-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "6e8f53ede28a2367bc08a633d0c7171878dc1a93b31288a5f1c3f366f9838c66",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.CommonNaturalLog.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCommonNaturalLogTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-source-evidence.md"
+  },
+  "continuationLog": {
+    "endUtc": "2026-12-03T11:35:35.746Z",
+    "timingNote": "Existing draft and kernel reused; exact original start not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCommonNaturalLogTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  }
+}

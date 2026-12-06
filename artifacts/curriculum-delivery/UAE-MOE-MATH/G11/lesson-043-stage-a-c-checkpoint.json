@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-043",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:02",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE; G2 UNNUMBERED ORPHAN DIAGRAM DISCLOSED",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 44,
+  "nextEligibleLessonOrdinal": 44,
+  "remainingGaps": [],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceCounts": {
+    "sourceParentAndInstructionalLocations": 458,
+    "sourceLearningActions": 513,
+    "printedMultipartChildren": 85,
+    "sourceVisualMappings": 139,
+    "sharedGroups": 289,
+    "nativeVisualEntries": 88
+  },
+  "sourceLimitations": [
+    {
+      "id": "G11-043-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Original teacher-only item not inspected; three original exit tasks authored."
+    },
+    {
+      "id": "G11-043-G2-Q69",
+      "status": "SOURCE_PRINT_DEFECT_NOT_VISIBLE_NUMBERED_ITEM",
+      "reason": "General book G2 PDF21 (printed 371) visibly jumps from Q68 to Q70 and shows only a triangle diagram without a printed Q69 statement or number. Re-read same page. Excluded from visible numbered denominator; no invented statement or source alignment. Record for Stage D/source replacement if a complete edition becomes available."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent source parity/denominator and visual/RTL/runtime audit, including any newly available complete G2 Q69 source.",
+    "Execute written tests and check existing/reused family runtime behavior."
+  ],
+  "authoringEvidence": {
+    "parentCommit": "1728f618a519806d82ead07c21c12776a1ee8c57",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l02-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "dfe881218676f45abff9184af8248f506abe7453c8ed042a368cb70862819623",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.Logarithmic.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogarithmicTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-teacher-rubric.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-source-evidence.md"
+  },
+  "continuationLog": {
+    "endUtc": "2026-12-02T13:17:48.262Z",
+    "timingNote": "Integration time recorded; exact wall-clock duration not separately established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogarithmicTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  }
+}

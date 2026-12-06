@@ -1,0 +1,2964 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:03",
+  "status": "STATIC_AUTHORED",
+  "criteria": [
+    "تحديد مجال الحجج وصلاحية الأساس قبل التوسيع أو الدمج",
+    "تطبيق خواص الضرب والقسمة والقوة وتغيير الأساس بدقة",
+    "التحقق من جميع الجذور وعدم قبول الجذور الدخيلة",
+    "سلامة التمثيل البياني والاستدلال والنماذج والتقريب",
+    "الحفاظ على وحدات القياس وتفسير شروط صلاحية النموذج"
+  ],
+  "items": [
+    {
+      "groupId": "M-OBJECTIVES",
+      "expected": "b>0، b≠1، u,v>0؛ الضرب جمع، القسمة طرح، القوة معامل؛ log_b u=ln u/ln b.",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-PROOF-PRODUCT",
+      "expected": "log_b(uv)=log_b(b^(m+n))=m+n=log_b u+log_b v.",
+      "steps": [
+        "اكتب u وv كقوى للأساس نفسه.",
+        "طبق قانون ضرب القوى."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX1a",
+      "expected": "4ln2+ln3",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX1b",
+      "expected": "3ln3−4ln2",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G1a",
+      "expected": "2log3+log5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G1b",
+      "expected": "2log3−log5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX2a",
+      "expected": "3/8",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX2b",
+      "expected": "10",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G2a",
+      "expected": "4/9",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G2b",
+      "expected": "13",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX3a",
+      "expected": "log8+3logx−4logy",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX3b",
+      "expected": "4lnx−½ln(2x+3)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G3a",
+      "expected": "log_7 5+2log_7 a+log_7 b+3log_7 c",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G3b",
+      "expected": "ln(2y+5)−ln3−⅓lny",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX4a",
+      "expected": "log_2(x³/√(x+4))",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX4b",
+      "expected": "ln(x⁵(x−3)²)",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G4a",
+      "expected": "log_3((5x)²/(x+2)^4)",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX5a",
+      "expected": "1.4037",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX5b",
+      "expected": "-1.585",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G5a",
+      "expected": "1.9549",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G5b",
+      "expected": "1.3107",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G5c",
+      "expected": "-1.544",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX6a",
+      "expected": "701.96 سنتًا",
+      "steps": [
+        "احسب نسبة الترددين.",
+        "طبّق تغيير الأساس واضرب في 1200."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-EX6b",
+      "expected": "386.31 سنتًا",
+      "steps": [
+        "احسب نسبة الترددين.",
+        "طبّق تغيير الأساس واضرب في 1200."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G6a",
+      "expected": "2",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-G6b",
+      "expected": "-2",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q1",
+      "expected": "3 ln 2 − ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q2",
+      "expected": "4 ln 2 + 2 ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q3",
+      "expected": "5 ln 2 + ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q4",
+      "expected": "−ln 2 + 3 ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q5",
+      "expected": "-2 ln 2 + ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q6",
+      "expected": "ln 2 − 2 ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q7",
+      "expected": "4 ln 2 + 3 ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q8",
+      "expected": "3 ln 2 − 2 ln 5",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q9",
+      "expected": "2 ln 3 + ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q10",
+      "expected": "-3 ln 3 + 2 ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q11",
+      "expected": "-2 ln 3 + ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q12",
+      "expected": "ln 3 + 2 ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q13",
+      "expected": "4 ln 3 + ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q14",
+      "expected": "-5 ln 3 + 3 ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q15",
+      "expected": "-3 ln 3 + 4 ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q16",
+      "expected": "5 ln 3 + 2 ln 7",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q17",
+      "expected": "أ) log[H⁺]+log[OH⁻]؛ ب) مجموع اللوغاريتمين −14؛ ج) 5×10⁻⁷ M.",
+      "steps": [
+        "استعمل خاصية الضرب.",
+        "اقسم ثابت حاصل الضرب على التركيز المعلوم."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q18",
+      "expected": "أ) w=60+90log d؛ ب) 150 ميل/ساعة.",
+      "steps": [
+        "خذ log للطرفين ثم اعزل w."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q19",
+      "expected": "1/2",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q20",
+      "expected": "8",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q21",
+      "expected": "34",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q22",
+      "expected": "1",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q23",
+      "expected": "10",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q24",
+      "expected": "3/2",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q25",
+      "expected": "30",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q26",
+      "expected": "6/5",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q27",
+      "expected": "−2",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q28",
+      "expected": "5/6",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q29",
+      "expected": "log_7 5+2log_7 x+4log_7 y+log_7 z",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q30",
+      "expected": "5lnx−⅓ln(x+4)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q31",
+      "expected": "3log_4 p+log_4 q−¼log_4(2q−1)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q32",
+      "expected": "ln3+lnd+4lnf−⅓ln(2−d)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q33",
+      "expected": "log_13 a−2log_13 b+6log_13 c+4log_13 d",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q34",
+      "expected": "3log_8 h+9log_8 j−4log_8 k",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q35",
+      "expected": "log_5 8+3log_5 t+log_5 u−2log_5 v",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q36",
+      "expected": "5log_3 a−4log_3 b+2log_3 c",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q37",
+      "expected": "ln5+3lna+4lnb+lnc−¼ln(b−2)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q38",
+      "expected": "log_3(2x+5)−(1/7)log_3(2−x)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q39",
+      "expected": "log_4(x²/√(8−x))؛ 0<x<8",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q40",
+      "expected": "log_5((3x)^4/∛(2x+1))؛ x>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q41",
+      "expected": "log_2(a⁵b/(4c)^3)؛ a,b,c>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q42",
+      "expected": "ln((x+2)^3/(3x+5)^(1/4))؛ x>−5/3",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q43",
+      "expected": "log_7((2x)^3/(x−4))؛ x>4",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q44",
+      "expected": "ln(7a⁵c/b⁸)؛ a,b,c>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q45",
+      "expected": "log_5((2a)^3bc⁴)؛ a,b,c>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q46",
+      "expected": "log_3(x/(y²z⁴))؛ x,y,z>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q47",
+      "expected": "ln((3a−b)^(1/3)/(2b+c)^(1/4))؛ الحجتان موجبتان",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q48",
+      "expected": "log_4(7/√(3x−2))؛ x>2/3",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/73",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q49",
+      "expected": "1.7604",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/74",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q50",
+      "expected": "1.7297",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/75",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q51",
+      "expected": "0.8856",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/76",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q52",
+      "expected": "0.1667",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q53",
+      "expected": "1.9688",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q54",
+      "expected": "1.9555",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q55",
+      "expected": "1.0017",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q56",
+      "expected": "0.5",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/81",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q57",
+      "expected": "غير معرف؛ الأساس يجب أن يكون موجبًا وغير 1.",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/82",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q58",
+      "expected": "0.2909",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/83",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q59",
+      "expected": "أ) 8.32 ثانية؛ ب) 588 خطوة.",
+      "steps": [
+        "طبق تغيير الأساس؛ اعكس الدالة الأسية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q60",
+      "expected": "أ) 4؛ ب) 6 سنة.",
+      "steps": [
+        "اعزل عامل التضاؤل واستعمل تغيير الأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/85",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q61",
+      "expected": "1",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/86",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q62",
+      "expected": "4",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/87",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q63",
+      "expected": "2",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/88",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q64",
+      "expected": "3",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/89",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q65",
+      "expected": "-3",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/90",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q66",
+      "expected": "2",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q67",
+      "expected": "1",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/92",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q68",
+      "expected": "-4",
+      "steps": [
+        "استخدم log_b x=ln(x)/ln(b).",
+        "تحقق من أن الحجة موجبة والأساس موجب ولا يساوي 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q69",
+      "expected": "½lnx+¼ln(x+5)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q70",
+      "expected": "3log_6 x+4log_6 y−⅓log_6(2x−y)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/95",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q71",
+      "expected": "log_12 13−¾log_12 x−¼log_12(7x−2)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/96",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q72",
+      "expected": "ln7+3lnx+2lny+4lnz−6ln(y−3)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/97",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q73",
+      "expected": "(2/5)log_9 x+(3/5)log_9 y+(1/5)log_9(z−2)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/98",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q74",
+      "expected": "log_11 7+(1/5)log_11 x−(1/5)log_11(x+8)",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q75",
+      "expected": "أ) (2/3)(log E−4.4)؛ ب) 5.07؛ ج) 5000 مرة؛ د) 10^10.4≈25118864315 J.",
+      "steps": [
+        "وسع القسمة ثم احسب النسب أو اعكس النموذج."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/100",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q76",
+      "expected": "ln(x^(1/2)y^(3/4)z^(1/3))؛ x,y,z>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q77",
+      "expected": "log_3(7x^(13/3)/(x+2)^(1/3))؛ x>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/102",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q78",
+      "expected": "ln(12/((2x)^(1/3)(5−x)^(2/3)))؛ 0<x<5",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/103",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q79",
+      "expected": "log_5(9x^(8/5)y^(32/5)/z^(1/5))؛ x,y,z>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q80",
+      "expected": "log_3(16/(x^(3/2)y^(5/2)√(z+4)))؛ x,y>0,z>−4",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/105",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q81",
+      "expected": "ln(x^(3/2)√(y+5)/(y²(8−x)))؛ 0<x<8,y>0",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/106",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q82",
+      "expected": "3 ln2 ≈ 2.07",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/107",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q83",
+      "expected": "4 ln2 + ln3 ≈ 3.86",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/108",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q84",
+      "expected": "2 ln2 + 4 ln3 ≈ 5.78",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q85",
+      "expected": "3 ln2 + 3 ln3 ≈ 5.37",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/110",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q86",
+      "expected": "-2 ln2 + ln3 ≈ -0.28",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/111",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q87",
+      "expected": "2 ln2 − 3 ln3 ≈ -1.92",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/112",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q88",
+      "expected": "3 ln2 − 4 ln3 ≈ -2.33",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/113",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q89",
+      "expected": "5 ln2 − 2 ln3 ≈ 1.25",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/114",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q90",
+      "expected": "الرسم D؛ ln(x(x+2))؛ x>0؛ متزايدة؛ تقارب x=0.",
+      "steps": [
+        "ادمج اللوغاريتمات دون توسيع المجال.",
+        "استخرج خصائص المنحنى من الحجة وإشارة المعدل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q91",
+      "expected": "الرسم F؛ ln(x/(x+4))؛ x>0؛ متزايدة؛ تقاربان x=0 وy=0.",
+      "steps": [
+        "ادمج اللوغاريتمات دون توسيع المجال.",
+        "استخرج خصائص المنحنى من الحجة وإشارة المعدل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q92",
+      "expected": "الرسم A؛ ln((x+1)^3)؛ x>−1؛ متزايدة؛ تقارب x=−1.",
+      "steps": [
+        "ادمج اللوغاريتمات دون توسيع المجال.",
+        "استخرج خصائص المنحنى من الحجة وإشارة المعدل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q93",
+      "expected": "الرسم C؛ ln√(x−3)؛ x>3؛ متزايدة؛ تقارب x=3.",
+      "steps": [
+        "ادمج اللوغاريتمات دون توسيع المجال.",
+        "استخرج خصائص المنحنى من الحجة وإشارة المعدل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q94",
+      "expected": "الرسم E؛ ln(e⁵(3−x))؛ x<3؛ متناقصة؛ تقارب x=3.",
+      "steps": [
+        "ادمج اللوغاريتمات دون توسيع المجال.",
+        "استخرج خصائص المنحنى من الحجة وإشارة المعدل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/119",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q95",
+      "expected": "الرسم B؛ ln(3/x²)؛ x>0؛ متناقصة؛ تقارب x=0.",
+      "steps": [
+        "ادمج اللوغاريتمات دون توسيع المجال.",
+        "استخرج خصائص المنحنى من الحجة وإشارة المعدل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/120",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q96",
+      "expected": "الأول والثالث متساويان (=1)، ثم الثاني (=log_3 12).",
+      "steps": [
+        "ادمج الحدود وقارن الحجج عند أساس أكبر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/121",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q97",
+      "expected": "الثاني ثم الثالث ثم الأول؛ الحجج 9،12،40.",
+      "steps": [
+        "حوّل القوى إلى داخل اللوغاريتم، ثم قارن."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/122",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q98",
+      "expected": "84 ساعة.",
+      "steps": [
+        "النسبة 128=2⁷؛ الزمن سبعة أجيال."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/123",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q99",
+      "expected": "b=7؛ y=log_7 x.",
+      "steps": [
+        "من النقطة الثانية b^y=x؛ حل للأساس الموجب غير 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/124",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q100",
+      "expected": "b=0.25؛ y=log_0.25 x.",
+      "steps": [
+        "من النقطة الثانية b^y=x؛ حل للأساس الموجب غير 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/125",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q101",
+      "expected": "b=3؛ y=log_3 x.",
+      "steps": [
+        "من النقطة الثانية b^y=x؛ حل للأساس الموجب غير 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/126",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q102",
+      "expected": "b=900؛ y=log_900 x.",
+      "steps": [
+        "من النقطة الثانية b^y=x؛ حل للأساس الموجب غير 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/127",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q103",
+      "expected": "أ) −log[H⁺]−log[A⁻]+log[HA]؛ ب) 4.3979؛ ج) 10⁻⁶·⁵≈3.1623e-7؛ د) 10⁻⁹.",
+      "steps": [
+        "طبق قوانين الضرب والقسمة؛ Ka=10^(−pKa)."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/128",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q104",
+      "expected": "3",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/129",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q105",
+      "expected": "7",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/130",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q106",
+      "expected": "9",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/131",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q107",
+      "expected": "9",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/132",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q108",
+      "expected": "log_2 15",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/133",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q109",
+      "expected": "log_3 4",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/134",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q110",
+      "expected": "2",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/135",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q111",
+      "expected": "log_7 3",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/136",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q112",
+      "expected": "أ) K(log c−2log d)؛ ب) −2Klog2.",
+      "steps": [
+        "عوّض عن I واستعمل خاصيتي القسمة والقوة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/137",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q113",
+      "expected": "من u=b^m,v=b^n ينتج u/v=b^(m−n)، ومن ثم الفرق. مثال b=2,u=32,v=4 يعطي 3.",
+      "steps": [
+        "استعمل تعريف اللوغاريتم وقانون القسمة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/138",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q114",
+      "expected": "u=b^m ⇒ u^r=b^(mr) ⇒ النتيجة؛ المثال يعطي 1.",
+      "steps": [
+        "استعمل قانون قوة القوة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/139",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q115",
+      "expected": "إذا y=log_b x فإن b^y=x؛ أخذ log_a يعطي ylog_a b=log_a x، والمقام غير صفر.",
+      "steps": [
+        "طبق خاصية القوة ثم اعزل y."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/140",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q116",
+      "expected": "تحجيم رأسي بعامل 1/ln5؛ المجال والتقارب والمقطع ثابتة.",
+      "steps": [
+        "استعمل تغيير الأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/141",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q117",
+      "expected": "الأعداد من الصورة 2^a·3^b·5^c، حيث a,b,c أعداد صحيحة غير سالبة؛ مثال 17 لا يقبل هذا التفكيك.",
+      "steps": [
+        "حلل الأعداد إلى عوامل أولية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/142",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q118",
+      "expected": "الأول؛ الثاني يغير الأساس بمعامل غير صحيح لأن log_4 t=½log_2 t.",
+      "steps": [
+        "افحص القوة والضرب والقسمة وتغيير الأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/143",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q119",
+      "expected": "طبّق القوة والضرب في البسط والقسمة في المقام؛ u,v>0 وu≠v.",
+      "steps": [
+        "وسّع البسط والمقام، واستبعد المقام صفرًا."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/144",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q120",
+      "expected": "التحجيم 1/log b: موجب أكبر من 1 عند b=2؛ يساوي 1 عند b=10؛ سالب عند b=1/2 (انعكاس وتحجيم).",
+      "steps": [
+        "طبّق تغيير الأساس ثم افحص إشارة المعامل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/145",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-OBJECTIVES",
+      "expected": "تحول العمليات داخل الحجة إلى جمع وطرح ومعاملات، ثم نستعمل التكافؤ الأسي مع التحقق من المجال.",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/146",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-EX1",
+      "expected": "3+0.6826=3.6826 لأن 375=5³·3.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/147",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-G1",
+      "expected": "5/2.",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/148",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-PROOF-QUOTIENT",
+      "expected": "اكتب u=b^m وv=b^n؛ u/v=b^(m−n)، وخذ log_b.",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/149",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-EX2",
+      "expected": "2.5119e-4 mol/L.",
+      "steps": [
+        "اعكس pH=−log[H⁺]."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/150",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-G2",
+      "expected": "71.99 dB.",
+      "steps": [
+        "اجمع الشدات لا الديسيبل؛ فرق المستوى 10log 50."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/151",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-EX3",
+      "expected": "5.3136.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/152",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-G3",
+      "expected": "2.7304.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/153",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-EX4",
+      "expected": "x=8؛ الجذر −2 دخيل؛ x>6.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/154",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-G4a",
+      "expected": "x=27؛ x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/155",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-G4b",
+      "expected": "x=−2+√29؛ x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/156",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q1",
+      "expected": "2 log_5 2 + log_5 3≈1.544.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/157",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q2",
+      "expected": "log_5 2 + 2 log_5 3≈1.7959.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/158",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q3",
+      "expected": "log_5 2 − log_5 3≈-0.2519.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q4",
+      "expected": "−log_5 2 + log_5 3≈0.2519.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/160",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q5",
+      "expected": "1800: 76537؛ 3250: 61705؛ 4700: 49748؛ 6100: 40407؛ 7200: 34315",
+      "steps": [
+        "اعزل log P ثم استخدم القوة للأساس 10."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/161",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q6",
+      "expected": "2 log_3 7≈3.5424.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/162",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q7",
+      "expected": "3 log_5 7≈3.6273.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/163",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q8",
+      "expected": "n=9؛ القيد n>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/164",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q9",
+      "expected": "x=7؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/165",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q10",
+      "expected": "x=2؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/166",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q11",
+      "expected": "a=5؛ القيد a>3.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/167",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q12",
+      "expected": "log_4 2 + log_4 3≈1.2925.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/168",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q13",
+      "expected": "3 log_4 2 + log_4 3≈2.2925.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/169",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q14",
+      "expected": "log_4 2 − 2 log_4 3≈-1.085.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q15",
+      "expected": "-2 log_4 2 + log_4 3≈-0.2075.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q16",
+      "expected": "2 log_4 3≈1.585.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/172",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q17",
+      "expected": "3 log_4 2≈1.5.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/173",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q18",
+      "expected": "الأولى 158.49 مرة؛ الثانية (8.1 إلى 7.4) 5.01 مرة.",
+      "steps": [
+        "فرق المقدار هو لوغاريتم نسبة السعتين."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/174",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q19",
+      "expected": "log_6 8 + log_6 6≈2.1606.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/175",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q20",
+      "expected": "2 log_7 9≈2.2584.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/176",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q21",
+      "expected": "3 log_6 8≈3.4818.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/177",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q22",
+      "expected": "3 log_7 9≈3.3876.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/178",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q23",
+      "expected": "n=25؛ القيد n>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/179",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q24",
+      "expected": "x=6؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/180",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q25",
+      "expected": "x=4؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/181",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q26",
+      "expected": "a=1؛ القيد a>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/182",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q27",
+      "expected": "أ) d=1/(10^P−1)؛ ب) 5؛ ج) 17.61%.",
+      "steps": [
+        "حوّل اللوغاريتم إلى صيغة أسية ثم اعزل d.",
+        "تحقق أن الرقم بين 1 و9."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/183",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q28",
+      "expected": "2 log_5 3 + log_5 4≈2.2266.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/184",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q29",
+      "expected": "log_5 3 + log_5 4≈1.544.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/185",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q30",
+      "expected": "log_5 3 − log_5 4≈-0.1788.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/186",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q31",
+      "expected": "−log_5 3 + log_5 4≈0.1788.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/187",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q32",
+      "expected": "2 log_5 3≈1.3652.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/188",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q33",
+      "expected": "3 log_5 4≈2.5842.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/189",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q34",
+      "expected": "log_5 3 + 2 log_5 4≈2.4054.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/190",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q35",
+      "expected": "3 log_5 3≈2.0478.",
+      "steps": [
+        "فكك الحجة باستعمال العوامل المعطاة.",
+        "عوّض بالقيم المقربة المعطاة دون استبدالها بقيم الحاسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/191",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q36",
+      "expected": "x=7؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/192",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q37",
+      "expected": "a=9؛ القيد a>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/193",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q38",
+      "expected": "x=4؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/194",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q39",
+      "expected": "y=6؛ القيد y>−2.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/195",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q40",
+      "expected": "n=20؛ القيد n>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/196",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q41",
+      "expected": "x=9؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/197",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q42",
+      "expected": "n=x³/4؛ القيد x>0,n>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/198",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q43",
+      "expected": "n=((x−1)/64)^(1/3)؛ القيد x>1,b>0,b≠1,n>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/199",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q44",
+      "expected": "z=2؛ القيد z>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/200",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q45",
+      "expected": "a=±√5؛ القيد a∈ℝ.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/201",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q46",
+      "expected": "لا حل؛ لا مجال مشترك؛ القيد b>1 و−1<b<1 متعارضان.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/202",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q47",
+      "expected": "y=2؛ القيد y>1.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/203",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q48",
+      "expected": "x=10؛ القيد x>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/204",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q49",
+      "expected": "p=9؛ القيد p>0.",
+      "steps": [
+        "اكتب قيود كل حجة قبل دمج اللوغاريتمات.",
+        "حوّل إلى معادلة جبرية وحلها، ثم استبعد أي جذر يخالف القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/205",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q50",
+      "expected": "أ) t=log_(0.95)(N/6000)؛ ب) 28 سنة.",
+      "steps": [
+        "اعكس النموذج الأسي وانتبه لانعكاس المتباينة عند أساس أقل من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/206",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q51",
+      "expected": "خطأ؛ الفرق يمثّل خارج القسمة.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/207",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q52",
+      "expected": "صحيح عند x>0.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/208",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q53",
+      "expected": "خطأ؛ log12+logk.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/209",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q54",
+      "expected": "صحيح عند y>0.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/210",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q55",
+      "expected": "صحيح عند x>0.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/211",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q56",
+      "expected": "خطأ؛ لا تفصل الجمع.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/212",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q57",
+      "expected": "خطأ؛ 3log_7 p.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/213",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q58",
+      "expected": "صحيح للمتغيرات الموجبة.",
+      "steps": [
+        "قارن الصيغة بخواص اللوغاريتمات وشروطها."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/214",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q59",
+      "expected": "أ) 10¹¹؛ ب) 1000 مرة.",
+      "steps": [
+        "اعكس اللوغاريتم، ثم احسب نسبة الشدتين."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/215",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q60",
+      "expected": "أ) 255.98؛ الإجمالي 9215.41؛ ب) 50: غير ممكن؛ 100: غير ممكن؛ 150: 6.68 سنة؛ 200: 4.2 سنة؛ 250: 3.09 سنة؛ 300: 2.45 سنة؛ ج) الزمن يتناقص عندما m>100.8؛ د) لا؛ هـ) 100.81 درهم.",
+      "steps": [
+        "i=0.014؛ الفائدة الأولى 100.8.",
+        "احسب القسط والصيغة المعكوسة دون تقريب مبكر.",
+        "يجب m>Pi، لا m=Pi."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/216",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q61",
+      "expected": "أ) ln(uv/w)=lnu+lnv−lnw؛ ب) ln(u²v)=2lnu+lnv؛ ج) ln(u³v/w²)=3lnu+lnv−2lnw؛ المتغيرات موجبة.",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/217",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q62",
+      "expected": "u^r=b^(kr)، لذا log_b(u^r)=kr=rlog_b u.",
+      "steps": [
+        "استعمل قوة القوة وتعريف اللوغاريتم."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/218",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q63",
+      "expected": "أ) b⁰=1؛ ب) b¹=b؛ ج) الدالتان متعاكستان لكل x∈ℝ.",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/219",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q64",
+      "expected": "12؛ لأن a^(1/3·12)=a⁴.",
+      "steps": [
+        "اكتب الحجة والأساس بقوى مشتركة أو استخدم علاقة الدالة بمعكوسها.",
+        "بسّط الأسس قبل الحساب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/220",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q65",
+      "expected": "الثالث؛ لأن 30·6=180.",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/221",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q66",
+      "expected": "log_b(1/x)=log_b 1−log_b x=−log_b x، x>0.",
+      "steps": [
+        "فكك حاصل الضرب والقسمة إلى جمع وطرح.",
+        "حوّل كل قوة إلى معامل مع المحافظة على مجال التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/222",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q67",
+      "expected": "8؛ لأن x^(log_x(4³/8))=8.",
+      "steps": [
+        "انقل المعاملات إلى أسس.",
+        "اجمع الحدود الموجبة في البسط والسالبة في المقام، مع إبقاء القيود الأصلية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/223",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q68",
+      "expected": "بكتابة u=b^m وv=b^n، القسمة b^(m−n) والقوة b^(mr)؛ مثال log_2(32/4)=3 وlog_2(8²)=6.",
+      "steps": [
+        "اربط الخواص بقوانين الأسس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/224",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q121",
+      "expected": "المجال x>0؛ المدى ℝ؛ تقارب x=0؛ متزايدة؛ المقطع الأفقي (1,0)؛ لا مقطع رأسي؛ عند x→0⁺ يكون الحد −∞، وعند x→∞ يكون الحد +∞؛ متصلة على المجال.",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/225",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q122",
+      "expected": "المجال x>0؛ المدى ℝ؛ تقارب x=0؛ متناقصة؛ المقطع الأفقي (1,0)؛ لا مقطع رأسي؛ عند x→0⁺ يكون الحد +∞، وعند x→∞ يكون الحد −∞؛ متصلة على المجال.",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/226",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q123",
+      "expected": "المجال x>0؛ المدى ℝ؛ تقارب x=0؛ متزايدة؛ المقطع الأفقي (64,0)؛ لا مقطع رأسي؛ عند x→0⁺ يكون الحد −∞، وعند x→∞ يكون الحد +∞؛ متصلة على المجال.",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/227",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q124",
+      "expected": "تحجيم رأسي 1 مع انعكاس حول محور x؛ إزاحة أفقية 0 (الموجب يمينًا) ورأسية 0؛ التقارب y=0.",
+      "steps": [
+        "حوّل نقاط الدالة الأم وحدد التقارب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/228",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q125",
+      "expected": "تحجيم رأسي 1؛ إزاحة أفقية -2 (الموجب يمينًا) ورأسية 0؛ التقارب y=0.",
+      "steps": [
+        "حوّل نقاط الدالة الأم وحدد التقارب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/229",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q126",
+      "expected": "تحجيم رأسي 1؛ إزاحة أفقية 0 (الموجب يمينًا) ورأسية -3؛ التقارب y=-3.",
+      "steps": [
+        "حوّل نقاط الدالة الأم وحدد التقارب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/230",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q127",
+      "expected": "أ) A=2x²+384/x، x>0؛ ب) المنحنى المرفق؛ ج) A→∞.",
+      "steps": [
+        "الارتفاع 96/x²؛ المساحة قاعدتان وأربعة أوجه جانبية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/231",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q128",
+      "expected": "خارج x+1؛ الباقي 8.",
+      "steps": [
+        "اكتب المعاملات بما فيها الصفر، واستعمل جذر المقسوم عليه.",
+        "تحقق بضرب الخارج وإضافة الباقي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/232",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q129",
+      "expected": "خارج x²−2x−3؛ الباقي 0.",
+      "steps": [
+        "اكتب المعاملات بما فيها الصفر، واستعمل جذر المقسوم عليه.",
+        "تحقق بضرب الخارج وإضافة الباقي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/233",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q130",
+      "expected": "خارج x²−4x+8؛ الباقي −12.",
+      "steps": [
+        "اكتب المعاملات بما فيها الصفر، واستعمل جذر المقسوم عليه.",
+        "تحقق بضرب الخارج وإضافة الباقي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/234",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q131",
+      "expected": "نعم؛ f(g(x))=g(f(x))=x.",
+      "steps": [
+        "أوجد التركيبين وحدد المجال ثم قارن التناظر حول y=x."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/235",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q132",
+      "expected": "نعم على مجاليهما؛ f تستبعد −3 وg تستبعد 0.",
+      "steps": [
+        "أوجد التركيبين وحدد المجال ثم قارن التناظر حول y=x."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/236",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q133",
+      "expected": "نعم؛ كل منهما يعكس الآخر على ℝ.",
+      "steps": [
+        "أوجد التركيبين وحدد المجال ثم قارن التناظر حول y=x."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/237",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q134",
+      "expected": "أ) ΔT=1000/m؛ ب) y=1/x؛ ج) m>0.",
+      "steps": [
+        "اعزل ΔT؛ الكتلة موجبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/238",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q135",
+      "expected": "x²=y²، أي x=±y، مع y≠0.",
+      "steps": [
+        "اضرب في y² ثم حل المعادلة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/239",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q136",
+      "expected": "x=7/2 فقط؛ x>1، والجذر −1 غير مقبول.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/240",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q137",
+      "expected": "log_5 2.",
+      "steps": [
+        "اجمع الحدود في لوغاريتم واحد: log_5(20²/(8·5²)).",
+        "بسّط الحجة إلى 2."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/241",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-Q138",
+      "expected": "83 g.",
+      "steps": [
+        "طبق 120(0.97)^12."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/242",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q69",
+      "expected": "لا يوجد منوال؛ جميع القيم متكررة مرة واحدة.",
+      "steps": [
+        "عدّ تكرار كل قيمة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/243",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q70",
+      "expected": "انضغاط رأسي بمعامل 1/2 (أو اتساع أفقي بمعامل √2).",
+      "steps": [
+        "اقسم معامل الدالة الجديدة على الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/244",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q71",
+      "expected": "y=e^(2(1.05)^x)؛ متزايد ويتسارع نموه؛ y(0)=e².",
+      "steps": [
+        "اعكس ln ثم افحص عامل النمو."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/245",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q72",
+      "expected": "(−1/6,0)، (1,0).",
+      "steps": [
+        "حل (6x+1)(x−1)=0."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/246",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q73",
+      "expected": "x=1 أو 3؛ كلاهما يحقق x>3/4.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/247",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q74",
+      "expected": "x=±3.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/248",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q75",
+      "expected": "لا حل حقيقي لأن الطرف الأيمن غير معرف.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/249",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q76",
+      "expected": "−4",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/250",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q77",
+      "expected": "4x",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/251",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q78",
+      "expected": "5x",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/252",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q79",
+      "expected": "6.0 A.",
+      "steps": [
+        "عوّض في النسبة ثم خذ الجذر الموجب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/253",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q80",
+      "expected": "نعم؛ التركيبان يساويان x.",
+      "steps": [
+        "ركّب الدالتين."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/254",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q81",
+      "expected": "لا؛ معكوس f هو (x+8)/5.",
+      "steps": [
+        "اعزل x من y=f(x)، أو اختبر التركيب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/255",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q82",
+      "expected": "أ) (4−t)(5−t)(6−t)=60، 0≤t<4؛ أو t³−15t²+74t−60=0. ب) t=1؛ الحجم متناقص على المجال الفيزيائي.",
+      "steps": [
+        "اكتب الحجم بعد النقص.",
+        "تحقق من الجذر والمجال الفيزيائي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/256",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q83",
+      "expected": "x=2",
+      "steps": [
+        "وحّد الأساس ثم قارن الأسس، مع مراعاة اتجاه المتباينة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/257",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q84",
+      "expected": "n≤−3/2",
+      "steps": [
+        "وحّد الأساس ثم قارن الأسس، مع مراعاة اتجاه المتباينة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/258",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q85",
+      "expected": "x=5",
+      "steps": [
+        "وحّد الأساس ثم قارن الأسس، مع مراعاة اتجاه المتباينة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/259",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q86",
+      "expected": "x=−2 أو 4",
+      "steps": [
+        "وحّد الأساس ثم قارن الأسس، مع مراعاة اتجاه المتباينة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/260",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q87",
+      "expected": "x>5.",
+      "steps": [
+        "يشترط x>−4؛ الأساس أكبر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/261",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-Q88",
+      "expected": "x=3، وهو يحقق المجال x>2/5.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/262",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q44",
+      "expected": "أ) E=1.2log(C₂/C₁)؛ ب) 0.5725؛ ج) 1.1451.",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/263",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-PROPERTIES",
+      "expected": "log_b uv=log_b u+log_b v؛ log_b(u/v)=log_b u−log_b v؛ log_b u^r=rlog_b u؛ log_b u=ln u/ln b؛ u,v,b>0 وب≠1.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/264",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-EX4",
+      "expected": "log_4(5x^(5/3)).",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/265",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q32",
+      "expected": "log_4 6+2log_4 x+5log_4 y+3log_4 z",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/266",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q33",
+      "expected": "3log_7 x+2log_7 a+½log_7 b",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/267",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q34",
+      "expected": "2−lnx−3lny−lnz",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/268",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q35",
+      "expected": "¾logu+logv−3",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/269",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q36",
+      "expected": "log_5(x²/y³)",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/270",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q37",
+      "expected": "log_3(√a(b+2))",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/271",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-REV-Q38",
+      "expected": "ln((x+1)^4(3x)^2/(x−2)^3)",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/272",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-TEST-Q13",
+      "expected": "log_3 18+log_3 x+3log_3 y",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/273",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-TEST-Q14",
+      "expected": "log_4 a+½log_4 c−2",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/274",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-TEST-Q16",
+      "expected": "log_5(m³n⁴/(49j²))",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/275",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "M-TEST-Q17",
+      "expected": "ln(5e²/x³)",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/276",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-PROPERTIES",
+      "expected": "تتحول عمليات الضرب والقسمة إلى جمع الأسس وطرحها، والقوة إلى ضرب الأسس.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/277",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-EX4",
+      "expected": "2.0478.",
+      "steps": [
+        "27=3·9؛ اجمع القيمتين."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/278",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-EX5",
+      "expected": "x=4.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/279",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q22",
+      "expected": "1.2921",
+      "steps": [
+        "طبق خاصية القوة، واستعمل القيمة المعطاة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/280",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q23",
+      "expected": "2.1535",
+      "steps": [
+        "طبق خاصية القوة، واستعمل القيمة المعطاة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/281",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q24",
+      "expected": "0.8614",
+      "steps": [
+        "طبق خاصية القوة، واستعمل القيمة المعطاة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/282",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q25",
+      "expected": "-1.7228",
+      "steps": [
+        "طبق خاصية القوة، واستعمل القيمة المعطاة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/283",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q26",
+      "expected": "-0.8614",
+      "steps": [
+        "طبق خاصية القوة، واستعمل القيمة المعطاة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/284",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q27",
+      "expected": "x=36",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/285",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q28",
+      "expected": "a=7",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/286",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q29",
+      "expected": "x=3",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/287",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q30",
+      "expected": "n=5 فقط؛ n>2",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/288",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-REV-Q31",
+      "expected": "82 dB.",
+      "steps": [
+        "الشدات تتجمع؛ أضف 10log10."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/289",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-TEST-Q1",
+      "expected": "2.5012",
+      "steps": [
+        "طبق الضرب والقوة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/290",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-TEST-Q2",
+      "expected": "0.7784",
+      "steps": [
+        "طبق الضرب والقوة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/291",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-TEST-Q8",
+      "expected": "x=8.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/292",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-TEST-Q10",
+      "expected": "ln 25600.",
+      "steps": [
+        "حوّل المعاملات إلى أسس، ثم ادمج الضرب والقسمة.",
+        "حافظ على المجال الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/293",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-STANDARD-EX",
+      "expected": "5.422 ساعة.",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/294",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-STANDARD-Q3",
+      "expected": "2.383 سنة.",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/295",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2-STANDARD-Q1",
+      "expected": "3 سنوات.",
+      "steps": [
+        "استعمل قاعدة تغيير الأساس أو التكافؤ الأسي.",
+        "تحقق من الحجة والأساس."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/296",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "COOL1",
+      "expected": "2lnx−lny.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/297",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "COOL2",
+      "expected": "−4.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/298",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "COOL3",
+      "expected": "x=4 فقط.",
+      "steps": [
+        "حدد المجال أولًا، ثم طبق الخاصية المناسبة.",
+        "تحقق بالتعويض في التعبير الأصلي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/299",
+      "reviewRequired": true
+    }
+  ],
+  "cooldown": {
+    "items": [
+      {
+        "prompt": "وسّع ln(x²/y) للمتغيرات الموجبة.",
+        "answer": "2lnx−lny."
+      },
+      {
+        "prompt": "احسب log_(1/3) 81.",
+        "answer": "−4."
+      },
+      {
+        "prompt": "حل log_2 x+log_2(x−2)=3.",
+        "answer": "x=4 فقط."
+      }
+    ]
+  },
+  "testsRun": "WRITTEN_NOT_RUN"
+}

@@ -1,0 +1,212 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:03",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u14.l03.dot_context",
+    "uae.g11.unified.u14.l03.dot_exact",
+    "uae.g11.unified.u14.l03.projection_exact"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u14.l03.dot_context",
+      "skillId": "supporting.vectors.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-092-M2-108-Q47-ACTION-1",
+        "G11-092-M2-108-Q48-ACTION-1",
+        "G11-092-M2-108-Q49-ACTION-1",
+        "G11-092-M2-108-Q50-ACTION-1",
+        "G11-092-M2-108-Q66-ACTION-1",
+        "G11-092-M2-108-Q68-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u14.l03.dot_exact",
+      "skillId": "supporting.vectors.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-092-M2-102-E1a-ACTION-1",
+        "G11-092-M2-102-E1b-ACTION-1",
+        "G11-092-M2-102-G1A-ACTION-1",
+        "G11-092-M2-102-G1B-ACTION-1",
+        "G11-092-M2-102-E2-ACTION-1",
+        "G11-092-M2-102-G2A-ACTION-1",
+        "G11-092-M2-102-G2B-ACTION-1",
+        "G11-092-M2-103-E3a-ACTION-1",
+        "G11-092-M2-103-E3b-ACTION-1",
+        "G11-092-M2-103-G3A-ACTION-1",
+        "G11-092-M2-103-G3B-ACTION-1",
+        "G11-092-M2-107-Q1-ACTION-1",
+        "G11-092-M2-107-Q2-ACTION-1",
+        "G11-092-M2-107-Q3-ACTION-1",
+        "G11-092-M2-107-Q4-ACTION-1",
+        "G11-092-M2-107-Q5-ACTION-1",
+        "G11-092-M2-107-Q6-ACTION-1",
+        "G11-092-M2-107-Q7-ACTION-1",
+        "G11-092-M2-107-Q8-ACTION-1",
+        "G11-092-M2-107-Q9a-ACTION-1",
+        "G11-092-M2-107-Q10-ACTION-1",
+        "G11-092-M2-107-Q11-ACTION-1",
+        "G11-092-M2-107-Q12-ACTION-1",
+        "G11-092-M2-107-Q13-ACTION-1",
+        "G11-092-M2-107-Q14-ACTION-1",
+        "G11-092-M2-107-Q15-ACTION-1",
+        "G11-092-M2-107-Q16-ACTION-1",
+        "G11-092-M2-107-Q17-ACTION-1",
+        "G11-092-M2-107-Q18-ACTION-1",
+        "G11-092-M2-107-Q19-ACTION-1",
+        "G11-092-M2-107-Q20-ACTION-1",
+        "G11-092-M2-107-Q21-ACTION-1",
+        "G11-092-M2-107-Q22-ACTION-1",
+        "G11-092-M2-107-Q23-ACTION-1",
+        "G11-092-M2-107-Q24-ACTION-1",
+        "G11-092-M2-107-Q37-ACTION-1",
+        "G11-092-M2-107-Q38-ACTION-1",
+        "G11-092-M2-107-Q39-ACTION-1",
+        "G11-092-M2-107-Q40-ACTION-1",
+        "G11-092-M2-108-Q42-ACTION-1",
+        "G11-092-M2-108-Q43-ACTION-1",
+        "G11-092-M2-108-Q44-ACTION-1",
+        "G11-092-M2-108-Q45-ACTION-1",
+        "G11-092-M2-110-M17-ACTION-1",
+        "G11-092-M2-110-M18-ACTION-1",
+        "G11-092-M2-110-M19-ACTION-1",
+        "G11-092-M2-110-M20-ACTION-1",
+        "G11-092-M2-110-M21-ACTION-1",
+        "G11-092-M2-110-M22-ACTION-1",
+        "G11-092-M2-110-M23-ACTION-1",
+        "G11-092-M2-110-M24-ACTION-1",
+        "G11-092-M2-110-M25-ACTION-1",
+        "G11-092-M2-150-RE3-ACTION-1",
+        "G11-092-M2-150-R31-ACTION-1",
+        "G11-092-M2-150-R32-ACTION-1",
+        "G11-092-M2-150-R33-ACTION-1",
+        "G11-092-M2-150-R34-ACTION-1",
+        "G11-092-M2-150-R35-ACTION-1",
+        "G11-092-M2-150-R36-ACTION-1",
+        "G11-092-M2-152-T8-ACTION-1",
+        "G11-092-M2-152-T9-ACTION-1",
+        "G11-092-M2-152-T10-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u14.l03.projection_exact",
+      "skillId": "supporting.vectors.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-092-M2-104-E4-ACTION-1",
+        "G11-092-M2-104-G4-ACTION-1",
+        "G11-092-M2-105-E5-ACTION-1",
+        "G11-092-M2-105-G5-ACTION-1",
+        "G11-092-M2-105-E6-ACTION-1",
+        "G11-092-M2-105-G6-ACTION-1",
+        "G11-092-M2-107-Q25-ACTION-1",
+        "G11-092-M2-107-Q26-ACTION-1",
+        "G11-092-M2-107-Q27-ACTION-1",
+        "G11-092-M2-107-Q28-ACTION-1",
+        "G11-092-M2-107-Q29-ACTION-1",
+        "G11-092-M2-107-Q30-ACTION-1",
+        "G11-092-M2-107-Q31-ACTION-1",
+        "G11-092-M2-107-Q32-ACTION-1",
+        "G11-092-M2-107-Q33-ACTION-1",
+        "G11-092-M2-107-Q34-ACTION-1",
+        "G11-092-M2-108-Q68-ACTION-1",
+        "G11-092-M2-110-M27-ACTION-1",
+        "G11-092-M2-110-M28-ACTION-1",
+        "G11-092-M2-110-M29-ACTION-1",
+        "G11-092-M2-110-M30-ACTION-1",
+        "G11-092-M2-152-T11-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [],
+  "reusedFamilySourceActions": [],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u14.l03.dot_context",
+    "uae.g11.unified.u14.l03.dot_exact",
+    "uae.g11.unified.u14.l03.projection_exact"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson092SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-092-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-092-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l03-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}
