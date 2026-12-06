@@ -1,0 +1,83 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [],
+  "implementedFamilies": [],
+  "reusedFamilies": [
+    "calculus.polynomial.derivative.exact",
+    "supporting.calculus.derivative_value"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "calculus.polynomial.derivative.exact",
+      "sourceActionIds": [
+        "G11-128-M3-206-E1-ACTION-1",
+        "G11-128-M3-208-E3a-ACTION-1",
+        "G11-128-M3-208-E4-ACTION-1",
+        "G11-128-M3-212-Q1-ACTION-1",
+        "G11-128-M3-212-Q2-ACTION-1",
+        "G11-128-M3-212-Q3-ACTION-1",
+        "G11-128-M3-212-Q4-ACTION-1",
+        "G11-128-M3-212-Q5-ACTION-1",
+        "G11-128-M3-212-Q6-ACTION-1",
+        "G11-128-M3-212-Q7-ACTION-1",
+        "G11-128-M3-212-Q8-ACTION-1",
+        "G11-128-M3-212-Q9-ACTION-1",
+        "G11-128-M3-212-Q14-ACTION-1",
+        "G11-128-M3-212-Q16-ACTION-1",
+        "G11-128-M3-212-Q17a-ACTION-1",
+        "G11-128-M3-213-Q49a-ACTION-1",
+        "G11-128-M3-213-Q66-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "supporting.calculus.derivative_value",
+      "sourceActionIds": [
+        "G11-128-M3-206-E1a-ACTION-1",
+        "G11-128-M3-206-E1b-ACTION-1",
+        "G11-128-M3-212-Q1a-ACTION-1",
+        "G11-128-M3-212-Q1b-ACTION-1",
+        "G11-128-M3-212-Q2a-ACTION-1",
+        "G11-128-M3-212-Q2b-ACTION-1",
+        "G11-128-M3-212-Q3a-ACTION-1",
+        "G11-128-M3-212-Q3b-ACTION-1",
+        "G11-128-M3-212-Q4a-ACTION-1",
+        "G11-128-M3-212-Q4b-ACTION-1",
+        "G11-128-M3-212-Q5a-ACTION-1",
+        "G11-128-M3-212-Q5b-ACTION-1",
+        "G11-128-M3-212-Q6a-ACTION-1",
+        "G11-128-M3-212-Q6b-ACTION-1",
+        "G11-128-M3-212-Q17aa-ACTION-1",
+        "G11-128-M3-212-Q17ab-ACTION-1",
+        "G11-128-M3-212-Q17ac-ACTION-1",
+        "G11-128-M3-213-Q66a-ACTION-1",
+        "G11-128-M3-214-Q69-ACTION-1",
+        "G11-128-M3-214-Q70-ACTION-1",
+        "G11-128-M3-214-Q71-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "calculus.polynomial.derivative.exact",
+    "supporting.calculus.derivative_value"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson128SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-128-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-128-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}
