@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-06T21:32:02.656802+00:00",
+  "updatedAtUtc": "2026-12-06T23:57:42.284875+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -195,7 +195,8 @@
     47698152098,
     47698526446,
     47699306675,
-    47700524490
+    47700524490,
+    47704531466
   ],
   "lessons": [
     {
@@ -543,14 +544,15 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 68 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 68 item-specific derivations applied in both representations; compiled runtime retest pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-06T23:57:42.284875+00:00"
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:05",
@@ -579,14 +581,15 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 33 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 33 item-specific derivations applied in both representations; compiled runtime retest pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-06T23:57:42.284875+00:00"
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:06",
@@ -615,14 +618,15 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 47 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 47 item-specific derivations applied in both representations; compiled runtime retest pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-06T23:57:42.284875+00:00"
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:07",
@@ -5177,6 +5181,29 @@
         146243289964,
         146243289974
       ]
+    },
+    {
+      "candidateSha": "27a888ba993a49694b19af62cf636597731ef1cb",
+      "runId": 47704531466,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1858,
+        "failed": 104,
+        "total": 1962
+      },
+      "relatedRegressions": {
+        "passed": 15049,
+        "failed": 133,
+        "total": 15182
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        146255912386,
+        146255912543,
+        146255912612
+      ]
     }
   ],
   "latestRepair": {
@@ -5220,6 +5247,33 @@
       "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-009-stage-d-worked-example-repair.json",
       "preparedNativeBlob": "e2b64088d763b66cfea09cb143c0722eeab9adf1",
       "applicationRunId": 47704317196
+    },
+    "lesson010WorkedExamples": {
+      "total": 95,
+      "applied": 68,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-stage-d-worked-example-repair.json",
+      "preparedNativeBlob": "52f8aaaf1cbc4b47df0ae99b5756ef3ae6a19837",
+      "applicationRunId": 47719256270
+    },
+    "lesson011WorkedExamples": {
+      "total": 77,
+      "applied": 33,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-011-stage-d-worked-example-repair.json",
+      "preparedNativeBlob": "2588c9b30c16c5c563aa53d708847a0f722856ea",
+      "applicationRunId": 47719256270
+    },
+    "lesson012WorkedExamples": {
+      "total": 133,
+      "applied": 47,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-d-worked-example-repair.json",
+      "preparedNativeBlob": "0a4b5413d91f70a34bdba97ee3bad76798545976",
+      "applicationRunId": 47719256270
     }
   },
   "ownerAcademicApproval": {
