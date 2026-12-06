@@ -28,6 +28,18 @@ public sealed class UaeG11Lesson120SourceContractsTests
         }
     }
     [Fact]
+    public void ReviewBinomialAcceptsLargeExactFractionsWithoutRounding()
+    {
+        const string family="uae.g11.unified.u09.l03.review_binomial_probability";
+        var p=new Dictionary<string,int>{{"a",19},{"b",20},{"m",0},{"t",19}};
+        // n=8, k=7 failures: C(8,1) * 19 * 20^7 / 39^8.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"194560000000/5352009260481"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"389120000000/10704018520962"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"194560000001/5352009260481"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"194560000000/0"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"0"));
+    }
+    [Fact]
     public void ArabicIdentityAndOriginalCooldown()
     {
         Assert.True(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH",Lesson));

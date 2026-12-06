@@ -1584,7 +1584,15 @@ internal static partial class UaeG11Unit3SystemsQuestions
             long[] w=new long[n+1];w[0]=1;
             for(int j=1;j<=n;j++)for(int i=j;i>=0;i--)w[i]=(i>0?w[i-1]*a:0)+w[i]*b;
             long total=w.Sum();
-            return (m%3) switch{0=>E(0,w[n-k],total),1=>E(0,w.Skip(k).Sum(),total),_=>E(0,w.Select((z0,i)=>z0*i).Sum(),total)};
+            long numerator=(m%3) switch{0=>w[n-k],1=>w.Skip(k).Sum(),_=>w.Select((z0,i)=>z0*i).Sum()};
+            // Binomial denominators can exceed the bounded trigonometry scalar parser.
+            // Compare exact rational answers by cross multiplication without rounding.
+            string[] fraction=z[0].Split('/');
+            if(fraction.Length==2&&z[0].Length<=64&&
+                BigInteger.TryParse(fraction[0],NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out var suppliedNumerator)&&
+                BigInteger.TryParse(fraction[1],NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out var suppliedDenominator))
+                return suppliedDenominator>0&&suppliedNumerator*total==(BigInteger)numerator*suppliedDenominator;
+            return E(0,numerator,total);
           case "review_distinct_mean_max":return z.Length==1&&E(0,3L*(a+b)-1-2);
           case "review_nonlinear_system":
             if(z.Length!=(m%2==0?4:6))return false;
