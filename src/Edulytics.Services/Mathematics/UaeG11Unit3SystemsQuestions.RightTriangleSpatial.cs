@@ -930,7 +930,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             for(int i=0;i<v.Length;i++){if(v[i]=='(')depth++;else if(v[i]==')')depth--;if(depth==0&&i<v.Length-1){outer=false;break;}}
             if(outer)v=v[1..^1];
         }
-        return v.Split(',');
+        return v.Split(new[] { ',', ';', '؛' }, StringSplitOptions.None);
     }
     private static bool G11RtFinalMode(string f)=>f is G11RtContext or G11RtAlgebra or G11RtMissing or G11RtPair;
     private static string G11RtFinalPrompt(string f,IReadOnlyDictionary<string,int> p)
