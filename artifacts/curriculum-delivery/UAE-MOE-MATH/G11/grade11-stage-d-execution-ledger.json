@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-06T17:06:47.235563+00:00",
+  "updatedAtUtc": "2026-12-06T17:10:14.714342+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -189,7 +189,8 @@
   "actionsRunIds": [
     47672263356,
     47675221154,
-    47675933622
+    47675933622,
+    47676716972
   ],
   "lessons": [
     {
@@ -5030,14 +5031,37 @@
         146165622617,
         146165622234
       ]
+    },
+    {
+      "candidateSha": "2209c7d3308d2b4aab7e616ab488458f6c6bcbbc",
+      "runId": 47676716972,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1817,
+        "failed": 132,
+        "total": 1949
+      },
+      "relatedRegressions": {
+        "passed": 15008,
+        "failed": 161,
+        "total": 15169
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        146168098240,
+        146168098489,
+        146168098508
+      ]
     }
   ],
   "latestRepair": {
-    "kind": "G11-005_EXPLICIT_MATHEMATICAL_STEPS",
-    "repairedCount": 37,
+    "kind": "REUSED_VERIFIER_MISSING_PARAMETER_FAIL_CLOSED",
     "retest": "REQUIRED",
     "sourceDenominatorChanged": false,
-    "gradingCriteriaChanged": false
+    "gradingCriteriaChanged": false,
+    "precedingLessonRepair": "G11-005 37 examples; pending compiled runtime verification"
   },
   "ownerAcademicApproval": {
     "status": "OWNER_ACADEMIC_APPROVAL_DECLARED",
