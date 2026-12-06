@@ -750,7 +750,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
         if(f==G11RtInverse)
         {
             double h=Math.Sqrt(a*a+b*b);
-            double v=m%3 switch{0=>Math.Asin(a/h),1=>Math.Acos(b/h),_=>Math.Atan((double)a/b)};
+            double v=(m%3) switch{0=>Math.Asin(a/h),1=>Math.Acos(b/h),_=>Math.Atan((double)a/b)};
             return G11RtRoundMatches(raw,v*180/Math.PI);
         }
         var slots=G11RtSlots(raw);
@@ -1693,7 +1693,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
           "reciprocal_graph_profile"=>profile,
           "variable_envelope"=>string.Join(",",new[]{-Math.Abs(e),Math.Abs(e),e*Math.Sin(b*x)}.Select(G11RtRounded)),
           "damped_motion_model"=>$"{Q(a,2)},{Q(b,10)},{2*t},{G11RtRounded(Math.Log(m+2)/(b/10.0))}",
-          "reciprocal_distance_tension"=>G11RtRounded(m%3 switch{0=>10*a/Math.Sin(r),1=>a/Math.Cos(r),_=>50*a/Math.Cos(r)}),
+          "reciprocal_distance_tension"=>G11RtRounded((m%3) switch{0=>10*a/Math.Sin(r),1=>a/Math.Cos(r),_=>50*a/Math.Cos(r)}),
           _=>string.Join(",",G11OgRoots(a,m).Select(G11RtRounded))};
     }
     private static bool G11OgVerify(string f,IReadOnlyDictionary<string,int> p,string raw)
@@ -1715,7 +1715,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             return z.Length==4&&E(0,a,2)&&E(1,b,10)&&E(2,2*t)&&R(3,10*Math.Log(m+2)/b);
           case "reciprocal_distance_tension":
             double rad=t*Math.PI/180;
-            return z.Length==1&&R(0,m%3 switch{0=>10*a/Math.Sin(rad),1=>a/Math.Sin(Math.PI/2-rad),_=>a*100/(2*Math.Cos(rad))});
+            return z.Length==1&&R(0,(m%3) switch{0=>10*a/Math.Sin(rad),1=>a/Math.Sin(Math.PI/2-rad),_=>a*100/(2*Math.Cos(rad))});
           default:
             // Independent bracketed solution of transformed equations, with excluded points and expected count.
             int n=m is 0 or 2?2:1;if(z.Length!=n)return false;
@@ -4514,7 +4514,17 @@ internal static partial class UaeG11Unit3SystemsQuestions
         return $"{q.Q} اختر الإجابة: 1) {v[(3-z)%3]}؛ 2) {v[(4-z)%3]}؛ 3) {v[(5-z)%3]}. أدخل رقم الاختيار.";
     }
     private static string G11L86Solve(string f,IReadOnlyDictionary<string,int> p){if(f==G11L86F)return string.Join(";",G11L86Values(p)); return (G11L86Rotation(p)+1).ToString(CultureInfo.InvariantCulture);}
-    private static bool G11L86Verify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw); if(f==G11L86F){var a=G11L86Values(p);return z.Length==a.Length&&Enumerable.Range(0,a.Length).All(i=>UaeG10TrigScalar.Matches(a[i],1,z[i]));} return z.Length==1&&UaeG10TrigScalar.Matches(G11L86Rotation(p)+1,1,z[0]);}
+    private static bool G11L86Verify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);
+        if(f==G11L86F)
+        {
+            var a=G11L86Values(p);
+            // A discriminant can be several million even with bounded input coefficients.
+            return z.Length==2&&G11LargeExactMatches(z[0],a[0],1)&&G11LargeExactMatches(z[1],a[1],1);
+        }
+        return z.Length==1&&UaeG10TrigScalar.Matches(G11L86Rotation(p)+1,1,z[0]);
+    }
 
     private const string G11L86F="uae.g11.unified.u13.l05.discriminant_classification";
     private static (int A,int B,int C,int D,int E,int K) G11L86Data(IReadOnlyDictionary<string,int> p){
@@ -5099,7 +5109,25 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     private static string G11L109Prompt(string f,IReadOnlyDictionary<string,int> p){var x=G11L109Data(p);return $"احسب المجموع الجزئي لأول {x[2]} حدود من متسلسلة {(x[3]==0?"e^x":x[3]==1?"sin x":"cos x")} عند x={x[0]}/{x[1]}، واكتب كسراً دقيقاً.";}
     private static string G11L109Solve(string f,IReadOnlyDictionary<string,int> p){var v=G11L109Value(G11L109Data(p));return $"{v.N}/{v.D}";}
-    private static bool G11L109Verify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw);var v=G11L109Value(G11L109Data(p));return z.Length==1&&UaeG10TrigScalar.Matches(v.N,v.D,z[0]);}
+    private static bool G11LargeExactMatches(string raw,long expectedN,long expectedD)
+    {
+        // Keep exact comparisons bounded in input length, without a small scalar magnitude cap.
+        // CNLogNorm preserves localized Arabic digits and fractional separators.
+        string normalized=CNLogNorm(raw);
+        if(normalized.Length==0||normalized.Length>64||expectedD<=0)return false;
+        string[] q=normalized.Split('/');
+        if(q.Length==2&&BigInteger.TryParse(q[0],NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out var n)&&
+            BigInteger.TryParse(q[1],NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out var d))
+            return d>0&&n*expectedD==(BigInteger)expectedN*d;
+        if(q.Length==1&&BigInteger.TryParse(q[0],NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out var integer))
+            return integer*expectedD==expectedN;
+        return UaeG10TrigScalar.Matches(expectedN,expectedD,normalized);
+    }
+    private static bool G11L109Verify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);var v=G11L109Value(G11L109Data(p));
+        return z.Length==1&&G11LargeExactMatches(z[0],v.N,v.D);
+    }
 
     private const string G11L111F="uae.g11.unified.u17.l02.circular_permutation_probability";
     private static bool G11L111Supports(string? f)=>f==G11L111F;

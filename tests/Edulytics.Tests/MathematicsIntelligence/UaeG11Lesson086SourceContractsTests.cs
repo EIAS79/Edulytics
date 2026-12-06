@@ -27,6 +27,18 @@ public sealed class UaeG11Lesson086SourceContractsTests
         }
     }
     [Fact]
+    public void LargeDiscriminantKeepsExactSignAndClassification()
+    {
+        const string family="uae.g11.unified.u13.l05.discriminant_classification";
+        var p=new Dictionary<string,int>{{"a",20},{"b",2},{"m",2},{"t",30}};
+        // B^2-4AC = 960^2 - 4*1460*1040 = -5152000; A != C, ellipse.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"-5152000;3"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"-١٠٣٠٤٠٠٠/٢؛٣"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"-5151999;3"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"-5152000;4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"-5152000/0;3"));
+    }
+    [Fact]
     public void ArabicIdentityAndOriginalCooldown()
     {
         Assert.True(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH",Lesson));

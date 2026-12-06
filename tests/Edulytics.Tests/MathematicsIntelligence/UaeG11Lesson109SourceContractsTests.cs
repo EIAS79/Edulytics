@@ -27,6 +27,18 @@ public sealed class UaeG11Lesson109SourceContractsTests
         }
     }
     [Fact]
+    public void SineSeriesLargeExactRationalDoesNotRequireRounding()
+    {
+        const string family="uae.g11.unified.u16.l09.power_series_partial_sum";
+        var p=new Dictionary<string,int>{{"a",2},{"b",2},{"m",2},{"t",16}};
+        // Five terms of sin(3/4): x - x^3/3! + x^5/5! - x^7/7! + x^9/9!.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"800520051/1174405120"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"1601040102/2348810240"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"800520052/1174405120"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"800520051/0"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"0.68"));
+    }
+    [Fact]
     public void ArabicIdentityAndOriginalCooldown()
     {
         Assert.True(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH",Lesson));

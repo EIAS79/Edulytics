@@ -46,6 +46,24 @@ public sealed class UaeG11Lesson052RightTriangleTrigTests
         }
     }
 
+    [Theory]
+    [InlineData(0)]
+    [InlineData(1)]
+    [InlineData(2)]
+    [InlineData(3)]
+    [InlineData(4)]
+    [InlineData(5)]
+    public void InverseAngleUsesRequestedRatioBranch(int mode)
+    {
+        const string family="uae.g11.unified.u08.l04.inverse_angle_rounded";
+        var p=new Dictionary<string,int>{{"a",3},{"b",4},{"m",mode},{"t",30}};
+        // sin(theta)=3/5, cos(theta)=4/5, tan(theta)=3/4: theta=36.869897... degrees.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"36.87"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"٣٦٫٨٧"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"36.86"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"36.8701"));
+    }
+
     [Fact]
     public void SourceModeGoldenFixtures()
     {

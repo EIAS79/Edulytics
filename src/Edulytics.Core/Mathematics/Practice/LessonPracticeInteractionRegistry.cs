@@ -257,6 +257,11 @@ public static class LessonPracticeInteractionRegistry
             (answerType is "contract_defined" or "exact_interval_or_union" or "enum_text"))
             return LessonPracticeInteractionKind.StructuredEntry;
 
+        // G11-004 has a single exact-rational value contract, not a structured root set.
+        if (familyId == "uae.g11.unified.u01.l04.signed_rational_absolute_value" &&
+            answerType == "exact_rational")
+            return LessonPracticeInteractionKind.FractionEntry;
+
         if (familyId.StartsWith("uae.g11.unified.u01.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u17.l02.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u17.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u17.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u17.l06.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u18.l01.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u18.l03.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u18.l04.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u18.l05.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u18.l06.", StringComparison.Ordinal) || familyId.StartsWith("uae.g11.unified.u19.l02.", StringComparison.Ordinal) &&
             answerType == "contract_defined")
             return LessonPracticeInteractionKind.StructuredEntry;
