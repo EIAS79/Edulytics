@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = 9447f316c0b05cb27314f0a3c439f161f0cc2fbf
+          test "$(git rev-parse HEAD^)" = 89854ab13152ba833d4b536d413602957daa732d
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/uae-g11-stage-d-apply-007-once.yml"
           python3 - <<'PY'
@@ -116,7 +116,8 @@ jobs:
           ledger['updatedAtUtc']=now
           lp.write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
           paths=[str(np),str(cp),str(pp),str(lp)]
-          subprocess.run(['git','add','--',*paths],check=True)
+          # These four exact content/evidence paths are intended repository artifacts; no other ignored files staged.
+          subprocess.run(['git','add','-f','--',*paths],check=True)
           actual=subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines()
           assert sorted(actual)==sorted(paths)
           subprocess.run(['git','diff','--cached','--check'],check=True)
