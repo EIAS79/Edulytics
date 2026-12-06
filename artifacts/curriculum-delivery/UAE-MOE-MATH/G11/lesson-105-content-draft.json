@@ -1,0 +1,3435 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 250,
+      "count": 7,
+      "printedStart": 577,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-105",
+  "title": "المتسلسلة الهندسية اللانهائية",
+  "sections": [
+    {
+      "title": "التقارب والتباعد",
+      "explanation": "مجموع سلسلة لا نهائية هو نهاية مجاميعها الجزئية، إن وجدت وكانت منتهية. للمتسلسلة الهندسية ذات الحد الأول غير الصفري الشرط |r|<1.",
+      "example": "r=−1 يجعل المجاميع تتذبذب."
+    },
+    {
+      "title": "المجموع الهندسي",
+      "explanation": "عند التقارب تتجه rⁿ إلى صفر؛ لا يجوز تطبيق القانون إذا |r|≥1 للحد الأول غير الصفري.",
+      "example": "8+4+2+…=16."
+    },
+    {
+      "title": "سيجما اللانهائية",
+      "explanation": "يحدد الحد السفلي أول حد في المجموع؛ استخرج النسبة من حدين متتالين.",
+      "example": "∑ من k=2 إلى ∞ للحد (1/2)^k=1/2."
+    },
+    {
+      "title": "العشري الدوري",
+      "explanation": "الجزء الدوري يمثل متسلسلة هندسية بنسبة 10^(−k)، حيث k عدد أرقام الكتلة الدورية.",
+      "example": "0.(27)=27/99=3/11."
+    },
+    {
+      "title": "الدوري المختلط",
+      "explanation": "إذا سبقت الدورة m أرقام غير دورية، يقسم مجموع الجزء الدوري على 10^m ثم يضاف الجزء غير الدوري.",
+      "example": "0.1(6)=1/10+6/90=1/6."
+    },
+    {
+      "title": "التطبيقات",
+      "explanation": "حدد هل المطلوب مجموع المسافات أو الرصيد أو الحد الأخير؛ قد تتكرر المسافة في اتجاهين كما في الارتداد.",
+      "example": "سقوط 10 ونسبة 1/2 ⇒ مجموع 30."
+    },
+    {
+      "title": "نشاط النهايات والتقدير",
+      "explanation": "الجدول والرسم يوضحان اتجاه الحدود والمجاميع، لكن البرهان يتطلب نهاية. يمكن استخدام المجاميع المنتهية لتقريب المساحة بمستطيلات.",
+      "example": "(1/3)^n→0."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 250,
+      "printedPage": 577,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 48+(32)+(64/3)+… متقاربة أم متباعدة؟",
+      "answer": "متقاربة",
+      "steps": [
+        "النسبة r=2/3؛ |r|=2/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 10+(15)+(45/2)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=3/2؛ |r|=3/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 3+(9/2)+(27/4)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=3/2؛ |r|=3/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 80+(40)+(20)+… متقاربة أم متباعدة؟",
+      "answer": "متقاربة",
+      "steps": [
+        "النسبة r=1/2؛ |r|=1/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 3/4+(9/20)+(27/100)+… إن وجد.",
+      "answer": "15/8",
+      "steps": [
+        "النسبة r=3/5؛ |r|=3/5.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 8+(12)+(18)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=3/2؛ |r|=3/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 6+(-3)+(3/2)+… إن وجد.",
+      "answer": "4",
+      "steps": [
+        "النسبة r=-1/2؛ |r|=1/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_alternating_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 20+(25)+(125/4)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=5/4؛ |r|=5/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (15)(4/5)^(k−1)، إن وجد.",
+      "answer": "75",
+      "steps": [
+        "النسبة r=4/5؛ |r|=4/5.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (10)(3/4)^(k−1)، إن وجد.",
+      "answer": "40",
+      "steps": [
+        "النسبة r=3/4؛ |r|=3/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.(72) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "8/11",
+      "steps": [
+        "الجزء غير الدوري 0؛ الجزء الدوري يبدأ بعد 0 منازل.",
+        "مجموع الدوري = 72/(1×99)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.(24) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "8/33",
+      "steps": [
+        "الجزء غير الدوري 0؛ الجزء الدوري يبدأ بعد 0 منازل.",
+        "مجموع الدوري = 24/(1×99)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 18+(-9)+(9/2)+… متقاربة أم متباعدة؟",
+      "answer": "متقاربة",
+      "steps": [
+        "النسبة r=-1/2؛ |r|=1/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 24+(-36)+(54)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=-3/2؛ |r|=3/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 3/5+(21/25)+(147/125)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=7/5؛ |r|=7/5.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 2+(2)+(2)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=1؛ |r|=1.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 360+(180)+(90)+… إن وجد.",
+      "answer": "720",
+      "steps": [
+        "النسبة r=1/2؛ |r|=1/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 640+(160)+(40)+… إن وجد.",
+      "answer": "2560/3",
+      "steps": [
+        "النسبة r=1/4؛ |r|=1/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 2/5+(3/5)+(9/10)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=3/2؛ |r|=3/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 16/9+(8/3)+(4)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=3/2؛ |r|=3/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "في نموذج تناقص مثالي نصف العمر 6 ساعات؛ ما النسبة المتبقية بعد 24 ساعة؟",
+      "answer": "6.25%",
+      "steps": [
+        "4 فترات؛ (1/2)⁴=1/16. هذا تمرين رياضي وليس إرشاداً علاجياً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (6)(4)^(k−1)، إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=4؛ |r|=4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (-3)(1/2)^(k−1)، إن وجد.",
+      "answer": "-6",
+      "steps": [
+        "النسبة r=1/2؛ |r|=1/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (4)(4/5)^(k−1)، إن وجد.",
+      "answer": "20",
+      "steps": [
+        "النسبة r=4/5؛ |r|=4/5.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (2/3)(3/4)^(k−1)، إن وجد.",
+      "answer": "8/3",
+      "steps": [
+        "النسبة r=3/4؛ |r|=3/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.(42) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "14/33",
+      "steps": [
+        "الجزء غير الدوري 0؛ الجزء الدوري يبدأ بعد 0 منازل.",
+        "مجموع الدوري = 42/(1×99)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.(375) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "125/333",
+      "steps": [
+        "الجزء غير الدوري 0؛ الجزء الدوري يبدأ بعد 0 منازل.",
+        "مجموع الدوري = 375/(1×999)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 15+(45)+(135)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=3؛ |r|=3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 400+(300)+(225)+… متقاربة أم متباعدة؟",
+      "answer": "متقاربة",
+      "steps": [
+        "النسبة r=3/4؛ |r|=3/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 2/3+(1)+(3/2)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=3/2؛ |r|=3/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 4/5+(16/15)+(64/45)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=4/3؛ |r|=4/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 1/5+(1/50)+(1/500)+… متقاربة أم متباعدة؟",
+      "answer": "متقاربة",
+      "steps": [
+        "النسبة r=1/10؛ |r|=1/10.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتسلسلة 1/200+(1/20)+(1/2)+… متقاربة أم متباعدة؟",
+      "answer": "متباعدة",
+      "steps": [
+        "النسبة r=10؛ |r|=10.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 20+(24)+(144/5)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=6/5؛ |r|=6/5.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة -4+(-28/5)+(-196/25)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=7/5؛ |r|=7/5.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 2/3+(2/9)+(2/27)+… إن وجد.",
+      "answer": "1",
+      "steps": [
+        "النسبة r=1/3؛ |r|=1/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 14/5+(7/5)+(7/10)+… إن وجد.",
+      "answer": "28/5",
+      "steps": [
+        "النسبة r=1/2؛ |r|=1/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 24+(16)+(32/3)+… إن وجد.",
+      "answer": "72",
+      "steps": [
+        "النسبة r=2/3؛ |r|=2/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 36+(45)+(225/4)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=5/4؛ |r|=5/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "أرجوحة تقطع 3 m في الحركة الأولى ثم 80% من السابقة؛ ما مجموع المسافة النظرية حتى السكون؟",
+      "answer": "15 m",
+      "steps": [
+        "3/(1−0.8)=15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (5/3)(5/4)^(k−1)، إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=5/4؛ |r|=5/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (1/3)(3)^(k−1)، إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=3؛ |r|=3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (7/3)(3/7)^(k−1)، إن وجد.",
+      "answer": "49/12",
+      "steps": [
+        "النسبة r=3/7؛ |r|=3/7.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (3/4)(4/3)^(k−1)، إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=4/3؛ |r|=4/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (5/3)(5/6)^(k−1)، إن وجد.",
+      "answer": "10",
+      "steps": [
+        "النسبة r=5/6؛ |r|=5/6.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (1/6)(1/12)^(k−1)، إن وجد.",
+      "answer": "2/11",
+      "steps": [
+        "النسبة r=1/12؛ |r|=1/12.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.4(21) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "139/330",
+      "steps": [
+        "الجزء غير الدوري 2/5؛ الجزء الدوري يبدأ بعد 1 منازل.",
+        "مجموع الدوري = 21/(10×99)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.(236) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "236/999",
+      "steps": [
+        "الجزء غير الدوري 0؛ الجزء الدوري يبدأ بعد 0 منازل.",
+        "مجموع الدوري = 236/(1×999)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 3.(27) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "36/11",
+      "steps": [
+        "الجزء غير الدوري 3؛ الجزء الدوري يبدأ بعد 0 منازل.",
+        "مجموع الدوري = 27/(1×99)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 5.(81) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "64/11",
+      "steps": [
+        "الجزء غير الدوري 5؛ الجزء الدوري يبدأ بعد 0 منازل.",
+        "مجموع الدوري = 81/(1×99)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.15(23) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "377/2475",
+      "steps": [
+        "الجزء غير الدوري 3/20؛ الجزء الدوري يبدأ بعد 2 منازل.",
+        "مجموع الدوري = 23/(100×99)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 0.6(125) في صورة كسر اعتيادي؛ الجزء بين القوسين هو الدوري فقط.",
+      "answer": "6119/9990",
+      "steps": [
+        "الجزء غير الدوري 3/5؛ الجزء الدوري يبدأ بعد 1 منازل.",
+        "مجموع الدوري = 125/(10×999)؛ اجمع وبسط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "بعد الإيقاف تقطع مروحة في الثانية الأولى 12 دورة، ثم 25% من السابق. جد عدد الدورات الكلي النظري.",
+      "answer": "16 دورة",
+      "steps": [
+        "12/(1−1/4)=16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42a",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "نموذج رصيد أولي 4000 درهم يزداد 6% سنوياً. جد الرصيد بعد 20 سنة.",
+      "answer": "12828.54 درهم",
+      "steps": [
+        "4000(1.06)^20؛ دون تقريب وسيط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42b",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل المتتالية السابقة أو سلسلة أرصدتها اللانهائية متقاربة؟",
+      "answer": "لا؛ |r|=1.06>1 والأرصدة تزداد.",
+      "steps": [
+        "الأرصدة لا تقترب من صفر أو قيمة منتهية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "بطارية نموذجية تعمل 6 ساعات أولاً، وتحتفظ بـ99% من زمن التشغيل في كل دورة شحن. ما مجموع ساعات النموذج اللانهائي؟",
+      "answer": "600 ساعة",
+      "steps": [
+        "6/(1−0.99)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 8/5+(6/5)+(9/10)+… إن وجد.",
+      "answer": "32/5",
+      "steps": [
+        "النسبة r=3/4؛ |r|=3/4.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 12/5+(8/5)+(16/15)+… إن وجد.",
+      "answer": "36/5",
+      "steps": [
+        "النسبة r=2/3؛ |r|=2/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة -9/4+(3/2)+(-1)+… إن وجد.",
+      "answer": "-27/20",
+      "steps": [
+        "النسبة r=-2/3؛ |r|=2/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_alternating_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 12/7+(16/7)+(64/21)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=4/3؛ |r|=4/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة 15/16+(5/4)+(5/3)+… إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=4/3؛ |r|=4/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع المتسلسلة -27/7+(18/7)+(-12/7)+… إن وجد.",
+      "answer": "-81/35",
+      "steps": [
+        "النسبة r=-2/3؛ |r|=2/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_alternating_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50a",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "ورقة مربعة مساحتها 1 وحدة²؛ اقطع نصف الباقي في كل خطوة. جد مساحات أول خمس قطع.",
+      "answer": "1/2، 1/4، 1/8، 1/16، 1/32",
+      "steps": [
+        "تتضاعف دقة التقسيم؛ كل قطعة نصف سابقتها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50b",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع مساحات القطع إذا استمر التقسيم نظرياً بلا نهاية.",
+      "answer": "1 وحدة²",
+      "steps": [
+        "(1/2)/(1−1/2)=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50c",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "كيف يرتبط هذا المجموع بالورقة الأصلية؟",
+      "answer": "يساوي كامل المساحة؛ الباقي بعد n خطوات هو 2^(−n) ويتجه إلى صفر.",
+      "steps": [
+        "لا يعني أن خطوة منتهية تقطع الورقة كلها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "في نموذج مسافات كرة يبدأ المقدار 100 وتصبح كل قيمة 2/5 من السابقة؛ جد المجموع النظري.",
+      "answer": "500/3",
+      "steps": [
+        "استخدم S=a₁/(1−r)؛ تحقق من |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "في نموذج حركات بندول يبدأ المقدار 15 وتصبح كل قيمة 19/20 من السابقة؛ جد المجموع النظري.",
+      "answer": "300",
+      "steps": [
+        "استخدم S=a₁/(1−r)؛ تحقق من |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "في نموذج دورات إطار يبدأ المقدار 24 وتصبح كل قيمة 49/50 من السابقة؛ جد المجموع النظري.",
+      "answer": "1200",
+      "steps": [
+        "استخدم S=a₁/(1−r)؛ تحقق من |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "كرة تسقط من 20 m وترتد كل مرة إلى 80% من الارتفاع السابق. احسب المسافة الرأسية الكلية حتى السكون النظري.",
+      "answer": "180 m",
+      "steps": [
+        "السقوط الأول 20؛ ثم كل ارتفاع ارتداد يُقطع صعوداً وهبوطاً.",
+        "20+2(16/(1−0.8))=180."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "نموذج اقتصادي مبسط: مبلغ أولي 400 درهم، ويعاد إنفاق 75% من كل دفعة في الجولة التالية. جد مجموع الإنفاق بما فيه الأول.",
+      "answer": "1600 درهم",
+      "steps": [
+        "400/(1−0.75)؛ افتراض نموذج ثابت لا توقع حقيقي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جسم على نابض يقطع 1.5 m أولاً، ثم 70% من السابق في كل تغيير اتجاه. ما مجموع طول المسار النظري؟",
+      "answer": "5 m",
+      "steps": [
+        "1.5/(1−0.7)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "حدد نوع النمط وسلوك السلسلة من الرسم والقاعدة المعطاة: a₁=1، r=2.",
+      "answer": "هندسية متباعدة",
+      "steps": [
+        "المجموع الجزئي يتقارب فقط إذا |r|<1 للأول غير الصفري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "حدد نوع النمط وسلوك السلسلة من الرسم والقاعدة المعطاة: a₁=2، r=1.",
+      "answer": "حسابية متباعدة (وهي أيضاً هندسية بنسبة 1)",
+      "steps": [
+        "المجموع الجزئي يتقارب فقط إذا |r|<1 للأول غير الصفري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "حدد نوع النمط وسلوك السلسلة من الرسم والقاعدة المعطاة: a₁=12، r=1/3.",
+      "answer": "هندسية متقاربة",
+      "steps": [
+        "المجموع الجزئي يتقارب فقط إذا |r|<1 للأول غير الصفري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل يجوز اعتبار 1−1+1−1+… مجموعها صفر لأن كل زوج صفر؟",
+      "answer": "لا؛ المجاميع الجزئية 1،0،1،0… ولا توجد نهاية.",
+      "steps": [
+        "r=−1؛ شرط التقارب غير متحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اشتق مجموع متسلسلة هندسية لا نهائية متقاربة.",
+      "answer": "S=a₁/(1−r) عندما |r|<1",
+      "steps": [
+        "Sₙ=a₁(1−rⁿ)/(1−r)؛ rⁿ→0؛ خذ النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "لأي قيم b تتقارب 4+8b+16b²+32b³+…؟",
+      "answer": "−1/2<b<1/2",
+      "steps": [
+        "r=2b؛ |2b|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "متى يوجد مجموع هندسي لا نهائي غير صفري الأول؟",
+      "answer": "إذا وفقط إذا |r|<1.",
+      "steps": [
+        "إذا |r|≥1 فالحدود لا تتجه إلى الصفر؛ إذا |r|<1 فالمجاميع لها نهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "إذا زادت القيمة المطلقة لكل حد هندسي غير صفري عن سابقتها، هل تتباعد السلسلة؟",
+      "answer": "نعم؛ |r|>1.",
+      "steps": [
+        "الحدود نفسها لا تتجه إلى صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "أعط متسلسلة هندسية لا نهائية مجموعها 12.",
+      "answer": "6+3+3/2+…",
+      "steps": [
+        "الأول 6، النسبة 1/2؛ 6/(1−1/2)=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "اكتب 4−8+16−… بالرمز سيجما بطريقتين.",
+      "answer": "∑ من k=0 إلى ∞ للحد 4(−2)^k؛ أو ∑ من k=1 إلى ∞ للحد 4(−2)^(k−1)",
+      "steps": [
+        "غيّر المؤشر والحد السفلي معاً؛ السلسلة متباعدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "لماذا تتباعد المتسلسلة الحسابية اللانهائية غير الصفرية؟",
+      "answer": "إذا d≠0 فالحدود لا تؤول إلى صفر؛ إذا d=0 وa₁≠0 فهي ثابتة غير صفرية.",
+      "steps": [
+        "السلسلة الصفرية كلها استثناء؛ شرط aₙ→0 لازم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (24)(2/3)^(k−1)، إن وجد.",
+      "answer": "72",
+      "steps": [
+        "النسبة r=2/3؛ |r|=2/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "بسط x³x^(−5) حيث x≠0.",
+      "answer": "1/x²",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "قدر log₅40 لأقرب جزء من مئة.",
+      "answer": "2.29",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "إذا صغر نصف قطر كرة بمعامل 1/4، فما نسبة حجمها الجديد؟",
+      "answer": "1/64",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72a",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "مسابقة تبدأ بـ600 مشارك ويزال نصفهم في كل جولة. اكتب عدد الباقين في نموذج مستمر بعد n جولات.",
+      "answer": "600(1/2)^n",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72b",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل يعطي النموذج السابق عدداً صحيحاً دائماً؟",
+      "answer": "لا؛ عدد الأفراد الحقيقي يحتاج قاعدة تقريب وتوقف.",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73a",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "ثمانية أعضاء يخيط كل منهم مربعاً واحداً أسبوعياً؛ جد الأعداد التراكمية لأول 8 أسابيع.",
+      "answer": "8،16،24،32،40،48،56،64",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73b",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "غطاء 120×160 cm من مربعات ضلعها 8 cm، ينتج الفريق 8 أسبوعياً. كم أسبوعاً؟",
+      "answer": "38 أسبوعاً",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "إذا f(x)=4x−7 فجد f(5).",
+      "answer": "13",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "إذا g(x)=x²−2x فجد g(5).",
+      "answer": "15",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "إذا h(x)=x²−3x−2 فجد h(4).",
+      "answer": "2",
+      "steps": [
+        "طبق المهارة التراكمية المناسبة وتحقق بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "T18",
+      "physicalPage": 246,
+      "printedPage": 573,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (8)(2)^(k−1)، إن وجد.",
+      "answer": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "steps": [
+        "النسبة r=2؛ |r|=2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T19",
+      "physicalPage": 246,
+      "printedPage": 573,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (5)(1/2)^(k−1)، إن وجد.",
+      "answer": "10",
+      "steps": [
+        "النسبة r=1/2؛ |r|=1/2.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T20",
+      "physicalPage": 246,
+      "printedPage": 573,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد ∑ من k=1 إلى ∞ للحد (15)(2/3)^(k−1)، إن وجد.",
+      "answer": "45",
+      "steps": [
+        "النسبة r=2/3؛ |r|=2/3.",
+        "إذا كان الأول غير صفري فالشرط |r|<1.",
+        "S=a₁/(1−r)؛ عوض القيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB1",
+      "physicalPage": 248,
+      "printedPage": 575,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "قوس يمثل y=8−(x−4)²/4 على [2,6]. احسب تقدير المساحة بأربعة مستطيلات عرضها 1 باستعمال أصغر ارتفاع في كل فترة.",
+      "answer": "29.5 وحدة²",
+      "steps": [
+        "الارتفاعات الدنيا 7،7.75،7.75،7؛ اجمعها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "للقوس السابق استعمل أكبر ارتفاع في كل فترة.",
+      "answer": "31.5 وحدة²",
+      "steps": [
+        "الارتفاعات العليا 7.75،8،8،7.75؛ اجمع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB3",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "قارن التقديرين السابقين واقترح طريقة تحسينهما.",
+      "answer": "29.5≤المساحة≤31.5؛ قلل عرض المستطيلات.",
+      "steps": [
+        "المنحنى موجب ومتصل؛ المستطيلات الدنيا والعليا تحصر المساحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ5",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "قدر المساحة تحت y=9−x² على [-3,3] بمستطيلات عرض 1؛ استعمل القيم الدنيا والعليا.",
+      "answer": "26≤المساحة≤44",
+      "steps": [
+        "قسّم المجال عند الأعداد الصحيحة؛ الدالة رتيبة في كل فترة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ6",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "قدر المساحة تحت y=x³ على [0,3] بمستطيلات عرض 1؛ استعمل القيم الدنيا والعليا.",
+      "answer": "9≤المساحة≤36",
+      "steps": [
+        "قسّم المجال عند الأعداد الصحيحة؛ الدالة رتيبة في كل فترة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABQ7",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "قدر المساحة تحت y=x² على [-2,2] بمستطيلات عرض 1؛ استعمل القيم الدنيا والعليا.",
+      "answer": "2≤المساحة≤10",
+      "steps": [
+        "قسّم المجال عند الأعداد الصحيحة؛ الدالة رتيبة في كل فترة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB4",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "أنشئ جدولاً لأوائل 8 حدود aₙ=(1/3)^(n−1) وارسمها واستنتج النهاية.",
+      "answer": "1، 1/3، 1/9، 1/27، 1/81، 1/243، 1/729، 1/2187؛ النهاية 0.",
+      "steps": [
+        "المعامل 1/3؛ الحدود تتجه إلى الصفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABL1",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد نهاية aₙ=(1/4)^n.",
+      "answer": "0",
+      "steps": [
+        "اقسم على الحد المسيطر أو استخدم سلوك القوة الهندسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABL2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد نهاية aₙ=(−1/4)^n.",
+      "answer": "0",
+      "steps": [
+        "اقسم على الحد المسيطر أو استخدم سلوك القوة الهندسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABL3",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد نهاية aₙ=4^n.",
+      "answer": "لا نهاية منتهية؛ +∞",
+      "steps": [
+        "اقسم على الحد المسيطر أو استخدم سلوك القوة الهندسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABL4",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد نهاية aₙ=1/n³.",
+      "answer": "0",
+      "steps": [
+        "اقسم على الحد المسيطر أو استخدم سلوك القوة الهندسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABL5",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد نهاية aₙ=2^n/(2^n+1).",
+      "answer": "1",
+      "steps": [
+        "اقسم على الحد المسيطر أو استخدم سلوك القوة الهندسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LABL6",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد نهاية aₙ=n²/(n+3).",
+      "answer": "لا نهاية منتهية؛ +∞",
+      "steps": [
+        "اقسم على الحد المسيطر أو استخدم سلوك القوة الهندسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 250,
+      "printedPage": 577,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "هل 7+7/2+7/4+… متقاربة؟",
+      "answer": "نعم؛ r=1/2.",
+      "steps": [
+        "|r|<1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "جد مجموع 9−3+1−…",
+      "answer": "27/4",
+      "steps": [
+        "r=−1/3؛ 9/(1+1/3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_alternating_sum"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "topic": "المتسلسلة الهندسية اللانهائية",
+      "prompt": "حوّل 0.(36) إلى كسر اعتيادي.",
+      "answer": "4/11",
+      "steps": [
+        "36/99=4/11."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l05.repeating_decimal_fraction"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 250,
+      "printedPage": 577,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 252,
+      "printedPage": 579,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 253,
+      "printedPage": 580,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q42a",
+      "group": "Q42a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q42b",
+      "group": "Q42b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q50a",
+      "group": "Q50a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q50b",
+      "group": "Q50b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q50c",
+      "group": "Q50c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 254,
+      "printedPage": 581,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 255,
+      "printedPage": 582,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q72a",
+      "group": "Q72a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q72b",
+      "group": "Q72b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q73a",
+      "group": "Q73a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q73b",
+      "group": "Q73b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 256,
+      "printedPage": 583,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 246,
+      "printedPage": 573,
+      "item": "T18",
+      "group": "T18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 246,
+      "printedPage": 573,
+      "item": "T19",
+      "group": "T19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 246,
+      "printedPage": 573,
+      "item": "T20",
+      "group": "T20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 248,
+      "printedPage": 575,
+      "item": "LAB1",
+      "group": "LAB1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "item": "LAB2",
+      "group": "LAB2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "item": "LAB3",
+      "group": "LAB3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "item": "LABQ5",
+      "group": "LABQ5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "item": "LABQ6",
+      "group": "LABQ6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 249,
+      "printedPage": 576,
+      "item": "LABQ7",
+      "group": "LABQ7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "item": "LAB4",
+      "group": "LAB4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "item": "LABL1",
+      "group": "LABL1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "item": "LABL2",
+      "group": "LABL2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "item": "LABL3",
+      "group": "LABL3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "item": "LABL4",
+      "group": "LABL4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "item": "LABL5",
+      "group": "LABL5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 257,
+      "printedPage": 584,
+      "item": "LABL6",
+      "group": "LABL6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 250,
+      "printedPage": 577,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 251,
+      "printedPage": 578,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 252,
+      "printedPage": 579,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "C1",
+      "expected": "المجاميع الجزئية نقاط منفصلة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "C2",
+      "expected": "المجاميع الجزئية نقاط منفصلة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "Q50 — تقسيم الورقة",
+      "expected": "كل قطعة نصف المساحة المتبقية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "Q57",
+      "expected": "المجاميع الجزئية نقاط منفصلة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q58",
+      "expected": "المجاميع الجزئية نقاط منفصلة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q59",
+      "expected": "حدود المتتالية عند الرتب الصحيحة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "LAB4",
+      "expected": "حدود المتتالية عند الرتب الصحيحة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-105-M2-250-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 250,
+        "printedPage": 577
+      },
+      "expectedMathematics": "التقارب والتباعد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-105-M2-251-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 251,
+        "printedPage": 578
+      },
+      "expectedMathematics": "المجموع الهندسي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-105-M2-252-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 252,
+        "printedPage": 579
+      },
+      "expectedMathematics": "سيجما اللانهائية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-105-M2-252-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 252,
+        "printedPage": 579
+      },
+      "expectedMathematics": "العشري الدوري",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-105-M2-254-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 254,
+        "printedPage": 581
+      },
+      "expectedMathematics": "الدوري المختلط",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-105-M2-254-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 254,
+        "printedPage": 581
+      },
+      "expectedMathematics": "التطبيقات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-105-M2-257-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 257,
+        "printedPage": 584
+      },
+      "expectedMathematics": "نشاط النهايات والتقدير",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:9-5 (ص PDF 250)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF250, direct visual review PDF250–256."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "ad80e0a98430374e313878891d09ff822d1cb1686a1ce5fe401fb99fdae240d8",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}
