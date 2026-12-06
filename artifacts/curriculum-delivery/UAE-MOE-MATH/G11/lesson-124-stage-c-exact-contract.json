@@ -1,0 +1,91 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u19.l02.polynomial_secant_exact"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u19.l02.polynomial_secant_exact",
+      "skillId": "supporting.calculus.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-124-M3-129-E5a-ACTION-1",
+        "G11-124-M3-129-E5b-ACTION-1",
+        "G11-124-M3-129-G5a-ACTION-1",
+        "G11-124-M3-129-G5b-ACTION-1",
+        "G11-124-M3-131-Q36-ACTION-1",
+        "G11-124-M3-131-Q37-ACTION-1",
+        "G11-124-M3-131-Q38-ACTION-1",
+        "G11-124-M3-131-Q39-ACTION-1",
+        "G11-124-M3-131-Q40-ACTION-1",
+        "G11-124-M3-131-Q41-ACTION-1",
+        "G11-124-M3-131-Q47a-ACTION-1",
+        "G11-124-M3-131-Q47b-ACTION-1",
+        "G11-124-M3-132-Q51ab-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u04.l08.average_rate"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u04.l08.average_rate",
+      "sourceActionIds": [
+        "G11-124-M3-129-E6-ACTION-1",
+        "G11-124-M3-129-G6-ACTION-1",
+        "G11-124-M3-131-Q34-ACTION-1",
+        "G11-124-M3-131-Q35-ACTION-1",
+        "G11-124-M3-131-Q46a-ACTION-1",
+        "G11-124-M3-131-Q46b-ACTION-1",
+        "G11-124-M3-133-Q94-ACTION-1",
+        "G11-124-M3-134-T18-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u04.l08.average_rate",
+    "uae.g11.unified.u19.l02.polynomial_secant_exact"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson124SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-124-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-124-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l02-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}
