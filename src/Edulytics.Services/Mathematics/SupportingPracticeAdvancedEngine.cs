@@ -200,13 +200,13 @@ internal static class SupportingPracticeAdvancedEngine
                 return false;
             if ((mode is 0 or 2) ? 2L * numerator != denominator : 2L * numerator >= denominator)
                 return false;
+            return NormalProbabilityMatches(answer,numerator,denominator);
         }
         var expected = Solve(family, p);
         if (family is "supporting.fractions.mixed_to_improper" or
             "supporting.trigonometry.graph_special" or
             "supporting.probability.independent_product" or
             "supporting.probability.binomial_half" or
-            "supporting.probability.normal_symmetry" or
             "supporting.probability.uniform_interval")
             return EquivalentFraction(answer, expected);
 
@@ -214,6 +214,28 @@ internal static class SupportingPracticeAdvancedEngine
             return NormalizePair(answer) == NormalizePair(expected);
 
         return Normalize(answer) == Normalize(expected);
+    }
+
+    private static bool NormalProbabilityMatches(string answer,int numerator,int denominator)
+    {
+        if(string.IsNullOrWhiteSpace(answer)||answer.Length>64)return false;
+        string s=string.Concat(answer.Trim().Select(c=>c switch{
+            >= '٠' and <= '٩'=>(char)('0'+c-'٠'),
+            >= '۰' and <= '۹'=>(char)('0'+c-'۰'),
+            '٫'=>'.','⁄'=>'/',_=>c}));
+        var parts=s.Split('/');
+        if(parts.Length==2)
+            return System.Numerics.BigInteger.TryParse(parts[0].Trim(),NumberStyles.None,CultureInfo.InvariantCulture,out var a)
+                &&System.Numerics.BigInteger.TryParse(parts[1].Trim(),NumberStyles.None,CultureInfo.InvariantCulture,out var b)
+                &&b>0&&a*denominator==b*numerator;
+        if(parts.Length!=1)return false;
+        var decimals=s.Split('.');
+        if(decimals.Length>2||decimals.Any(p=>p.Any(c=>c<'0'||c>'9'))||
+           (decimals.Length==1&&decimals[0].Length==0)||
+           (decimals.Length==2&&decimals[1].Length==0))return false;
+        string digits=string.Concat(decimals);
+        return System.Numerics.BigInteger.TryParse(digits,NumberStyles.None,CultureInfo.InvariantCulture,out var value)
+            &&value*denominator==System.Numerics.BigInteger.Pow(10,decimals.Length==2?decimals[1].Length:0)*numerator;
     }
 
     private static Problem CircleArcAngle(Random r)

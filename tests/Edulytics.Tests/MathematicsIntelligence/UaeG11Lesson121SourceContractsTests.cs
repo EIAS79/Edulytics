@@ -46,6 +46,11 @@ public sealed class UaeG11Lesson121SourceContractsTests
         p["denominator"]=0;
         Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,correct));
         Assert.False(ExactSkillContractQuestionEngine.Verify(family,new Dictionary<string,int>(),"1/2"));
+        var half=new Dictionary<string,int>{{"mode",0},{"numerator",1},{"denominator",2}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,half,"٠٫٥"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,half,"٢/٤"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,half,"0.50000000000000000000000000000000000001"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,half,"1/0"));
     }
     [Fact]
     public void ArabicIdentityAndOriginalCooldown()
