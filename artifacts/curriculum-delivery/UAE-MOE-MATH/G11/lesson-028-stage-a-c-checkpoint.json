@@ -65,15 +65,20 @@
   "stageDWorkedExampleRepair": {
     "previousRecordedCanonicalBodySha256": "a1f0fbeaee3d7b67801e763082e5e372d8cde4d37fd1e700fcff864b0390b2a9",
     "previousActualCanonicalBodySha256": "b6aa8aa1048c3e945f88f48aa3c2143256a792f2104ba946d7752029a501f2f7",
-    "repairedExamples": 85,
-    "remainingShortExamples": 164,
+    "repairedExamples": 249,
+    "remainingShortExamples": 0,
     "runtimeRetest": "REQUIRED",
     "defectClassification": "CONTENT",
     "failedCandidateSha": "fb64a09678978a82f2b221f3025fcf05da3bf902",
     "failedActionsRunId": 47814306843,
     "failedJobId": 146612429651,
-    "repairCommitSha": "e1932bbbc952866a8a2f4ab8f079c0ecce610a34",
+    "repairCommitSha": "af7c876040d2c6983279072749e723341845135c",
     "sourceVisualReview": "NOT_RUN",
-    "note": "Targeted static repair of worked solution steps in native Rich V2; no source parity, runtime or independent acceptance asserted."
+    "note": "Targeted static repair of worked solution steps in native Rich V2; canonical synchronization and runtime re-test remain required. No source parity, runtime or independent acceptance asserted.",
+    "repairedExamplesThisContinuation": 197,
+    "expectedNativeBodySha256": "03a53b36e12d6afd3017379577d4e79e3335d7f5dacbe7da0b961f2d43903f7e",
+    "currentCanonicalRecordedBodySha256": "8dc0a36ab9c923bfcd109f25258460fa6849fe3204361d0d2648c1e559dc0da6",
+    "canonicalSync": "BLOCKED_WRITE_TRANSPORT",
+    "canonicalSyncError": "Full canonical pack replacement and blob creation failed with HTTP/2 body transport errors; canonical file remains unchanged."
   }
 }
