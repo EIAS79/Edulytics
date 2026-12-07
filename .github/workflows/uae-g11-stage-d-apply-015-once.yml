@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = 5b49c5465bec43bf755bdc030437a1acb38f59ac
+          test "$(git rev-parse HEAD^)" = 013c4258a544c898f514b4980eb4626801cc21ab
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/uae-g11-stage-d-apply-015-once.yml"
           python3 - <<'PY'
@@ -87,9 +87,9 @@ jobs:
               p['canonicalTranslationSha256']=hashlib.sha256(('\n'.join(t.values())+'\n').encode('utf-8')).hexdigest()
               raw=replace_once(raw,json.dumps(old,ensure_ascii=False),json.dumps(new,ensure_ascii=False))
               raw=replace_once(raw,p['previousCanonicalBodySha256'],cl['CanonicalBodySha256'])
-              variants=[(indent,end,crlf) for indent in [2,4] for end in ['\n',''] for crlf in [False,True]]
+              variants=[(indent,end,crlf) for indent in [None,2,4] for end in ['\n',''] for crlf in [False,True]]
               def serialize(x,indent,end,crlf):
-                  s=json.dumps(x,ensure_ascii=False,indent=indent)+end
+                  s=(json.dumps(x,ensure_ascii=False,separators=(',',':')) if indent is None else json.dumps(x,ensure_ascii=False,indent=indent))+end
                   return s.replace('\n','\r\n') if crlf else s
               matches=[v for v in variants if serialize(oldnative,*v)==nr]
               assert matches, 'Native original serialization mismatch'
