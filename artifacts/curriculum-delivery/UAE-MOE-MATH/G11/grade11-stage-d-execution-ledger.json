@@ -3913,7 +3913,7 @@
       "openDefects": [
         "SOURCE_HANDOFF: denominator not verified",
         "SOURCE_HANDOFF: edition unknown",
-        "RICH_V2: 106 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 106 worked examples repaired; compiled and runtime retest required"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
@@ -5321,6 +5321,8 @@
     }
   ],
   "latestRepair": {
+    "lesson101WorkedExamples": {"total": 106, "applied": 106, "remainingShortInBranch": 0, "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI", "nativeRepairCommit": "63b952a3cb632ec9fb1579b9d83922ee4300f5f5", "nativeBlobSha": "f33cf3df4eb1c47b2151acfc837b54acd53789cf", "canonicalBodySha256": "5cb91462decee2ca6d1f3ed462895a1266e75443ba975f58feeb99c4e2649662", "observedFailingRunId": 47798135163},
+    "grade9ScopeRegression": {"status": "RETEST_REQUIRED", "classification": "TEST_BUG", "observedFailingRunId": 47798135163, "repairCommit": "6ae0e0d9f4ec34e8cb8f85dd6ef3b3f7ea55fe1f", "reason": "Preserve 15 non-G11 registry entries, assert exactly one Grade 11 Unified entry and total 16; retired pathway assertions retained."},
     "kind": "REUSED_VERIFIER_MISSING_PARAMETER_FAIL_CLOSED",
     "retest": "REQUIRED",
     "sourceDenominatorChanged": false,
