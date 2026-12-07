@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-07T01:47:28.673505+00:00",
+  "updatedAtUtc": "2026-12-07T01:50:52.169783+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -197,7 +197,8 @@
     47699306675,
     47700524490,
     47704531466,
-    47719328628
+    47719328628,
+    47730489842
   ],
   "lessons": [
     {
@@ -767,14 +768,15 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 28 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 28 item-specific derivations applied in both representations; compiled runtime retest pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-07T01:50:52.169783+00:00"
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:01",
@@ -803,14 +805,15 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 19 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 19 item-specific derivations applied in both representations; compiled runtime retest pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-07T01:50:52.169783+00:00"
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:02",
@@ -5231,6 +5234,29 @@
         146303107485,
         146303107524
       ]
+    },
+    {
+      "candidateSha": "7ab0f93ce7f121e4ff19176b82f44d801facd6cb",
+      "runId": 47730489842,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1862,
+        "failed": 100,
+        "total": 1962
+      },
+      "relatedRegressions": {
+        "passed": 15053,
+        "failed": 129,
+        "total": 15182
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        146338504330,
+        146338504608,
+        146338504639
+      ]
     }
   ],
   "latestRepair": {
@@ -5328,6 +5354,24 @@
       "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-015-stage-d-worked-example-repair.json",
       "preparedNativeBlob": "6eb9ed8ab3611baaf4dde021c81cfa903f5eccd1",
       "applicationRunId": 47731177562
+    },
+    "lesson016WorkedExamples": {
+      "total": 78,
+      "applied": 28,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-016-stage-d-worked-example-repair.json",
+      "preparedNativeBlob": "586e66ac550cd8f54c381c755ec03d586012a6fd",
+      "applicationRunId": 47731528385
+    },
+    "lesson017WorkedExamples": {
+      "total": 122,
+      "applied": 19,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-017-stage-d-worked-example-repair.json",
+      "preparedNativeBlob": "5eaefd1a09a8fe2fa6b399773550e749714ad83f",
+      "applicationRunId": 47731528385
     }
   },
   "ownerAcademicApproval": {
