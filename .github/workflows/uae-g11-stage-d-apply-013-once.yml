@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = b6f5b0c8bb0d3ef05278b77abbe4d39bbe9fb113
+          test "$(git rev-parse HEAD^)" = 181cf5180e31a824b226cb2cf53c6effa21b20cc
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/uae-g11-stage-d-apply-013-once.yml"
           python3 - <<'PY'
@@ -34,14 +34,18 @@ jobs:
           canon=json.loads(raw)
           original=copy.deepcopy(canon)
           assert len(canon['Lessons'])==130
-          def bodyhash(t):
-              return hashlib.sha256(('\n'.join(t.values())+'\n').encode()).hexdigest()
+          def bodyhash(l):
+              return hashlib.sha256(json.dumps(l,ensure_ascii=False,separators=(',',':')).encode('utf-8')).hexdigest()
           def replace_once(s,a,b):
               assert s.count(a)==1
               return s.replace(a,b,1)
           now=datetime.datetime.now(datetime.timezone.utc).isoformat()
           ledger=json.loads(lp.read_text(encoding='utf-8'))
           assert len(ledger['lessons'])==130 and ledger['verifiedLessons']==0 and ledger['firstIncompleteLessonOrdinal']==1
+          previous_run=json.loads(r'''{"candidateSha":"b6f5b0c8bb0d3ef05278b77abbe4d39bbe9fb113","runId":47719328628,"structural":"PASS","sourceGate":"FAIL","build":"PASS","grade11Contracts":{"passed":1861,"failed":101,"total":1962},"relatedRegressions":{"passed":15052,"failed":130,"total":15182},"authenticatedE2E":"NOT_RUN","jobs":[146303107332,146303107485,146303107524]}''')
+          if previous_run['runId'] not in ledger['actionsRunIds']:
+              ledger['actionsRunIds'].append(previous_run['runId'])
+              ledger['technicalRuns'].append(previous_run)
           paths=[]
           for p in patches:
               np=pathlib.Path(p['richV2Path'])
@@ -61,7 +65,8 @@ jobs:
               assert len(cl['Translations'])==1
               t=cl['Translations'][0]
               assert t['CultureCode']=='ar'
-              assert bodyhash(t)==cl['CanonicalBodySha256']==p['previousCanonicalBodySha256']
+              assert bodyhash(l)==cl['CanonicalBodySha256']==p['previousCanonicalBodySha256'], 'Native body hash does not match documented Stage A-C hash definition'
+              assert t['StepByStepSolutions']=='\n\n'.join('\n'.join([e['Title'],*e['Steps']]) for e in ex)
               old=t['StepByStepSolutions']
               new=old
               for x in p['patches']:
@@ -76,7 +81,10 @@ jobs:
                   e['Check']=x['newCheck']
               assert all(len(e['Steps'])>=3 for e in ex)
               t['StepByStepSolutions']=new
-              cl['CanonicalBodySha256']=bodyhash(t)
+              cl['CanonicalBodySha256']=bodyhash(l)
+              assert t['StepByStepSolutions']=='\n\n'.join('\n'.join([e['Title'],*e['Steps']]) for e in ex)
+              p['hashDefinition']='SHA-256 of UTF-8 JSON.stringify(native.Lessons[0]) (documented original convention)'
+              p['canonicalTranslationSha256']=hashlib.sha256(('\n'.join(t.values())+'\n').encode('utf-8')).hexdigest()
               raw=replace_once(raw,json.dumps(old,ensure_ascii=False),json.dumps(new,ensure_ascii=False))
               raw=replace_once(raw,p['previousCanonicalBodySha256'],cl['CanonicalBodySha256'])
               variants=[(indent,end,crlf) for indent in [2,4] for end in ['\n',''] for crlf in [False,True]]
