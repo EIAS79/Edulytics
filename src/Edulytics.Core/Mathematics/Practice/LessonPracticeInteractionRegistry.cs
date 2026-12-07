@@ -329,6 +329,7 @@ public static class LessonPracticeInteractionRegistry
             "exact_fraction" =>
                 LessonPracticeInteractionKind.FractionEntry,
 
+            "exact_polynomial_expression" or
             "exact_ordered_pair" or
             "exact_vector" or
             "exact_ordered_ratio" or
