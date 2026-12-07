@@ -27,7 +27,7 @@
     "parentCommit": "33ee7890656e14e3d01bbbc9857899eab9fc3d10",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l03-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "a1f0fbeaee3d7b67801e763082e5e372d8cde4d37fd1e700fcff864b0390b2a9",
+    "canonicalBodySha256": "8dc0a36ab9c923bfcd109f25258460fa6849fe3204361d0d2648c1e559dc0da6",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-stage-c-exact-contract.json",
@@ -61,5 +61,12 @@
   "stageDOutstanding": [
     "Independent measured source coverage and source-profile sampling",
     "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
-  ]
+  ],
+  "stageDWorkedExampleRepair": {
+    "previousRecordedCanonicalBodySha256": "a1f0fbeaee3d7b67801e763082e5e372d8cde4d37fd1e700fcff864b0390b2a9",
+    "previousActualCanonicalBodySha256": "b6aa8aa1048c3e945f88f48aa3c2143256a792f2104ba946d7752029a501f2f7",
+    "repairedExamples": 52,
+    "remainingShortExamples": 197,
+    "runtimeRetest": "REQUIRED"
+  }
 }

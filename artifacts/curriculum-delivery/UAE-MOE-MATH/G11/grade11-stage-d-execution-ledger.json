@@ -1216,13 +1216,13 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "RICH_V2: 249 worked examples have fewer than 3 explicit steps",
-        "MATH_CONTENT: AL3 (zero-based worked-example index 115) is cubic; exact factorization (x+5)(x−1)(x−27/25). Existing answer incorrectly mentions additional factor x²+1; roots are correct; synchronize answer, check and derivation.",
-        "MATH_CONTENT: AL6 (zero-based worked-example index 118) is quartic; exact factorization (x+3)(x−1)(x−103/100)(x−4). Existing answer incorrectly mentions additional factor x²+1; roots are correct; synchronize answer, check and derivation."
+        "RICH_V2: 197 worked examples have fewer than 3 explicit steps; 52 repaired, retest required",
+        "MATH_CONTENT: AL3 and AL6 factorization corrections applied; retest required"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING",
       "updatedAtUtc": "2026-12-06T16:18:46.529Z"
@@ -5318,11 +5318,50 @@
         146545553040,
         146545552632
       ]
+    },
+    {
+      "candidateSha": "9b4dbff0f4552fb1e60b551e5ddd356bd7267f3e",
+      "runId": 47803830988,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1888,
+        "failed": 84,
+        "total": 1972
+      },
+      "relatedRegressions": {
+        "passed": 15087,
+        "failed": 112,
+        "total": 15199
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        146576550025,
+        146576550500,
+        146576550718
+      ]
     }
   ],
   "latestRepair": {
-    "lesson101WorkedExamples": {"total": 106, "applied": 106, "remainingShortInBranch": 0, "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI", "nativeRepairCommit": "63b952a3cb632ec9fb1579b9d83922ee4300f5f5", "nativeBlobSha": "f33cf3df4eb1c47b2151acfc837b54acd53789cf", "canonicalBodySha256": "5cb91462decee2ca6d1f3ed462895a1266e75443ba975f58feeb99c4e2649662", "observedFailingRunId": 47798135163},
-    "grade9ScopeRegression": {"status": "RETEST_REQUIRED", "classification": "TEST_BUG", "observedFailingRunId": 47798135163, "repairCommit": "6ae0e0d9f4ec34e8cb8f85dd6ef3b3f7ea55fe1f", "reason": "Preserve 15 non-G11 registry entries, assert exactly one Grade 11 Unified entry and total 16; retired pathway assertions retained."},
+    "lesson101WorkedExamples": {
+      "total": 106,
+      "applied": 106,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "nativeRepairCommit": "63b952a3cb632ec9fb1579b9d83922ee4300f5f5",
+      "nativeBlobSha": "f33cf3df4eb1c47b2151acfc837b54acd53789cf",
+      "canonicalBodySha256": "5cb91462decee2ca6d1f3ed462895a1266e75443ba975f58feeb99c4e2649662",
+      "observedFailingRunId": 47798135163,
+      "canonicalTranslationSynced": true
+    },
+    "grade9ScopeRegression": {
+      "status": "RETEST_REQUIRED",
+      "classification": "TEST_BUG",
+      "observedFailingRunId": 47798135163,
+      "repairCommit": "6ae0e0d9f4ec34e8cb8f85dd6ef3b3f7ea55fe1f",
+      "reason": "Preserve 15 non-G11 registry entries, assert exactly one Grade 11 Unified entry and total 16; retired pathway assertions retained."
+    },
     "kind": "REUSED_VERIFIER_MISSING_PARAMETER_FAIL_CLOSED",
     "retest": "REQUIRED",
     "sourceDenominatorChanged": false,
@@ -5549,6 +5588,14 @@
       ],
       "sourceDenominatorChanged": false,
       "gradingCriteriaWeakened": false
+    },
+    "lesson028WorkedExamples": {
+      "total": 356,
+      "applied": 52,
+      "remainingShortInBranch": 197,
+      "status": "PARTIAL_REPAIR_RETEST_REQUIRED",
+      "canonicalBodySha256": "8dc0a36ab9c923bfcd109f25258460fa6849fe3204361d0d2648c1e559dc0da6",
+      "observedFailingRunId": 47803830988
     }
   },
   "ownerAcademicApproval": {
