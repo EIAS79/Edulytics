@@ -172,11 +172,21 @@ public sealed class UaeOfficialReferenceCoverageTests
 
 
     [Fact]
-    public void RetiredUaeGrade11CannotResolveAnyActiveLessonOrPracticeContract()
+    public void RetiredUaeGrade11PathwaysCannotResolveAnyActiveLessonOrPracticeContract()
     {
         const string prefix = "PED:UAE-MOE-MATH:L11:";
-        Assert.DoesNotContain(PedagogicalLessonBlueprintRegistry.LoadEmbeddedDocuments()
-            .SelectMany(x => x.Lessons), x => x.LessonCode.StartsWith(prefix, StringComparison.Ordinal));
+        const string unifiedPrefix = prefix + "UNIFIED:";
+        // The approved G11 Arabic handoff restores 130 lessons under the
+        // single Unified pathway. The retired pathway identities stay absent.
+        var documents = PedagogicalLessonBlueprintRegistry.LoadEmbeddedDocuments();
+        var unified = Assert.Single(documents, x => x.PackCode == MathematicsCurriculumPackRegistry.UaeCode && x.LogicalLevel == 11);
+        Assert.Equal("Unified", unified.Pathway);
+        Assert.Equal(19, unified.Units.Count);
+        Assert.Equal(130, unified.Lessons.Count);
+        Assert.All(unified.Lessons, x => Assert.StartsWith(unifiedPrefix, x.LessonCode, StringComparison.Ordinal));
+        Assert.DoesNotContain(documents.SelectMany(x => x.Lessons),
+            x => x.LessonCode.StartsWith(prefix, StringComparison.Ordinal) &&
+                 !x.LessonCode.StartsWith(unifiedPrefix, StringComparison.Ordinal));
         Assert.False(LessonPracticeContractRegistry.TryResolve(prefix + "ADVANCED:05:04:PARTIAL-FRACTIONS", out _));
         Assert.False(LessonPracticeContractRegistry.TryResolve(prefix + "GENERAL:01:06:RATES-AND-UNIT-RATES", out _));
         Assert.Contains(MathematicsCurriculumPackRegistry.All.Single(x => x.Code == MathematicsCurriculumPackRegistry.UaeCode).Levels,

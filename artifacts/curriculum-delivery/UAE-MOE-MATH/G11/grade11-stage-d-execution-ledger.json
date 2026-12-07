@@ -8,7 +8,7 @@
     "lessons": 130,
     "units": 19
   },
-  "candidateSha": "d9868e843edf805c0d061e42d41b385bf36b8949",
+  "candidateSha": "569e2b535c53528575bdfde2d0e5e78acbfb1fe0",
   "testedRefKind": "branch (static connector audit only)",
   "mainSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
@@ -182,7 +182,8 @@
       "LessonsWithoutNumberedAddressingStandard": 130,
       "LessonsWithoutNumberedAddressingOrBuildingTowardsStandard": 130,
       "MultiStandardLessons": 0
-    }
+    },
+    "authoringBaselineSha": "d9868e843edf805c0d061e42d41b385bf36b8949"
   },
   "sourceDenominatorVerifiedCount": 49,
   "sourceDenominatorUnverifiedCount": 81,
@@ -199,7 +200,8 @@
     47704531466,
     47719328628,
     47730489842,
-    47731842611
+    47731842611,
+    47794736564
   ],
   "lessons": [
     {
@@ -5293,6 +5295,29 @@
         146342876230,
         146342876255
       ]
+    },
+    {
+      "candidateSha": "569e2b535c53528575bdfde2d0e5e78acbfb1fe0",
+      "runId": 47794736564,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1866,
+        "failed": 96,
+        "total": 1962
+      },
+      "relatedRegressions": {
+        "passed": 15057,
+        "failed": 125,
+        "total": 15182
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        146545552994,
+        146545553040,
+        146545552632
+      ]
     }
   ],
   "latestRepair": {
@@ -5498,6 +5523,30 @@
       "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-027-stage-d-worked-example-repair.json",
       "preparedNativeBlob": "6116e1528696a63bf5ccbec8f709c89270d732ce",
       "applicationRunId": 47794066822
+    },
+    "sharedRootCauseRepair": {
+      "status": "RETEST_REQUIRED",
+      "evidenceRunId": 47794736564,
+      "testedFailureSha": "569e2b535c53528575bdfde2d0e5e78acbfb1fe0",
+      "repairs": [
+        {
+          "lesson": "G11-041",
+          "classification": "MATH_VERIFIER",
+          "reason": "Verifier compared root-inclusion flags against interval cells 0..2 instead of root cells 4..6; independent factored-polynomial golden cases."
+        },
+        {
+          "lesson": "G11-121",
+          "classification": "GRADER",
+          "reason": "Legacy normal symmetry solver fallback accepted 1/2 with absent parameters; verifier rejects absent/invalid mode and probability parameters."
+        },
+        {
+          "scope": "G11 Unified/retired pathways",
+          "classification": "TEST_BUG",
+          "reason": "Retired Grade 11 regression incorrectly rejected all new approved Unified identities; preserve legacy-route negatives and assert exact 130 lessons / 19 units."
+        }
+      ],
+      "sourceDenominatorChanged": false,
+      "gradingCriteriaWeakened": false
     }
   },
   "ownerAcademicApproval": {
@@ -5569,5 +5618,5 @@
     "sourceEditionM2": "UNKNOWN; approved index explicitly records no cover proving year",
     "acceptance": "unchanged; sequential ledger closure; no D_VERIFIED or release without source/runtime gates"
   },
-  "latestCompletedTechnicalRunAtUtc": "2026-12-06T20:47:53Z"
+  "latestCompletedTechnicalRunAtUtc": "2026-12-07T10:01:56Z"
 }

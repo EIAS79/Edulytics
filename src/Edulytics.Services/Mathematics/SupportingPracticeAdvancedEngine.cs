@@ -189,6 +189,18 @@ internal static class SupportingPracticeAdvancedEngine
 
     public static bool Verify(string family, IReadOnlyDictionary<string, int> p, string answer)
     {
+        // The legacy solver defaults to 1/2 when mode is absent. That is not
+        // a valid stored question contract and must not accept a submission.
+        if (family == "supporting.probability.normal_symmetry")
+        {
+            if (!p.TryGetValue("mode", out var mode) || mode is < 0 or > 3 ||
+                !p.TryGetValue("numerator", out var numerator) ||
+                !p.TryGetValue("denominator", out var denominator) ||
+                numerator <= 0 || denominator <= 0)
+                return false;
+            if ((mode is 0 or 2) ? 2L * numerator != denominator : 2L * numerator >= denominator)
+                return false;
+        }
         var expected = Solve(family, p);
         if (family is "supporting.fractions.mixed_to_improper" or
             "supporting.trigonometry.graph_special" or

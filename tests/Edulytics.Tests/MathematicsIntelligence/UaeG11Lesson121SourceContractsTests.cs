@@ -26,6 +26,27 @@ public sealed class UaeG11Lesson121SourceContractsTests
             Assert.False(ExactSkillContractQuestionEngine.Verify(family,q.Parameters,"-999999"));
         }
     }
+    [Theory]
+    [InlineData(0,1,2,"1/2","1/4")]
+    [InlineData(1,1,4,"1/4","3/4")]
+    [InlineData(2,1,2,"0.5","1/4")]
+    [InlineData(3,3,10,"3/10","7/10")]
+    public void NormalSymmetryRequiresQuestionParameters(int mode,int numerator,int denominator,string correct,string wrong)
+    {
+        const string family="supporting.probability.normal_symmetry";
+        var p=new Dictionary<string,int>{{"mode",mode},{"numerator",numerator},{"denominator",denominator}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,correct));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,wrong));
+        foreach(var key in p.Keys)
+        {
+            var missing=new Dictionary<string,int>(p);
+            missing.Remove(key);
+            Assert.False(ExactSkillContractQuestionEngine.Verify(family,missing,correct));
+        }
+        p["denominator"]=0;
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,correct));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,new Dictionary<string,int>(),"1/2"));
+    }
     [Fact]
     public void ArabicIdentityAndOriginalCooldown()
     {

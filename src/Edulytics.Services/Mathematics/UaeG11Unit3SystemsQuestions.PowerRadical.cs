@@ -707,7 +707,8 @@ internal static partial class UaeG11Unit3SystemsQuestions
             for(int j=0;j<3;j++){n*=BigInteger.Pow(t[i]-2*d.Roots[j],d.P[j]);den*=BigInteger.Pow(t[i]-2*d.Roots[j],d.Q[j]);}
             if(den==0||v[i]!=(RiWanted(n.Sign*den.Sign,d.Op)?1:0))return false;
         }
-        for(int i=0;i<3;i++)if(v[i]!=(d.Q[i]==0&&d.P[i]>0&&RiWanted(0,d.Op)?1:0))return false;
+        // The first four cells describe open intervals; critical-point flags begin at index 4.
+        for(int i=0;i<3;i++)if(v[4+i]!=(d.Q[i]==0&&d.P[i]>0&&RiWanted(0,d.Op)?1:0))return false;
         return true;
     }
 

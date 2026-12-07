@@ -33,6 +33,32 @@ public sealed class UaeG11UnifiedNonlinearInequalityTests
             p["den"]=0;Assert.False(UaeG11Unit3SystemsQuestions.Verify(f,p,answer));
         }
     }
+    // Independently calculated from the factored expression, using one
+    // test coordinate in each interval and the original denominator at each root.
+    [Theory]
+    [InlineData(2030,3,"0,1,0,1,1,1,1")]
+    [InlineData(29,0,"1,1,0,1,0,0,0")]
+    [InlineData(29,1,"0,0,0,1,1,0,0")]
+    [InlineData(29,2,"0,0,1,0,0,0,0")]
+    [InlineData(29,3,"0,0,1,0,1,1,1")]
+    [InlineData(29,6,"0")]
+    public void IndependentSignChartGoldenCases(int seed,int mode,string expected)
+    {
+        const string family=Prefix+"nonlinear_sign_chart";
+        var p=P(mode,seed);
+        Assert.Equal(expected,UaeG11Unit3SystemsQuestions.Solve(family,p));
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(family,p,expected));
+        var cells=expected.Split(',');
+        for(int i=0;i<cells.Length;i++)
+        {
+            var wrong=(string[])cells.Clone();
+            wrong[i]=wrong[i]=="0"?"1":"0";
+            Assert.False(UaeG11Unit3SystemsQuestions.Verify(family,p,string.Join(",",wrong)));
+        }
+        var ar=new string(expected.Select(c=>c is >= '0' and <= '9'?(char)('٠'+c-'0'):c).ToArray());
+        Assert.True(UaeG11Unit3SystemsQuestions.Verify(family,p,ar));
+    }
+
     [Theory]
     [InlineData("nonlinear_sign_chart")]
     public void ArabicDigitsAreAccepted(string suffix)
