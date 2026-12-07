@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = dcc466bb2de03c7016a6c43a75f49988db13fc1c
+          test "$(git rev-parse HEAD^)" = e6f01b85ce20d0ad88ae3edfeea8476c0b0509a7
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/uae-g11-stage-d-apply-026-027-once.yml"
           python3 - <<'PY'
@@ -68,18 +68,19 @@ jobs:
               assert bodyhash(l)==cl['CanonicalBodySha256']==p['previousCanonicalBodySha256'], 'Native body hash does not match documented Stage A-C hash definition'
               assert t['StepByStepSolutions']=='\n\n'.join('\n'.join([e['Title'],*e['Steps']]) for e in ex)
               old=t['StepByStepSolutions']
-              new=old
+              original_examples=copy.deepcopy(ex)
               for x in p['patches']:
                   e=ex[x['index']]
                   assert e['Title']==x['title'] and e['Question']==x['expectedQuestion'] and e['Answer']==x['expectedAnswer']
                   assert e['Steps']==x['expectedOldSteps'] and e['Check']==x['expectedOldCheck']
                   assert len(e['Steps'])<3 and len(x['newSteps'])==3 and len(set(x['newSteps']))==3
-                  before='\n'.join([e['Title'],*e['Steps']])
-                  after='\n'.join([e['Title'],*x['newSteps']])
-                  new=replace_once(new,before,after)
+                  assert x['index']>=0 and x['index']<len(ex)
                   e['Steps']=x['newSteps']
                   e['Check']=x['newCheck']
               assert all(len(e['Steps'])>=3 for e in ex)
+              patched_indices={x['index'] for x in p['patches']}
+              assert all(e==original_examples[i] for i,e in enumerate(ex) if i not in patched_indices)
+              new='\n\n'.join('\n'.join([e['Title'],*e['Steps']]) for e in ex)
               t['StepByStepSolutions']=new
               cl['CanonicalBodySha256']=bodyhash(l)
               assert t['StepByStepSolutions']=='\n\n'.join('\n'.join([e['Title'],*e['Steps']]) for e in ex)
