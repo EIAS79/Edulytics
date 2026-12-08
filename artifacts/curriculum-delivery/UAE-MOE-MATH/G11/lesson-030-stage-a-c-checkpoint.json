@@ -27,7 +27,7 @@
     "parentCommit": "2b0ce19f71a88833f0c760dd00a91ca603375e94",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l05-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "dfda93df569b835f81fc38d4650e9daa5ba8bc0eb6c20fce16506887faa5737c",
+    "canonicalBodySha256": "cb6e44de7af929add98afdbba8a80de11998e31a267371b8d4995d916965ca86",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-stage-c-exact-contract.json",
@@ -72,5 +72,18 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRemainderFactorTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "scope": "114 item-specific derivations, factor products and division independently recomputed; native/canonical synchronization",
+    "repairedExamples": 114,
+    "nativeWorkedExamplesChecked": 206,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "previousRecordedCanonicalBodySha256": "dfda93df569b835f81fc38d4650e9daa5ba8bc0eb6c20fce16506887faa5737c",
+    "previousActualCanonicalBodySha256": "f69f1b6208ca26b210633234fa915672b15a6d744920a2789283e2bd57f09da7",
+    "canonicalBodySha256": "cb6e44de7af929add98afdbba8a80de11998e31a267371b8d4995d916965ca86",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "note": "Original questions and answers retained; source review and independent runtime gates remain required."
   }
 }
