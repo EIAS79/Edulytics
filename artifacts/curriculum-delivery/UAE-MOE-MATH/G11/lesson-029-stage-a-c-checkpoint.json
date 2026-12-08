@@ -26,7 +26,7 @@
     "parentCommit": "c429b1f7789586dc6b2449c2d234806ff4a4ace3",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l04-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "7ac295f7748945c78820c92f9492dbf4c2ed170cfa236e17c61a61a5acdd4b40",
+    "canonicalBodySha256": "7b486ea30e77dc17798b385debf46f7a98d59464c90f83131612f897240ad836",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-029-stage-c-exact-contract.json",
@@ -65,5 +65,18 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "scope": "72 explicit item-specific mathematical derivations, exact native and canonical sync",
+    "repairedExamples": 72,
+    "nativeWorkedExamplesChecked": 140,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "previousRecordedCanonicalBodySha256": "7ac295f7748945c78820c92f9492dbf4c2ed170cfa236e17c61a61a5acdd4b40",
+    "previousActualCanonicalBodySha256": "5be0a92ef84903eae84b27d6a19b5334494a752daf9d6fa0fe75572817c6264f",
+    "canonicalBodySha256": "7b486ea30e77dc17798b385debf46f7a98d59464c90f83131612f897240ad836",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "note": "Preserved questions and answers. Prior body fingerprint mismatch recorded; verified actual pre-repair native/canonical example and explanation parity. No source parity or D-verification asserted."
   }
 }
