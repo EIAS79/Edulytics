@@ -100,7 +100,7 @@ jobs:
           test "$(git ls-remote origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA"
           git add -- src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json
           for n in 049 050 051 052 053 054 055; do
-            git add -- "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-${n}-stage-a-c-checkpoint.json"
+            git add -f -- "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-${n}-stage-a-c-checkpoint.json"
           done
           test "$(git diff --cached --name-only | wc -l)" -eq 8
           git diff --cached --check
