@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-08T22:01:52.8697678Z",
+  "updatedAtUtc": "2026-12-08T22:07:44.2628368Z",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -204,7 +204,8 @@
     47794736564,
     48075867383,
     48076970696,
-    48171317851
+    48171317851,
+    48172354907
   ],
   "lessons": [
     {
@@ -5413,6 +5414,29 @@
         147849766698,
         147849765867
       ]
+    },
+    {
+      "candidateSha": "ea95c58dc70702c3fc77420e74fa7a3ce207caef",
+      "runId": 48172354907,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1908,
+        "failed": 67,
+        "total": 1975
+      },
+      "relatedRegressions": {
+        "passed": 15107,
+        "failed": 95,
+        "total": 15202
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        147853342848,
+        147853342844,
+        147853342363
+      ]
     }
   ],
   "latestRepair": {
@@ -5710,31 +5734,73 @@
       "total": 133,
       "applied": 13,
       "remainingShortInBranch": 0,
-      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "status": "RETEST_COMPLETED_PRIOR_FAILURE_REMOVED",
       "canonicalBodySha256": "d689318ef0e8b33c67d198bcd8027aa0518fa71a83d57f3b65fd0d6f47d314db",
       "observedFailingRunId": 48171317851,
       "canonicalTranslationSynced": true,
-      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-060-stage-d-worked-example-repair.json"
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-060-stage-d-worked-example-repair.json",
+      "retestRunId": 48172354907,
+      "retestedCandidateSha": "ea95c58dc70702c3fc77420e74fa7a3ce207caef",
+      "grade11FailureDelta": -1,
+      "relatedRegressionFailureDelta": -1
     },
     "lesson061WorkedExamples": {
       "total": 117,
       "applied": 26,
       "remainingShortInBranch": 0,
-      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "status": "RETEST_COMPLETED_PRIOR_FAILURE_REMOVED",
       "canonicalBodySha256": "873f31a093e2745e0631aa4746f8de9ef5b0cc423d2b4eaa2c959addf7b614a6",
       "observedFailingRunId": 48171317851,
       "canonicalTranslationSynced": true,
-      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-stage-d-worked-example-repair.json"
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-stage-d-worked-example-repair.json",
+      "retestRunId": 48172354907,
+      "retestedCandidateSha": "ea95c58dc70702c3fc77420e74fa7a3ce207caef",
+      "grade11FailureDelta": -1,
+      "relatedRegressionFailureDelta": -1
     },
     "lesson062WorkedExamples": {
       "total": 231,
       "applied": 39,
       "remainingShortInBranch": 0,
-      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "status": "RETEST_COMPLETED_PRIOR_FAILURE_REMOVED",
       "canonicalBodySha256": "c2f3bee6c8e9c7855a67061bdac042edcd78008d25e78d4627ba8927abf38927",
       "observedFailingRunId": 48171317851,
       "canonicalTranslationSynced": true,
-      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-062-stage-d-worked-example-repair.json"
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-062-stage-d-worked-example-repair.json",
+      "retestRunId": 48172354907,
+      "retestedCandidateSha": "ea95c58dc70702c3fc77420e74fa7a3ce207caef",
+      "grade11FailureDelta": -1,
+      "relatedRegressionFailureDelta": -1
+    },
+    "lesson063WorkedExamples": {
+      "total": 257,
+      "applied": 40,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "canonicalBodySha256": "5b8fb6265d9271abdc4d2679a59a6d29d77e6cda204da11a042bc6460401ff4c",
+      "observedFailingRunId": 48171317851,
+      "canonicalTranslationSynced": true,
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-063-stage-d-worked-example-repair.json"
+    },
+    "lesson064WorkedExamples": {
+      "total": 228,
+      "applied": 43,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "canonicalBodySha256": "05744af5eee562e9e5a88df4686fe372703dbce448a12887b3d186fcff89df82",
+      "observedFailingRunId": 48171317851,
+      "canonicalTranslationSynced": true,
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-064-stage-d-worked-example-repair.json"
+    },
+    "lesson065WorkedExamples": {
+      "total": 241,
+      "applied": 51,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "canonicalBodySha256": "dcdff22b0290f2778ec7a5aef45c96c1ff2bcf7b08941b02cf47020f235321f5",
+      "observedFailingRunId": 48171317851,
+      "canonicalTranslationSynced": true,
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-065-stage-d-worked-example-repair.json"
     }
   },
   "ownerAcademicApproval": {
@@ -5806,5 +5872,5 @@
     "sourceEditionM2": "UNKNOWN; approved index explicitly records no cover proving year",
     "acceptance": "unchanged; sequential ledger closure; no D_VERIFIED or release without source/runtime gates"
   },
-  "latestCompletedTechnicalRunAtUtc": "2026-12-08T22:01:52.8697678Z"
+  "latestCompletedTechnicalRunAtUtc": "2026-12-08T22:07:44.2628368Z"
 }

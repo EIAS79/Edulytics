@@ -90,12 +90,30 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-065-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-065-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-065-source-evidence.md",
-    "canonicalBodySha256": "e5839162b1ed067d1a53a259eec970a35453f5a82c18ab906ec5f831b38f7d7f",
+    "canonicalBodySha256": "dcdff22b0290f2778ec7a5aef45c96c1ff2bcf7b08941b02cf47020f235321f5",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson065AngleSumTests.cs"
     ]
   },
   "startUtc": "2026-12-05T05:37:55.356144+00:00",
   "endUtc": "2026-12-05T05:37:56.206757+00:00",
-  "timingNote": "Authoring script start/end only; local source reading preceded script."
+  "timingNote": "Authoring script start/end only; local source reading preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 65,
+    "indexCode": "G11-065",
+    "baselineCandidateSha": "ea95c58dc70702c3fc77420e74fa7a3ce207caef",
+    "observedFailingRunId": 48171317851,
+    "totalWorkedExamples": 241,
+    "repairedWorkedExamples": 51,
+    "remainingShortInBranch": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "previousRecordedCanonicalBodySha256": "e5839162b1ed067d1a53a259eec970a35453f5a82c18ab906ec5f831b38f7d7f",
+    "previousActualCanonicalBodySha256": "e5839162b1ed067d1a53a259eec970a35453f5a82c18ab906ec5f831b38f7d7f",
+    "canonicalBodySha256": "dcdff22b0290f2778ec7a5aef45c96c1ff2bcf7b08941b02cf47020f235321f5",
+    "hashDefinition": "SHA-256 of compact UTF-8 JSON of the canonical Arabic translation",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "sourceDenominatorChanged": false,
+    "note": "Original questions and answers retained; source review and independent runtime gates remain required."
+  }
 }
