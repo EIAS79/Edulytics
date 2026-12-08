@@ -202,7 +202,8 @@
     47730489842,
     47731842611,
     47794736564,
-    48075867383
+    48075867383,
+    48076970696
   ],
   "lessons": [
     {
@@ -5365,6 +5366,29 @@
         147510575690,
         147510575839
       ]
+    },
+    {
+      "candidateSha": "28da730d7870e4eab9de0b2fc6462ef05e9bea7d",
+      "runId": 48076970696,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1904,
+        "failed": 71,
+        "total": 1975
+      },
+      "relatedRegressions": {
+        "passed": 15103,
+        "failed": 99,
+        "total": 15202
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        147514421226,
+        147514420801,
+        147514420943
+      ]
     }
   ],
   "latestRepair": {
@@ -5643,6 +5667,16 @@
       "remaining": "Worked example, source and runtime gates still open; signed reversed integration bounds correction in subsequent commit, retest required",
       "sourceDenominatorChanged": false,
       "gradingCriteriaWeakened": false
+    },
+    "lesson059WorkedExamples": {
+      "total": 192,
+      "applied": 28,
+      "remainingShortInBranch": 0,
+      "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+      "canonicalBodySha256": "d8c6f684e45fafa9547b925a290e03f54f0378ccdee651c1a607b1c1fc74bff0",
+      "observedFailingRunId": 48076970696,
+      "canonicalTranslationSynced": true,
+      "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-059-stage-d-worked-example-repair.json"
     }
   },
   "ownerAcademicApproval": {
