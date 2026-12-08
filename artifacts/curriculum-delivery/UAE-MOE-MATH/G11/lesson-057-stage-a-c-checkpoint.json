@@ -90,12 +90,25 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-source-evidence.md",
-    "canonicalBodySha256": "6573d9eeb313aeb0530472c6d6a31054316e269bc03587811b721c5a2fc3baad",
+    "canonicalBodySha256": "44a7743ad27e7a9ad3613729abb7587a7a52cf7abcf177f6de43b29a9b8e18a1",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson057GeneralTrigTests.cs"
     ]
   },
   "startUtc": "2026-12-04T22:03:22.360557+00:00",
   "endUtc": "2026-12-04T22:23:33.274410+00:00",
-  "timingNote": "Authoring script start/end only; local source reading preceded script."
+  "timingNote": "Authoring script start/end only; local source reading preceded script.",
+  "stageDWorkedExampleRepair": {
+    "scope": "56 item-specific derivations; native/canonical synchronization",
+    "repairedExamples": 56,
+    "nativeWorkedExamplesChecked": 287,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "previousRecordedCanonicalBodySha256": "6573d9eeb313aeb0530472c6d6a31054316e269bc03587811b721c5a2fc3baad",
+    "previousActualCanonicalBodySha256": "6573d9eeb313aeb0530472c6d6a31054316e269bc03587811b721c5a2fc3baad",
+    "canonicalBodySha256": "44a7743ad27e7a9ad3613729abb7587a7a52cf7abcf177f6de43b29a9b8e18a1",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "note": "Original questions and answers retained; source review and independent runtime gates remain required."
+  }
 }
