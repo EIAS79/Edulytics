@@ -93,7 +93,7 @@
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-source-elements.json",
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-052-stage-c-exact-contract.json",
-    "canonicalBodySha256": "9b672d761bf4862aa71ff3108942b93a17ddfba498dd3e7f5de3f3f564c028cc",
+    "canonicalBodySha256": "8973ea11162abc138d7aeef35ababc72e1bf0d88fb4e628583d21417c0ec2d71",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052RightTriangleTrigTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson052ContentTests.cs",
@@ -253,9 +253,11 @@
     "remainingShortExamples": 0,
     "nativeRepairCommit": "7f7893784fadee71d257fd07b5db91e5a5a2fa5b",
     "nativeRichBlobSha": "085802b1d8b9b21b2479fbb288a297c7f9db7737",
-    "canonicalSync": "PENDING_WRITE_TRANSPORT",
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
     "runtimeRetest": "REQUIRED",
     "sourceVisualReview": "NOT_RUN",
-    "note": "Specific mathematical derivations expanded; original questions and answers retained. Canonical synchronization attempted but transport returned HTTP/2 error. No source parity or D-verification asserted."
+    "note": "Canonical and native worked examples and derivations matched in this isolated repository repair; no D-verification or source parity asserted.",
+    "previousCanonicalBodySha256": "9b672d761bf4862aa71ff3108942b93a17ddfba498dd3e7f5de3f3f564c028cc",
+    "canonicalBodySha256": "8973ea11162abc138d7aeef35ababc72e1bf0d88fb4e628583d21417c0ec2d71"
   }
 }
