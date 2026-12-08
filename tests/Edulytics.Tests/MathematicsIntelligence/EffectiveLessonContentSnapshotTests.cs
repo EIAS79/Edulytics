@@ -50,7 +50,13 @@ public sealed class EffectiveLessonContentSnapshotTests
                     }))
             .ToArray();
 
-        Assert.Equal(5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123, rows.Length);
+        // Preserve the pre-G11 catalogue baseline and independently require the approved 130-lesson addition.
+        const int baseline = 5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123;
+        var unifiedGrade11Count = rows.Count(row => row.lessonCode.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal));
+        Assert.Equal(130, unifiedGrade11Count);
+        Assert.Equal(baseline, rows.Length - unifiedGrade11Count);
+        Assert.Equal(baseline + 130, rows.Length);
+        Assert.Equal(rows.Length, rows.Select(row => row.lessonCode).Distinct(StringComparer.Ordinal).Count());
 
         var quantified = Assert.Single(
             rows,
