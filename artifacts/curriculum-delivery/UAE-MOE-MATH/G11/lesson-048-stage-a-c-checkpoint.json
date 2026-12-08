@@ -46,7 +46,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-source-evidence.md",
-    "canonicalBodySha256": "447155a80e4e524df8ad67108909f829c0491f6bb5b4750c76af29df16b325c8",
+    "canonicalBodySha256": "509b5b5e86d1b0e8fe7f84981a1c361c7500310f456c39253b9f11151f833d6b",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Batch046To050ExactPracticeTests.cs",
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson048ExtendedRegressionTests.cs"
@@ -64,11 +64,12 @@
     "repairCommitSha": "af7c876040d2c6983279072749e723341845135c",
     "runtimeRetest": "REQUIRED",
     "sourceVisualReview": "NOT_RUN",
-    "note": "Targeted static repair of worked solution steps in native Rich V2; canonical synchronization and runtime re-test remain required. No source parity, runtime or independent acceptance asserted.",
+    "note": "Native and canonical translation now synchronized. Four previously repaired worked examples and whitespace-only explanation paragraph mismatch. Runtime and source gates remain required.",
     "repairedExamplesThisContinuation": 4,
     "expectedNativeBodySha256": "7562c3a6a7cd64cb22b0339bc84c06e21c0d50573c0ed1da53ffef382f1ee5ea",
     "currentCanonicalRecordedBodySha256": "447155a80e4e524df8ad67108909f829c0491f6bb5b4750c76af29df16b325c8",
-    "canonicalSync": "BLOCKED_WRITE_TRANSPORT",
-    "canonicalSyncError": "Full canonical pack replacement and blob creation failed with HTTP/2 body transport errors; canonical file remains unchanged."
+    "canonicalSync": "MATCHED_NATIVE_EXPLANATION_EXAMPLES_AND_STEPS",
+    "previousCanonicalBodySha256": "447155a80e4e524df8ad67108909f829c0491f6bb5b4750c76af29df16b325c8",
+    "canonicalBodySha256": "509b5b5e86d1b0e8fe7f84981a1c361c7500310f456c39253b9f11151f833d6b"
   }
 }
