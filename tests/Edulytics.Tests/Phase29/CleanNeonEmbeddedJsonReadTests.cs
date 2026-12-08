@@ -17,7 +17,21 @@ public sealed class CleanNeonEmbeddedJsonReadTests
         // Original G7 General English 62 retired; 78 first-party Arabic lessons replace them.
         // Owner-retired UAE Grade 9: 96 Advanced + 82 General + 41
         // official Advanced + 1 pilot = 220 unique JSON lesson identities.
-        Assert.Equal(5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123, index.Count);
+        // Pre-G11 baseline pinned to main 1c3db842b210ac33ad3a5e309f4779d0c9734c6d.
+        // Keep the existing identity checks and independently verify each newly approved Arabic identity.
+        const int baseline = 5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123;
+        int[] unitSizes = [6, 10, 9, 7, 5, 4, 7, 7, 7, 5, 6, 8, 8, 6, 5, 9, 7, 6, 8];
+        var expectedG11 = unitSizes.SelectMany((size, unit) =>
+            Enumerable.Range(1, size).Select(lesson =>
+                $"PED:UAE-MOE-MATH:L11:UNIFIED:{unit + 1:00}:{lesson:00}")).ToArray();
+        Assert.Equal(130, expectedG11.Length);
+        Assert.Equal(baseline + expectedG11.Length, index.Count);
+        foreach (var code in expectedG11)
+        {
+            Assert.True(index.TryGet(code, out var g11), code);
+            Assert.Contains(g11.Translations, t => t.CultureCode == "ar");
+            Assert.DoesNotContain(g11.Translations, t => t.CultureCode != "ar");
+        }
         Assert.True(index.TryGet("PED:UAE-MOE-MATH:L7:GENERAL:05:02:ARITHMETIC-SEQUENCES", out var grade7));
         Assert.Equal(CanonicalLessonContentStatus.Published, grade7.Status);
         Assert.Contains(grade7.Translations, t => t.CultureCode == "ar");

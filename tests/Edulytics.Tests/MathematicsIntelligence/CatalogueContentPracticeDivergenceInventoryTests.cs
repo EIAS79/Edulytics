@@ -247,7 +247,21 @@ public sealed class CatalogueContentPracticeDivergenceInventoryTests
                     WriteIndented = true
                 }));
 
-        Assert.Equal(5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123, rows.Count);
+        // Preserve the pre-G11 baseline pinned to main 1c3db842b210ac33ad3a5e309f4779d0c9734c6d.
+        // Independently require the approved unified Arabic addition, not a moving catalogue count.
+        const int baseline = 5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123;
+        int[] unitSizes = [6, 10, 9, 7, 5, 4, 7, 7, 7, 5, 6, 8, 8, 6, 5, 9, 7, 6, 8];
+        var expectedG11 = unitSizes.SelectMany((size, unit) =>
+            Enumerable.Range(1, size).Select(lesson =>
+                $"PED:UAE-MOE-MATH:L11:UNIFIED:{unit + 1:00}:{lesson:00}")).ToArray();
+        var actualG11 = rows.Select(row =>
+            row.GetType().GetProperty("lessonCode")?.GetValue(row)?.ToString())
+            .Where(code => code?.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal) == true)
+            .Select(code => code!).OrderBy(code => code, StringComparer.Ordinal).ToArray();
+        Assert.Equal(130, expectedG11.Length);
+        Assert.Equal(expectedG11, actualG11);
+        Assert.Equal(baseline, rows.Count - actualG11.Length);
+        Assert.Equal(baseline + 130, rows.Count);
         Assert.Empty(missingCapabilities);
         Assert.Empty(presentationMissing);
         Assert.Equal(82, rows.Count(row =>
