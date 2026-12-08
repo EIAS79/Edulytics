@@ -1723,6 +1723,18 @@ public sealed partial class ExactSkillContractQuestionEngine
                     problem = LocalizeUaeGrade9GeneralArabic(problem);
                 }
 
+                // Localize only the unified Arabic G11 scope; the shared family IDs
+                // retain English wording outside that scope.
+                const string grade11UnifiedPrefix = "PED:UAE-MOE-MATH:L11:UNIFIED:";
+                if ((scopeKey.StartsWith(grade11UnifiedPrefix, StringComparison.Ordinal) ||
+                     fingerprintNamespace.StartsWith(grade11UnifiedPrefix, StringComparison.Ordinal)) &&
+                    UaeG11Unit3SystemsQuestions.SharedCalculusStatisticsSupports(problem.Family))
+                {
+                    var localized = UaeG11Unit3SystemsQuestions.SharedCalculusStatisticsDescribe(
+                        problem.Family, problem.Parameters, arabic: true);
+                    problem = problem with { Prompt = localized.Prompt, Solution = localized.Solution };
+                }
+
                 var answer = Solve(problem);
 
                 if (!Verify(problem.Family, problem.Parameters, answer))

@@ -11,7 +11,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     const string Prefix="uae.g11.unified.u03.l01.";
     internal sealed record Item(string Family,string Prompt,string Solution,AssessmentItemType ItemType,IReadOnlyDictionary<string,int> Parameters);
     private sealed record Data(int A,int B,int C,int D,int E,int F,int G,int H,int I,int X,int Y,int S,int T,int Mode);
-    internal static bool Supports(string? f)=>ELRSupports(f) || ELXSupports(f) || ELPowSupports(f) || NLRegSupports(f) || GeomSupports(f) || ELSupports(f) || CNLogSupports(f) || LogPropSupports(f) || LogSupports(f) || ExpSupports(f) || PrSupports(f) || ZrSupports(f) || RtSupports(f) || PeSupports(f) || PgSupports(f) || PdSupports(f) || PoSupports(f) || PfSupports(f) || CramerSupports(f) || MatrixProductTaskSupports(f) || MatrixProductSupports(f) || MatrixOpsSupports(f) || MatrixFundSupports(f) || RowSupports(f) || OptSupports(f) || InequalitySupports(f) || (f is not null && f.StartsWith(Prefix,StringComparison.Ordinal) &&
+    internal static bool Supports(string? f)=>SharedCalculusStatisticsSupports(f) || ELRSupports(f) || ELXSupports(f) || ELPowSupports(f) || NLRegSupports(f) || GeomSupports(f) || ELSupports(f) || CNLogSupports(f) || LogPropSupports(f) || LogSupports(f) || ExpSupports(f) || PrSupports(f) || ZrSupports(f) || RtSupports(f) || PeSupports(f) || PgSupports(f) || PdSupports(f) || PoSupports(f) || PfSupports(f) || CramerSupports(f) || MatrixProductTaskSupports(f) || MatrixProductSupports(f) || MatrixOpsSupports(f) || MatrixFundSupports(f) || RowSupports(f) || OptSupports(f) || InequalitySupports(f) || (f is not null && f.StartsWith(Prefix,StringComparison.Ordinal) &&
         f[Prefix.Length..] is "system_solution" or "system_classification" or "system_approximate" or "system_membership" or "system_break_even" or "system_parameter");
     private static bool Read(IReadOnlyDictionary<string,int> p,out Data v)
     {
@@ -55,6 +55,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     };
     internal static Item Build(string f,Random random)
     {
+        if(SharedCalculusStatisticsSupports(f))return SharedCalculusStatisticsBuild(f,random);
         if(NLRegSupports(f))return NLRegBuild(f,random);
         if(GeomSupports(f))return GeomBuild(f,random);
         if(ELRSupports(f))return ELRBuild(f,random);
@@ -106,6 +107,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     }
     internal static string Solve(string f,IReadOnlyDictionary<string,int> p)
     {
+        if(SharedCalculusStatisticsSupports(f))return SharedCalculusStatisticsSolve(f,p);
         if(NLRegSupports(f))return NLRegSolve(f,p);
         if(GeomSupports(f))return GeomSolve(f,p);
         if(ELRSupports(f))return ELRSolve(f,p);
@@ -147,6 +149,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static bool Eq(string s,long n,long d=1)=>Rational(s,out long a,out long b)&&(BigInteger)a*d==(BigInteger)n*b;
     internal static bool Verify(string f,IReadOnlyDictionary<string,int> p,string? raw)
     {
+        if(SharedCalculusStatisticsSupports(f))return SharedCalculusStatisticsVerify(f,p,raw);
         if(NLRegSupports(f))return NLRegVerify(f,p,raw);
         if(GeomSupports(f))return GeomVerify(f,p,raw);
         if(ELRSupports(f))return ELRVerify(f,p,raw);
