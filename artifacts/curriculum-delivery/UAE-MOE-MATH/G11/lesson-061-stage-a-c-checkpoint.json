@@ -68,12 +68,30 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-061-source-evidence.md",
-    "canonicalBodySha256": "05949ed40dcbcb55c9e3b4867891f1a3df2a54847fa36b811fa60421f62614cb",
+    "canonicalBodySha256": "873f31a093e2745e0631aa4746f8de9ef5b0cc423d2b4eaa2c959addf7b614a6",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson061TrigTranslationTests.cs"
     ]
   },
   "startUtc": "2026-12-04T22:58:20.622893+00:00",
   "endUtc": "2026-12-04T22:58:21.652637+00:00",
-  "timingNote": "Authoring script start/end only; local source reading preceded script."
+  "timingNote": "Authoring script start/end only; local source reading preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 61,
+    "indexCode": "G11-061",
+    "baselineCandidateSha": "433293c86cffceed99a56e66150549d57f62d166",
+    "observedFailingRunId": 48076970696,
+    "totalWorkedExamples": 117,
+    "repairedWorkedExamples": 26,
+    "remainingShortInBranch": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "previousRecordedCanonicalBodySha256": "05949ed40dcbcb55c9e3b4867891f1a3df2a54847fa36b811fa60421f62614cb",
+    "previousActualCanonicalBodySha256": "05949ed40dcbcb55c9e3b4867891f1a3df2a54847fa36b811fa60421f62614cb",
+    "canonicalBodySha256": "873f31a093e2745e0631aa4746f8de9ef5b0cc423d2b4eaa2c959addf7b614a6",
+    "hashDefinition": "SHA-256 of compact UTF-8 JSON of the canonical Arabic translation",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "sourceDenominatorChanged": false,
+    "note": "Original questions and answers retained; source review and independent runtime gates remain required."
+  }
 }
