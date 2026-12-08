@@ -5,3 +5,10 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - Static source-index/progress/blueprint/canonical reconciliation: grade11-stage-d-execution-ledger.json
 - Provisional source handoff: grade11-a-c-handoff.md
 - Runner evidence: preflight JSON and compiled TRX will require a verified Actions run. No runtime, human approval or deployment asserted.
+
+## Verified Stage D execution evidence
+
+- Candidate `e5acc060cd8e6bfe11c9a843c2b670b98390fc13`: [Actions run 68](https://github.com/EIAS79/Edulytics/actions/runs/48075867383). Structural PASS; source FAIL; build PASS; G11 contracts 1904 passed / 71 failed; related regressions 15103 passed / 99 failed. No authenticated E2E or RTL acceptance asserted.
+- Existing exact calculus and mean contracts: five previously failing contract cases removed; three additional verifier tests passed. Signed reversed integral bounds correction requires retest on the subsequent commit.
+- Source handoff: 49 recorded verified denominators, 81 unverified; independent semantic parity UNKNOWN. G11-021 source evidence documents missing Q7/Q8 bodies. No source waiver inferred.
+- Read-only production verification: Render live main commit `1c3db842b210ac33ad3a5e309f4779d0c9734c6d`, deployment `dep-dc55rpi9lscs73f41v40`; Neon production count of unified UAE G11 pedagogical lessons = 0. No merge, deployment, or database mutation performed.

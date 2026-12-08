@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-07T09:51:15.530790+00:00",
+  "updatedAtUtc": "2026-12-07T10:01:56Z",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -201,7 +201,8 @@
     47719328628,
     47730489842,
     47731842611,
-    47794736564
+    47794736564,
+    48075867383
   ],
   "lessons": [
     {
@@ -5341,6 +5342,29 @@
         146576550500,
         146576550718
       ]
+    },
+    {
+      "candidateSha": "e5acc060cd8e6bfe11c9a843c2b670b98390fc13",
+      "runId": 48075867383,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1904,
+        "failed": 71,
+        "total": 1975
+      },
+      "relatedRegressions": {
+        "passed": 15103,
+        "failed": 99,
+        "total": 15202
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        147510575102,
+        147510575690,
+        147510575839
+      ]
     }
   ],
   "latestRepair": {
@@ -5596,6 +5620,29 @@
       "status": "PARTIAL_REPAIR_RETEST_REQUIRED",
       "canonicalBodySha256": "8dc0a36ab9c923bfcd109f25258460fa6849fe3204361d0d2648c1e559dc0da6",
       "observedFailingRunId": 47803830988
+    },
+    "sharedCalculusStatistics": {
+      "status": "RETEST_COMPLETED_5_PREVIOUS_CONTRACT_FAILURES_REMOVED",
+      "repairCommit": "e5acc060cd8e6bfe11c9a843c2b670b98390fc13",
+      "runId": 48075867383,
+      "baselineRunId": 48038769320,
+      "families": [
+        "calculus.polynomial.derivative.exact",
+        "calculus.polynomial.definite_integral.exact",
+        "statistics.mean.arithmetic.exact"
+      ],
+      "lessons": [
+        118,
+        127,
+        128,
+        129,
+        130
+      ],
+      "newTestsPassed": 3,
+      "scope": "Existing registered contracts; independent verification; G11 Arabic prompt localization only",
+      "remaining": "Worked example, source and runtime gates still open; signed reversed integration bounds correction in subsequent commit, retest required",
+      "sourceDenominatorChanged": false,
+      "gradingCriteriaWeakened": false
     }
   },
   "ownerAcademicApproval": {

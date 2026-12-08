@@ -27,7 +27,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             return false;
         return family == SharedDerivative ||
             (SharedBounded(p, "lower", -8, 8) &&
-             SharedBounded(p, "upper", -8, 8) && p["lower"] <= p["upper"]);
+             SharedBounded(p, "upper", -8, 8));
     }
 
     private static string SharedPolynomial(params int[] coefficients)

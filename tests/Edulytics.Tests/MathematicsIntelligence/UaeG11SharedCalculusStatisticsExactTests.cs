@@ -33,7 +33,11 @@ public sealed class UaeG11SharedCalculusStatisticsExactTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(Integral, p, "1/0"));
         p["upper"] = 0;
         Assert.True(ExactSkillContractQuestionEngine.Verify(Integral, p, "0"));
-        p["upper"] = -1;
+        p["lower"] = 2;
+        p["upper"] = 0;
+        Assert.True(ExactSkillContractQuestionEngine.Verify(Integral, p, "-34/3"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(Integral, p, "34/3"));
+        p["upper"] = 9;
         Assert.False(ExactSkillContractQuestionEngine.Verify(Integral, p, "0"));
     }
 
