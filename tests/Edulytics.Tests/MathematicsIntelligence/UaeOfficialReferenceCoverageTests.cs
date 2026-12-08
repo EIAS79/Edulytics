@@ -91,6 +91,13 @@ public sealed class UaeOfficialReferenceCoverageTests
         Assert.Equal(48, grade10.Lessons.Count(x => !string.IsNullOrWhiteSpace(x.OfficialReferenceCode)));
         Assert.Equal(100, grade10.Lessons.Count(x => string.IsNullOrWhiteSpace(x.OfficialReferenceCode)));
 
+        var grade11 = Assert.Single(blueprints, x => x.LogicalLevel == 11);
+        Assert.Equal("Unified", grade11.Pathway);
+        Assert.Equal("UAE-G11-UNIFIED-AR-V2:FIRST-PARTY", grade11.BlueprintCode);
+        Assert.Equal(130, grade11.Lessons.Count);
+        Assert.Equal(19, grade11.Units.Count);
+        Assert.Equal(130, grade11.Lessons.Select(x => x.LessonCode).Distinct(StringComparer.Ordinal).Count());
+
         foreach (var blueprint in blueprints)
         {
             Assert.All(
@@ -101,6 +108,19 @@ public sealed class UaeOfficialReferenceCoverageTests
                         CanonicalLessonRoleRegistry.TryGetIsSupporting(
                             lesson.LessonCode,
                             out var isSupporting));
+
+                    // G11 is an exact first-party, reference-only candidate; its
+                    // canonical Supporting flag reflects missing formal mappings.
+                    // This must not invent official outcomes or grant publication.
+                    if (blueprint == grade11)
+                    {
+                        Assert.True(isSupporting);
+                        Assert.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", lesson.LessonCode, StringComparison.Ordinal);
+                        Assert.Empty(lesson.OutcomeCodes);
+                        Assert.Empty(lesson.Alignments);
+                        Assert.True(string.IsNullOrWhiteSpace(lesson.OfficialReferenceCode));
+                        return;
+                    }
 
                     var approvedG6 =
                         blueprint.LogicalLevel == 6 &&
