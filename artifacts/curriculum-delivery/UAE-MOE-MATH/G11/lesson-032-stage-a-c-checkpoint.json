@@ -28,7 +28,7 @@
     "parentCommit": "f78b08efe2b02a40404c2b93d77e7bf1c4912921",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l07-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "2a34e9cb969922d826655cfbdd4941c555032384e2dbad25923d3df999ba0058",
+    "canonicalBodySha256": "5ce11bc75bf88452a4088c723339b0b78dc5ec5bfb56a63849d767d1002c6c33",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-032-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-032-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-032-stage-c-exact-contract.json",
@@ -73,5 +73,18 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalZeroTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "scope": "45 item-specific derivations; exact rational candidates independently enumerated; native/canonical synchronization",
+    "repairedExamples": 45,
+    "nativeWorkedExamplesChecked": 100,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "previousRecordedCanonicalBodySha256": "2a34e9cb969922d826655cfbdd4941c555032384e2dbad25923d3df999ba0058",
+    "previousActualCanonicalBodySha256": "426190ab89be624fe2f68ecbe2be9716a52f9bcdf55dc1fff3824bb103e4cdb3",
+    "canonicalBodySha256": "5ce11bc75bf88452a4088c723339b0b78dc5ec5bfb56a63849d767d1002c6c33",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "note": "Original questions and answers retained; source review and independent runtime gates remain required."
   }
 }
