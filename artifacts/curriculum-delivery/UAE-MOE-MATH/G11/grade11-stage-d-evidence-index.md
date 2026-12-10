@@ -12,3 +12,5 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - Existing exact calculus and mean contracts: five previously failing contract cases removed; three additional verifier tests passed. Signed reversed integral bounds correction requires retest on the subsequent commit.
 - Source handoff: 49 recorded verified denominators, 81 unverified; independent semantic parity UNKNOWN. G11-021 source evidence documents missing Q7/Q8 bodies. No source waiver inferred.
 - Read-only production verification: Render live main commit `1c3db842b210ac33ad3a5e309f4779d0c9734c6d`, deployment `dep-dc55rpi9lscs73f41v40`; Neon production count of unified UAE G11 pedagogical lessons = 0. No merge, deployment, or database mutation performed.
+
+- D.4 recovery continuation from cd5969793ae3d6b714ebbf241f9a0f1e935d9e36: G11-044 28 explicit derivations synchronized, 249 short examples remaining; G11-045 63 explicit derivations synchronized, 155 short examples remaining. Patch blob fe098f3dde0083f9b1d04c46925e3ddf518b81d9; source counts unchanged; runtime NOT_RUN; no acceptance or release.
