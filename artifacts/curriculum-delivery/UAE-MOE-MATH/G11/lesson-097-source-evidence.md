@@ -6,3 +6,5 @@ Direct visual inspection of local M2 Arabic student book, PDF 165–173 (printed
 - Exact companion is restricted to rose petal count and bounded contextual choices. Open drawing, proof and other calculations retain teacher rubrics; companion is not full graphical grading. Three original cooldowns.
 
 132 source parent locations; 132 scoped actions; 84 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+- Stage D.4: 128 explicit solution derivations synchronized with canonical and teacher rubric; answer corrections Q27, Q31; patch 2907e68c33e4b11fe88824139da6b4eda69255d5; source denominator unchanged; runtime NOT_RUN.
