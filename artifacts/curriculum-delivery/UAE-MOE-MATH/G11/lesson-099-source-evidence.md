@@ -7,3 +7,5 @@ Direct visual inspection of local M2 Arabic student book, PDF 184–191 (printed
 - Exact engine extends eccentricity/directrix and vertex radius only; general algebra and proofs use teacher rubric. Three original cooldowns.
 
 116 source parent locations; 116 scoped actions; 43 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+- Stage D.4: 107 explicit solution derivations synchronized with canonical and teacher rubric; answer corrections none; patch f9678c79ccf395e0231888e1cc07f1b08ee50e91; source denominator unchanged; runtime NOT_RUN.
