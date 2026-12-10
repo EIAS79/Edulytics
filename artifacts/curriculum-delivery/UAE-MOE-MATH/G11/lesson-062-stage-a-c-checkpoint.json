@@ -90,7 +90,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-062-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-062-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-062-source-evidence.md",
-    "canonicalBodySha256": "c2f3bee6c8e9c7855a67061bdac042edcd78008d25e78d4627ba8927abf38927",
+    "canonicalBodySha256": "37f4da8ed56493b3d616f55143af815923ac468d9fa81e6e126855a66f79ab8f",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson062InverseTrigTests.cs"
     ]
@@ -115,5 +115,22 @@
     "sourceVisualReview": "NOT_RUN",
     "sourceDenominatorChanged": false,
     "note": "Original questions and answers retained; source review and independent runtime gates remain required."
+  },
+  "stageDSubstantiveDerivationRepairHistory": [],
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 62,
+    "parent": "7435a4b24af5884a83c2eaf53582b605d0a48053",
+    "patchSha": "d3f189b714b636a328489bca206b799cdecee42f",
+    "applied": [
+      "ADV-Q73",
+      "ADV-Q74",
+      "ADV-Q75"
+    ],
+    "beforeResultMarkers": 192,
+    "remainingResultMarkers": 189,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "c2f3bee6c8e9c7855a67061bdac042edcd78008d25e78d4627ba8927abf38927",
+    "newCanonicalBodySha256": "37f4da8ed56493b3d616f55143af815923ac468d9fa81e6e126855a66f79ab8f",
+    "runtime": "NOT_RUN"
   }
 }
