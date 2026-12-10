@@ -1758,8 +1758,11 @@
       "prompt": "جد التكامل غير المحدد لـ 3x^2+2.",
       "answer": "x^3+2x+C",
       "steps": [
-        "زد أس كل حد بمقدار 1 واقسم على الأس الجديد؛ اجمع ثابت التكامل.",
-        "تحقق بالاشتقاق: 3x^2+2."
+        "قاعدة القوة: ∫x^k dx=x^(k+1)/(k+1)+C عندما k≠−1.",
+        "تكامل (3)x^(2) = (3)/(3)×x^(3) = x^(3).",
+        "تكامل (2)x^(0) = (2)/(1)×x^(1) = 2x.",
+        "نجمع الحدود ونضيف ثابتاً واحداً: x^(3)+2x+C.",
+        "بالاشتقاق نحصل على 3x^(2)+2، وهو التعبير المطلوب تكامله."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -2969,7 +2972,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l08-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "4cef994dc14634b409dde03dc1a236ba0b38181347e4076c14bf258d85055d51",
+  "canonicalBodySha256": "dd141a3040a04a831a377f966f5aa30b266329932570999255dd6f52bc0b1120",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

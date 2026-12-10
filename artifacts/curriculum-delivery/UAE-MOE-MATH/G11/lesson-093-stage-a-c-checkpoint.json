@@ -58,7 +58,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-093-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-093-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-093-source-evidence.md",
-    "canonicalBodySha256": "ef907d8500e0655630f6f965cad5dc8e0b0c74991327b46132785c33f6a02bd6",
+    "canonicalBodySha256": "326a08bdb9069b48a5cdb65c6219ccf8a71e5e5184632153adf7ae0a23217820",
     "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson093SourceContractsTests.cs"
@@ -73,7 +73,7 @@
     "stage": "D.4",
     "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
     "runId": 48173572949,
-    "repairedExamples": 66,
+    "repairedExamples": 67,
     "applied": [
       {
         "id": "E1a",
@@ -338,21 +338,34 @@
       {
         "id": "T15c",
         "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
-      }
-    ],
-    "excluded": [
+      },
       {
         "id": "COOLDOWN-3",
         "source": "d84520099be08404f72c0123d0a1551c8de539b9",
-        "reason": "row identity"
+        "draftId": "CD3"
       }
     ],
-    "remainingShortExamples": 75,
+    "excluded": [],
+    "remainingShortExamples": 74,
     "oldCanonicalBodySha256": "3aeea30abe8e79ceda99fa7c94e399b0b8b10db5e47bddcc359eb879762b3826",
-    "newCanonicalBodySha256": "ef907d8500e0655630f6f965cad5dc8e0b0c74991327b46132785c33f6a02bd6",
+    "newCanonicalBodySha256": "326a08bdb9069b48a5cdb65c6219ccf8a71e5e5184632153adf7ae0a23217820",
     "hashDefinition": "nativeBytes",
     "sourceDenominatorChanged": false,
     "runtime": "NOT_RUN",
-    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE",
+    "continuations": [
+      {
+        "parent": "d343b27f7c2c84e7d262ec2a7112ca11543a01e9",
+        "applied": [
+          {
+            "id": "COOLDOWN-3",
+            "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+            "draftId": "CD3"
+          }
+        ],
+        "oldCanonicalBodySha256": "ef907d8500e0655630f6f965cad5dc8e0b0c74991327b46132785c33f6a02bd6",
+        "newCanonicalBodySha256": "326a08bdb9069b48a5cdb65c6219ccf8a71e5e5184632153adf7ae0a23217820"
+      }
+    ]
   }
 }

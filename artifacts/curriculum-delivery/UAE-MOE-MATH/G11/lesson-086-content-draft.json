@@ -2301,8 +2301,10 @@
       "prompt": "دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-364)x+(248)y+(452)=0.",
       "answer": "قطع ناقص",
       "steps": [
-        "A=73، B=-72، C=52؛ Δ=-10000.",
-        "Δ>0 زائد، Δ=0 مكافئ، Δ<0 ناقص أو دائرة إذا A=C وB=0."
+        "معاملات الحدود التربيعية هي A=73، B=−72، C=52.",
+        "Δ = B²−4AC = (−72)²−4(73)(52) = 5184 − (15184) = −10000.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -2324,8 +2326,10 @@
       "prompt": "دون إكمال المربع، صنف القطع غير المنحل (9)x²+(24)xy+(16)y²+(2)x+(11)y+(8)=0.",
       "answer": "قطع مكافئ",
       "steps": [
-        "A=9، B=24، C=16؛ Δ=0.",
-        "Δ>0 زائد، Δ=0 مكافئ، Δ<0 ناقص أو دائرة إذا A=C وB=0."
+        "معاملات الحدود التربيعية هي A=9، B=24، C=16.",
+        "Δ = B²−4AC = (24)²−4(9)(16) = 576 − (576) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
       ],
       "printedParts": [],
       "teacherReview": false,
@@ -3770,7 +3774,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "a52c2c8794adba44c3bd4051feaecf0a44f9b9cb4a66daaec5d4157cbd92ad0c",
+  "canonicalBodySha256": "dc38bddd1ca3ed90abbe3c4a039c82fe3b1c16816df91b55586c63ad72208c92",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

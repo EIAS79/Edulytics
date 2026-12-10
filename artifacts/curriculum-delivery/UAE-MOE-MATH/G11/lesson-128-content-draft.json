@@ -2225,7 +2225,11 @@
       "prompt": "جد مشتقة f(x)=4x^2−3x+8.",
       "answer": "8x−3",
       "steps": [
-        "اشتق كل حد a x^k إلى ak x^(k−1)؛ مشتقة الثابت صفر."
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (4)x^(2) = (4)×(2)x^(1) = 8x.",
+        "مشتقة (-3)x^(1) = (-3)×(1)x^(0) = −3.",
+        "مشتقة الحد الثابت 8 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=8x−3."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3793,7 +3797,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "d0d4d3bf40771951535a5a166ade4aac7281efddca7efd0bc715275d295ea125",
+  "canonicalBodySha256": "60888e34795fa22d9276247cd4465481c21c560c0aa229d74722efcbd4170e8a",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

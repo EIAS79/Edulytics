@@ -1980,7 +1980,9 @@
       "prompt": "جد نهاية 1(x−(5))(x+(5))/(x−(5)) عندما x→5.",
       "answer": "10",
       "steps": [
-        "التعويض يعطي 0/0؛ اختزل العامل المشترك خارج النقطة، ثم عوض."
+        "التعويض عند x=5 يعطي 0/0؛ لا يجوز القسمة عند النقطة نفسها.",
+        "لكل x≠5 نختزل العامل المشترك x−(5)، فيبقى 1(x+(5)).",
+        "نأخذ النهاية للتعبير المبسط: 1×(5+(5))=10."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -2014,7 +2016,10 @@
       "prompt": "جد نهاية (4x^2+2)/(8x^2+7) عندما x→+∞.",
       "answer": "1/2",
       "steps": [
-        "اقسم على أعلى قوة في المقام؛ قارن الدرجتين وإشارة الحد المسيطر."
+        "درجة البسط 2 وحده الرئيس 4x^(2)؛ درجة المقام 2 وحده الرئيس 8x^(2).",
+        "نقسم البسط والمقام على x^2؛ الحدود ذات الأس السالب تتلاشى عندما |x|→∞.",
+        "نسبة الحدين الرئيسين (4/8)x^(0).",
+        "عندما x→+∞، النهاية 1/2."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3310,7 +3315,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l04-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "4e2070db2e90fd132cf9c2573552870df86cb8a8db5604869a9eab0b36844f81",
+  "canonicalBodySha256": "2aaada65a0a2252df99635bd751ed429088c403d0aa68d94be875e7683974377",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

@@ -4,7 +4,7 @@
   "stage": "D.4",
   "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
   "runId": 48173572949,
-  "repairedExamples": 72,
+  "repairedExamples": 73,
   "applied": [
     {
       "id": "E7a",
@@ -293,20 +293,33 @@
     {
       "id": "T4",
       "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
-    }
-  ],
-  "excluded": [
+    },
     {
       "id": "COOLDOWN-2",
       "source": "d84520099be08404f72c0123d0a1551c8de539b9",
-      "reason": "row identity"
+      "draftId": "CD2"
     }
   ],
-  "remainingShortExamples": 64,
+  "excluded": [],
+  "remainingShortExamples": 63,
   "oldCanonicalBodySha256": "ca239078d2fda03a9cb974c64f38e7d6690ff464bbef0b576cada94b0fa5535b",
-  "newCanonicalBodySha256": "e1df9e47bf6a738df7969192b71ce468c4037c23bc89cf99ff7e6c3d63673903",
+  "newCanonicalBodySha256": "ca95d3c2cbba1d1b7ee36a68c71adbaee25f1062c323a04bd6efe8b889d49e0a",
   "hashDefinition": "nativeBytes",
   "sourceDenominatorChanged": false,
   "runtime": "NOT_RUN",
-  "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  "status": "SYNCED_IN_UNTESTED_CANDIDATE",
+  "continuations": [
+    {
+      "parent": "d343b27f7c2c84e7d262ec2a7112ca11543a01e9",
+      "applied": [
+        {
+          "id": "COOLDOWN-2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "draftId": "CD2"
+        }
+      ],
+      "oldCanonicalBodySha256": "e1df9e47bf6a738df7969192b71ce468c4037c23bc89cf99ff7e6c3d63673903",
+      "newCanonicalBodySha256": "ca95d3c2cbba1d1b7ee36a68c71adbaee25f1062c323a04bd6efe8b889d49e0a"
+    }
+  ]
 }
