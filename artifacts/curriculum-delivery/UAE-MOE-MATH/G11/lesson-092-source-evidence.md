@@ -7,3 +7,7 @@ Direct visual inspection of local M2 Arabic student book, PDF 101–109 (printed
 - Three original cooldowns; Arabic exact engine extension for dot and rational projection.
 
 141 source parent locations; 141 scoped actions; 9 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+## D.4 consolidated derivation remediation
+
+69 explicit mathematical derivations synchronized across native, canonical and draft content; dot product derivations reconciled with original question data. Canonical SHA256 9822127c16afba11ab3833cd2732efcac9673ef7c5dc6252386b37f3f6b942de. Patch blob 1c332c1db956bb769c1be9a6e93e08c6de0b02c8. Source counts, questions, answers and visuals unchanged; runtime impact retest required. No D acceptance or release.
