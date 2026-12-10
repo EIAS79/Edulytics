@@ -14,3 +14,5 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - Read-only production verification: Render live main commit `1c3db842b210ac33ad3a5e309f4779d0c9734c6d`, deployment `dep-dc55rpi9lscs73f41v40`; Neon production count of unified UAE G11 pedagogical lessons = 0. No merge, deployment, or database mutation performed.
 
 - D.4 recovery continuation from cd5969793ae3d6b714ebbf241f9a0f1e935d9e36: G11-044 28 explicit derivations synchronized, 249 short examples remaining; G11-045 63 explicit derivations synchronized, 155 short examples remaining. Patch blob fe098f3dde0083f9b1d04c46925e3ddf518b81d9; source counts unchanged; runtime NOT_RUN; no acceptance or release.
+
+- D.4 recovery continuation from 3c6a621a2e9d25e62e464015cf7a87dadac6abcf: G11-044 108 explicit derivations synchronized, 141 short examples remaining; G11-045 96 explicit derivations synchronized, 59 short examples remaining. Patch blob 88e0f3b570ff2e57e0ea4892e9da86a353cc3841; source counts unchanged; runtime NOT_RUN; no acceptance or release.
