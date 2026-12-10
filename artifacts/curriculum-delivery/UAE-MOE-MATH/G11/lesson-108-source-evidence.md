@@ -6,3 +6,5 @@ Direct visual inspection of local M2 Arabic student book, PDF 272–276 (printed
 - Exact companion is bounded three-choice induction/counterexample logic only; free proofs require source-specific teacher rubric. Three original cooldowns.
 
 104 source parent locations; 104 scoped actions; 8 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+- Stage D.4: 51 explicit mathematical derivations synchronized with canonical and teacher rubric; answer corrections none; patch ebfc7a3609fcb66ec2a29320f6205de387792445; source denominator unchanged; runtime NOT_RUN.
