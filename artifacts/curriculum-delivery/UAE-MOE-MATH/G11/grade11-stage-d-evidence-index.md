@@ -46,3 +46,5 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - D.4 recovery continuation from df80ebad7f01deb3b8cba66bda08b2c90b9e0999: G11-074 99 explicit geometric derivations synchronized (0 result markers, 0 short examples); patch blob cf165af1d88b78ce51b67beeaa3e5abf62b54dde; source counts unchanged; runtime NOT_RUN; no acceptance or release.
 
 - D.4 recovery continuation from 38b95a61cdeccc7f64ea3bcf9f2e811574bd71a1: 161 explicit derivations synchronized for G11-075 and G11-076 (0 markers, 0 short examples); patch blobs 29741ec17e0b05e889b7d50e74b0cfcea09da1e7, a4d0a9c191ae2ef8c14c2d77820b5ee3e35d2217; source counts unchanged; runtime NOT_RUN; no acceptance or release.
+
+- D.4 recovery continuation from 759c904917bde9a36ac880ce3ae4b2a98041d302: 190 explicit derivations synchronized for G11-077 and G11-078 (0 markers, 0 short examples); patch blobs 586672ed8201b30f22efca10d716719c330209e6, a22841019b174486829d9a7a849109ae218440ed; source counts unchanged; runtime NOT_RUN; no acceptance or release.
