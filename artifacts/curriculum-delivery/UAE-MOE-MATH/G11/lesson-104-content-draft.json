@@ -348,8 +348,9 @@
       "prompt": "Sₙ=10930، r=3، n=7؛ جد a₁.",
       "answer": "10",
       "steps": [
-        "اقسم Sₙ على مجموع القوى من 0 إلى n−1.",
-        "تحقق بإعادة حساب المعطيات."
+        "Sₙ=a₁(1+r+⋯+r^(n−1))؛ n=7 وr=3.",
+        "مجموع معاملات a₁ = 1+3+9+27+81+243+729 = 1093.",
+        "a₁=(10930/1093) = 10؛ وبالضرب في مجموع المعاملات نستعيد Sₙ=10930."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -366,8 +367,9 @@
       "prompt": "Sₙ=-9840، r=-3، n=8؛ جد a₁.",
       "answer": "6",
       "steps": [
-        "اقسم Sₙ على مجموع القوى من 0 إلى n−1.",
-        "تحقق بإعادة حساب المعطيات."
+        "Sₙ=a₁(1+r+⋯+r^(n−1))؛ n=8 وr=-3.",
+        "مجموع معاملات a₁ = 1+−3+9+−27+81+−243+729+−2187 = −1640.",
+        "a₁=(-9840/−1640) = 6؛ وبالضرب في مجموع المعاملات نستعيد Sₙ=-9840."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -600,8 +602,9 @@
       "prompt": "Sₙ=1365/8، r=4، n=6؛ جد a₁.",
       "answer": "1/8",
       "steps": [
-        "اقسم Sₙ على مجموع القوى من 0 إلى n−1.",
-        "تحقق بإعادة حساب المعطيات."
+        "Sₙ=a₁(1+r+⋯+r^(n−1))؛ n=6 وr=4.",
+        "مجموع معاملات a₁ = 1+4+16+64+256+1024 = 1365.",
+        "a₁=(1365/8/1365) = 1/8؛ وبالضرب في مجموع المعاملات نستعيد Sₙ=1365/8."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -618,8 +621,9 @@
       "prompt": "Sₙ=1093/6، r=3، n=7؛ جد a₁.",
       "answer": "1/6",
       "steps": [
-        "اقسم Sₙ على مجموع القوى من 0 إلى n−1.",
-        "تحقق بإعادة حساب المعطيات."
+        "Sₙ=a₁(1+r+⋯+r^(n−1))؛ n=7 وr=3.",
+        "مجموع معاملات a₁ = 1+3+9+27+81+243+729 = 1093.",
+        "a₁=(1093/6/1093) = 1/6؛ وبالضرب في مجموع المعاملات نستعيد Sₙ=1093/6."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1296,8 +1300,9 @@
       "prompt": "Sₙ=-2548، r=3، n=6؛ جد a₁.",
       "answer": "-7",
       "steps": [
-        "اقسم Sₙ على مجموع القوى من 0 إلى n−1.",
-        "تحقق بإعادة حساب المعطيات."
+        "Sₙ=a₁(1+r+⋯+r^(n−1))؛ n=6 وr=3.",
+        "مجموع معاملات a₁ = 1+3+9+27+81+243 = 364.",
+        "a₁=(-2548/364) = -7؛ وبالضرب في مجموع المعاملات نستعيد Sₙ=-2548."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -1314,8 +1319,9 @@
       "prompt": "Sₙ=-27305، r=4، n=7؛ جد a₁.",
       "answer": "-5",
       "steps": [
-        "اقسم Sₙ على مجموع القوى من 0 إلى n−1.",
-        "تحقق بإعادة حساب المعطيات."
+        "Sₙ=a₁(1+r+⋯+r^(n−1))؛ n=7 وr=4.",
+        "مجموع معاملات a₁ = 1+4+16+64+256+1024+4096 = 5461.",
+        "a₁=(-27305/5461) = -5؛ وبالضرب في مجموع المعاملات نستعيد Sₙ=-27305."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -4656,7 +4662,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "c48213cde2672d7d60ecaf1dfbafbbf0d6e3dc48376a31e6cb1a93f0ba4bde64",
+  "canonicalBodySha256": "ce62ee6876f4809a4e6cdb859fc8f761bb40357857035169942a04045b8f58d1",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

@@ -58,7 +58,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-096-source-evidence.md",
-    "canonicalBodySha256": "9c8c21eb363b8215853bf856eda5e56d722f4376c7917b5146885e1b74723e78",
+    "canonicalBodySha256": "2df1a4b25cc37311b45c4e780b251f56a85af406fc0ef99738e21c3ca2d0e7d5",
     "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson096SourceContractsTests.cs"
@@ -66,5 +66,35 @@
   },
   "startUtc": "2026-12-05T23:14:55.522149+00:00",
   "endUtc": "2026-12-05T23:14:55.736400+00:00",
-  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 96,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:01",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 3,
+    "applied": [
+      {
+        "id": "Q67",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q68",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q69",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 111,
+    "oldCanonicalBodySha256": "9c8c21eb363b8215853bf856eda5e56d722f4376c7917b5146885e1b74723e78",
+    "newCanonicalBodySha256": "2df1a4b25cc37311b45c4e780b251f56a85af406fc0ef99738e21c3ca2d0e7d5",
+    "hashDefinition": "nativeBytes",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
 }

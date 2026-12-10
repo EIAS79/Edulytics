@@ -57,12 +57,34 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-075-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-075-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-075-source-evidence.md",
-    "canonicalBodySha256": "46dc1b2f69f157f8e3c0552182110190595c0f231a09207da4b1b71bed6b6e6d",
+    "canonicalBodySha256": "610e4576977ee8296961f6d88289f13c1c623185ec4d56f5523947743e1aaaf7",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson075PrismCylinderSurfaceTests.cs"
     ]
   },
   "startUtc": "2026-12-05T13:16:28.947200+00:00",
   "endUtc": "2026-12-05T13:16:29.780909+00:00",
-  "timingNote": "Authoring script start/end only; local source reading preceded script."
+  "timingNote": "Authoring script start/end only; local source reading preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 75,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:02",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 1,
+    "applied": [
+      {
+        "id": "Q8",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 32,
+    "oldCanonicalBodySha256": "46dc1b2f69f157f8e3c0552182110190595c0f231a09207da4b1b71bed6b6e6d",
+    "newCanonicalBodySha256": "610e4576977ee8296961f6d88289f13c1c623185ec4d56f5523947743e1aaaf7",
+    "hashDefinition": "translation",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
 }

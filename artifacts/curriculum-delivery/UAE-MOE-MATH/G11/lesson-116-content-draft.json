@@ -171,8 +171,9 @@
       "prompt": "قائمة 40 ملفاً: 15 من A و10 من B والباقي C، فئات منفصلة. احتمال A أو B؟",
       "answer": "5/8",
       "steps": [
-        "المشترك 0؛ الحدثان منفصلان.",
-        "P=( 15+10−0)/40=5/8."
+        "المجموع الكلي 40؛ A تضم 15 وB تضم 10؛ لا تقاطع بين الفئتين.",
+        "عدد عناصر A∪B=15+10−0=25.",
+        "P(A∪B)=25/40=5/8."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -2512,7 +2513,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "7f207d0d836cc7f498314dd785b71f2dc3ad415232e003a0d63983526bbfd771",
+  "canonicalBodySha256": "9782c0364a3175b291b3326c12c51f1de573a70868588f956be9a09f8c80d115",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

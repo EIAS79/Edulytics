@@ -69,7 +69,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-108-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-108-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-108-source-evidence.md",
-    "canonicalBodySha256": "4a262b7b9f5ea22c7f9b85fac7a225e73cc1b1943680efde1e12c46d4ee52464",
+    "canonicalBodySha256": "49c741dc329e659f7ca253af6334e08825ef9797fa0a83673859b8dfe1dd9a45",
     "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson108SourceContractsTests.cs"
@@ -77,5 +77,59 @@
   },
   "startUtc": "2026-12-06T11:52:32.391241+00:00",
   "endUtc": "2026-12-06T11:52:32.461811+00:00",
-  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 108,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:08",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 9,
+    "applied": [
+      {
+        "id": "Q51",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q52",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q53",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q54",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q55",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q56",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q57",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q58",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q59",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 51,
+    "oldCanonicalBodySha256": "4a262b7b9f5ea22c7f9b85fac7a225e73cc1b1943680efde1e12c46d4ee52464",
+    "newCanonicalBodySha256": "49c741dc329e659f7ca253af6334e08825ef9797fa0a83673859b8dfe1dd9a45",
+    "hashDefinition": "nativeBytes",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
 }

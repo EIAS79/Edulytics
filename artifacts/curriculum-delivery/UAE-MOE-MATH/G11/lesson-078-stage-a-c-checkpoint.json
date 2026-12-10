@@ -57,12 +57,66 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-source-evidence.md",
-    "canonicalBodySha256": "597747b7c1a32e722e1773a2de9705dc6d12ee9a0c965efde1c61e9b42bc6329",
+    "canonicalBodySha256": "8a023b74f87d40f300eca285e170fb445a995e30e4a745416d7a69506da45a91",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson078PyramidConeVolumeTests.cs"
     ]
   },
   "startUtc": "2026-12-05T13:30:10.382299+00:00",
   "endUtc": "2026-12-05T13:30:11.207892+00:00",
-  "timingNote": "Authoring script start/end only; local source reading preceded script."
+  "timingNote": "Authoring script start/end only; local source reading preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 78,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:05",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 9,
+    "applied": [
+      {
+        "id": "G1A",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q9",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q14",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "QG2B",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q7",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q18",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q22",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q45",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q47",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 23,
+    "oldCanonicalBodySha256": "597747b7c1a32e722e1773a2de9705dc6d12ee9a0c965efde1c61e9b42bc6329",
+    "newCanonicalBodySha256": "8a023b74f87d40f300eca285e170fb445a995e30e4a745416d7a69506da45a91",
+    "hashDefinition": "translation",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
 }

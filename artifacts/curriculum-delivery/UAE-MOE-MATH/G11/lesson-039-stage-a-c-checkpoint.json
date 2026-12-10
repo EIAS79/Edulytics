@@ -29,7 +29,7 @@
     "parentCommit": "ab97390ee94439b731357d1329e74b24b65dda6c",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "e5bb456501e541f704516371cfcb4ffde825aece22687485d173d06991a67d01",
+    "canonicalBodySha256": "13a5e5d14b2e1697ed90c34f936cdfbf534a5cbb8d8afd4fcd32d0b28ea4b335",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-039-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-039-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-039-stage-c-exact-contract.json",
@@ -68,5 +68,22 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalSumTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 39,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "patchBlob": "72efa16cd1bee890506ba2b1c8b67f76273e656e",
+    "repairedExamples": 58,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "e5bb456501e541f704516371cfcb4ffde825aece22687485d173d06991a67d01",
+    "newCanonicalBodySha256": "13a5e5d14b2e1697ed90c34f936cdfbf534a5cbb8d8afd4fcd32d0b28ea4b335",
+    "hashDefinition": "SHA256 UTF-8 compact JSON.stringify(native.Lessons[0])",
+    "mirrorVerification": "exact old question, title, answer and steps; applied previously prepared derivations",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_CANDIDATE_PREPARATION"
   }
 }

@@ -58,7 +58,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-124-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-124-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-124-source-evidence.md",
-    "canonicalBodySha256": "8fcc7aa9324463f76cdc6991e36d641115e83a80ec2b9e4391e3cd0a2c92a29a",
+    "canonicalBodySha256": "84a9b87fe365ae3213887a31cc13eb92376e5ec43002a09e488e92d8b00f3961",
     "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson124SourceContractsTests.cs"
@@ -66,5 +66,27 @@
   },
   "startUtc": "2026-12-06T15:04:17.033619+00:00",
   "endUtc": "2026-12-06T15:04:17.172766+00:00",
-  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 124,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:02",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 1,
+    "applied": [
+      {
+        "id": "Q90",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 127,
+    "oldCanonicalBodySha256": "8fcc7aa9324463f76cdc6991e36d641115e83a80ec2b9e4391e3cd0a2c92a29a",
+    "newCanonicalBodySha256": "84a9b87fe365ae3213887a31cc13eb92376e5ec43002a09e488e92d8b00f3961",
+    "hashDefinition": "nativeBytes",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
 }

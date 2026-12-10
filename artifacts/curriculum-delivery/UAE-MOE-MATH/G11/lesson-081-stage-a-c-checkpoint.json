@@ -58,7 +58,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-081-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-081-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-081-source-evidence.md",
-    "canonicalBodySha256": "09ad6a64e17b8119e22f8d889ade27c66a32249d7f2ee8382efdcaa11b7664cc",
+    "canonicalBodySha256": "86fa74f4a49f7856afa15f9afd2015b35c9da50546b4f9606faf39f86457abd8",
     "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson081SourceContractsTests.cs"
@@ -66,5 +66,39 @@
   },
   "startUtc": "2026-12-05T15:29:09.201924+00:00",
   "endUtc": "2026-12-05T15:29:09.268240+00:00",
-  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 81,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:08",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 4,
+    "applied": [
+      {
+        "id": "Q44",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q45",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q46",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q47",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 52,
+    "oldCanonicalBodySha256": "09ad6a64e17b8119e22f8d889ade27c66a32249d7f2ee8382efdcaa11b7664cc",
+    "newCanonicalBodySha256": "86fa74f4a49f7856afa15f9afd2015b35c9da50546b4f9606faf39f86457abd8",
+    "hashDefinition": "nativeBytes",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
 }

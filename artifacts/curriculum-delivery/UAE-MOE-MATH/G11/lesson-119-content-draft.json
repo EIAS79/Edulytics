@@ -222,8 +222,9 @@
       "prompt": "نقاط نشاط افتراضي: 0: 1/5؛ 5: 7/20؛ 10: 1/4؛ 15: 3/20؛ 20: 1/20؛ احسب التوقع.",
       "answer": "E=15/2",
       "steps": [
-        "E=Σxp؛ التباين=Σp(x−E)²=Σpx²−E²؛ الانحراف جذر التباين.",
-        "التوقع متوسط طويل الأجل وليس نتيجة مضمونة."
+        "نتحقق أن مجموع الاحتمالات = 1/5+7/20+1/4+3/20+1/20 = 1.",
+        "E(X)=Σxp(x) = 0×(1/5) + 5×(7/20) + 10×(1/4) + 15×(3/20) + 20×(1/20).",
+        "= 0 + 1.75 + 2.5 + 2.25 + 1 = 7.5؛ متوسط طويل الأجل."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3260,7 +3261,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l03-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "a3854ebbe23a0a8003d47732519225c36a38f0abb808e18ede99a46b0b017de4",
+  "canonicalBodySha256": "cd9bc3cb5da2b57f69cb2fc844a352de9b03fd3834f1377a3133eb0f7fe56101",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

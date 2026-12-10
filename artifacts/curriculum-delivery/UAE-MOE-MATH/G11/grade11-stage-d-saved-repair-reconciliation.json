@@ -1,0 +1,4350 @@
+{
+  "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+  "baseCandidate": "aacf56b204fb0281a0a1abcc0811c9e52700f409",
+  "archive": "2e4efe3523b0e2a77c19968b80ef39daa5334615",
+  "stage": "D.4",
+  "runId": 48173572949,
+  "sourceDenominatorChanged": false,
+  "runtime": "NOT_RUN",
+  "candidateStatus": "UNTESTED_SHARED_REMEDIATION_IN_PROGRESS",
+  "canonicalRecordsChanged": [
+    28,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    75,
+    77,
+    78,
+    81,
+    83,
+    86,
+    87,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    110,
+    111,
+    114,
+    115,
+    116,
+    117,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    130
+  ],
+  "appliedSavedRows": 972,
+  "reports": [
+    {
+      "lessonOrdinal": 38,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:01",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "patchBlob": "c89abf9114a46e2af0ad80af687650cdf403f890",
+      "repairedExamples": 58,
+      "remainingShortExamples": 0,
+      "oldCanonicalBodySha256": "9470a2c9ea0ec4f3317440086cc660f64da54b8396bf692095e278db092063b9",
+      "newCanonicalBodySha256": "20d35b40e731321db92ad777544df811b0a43ffa1cf6d778696b0ab570178565",
+      "hashDefinition": "SHA256 UTF-8 compact JSON.stringify(native.Lessons[0])",
+      "mirrorVerification": "exact old question, title, answer and steps; applied previously prepared derivations",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_CANDIDATE_PREPARATION",
+      "reusedSynchronizedArchive": true
+    },
+    {
+      "lessonOrdinal": 39,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "patchBlob": "72efa16cd1bee890506ba2b1c8b67f76273e656e",
+      "repairedExamples": 58,
+      "remainingShortExamples": 0,
+      "oldCanonicalBodySha256": "e5bb456501e541f704516371cfcb4ffde825aece22687485d173d06991a67d01",
+      "newCanonicalBodySha256": "13a5e5d14b2e1697ed90c34f936cdfbf534a5cbb8d8afd4fcd32d0b28ea4b335",
+      "hashDefinition": "SHA256 UTF-8 compact JSON.stringify(native.Lessons[0])",
+      "mirrorVerification": "exact old question, title, answer and steps; applied previously prepared derivations",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_CANDIDATE_PREPARATION",
+      "reusedSynchronizedArchive": true
+    },
+    {
+      "lessonOrdinal": 40,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:03",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 56,
+      "applied": [
+        {
+          "id": "AINTRO",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX1",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG1A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG1B",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GPARENT",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX2A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX2B",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG2A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG2B",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX3A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX3B",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG3A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG3B",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G1",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G2",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G3",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G4",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G5",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G10",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G11",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G12",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G13",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G14",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G15",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G16",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G17",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G18",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G19",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G20",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G21",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G22",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G25",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G26",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G27",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G28",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G7",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G8",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G9",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G30",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G31",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G32",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G33",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G34",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G35",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID17",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID18",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID19",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID20",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID21",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID22",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID23",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "MID24",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "H51",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "H52",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "H53",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "COOLDOWN",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 78,
+      "oldCanonicalBodySha256": "46b3cf918a6d4cbc2313560279445bdde4d0fc2f6ce327dad240947b5aabaeb2",
+      "newCanonicalBodySha256": "9a21d47e937ce52ee618b0dbfc07506ca5e649b9882d6955f22aa3bb1c6ead82",
+      "hashDefinition": "nativeLesson",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 41,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:04",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 23,
+      "applied": [
+        {
+          "id": "GINTRO",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX1",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG1A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG1B",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG2A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX3",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG3",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GEX5",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG5A",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GG5B",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G1",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G2",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G3",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G4",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G11",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G22",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G24",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "G41",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "LABACT1",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GREVEX",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GREV46",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GTEST26",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        },
+        {
+          "id": "GTEST27",
+          "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 77,
+      "oldCanonicalBodySha256": "79ecfc73cb278c1f20874d4936eb507d8192aef388598d9ab4c2997458366fa5",
+      "newCanonicalBodySha256": "f24c5ceaed1bbb6c6fa6b4ee9ff2c134edc1ebfefa67d2f93a5942d14fd477ef",
+      "hashDefinition": "nativeLesson",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 43,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:02",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 53,
+      "applied": [
+        {
+          "id": "M-EX1a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX1b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX1c",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX1d",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G1a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G1b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G1c",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G1d",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G2a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX3a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX3c",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX3d",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G3a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G3b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G3c",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX4b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX4d",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G4a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q1",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q2",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q3",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q5",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q15",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q8",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q9",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q11",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q17",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q19",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q21",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q24",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-EX3",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-G3a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-G3b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q5",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q6",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q7",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q25",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q26",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q27",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q28",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q29",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q30",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q31",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q32",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q33",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q34",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q35",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-Q36",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-REV-EX1",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-REV-Q10",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-REV-Q11",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2-TEST-Q6",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-REV-Q27",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 164,
+      "oldCanonicalBodySha256": "dfe881218676f45abff9184af8248f506abe7453c8ed042a368cb70862819623",
+      "newCanonicalBodySha256": "da734a61f0dfde42fd78e88d4b1bf9d6ce71d7891e7ded274ed7f969ade09e0f",
+      "hashDefinition": "translation",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 44,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:03",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 22,
+      "applied": [
+        {
+          "id": "M-EX5a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-EX5b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G5a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G5b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-G5c",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q49",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q50",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q51",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q52",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q53",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q54",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q55",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q56",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q58",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q61",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q62",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q63",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q64",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q65",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q66",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q67",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "M-Q68",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 277,
+      "oldCanonicalBodySha256": "11be6636d6a167508720c038de31d96d0cc18fb44e4f4cbe7c353d9d76a1d518",
+      "newCanonicalBodySha256": "dff400e22890914f479ada9d432c0a4d970be772cf926cab5f6d9e36497bc8e4",
+      "hashDefinition": "translation",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 45,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:04",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 24,
+      "applied": [
+        {
+          "id": "64-Q1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q16",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q17",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q19",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q20",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q21",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "64-Q12",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q13",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q14",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q15",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q33",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q34",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q35",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q36",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q37",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q38",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q53",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q54",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q55",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "64-Q56",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 218,
+      "oldCanonicalBodySha256": "6e8f53ede28a2367bc08a633d0c7171878dc1a93b31288a5f1c3f366f9838c66",
+      "newCanonicalBodySha256": "b83288f261e0f9180fc18e4f9177d0b5a01072050a9fb3be8be7911551324857",
+      "hashDefinition": "translation",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 75,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:02",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 1,
+      "applied": [
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 32,
+      "oldCanonicalBodySha256": "46dc1b2f69f157f8e3c0552182110190595c0f231a09207da4b1b71bed6b6e6d",
+      "newCanonicalBodySha256": "610e4576977ee8296961f6d88289f13c1c623185ec4d56f5523947743e1aaaf7",
+      "hashDefinition": "translation",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 77,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:04",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 14,
+      "applied": [
+        {
+          "id": "G1A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "EX1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q23",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q56",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q57",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "MID-Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "MID-Q18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "REV-Q21",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "COOLDOWN-1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 101,
+      "oldCanonicalBodySha256": "5e49cc833a12ebd1b6ad4c1f9bee165fdb3cf01fcacdace01ee2f033785df378",
+      "newCanonicalBodySha256": "5ccf87dd24a44ad32efd55aff81b7f8ffd12b6ff51517094cfc3e60c43383534",
+      "hashDefinition": "translation",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 78,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:05",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 9,
+      "applied": [
+        {
+          "id": "G1A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "QG2B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q22",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q45",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q47",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 23,
+      "oldCanonicalBodySha256": "597747b7c1a32e722e1773a2de9705dc6d12ee9a0c965efde1c61e9b42bc6329",
+      "newCanonicalBodySha256": "8a023b74f87d40f300eca285e170fb445a995e30e4a745416d7a69506da45a91",
+      "hashDefinition": "translation",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 81,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:08",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 4,
+      "applied": [
+        {
+          "id": "Q44",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q45",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q46",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q47",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 52,
+      "oldCanonicalBodySha256": "09ad6a64e17b8119e22f8d889ade27c66a32249d7f2ee8382efdcaa11b7664cc",
+      "newCanonicalBodySha256": "86fa74f4a49f7856afa15f9afd2015b35c9da50546b4f9606faf39f86457abd8",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 83,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:02",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 9,
+      "applied": [
+        {
+          "id": "L4a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "L4b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q15",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R22",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 75,
+      "oldCanonicalBodySha256": "447ed78d44c7f06f2159202f2d064b0b31d39450a983fc2cd665dd509e72b381",
+      "newCanonicalBodySha256": "d94155228df7dcbbd3f35ed6a46ab6b5f67178a7709fe4c76a2f9caad723d8e7",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 86,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:05",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 38,
+      "applied": [
+        {
+          "id": "E2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2C",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q5",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q24",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q25",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q26",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q27",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q28",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q29",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q30",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q31",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q32",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q33",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R49",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R50",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R51",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R52",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T15",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T16",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        },
+        {
+          "id": "COOLDOWN-2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 74,
+      "oldCanonicalBodySha256": "6a70eefdbfc49108d1bcb7ccedea83916d44b0288656e2b42b2b2aad58bccd3a",
+      "newCanonicalBodySha256": "a52c2c8794adba44c3bd4051feaecf0a44f9b9cb4a66daaec5d4157cbd92ad0c",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 87,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:06",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 4,
+      "applied": [
+        {
+          "id": "G1A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q16",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R56",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 48,
+      "oldCanonicalBodySha256": "fa72f156173100c94aab4c70f2163d81aad1d9a1679aeb90e11c94769cdf2f70",
+      "newCanonicalBodySha256": "1e5646de5121fc54657aa8979ae47343ea795d6a1aed7309bcfb66fc6eec3fe1",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 89,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:08",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 6,
+      "applied": [
+        {
+          "id": "E4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q20",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q21",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q23",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "RE9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 110,
+      "oldCanonicalBodySha256": "9e95292f7cb7ab823243ee10a216703e7d1ff0a09a9b7ab7bfb2187379408666",
+      "newCanonicalBodySha256": "30f62b9b664fdc29ac240935b74e74a5b7fb5fddcf0ca61c865b89f2b2555258",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 91,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:02",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 72,
+      "applied": [
+        {
+          "id": "E7a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E7b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G7A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G7B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q44",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q45",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q46",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q47",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q48",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q49",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q50",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q51",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3C",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G6A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G6B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q15",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q16",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q17",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q38",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q39",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q40",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q41",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q42",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q43",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q74a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q74b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R23",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R24",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R25",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R26",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E1",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G1A",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G1B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E2",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G2A",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G2B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G5A",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G5B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q1",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q2",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q3",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q4",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q6",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q7",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q8",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q9",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q10",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q28",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q29",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q30",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q31",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q32",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q33",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q34",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q35",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R19",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R20",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R22",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T3",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T4",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 64,
+      "oldCanonicalBodySha256": "ca239078d2fda03a9cb974c64f38e7d6690ff464bbef0b576cada94b0fa5535b",
+      "newCanonicalBodySha256": "e1df9e47bf6a738df7969192b71ce468c4037c23bc89cf99ff7e6c3d63673903",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 92,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:03",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 74,
+      "applied": [
+        {
+          "id": "E1a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E1b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q5",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q16",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q17",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q19",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q20",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q21",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q22",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q23",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q24",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M17",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M19",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M20",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M21",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M22",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M23",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M24",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "M25",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "RE3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R31",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R32",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R33",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R34",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R35",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R36",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q37",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q38",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q39",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q40",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G2A",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G2B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E4",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G4",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q10",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q11",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q12",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q13",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q14",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q15",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q25",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q26",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q27",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q28",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q29",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q30",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q31",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q32",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "M27",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "M28",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "M29",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "M30",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T11",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 70,
+      "oldCanonicalBodySha256": "6a95ff82800b389e4fe7b203694d59a21810c8c8cc5bbb4210f71ab9758fd7f1",
+      "newCanonicalBodySha256": "74b0b24560fadb0556fe7b506e5c5001ad08712f2585259b036d0e2f65993778",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 93,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:04",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 66,
+      "applied": [
+        {
+          "id": "E1a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E1b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1C",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E5a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E5b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G5A",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G5B",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q5",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q36",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q37",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q38",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q39",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q40",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q41",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q42",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q43",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q44",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q45",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q46",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q47",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "RE4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R37",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R38",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R39",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "R40",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E2b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G2A",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G2B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E4",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G4B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q9",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q10",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q11",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q12",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q13",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q14",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q16a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q16b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q25",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q26",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q27",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q28",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q29",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q31",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q32",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q33",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q34",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R41",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R42",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R43",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R44",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T15a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T15b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T15c",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 75,
+      "oldCanonicalBodySha256": "3aeea30abe8e79ceda99fa7c94e399b0b8b10db5e47bddcc359eb879762b3826",
+      "newCanonicalBodySha256": "ef907d8500e0655630f6f965cad5dc8e0b0c74991327b46132785c33f6a02bd6",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 94,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:05",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 43,
+      "applied": [
+        {
+          "id": "E2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q15",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T16",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T17",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E1a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E1b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G1A",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G1B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E3",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G3A",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "G3B",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q1",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q2",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q3",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q4",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q6",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q7",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q8",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q16",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q17",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q18",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q19",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q20",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q21",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q69",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q70",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q71",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "Q84",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "RE5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R49",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R50",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R51",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "R52",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T18",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "T19",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 77,
+      "oldCanonicalBodySha256": "bb40705ba2532fc299b8618385ce1ab7b268d44b546e59716f25488e009752ff",
+      "newCanonicalBodySha256": "f51f96ee4d86df6ffc5c13ec281363b556a4f48aaaf6f300faad8059d207ec3f",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 95,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:06",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 54,
+      "applied": [
+        {
+          "id": "E1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E4a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E4b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A5",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A29",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A30",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A57",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A60",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "A63",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "B41",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "B42",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "B43",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "B44",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "E9",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A19",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A20",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A21",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A22",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A23",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A24",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A56a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A56b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A58a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "A58b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B5",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B6",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B7",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B8",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B9",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B10",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B31a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B31b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B32a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B32b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B33a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B33b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B34a",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        },
+        {
+          "id": "B34b",
+          "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 134,
+      "oldCanonicalBodySha256": "21927adfc16a2b715528b68c3ce0ce75bdf6b00fb320064500e00feaf06a8b2f",
+      "newCanonicalBodySha256": "f0da634f64248a15be13e757d7c2ca8d8dd90487bc074bfeae2c64adfdc197ae",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 96,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:01",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 3,
+      "applied": [
+        {
+          "id": "Q67",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q68",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q69",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 111,
+      "oldCanonicalBodySha256": "9c8c21eb363b8215853bf856eda5e56d722f4376c7917b5146885e1b74723e78",
+      "newCanonicalBodySha256": "2df1a4b25cc37311b45c4e780b251f56a85af406fc0ef99738e21c3ca2d0e7d5",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 103,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:03",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 10,
+      "applied": [
+        {
+          "id": "E3",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G3",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q5",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q6",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q33",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q34",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q35",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q36",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q37",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q38",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 121,
+      "oldCanonicalBodySha256": "e30bb4ef245d36a2d5677a19d4a2a722f30d4114f8c8d703d2ceb3728b647e72",
+      "newCanonicalBodySha256": "4fe1dc6d1e727c853d6bd74a1cd8e8b487f85fb5c298e0c51408a86aba583616",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 104,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:04",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 6,
+      "applied": [
+        {
+          "id": "E6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q51",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q52",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 112,
+      "oldCanonicalBodySha256": "c48213cde2672d7d60ecaf1dfbafbbf0d6e3dc48376a31e6cb1a93f0ba4bde64",
+      "newCanonicalBodySha256": "ce62ee6876f4809a4e6cdb859fc8f761bb40357857035169942a04045b8f58d1",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 105,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 25,
+      "applied": [
+        {
+          "id": "LABL1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "LABL2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E1a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "E1b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G1A",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G1B",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "E2b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G2B",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q1",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q2",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q3",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q4",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q7",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q8",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q16",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q17",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q18",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q19",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q20",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q21",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q22",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q23",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q27",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q47",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q48",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 65,
+      "oldCanonicalBodySha256": "ad80e0a98430374e313878891d09ff822d1cb1686a1ce5fe401fb99fdae240d8",
+      "newCanonicalBodySha256": "ea25dd85dbbed69902d33ebc25c6c4474f191871d8f819b23def3a0f6065f906",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 106,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:06",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 4,
+      "applied": [
+        {
+          "id": "E1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 99,
+      "oldCanonicalBodySha256": "c3f268b0227be3787eb2785420c13b4d25d2bf59a9e7eb58bf924357e4878368",
+      "newCanonicalBodySha256": "1be56c2f5e4ec506d4be880a95f17dbccec5ddc78a09ac1a14b0a369fe8a03a6",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 107,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:07",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 15,
+      "applied": [
+        {
+          "id": "G2Q83",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q23",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q24",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q25",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q26",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q27",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q28",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 105,
+      "oldCanonicalBodySha256": "24636fac56b2f9e65aa58981677c995e55b3baeacbad8b28d7998b218c88e58f",
+      "newCanonicalBodySha256": "af1a5480bdc68a6d74174bad9614ee4ed8517faa87fa17cf436c96348266416d",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 108,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:08",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 9,
+      "applied": [
+        {
+          "id": "Q51",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q52",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q53",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q54",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q55",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q56",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q57",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q58",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q59",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 51,
+      "oldCanonicalBodySha256": "4a262b7b9f5ea22c7f9b85fac7a225e73cc1b1943680efde1e12c46d4ee52464",
+      "newCanonicalBodySha256": "49c741dc329e659f7ca253af6334e08825ef9797fa0a83673859b8dfe1dd9a45",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 110,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:01",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 1,
+      "applied": [
+        {
+          "id": "Q23a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 45,
+      "oldCanonicalBodySha256": "090391c3c24b6c3f69cfea692a715f673265b0b0e378c71afef4a50a6366d450",
+      "newCanonicalBodySha256": "dc24eba08aee95941a697409a58d330f8648992b17605aecc68aebb1b29ca1f1",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 111,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:02",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 5,
+      "applied": [
+        {
+          "id": "E4b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G4b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q4b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 65,
+      "oldCanonicalBodySha256": "f62492313d82e6a1d3e2ff5f64f4cf1237e122a50045c7b091d7a2d4e3d3d69d",
+      "newCanonicalBodySha256": "9cf64e353f56db710e9b6fe5ee2928c563ad20eafa87b9b7cbb5ff9018e25d9c",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 114,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:05",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 3,
+      "applied": [
+        {
+          "id": "Q48",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q49",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q50",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 80,
+      "oldCanonicalBodySha256": "ad4de96f810c05fafa8e4f9d88772afb80be5f2b22024e0895562c6d7229b453",
+      "newCanonicalBodySha256": "f6bcb465703410e5c71fbee69fd50f56bb72e07b7748a94c9239bd50857b9eee",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 115,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:06",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 4,
+      "applied": [
+        {
+          "id": "Q33",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q34",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q35",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q36",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 62,
+      "oldCanonicalBodySha256": "6cb3cebd7c49c065349faaaa2bafaaaed65511d41e6662efd05d99b3bd69944e",
+      "newCanonicalBodySha256": "da07b2e58ec312f8cd8b3bcbc91e29a2b928f9eecacdefe7fbebd81923417870",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 116,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:07",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 1,
+      "applied": [
+        {
+          "id": "E2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 80,
+      "oldCanonicalBodySha256": "7f207d0d836cc7f498314dd785b71f2dc3ad415232e003a0d63983526bbfd771",
+      "newCanonicalBodySha256": "9782c0364a3175b291b3326c12c51f1de573a70868588f956be9a09f8c80d115",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 117,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:01",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 5,
+      "applied": [
+        {
+          "id": "Q45",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q47",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q48",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q49",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q50",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 105,
+      "oldCanonicalBodySha256": "2a7949b30d4febcb8ac81f9c638e462a5ac8e3f12a6ceee695521a0024940af4",
+      "newCanonicalBodySha256": "668f8479bdf1469172aae91184fc59b135fcbab8be79e612495a9e5c5c5c2146",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 119,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:03",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 1,
+      "applied": [
+        {
+          "id": "E4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 76,
+      "oldCanonicalBodySha256": "a3854ebbe23a0a8003d47732519225c36a38f0abb808e18ede99a46b0b017de4",
+      "newCanonicalBodySha256": "cd9bc3cb5da2b57f69cb2fc844a352de9b03fd3834f1377a3133eb0f7fe56101",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 120,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:04",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 34,
+      "applied": [
+        {
+          "id": "E4c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G4c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q21c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q22c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q23c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G3",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "E4b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "G4b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q5",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q6b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q14",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q15",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q16",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q17",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q18",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q19",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q20",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q21b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q22b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q23b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q24",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q25",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q27a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q35",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q36",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q38",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q39",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q40",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q47a",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q47b",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q47c",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        },
+        {
+          "id": "Q47d",
+          "source": "1399613288201d7897a689e7f9059b6cb3546844"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 69,
+      "oldCanonicalBodySha256": "2fcf47c998ab3d831ef22c2f765f569f089a918139ca2affdf4e8ace2f5a3e08",
+      "newCanonicalBodySha256": "a68d2336a433c23580c0be8a6d32e770e2de48b221d41db1dfb7464b56dd6a4d",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 121,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:05",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 12,
+      "applied": [
+        {
+          "id": "Q53b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q5",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q29b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 94,
+      "oldCanonicalBodySha256": "aa9ee23e5130c4b5a5ef5ad216aa9e671924ea3da1feb16775dd1c9e3c1db4f0",
+      "newCanonicalBodySha256": "486d562c82c77570ea9b4f101a722987b929c7796bed7dd803754a4b1927e78c",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 122,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:06",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 31,
+      "applied": [
+        {
+          "id": "E1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q1a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q4a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q5a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q5b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q18a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q19",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q21a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q28",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q30",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "T8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 53,
+      "oldCanonicalBodySha256": "8c50f20a98c6f198a8db96e12f29166e49630ae131f04aa554f49b3b1d138ca9",
+      "newCanonicalBodySha256": "ad85f8d653c450ada94763731dd23f76ebf489cb46f36470237717c61b688b09",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 123,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:01",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 1,
+      "applied": [
+        {
+          "id": "Q73a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 112,
+      "oldCanonicalBodySha256": "866b1508eb810e2fc447508180183327f032b1bb14504fd97bcc17c790798aa4",
+      "newCanonicalBodySha256": "9291c91d1b46c7a5c91d8f9704a94d4c7225c31c857d6d3912b900b65d2a7ec5",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 124,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:02",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 1,
+      "applied": [
+        {
+          "id": "Q90",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 127,
+      "oldCanonicalBodySha256": "8fcc7aa9324463f76cdc6991e36d641115e83a80ec2b9e4391e3cd0a2c92a29a",
+      "newCanonicalBodySha256": "84a9b87fe365ae3213887a31cc13eb92376e5ec43002a09e488e92d8b00f3961",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 125,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:03",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 5,
+      "applied": [
+        {
+          "id": "E3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q27",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q53",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q54",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q55",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 109,
+      "oldCanonicalBodySha256": "677abe8bd63394fe2aa6ed80a693b06b5a344e753453396049af0262461999b0",
+      "newCanonicalBodySha256": "8f9a1ca6592af2217d693b3a313083cb824d9184ea0f3f947fdb7e18f6f2cd26",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 126,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:04",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 41,
+      "applied": [
+        {
+          "id": "E1a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E1b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E6a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E6b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E6c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q5",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q15",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q17",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q18",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q20",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q23",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q25",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q27",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q29",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q31",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q33",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q35",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q36",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q37",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q38",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q39",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q40",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q41",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q42",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q43",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q44",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q45",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q46",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        },
+        {
+          "id": "COOLDOWN-3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 72,
+      "oldCanonicalBodySha256": "51435ae5817ffc927d7c7c65e69a96a570fd039c0aa3645e34f4dfa9daeb3abb",
+      "newCanonicalBodySha256": "4e2070db2e90fd132cf9c2573552870df86cb8a8db5604869a9eab0b36844f81",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 127,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:05",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 17,
+      "applied": [
+        {
+          "id": "E4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q25",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q26",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q27",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q28",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q29",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q30",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q31",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q32",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q41b1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q41b2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q43b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q48b2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q48b4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q48b6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q75",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [],
+      "remainingShortExamples": 111,
+      "oldCanonicalBodySha256": "133a694cc79fc097c5df55fbe08dc7fb36ba46ae457d406f8d3414b8fa1891ba",
+      "newCanonicalBodySha256": "c16f6c7c22ed8f6acebc072c60897dcd9620203ff19b96e7e675b8cfd6d40c1c",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 128,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:06",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 22,
+      "applied": [
+        {
+          "id": "E2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q11",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q14",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q15",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q16",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q17a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q49a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q50",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q51",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q52",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q53",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q54",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 104,
+      "oldCanonicalBodySha256": "4eb42f8fe6eb2aae6f1ea31520dc550895ca3346a0de1096e8fff94ab8f00184",
+      "newCanonicalBodySha256": "d0d4d3bf40771951535a5a166ade4aac7281efddca7efd0bc715275d295ea125",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    },
+    {
+      "lessonOrdinal": 130,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:08",
+      "stage": "D.4",
+      "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+      "runId": 48173572949,
+      "repairedExamples": 28,
+      "applied": [
+        {
+          "id": "E1a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G1b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E1b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E2c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2b",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G2c",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G3a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "E5a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "G5a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q2",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q3",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q4",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q6",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q7",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q9",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q10",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q8",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q12",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q13",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q20",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q21",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        },
+        {
+          "id": "Q23a",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "COOLDOWN-1",
+          "source": "d84520099be08404f72c0123d0a1551c8de539b9",
+          "reason": "row identity"
+        }
+      ],
+      "remainingShortExamples": 45,
+      "oldCanonicalBodySha256": "f15d74cfdf8fb0c149b1849d8d70df32e40ea0c185c040127767a545c29bc13c",
+      "newCanonicalBodySha256": "4cef994dc14634b409dde03dc1a236ba0b38181347e4076c14bf258d85055d51",
+      "hashDefinition": "nativeBytes",
+      "sourceDenominatorChanged": false,
+      "runtime": "NOT_RUN",
+      "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+    }
+  ],
+  "skipped": [],
+  "remainingKnownDefects": "Other short examples, excluded mirror rows, source/runtime gates remain; no acceptance or release"
+}

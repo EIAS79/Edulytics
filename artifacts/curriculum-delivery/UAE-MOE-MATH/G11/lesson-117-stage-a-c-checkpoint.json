@@ -69,7 +69,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-117-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-117-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-117-source-evidence.md",
-    "canonicalBodySha256": "2a7949b30d4febcb8ac81f9c638e462a5ac8e3f12a6ceee695521a0024940af4",
+    "canonicalBodySha256": "668f8479bdf1469172aae91184fc59b135fcbab8be79e612495a9e5c5c5c2146",
     "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson117SourceContractsTests.cs"
@@ -77,5 +77,43 @@
   },
   "startUtc": "2026-12-06T14:26:00.889456+00:00",
   "endUtc": "2026-12-06T14:26:01.005352+00:00",
-  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 117,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:01",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 5,
+    "applied": [
+      {
+        "id": "Q45",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q47",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q48",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q49",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q50",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 105,
+    "oldCanonicalBodySha256": "2a7949b30d4febcb8ac81f9c638e462a5ac8e3f12a6ceee695521a0024940af4",
+    "newCanonicalBodySha256": "668f8479bdf1469172aae91184fc59b135fcbab8be79e612495a9e5c5c5c2146",
+    "hashDefinition": "nativeBytes",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
 }

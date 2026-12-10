@@ -75,7 +75,12 @@
       "prompt": "إذا a₁=-2 وaₙ₊₁=4aₙ−3، n≥1، جد أول 5 حدود.",
       "answer": "-2، -11، -47، -191، -767",
       "steps": [
-        "ابدأ بالحد الأول؛ عوض الحد السابق والرتبة الصحيحة كل مرة."
+        "الحد الأول a₁=-2؛ العلاقة aₙ₊₁=4aₙ+(-3).",
+        "a2=4×(-2)+(-3)=-11.",
+        "a3=4×(-11)+(-3)=-47.",
+        "a4=4×(-47)+(-3)=-191.",
+        "a5=4×(-191)+(-3)=-767.",
+        "الحدود بالترتيب: -2، -11، -47، -191، -767."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -93,7 +98,12 @@
       "prompt": "إذا a₁=7 وaₙ₊₁=−3aₙ+5، n≥1، جد أول 5 حدود.",
       "answer": "7، -16، 53، -154، 467",
       "steps": [
-        "ابدأ بالحد الأول؛ عوض الحد السابق والرتبة الصحيحة كل مرة."
+        "الحد الأول a₁=7؛ العلاقة aₙ₊₁=-3aₙ+(5).",
+        "a2=-3×(7)+(5)=-16.",
+        "a3=-3×(-16)+(5)=53.",
+        "a4=-3×(53)+(5)=-154.",
+        "a5=-3×(-154)+(5)=467.",
+        "الحدود بالترتيب: 7، -16، 53، -154، 467."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -239,7 +249,11 @@
       "prompt": "إذا f(x)=4x+5 وx₀=3، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
       "answer": "17، 73، 297",
       "steps": [
-        "لا تعد x₀ أول إعادة؛ طبق f على الناتج السابق."
+        "نبدأ من x₀=3؛ قاعدة التكرار xₖ₊₁=4xₖ+(5).",
+        "x1=4×(3)+(5)=17.",
+        "x2=4×(17)+(5)=73.",
+        "x3=4×(73)+(5)=297.",
+        "الحدود المطلوبة: 17، 73، 297."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -257,7 +271,11 @@
       "prompt": "إذا f(x)=−3x+7 وx₀=5، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
       "answer": "-8، 31، -86",
       "steps": [
-        "لا تعد x₀ أول إعادة؛ طبق f على الناتج السابق."
+        "نبدأ من x₀=5؛ قاعدة التكرار xₖ₊₁=-3xₖ+(7).",
+        "x1=-3×(5)+(7)=-8.",
+        "x2=-3×(-8)+(7)=31.",
+        "x3=-3×(31)+(7)=-86.",
+        "الحدود المطلوبة: -8، 31، -86."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -3013,7 +3031,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "c3f268b0227be3787eb2785420c13b4d25d2bf59a9e7eb58bf924357e4878368",
+  "canonicalBodySha256": "1be56c2f5e4ec506d4be880a95f17dbccec5ddc78a09ac1a14b0a369fe8a03a6",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

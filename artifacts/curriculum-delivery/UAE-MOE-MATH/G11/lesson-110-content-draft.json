@@ -715,8 +715,9 @@
       "prompt": "عند رمي مكعبين مميزين، كم نتيجة تعطي مجموع 7؟",
       "answer": "6",
       "steps": [
-        "الفضاء 36 زوجاً مرتباً.",
-        "النتائج المناسبة: [(1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)]."
+        "فضاء العينة يتكون من 6×6=36 زوجاً مرتباً؛ المكعبان مميزان.",
+        "لكل قيمة i من 1 إلى 6 نبحث عن j=7−i ضمن [1,6].",
+        "الأزواج المناسبة (1، 6)، (2، 5)، (3، 4)، (4، 3)، (5، 2)، (6، 1)؛ عددها 6."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -2225,7 +2226,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l01-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "090391c3c24b6c3f69cfea692a715f673265b0b0e378c71afef4a50a6366d450",
+  "canonicalBodySha256": "dc24eba08aee95941a697409a58d330f8648992b17605aecc68aebb1b29ca1f1",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

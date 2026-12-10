@@ -29,7 +29,7 @@
     "parentCommit": "5dbf2019d14d3ddf37edb1f47a6fe4570aa92d2d",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l04-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "79ecfc73cb278c1f20874d4936eb507d8192aef388598d9ab4c2997458366fa5",
+    "canonicalBodySha256": "f24c5ceaed1bbb6c6fa6b4ee9ff2c134edc1ebfefa67d2f93a5942d14fd477ef",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-stage-c-exact-contract.json",
@@ -74,5 +74,115 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedNonlinearInequalityTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 41,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:04",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 23,
+    "applied": [
+      {
+        "id": "GINTRO",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GEX1",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG1A",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG1B",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG2A",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GEX3",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG3",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GEX5",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG5A",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG5B",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G1",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G2",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G3",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G4",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G11",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G22",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G24",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G41",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "LABACT1",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GREVEX",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GREV46",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GTEST26",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GTEST27",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 77,
+    "oldCanonicalBodySha256": "79ecfc73cb278c1f20874d4936eb507d8192aef388598d9ab4c2997458366fa5",
+    "newCanonicalBodySha256": "f24c5ceaed1bbb6c6fa6b4ee9ff2c134edc1ebfefa67d2f93a5942d14fd477ef",
+    "hashDefinition": "nativeLesson",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
   }
 }
