@@ -58,7 +58,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-090-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-090-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-090-source-evidence.md",
-    "canonicalBodySha256": "7e8dffa00433f03ee63fac3c5bb4a51e7630f18111edda2ec0eaf4143466b939",
+    "canonicalBodySha256": "05360fa53db5c724db1c0a9046401d244df7cc88a78b69edbf34ff97c7c107c8",
     "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson090SourceContractsTests.cs"
@@ -66,5 +66,37 @@
   },
   "startUtc": "2026-12-05T22:26:26.476792+00:00",
   "endUtc": "2026-12-05T22:26:26.559711+00:00",
-  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:01",
+    "stage": "D.4",
+    "count": 140,
+    "rubricCount": 140,
+    "answerChanges": [
+      {
+        "id": "Q19",
+        "oldAnswer": "الناتج (38.766,22.943)؛ المقدار 45.047؛ الاتجاه 30.618°.",
+        "answer": "الناتج (38.766,22.943)؛ المقدار 45.046؛ الاتجاه 30.618°."
+      },
+      {
+        "id": "Q24",
+        "oldAnswer": "الناتج (14.833,19.670)؛ المقدار 24.635؛ الاتجاه 52.980°.",
+        "answer": "الناتج (14.833,19.670)؛ المقدار 24.636؛ الاتجاه 52.980°."
+      },
+      {
+        "id": "Q26",
+        "oldAnswer": "الناتج (7.500,3.190)؛ المقدار 8.150؛ الاتجاه 23.044°.",
+        "answer": "الناتج (7.500,3.190)؛ المقدار 8.150؛ الاتجاه 23.042°."
+      }
+    ],
+    "oldHash": "7e8dffa00433f03ee63fac3c5bb4a51e7630f18111edda2ec0eaf4143466b939",
+    "recorded": "7e8dffa00433f03ee63fac3c5bb4a51e7630f18111edda2ec0eaf4143466b939",
+    "newHash": "05360fa53db5c724db1c0a9046401d244df7cc88a78b69edbf34ff97c7c107c8",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "PREPARED_NOT_APPLIED",
+    "note": "Three rounded-component answers use values displayed in prompt; visual geometry unchanged, three cooldown draft IDs mapped explicitly."
+  }
 }

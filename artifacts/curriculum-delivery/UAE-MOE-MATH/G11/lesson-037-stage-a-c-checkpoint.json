@@ -29,7 +29,7 @@
     "parentCommit": "8f7024e3e250b4fc0b81f1d78617fb7c3009b97d",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l05-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "d6566d4cb3932e63e0b9fa5f30eb607a8e132ca8b0bba057f38887f88871d47b",
+    "canonicalBodySha256": "aab52695c95671e795232c17f692c17c6da6cb7fd797eda052484cd58138dec4",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-stage-c-exact-contract.json",
@@ -74,5 +74,22 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalEquationInequalityTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "scope": "D.4 shared Rich V2 strict worked-example validation; PREPARED_NOT_APPLIED",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "previousRun": 48173572949,
+    "repairedExamples": 74,
+    "reusedPrior": 8,
+    "newDerivations": 66,
+    "nativeWorkedExamplesChecked": 163,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "previousCanonicalBodySha256": "d6566d4cb3932e63e0b9fa5f30eb607a8e132ca8b0bba057f38887f88871d47b",
+    "canonicalBodySha256": "aab52695c95671e795232c17f692c17c6da6cb7fd797eda052484cd58138dec4",
+    "hashAlgorithm": "SHA256 UTF-8 compact JSON.stringify(native.Lessons[0])",
+    "sourceDenominatorChanged": false
   }
 }

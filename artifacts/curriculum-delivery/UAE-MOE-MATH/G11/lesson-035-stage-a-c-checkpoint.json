@@ -27,7 +27,7 @@
     "parentCommit": "fff53d8c23851dce3d15cca9b6edb3b480a9f471",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json",
     "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
-    "canonicalBodySha256": "9e7fc824708994ebc6d76d176a79737d2ea72e24c924911d8ac96fed3b6ae84e",
+    "canonicalBodySha256": "134e8a3da384591b7206406488a85c219b13e8e5962c32ea0fdce7250da9560e",
     "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-035-source-elements.json",
     "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-035-content-draft.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-035-stage-c-exact-contract.json",
@@ -66,5 +66,20 @@
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalOperationsTests.cs"
     ],
     "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "scope": "D.4 shared Rich V2 strict worked-example validation; PREPARED_NOT_APPLIED",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "previousRun": 48173572949,
+    "repairedExamples": 87,
+    "nativeWorkedExamplesChecked": 114,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "previousCanonicalBodySha256": "9e7fc824708994ebc6d76d176a79737d2ea72e24c924911d8ac96fed3b6ae84e",
+    "canonicalBodySha256": "134e8a3da384591b7206406488a85c219b13e8e5962c32ea0fdce7250da9560e",
+    "hashAlgorithm": "SHA256 UTF-8 compact JSON.stringify(native.Lessons[0])",
+    "sourceDenominatorChanged": false
   }
 }
