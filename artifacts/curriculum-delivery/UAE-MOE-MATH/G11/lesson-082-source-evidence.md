@@ -7,3 +7,7 @@ Direct visual inspection of local M2 Arabic student book, PDF 4–10 (printed 33
 - No existing V2 content, mapping or native file; existing structured exact engine extended for Arabic signed two-axis features and context. Existing English-only Grade12 focus item not reused as Arabic learner-facing content.
 
 87 source parent locations; 87 scoped actions; 9 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+## D.4 consolidated derivation remediation
+
+37 explicit mathematical derivations synchronized across native, canonical and draft content; parabolic and circular conic geometry and algebra derivations reconciled with original question data. Canonical SHA256 209471a6f7caf982f8f4f1e0a8b34ea318a51e91f1e201b16087ddcb5f038d7e. Patch blob 1ee799fbe63721c951624fb2def1229947189ec0. Source counts, questions, answers and visuals unchanged; runtime impact retest required. No D acceptance or release.
