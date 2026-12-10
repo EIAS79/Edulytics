@@ -7,13 +7,17 @@
       "groupId": "E1",
       "expected": "65536",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 4×(4)^7."
+        "a_1=4، r=4؛ من الرتبة 1 إلى 8 توجد 7 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_8=4×(4)^7.",
+        "قيمة القوة 16384؛ إذن a_8=4×(16384)=65536."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 4×(4)^7.",
+        "a_1=4، r=4؛ من الرتبة 1 إلى 8 توجد 7 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_8=4×(4)^7.",
+        "قيمة القوة 16384؛ إذن a_8=4×(16384)=65536.",
         "النتيجة المطلوبة: 65536"
       ],
       "scope": "LESSON"
@@ -22,13 +26,17 @@
       "groupId": "G1",
       "expected": "19683",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 3×(3)^8."
+        "a_1=3، r=3؛ من الرتبة 1 إلى 9 توجد 8 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_9=3×(3)^8.",
+        "قيمة القوة 6561؛ إذن a_9=3×(6561)=19683."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 3×(3)^8.",
+        "a_1=3، r=3؛ من الرتبة 1 إلى 9 توجد 8 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_9=3×(3)^8.",
+        "قيمة القوة 6561؛ إذن a_9=3×(6561)=19683.",
         "النتيجة المطلوبة: 19683"
       ],
       "scope": "LESSON"
@@ -37,13 +45,17 @@
       "groupId": "E2a",
       "expected": "aₙ=(3/4)(4)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=3/4؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=3/4؛ بقسمة الحد الثاني على الأول نحصل على r=4.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(3/4)(4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=3/4؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=3/4؛ بقسمة الحد الثاني على الأول نحصل على r=4.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(3/4)(4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(3/4)(4)^(n−1)"
       ],
       "scope": "LESSON"
@@ -52,13 +64,17 @@
       "groupId": "E2b",
       "expected": "aₙ=(7/125)(5)^(n−1)",
       "steps": [
-        "استعمل a₁=a4/r^(k−1)=7/125؛ ثم aₙ=a₁r^(n−1)."
+        "a_4=7 وr=5؛ a₁=a_4/r^(4-1)=7/(125)=7/125.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(7/125)(5)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a4/r^(k−1)=7/125؛ ثم aₙ=a₁r^(n−1).",
+        "a_4=7 وr=5؛ a₁=a_4/r^(4-1)=7/(125)=7/125.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(7/125)(5)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4.",
         "النتيجة المطلوبة: aₙ=(7/125)(5)^(n−1)"
       ],
       "scope": "LESSON"
@@ -67,13 +83,17 @@
       "groupId": "G2A",
       "expected": "aₙ=(-1/4)(-6)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=-1/4؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=-1/4؛ بقسمة الحد الثاني على الأول نحصل على r=-6.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-1/4)(-6)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=-1/4؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=-1/4؛ بقسمة الحد الثاني على الأول نحصل على r=-6.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-1/4)(-6)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(-1/4)(-6)^(n−1)"
       ],
       "scope": "LESSON"
@@ -82,13 +102,17 @@
       "groupId": "G2B",
       "expected": "aₙ=(1)(5)^(n−1)",
       "steps": [
-        "استعمل a₁=a3/r^(k−1)=1؛ ثم aₙ=a₁r^(n−1)."
+        "a_3=25 وr=5؛ a₁=a_3/r^(3-1)=25/(25)=1.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(1)(5)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a3/r^(k−1)=1؛ ثم aₙ=a₁r^(n−1).",
+        "a_3=25 وr=5؛ a₁=a_3/r^(3-1)=25/(25)=1.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(1)(5)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=3.",
         "النتيجة المطلوبة: aₙ=(1)(5)^(n−1)"
       ],
       "scope": "LESSON"
@@ -97,15 +121,19 @@
       "groupId": "E3",
       "expected": "12، 48، 192 أو -12، 48، -192",
       "steps": [
-        "r^4=256؛ النسب الحقيقية الممكنة: 4، -4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256.",
+        "الجذور الحقيقية: 4، -4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4: نضرب 3 تباعاً في النسبة فنحصل على 12، 48، 192 ثم الطرف 768.",
+        "عند r=-4: نضرب 3 تباعاً في النسبة فنحصل على -12، 48، -192 ثم الطرف 768."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
       "sourceSpecificCriteriaAr": [
-        "r^4=256؛ النسب الحقيقية الممكنة: 4، -4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256.",
+        "الجذور الحقيقية: 4، -4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4: نضرب 3 تباعاً في النسبة فنحصل على 12، 48، 192 ثم الطرف 768.",
+        "عند r=-4: نضرب 3 تباعاً في النسبة فنحصل على -12، 48، -192 ثم الطرف 768.",
         "النتيجة المطلوبة: 12، 48، 192 أو -12، 48، -192"
       ],
       "scope": "LESSON"
@@ -114,15 +142,17 @@
       "groupId": "G3",
       "expected": "3/2، 9/2، 27/2، 81/2",
       "steps": [
-        "r^5=243؛ النسب الحقيقية الممكنة: 3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 4 أوساط؛ لذلك a₁r^5=a_6، أي r^5=243.",
+        "الجذور الحقيقية: 3؛ الأس فردي فيعطي جذراً حقيقياً واحداً.",
+        "عند r=3: نضرب 1/2 تباعاً في النسبة فنحصل على 3/2، 9/2، 27/2، 81/2 ثم الطرف 243/2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
       "sourceSpecificCriteriaAr": [
-        "r^5=243؛ النسب الحقيقية الممكنة: 3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 4 أوساط؛ لذلك a₁r^5=a_6، أي r^5=243.",
+        "الجذور الحقيقية: 3؛ الأس فردي فيعطي جذراً حقيقياً واحداً.",
+        "عند r=3: نضرب 1/2 تباعاً في النسبة فنحصل على 3/2، 9/2، 27/2، 81/2 ثم الطرف 243/2.",
         "النتيجة المطلوبة: 3/2، 9/2، 27/2، 81/2"
       ],
       "scope": "LESSON"
@@ -131,15 +161,17 @@
       "groupId": "E4",
       "expected": "87380",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع 4؛ الأخير 65536.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها 4 وآخرها 65536، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 4×(1−(4)^8)/(1−(4)).",
+        "(4)^8=65536؛ بتبسيط الكسور نحصل على Sₙ=87380."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع 4؛ الأخير 65536.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها 4 وآخرها 65536، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 4×(1−(4)^8)/(1−(4)).",
+        "(4)^8=65536؛ بتبسيط الكسور نحصل على Sₙ=87380.",
         "النتيجة المطلوبة: 87380"
       ],
       "scope": "LESSON"
@@ -148,15 +180,17 @@
       "groupId": "G4A",
       "expected": "29523",
       "steps": [
-        "عدد الحدود 9؛ الأول في المجموع 3؛ الأخير 19683.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 9 حدود؛ أولها 3 وآخرها 19683، والنسبة r=3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 3×(1−(3)^9)/(1−(3)).",
+        "(3)^9=19683؛ بتبسيط الكسور نحصل على Sₙ=29523."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 9؛ الأول في المجموع 3؛ الأخير 19683.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 9 حدود؛ أولها 3 وآخرها 19683، والنسبة r=3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 3×(1−(3)^9)/(1−(3)).",
+        "(3)^9=19683؛ بتبسيط الكسور نحصل على Sₙ=29523.",
         "النتيجة المطلوبة: 29523"
       ],
       "scope": "LESSON"
@@ -165,15 +199,17 @@
       "groupId": "G4B",
       "expected": "3100",
       "steps": [
-        "عدد الحدود 5؛ الأول في المجموع 1600؛ الأخير 100.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 5 حدود؛ أولها 1600 وآخرها 100، والنسبة r=1/2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 1600×(1−(1/2)^5)/(1−(1/2)).",
+        "(1/2)^5=1/32؛ بتبسيط الكسور نحصل على Sₙ=3100."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 5؛ الأول في المجموع 1600؛ الأخير 100.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 5 حدود؛ أولها 1600 وآخرها 100، والنسبة r=1/2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 1600×(1−(1/2)^5)/(1−(1/2)).",
+        "(1/2)^5=1/32؛ بتبسيط الكسور نحصل على Sₙ=3100.",
         "النتيجة المطلوبة: 3100"
       ],
       "scope": "LESSON"
@@ -182,15 +218,17 @@
       "groupId": "E5",
       "expected": "3060",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع 12؛ الأخير 1536.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها 12 وآخرها 1536، والنسبة r=2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 12×(1−(2)^8)/(1−(2)).",
+        "(2)^8=256؛ بتبسيط الكسور نحصل على Sₙ=3060."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع 12؛ الأخير 1536.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها 12 وآخرها 1536، والنسبة r=2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 12×(1−(2)^8)/(1−(2)).",
+        "(2)^8=256؛ بتبسيط الكسور نحصل على Sₙ=3060.",
         "النتيجة المطلوبة: 3060"
       ],
       "scope": "LESSON"
@@ -199,15 +237,17 @@
       "groupId": "G5A",
       "expected": "29520",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع 9؛ الأخير 19683.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها 9 وآخرها 19683، والنسبة r=3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 9×(1−(3)^8)/(1−(3)).",
+        "(3)^8=6561؛ بتبسيط الكسور نحصل على Sₙ=29520."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع 9؛ الأخير 19683.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها 9 وآخرها 19683، والنسبة r=3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 9×(1−(3)^8)/(1−(3)).",
+        "(3)^8=6561؛ بتبسيط الكسور نحصل على Sₙ=29520.",
         "النتيجة المطلوبة: 29520"
       ],
       "scope": "LESSON"
@@ -216,15 +256,17 @@
       "groupId": "G5B",
       "expected": "16383",
       "steps": [
-        "عدد الحدود 7؛ الأول في المجموع 3؛ الأخير 12288.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 7 حدود؛ أولها 3 وآخرها 12288، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 3×(1−(4)^7)/(1−(4)).",
+        "(4)^7=16384؛ بتبسيط الكسور نحصل على Sₙ=16383."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 7؛ الأول في المجموع 3؛ الأخير 12288.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 7 حدود؛ أولها 3 وآخرها 12288، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 3×(1−(4)^7)/(1−(4)).",
+        "(4)^7=16384؛ بتبسيط الكسور نحصل على Sₙ=16383.",
         "النتيجة المطلوبة: 16383"
       ],
       "scope": "LESSON"
@@ -267,13 +309,17 @@
       "groupId": "Q1",
       "expected": "512",
       "steps": [
-        "الجيل الأول 2؛ الجيل التاسع 2⁹."
+        "الجيل الأول يحتوي موقعين؛ كل موقع في الجيل يولد موقعين في الجيل التالي.",
+        "عدد المواقع في الجيل n هو 2^n لأن كل انتقال يضاعف العدد.",
+        "في الجيل التاسع 2⁹=512 موقعاً، في نموذج دون تكرار الأسلاف."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
       "sourceSpecificCriteriaAr": [
-        "الجيل الأول 2؛ الجيل التاسع 2⁹.",
+        "الجيل الأول يحتوي موقعين؛ كل موقع في الجيل يولد موقعين في الجيل التالي.",
+        "عدد المواقع في الجيل n هو 2^n لأن كل انتقال يضاعف العدد.",
+        "في الجيل التاسع 2⁹=512 موقعاً، في نموذج دون تكرار الأسلاف.",
         "النتيجة المطلوبة: 512"
       ],
       "scope": "LESSON"
@@ -282,13 +328,17 @@
       "groupId": "Q2",
       "expected": "aₙ=(3)(2)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=3؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=3؛ بقسمة الحد الثاني على الأول نحصل على r=2.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(3)(2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=3؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=3؛ بقسمة الحد الثاني على الأول نحصل على r=2.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(3)(2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(3)(2)^(n−1)"
       ],
       "scope": "LESSON"
@@ -297,13 +347,17 @@
       "groupId": "Q3",
       "expected": "aₙ=(24)(1/3)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=24؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=24؛ بقسمة الحد الثاني على الأول نحصل على r=1/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(24)(1/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=24؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=24؛ بقسمة الحد الثاني على الأول نحصل على r=1/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(24)(1/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(24)(1/3)^(n−1)"
       ],
       "scope": "LESSON"
@@ -312,13 +366,17 @@
       "groupId": "Q4",
       "expected": "aₙ=(-5)(-4)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=-5؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=-5؛ بقسمة الحد الثاني على الأول نحصل على r=-4.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-5)(-4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=-5؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=-5؛ بقسمة الحد الثاني على الأول نحصل على r=-4.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-5)(-4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(-5)(-4)^(n−1)"
       ],
       "scope": "LESSON"
@@ -327,13 +385,17 @@
       "groupId": "Q5",
       "expected": "aₙ=(5/3)(3)^(n−1)",
       "steps": [
-        "استعمل a₁=a2/r^(k−1)=5/3؛ ثم aₙ=a₁r^(n−1)."
+        "a_2=5 وr=3؛ a₁=a_2/r^(2-1)=5/(3)=5/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(5/3)(3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a2/r^(k−1)=5/3؛ ثم aₙ=a₁r^(n−1).",
+        "a_2=5 وr=3؛ a₁=a_2/r^(2-1)=5/(3)=5/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(5/3)(3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=2.",
         "النتيجة المطلوبة: aₙ=(5/3)(3)^(n−1)"
       ],
       "scope": "LESSON"
@@ -342,13 +404,17 @@
       "groupId": "Q6",
       "expected": "aₙ=(256/243)(3/4)^(n−1)",
       "steps": [
-        "استعمل a₁=a6/r^(k−1)=256/243؛ ثم aₙ=a₁r^(n−1)."
+        "a_6=1/4 وr=3/4؛ a₁=a_6/r^(6-1)=1/4/(243/1024)=256/243.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(256/243)(3/4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a6/r^(k−1)=256/243؛ ثم aₙ=a₁r^(n−1).",
+        "a_6=1/4 وr=3/4؛ a₁=a_6/r^(6-1)=1/4/(243/1024)=256/243.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(256/243)(3/4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=6.",
         "النتيجة المطلوبة: aₙ=(256/243)(3/4)^(n−1)"
       ],
       "scope": "LESSON"
@@ -357,13 +423,17 @@
       "groupId": "Q7",
       "expected": "aₙ=(12)(-7)^(n−1)",
       "steps": [
-        "استعمل a₁=a2/r^(k−1)=12؛ ثم aₙ=a₁r^(n−1)."
+        "a_2=-84 وr=-7؛ a₁=a_2/r^(2-1)=-84/(-7)=12.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(12)(-7)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a2/r^(k−1)=12؛ ثم aₙ=a₁r^(n−1).",
+        "a_2=-84 وr=-7؛ a₁=a_2/r^(2-1)=-84/(-7)=12.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(12)(-7)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=2.",
         "النتيجة المطلوبة: aₙ=(12)(-7)^(n−1)"
       ],
       "scope": "LESSON"
@@ -372,15 +442,19 @@
       "groupId": "Q8",
       "expected": "2، 8، 32 أو -2، 8، -32",
       "steps": [
-        "r^4=256؛ النسب الحقيقية الممكنة: 4، -4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256.",
+        "الجذور الحقيقية: 4، -4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4: نضرب 1/2 تباعاً في النسبة فنحصل على 2، 8، 32 ثم الطرف 128.",
+        "عند r=-4: نضرب 1/2 تباعاً في النسبة فنحصل على -2، 8، -32 ثم الطرف 128."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23",
       "sourceSpecificCriteriaAr": [
-        "r^4=256؛ النسب الحقيقية الممكنة: 4، -4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256.",
+        "الجذور الحقيقية: 4، -4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4: نضرب 1/2 تباعاً في النسبة فنحصل على 2، 8، 32 ثم الطرف 128.",
+        "عند r=-4: نضرب 1/2 تباعاً في النسبة فنحصل على -2، 8، -32 ثم الطرف 128.",
         "النتيجة المطلوبة: 2، 8، 32 أو -2، 8، -32"
       ],
       "scope": "LESSON"
@@ -389,15 +463,19 @@
       "groupId": "Q9",
       "expected": "4/5، 16/5، 64/5 أو -4/5، 16/5، -64/5",
       "steps": [
-        "r^4=256؛ النسب الحقيقية الممكنة: 4، -4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256.",
+        "الجذور الحقيقية: 4، -4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4: نضرب 1/5 تباعاً في النسبة فنحصل على 4/5، 16/5، 64/5 ثم الطرف 256/5.",
+        "عند r=-4: نضرب 1/5 تباعاً في النسبة فنحصل على -4/5، 16/5، -64/5 ثم الطرف 256/5."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24",
       "sourceSpecificCriteriaAr": [
-        "r^4=256؛ النسب الحقيقية الممكنة: 4، -4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256.",
+        "الجذور الحقيقية: 4، -4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4: نضرب 1/5 تباعاً في النسبة فنحصل على 4/5، 16/5، 64/5 ثم الطرف 256/5.",
+        "عند r=-4: نضرب 1/5 تباعاً في النسبة فنحصل على -4/5، 16/5، -64/5 ثم الطرف 256/5.",
         "النتيجة المطلوبة: 4/5، 16/5، 64/5 أو -4/5، 16/5، -64/5"
       ],
       "scope": "LESSON"
@@ -406,13 +484,17 @@
       "groupId": "Q10",
       "expected": "511",
       "steps": [
-        "S₉=1(2⁹−1)/(2−1)."
+        "الحد الأول 1 والنسبة 2 وعدد الصفوف 9.",
+        "S₉=1(2⁹−1)/(2−1).",
+        "2⁹=512؛ إذن S₉=511 قطعة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
       "sourceSpecificCriteriaAr": [
+        "الحد الأول 1 والنسبة 2 وعدد الصفوف 9.",
         "S₉=1(2⁹−1)/(2−1).",
+        "2⁹=512؛ إذن S₉=511 قطعة.",
         "النتيجة المطلوبة: 511"
       ],
       "scope": "LESSON"
@@ -421,15 +503,17 @@
       "groupId": "Q11",
       "expected": "2730",
       "steps": [
-        "عدد الحدود 6؛ الأول في المجموع 2؛ الأخير 2048.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 6 حدود؛ أولها 2 وآخرها 2048، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 2×(1−(4)^6)/(1−(4)).",
+        "(4)^6=4096؛ بتبسيط الكسور نحصل على Sₙ=2730."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 6؛ الأول في المجموع 2؛ الأخير 2048.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 6 حدود؛ أولها 2 وآخرها 2048، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 2×(1−(4)^6)/(1−(4)).",
+        "(4)^6=4096؛ بتبسيط الكسور نحصل على Sₙ=2730.",
         "النتيجة المطلوبة: 2730"
       ],
       "scope": "LESSON"
@@ -438,15 +522,17 @@
       "groupId": "Q12",
       "expected": "1275/128",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع 5؛ الأخير 5/128.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها 5 وآخرها 5/128، والنسبة r=1/2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 5×(1−(1/2)^8)/(1−(1/2)).",
+        "(1/2)^8=1/256؛ بتبسيط الكسور نحصل على Sₙ=1275/128."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع 5؛ الأخير 5/128.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها 5 وآخرها 5/128، والنسبة r=1/2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 5×(1−(1/2)^8)/(1−(1/2)).",
+        "(1/2)^8=1/256؛ بتبسيط الكسور نحصل على Sₙ=1275/128.",
         "النتيجة المطلوبة: 1275/128"
       ],
       "scope": "LESSON"
@@ -489,15 +575,17 @@
       "groupId": "Q15",
       "expected": "480",
       "steps": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات."
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(1/2))×(3825/4)=3825/8؛ aₙr=15/4×(1/2)=15/8.",
+        "a₁=3825/8+(15/8)=480."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
       "sourceSpecificCriteriaAr": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات.",
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(1/2))×(3825/4)=3825/8؛ aₙr=15/4×(1/2)=15/8.",
+        "a₁=3825/8+(15/8)=480.",
         "النتيجة المطلوبة: 480"
       ],
       "scope": "LESSON"
@@ -506,15 +594,17 @@
       "groupId": "Q16",
       "expected": "54",
       "steps": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات."
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(1/3))×(728/9)=1456/27؛ aₙr=2/9×(1/3)=2/27.",
+        "a₁=1456/27+(2/27)=54."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
       "sourceSpecificCriteriaAr": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات.",
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(1/3))×(728/9)=1456/27؛ aₙr=2/9×(1/3)=2/27.",
+        "a₁=1456/27+(2/27)=54.",
         "النتيجة المطلوبة: 54"
       ],
       "scope": "LESSON"
@@ -523,13 +613,17 @@
       "groupId": "Q17",
       "expected": "124 cm",
       "steps": [
-        "4+8+16+32+64."
+        "الزيادة الأولى 4 cm والنسبة 2.",
+        "الزيادات الخمس 4،8،16،32،64 cm.",
+        "مجموعها 4(2⁵−1)/(2−1)=124 cm."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
       "sourceSpecificCriteriaAr": [
-        "4+8+16+32+64.",
+        "الزيادة الأولى 4 cm والنسبة 2.",
+        "الزيادات الخمس 4،8،16،32،64 cm.",
+        "مجموعها 4(2⁵−1)/(2−1)=124 cm.",
         "النتيجة المطلوبة: 124 cm"
       ],
       "scope": "LESSON"
@@ -538,13 +632,17 @@
       "groupId": "Q18",
       "expected": "1/2",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 2048×(1/4)^6."
+        "a_1=2048، r=1/4؛ من الرتبة 1 إلى 7 توجد 6 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_7=2048×(1/4)^6.",
+        "قيمة القوة 1/4096؛ إذن a_7=2048×(1/4096)=1/2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 2048×(1/4)^6.",
+        "a_1=2048، r=1/4؛ من الرتبة 1 إلى 7 توجد 6 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_7=2048×(1/4)^6.",
+        "قيمة القوة 1/4096؛ إذن a_7=2048×(1/4096)=1/2.",
         "النتيجة المطلوبة: 1/2"
       ],
       "scope": "LESSON"
@@ -553,13 +651,17 @@
       "groupId": "Q19",
       "expected": "20",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 640×(1/2)^5."
+        "a_1=640، r=1/2؛ من الرتبة 1 إلى 6 توجد 5 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_6=640×(1/2)^5.",
+        "قيمة القوة 1/32؛ إذن a_6=640×(1/32)=20."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 640×(1/2)^5.",
+        "a_1=640، r=1/2؛ من الرتبة 1 إلى 6 توجد 5 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_6=640×(1/2)^5.",
+        "قيمة القوة 1/32؛ إذن a_6=640×(1/32)=20.",
         "النتيجة المطلوبة: 20"
       ],
       "scope": "LESSON"
@@ -568,13 +670,17 @@
       "groupId": "Q20",
       "expected": "243",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 1/3×(3)^6."
+        "a_1=1/3، r=3؛ من الرتبة 1 إلى 7 توجد 6 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_7=1/3×(3)^6.",
+        "قيمة القوة 729؛ إذن a_7=1/3×(729)=243."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 1/3×(3)^6.",
+        "a_1=1/3، r=3؛ من الرتبة 1 إلى 7 توجد 6 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_7=1/3×(3)^6.",
+        "قيمة القوة 729؛ إذن a_7=1/3×(729)=243.",
         "النتيجة المطلوبة: 243"
       ],
       "scope": "LESSON"
@@ -583,13 +689,17 @@
       "groupId": "Q21",
       "expected": "640",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض -5×(-2)^7."
+        "a_1=-5، r=-2؛ من الرتبة 1 إلى 8 توجد 7 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_8=-5×(-2)^7.",
+        "قيمة القوة -128؛ إذن a_8=-5×(-128)=640."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض -5×(-2)^7.",
+        "a_1=-5، r=-2؛ من الرتبة 1 إلى 8 توجد 7 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_8=-5×(-2)^7.",
+        "قيمة القوة -128؛ إذن a_8=-5×(-128)=640.",
         "النتيجة المطلوبة: 640"
       ],
       "scope": "LESSON"
@@ -598,13 +708,17 @@
       "groupId": "Q22",
       "expected": "25600",
       "steps": [
-        "21/3=7 فترات؛ 200×2⁷."
+        "المدة 21 دقيقة، والفترة 3 دقائق؛ عدد فترات النمو 21/3=7.",
+        "تتضاعف القيمة 7 مرات بدءاً من 200؛ N=200×2⁷.",
+        "2⁷=128؛ N=25600 خلية في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
       "sourceSpecificCriteriaAr": [
-        "21/3=7 فترات؛ 200×2⁷.",
+        "المدة 21 دقيقة، والفترة 3 دقائق؛ عدد فترات النمو 21/3=7.",
+        "تتضاعف القيمة 7 مرات بدءاً من 200؛ N=200×2⁷.",
+        "2⁷=128؛ N=25600 خلية في النموذج.",
         "النتيجة المطلوبة: 25600"
       ],
       "scope": "LESSON"
@@ -613,13 +727,17 @@
       "groupId": "Q23",
       "expected": "aₙ=(-4)(-2)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=-4؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=-4؛ بقسمة الحد الثاني على الأول نحصل على r=-2.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-4)(-2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=-4؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=-4؛ بقسمة الحد الثاني على الأول نحصل على r=-2.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-4)(-2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(-4)(-2)^(n−1)"
       ],
       "scope": "LESSON"
@@ -628,13 +746,17 @@
       "groupId": "Q24",
       "expected": "aₙ=(243)(-1/3)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=243؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=243؛ بقسمة الحد الثاني على الأول نحصل على r=-1/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(243)(-1/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=243؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=243؛ بقسمة الحد الثاني على الأول نحصل على r=-1/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(243)(-1/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(243)(-1/3)^(n−1)"
       ],
       "scope": "LESSON"
@@ -643,13 +765,17 @@
       "groupId": "Q25",
       "expected": "aₙ=(-2)(-1)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=-2؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=-2؛ بقسمة الحد الثاني على الأول نحصل على r=-1.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-2)(-1)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=-2؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=-2؛ بقسمة الحد الثاني على الأول نحصل على r=-1.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-2)(-1)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(-2)(-1)^(n−1)"
       ],
       "scope": "LESSON"
@@ -658,13 +784,17 @@
       "groupId": "Q26",
       "expected": "aₙ=(1/4)(2/3)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=1/4؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=1/4؛ بقسمة الحد الثاني على الأول نحصل على r=2/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(1/4)(2/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=1/4؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=1/4؛ بقسمة الحد الثاني على الأول نحصل على r=2/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(1/4)(2/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(1/4)(2/3)^(n−1)"
       ],
       "scope": "LESSON"
@@ -673,13 +803,17 @@
       "groupId": "Q27",
       "expected": "aₙ=(16)(1/4)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=16؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=16؛ بقسمة الحد الثاني على الأول نحصل على r=1/4.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(16)(1/4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=16؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=16؛ بقسمة الحد الثاني على الأول نحصل على r=1/4.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(16)(1/4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(16)(1/4)^(n−1)"
       ],
       "scope": "LESSON"
@@ -688,13 +822,17 @@
       "groupId": "Q28",
       "expected": "aₙ=(15)(-4/3)^(n−1)",
       "steps": [
-        "استعمل a₁=a1/r^(k−1)=15؛ ثم aₙ=a₁r^(n−1)."
+        "a₁=15؛ بقسمة الحد الثاني على الأول نحصل على r=-4/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(15)(-4/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a1/r^(k−1)=15؛ ثم aₙ=a₁r^(n−1).",
+        "a₁=15؛ بقسمة الحد الثاني على الأول نحصل على r=-4/3.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(15)(-4/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=1.",
         "النتيجة المطلوبة: aₙ=(15)(-4/3)^(n−1)"
       ],
       "scope": "LESSON"
@@ -703,13 +841,17 @@
       "groupId": "Q29",
       "expected": "aₙ=(9)(2)^(n−1)",
       "steps": [
-        "استعمل a₁=a3/r^(k−1)=9؛ ثم aₙ=a₁r^(n−1)."
+        "a_3=36 وr=2؛ a₁=a_3/r^(3-1)=36/(4)=9.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(9)(2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a3/r^(k−1)=9؛ ثم aₙ=a₁r^(n−1).",
+        "a_3=36 وr=2؛ a₁=a_3/r^(3-1)=36/(4)=9.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(9)(2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=3.",
         "النتيجة المطلوبة: aₙ=(9)(2)^(n−1)"
       ],
       "scope": "LESSON"
@@ -718,13 +860,17 @@
       "groupId": "Q30",
       "expected": "aₙ=(-80)(1/2)^(n−1)",
       "steps": [
-        "استعمل a₁=a4/r^(k−1)=-80؛ ثم aₙ=a₁r^(n−1)."
+        "a_4=-10 وr=1/2؛ a₁=a_4/r^(4-1)=-10/(1/8)=-80.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-80)(1/2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a4/r^(k−1)=-80؛ ثم aₙ=a₁r^(n−1).",
+        "a_4=-10 وr=1/2؛ a₁=a_4/r^(4-1)=-10/(1/8)=-80.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(-80)(1/2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4.",
         "النتيجة المطلوبة: aₙ=(-80)(1/2)^(n−1)"
       ],
       "scope": "LESSON"
@@ -733,13 +879,17 @@
       "groupId": "Q31",
       "expected": "aₙ=(1/10368)(6)^(n−1)",
       "steps": [
-        "استعمل a₁=a6/r^(k−1)=1/10368؛ ثم aₙ=a₁r^(n−1)."
+        "a_6=3/4 وr=6؛ a₁=a_6/r^(6-1)=3/4/(7776)=1/10368.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(1/10368)(6)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a6/r^(k−1)=1/10368؛ ثم aₙ=a₁r^(n−1).",
+        "a_6=3/4 وr=6؛ a₁=a_6/r^(6-1)=3/4/(7776)=1/10368.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(1/10368)(6)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=6.",
         "النتيجة المطلوبة: aₙ=(1/10368)(6)^(n−1)"
       ],
       "scope": "LESSON"
@@ -748,13 +898,17 @@
       "groupId": "Q32",
       "expected": "aₙ=(48)(1/2)^(n−1)",
       "steps": [
-        "استعمل a₁=a3/r^(k−1)=48؛ ثم aₙ=a₁r^(n−1)."
+        "a_3=12 وr=1/2؛ a₁=a_3/r^(3-1)=12/(1/4)=48.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(48)(1/2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a3/r^(k−1)=48؛ ثم aₙ=a₁r^(n−1).",
+        "a_3=12 وr=1/2؛ a₁=a_3/r^(3-1)=12/(1/4)=48.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(48)(1/2)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=3.",
         "النتيجة المطلوبة: aₙ=(48)(1/2)^(n−1)"
       ],
       "scope": "LESSON"
@@ -763,13 +917,17 @@
       "groupId": "Q33",
       "expected": "aₙ=(486)(1/3)^(n−1)",
       "steps": [
-        "استعمل a₁=a4/r^(k−1)=486؛ ثم aₙ=a₁r^(n−1)."
+        "a_4=18 وr=1/3؛ a₁=a_4/r^(4-1)=18/(1/27)=486.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(486)(1/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a4/r^(k−1)=486؛ ثم aₙ=a₁r^(n−1).",
+        "a_4=18 وr=1/3؛ a₁=a_4/r^(4-1)=18/(1/27)=486.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(486)(1/3)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4.",
         "النتيجة المطلوبة: aₙ=(486)(1/3)^(n−1)"
       ],
       "scope": "LESSON"
@@ -778,13 +936,17 @@
       "groupId": "Q34",
       "expected": "aₙ=(3/2)(4)^(n−1)",
       "steps": [
-        "استعمل a₁=a4/r^(k−1)=3/2؛ ثم aₙ=a₁r^(n−1)."
+        "a_4=96 وr=4؛ a₁=a_4/r^(4-1)=96/(64)=3/2.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(3/2)(4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49",
       "sourceSpecificCriteriaAr": [
-        "استعمل a₁=a4/r^(k−1)=3/2؛ ثم aₙ=a₁r^(n−1).",
+        "a_4=96 وr=4؛ a₁=a_4/r^(4-1)=96/(64)=3/2.",
+        "من الحد الأول إلى الحد n نضرب في r عدد n−1 من المرات.",
+        "aₙ=(3/2)(4)^(n−1)؛ هذه الصيغة تعطي الحد المعطى عند n=4.",
         "النتيجة المطلوبة: aₙ=(3/2)(4)^(n−1)"
       ],
       "scope": "LESSON"
@@ -793,15 +955,19 @@
       "groupId": "Q35",
       "expected": "216، 72، 24 أو -216، 72، -24",
       "steps": [
-        "r^4=1/81؛ النسب الحقيقية الممكنة: 1/3، -1/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=1/81.",
+        "الجذور الحقيقية: 1/3، -1/3؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=1/3: نضرب 648 تباعاً في النسبة فنحصل على 216، 72، 24 ثم الطرف 8.",
+        "عند r=-1/3: نضرب 648 تباعاً في النسبة فنحصل على -216، 72، -24 ثم الطرف 8."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50",
       "sourceSpecificCriteriaAr": [
-        "r^4=1/81؛ النسب الحقيقية الممكنة: 1/3، -1/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=1/81.",
+        "الجذور الحقيقية: 1/3، -1/3؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=1/3: نضرب 648 تباعاً في النسبة فنحصل على 216، 72، 24 ثم الطرف 8.",
+        "عند r=-1/3: نضرب 648 تباعاً في النسبة فنحصل على -216، 72، -24 ثم الطرف 8.",
         "النتيجة المطلوبة: 216، 72، 24 أو -216، 72، -24"
       ],
       "scope": "LESSON"
@@ -810,15 +976,19 @@
       "groupId": "Q36",
       "expected": "128، 32، 8 أو -128، 32، -8",
       "steps": [
-        "r^4=1/256؛ النسب الحقيقية الممكنة: 1/4، -1/4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=1/256.",
+        "الجذور الحقيقية: 1/4، -1/4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=1/4: نضرب 512 تباعاً في النسبة فنحصل على 128، 32، 8 ثم الطرف 2.",
+        "عند r=-1/4: نضرب 512 تباعاً في النسبة فنحصل على -128، 32، -8 ثم الطرف 2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51",
       "sourceSpecificCriteriaAr": [
-        "r^4=1/256؛ النسب الحقيقية الممكنة: 1/4، -1/4.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=1/256.",
+        "الجذور الحقيقية: 1/4، -1/4؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=1/4: نضرب 512 تباعاً في النسبة فنحصل على 128، 32، 8 ثم الطرف 2.",
+        "عند r=-1/4: نضرب 512 تباعاً في النسبة فنحصل على -128، 32، -8 ثم الطرف 2.",
         "النتيجة المطلوبة: 128، 32، 8 أو -128، 32، -8"
       ],
       "scope": "LESSON"
@@ -827,15 +997,19 @@
       "groupId": "Q37",
       "expected": "5/3، 10/9، 20/27 أو -5/3، 10/9، -20/27",
       "steps": [
-        "r^4=16/81؛ النسب الحقيقية الممكنة: 2/3، -2/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=16/81.",
+        "الجذور الحقيقية: 2/3، -2/3؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=2/3: نضرب 5/2 تباعاً في النسبة فنحصل على 5/3، 10/9، 20/27 ثم الطرف 40/81.",
+        "عند r=-2/3: نضرب 5/2 تباعاً في النسبة فنحصل على -5/3، 10/9، -20/27 ثم الطرف 40/81."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52",
       "sourceSpecificCriteriaAr": [
-        "r^4=16/81؛ النسب الحقيقية الممكنة: 2/3، -2/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=16/81.",
+        "الجذور الحقيقية: 2/3، -2/3؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=2/3: نضرب 5/2 تباعاً في النسبة فنحصل على 5/3، 10/9، 20/27 ثم الطرف 40/81.",
+        "عند r=-2/3: نضرب 5/2 تباعاً في النسبة فنحصل على -5/3، 10/9، -20/27 ثم الطرف 40/81.",
         "النتيجة المطلوبة: 5/3، 10/9، 20/27 أو -5/3، 10/9، -20/27"
       ],
       "scope": "LESSON"
@@ -844,15 +1018,19 @@
       "groupId": "Q38",
       "expected": "27/4، 9، 12 أو -27/4، 9، -12",
       "steps": [
-        "r^4=256/81؛ النسب الحقيقية الممكنة: 4/3، -4/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256/81.",
+        "الجذور الحقيقية: 4/3، -4/3؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4/3: نضرب 81/16 تباعاً في النسبة فنحصل على 27/4، 9، 12 ثم الطرف 16.",
+        "عند r=-4/3: نضرب 81/16 تباعاً في النسبة فنحصل على -27/4، 9، -12 ثم الطرف 16."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
       "sourceSpecificCriteriaAr": [
-        "r^4=256/81؛ النسب الحقيقية الممكنة: 4/3، -4/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=256/81.",
+        "الجذور الحقيقية: 4/3، -4/3؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=4/3: نضرب 81/16 تباعاً في النسبة فنحصل على 27/4، 9، 12 ثم الطرف 16.",
+        "عند r=-4/3: نضرب 81/16 تباعاً في النسبة فنحصل على -27/4، 9، -12 ثم الطرف 16.",
         "النتيجة المطلوبة: 27/4، 9، 12 أو -27/4، 9، -12"
       ],
       "scope": "LESSON"
@@ -861,15 +1039,17 @@
       "groupId": "Q39",
       "expected": "2، 1",
       "steps": [
-        "r^3=1/8؛ النسب الحقيقية الممكنة: 1/2.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 2 أوساط؛ لذلك a₁r^3=a_4، أي r^3=1/8.",
+        "الجذور الحقيقية: 1/2؛ الأس فردي فيعطي جذراً حقيقياً واحداً.",
+        "عند r=1/2: نضرب 4 تباعاً في النسبة فنحصل على 2، 1 ثم الطرف 1/2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54",
       "sourceSpecificCriteriaAr": [
-        "r^3=1/8؛ النسب الحقيقية الممكنة: 1/2.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 2 أوساط؛ لذلك a₁r^3=a_4، أي r^3=1/8.",
+        "الجذور الحقيقية: 1/2؛ الأس فردي فيعطي جذراً حقيقياً واحداً.",
+        "عند r=1/2: نضرب 4 تباعاً في النسبة فنحصل على 2، 1 ثم الطرف 1/2.",
         "النتيجة المطلوبة: 2، 1"
       ],
       "scope": "LESSON"
@@ -878,15 +1058,17 @@
       "groupId": "Q40",
       "expected": "-9، 3",
       "steps": [
-        "r^3=-1/27؛ النسب الحقيقية الممكنة: -1/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 2 أوساط؛ لذلك a₁r^3=a_4، أي r^3=-1/27.",
+        "الجذور الحقيقية: -1/3؛ الأس فردي فيعطي جذراً حقيقياً واحداً.",
+        "عند r=-1/3: نضرب 27 تباعاً في النسبة فنحصل على -9، 3 ثم الطرف -1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55",
       "sourceSpecificCriteriaAr": [
-        "r^3=-1/27؛ النسب الحقيقية الممكنة: -1/3.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 2 أوساط؛ لذلك a₁r^3=a_4، أي r^3=-1/27.",
+        "الجذور الحقيقية: -1/3؛ الأس فردي فيعطي جذراً حقيقياً واحداً.",
+        "عند r=-1/3: نضرب 27 تباعاً في النسبة فنحصل على -9، 3 ثم الطرف -1.",
         "النتيجة المطلوبة: -9، 3"
       ],
       "scope": "LESSON"
@@ -895,13 +1077,17 @@
       "groupId": "Q41",
       "expected": "97.44%",
       "steps": [
-        "المتبقي 0.4⁴=0.0256؛ المزال 1−0.0256."
+        "إذا أزيل 60% من المتبقي، فإن عامل البقاء 1−0.60=0.40.",
+        "بعد أربعة مرورات يبقى 0.4⁴=0.0256 من الكمية الأصلية.",
+        "المزال 1−0.0256=0.9744=97.44%."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56",
       "sourceSpecificCriteriaAr": [
-        "المتبقي 0.4⁴=0.0256؛ المزال 1−0.0256.",
+        "إذا أزيل 60% من المتبقي، فإن عامل البقاء 1−0.60=0.40.",
+        "بعد أربعة مرورات يبقى 0.4⁴=0.0256 من الكمية الأصلية.",
+        "المزال 1−0.0256=0.9744=97.44%.",
         "النتيجة المطلوبة: 97.44%"
       ],
       "scope": "LESSON"
@@ -910,15 +1096,17 @@
       "groupId": "Q42",
       "expected": "3280/81",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع 27؛ الأخير 1/81.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها 27 وآخرها 1/81، والنسبة r=1/3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 27×(1−(1/3)^8)/(1−(1/3)).",
+        "(1/3)^8=1/6561؛ بتبسيط الكسور نحصل على Sₙ=3280/81."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع 27؛ الأخير 1/81.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها 27 وآخرها 1/81، والنسبة r=1/3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 27×(1−(1/3)^8)/(1−(1/3)).",
+        "(1/3)^8=1/6561؛ بتبسيط الكسور نحصل على Sₙ=3280/81.",
         "النتيجة المطلوبة: 3280/81"
       ],
       "scope": "LESSON"
@@ -927,15 +1115,17 @@
       "groupId": "Q43",
       "expected": "511/8",
       "steps": [
-        "عدد الحدود 9؛ الأول في المجموع 32؛ الأخير 1/8.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 9 حدود؛ أولها 32 وآخرها 1/8، والنسبة r=1/2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 32×(1−(1/2)^9)/(1−(1/2)).",
+        "(1/2)^9=1/512؛ بتبسيط الكسور نحصل على Sₙ=511/8."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 9؛ الأول في المجموع 32؛ الأخير 1/8.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 9 حدود؛ أولها 32 وآخرها 1/8، والنسبة r=1/2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 32×(1−(1/2)^9)/(1−(1/2)).",
+        "(1/2)^9=1/512؛ بتبسيط الكسور نحصل على Sₙ=511/8.",
         "النتيجة المطلوبة: 511/8"
       ],
       "scope": "LESSON"
@@ -944,15 +1134,17 @@
       "groupId": "Q44",
       "expected": "354925/512",
       "steps": [
-        "عدد الحدود 7؛ الأول في المجموع 200؛ الأخير 18225/512.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 7 حدود؛ أولها 200 وآخرها 18225/512، والنسبة r=3/4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 200×(1−(3/4)^7)/(1−(3/4)).",
+        "(3/4)^7=2187/16384؛ بتبسيط الكسور نحصل على Sₙ=354925/512."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 7؛ الأول في المجموع 200؛ الأخير 18225/512.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 7 حدود؛ أولها 200 وآخرها 18225/512، والنسبة r=3/4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 200×(1−(3/4)^7)/(1−(3/4)).",
+        "(3/4)^7=2187/16384؛ بتبسيط الكسور نحصل على Sₙ=354925/512.",
         "النتيجة المطلوبة: 354925/512"
       ],
       "scope": "LESSON"
@@ -961,15 +1153,17 @@
       "groupId": "Q45",
       "expected": "5897500/729",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع 300؛ الأخير 1638400/729.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها 300 وآخرها 1638400/729، والنسبة r=4/3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 300×(1−(4/3)^8)/(1−(4/3)).",
+        "(4/3)^8=65536/6561؛ بتبسيط الكسور نحصل على Sₙ=5897500/729."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع 300؛ الأخير 1638400/729.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها 300 وآخرها 1638400/729، والنسبة r=4/3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 300×(1−(4/3)^8)/(1−(4/3)).",
+        "(4/3)^8=65536/6561؛ بتبسيط الكسور نحصل على Sₙ=5897500/729.",
         "النتيجة المطلوبة: 5897500/729"
       ],
       "scope": "LESSON"
@@ -978,13 +1172,17 @@
       "groupId": "Q46",
       "expected": "99.90234375%",
       "steps": [
-        "المتبقي (1/4)⁵؛ المزال 1−المتبقي."
+        "عامل البقاء بعد كل مرور 1−0.75=1/4.",
+        "بعد خمسة مرورات يبقى (1/4)⁵=1/1024.",
+        "المزال 1−1/1024=1023/1024=99.90234375%."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
       "sourceSpecificCriteriaAr": [
-        "المتبقي (1/4)⁵؛ المزال 1−المتبقي.",
+        "عامل البقاء بعد كل مرور 1−0.75=1/4.",
+        "بعد خمسة مرورات يبقى (1/4)⁵=1/1024.",
+        "المزال 1−1/1024=1023/1024=99.90234375%.",
         "النتيجة المطلوبة: 99.90234375%"
       ],
       "scope": "LESSON"
@@ -993,15 +1191,17 @@
       "groupId": "Q47",
       "expected": "1641",
       "steps": [
-        "عدد الحدود 7؛ الأول في المجموع 3؛ الأخير 2187.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 7 حدود؛ أولها 3 وآخرها 2187، والنسبة r=-3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 3×(1−(-3)^7)/(1−(-3)).",
+        "(-3)^7=-2187؛ بتبسيط الكسور نحصل على Sₙ=1641."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 7؛ الأول في المجموع 3؛ الأخير 2187.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 7 حدود؛ أولها 3 وآخرها 2187، والنسبة r=-3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 3×(1−(-3)^7)/(1−(-3)).",
+        "(-3)^7=-2187؛ بتبسيط الكسور نحصل على Sₙ=1641.",
         "النتيجة المطلوبة: 1641"
       ],
       "scope": "LESSON"
@@ -1010,15 +1210,17 @@
       "groupId": "Q48",
       "expected": "340",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع -4؛ الأخير 512.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها -4 وآخرها 512، والنسبة r=-2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ -4×(1−(-2)^8)/(1−(-2)).",
+        "(-2)^8=256؛ بتبسيط الكسور نحصل على Sₙ=340."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع -4؛ الأخير 512.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها -4 وآخرها 512، والنسبة r=-2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ -4×(1−(-2)^8)/(1−(-2)).",
+        "(-2)^8=256؛ بتبسيط الكسور نحصل على Sₙ=340.",
         "النتيجة المطلوبة: 340"
       ],
       "scope": "LESSON"
@@ -1027,15 +1229,17 @@
       "groupId": "Q49",
       "expected": "-174762",
       "steps": [
-        "عدد الحدود 9؛ الأول في المجموع -2؛ الأخير -131072.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 9 حدود؛ أولها -2 وآخرها -131072، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ -2×(1−(4)^9)/(1−(4)).",
+        "(4)^9=262144؛ بتبسيط الكسور نحصل على Sₙ=-174762."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 9؛ الأول في المجموع -2؛ الأخير -131072.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 9 حدود؛ أولها -2 وآخرها -131072، والنسبة r=4.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ -2×(1−(4)^9)/(1−(4)).",
+        "(4)^9=262144؛ بتبسيط الكسور نحصل على Sₙ=-174762.",
         "النتيجة المطلوبة: -174762"
       ],
       "scope": "LESSON"
@@ -1044,15 +1248,17 @@
       "groupId": "Q50",
       "expected": "0",
       "steps": [
-        "عدد الحدود 10؛ الأول في المجموع 6؛ الأخير -6.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 10 حدود؛ أولها 6 وآخرها -6، والنسبة r=-1.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 6×(1−(-1)^10)/(1−(-1)).",
+        "(-1)^10=1؛ بتبسيط الكسور نحصل على Sₙ=0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 10؛ الأول في المجموع 6؛ الأخير -6.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 10 حدود؛ أولها 6 وآخرها -6، والنسبة r=-1.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 6×(1−(-1)^10)/(1−(-1)).",
+        "(-1)^10=1؛ بتبسيط الكسور نحصل على Sₙ=0.",
         "النتيجة المطلوبة: 0"
       ],
       "scope": "LESSON"
@@ -1095,15 +1301,17 @@
       "groupId": "Q53",
       "expected": "40",
       "steps": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات."
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(3/2))×(3325/4)=-3325/8؛ aₙr=1215/4×(3/2)=3645/8.",
+        "a₁=-3325/8+(3645/8)=40."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
       "sourceSpecificCriteriaAr": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات.",
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(3/2))×(3325/4)=-3325/8؛ aₙr=1215/4×(3/2)=3645/8.",
+        "a₁=-3325/8+(3645/8)=40.",
         "النتيجة المطلوبة: 40"
       ],
       "scope": "LESSON"
@@ -1112,15 +1320,17 @@
       "groupId": "Q54",
       "expected": "486",
       "steps": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات."
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(2/3))×(1330)=1330/3؛ aₙr=64×(2/3)=128/3.",
+        "a₁=1330/3+(128/3)=486."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "sourceSpecificCriteriaAr": [
-        "a₁=(1−r)Sₙ+aₙr.",
-        "تحقق بإعادة حساب المعطيات.",
+        "من Sₙ=(a₁−aₙr)/(1−r) نستخرج a₁=(1−r)Sₙ+aₙr.",
+        "(1−(2/3))×(1330)=1330/3؛ aₙr=64×(2/3)=128/3.",
+        "a₁=1330/3+(128/3)=486.",
         "النتيجة المطلوبة: 486"
       ],
       "scope": "LESSON"
@@ -1129,15 +1339,17 @@
       "groupId": "Q55",
       "expected": "2",
       "steps": [
-        "a₁=aₙ/r^(n−1).",
-        "تحقق بإعادة حساب المعطيات."
+        "aₙ=a₁r^(n−1)؛ بقسمة الطرفين على r^(n−1) غير الصفري نجد a₁=aₙ/r^(n−1).",
+        "(8)^4=4096.",
+        "a₁=8192/(4096)=2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
       "sourceSpecificCriteriaAr": [
-        "a₁=aₙ/r^(n−1).",
-        "تحقق بإعادة حساب المعطيات.",
+        "aₙ=a₁r^(n−1)؛ بقسمة الطرفين على r^(n−1) غير الصفري نجد a₁=aₙ/r^(n−1).",
+        "(8)^4=4096.",
+        "a₁=8192/(4096)=2.",
         "النتيجة المطلوبة: 2"
       ],
       "scope": "LESSON"
@@ -1146,15 +1358,17 @@
       "groupId": "Q56",
       "expected": "3",
       "steps": [
-        "a₁=aₙ/r^(n−1).",
-        "تحقق بإعادة حساب المعطيات."
+        "aₙ=a₁r^(n−1)؛ بقسمة الطرفين على r^(n−1) غير الصفري نجد a₁=aₙ/r^(n−1).",
+        "(5)^6=15625.",
+        "a₁=46875/(15625)=3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
       "sourceSpecificCriteriaAr": [
-        "a₁=aₙ/r^(n−1).",
-        "تحقق بإعادة حساب المعطيات.",
+        "aₙ=a₁r^(n−1)؛ بقسمة الطرفين على r^(n−1) غير الصفري نجد a₁=aₙ/r^(n−1).",
+        "(5)^6=15625.",
+        "a₁=46875/(15625)=3.",
         "النتيجة المطلوبة: 3"
       ],
       "scope": "LESSON"
@@ -1163,13 +1377,17 @@
       "groupId": "Q57",
       "expected": "155 m",
       "steps": [
-        "80+40+20+10+5."
+        "المسافة الأولى 80 m، والنسبة 1/2.",
+        "مسافات الدقائق الخمس 80،40،20،10،5 m.",
+        "الارتفاع الكلي 80+40+20+10+5=155 m."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
       "sourceSpecificCriteriaAr": [
-        "80+40+20+10+5.",
+        "المسافة الأولى 80 m، والنسبة 1/2.",
+        "مسافات الدقائق الخمس 80،40،20،10،5 m.",
+        "الارتفاع الكلي 80+40+20+10+5=155 m.",
         "النتيجة المطلوبة: 155 m"
       ],
       "scope": "LESSON"
@@ -1178,13 +1396,17 @@
       "groupId": "Q58",
       "expected": "1.25 g",
       "steps": [
-        "80(1/2)⁶."
+        "نصف العمر 4 أيام؛ في 24 يوماً تمر 24/4=6 أنصاف أعمار.",
+        "الكتلة المتبقية M=80(1/2)^6.",
+        "M=80/64=1.25 g."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/73",
       "sourceSpecificCriteriaAr": [
-        "80(1/2)⁶.",
+        "نصف العمر 4 أيام؛ في 24 يوماً تمر 24/4=6 أنصاف أعمار.",
+        "الكتلة المتبقية M=80(1/2)^6.",
+        "M=80/64=1.25 g.",
         "النتيجة المطلوبة: 1.25 g"
       ],
       "scope": "LESSON"
@@ -1193,13 +1415,17 @@
       "groupId": "Q59",
       "expected": "32768",
       "steps": [
-        "1×2¹⁵؛ هذا نموذج عددي مجرد."
+        "نفرض أن العدد الابتدائي N(0)=1، وعامل التضاعف النظري 2 في كل دقيقة.",
+        "الصيغة العددية N(t)=2^t.",
+        "عند t=15 يكون 2¹⁵=32768؛ هذا حساب لنموذج عددي مجرد."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/74",
       "sourceSpecificCriteriaAr": [
-        "1×2¹⁵؛ هذا نموذج عددي مجرد.",
+        "نفرض أن العدد الابتدائي N(0)=1، وعامل التضاعف النظري 2 في كل دقيقة.",
+        "الصيغة العددية N(t)=2^t.",
+        "عند t=15 يكون 2¹⁵=32768؛ هذا حساب لنموذج عددي مجرد.",
         "النتيجة المطلوبة: 32768"
       ],
       "scope": "LESSON"
@@ -1208,13 +1434,17 @@
       "groupId": "Q60",
       "expected": "765/8 cm",
       "steps": [
-        "المحيط الأول 48؛ S₈=48(1−(1/2)⁸)/(1/2)."
+        "محيط أول مثلث 3×16=48 cm، والنسبة بين المحيطات 1/2.",
+        "S₈=48[1−(1/2)^8]/(1−1/2).",
+        "S₈=96×(255/256)=765/8 cm."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/75",
       "sourceSpecificCriteriaAr": [
-        "المحيط الأول 48؛ S₈=48(1−(1/2)⁸)/(1/2).",
+        "محيط أول مثلث 3×16=48 cm، والنسبة بين المحيطات 1/2.",
+        "S₈=48[1−(1/2)^8]/(1−1/2).",
+        "S₈=96×(255/256)=765/8 cm.",
         "النتيجة المطلوبة: 765/8 cm"
       ],
       "scope": "LESSON"
@@ -1223,13 +1453,17 @@
       "groupId": "Q61",
       "expected": "239.40 cm",
       "steps": [
-        "S₃₀=25(1−0.9³⁰)/0.1."
+        "المسافة الأولى 25 cm والنسبة 0.9 وعدد الحركات 30.",
+        "S₃₀=25(1−0.9³⁰)/(1−0.9)=250(1−0.9³⁰).",
+        "بالتعويض والتقريب إلى منزلتين تكون المسافة 239.40 cm."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/76",
       "sourceSpecificCriteriaAr": [
-        "S₃₀=25(1−0.9³⁰)/0.1.",
+        "المسافة الأولى 25 cm والنسبة 0.9 وعدد الحركات 30.",
+        "S₃₀=25(1−0.9³⁰)/(1−0.9)=250(1−0.9³⁰).",
+        "بالتعويض والتقريب إلى منزلتين تكون المسافة 239.40 cm.",
         "النتيجة المطلوبة: 239.40 cm"
       ],
       "scope": "LESSON"
@@ -1238,13 +1472,17 @@
       "groupId": "Q62",
       "expected": "6 جولات",
       "steps": [
-        "1+2+…+2⁵=63؛ مع 2⁶ يصبح 127."
+        "بعد k جولات العدد مع الأول 1+2+…+2^k=2^(k+1)−1.",
+        "عند k=5 يصبح 2⁶−1=63<100.",
+        "عند k=6 يصبح 2⁷−1=127≥100؛ الحد الأدنى 6 جولات."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
       "sourceSpecificCriteriaAr": [
-        "1+2+…+2⁵=63؛ مع 2⁶ يصبح 127.",
+        "بعد k جولات العدد مع الأول 1+2+…+2^k=2^(k+1)−1.",
+        "عند k=5 يصبح 2⁶−1=63<100.",
+        "عند k=6 يصبح 2⁷−1=127≥100؛ الحد الأدنى 6 جولات.",
         "النتيجة المطلوبة: 6 جولات"
       ],
       "scope": "LESSON"
@@ -1253,13 +1491,17 @@
       "groupId": "Q63a10",
       "expected": "23.99 درهم",
       "steps": [
-        "aₙ=12(1.08)^(n−1)."
+        "الدفعة الأولى 12، وعامل النمو 1.08.",
+        "في الأسبوع 10 تكون تسع زيادات: a₁₀=12(1.08)^9.",
+        "القيمة بعد التقريب لأقرب جزء نقدي 23.99 درهم."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
       "sourceSpecificCriteriaAr": [
-        "aₙ=12(1.08)^(n−1).",
+        "الدفعة الأولى 12، وعامل النمو 1.08.",
+        "في الأسبوع 10 تكون تسع زيادات: a₁₀=12(1.08)^9.",
+        "القيمة بعد التقريب لأقرب جزء نقدي 23.99 درهم.",
         "النتيجة المطلوبة: 23.99 درهم"
       ],
       "scope": "LESSON"
@@ -1268,13 +1510,17 @@
       "groupId": "Q63a40",
       "expected": "241.38 درهم",
       "steps": [
-        "aₙ=12(1.08)^(n−1)."
+        "الدفعة الأولى 12، وعامل النمو 1.08.",
+        "في الأسبوع 40 تكون 39 زيادة: a₄₀=12(1.08)^39.",
+        "القيمة بعد التقريب لأقرب جزء نقدي 241.38 درهم."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
       "sourceSpecificCriteriaAr": [
-        "aₙ=12(1.08)^(n−1).",
+        "الدفعة الأولى 12، وعامل النمو 1.08.",
+        "في الأسبوع 40 تكون 39 زيادة: a₄₀=12(1.08)^39.",
+        "القيمة بعد التقريب لأقرب جزء نقدي 241.38 درهم.",
         "النتيجة المطلوبة: 241.38 درهم"
       ],
       "scope": "LESSON"
@@ -1283,13 +1529,17 @@
       "groupId": "Q63b",
       "expected": "8055.91 درهم",
       "steps": [
-        "استعمل المجموع الهندسي دون تقريب وسيط."
+        "الحد الأول 12، والنسبة 1.08، وعدد الدفعات 52.",
+        "S₅₂=12((1.08)^52−1)/(1.08−1).",
+        "نحسب دون تقريب وسيط؛ الناتج 8055.91 درهم."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
       "sourceSpecificCriteriaAr": [
-        "استعمل المجموع الهندسي دون تقريب وسيط.",
+        "الحد الأول 12، والنسبة 1.08، وعدد الدفعات 52.",
+        "S₅₂=12((1.08)^52−1)/(1.08−1).",
+        "نحسب دون تقريب وسيط؛ الناتج 8055.91 درهم.",
         "النتيجة المطلوبة: 8055.91 درهم"
       ],
       "scope": "LESSON"
@@ -1298,13 +1548,17 @@
       "groupId": "Q63c",
       "expected": "تقريب كل دفعة لأقرب جزء نقدي وتغير شروط الدفع.",
       "steps": [
-        "القاعدة النظرية تحافظ على القيم غير المقربة."
+        "النموذج يضرب كل حد نظري غير مقرب في 1.08.",
+        "في الواقع قد تقرب كل دفعة إلى أقرب جزء نقدي، فيختلف الحد التالي إذا اعتمد على المدفوع فعلاً.",
+        "كما يمكن أن تتغير نسبة الزيادة أو شروط الدفع؛ الصيغة تفترض ثباتها."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/81",
       "sourceSpecificCriteriaAr": [
-        "القاعدة النظرية تحافظ على القيم غير المقربة.",
+        "النموذج يضرب كل حد نظري غير مقرب في 1.08.",
+        "في الواقع قد تقرب كل دفعة إلى أقرب جزء نقدي، فيختلف الحد التالي إذا اعتمد على المدفوع فعلاً.",
+        "كما يمكن أن تتغير نسبة الزيادة أو شروط الدفع؛ الصيغة تفترض ثباتها.",
         "النتيجة المطلوبة: تقريب كل دفعة لأقرب جزء نقدي وتغير شروط الدفع."
       ],
       "scope": "LESSON"
@@ -1313,13 +1567,17 @@
       "groupId": "Q64",
       "expected": "عوض aₙ=a₁r^(n−1)؛ فتكون aₙr=a₁rⁿ.",
       "steps": [
-        "يشترط r≠1."
+        "نفرض r≠1؛ من Sₙ=(a₁−aₙr)/(1−r).",
+        "نعوض aₙ=a₁r^(n−1)، فيكون aₙr=a₁rⁿ.",
+        "نخرج a₁ عاملاً مشتركاً: Sₙ=a₁(1−rⁿ)/(1−r)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/82",
       "sourceSpecificCriteriaAr": [
-        "يشترط r≠1.",
+        "نفرض r≠1؛ من Sₙ=(a₁−aₙr)/(1−r).",
+        "نعوض aₙ=a₁r^(n−1)، فيكون aₙr=a₁rⁿ.",
+        "نخرج a₁ عاملاً مشتركاً: Sₙ=a₁(1−rⁿ)/(1−r).",
         "النتيجة المطلوبة: عوض aₙ=a₁r^(n−1)؛ فتكون aₙr=a₁rⁿ."
       ],
       "scope": "LESSON"
@@ -1328,13 +1586,17 @@
       "groupId": "Q65",
       "expected": "aₚ(1−r^(q−p+1))/(1−r) إذا r≠1؛ وإلا (q−p+1)aₚ.",
       "steps": [
-        "عدد الحدود q−p+1."
+        "عدد الحدود من aₚ إلى a_q هو N=q−p+1، وأولها aₚ.",
+        "إذا r≠1 نجمع aₚ+aₚr+…+aₚr^(N−1) فنحصل على aₚ(1−r^N)/(1−r).",
+        "إذا r=1 تكون كل الحدود aₚ فيكون المجموع Naₚ=(q−p+1)aₚ."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/83",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود q−p+1.",
+        "عدد الحدود من aₚ إلى a_q هو N=q−p+1، وأولها aₚ.",
+        "إذا r≠1 نجمع aₚ+aₚr+…+aₚr^(N−1) فنحصل على aₚ(1−r^N)/(1−r).",
+        "إذا r=1 تكون كل الحدود aₚ فيكون المجموع Naₚ=(q−p+1)aₚ.",
         "النتيجة المطلوبة: aₚ(1−r^(q−p+1))/(1−r) إذا r≠1؛ وإلا (q−p+1)aₚ."
       ],
       "scope": "LESSON"
@@ -1343,13 +1605,17 @@
       "groupId": "Q66",
       "expected": "243+162+108+72+48+32",
       "steps": [
-        "اختر الأول 243 واضرب في 2/3."
+        "نختار a₁=243، والنسبة المطلوبة 2/3.",
+        "بالتكرار 243×2/3=162، ثم 108،72،48،32.",
+        "المتسلسلة 243+162+108+72+48+32؛ كل حد يساوي السابق مضروباً في 2/3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
       "sourceSpecificCriteriaAr": [
-        "اختر الأول 243 واضرب في 2/3.",
+        "نختار a₁=243، والنسبة المطلوبة 2/3.",
+        "بالتكرار 243×2/3=162، ثم 108،72،48،32.",
+        "المتسلسلة 243+162+108+72+48+32؛ كل حد يساوي السابق مضروباً في 2/3.",
         "النتيجة المطلوبة: 243+162+108+72+48+32"
       ],
       "scope": "LESSON"
@@ -1358,13 +1624,17 @@
       "groupId": "Q67",
       "expected": "∑ من j=0 إلى 9 للحد 5·3^j",
       "steps": [
-        "ضع j=k−1 وغيّر الحدين."
+        "ضع j=k−1؛ عندما k=1 يصبح j=0.",
+        "عندما k=10 يصبح j=9؛ والأس k−1=j.",
+        "المجموع نفسه هو ∑ من j=0 إلى 9 للحد 5·3^j."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/85",
       "sourceSpecificCriteriaAr": [
-        "ضع j=k−1 وغيّر الحدين.",
+        "ضع j=k−1؛ عندما k=1 يصبح j=0.",
+        "عندما k=10 يصبح j=9؛ والأس k−1=j.",
+        "المجموع نفسه هو ∑ من j=0 إلى 9 للحد 5·3^j.",
         "النتيجة المطلوبة: ∑ من j=0 إلى 9 للحد 5·3^j"
       ],
       "scope": "LESSON"
@@ -1373,13 +1643,17 @@
       "groupId": "Q68",
       "expected": "aₙ=a₁r^(n−1)",
       "steps": [
-        "نضرب a₁ في r عدد n−1 مرة؛ أو نستخدم الاستقراء."
+        "عند n=1 تكون الصيغة a₁r⁰=a₁ (ونستعمل الحد الأول مباشرة).",
+        "افترض aₖ=a₁r^(k−1).",
+        "من aₖ₊₁=raₖ=a₁r^k تثبت الصيغة بالاستقراء للرتب الموجبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/86",
       "sourceSpecificCriteriaAr": [
-        "نضرب a₁ في r عدد n−1 مرة؛ أو نستخدم الاستقراء.",
+        "عند n=1 تكون الصيغة a₁r⁰=a₁ (ونستعمل الحد الأول مباشرة).",
+        "افترض aₖ=a₁r^(k−1).",
+        "من aₖ₊₁=raₖ=a₁r^k تثبت الصيغة بالاستقراء للرتب الموجبة.",
         "النتيجة المطلوبة: aₙ=a₁r^(n−1)"
       ],
       "scope": "LESSON"
@@ -1388,13 +1662,17 @@
       "groupId": "Q69",
       "expected": "80",
       "steps": [
-        "r³=8 ⇒ r=2؛ a₈=a₉/r."
+        "a₈=a₅r³ وa₅=a₈/8؛ بما أن الحدود غير صفرية نحصل على r³=8.",
+        "الجذر التكعيبي الحقيقي r=2.",
+        "a₉=ra₈=160؛ a₈=160/2=80."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/87",
       "sourceSpecificCriteriaAr": [
-        "r³=8 ⇒ r=2؛ a₈=a₉/r.",
+        "a₈=a₅r³ وa₅=a₈/8؛ بما أن الحدود غير صفرية نحصل على r³=8.",
+        "الجذر التكعيبي الحقيقي r=2.",
+        "a₉=ra₈=160؛ a₈=160/2=80.",
         "النتيجة المطلوبة: 80"
       ],
       "scope": "LESSON"
@@ -1403,13 +1681,17 @@
       "groupId": "Q70",
       "expected": "x²y²",
       "steps": [
-        "h²=xy؛ ربّع الطرفين."
+        "بخاصية الارتفاع في المثلث القائم h=√(xy) حيث x,y>0.",
+        "بالتربيع h²=xy.",
+        "نربع مرة ثانية: h⁴=(xy)²=x²y²."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/88",
       "sourceSpecificCriteriaAr": [
-        "h²=xy؛ ربّع الطرفين.",
+        "بخاصية الارتفاع في المثلث القائم h=√(xy) حيث x,y>0.",
+        "بالتربيع h²=xy.",
+        "نربع مرة ثانية: h⁴=(xy)²=x²y².",
         "النتيجة المطلوبة: x²y²"
       ],
       "scope": "LESSON"
@@ -1418,13 +1700,17 @@
       "groupId": "Q71",
       "expected": "6+12+24+48+96+192",
       "steps": [
-        "المجموع 6(2⁶−1)=378."
+        "نختار نسبة 2 وستة حدود؛ مجموعها a₁(2⁶−1)/(2−1)=63a₁.",
+        "نضع 63a₁=378 فيكون a₁=6.",
+        "المتسلسلة 6+12+24+48+96+192 ومجموعها 378."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/89",
       "sourceSpecificCriteriaAr": [
-        "المجموع 6(2⁶−1)=378.",
+        "نختار نسبة 2 وستة حدود؛ مجموعها a₁(2⁶−1)/(2−1)=63a₁.",
+        "نضع 63a₁=378 فيكون a₁=6.",
+        "المتسلسلة 6+12+24+48+96+192 ومجموعها 378.",
         "النتيجة المطلوبة: 6+12+24+48+96+192"
       ],
       "scope": "LESSON"
@@ -1433,13 +1719,17 @@
       "groupId": "Q72",
       "expected": "افحص ثبات الفروق وثبات النسب؛ الثابتة غير الصفرية كلاهما.",
       "steps": [
-        "انتبه للحدود الصفرية؛ تحقق من علاقة الضرب."
+        "نفحص الفروق aₙ₊₁−aₙ؛ ثباتها يثبت أن المتتالية حسابية.",
+        "نفحص وجود نسبة ثابتة r تحقق aₙ₊₁=raₙ؛ هذا يتجنب القسمة على صفر.",
+        "المتتالية الثابتة غير الصفرية لها d=0 وr=1 فتجمع الصفتين؛ وإذا كانت كلها أصفاراً تحقق علاقة الضرب أيضاً."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/90",
       "sourceSpecificCriteriaAr": [
-        "انتبه للحدود الصفرية؛ تحقق من علاقة الضرب.",
+        "نفحص الفروق aₙ₊₁−aₙ؛ ثباتها يثبت أن المتتالية حسابية.",
+        "نفحص وجود نسبة ثابتة r تحقق aₙ₊₁=raₙ؛ هذا يتجنب القسمة على صفر.",
+        "المتتالية الثابتة غير الصفرية لها d=0 وr=1 فتجمع الصفتين؛ وإذا كانت كلها أصفاراً تحقق علاقة الضرب أيضاً.",
         "النتيجة المطلوبة: افحص ثبات الفروق وثبات النسب؛ الثابتة غير الصفرية كلاهما."
       ],
       "scope": "LESSON"
@@ -1448,13 +1738,17 @@
       "groupId": "Q73",
       "expected": "2.1",
       "steps": [
-        "2.1³=9.261 و2.2³=10.648؛ الجذر ≈2.118."
+        "نقارن 2.1³=9.261 و2.2³=10.648، فيقع ∛9.5 بين 2.1 و2.2.",
+        "حد التقريب الفاصل هو 2.15؛ 2.15³≈9.938>9.5.",
+        "إذن الجذر أقل من 2.15 ويقرب إلى 2.1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
       "sourceSpecificCriteriaAr": [
-        "2.1³=9.261 و2.2³=10.648؛ الجذر ≈2.118.",
+        "نقارن 2.1³=9.261 و2.2³=10.648، فيقع ∛9.5 بين 2.1 و2.2.",
+        "حد التقريب الفاصل هو 2.15؛ 2.15³≈9.938>9.5.",
+        "إذن الجذر أقل من 2.15 ويقرب إلى 2.1.",
         "النتيجة المطلوبة: 2.1"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1463,13 +1757,17 @@
       "groupId": "Q74",
       "expected": "10",
       "steps": [
-        "حل 4(1−(−2)^n)/3=Sₙ؛ تحقق من الأس الصحيح."
+        "نستخدم Sₙ=4(1−(−2)^n)/(1+2)=−1364.",
+        "نضرب في 3/4: 1−(−2)^n=−1023 ⇒ (−2)^n=1024.",
+        "1024=2¹⁰ موجب؛ الأس 10 زوجي ويحقق المعادلة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/92",
       "sourceSpecificCriteriaAr": [
-        "حل 4(1−(−2)^n)/3=Sₙ؛ تحقق من الأس الصحيح.",
+        "نستخدم Sₙ=4(1−(−2)^n)/(1+2)=−1364.",
+        "نضرب في 3/4: 1−(−2)^n=−1023 ⇒ (−2)^n=1024.",
+        "1024=2¹⁰ موجب؛ الأس 10 زوجي ويحقق المعادلة.",
         "النتيجة المطلوبة: 10"
       ],
       "scope": "LESSON"
@@ -1478,13 +1776,17 @@
       "groupId": "Q75",
       "expected": "24000 درهم",
       "steps": [
-        "1500×2⁴."
+        "بعد 4 أعوام يكون الرصيد B₀(1/2)^4=B₀/16.",
+        "نضع B₀/16=1500.",
+        "B₀=1500×16=24000 درهم."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
       "sourceSpecificCriteriaAr": [
-        "1500×2⁴.",
+        "بعد 4 أعوام يكون الرصيد B₀(1/2)^4=B₀/16.",
+        "نضع B₀/16=1500.",
+        "B₀=1500×16=24000 درهم.",
         "النتيجة المطلوبة: 24000 درهم"
       ],
       "scope": "LESSON"
@@ -1493,13 +1795,17 @@
       "groupId": "Q76",
       "expected": "xy=6",
       "steps": [
-        "علاقة عكسية."
+        "من الرسم نقرأ النقاط (1,6)،(2,3)،(3,2) و(6,1).",
+        "جداء الإحداثيين ثابت 6 في هذه النقاط؛ العلاقة العكسية y=6/x تطابقها.",
+        "لـx>0 الدالة موجبة متناقصة وتقترب من المحورين؛ الصيغة xy=6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
       "sourceSpecificCriteriaAr": [
-        "علاقة عكسية.",
+        "من الرسم نقرأ النقاط (1,6)،(2,3)،(3,2) و(6,1).",
+        "جداء الإحداثيين ثابت 6 في هذه النقاط؛ العلاقة العكسية y=6/x تطابقها.",
+        "لـx>0 الدالة موجبة متناقصة وتقترب من المحورين؛ الصيغة xy=6.",
         "النتيجة المطلوبة: xy=6"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1508,13 +1814,17 @@
       "groupId": "Q77",
       "expected": "4100 درهم",
       "steps": [
-        "500+18×200."
+        "دفعة الشراء الأولى 500 درهم، وتضاف 200 درهم كل شهر لمدة 18 شهراً.",
+        "مجموع الدفعات الشهرية 18×200=3600.",
+        "الإجمالي 500+3600=4100 درهم."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/95",
       "sourceSpecificCriteriaAr": [
-        "500+18×200.",
+        "دفعة الشراء الأولى 500 درهم، وتضاف 200 درهم كل شهر لمدة 18 شهراً.",
+        "مجموع الدفعات الشهرية 18×200=3600.",
+        "الإجمالي 500+3600=4100 درهم.",
         "النتيجة المطلوبة: 4100 درهم"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1523,13 +1833,17 @@
       "groupId": "Q78",
       "expected": "ليست أياً منهما",
       "steps": [
-        "افحص الفروق والنسب."
+        "الفروق المتعاقبة 2،2،3 ليست ثابتة.",
+        "النسب 3/1=3،5/3،8/5 ليست ثابتة.",
+        "إذن ليست حسابية ولا هندسية."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/96",
       "sourceSpecificCriteriaAr": [
-        "افحص الفروق والنسب.",
+        "الفروق المتعاقبة 2،2،3 ليست ثابتة.",
+        "النسب 3/1=3،5/3،8/5 ليست ثابتة.",
+        "إذن ليست حسابية ولا هندسية.",
         "النتيجة المطلوبة: ليست أياً منهما"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1538,13 +1852,17 @@
       "groupId": "Q79",
       "expected": "حسابية",
       "steps": [
-        "افحص الفروق والنسب."
+        "حوّل −1/5 إلى −5/25؛ الحدود −8/25،−7/25،−6/25،−5/25.",
+        "الفروق المتتالية جميعها 1/25، بينما النسب ليست ثابتة.",
+        "إذن المتتالية حسابية بفرق 1/25."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/97",
       "sourceSpecificCriteriaAr": [
-        "افحص الفروق والنسب.",
+        "حوّل −1/5 إلى −5/25؛ الحدود −8/25،−7/25،−6/25،−5/25.",
+        "الفروق المتتالية جميعها 1/25، بينما النسب ليست ثابتة.",
+        "إذن المتتالية حسابية بفرق 1/25.",
         "النتيجة المطلوبة: حسابية"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1553,13 +1871,17 @@
       "groupId": "Q80",
       "expected": "هندسية",
       "steps": [
-        "افحص الفروق والنسب."
+        "النسب 9/3=3،27/9=3،81/27=3.",
+        "الفروق 6،18،54 متغيرة.",
+        "إذن المتتالية هندسية بنسبة 3 وليست حسابية."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/98",
       "sourceSpecificCriteriaAr": [
-        "افحص الفروق والنسب.",
+        "النسب 9/3=3،27/9=3،81/27=3.",
+        "الفروق 6،18،54 متغيرة.",
+        "إذن المتتالية هندسية بنسبة 3 وليست حسابية.",
         "النتيجة المطلوبة: هندسية"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1568,13 +1890,17 @@
       "groupId": "Q81",
       "expected": "(4,2)، نصف القطر 6",
       "steps": [
-        "الصيغة القياسية للدائرة."
+        "صيغة الدائرة (x−h)²+(y−k)²=R².",
+        "بمقارنة (x−4)²+(y−2)²=36 نحصل على h=4,k=2.",
+        "R=√36=6؛ المركز (4,2)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "sourceSpecificCriteriaAr": [
-        "الصيغة القياسية للدائرة.",
+        "صيغة الدائرة (x−h)²+(y−k)²=R².",
+        "بمقارنة (x−4)²+(y−2)²=36 نحصل على h=4,k=2.",
+        "R=√36=6؛ المركز (4,2).",
         "النتيجة المطلوبة: (4,2)، نصف القطر 6"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1583,13 +1909,17 @@
       "groupId": "Q82",
       "expected": "(-2,-6)، نصف القطر 8",
       "steps": [
-        "الصيغة القياسية للدائرة."
+        "نقارن المعادلة مع (x−h)²+(y−k)²=R².",
+        "h=−2 وk=−6 لأن الطرح من عدد سالب يظهر على صورة جمع.",
+        "R=√64=8؛ المركز (−2,−6)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/100",
       "sourceSpecificCriteriaAr": [
-        "الصيغة القياسية للدائرة.",
+        "نقارن المعادلة مع (x−h)²+(y−k)²=R².",
+        "h=−2 وk=−6 لأن الطرح من عدد سالب يظهر على صورة جمع.",
+        "R=√64=8؛ المركز (−2,−6).",
         "النتيجة المطلوبة: (-2,-6)، نصف القطر 8"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1598,13 +1928,17 @@
       "groupId": "Q83",
       "expected": "(2,-5)، نصف القطر 5",
       "steps": [
-        "الصيغة القياسية للدائرة."
+        "الصيغة القياسية (x−h)²+(y−k)²=R².",
+        "من (x−2)²+(y+5)²=25 نجد h=2,k=−5.",
+        "R=√25=5؛ المركز (2,−5)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101",
       "sourceSpecificCriteriaAr": [
-        "الصيغة القياسية للدائرة.",
+        "الصيغة القياسية (x−h)²+(y−k)²=R².",
+        "من (x−2)²+(y+5)²=25 نجد h=2,k=−5.",
+        "R=√25=5؛ المركز (2,−5).",
         "النتيجة المطلوبة: (2,-5)، نصف القطر 5"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1613,13 +1947,17 @@
       "groupId": "Q84",
       "expected": "−18",
       "steps": [
-        "k=3؛ عوض."
+        "من y=kxz نعوض 60=4×5×k.",
+        "k=60/20=3.",
+        "عند x=2,z=−3: y=3×2×(−3)=−18."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/102",
       "sourceSpecificCriteriaAr": [
-        "k=3؛ عوض.",
+        "من y=kxz نعوض 60=4×5×k.",
+        "k=60/20=3.",
+        "عند x=2,z=−3: y=3×2×(−3)=−18.",
         "النتيجة المطلوبة: −18"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1628,13 +1966,17 @@
       "groupId": "Q85",
       "expected": "800",
       "steps": [
-        "100×∛512."
+        "نعوض P=0.64 وt=8 في العدد داخل الجذر: 100×0.64×8=512.",
+        "512=8³، لذا ∛512=8.",
+        "N=100×8=800."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/103",
       "sourceSpecificCriteriaAr": [
-        "100×∛512.",
+        "نعوض P=0.64 وt=8 في العدد داخل الجذر: 100×0.64×8=512.",
+        "512=8³، لذا ∛512=8.",
+        "N=100×8=800.",
         "النتيجة المطلوبة: 800"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1643,13 +1985,17 @@
       "groupId": "Q86",
       "expected": "1/2",
       "steps": [
-        "عوض وانتبه للإشارات."
+        "نعوض a=−2 وb=1/2 وc=−6 في 3ab/c.",
+        "البسط 3×(−2)×(1/2)=−3.",
+        "−3/(−6)=1/2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
       "sourceSpecificCriteriaAr": [
-        "عوض وانتبه للإشارات.",
+        "نعوض a=−2 وb=1/2 وc=−6 في 3ab/c.",
+        "البسط 3×(−2)×(1/2)=−3.",
+        "−3/(−6)=1/2.",
         "النتيجة المطلوبة: 1/2"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1658,13 +2004,17 @@
       "groupId": "Q87",
       "expected": "−1/2",
       "steps": [
-        "عوض وانتبه للإشارات."
+        "البسط a−c=−2−(−6)=4.",
+        "المقام a+c=−2−6=−8 غير صفري.",
+        "النسبة 4/(−8)=−1/2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/105",
       "sourceSpecificCriteriaAr": [
-        "عوض وانتبه للإشارات.",
+        "البسط a−c=−2−(−6)=4.",
+        "المقام a+c=−2−6=−8 غير صفري.",
+        "النسبة 4/(−8)=−1/2.",
         "النتيجة المطلوبة: −1/2"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1673,13 +2023,17 @@
       "groupId": "Q88",
       "expected": "−8",
       "steps": [
-        "عوض وانتبه للإشارات."
+        "البسط a³−c=(−2)³−(−6)=−8+6=−2.",
+        "المقام b²=(1/2)²=1/4.",
+        "−2/(1/4)=−8."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/106",
       "sourceSpecificCriteriaAr": [
-        "عوض وانتبه للإشارات.",
+        "البسط a³−c=(−2)³−(−6)=−8+6=−2.",
+        "المقام b²=(1/2)²=1/4.",
+        "−2/(1/4)=−8.",
         "النتيجة المطلوبة: −8"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1688,13 +2042,17 @@
       "groupId": "Q89",
       "expected": "3",
       "steps": [
-        "عوض وانتبه للإشارات."
+        "البسط c+3=−6+3=−3.",
+        "المقام ab=(−2)(1/2)=−1.",
+        "النسبة (−3)/(−1)=3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/107",
       "sourceSpecificCriteriaAr": [
-        "عوض وانتبه للإشارات.",
+        "البسط c+3=−6+3=−3.",
+        "المقام ab=(−2)(1/2)=−1.",
+        "النسبة (−3)/(−1)=3.",
         "النتيجة المطلوبة: 3"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1703,13 +2061,17 @@
       "groupId": "T11",
       "expected": "768",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 12×(2)^6."
+        "a_2=12، r=2؛ من الرتبة 2 إلى 8 توجد 6 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_8=12×(2)^6.",
+        "قيمة القوة 64؛ إذن a_8=12×(64)=768."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/108",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 12×(2)^6.",
+        "a_2=12، r=2؛ من الرتبة 2 إلى 8 توجد 6 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_8=12×(2)^6.",
+        "قيمة القوة 64؛ إذن a_8=12×(64)=768.",
         "النتيجة المطلوبة: 768"
       ],
       "scope": "LESSON"
@@ -1718,13 +2080,17 @@
       "groupId": "T12",
       "expected": "12288",
       "steps": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 3/4×(4)^7."
+        "a_3=3/4، r=4؛ من الرتبة 3 إلى 10 توجد 7 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_10=3/4×(4)^7.",
+        "قيمة القوة 16384؛ إذن a_10=3/4×(16384)=12288."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
       "sourceSpecificCriteriaAr": [
-        "aₙ=aₖr^(n−k)؛ بالتعويض 3/4×(4)^7.",
+        "a_3=3/4، r=4؛ من الرتبة 3 إلى 10 توجد 7 انتقالات.",
+        "aₙ=aₖr^(n−k)؛ a_10=3/4×(4)^7.",
+        "قيمة القوة 16384؛ إذن a_10=3/4×(16384)=12288.",
         "النتيجة المطلوبة: 12288"
       ],
       "scope": "LESSON"
@@ -1733,15 +2099,19 @@
       "groupId": "T13",
       "expected": "3، 18، 108 أو -3، 18، -108",
       "steps": [
-        "r^4=1296؛ النسب الحقيقية الممكنة: 6، -6.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي."
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=1296.",
+        "الجذور الحقيقية: 6، -6؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=6: نضرب 1/2 تباعاً في النسبة فنحصل على 3، 18، 108 ثم الطرف 648.",
+        "عند r=-6: نضرب 1/2 تباعاً في النسبة فنحصل على -3، 18، -108 ثم الطرف 648."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/110",
       "sourceSpecificCriteriaAr": [
-        "r^4=1296؛ النسب الحقيقية الممكنة: 6، -6.",
-        "اضرب الطرف الأول في النسبة تباعاً؛ لا تهمل الجذر السالب عند الأس الزوجي.",
+        "بين الطرفين 3 أوساط؛ لذلك a₁r^4=a_5، أي r^4=1296.",
+        "الجذور الحقيقية: 6، -6؛ الأس زوجي فنحتفظ بالجذرين الحقيقيين.",
+        "عند r=6: نضرب 1/2 تباعاً في النسبة فنحصل على 3، 18، 108 ثم الطرف 648.",
+        "عند r=-6: نضرب 1/2 تباعاً في النسبة فنحصل على -3، 18، -108 ثم الطرف 648.",
         "النتيجة المطلوبة: 3، 18، 108 أو -3، 18، -108"
       ],
       "scope": "LESSON"
@@ -1750,13 +2120,17 @@
       "groupId": "T14",
       "expected": "17240.50 درهم",
       "steps": [
-        "أربع دفعات؛ الأولى بلا زيادة."
+        "الدفعة الأولى 4000 وعامل الزيادة 1.05.",
+        "الدفعات الأربع 4000،4200،4410،4630.50.",
+        "مجموعها 17240.50 درهم."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/111",
       "sourceSpecificCriteriaAr": [
-        "أربع دفعات؛ الأولى بلا زيادة.",
+        "الدفعة الأولى 4000 وعامل الزيادة 1.05.",
+        "الدفعات الأربع 4000،4200،4410،4630.50.",
+        "مجموعها 17240.50 درهم.",
         "النتيجة المطلوبة: 17240.50 درهم"
       ],
       "scope": "LESSON"
@@ -1765,15 +2139,17 @@
       "groupId": "T15",
       "expected": "1020",
       "steps": [
-        "عدد الحدود 8؛ الأول في المجموع 4؛ الأخير 512.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 8 حدود؛ أولها 4 وآخرها 512، والنسبة r=2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 4×(1−(2)^8)/(1−(2)).",
+        "(2)^8=256؛ بتبسيط الكسور نحصل على Sₙ=1020."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/112",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 8؛ الأول في المجموع 4؛ الأخير 512.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 8 حدود؛ أولها 4 وآخرها 512، والنسبة r=2.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 4×(1−(2)^8)/(1−(2)).",
+        "(2)^8=256؛ بتبسيط الكسور نحصل على Sₙ=1020.",
         "النتيجة المطلوبة: 1020"
       ],
       "scope": "LESSON"
@@ -1782,15 +2158,17 @@
       "groupId": "T16",
       "expected": "5",
       "steps": [
-        "عدد الحدود 9؛ الأول في المجموع 5؛ الأخير 5.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 9 حدود؛ أولها 5 وآخرها 5، والنسبة r=-1.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 5×(1−(-1)^9)/(1−(-1)).",
+        "(-1)^9=-1؛ بتبسيط الكسور نحصل على Sₙ=5."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/113",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 9؛ الأول في المجموع 5؛ الأخير 5.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 9 حدود؛ أولها 5 وآخرها 5، والنسبة r=-1.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ 5×(1−(-1)^9)/(1−(-1)).",
+        "(-1)^9=-1؛ بتبسيط الكسور نحصل على Sₙ=5.",
         "النتيجة المطلوبة: 5"
       ],
       "scope": "LESSON"
@@ -1799,15 +2177,17 @@
       "groupId": "T17",
       "expected": "-3485735825/387420489",
       "steps": [
-        "عدد الحدود 20؛ الأول في المجموع -3؛ الأخير -524288/387420489.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r)."
+        "المجموع يحتوي 20 حدود؛ أولها -3 وآخرها -524288/387420489، والنسبة r=2/3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ -3×(1−(2/3)^20)/(1−(2/3)).",
+        "(2/3)^20=1048576/3486784401؛ بتبسيط الكسور نحصل على Sₙ=-3485735825/387420489."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/114",
       "sourceSpecificCriteriaAr": [
-        "عدد الحدود 20؛ الأول في المجموع -3؛ الأخير -524288/387420489.",
-        "إذا r=1 فالمجموع n×الحد الأول؛ وإلا Sₙ=a₁(1−rⁿ)/(1−r).",
+        "المجموع يحتوي 20 حدود؛ أولها -3 وآخرها -524288/387420489، والنسبة r=2/3.",
+        "لأن r≠1 نستخدم Sₙ=a₁(1−rⁿ)/(1−r)؛ -3×(1−(2/3)^20)/(1−(2/3)).",
+        "(2/3)^20=1048576/3486784401؛ بتبسيط الكسور نحصل على Sₙ=-3485735825/387420489.",
         "النتيجة المطلوبة: -3485735825/387420489"
       ],
       "scope": "LESSON"
@@ -1816,13 +2196,17 @@
       "groupId": "CD1",
       "expected": "48",
       "steps": [
-        "3×2⁴."
+        "a₁=3 وr=2؛ للوصول إلى a₅ نحتاج 4 انتقالات.",
+        "a₅=3×2⁴.",
+        "2⁴=16؛ a₅=48."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
       "sourceSpecificCriteriaAr": [
-        "3×2⁴.",
+        "a₁=3 وr=2؛ للوصول إلى a₅ نحتاج 4 انتقالات.",
+        "a₅=3×2⁴.",
+        "2⁴=16؛ a₅=48.",
         "النتيجة المطلوبة: 48"
       ],
       "scope": "ORIGINAL_COOLDOWN"
@@ -1831,13 +2215,17 @@
       "groupId": "CD2",
       "expected": "42",
       "steps": [
-        "عند r=1 نستخدم 6×7."
+        "r=1 يعني أن الحدود الستة كلها تساوي 7.",
+        "صيغة المجموع التي تقسم على 1−r لا تصلح هنا لأن المقام صفر.",
+        "S₆=6×7=42."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
       "sourceSpecificCriteriaAr": [
-        "عند r=1 نستخدم 6×7.",
+        "r=1 يعني أن الحدود الستة كلها تساوي 7.",
+        "صيغة المجموع التي تقسم على 1−r لا تصلح هنا لأن المقام صفر.",
+        "S₆=6×7=42.",
         "النتيجة المطلوبة: 42"
       ],
       "scope": "ORIGINAL_COOLDOWN"
@@ -1846,13 +2234,17 @@
       "groupId": "CD3",
       "expected": "−1/2",
       "steps": [
-        "r³=−1/8."
+        "بإدخال وسطين توجد ثلاثة انتقالات من 8 إلى −1.",
+        "8r³=−1 ⇒ r³=−1/8.",
+        "الجذر التكعيبي الحقيقي r=−1/2؛ الحدود الوسيطة −4 و2."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
       "sourceSpecificCriteriaAr": [
-        "r³=−1/8.",
+        "بإدخال وسطين توجد ثلاثة انتقالات من 8 إلى −1.",
+        "8r³=−1 ⇒ r³=−1/8.",
+        "الجذر التكعيبي الحقيقي r=−1/2؛ الحدود الوسيطة −4 و2.",
         "النتيجة المطلوبة: −1/2"
       ],
       "scope": "ORIGINAL_COOLDOWN"

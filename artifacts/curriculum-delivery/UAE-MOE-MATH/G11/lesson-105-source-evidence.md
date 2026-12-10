@@ -6,3 +6,5 @@ Direct visual inspection of local M2 Arabic student book, PDF 250–256 (printed
 - Reuse three existing Grade 10 infinite geometric families; extend only exact repeating-decimal conversion (pure and mixed, leading zero preserved). Original cooldowns; open proofs and graphs use teacher rubric.
 
 109 source parent locations; 109 scoped actions; 7 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+- Stage D.4: 65 explicit mathematical derivations synchronized with canonical and teacher rubric; answer corrections none; patch 9f7ff00eb2a495991fce2243477e0d224506da5f; source denominator unchanged; runtime NOT_RUN.

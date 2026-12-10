@@ -6,3 +6,5 @@ Direct visual inspection of local M2 Arabic student book, PDF 239–245 (printed
 - Existing geometric nth-term and finite sum families reused. Bounded extension for an odd number of gaps with signed ratio; full multiple means and proofs remain teacher reviewed. Three original cooldowns.
 
 223 source parent locations; 223 scoped actions; 2 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+- Stage D.4: 112 explicit mathematical derivations synchronized with canonical and teacher rubric; answer corrections none; patch 8426f8aa870f247b6a07f212cd28af2d25a13765; source denominator unchanged; runtime NOT_RUN.
