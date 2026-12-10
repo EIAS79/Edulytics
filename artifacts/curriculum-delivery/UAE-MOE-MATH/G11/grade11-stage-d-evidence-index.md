@@ -66,3 +66,5 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - D.4 recovery continuation from eeda83bd2866e9345d25dbc4ea25181028bf1318: 69 explicit derivations synchronized for G11-092 (0 markers, 0 short examples); patch blobs 1c332c1db956bb769c1be9a6e93e08c6de0b02c8; source counts unchanged; runtime NOT_RUN; no acceptance or release.
 
 - D.4 recovery continuation from fd8110e91d7728ce642ce0d7fe6537bb1cc63142: G11-093 74 explicit spatial-vector and related review derivations synchronized; 0 short examples and 0 generic result markers remaining; patch blob 9263343637abbf26b56bddecf31510ddd1100bfc; source counts unchanged; runtime NOT_RUN; no acceptance or release.
+
+- D.4 recovery continuation: 211 explicit vector derivations synchronized for G11-094 and G11-095, including five answer corrections and teacher rubric synchronization; patches 4fdbb432eec4e2b67cdf26b46a5d384ed53bb4a3, 1500b0a6173c031c831f6c6cd0f2f49ab57327e8; source counts unchanged; runtime NOT_RUN; no acceptance or release.

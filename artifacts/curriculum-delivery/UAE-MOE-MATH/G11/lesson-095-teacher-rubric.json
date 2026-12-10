@@ -37,15 +37,17 @@
       "groupId": "T1a",
       "expected": "a·b=Σaᵢbᵢ=Σbᵢaᵢ=b·a.",
       "steps": [
-        "a·b=Σaᵢbᵢ=Σbᵢaᵢ=b·a.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اكتب a·b=Σaᵢbᵢ.",
+        "لكل i، aᵢbᵢ=bᵢaᵢ لأن الضرب العددي تبادلي.",
+        "بجمع الحدود نحصل على Σbᵢaᵢ=b·a."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
       "sourceSpecificCriteriaAr": [
-        "a·b=Σaᵢbᵢ=Σbᵢaᵢ=b·a.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اكتب a·b=Σaᵢbᵢ.",
+        "لكل i، aᵢbᵢ=bᵢaᵢ لأن الضرب العددي تبادلي.",
+        "بجمع الحدود نحصل على Σbᵢaᵢ=b·a.",
         "النتيجة المطلوبة: a·b=Σaᵢbᵢ=Σbᵢaᵢ=b·a."
       ],
       "scope": "LESSON"
@@ -54,15 +56,17 @@
       "groupId": "T1b",
       "expected": "a·a=Σaᵢ² وهو مربع تعريف المقدار.",
       "steps": [
-        "a·a=Σaᵢ² وهو مربع تعريف المقدار.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "طبق تعريف الضرب النقطي على متجه مع نفسه: a·a=Σaᵢaᵢ.",
+        "بسّط كل حاصل ضرب إلى aᵢ².",
+        "تعريف الطول |a|=√Σaᵢ² يعطي |a|²=Σaᵢ²=a·a."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
       "sourceSpecificCriteriaAr": [
-        "a·a=Σaᵢ² وهو مربع تعريف المقدار.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "طبق تعريف الضرب النقطي على متجه مع نفسه: a·a=Σaᵢaᵢ.",
+        "بسّط كل حاصل ضرب إلى aᵢ².",
+        "تعريف الطول |a|=√Σaᵢ² يعطي |a|²=Σaᵢ²=a·a.",
         "النتيجة المطلوبة: a·a=Σaᵢ² وهو مربع تعريف المقدار."
       ],
       "scope": "LESSON"
@@ -71,15 +75,17 @@
       "groupId": "T2",
       "expected": "وسع |a−b|²=|a|²+|b|²−2a·b وقارن بقانون جيب التمام؛ للحالتين المتوازيتين عوض b=ka.",
       "steps": [
-        "وسع |a−b|²=|a|²+|b|²−2a·b وقارن بقانون جيب التمام؛ للحالتين المتوازيتين عوض b=ka.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "من قانون جيب التمام |a−b|²=|a|²+|b|²−2|a||b|cosθ.",
+        "ومن الضرب النقطي |a−b|²=|a|²+|b|²−2a·b.",
+        "بمساواة التعبيرين نحصل على a·b=|a||b|cosθ؛ للمتجهين غير الصفريين المتوازيين تتحقق أيضاً مباشرة بالتعويض b=ka."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
       "sourceSpecificCriteriaAr": [
-        "وسع |a−b|²=|a|²+|b|²−2a·b وقارن بقانون جيب التمام؛ للحالتين المتوازيتين عوض b=ka.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "من قانون جيب التمام |a−b|²=|a|²+|b|²−2|a||b|cosθ.",
+        "ومن الضرب النقطي |a−b|²=|a|²+|b|²−2a·b.",
+        "بمساواة التعبيرين نحصل على a·b=|a||b|cosθ؛ للمتجهين غير الصفريين المتوازيين تتحقق أيضاً مباشرة بالتعويض b=ka.",
         "النتيجة المطلوبة: وسع |a−b|²=|a|²+|b|²−2a·b وقارن بقانون جيب التمام؛ للحالتين المتوازيتين عوض b=ka."
       ],
       "scope": "LESSON"
@@ -133,15 +139,17 @@
       "groupId": "T3",
       "expected": "إذا كان أحدهما صفراً فالمساواة صحيحة؛ وإلا |a·b|=|a||b||cosθ|≤|a||b|.",
       "steps": [
-        "إذا كان أحدهما صفراً فالمساواة صحيحة؛ وإلا |a·b|=|a||b||cosθ|≤|a||b|.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "إذا كان أحد المتجهين صفراً فالطرفان صفر.",
+        "وإلا a·b=|a||b|cosθ، حيث θ∈[0,π].",
+        "بما أن |cosθ|≤1، فإن |a·b|≤|a||b|."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
       "sourceSpecificCriteriaAr": [
-        "إذا كان أحدهما صفراً فالمساواة صحيحة؛ وإلا |a·b|=|a||b||cosθ|≤|a||b|.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "إذا كان أحد المتجهين صفراً فالطرفان صفر.",
+        "وإلا a·b=|a||b|cosθ، حيث θ∈[0,π].",
+        "بما أن |cosθ|≤1، فإن |a·b|≤|a||b|.",
         "النتيجة المطلوبة: إذا كان أحدهما صفراً فالمساواة صحيحة؛ وإلا |a·b|=|a||b||cosθ|≤|a||b|."
       ],
       "scope": "LESSON"
@@ -150,15 +158,17 @@
       "groupId": "T4",
       "expected": "|a+b|²=|a|²+2a·b+|b|²≤(|a|+|b|)². خذ الجذر غير السالب.",
       "steps": [
-        "|a+b|²=|a|²+2a·b+|b|²≤(|a|+|b|)². خذ الجذر غير السالب.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "وسع مربع طول المجموع: |a+b|²=|a|²+2a·b+|b|².",
+        "من كوشي–شفارتز a·b≤|a||b|، فيصبح الطرف الأيمن ≤(|a|+|b|)².",
+        "خذ الجذر غير السالب للطرفين: |a+b|≤|a|+|b|."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
       "sourceSpecificCriteriaAr": [
-        "|a+b|²=|a|²+2a·b+|b|²≤(|a|+|b|)². خذ الجذر غير السالب.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "وسع مربع طول المجموع: |a+b|²=|a|²+2a·b+|b|².",
+        "من كوشي–شفارتز a·b≤|a||b|، فيصبح الطرف الأيمن ≤(|a|+|b|)².",
+        "خذ الجذر غير السالب للطرفين: |a+b|≤|a|+|b|.",
         "النتيجة المطلوبة: |a+b|²=|a|²+2a·b+|b|²≤(|a|+|b|)². خذ الجذر غير السالب."
       ],
       "scope": "LESSON"
@@ -184,13 +194,17 @@
       "groupId": "E6",
       "expected": "135764.50 J",
       "steps": [
-        "W=|F||d|cosθ."
+        "الشغل هو W=Fd cosθ لأن الإزاحة والقوة متجهان.",
+        "عوض F=160 N وd=1200 m وθ=45°، فينتج W=192000cos45° J.",
+        "بالحساب W=135764.50 J."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
       "sourceSpecificCriteriaAr": [
-        "W=|F||d|cosθ.",
+        "الشغل هو W=Fd cosθ لأن الإزاحة والقوة متجهان.",
+        "عوض F=160 N وd=1200 m وθ=45°، فينتج W=192000cos45° J.",
+        "بالحساب W=135764.50 J.",
         "النتيجة المطلوبة: 135764.50 J"
       ],
       "scope": "LESSON"
@@ -199,13 +213,17 @@
       "groupId": "E7",
       "expected": "-2",
       "steps": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة."
+        "للمصفوفة 2×2 المحدد هو حاصل ضرب القطر الرئيس ناقص حاصل ضرب القطر الآخر.",
+        "بالتعويض det=2×5−3×4.",
+        "إذن det=10−12=−2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
       "sourceSpecificCriteriaAr": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة.",
+        "للمصفوفة 2×2 المحدد هو حاصل ضرب القطر الرئيس ناقص حاصل ضرب القطر الآخر.",
+        "بالتعويض det=2×5−3×4.",
+        "إذن det=10−12=−2.",
         "النتيجة المطلوبة: -2"
       ],
       "scope": "LESSON"
@@ -214,13 +232,17 @@
       "groupId": "E8",
       "expected": "25",
       "steps": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة."
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (4×5−(1)×-1, 1×3−(-2)×5, -2×-1−(4)×3)=(21,13,-10).",
+        "إذن المحدد (2)×(21)+(1)×(13)+(3)×(-10)=25."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
       "sourceSpecificCriteriaAr": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة.",
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (4×5−(1)×-1, 1×3−(-2)×5, -2×-1−(4)×3)=(21,13,-10).",
+        "إذن المحدد (2)×(21)+(1)×(13)+(3)×(-10)=25.",
         "النتيجة المطلوبة: 25"
       ],
       "scope": "LESSON"
@@ -246,15 +268,17 @@
       "groupId": "T5",
       "expected": "في كل مركبة يطرح حاصل ضرب من نفسه أو يكون كلا الحدين صفراً.",
       "steps": [
-        "في كل مركبة يطرح حاصل ضرب من نفسه أو يكون كلا الحدين صفراً.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اكتب a=(a₁,a₂,a₃)، فالمركبة الأولى لـa×a هي a₂a₃−a₃a₂=0.",
+        "المركبتان الأخريان a₃a₁−a₁a₃ وa₁a₂−a₂a₁ تساويان صفراً أيضاً.",
+        "وفي a×0 جميع حواصل الضرب صفر؛ إذن كلا الناتجين (0,0,0)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
       "sourceSpecificCriteriaAr": [
-        "في كل مركبة يطرح حاصل ضرب من نفسه أو يكون كلا الحدين صفراً.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اكتب a=(a₁,a₂,a₃)، فالمركبة الأولى لـa×a هي a₂a₃−a₃a₂=0.",
+        "المركبتان الأخريان a₃a₁−a₁a₃ وa₁a₂−a₂a₁ تساويان صفراً أيضاً.",
+        "وفي a×0 جميع حواصل الضرب صفر؛ إذن كلا الناتجين (0,0,0).",
         "النتيجة المطلوبة: في كل مركبة يطرح حاصل ضرب من نفسه أو يكون كلا الحدين صفراً."
       ],
       "scope": "LESSON"
@@ -263,15 +287,17 @@
       "groupId": "T6",
       "expected": "وسع a·(a×b) وb·(a×b) بالمركبات؛ تتلاشى الحدود زوجياً.",
       "steps": [
-        "وسع a·(a×b) وb·(a×b) بالمركبات؛ تتلاشى الحدود زوجياً.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "ضع w=(a₂b₃−a₃b₂,a₃b₁−a₁b₃,a₁b₂−a₂b₁).",
+        "عند حساب a·w يظهر كل حد aᵢaⱼbₖ مرة موجباً ومرة سالباً، فيكون المجموع صفراً.",
+        "وبالمثل b·w=0 بإلغاء حدود bᵢbⱼaₖ؛ لذلك w عمودي على المتجهين."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
       "sourceSpecificCriteriaAr": [
-        "وسع a·(a×b) وb·(a×b) بالمركبات؛ تتلاشى الحدود زوجياً.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "ضع w=(a₂b₃−a₃b₂,a₃b₁−a₁b₃,a₁b₂−a₂b₁).",
+        "عند حساب a·w يظهر كل حد aᵢaⱼbₖ مرة موجباً ومرة سالباً، فيكون المجموع صفراً.",
+        "وبالمثل b·w=0 بإلغاء حدود bᵢbⱼaₖ؛ لذلك w عمودي على المتجهين.",
         "النتيجة المطلوبة: وسع a·(a×b) وb·(a×b) بالمركبات؛ تتلاشى الحدود زوجياً."
       ],
       "scope": "LESSON"
@@ -280,15 +306,17 @@
       "groupId": "T7a",
       "expected": "تبديل صفين في المحدد يعكس إشارته.",
       "steps": [
-        "تبديل صفين في المحدد يعكس إشارته.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "المركبة الأولى لـb×a هي b₂a₃−b₃a₂=−(a₂b₃−a₃b₂).",
+        "تنطبق العلاقة ذاتها على المركبتين الثانية والثالثة بتبديل الفهارس دورياً.",
+        "إذن b×a=−(a×b)، أو a×b=−b×a."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
       "sourceSpecificCriteriaAr": [
-        "تبديل صفين في المحدد يعكس إشارته.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "المركبة الأولى لـb×a هي b₂a₃−b₃a₂=−(a₂b₃−a₃b₂).",
+        "تنطبق العلاقة ذاتها على المركبتين الثانية والثالثة بتبديل الفهارس دورياً.",
+        "إذن b×a=−(a×b)، أو a×b=−b×a.",
         "النتيجة المطلوبة: تبديل صفين في المحدد يعكس إشارته."
       ],
       "scope": "LESSON"
@@ -297,15 +325,17 @@
       "groupId": "T7b",
       "expected": "وسع كل مركبة باستعمال توزيع الضرب العددي؛ تجمع الحدود المتناظرة.",
       "steps": [
-        "وسع كل مركبة باستعمال توزيع الضرب العددي؛ تجمع الحدود المتناظرة.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "المركبة الأولى لـa×(b+c) هي a₂(b₃+c₃)−a₃(b₂+c₂).",
+        "بالتوزيع تساوي (a₂b₃−a₃b₂)+(a₂c₃−a₃c₂).",
+        "تتوزع المركبتان الأخريان بالطريقة نفسها؛ إذن a×(b+c)=a×b+a×c."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
       "sourceSpecificCriteriaAr": [
-        "وسع كل مركبة باستعمال توزيع الضرب العددي؛ تجمع الحدود المتناظرة.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "المركبة الأولى لـa×(b+c) هي a₂(b₃+c₃)−a₃(b₂+c₂).",
+        "بالتوزيع تساوي (a₂b₃−a₃b₂)+(a₂c₃−a₃c₂).",
+        "تتوزع المركبتان الأخريان بالطريقة نفسها؛ إذن a×(b+c)=a×b+a×c.",
         "النتيجة المطلوبة: وسع كل مركبة باستعمال توزيع الضرب العددي؛ تجمع الحدود المتناظرة."
       ],
       "scope": "LESSON"
@@ -314,15 +344,17 @@
       "groupId": "T8",
       "expected": "بالتوسيع |a×b|²=|a|²|b|²−(a·b)²؛ عوض cosθ واستعمل sinθ≥0 على [0,π].",
       "steps": [
-        "بالتوسيع |a×b|²=|a|²|b|²−(a·b)²؛ عوض cosθ واستعمل sinθ≥0 على [0,π].",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "وسع مجموع مربعات مركبات الضرب المتجهي: |a×b|²=|a|²|b|²−(a·b)².",
+        "عوض a·b=|a||b|cosθ فتحصل على |a|²|b|²(1−cos²θ).",
+        "بما أن 1−cos²θ=sin²θ وsinθ≥0 على [0,π]، خذ الجذر لتحصل على |a×b|=|a||b|sinθ."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19",
       "sourceSpecificCriteriaAr": [
-        "بالتوسيع |a×b|²=|a|²|b|²−(a·b)²؛ عوض cosθ واستعمل sinθ≥0 على [0,π].",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "وسع مجموع مربعات مركبات الضرب المتجهي: |a×b|²=|a|²|b|²−(a·b)².",
+        "عوض a·b=|a||b|cosθ فتحصل على |a|²|b|²(1−cos²θ).",
+        "بما أن 1−cos²θ=sin²θ وsinθ≥0 على [0,π]، خذ الجذر لتحصل على |a×b|=|a||b|sinθ.",
         "النتيجة المطلوبة: بالتوسيع |a×b|²=|a|²|b|²−(a·b)²؛ عوض cosθ واستعمل sinθ≥0 على [0,π]."
       ],
       "scope": "LESSON"
@@ -331,15 +363,17 @@
       "groupId": "T9",
       "expected": "a×b=0 ⇔ sinθ=0 ⇔ θ=0 أو π.",
       "steps": [
-        "a×b=0 ⇔ sinθ=0 ⇔ θ=0 أو π.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "للمتجهين غير الصفريين |a||b|>0.",
+        "بالتالي |a×b|=0 يكافئ sinθ=0 من علاقة طول الضرب المتجهي.",
+        "على [0,π] لا يحدث ذلك إلا عند θ=0 أو π، أي التوازي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20",
       "sourceSpecificCriteriaAr": [
-        "a×b=0 ⇔ sinθ=0 ⇔ θ=0 أو π.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "للمتجهين غير الصفريين |a||b|>0.",
+        "بالتالي |a×b|=0 يكافئ sinθ=0 من علاقة طول الضرب المتجهي.",
+        "على [0,π] لا يحدث ذلك إلا عند θ=0 أو π، أي التوازي.",
         "النتيجة المطلوبة: a×b=0 ⇔ sinθ=0 ⇔ θ=0 أو π."
       ],
       "scope": "LESSON"
@@ -348,15 +382,17 @@
       "groupId": "T10",
       "expected": "القاعدة مساحتها |a×b| والارتفاع |c·(a×b)|/|a×b| إذا القاعدة غير منحلّة؛ وإذا انحلّت فالحجم صفر.",
       "steps": [
-        "القاعدة مساحتها |a×b| والارتفاع |c·(a×b)|/|a×b| إذا القاعدة غير منحلّة؛ وإذا انحلّت فالحجم صفر.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "إذا كان a×b≠0، فمساحة القاعدة S=|a×b|.",
+        "متجه الوحدة العمودي n=(a×b)/S، ومنه ارتفاع الجسم h=|c·n|.",
+        "إذن V=Sh=|c·(a×b)|. وإذا كان S=0 فالقاعدة منحلّة والحجم والضرب الثلاثي كلاهما صفر."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
       "sourceSpecificCriteriaAr": [
-        "القاعدة مساحتها |a×b| والارتفاع |c·(a×b)|/|a×b| إذا القاعدة غير منحلّة؛ وإذا انحلّت فالحجم صفر.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "إذا كان a×b≠0، فمساحة القاعدة S=|a×b|.",
+        "متجه الوحدة العمودي n=(a×b)/S، ومنه ارتفاع الجسم h=|c·n|.",
+        "إذن V=Sh=|c·(a×b)|. وإذا كان S=0 فالقاعدة منحلّة والحجم والضرب الثلاثي كلاهما صفر.",
         "النتيجة المطلوبة: القاعدة مساحتها |a×b| والارتفاع |c·(a×b)|/|a×b| إذا القاعدة غير منحلّة؛ وإذا انحلّت فالحجم صفر."
       ],
       "scope": "LESSON"
@@ -365,15 +401,17 @@
       "groupId": "E10",
       "expected": "3",
       "steps": [
-        "الضرب المتجهي (1,2,-2)، ومقداره 3.",
-        "تحقق من ترتيب الضرب."
+        "مساحة متوازي الأضلاع تساوي طول a×b.",
+        "احسب a×b=(3×7−(4)×5, 4×4−(2)×7, 2×5−(3)×4)=(1,2,-2).",
+        "المساحة √(9)=3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (1,2,-2)، ومقداره 3.",
-        "تحقق من ترتيب الضرب.",
+        "مساحة متوازي الأضلاع تساوي طول a×b.",
+        "احسب a×b=(3×7−(4)×5, 4×4−(2)×7, 2×5−(3)×4)=(1,2,-2).",
+        "المساحة √(9)=3.",
         "النتيجة المطلوبة: 3"
       ],
       "scope": "LESSON"
@@ -382,15 +420,17 @@
       "groupId": "E11",
       "expected": "√(11)",
       "steps": [
-        "PQ=(-1,2,4)؛ PR=(0,-2,6)؛ PQ×PR=(20,6,2).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي."
+        "خذ P=(2,1,-2) وR=(2,-1,4)؛ PQ=(-1,2,4) وPR=(0,-2,6).",
+        "احسب PQ×PR=(20,6,2)، ومربع طوله 440؛ مربع طول PR يساوي 40.",
+        "من d=|PQ×PR|/|PR| نحصل على √(440/40)=√(11)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23",
       "sourceSpecificCriteriaAr": [
-        "PQ=(-1,2,4)؛ PR=(0,-2,6)؛ PQ×PR=(20,6,2).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي.",
+        "خذ P=(2,1,-2) وR=(2,-1,4)؛ PQ=(-1,2,4) وPR=(0,-2,6).",
+        "احسب PQ×PR=(20,6,2)، ومربع طوله 440؛ مربع طول PR يساوي 40.",
+        "من d=|PQ×PR|/|PR| نحصل على √(440/40)=√(11).",
         "النتيجة المطلوبة: √(11)"
       ],
       "scope": "LESSON"
@@ -399,13 +439,17 @@
       "groupId": "E12",
       "expected": "20",
       "steps": [
-        "a·(b×c)=20؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي."
+        "احسب b×c=(3×7−(4)×5, 4×4−(2)×7, 2×5−(3)×4)=(1,2,-2).",
+        "الضرب الثلاثي a·(b×c)=(6)×(1)+(7)×(2)+(0)×(-2)=20.",
+        "الحجم الهندسي V=|20|=20 وحدة مكعبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24",
       "sourceSpecificCriteriaAr": [
-        "a·(b×c)=20؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي.",
+        "احسب b×c=(3×7−(4)×5, 4×4−(2)×7, 2×5−(3)×4)=(1,2,-2).",
+        "الضرب الثلاثي a·(b×c)=(6)×(1)+(7)×(2)+(0)×(-2)=20.",
+        "الحجم الهندسي V=|20|=20 وحدة مكعبة.",
         "النتيجة المطلوبة: 20"
       ],
       "scope": "LESSON"
@@ -414,13 +458,17 @@
       "groupId": "E13",
       "expected": "36.373 N·m؛ أقصى مقدار 42 N·m",
       "steps": [
-        "|T|=rFsinθ؛ القيمة العظمى عند 90°."
+        "مقدار العزم |τ|=rFsinθ.",
+        "عوض r=0.35 m وF=120 N وθ=60°: |τ|=42sin60° N·m.",
+        "بالحساب |τ|≈36.373 N·m، وأقصى مقدار 42 N·m عند 90°."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
       "sourceSpecificCriteriaAr": [
-        "|T|=rFsinθ؛ القيمة العظمى عند 90°.",
+        "مقدار العزم |τ|=rFsinθ.",
+        "عوض r=0.35 m وF=120 N وθ=60°: |τ|=42sin60° N·m.",
+        "بالحساب |τ|≈36.373 N·m، وأقصى مقدار 42 N·m عند 90°.",
         "النتيجة المطلوبة: 36.373 N·m؛ أقصى مقدار 42 N·m"
       ],
       "scope": "LESSON"
@@ -429,13 +477,17 @@
       "groupId": "E14",
       "expected": "محور z الموجب",
       "steps": [
-        "i×j=k؛ عكس الدوران يعكس القوة."
+        "اتجاه القوة يحدده s×v لأن c موجب.",
+        "(1,0,0)×(0,2,0)=(0,0,2).",
+        "إذن F=(0,0,2c)، وهو في اتجاه محور z الموجب."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
       "sourceSpecificCriteriaAr": [
-        "i×j=k؛ عكس الدوران يعكس القوة.",
+        "اتجاه القوة يحدده s×v لأن c موجب.",
+        "(1,0,0)×(0,2,0)=(0,0,2).",
+        "إذن F=(0,0,2c)، وهو في اتجاه محور z الموجب.",
         "النتيجة المطلوبة: محور z الموجب"
       ],
       "scope": "LESSON"
@@ -444,15 +496,17 @@
       "groupId": "W1",
       "expected": "طول المسار المباشر لا يتجاوز طول المسار المكسّر.",
       "steps": [
-        "طول المسار المباشر لا يتجاوز طول المسار المكسّر.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "خذ نقاطاً O,A,B بحيث OA=a وAB=b؛ إذن OB=a+b.",
+        "المسار المباشر OB هو أقصر مسافة بين نقطتي البداية والنهاية، مقارنة بالمسار O→A→B.",
+        "لذلك |a+b|≤|a|+|b|، وتتساويان إذا وقع A على القطعة OB."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
       "sourceSpecificCriteriaAr": [
-        "طول المسار المباشر لا يتجاوز طول المسار المكسّر.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "خذ نقاطاً O,A,B بحيث OA=a وAB=b؛ إذن OB=a+b.",
+        "المسار المباشر OB هو أقصر مسافة بين نقطتي البداية والنهاية، مقارنة بالمسار O→A→B.",
+        "لذلك |a+b|≤|a|+|b|، وتتساويان إذا وقع A على القطعة OB.",
         "النتيجة المطلوبة: طول المسار المباشر لا يتجاوز طول المسار المكسّر."
       ],
       "scope": "LESSON"
@@ -461,15 +515,17 @@
       "groupId": "W2",
       "expected": "لا؛ a=(1,0),b=(1,2),c=(1,3) مثال مضاد.",
       "steps": [
-        "لا؛ a=(1,0),b=(1,2),c=(1,3) مثال مضاد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اختر a=(1,0)، b=(1,2)، c=(1,3).",
+        "احسب a·b=1 وa·c=1.",
+        "مع أن b≠c؛ فالضرب في a يقيس المركبة الأولى فقط ولا يحدد المتجه كاملاً."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
       "sourceSpecificCriteriaAr": [
-        "لا؛ a=(1,0),b=(1,2),c=(1,3) مثال مضاد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اختر a=(1,0)، b=(1,2)، c=(1,3).",
+        "احسب a·b=1 وa·c=1.",
+        "مع أن b≠c؛ فالضرب في a يقيس المركبة الأولى فقط ولا يحدد المتجه كاملاً.",
         "النتيجة المطلوبة: لا؛ a=(1,0),b=(1,2),c=(1,3) مثال مضاد."
       ],
       "scope": "LESSON"
@@ -478,15 +534,17 @@
       "groupId": "W3",
       "expected": "إذا |b|=1 فإن comp_b a=a·b، وللوحدتين cosθ=a·b.",
       "steps": [
-        "إذا |b|=1 فإن comp_b a=a·b، وللوحدتين cosθ=a·b.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "المركبة الموقعة على اتجاه b هي comp_b a=(a·b)/|b|.",
+        "عندما |b|=1 تختفي القسمة فتصبح comp_b a=a·b.",
+        "وإذا كان a وحدة أيضاً فإن cosθ=(a·b)/(|a||b|)=a·b."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
       "sourceSpecificCriteriaAr": [
-        "إذا |b|=1 فإن comp_b a=a·b، وللوحدتين cosθ=a·b.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "المركبة الموقعة على اتجاه b هي comp_b a=(a·b)/|b|.",
+        "عندما |b|=1 تختفي القسمة فتصبح comp_b a=a·b.",
+        "وإذا كان a وحدة أيضاً فإن cosθ=(a·b)/(|a||b|)=a·b.",
         "النتيجة المطلوبة: إذا |b|=1 فإن comp_b a=a·b، وللوحدتين cosθ=a·b."
       ],
       "scope": "LESSON"
@@ -495,15 +553,17 @@
       "groupId": "W4",
       "expected": "صفر، لأن cos90°=0؛ لا مركبة على اتجاه الحركة.",
       "steps": [
-        "صفر، لأن cos90°=0؛ لا مركبة على اتجاه الحركة.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "الشغل W=F·d=|F||d|cosθ.",
+        "بالتعامد θ=90° ومن ثم cosθ=0.",
+        "فتنعدم مركبة القوة على اتجاه الإزاحة ويكون W=0 J."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
       "sourceSpecificCriteriaAr": [
-        "صفر، لأن cos90°=0؛ لا مركبة على اتجاه الحركة.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "الشغل W=F·d=|F||d|cosθ.",
+        "بالتعامد θ=90° ومن ثم cosθ=0.",
+        "فتنعدم مركبة القوة على اتجاه الإزاحة ويكون W=0 J.",
         "النتيجة المطلوبة: صفر، لأن cos90°=0؛ لا مركبة على اتجاه الحركة."
       ],
       "scope": "LESSON"
@@ -720,61 +780,77 @@
     },
     {
       "groupId": "A15",
-      "expected": "(1,3,0)؛ k=2/3",
+      "expected": "(1,3,0)؛ k=−6",
       "steps": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0."
+        "اختر المتجه w=(1,3,0)؛ حاصل ضربه مع (3,-1,0) هو (1)×(3)+(3)×(-1)+(0)×(0)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (1)k+(6)=0.",
+        "بحلها نجد k=-6؛ وبالتعويض يعود الضرب النقطي إلى الصفر."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
       "sourceSpecificCriteriaAr": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0.",
-        "النتيجة المطلوبة: (1,3,0)؛ k=2/3"
+        "اختر المتجه w=(1,3,0)؛ حاصل ضربه مع (3,-1,0) هو (1)×(3)+(3)×(-1)+(0)×(0)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (1)k+(6)=0.",
+        "بحلها نجد k=-6؛ وبالتعويض يعود الضرب النقطي إلى الصفر.",
+        "النتيجة المطلوبة: (1,3,0)؛ k=−6"
       ],
       "scope": "LESSON"
     },
     {
       "groupId": "A16",
-      "expected": "(1,5,0)؛ k=8/5",
+      "expected": "(1,5,0)؛ k=−10",
       "steps": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0."
+        "اختر المتجه w=(1,5,0)؛ حاصل ضربه مع (5,-1,2) هو (1)×(5)+(5)×(-1)+(0)×(2)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (1)k+(10)=0.",
+        "بحلها نجد k=-10؛ وبالتعويض يعود الضرب النقطي إلى الصفر."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
       "sourceSpecificCriteriaAr": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0.",
-        "النتيجة المطلوبة: (1,5,0)؛ k=8/5"
+        "اختر المتجه w=(1,5,0)؛ حاصل ضربه مع (5,-1,2) هو (1)×(5)+(5)×(-1)+(0)×(2)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (1)k+(10)=0.",
+        "بحلها نجد k=-10؛ وبالتعويض يعود الضرب النقطي إلى الصفر.",
+        "النتيجة المطلوبة: (1,5,0)؛ k=−10"
       ],
       "scope": "LESSON"
     },
     {
       "groupId": "A17",
-      "expected": "(-2,5,0)؛ k=-7/5",
+      "expected": "(-2,5,0)؛ k=5",
       "steps": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0."
+        "اختر المتجه w=(-2,5,0)؛ حاصل ضربه مع (5,2,-1) هو (-2)×(5)+(5)×(2)+(0)×(-1)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (-2)k+(10)=0.",
+        "بحلها نجد k=5؛ وبالتعويض يعود الضرب النقطي إلى الصفر."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
       "sourceSpecificCriteriaAr": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0.",
-        "النتيجة المطلوبة: (-2,5,0)؛ k=-7/5"
+        "اختر المتجه w=(-2,5,0)؛ حاصل ضربه مع (5,2,-1) هو (-2)×(5)+(5)×(2)+(0)×(-1)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (-2)k+(10)=0.",
+        "بحلها نجد k=5؛ وبالتعويض يعود الضرب النقطي إلى الصفر.",
+        "النتيجة المطلوبة: (-2,5,0)؛ k=5"
       ],
       "scope": "LESSON"
     },
     {
       "groupId": "A18",
-      "expected": "(0,2,0)؛ k=-6",
+      "expected": "(2,0,1)؛ k=3/2",
       "steps": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0."
+        "اختر المتجه w=(2,0,1)؛ حاصل ضربه مع (2,0,-4) هو (2)×(2)+(0)×(0)+(1)×(-4)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (2)k+(-3)=0.",
+        "بحلها نجد k=3/2؛ وبالتعويض يعود الضرب النقطي إلى الصفر."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
       "sourceSpecificCriteriaAr": [
-        "اختر (−y,x,0)؛ ثم حل u₁k+2u₂−3u₃=0.",
-        "النتيجة المطلوبة: (0,2,0)؛ k=-6"
+        "اختر المتجه w=(2,0,1)؛ حاصل ضربه مع (2,0,-4) هو (2)×(2)+(0)×(0)+(1)×(-4)=0.",
+        "شرط التعامد الآخر w·(k,2,−3)=0 يعطي (2)k+(-3)=0.",
+        "بحلها نجد k=3/2؛ وبالتعويض يعود الضرب النقطي إلى الصفر.",
+        "النتيجة المطلوبة: (2,0,1)؛ k=3/2"
       ],
       "scope": "LESSON"
     },
@@ -884,13 +960,17 @@
       "groupId": "A25",
       "expected": "96000.00 J",
       "steps": [
-        "W=|F||d|cosθ."
+        "الشغل هو W=Fd cosθ لأن الإزاحة والقوة متجهان.",
+        "عوض F=160 N وd=1200 m وθ=60°، فينتج W=192000cos60° J.",
+        "بالحساب W=96000.00 J."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55",
       "sourceSpecificCriteriaAr": [
-        "W=|F||d|cosθ.",
+        "الشغل هو W=Fd cosθ لأن الإزاحة والقوة متجهان.",
+        "عوض F=160 N وd=1200 m وθ=60°، فينتج W=192000cos60° J.",
+        "بالحساب W=96000.00 J.",
         "النتيجة المطلوبة: 96000.00 J"
       ],
       "scope": "LESSON"
@@ -899,13 +979,17 @@
       "groupId": "A26",
       "expected": "166276.88 J",
       "steps": [
-        "W=|F||d|cosθ."
+        "الشغل هو W=Fd cosθ لأن الإزاحة والقوة متجهان.",
+        "عوض F=160 N وd=1200 m وθ=30°، فينتج W=192000cos30° J.",
+        "بالحساب W=166276.88 J."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56",
       "sourceSpecificCriteriaAr": [
-        "W=|F||d|cosθ.",
+        "الشغل هو W=Fd cosθ لأن الإزاحة والقوة متجهان.",
+        "عوض F=160 N وd=1200 m وθ=30°، فينتج W=192000cos30° J.",
+        "بالحساب W=166276.88 J.",
         "النتيجة المطلوبة: 166276.88 J"
       ],
       "scope": "LESSON"
@@ -914,15 +998,17 @@
       "groupId": "A27",
       "expected": "cosθ تتناقص على [0,π]؛ لذلك الزاوية الأصغر تعطي مركبة أكبر.",
       "steps": [
-        "cosθ تتناقص على [0,π]؛ لذلك الزاوية الأصغر تعطي مركبة أكبر.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "مع ثبات F,d الموجبين يكون W=Fd cosθ.",
+        "إذا 0≤θ₁<θ₂≤90° فإن cosθ₁>cosθ₂ لأن جيب التمام متناقص هناك.",
+        "إذن W₁>W₂؛ تقليل الزاوية يزيد المركبة الموازية للحركة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57",
       "sourceSpecificCriteriaAr": [
-        "cosθ تتناقص على [0,π]؛ لذلك الزاوية الأصغر تعطي مركبة أكبر.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "مع ثبات F,d الموجبين يكون W=Fd cosθ.",
+        "إذا 0≤θ₁<θ₂≤90° فإن cosθ₁>cosθ₂ لأن جيب التمام متناقص هناك.",
+        "إذن W₁>W₂؛ تقليل الزاوية يزيد المركبة الموازية للحركة.",
         "النتيجة المطلوبة: cosθ تتناقص على [0,π]؛ لذلك الزاوية الأصغر تعطي مركبة أكبر."
       ],
       "scope": "LESSON"
@@ -931,13 +1017,17 @@
       "groupId": "A28",
       "expected": "160√2 N",
       "steps": [
-        "Fcos60°=160cos45°."
+        "الشغلان متساويان والمسافة ثابتة، فيلزم F₂cos60°=160cos45°.",
+        "نعوض cos60°=1/2 وcos45°=√2/2.",
+        "بحل المعادلة F₂=160√2 N."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
       "sourceSpecificCriteriaAr": [
-        "Fcos60°=160cos45°.",
+        "الشغلان متساويان والمسافة ثابتة، فيلزم F₂cos60°=160cos45°.",
+        "نعوض cos60°=1/2 وcos45°=√2/2.",
+        "بحل المعادلة F₂=160√2 N.",
         "النتيجة المطلوبة: 160√2 N"
       ],
       "scope": "LESSON"
@@ -976,15 +1066,17 @@
       "groupId": "A31a",
       "expected": "لا؛ مثال a=(1,0),b=(2,1),c=(2,3).",
       "steps": [
-        "لا؛ مثال a=(1,0),b=(2,1),c=(2,3).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "خذ a=(1,0)، b=(2,1)، c=(2,3).",
+        "نجد a·b=2 وa·c=2.",
+        "ومع ذلك تختلف المركبتان الثانيتان، لذا b≠c."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
       "sourceSpecificCriteriaAr": [
-        "لا؛ مثال a=(1,0),b=(2,1),c=(2,3).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "خذ a=(1,0)، b=(2,1)، c=(2,3).",
+        "نجد a·b=2 وa·c=2.",
+        "ومع ذلك تختلف المركبتان الثانيتان، لذا b≠c.",
         "النتيجة المطلوبة: لا؛ مثال a=(1,0),b=(2,1),c=(2,3)."
       ],
       "scope": "LESSON"
@@ -993,15 +1085,17 @@
       "groupId": "A31b",
       "expected": "نعم بالتعويض.",
       "steps": [
-        "نعم بالتعويض.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "افترض b=c، أي bᵢ=cᵢ لكل مركبة.",
+        "إذن aᵢbᵢ=aᵢcᵢ لكل i.",
+        "بجمعها a·b=a·c."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
       "sourceSpecificCriteriaAr": [
-        "نعم بالتعويض.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "افترض b=c، أي bᵢ=cᵢ لكل مركبة.",
+        "إذن aᵢbᵢ=aᵢcᵢ لكل i.",
+        "بجمعها a·b=a·c.",
         "النتيجة المطلوبة: نعم بالتعويض."
       ],
       "scope": "LESSON"
@@ -1010,15 +1104,17 @@
       "groupId": "A31c",
       "expected": "نعم بالتعريف.",
       "steps": [
-        "نعم بالتعريف.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "بالتعريف a·a=Σaᵢaᵢ.",
+        "كل حد يساوي aᵢ²، لذا a·a=Σaᵢ².",
+        "من تعريف الطول |a|²=Σaᵢ² فتثبت المساواة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
       "sourceSpecificCriteriaAr": [
-        "نعم بالتعريف.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "بالتعريف a·a=Σaᵢaᵢ.",
+        "كل حد يساوي aᵢ²، لذا a·a=Σaᵢ².",
+        "من تعريف الطول |a|²=Σaᵢ² فتثبت المساواة.",
         "النتيجة المطلوبة: نعم بالتعريف."
       ],
       "scope": "LESSON"
@@ -1027,15 +1123,17 @@
       "groupId": "A31d",
       "expected": "لا؛ a=(2,0),b=(1,10),c=(1,0).",
       "steps": [
-        "لا؛ a=(2,0),b=(1,10),c=(1,0).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اختر a=(2,0)، b=(1,10)، c=(1,0).",
+        "نجد a·c=2>b·c=1.",
+        "لكن |a|=2<√101=|b|؛ إذن المقارنة لا تلزم."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
       "sourceSpecificCriteriaAr": [
-        "لا؛ a=(2,0),b=(1,10),c=(1,0).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اختر a=(2,0)، b=(1,10)، c=(1,0).",
+        "نجد a·c=2>b·c=1.",
+        "لكن |a|=2<√101=|b|؛ إذن المقارنة لا تلزم.",
         "النتيجة المطلوبة: لا؛ a=(2,0),b=(1,10),c=(1,0)."
       ],
       "scope": "LESSON"
@@ -1044,15 +1142,17 @@
       "groupId": "A31e",
       "expected": "لا؛ i وj.",
       "steps": [
-        "لا؛ i وj.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "خذ i=(1,0,0) وj=(0,1,0).",
+        "طول كل منهما يساوي 1.",
+        "لكن مركباتهما واتجاهاهما مختلفان؛ تساوي الطول لا يعني تساوي المتجه."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
       "sourceSpecificCriteriaAr": [
-        "لا؛ i وj.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "خذ i=(1,0,0) وj=(0,1,0).",
+        "طول كل منهما يساوي 1.",
+        "لكن مركباتهما واتجاهاهما مختلفان؛ تساوي الطول لا يعني تساوي المتجه.",
         "النتيجة المطلوبة: لا؛ i وj."
       ],
       "scope": "LESSON"
@@ -1061,15 +1161,17 @@
       "groupId": "A32",
       "expected": "التوافق مع الضرب العددي.",
       "steps": [
-        "التوافق مع الضرب العددي.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "لتكن λ=1/√17.",
+        "بالتعريف (λa)·b=Σ(λaᵢ)bᵢ.",
+        "نخرج العدد الثابت λ من المجموع فنحصل على λ(a·b)، وهي خاصية التوافق مع الضرب العددي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66",
       "sourceSpecificCriteriaAr": [
-        "التوافق مع الضرب العددي.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "لتكن λ=1/√17.",
+        "بالتعريف (λa)·b=Σ(λaᵢ)bᵢ.",
+        "نخرج العدد الثابت λ من المجموع فنحصل على λ(a·b)، وهي خاصية التوافق مع الضرب العددي.",
         "النتيجة المطلوبة: التوافق مع الضرب العددي."
       ],
       "scope": "LESSON"
@@ -1078,15 +1180,17 @@
       "groupId": "A33",
       "expected": "a·c=-4 < a·b=0 < b·c=3.",
       "steps": [
-        "a·c=-4 < a·b=0 < b·c=3.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "a·b=(-1)×(2)+(2)×(1)=0.",
+        "a·c=(-1)×(2)+(2)×(-1)=-4، وb·c=(2)×(2)+(1)×(-1)=3.",
+        "بترتيب القيم تصاعدياً: a·c=-4 < a·b=0 < b·c=3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67",
       "sourceSpecificCriteriaAr": [
-        "a·c=-4 < a·b=0 < b·c=3.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "a·b=(-1)×(2)+(2)×(1)=0.",
+        "a·c=(-1)×(2)+(2)×(-1)=-4، وb·c=(2)×(2)+(1)×(-1)=3.",
+        "بترتيب القيم تصاعدياً: a·c=-4 < a·b=0 < b·c=3.",
         "النتيجة المطلوبة: a·c=-4 < a·b=0 < b·c=3."
       ],
       "scope": "LESSON"
@@ -1095,15 +1199,17 @@
       "groupId": "A34",
       "expected": "a·c=4 < a·b=6 < b·c=12.",
       "steps": [
-        "a·c=4 < a·b=6 < b·c=12.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "a·b=(1)×(3)+(3)×(1)=6.",
+        "a·c=(1)×(4)+(3)×(0)=4، وb·c=(3)×(4)+(1)×(0)=12.",
+        "بترتيب القيم تصاعدياً: a·c=4 < a·b=6 < b·c=12."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
       "sourceSpecificCriteriaAr": [
-        "a·c=4 < a·b=6 < b·c=12.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "a·b=(1)×(3)+(3)×(1)=6.",
+        "a·c=(1)×(4)+(3)×(0)=4، وb·c=(3)×(4)+(1)×(0)=12.",
+        "بترتيب القيم تصاعدياً: a·c=4 < a·b=6 < b·c=12.",
         "النتيجة المطلوبة: a·c=4 < a·b=6 < b·c=12."
       ],
       "scope": "LESSON"
@@ -1112,13 +1218,17 @@
       "groupId": "A35",
       "expected": "b=a/√5 ثم b=−a/√5",
       "steps": [
-        "متجه الوحدة في اتجاه a له مركبة قياسية 1."
+        "احسب |a|=√(2²+1²)=√5.",
+        "اختر b=a/√5، فيكون a·b=5/√5=√5 ومن ثم comp_a b=1.",
+        "بعكس الإشارة b=−a/√5 تصبح المركبة −1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "sourceSpecificCriteriaAr": [
-        "متجه الوحدة في اتجاه a له مركبة قياسية 1.",
+        "احسب |a|=√(2²+1²)=√5.",
+        "اختر b=a/√5، فيكون a·b=5/√5=√5 ومن ثم comp_a b=1.",
+        "بعكس الإشارة b=−a/√5 تصبح المركبة −1.",
         "النتيجة المطلوبة: b=a/√5 ثم b=−a/√5"
       ],
       "scope": "LESSON"
@@ -1127,13 +1237,17 @@
       "groupId": "A36",
       "expected": "b=(1,0) ثم b=a",
       "steps": [
-        "الإسقاط على المحور الأفقي، ثم على الاتجاه نفسه."
+        "صيغة الإسقاط proj_b a=(a·b)b/(b·b) للمتجه b غير الصفري.",
+        "مع b=(1,0)، البسط a·b=4 والمقام 1، فيكون الإسقاط (4,0).",
+        "مع b=a=(4,−2)، النسبة a·a/(a·a)=1 والإسقاط a نفسه."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
       "sourceSpecificCriteriaAr": [
-        "الإسقاط على المحور الأفقي، ثم على الاتجاه نفسه.",
+        "صيغة الإسقاط proj_b a=(a·b)b/(b·b) للمتجه b غير الصفري.",
+        "مع b=(1,0)، البسط a·b=4 والمقام 1، فيكون الإسقاط (4,0).",
+        "مع b=a=(4,−2)، النسبة a·a/(a·a)=1 والإسقاط a نفسه.",
         "النتيجة المطلوبة: b=(1,0) ثم b=a"
       ],
       "scope": "LESSON"
@@ -1142,13 +1256,17 @@
       "groupId": "A37",
       "expected": "90.0°؛ 36.7°؛ 53.3°",
       "steps": [
-        "اطرح إحداثيات الرأس من جاريه ثم استعمل صيغة الزاوية."
+        "عند الرأس 1، متجها الضلعين (0,-1,2) و(2,-2,-1)؛ cosθ=0/√(5×9)، وبالتالي θ≈90.0°.",
+        "عند الرأس 2، متجها الضلعين (-2,2,1) و(-2,1,3)؛ cosθ=9/√(9×14)، وبالتالي θ≈36.7°.",
+        "عند الرأس 3، متجها الضلعين (2,-1,-3) و(0,1,-2)؛ cosθ=5/√(14×5)، وبالتالي θ≈53.3°."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
       "sourceSpecificCriteriaAr": [
-        "اطرح إحداثيات الرأس من جاريه ثم استعمل صيغة الزاوية.",
+        "عند الرأس 1، متجها الضلعين (0,-1,2) و(2,-2,-1)؛ cosθ=0/√(5×9)، وبالتالي θ≈90.0°.",
+        "عند الرأس 2، متجها الضلعين (-2,2,1) و(-2,1,3)؛ cosθ=9/√(9×14)، وبالتالي θ≈36.7°.",
+        "عند الرأس 3، متجها الضلعين (2,-1,-3) و(0,1,-2)؛ cosθ=5/√(14×5)، وبالتالي θ≈53.3°.",
         "النتيجة المطلوبة: 90.0°؛ 36.7°؛ 53.3°"
       ],
       "scope": "LESSON"
@@ -1157,13 +1275,19 @@
       "groupId": "A38",
       "expected": "64.9°؛ 90.0°؛ 16.7°؛ 48.5°",
       "steps": [
-        "اطرح إحداثيات الرأس من جاريه ثم استعمل صيغة الزاوية."
+        "عند الرأس 1، متجها الضلعين (2,0,1) و(0,1,3)؛ cosθ=3/√(5×10)، وبالتالي θ≈64.9°.",
+        "عند الرأس 2، متجها الضلعين (0,-1,-3) و(-6,-3,1)؛ cosθ=0/√(10×46)، وبالتالي θ≈90.0°.",
+        "عند الرأس 3، متجها الضلعين (6,3,-1) و(8,2,-3)؛ cosθ=57/√(46×77)، وبالتالي θ≈16.7°.",
+        "عند الرأس 4، متجها الضلعين (-8,-2,3) و(-2,0,-1)؛ cosθ=13/√(77×5)، وبالتالي θ≈48.5°."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
       "sourceSpecificCriteriaAr": [
-        "اطرح إحداثيات الرأس من جاريه ثم استعمل صيغة الزاوية.",
+        "عند الرأس 1، متجها الضلعين (2,0,1) و(0,1,3)؛ cosθ=3/√(5×10)، وبالتالي θ≈64.9°.",
+        "عند الرأس 2، متجها الضلعين (0,-1,-3) و(-6,-3,1)؛ cosθ=0/√(10×46)، وبالتالي θ≈90.0°.",
+        "عند الرأس 3، متجها الضلعين (6,3,-1) و(8,2,-3)؛ cosθ=57/√(46×77)، وبالتالي θ≈16.7°.",
+        "عند الرأس 4، متجها الضلعين (-8,-2,3) و(-2,0,-1)؛ cosθ=13/√(77×5)، وبالتالي θ≈48.5°.",
         "النتيجة المطلوبة: 64.9°؛ 90.0°؛ 16.7°؛ 48.5°"
       ],
       "scope": "LESSON"
@@ -1172,15 +1296,17 @@
       "groupId": "A39",
       "expected": "خذ متجهاً عمودياً n=(a,b)؛ مقدار إسقاط فرق النقطة عن أي نقطة على الخط هو |ax₀+by₀+c|/√(a²+b²).",
       "steps": [
-        "خذ متجهاً عمودياً n=(a,b)؛ مقدار إسقاط فرق النقطة عن أي نقطة على الخط هو |ax₀+by₀+c|/√(a²+b²).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "افترض (a,b)≠(0,0) واختر P₁=(x₁,y₁) على المستقيم، حيث ax₁+by₁+c=0.",
+        "المتجه العمودي n=(a,b) وطوله √(a²+b²)، لذا البعد هو |(P₀−P₁)·n|/|n|.",
+        "بتوسيع البسط وتعويض ax₁+by₁=−c نحصل على |ax₀+by₀+c|/√(a²+b²)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/73",
       "sourceSpecificCriteriaAr": [
-        "خذ متجهاً عمودياً n=(a,b)؛ مقدار إسقاط فرق النقطة عن أي نقطة على الخط هو |ax₀+by₀+c|/√(a²+b²).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "افترض (a,b)≠(0,0) واختر P₁=(x₁,y₁) على المستقيم، حيث ax₁+by₁+c=0.",
+        "المتجه العمودي n=(a,b) وطوله √(a²+b²)، لذا البعد هو |(P₀−P₁)·n|/|n|.",
+        "بتوسيع البسط وتعويض ax₁+by₁=−c نحصل على |ax₀+by₀+c|/√(a²+b²).",
         "النتيجة المطلوبة: خذ متجهاً عمودياً n=(a,b)؛ مقدار إسقاط فرق النقطة عن أي نقطة على الخط هو |ax₀+by₀+c|/√(a²+b²)."
       ],
       "scope": "LESSON"
@@ -1189,15 +1315,17 @@
       "groupId": "A40",
       "expected": "اختر نقطة على الأول وعوضها في صيغة البعد عن الثاني، فتحصل على |d−c|/√(a²+b²).",
       "steps": [
-        "اختر نقطة على الأول وعوضها في صيغة البعد عن الثاني، فتحصل على |d−c|/√(a²+b²).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اختر P=(x,y) على الأول بحيث ax+by=−c، مع (a,b)≠(0,0).",
+        "المسافة العمودية منه إلى المستقيم الثاني هي |ax+by+d|/√(a²+b²).",
+        "بالتعويض تصبح |d−c|/√(a²+b²)، وهي ثابتة لكل نقطة على الأول."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/74",
       "sourceSpecificCriteriaAr": [
-        "اختر نقطة على الأول وعوضها في صيغة البعد عن الثاني، فتحصل على |d−c|/√(a²+b²).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اختر P=(x,y) على الأول بحيث ax+by=−c، مع (a,b)≠(0,0).",
+        "المسافة العمودية منه إلى المستقيم الثاني هي |ax+by+d|/√(a²+b²).",
+        "بالتعويض تصبح |d−c|/√(a²+b²)، وهي ثابتة لكل نقطة على الأول.",
         "النتيجة المطلوبة: اختر نقطة على الأول وعوضها في صيغة البعد عن الثاني، فتحصل على |d−c|/√(a²+b²)."
       ],
       "scope": "LESSON"
@@ -1206,15 +1334,17 @@
       "groupId": "A41",
       "expected": "cosθ=(1,…,1)·(1,0,…,0)/√n=1/√n؛ للمربع 45° وللمكعب arccos(1/√3).",
       "steps": [
-        "cosθ=(1,…,1)·(1,0,…,0)/√n=1/√n؛ للمربع 45° وللمكعب arccos(1/√3).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "في مكعب ضلع وحدي، متجه القطر هو (1,…,1) وأحد الأضلاع e₁=(1,0,…,0).",
+        "الضرب النقطي يساوي 1، والطولان √n و1.",
+        "إذن cosθ=1/√n؛ عند n=2 الزاوية 45°، وعند n=3 تساوي arccos(1/√3)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/75",
       "sourceSpecificCriteriaAr": [
-        "cosθ=(1,…,1)·(1,0,…,0)/√n=1/√n؛ للمربع 45° وللمكعب arccos(1/√3).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "في مكعب ضلع وحدي، متجه القطر هو (1,…,1) وأحد الأضلاع e₁=(1,0,…,0).",
+        "الضرب النقطي يساوي 1، والطولان √n و1.",
+        "إذن cosθ=1/√n؛ عند n=2 الزاوية 45°، وعند n=3 تساوي arccos(1/√3).",
         "النتيجة المطلوبة: cosθ=(1,…,1)·(1,0,…,0)/√n=1/√n؛ للمربع 45° وللمكعب arccos(1/√3)."
       ],
       "scope": "LESSON"
@@ -1223,15 +1353,17 @@
       "groupId": "A42",
       "expected": "وسع |a+b|² و|a−b|² واجمع؛ الناتج 2|a|²+2|b|².",
       "steps": [
-        "وسع |a+b|² و|a−b|² واجمع؛ الناتج 2|a|²+2|b|².",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "وسع |a+b|²=|a|²+2a·b+|b|².",
+        "وسع |a−b|²=|a|²−2a·b+|b|².",
+        "بالجمع يُلغى الحدان المتعاكسان: |a+b|²+|a−b|²=2|a|²+2|b|²."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/76",
       "sourceSpecificCriteriaAr": [
-        "وسع |a+b|² و|a−b|² واجمع؛ الناتج 2|a|²+2|b|².",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "وسع |a+b|²=|a|²+2a·b+|b|².",
+        "وسع |a−b|²=|a|²−2a·b+|b|².",
+        "بالجمع يُلغى الحدان المتعاكسان: |a+b|²+|a−b|²=2|a|²+2|b|².",
         "النتيجة المطلوبة: وسع |a+b|² و|a−b|² واجمع؛ الناتج 2|a|²+2|b|²."
       ],
       "scope": "LESSON"
@@ -1240,15 +1372,17 @@
       "groupId": "A43",
       "expected": "عندما يكون المتجهان معتمدين خطياً، ويشمل ذلك المتجه الصفري.",
       "steps": [
-        "عندما يكون المتجهان معتمدين خطياً، ويشمل ذلك المتجه الصفري.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "إذا كان أحد المتجهين صفراً تتحقق المساواة مباشرة.",
+        "للمتجهين غير الصفريين تتطلب |a·b|=|a||b| أن |cosθ|=1.",
+        "هذا يعني θ=0 أو π، أي إن أحد المتجهين مضاعف عددي للآخر."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
       "sourceSpecificCriteriaAr": [
-        "عندما يكون المتجهان معتمدين خطياً، ويشمل ذلك المتجه الصفري.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "إذا كان أحد المتجهين صفراً تتحقق المساواة مباشرة.",
+        "للمتجهين غير الصفريين تتطلب |a·b|=|a||b| أن |cosθ|=1.",
+        "هذا يعني θ=0 أو π، أي إن أحد المتجهين مضاعف عددي للآخر.",
         "النتيجة المطلوبة: عندما يكون المتجهان معتمدين خطياً، ويشمل ذلك المتجه الصفري."
       ],
       "scope": "LESSON"
@@ -1257,15 +1391,17 @@
       "groupId": "A44",
       "expected": "إذا كان أحدهما صفراً أو كانا في الاتجاه نفسه.",
       "steps": [
-        "إذا كان أحدهما صفراً أو كانا في الاتجاه نفسه.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "مربع متباينة المثلث يصبح مساواة إذا وفقط إذا a·b=|a||b|.",
+        "لغير الصفريين تعني العلاقة cosθ=1، ومن ثم θ=0.",
+        "إذن يتحقق التساوي عند الاتجاه نفسه أو عندما يكون أحد المتجهين صفراً."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
       "sourceSpecificCriteriaAr": [
-        "إذا كان أحدهما صفراً أو كانا في الاتجاه نفسه.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "مربع متباينة المثلث يصبح مساواة إذا وفقط إذا a·b=|a||b|.",
+        "لغير الصفريين تعني العلاقة cosθ=1، ومن ثم θ=0.",
+        "إذن يتحقق التساوي عند الاتجاه نفسه أو عندما يكون أحد المتجهين صفراً.",
         "النتيجة المطلوبة: إذا كان أحدهما صفراً أو كانا في الاتجاه نفسه."
       ],
       "scope": "LESSON"
@@ -1274,15 +1410,17 @@
       "groupId": "A45",
       "expected": "طبق متباينة المثلث على a=(a−b)+b ثم على b=(b−a)+a.",
       "steps": [
-        "طبق متباينة المثلث على a=(a−b)+b ثم على b=(b−a)+a.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "من a=(a−b)+b نحصل على |a|≤|a−b|+|b|، أي |a|−|b|≤|a−b|.",
+        "وبتبديل a وb نحصل على |b|−|a|≤|a−b|.",
+        "بأخذ الأكبر من الفرقين ينتج ||a|−|b||≤|a−b|."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
       "sourceSpecificCriteriaAr": [
-        "طبق متباينة المثلث على a=(a−b)+b ثم على b=(b−a)+a.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "من a=(a−b)+b نحصل على |a|≤|a−b|+|b|، أي |a|−|b|≤|a−b|.",
+        "وبتبديل a وb نحصل على |b|−|a|≤|a−b|.",
+        "بأخذ الأكبر من الفرقين ينتج ||a|−|b||≤|a−b|.",
         "النتيجة المطلوبة: طبق متباينة المثلث على a=(a−b)+b ثم على b=(b−a)+a."
       ],
       "scope": "LESSON"
@@ -1291,13 +1429,17 @@
       "groupId": "A46",
       "expected": "24",
       "steps": [
-        "كوشي–شفارتز؛ تتحقق عند الاتجاه نفسه."
+        "a·b=|a||b|cosθ=24cosθ.",
+        "بما أن cosθ≤1 فإن a·b≤24.",
+        "يتحقق الحد عند θ=0، لذا القيمة العظمى 24."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
       "sourceSpecificCriteriaAr": [
-        "كوشي–شفارتز؛ تتحقق عند الاتجاه نفسه.",
+        "a·b=|a||b|cosθ=24cosθ.",
+        "بما أن cosθ≤1 فإن a·b≤24.",
+        "يتحقق الحد عند θ=0، لذا القيمة العظمى 24.",
         "النتيجة المطلوبة: 24"
       ],
       "scope": "LESSON"
@@ -1306,15 +1448,17 @@
       "groupId": "A47",
       "expected": "a=(2/3)b، أو b=(3/2)a.",
       "steps": [
-        "a=(2/3)b، أو b=(3/2)a.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "القيمة العظمى للضرب النقطي تتحقق عند cosθ=1، أي الاتجاه نفسه.",
+        "لذلك a=λb حيث λ>0.",
+        "من 4=λ×6 ينتج λ=2/3، أي a=(2/3)b."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/81",
       "sourceSpecificCriteriaAr": [
-        "a=(2/3)b، أو b=(3/2)a.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "القيمة العظمى للضرب النقطي تتحقق عند cosθ=1، أي الاتجاه نفسه.",
+        "لذلك a=λb حيث λ>0.",
+        "من 4=λ×6 ينتج λ=2/3، أي a=(2/3)b.",
         "النتيجة المطلوبة: a=(2/3)b، أو b=(3/2)a."
       ],
       "scope": "LESSON"
@@ -1323,15 +1467,17 @@
       "groupId": "A48",
       "expected": "طبق كوشي–شفارتز على (|aᵢ|) و(|bᵢ|)؛ المجاميع الجزئية غير السالبة متزايدة ومحدودة بجداء نهايتي مجموعي المربعات.",
       "steps": [
-        "طبق كوشي–شفارتز على (|aᵢ|) و(|bᵢ|)؛ المجاميع الجزئية غير السالبة متزايدة ومحدودة بجداء نهايتي مجموعي المربعات.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "لأي n طبق كوشي–شفارتز على (|aᵢ|) و(|bᵢ|): (Σ₁ⁿ|aᵢbᵢ|)²≤(Σ₁ⁿaᵢ²)(Σ₁ⁿbᵢ²).",
+        "إذا تقارب مجموعا المربعات إلى A,B فإن المجاميع الجزئية للمقادير المطلقة لا تتجاوز √(AB).",
+        "هذه المجاميع متزايدة وغير سالبة ومحدودة؛ إذن تتقارب ويكون Σaᵢbᵢ متقارباً تقارباً مطلقاً."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/82",
       "sourceSpecificCriteriaAr": [
-        "طبق كوشي–شفارتز على (|aᵢ|) و(|bᵢ|)؛ المجاميع الجزئية غير السالبة متزايدة ومحدودة بجداء نهايتي مجموعي المربعات.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "لأي n طبق كوشي–شفارتز على (|aᵢ|) و(|bᵢ|): (Σ₁ⁿ|aᵢbᵢ|)²≤(Σ₁ⁿaᵢ²)(Σ₁ⁿbᵢ²).",
+        "إذا تقارب مجموعا المربعات إلى A,B فإن المجاميع الجزئية للمقادير المطلقة لا تتجاوز √(AB).",
+        "هذه المجاميع متزايدة وغير سالبة ومحدودة؛ إذن تتقارب ويكون Σaᵢbᵢ متقارباً تقارباً مطلقاً.",
         "النتيجة المطلوبة: طبق كوشي–شفارتز على (|aᵢ|) و(|bᵢ|)؛ المجاميع الجزئية غير السالبة متزايدة ومحدودة بجداء نهايتي مجموعي المربعات."
       ],
       "scope": "LESSON"
@@ -1340,15 +1486,17 @@
       "groupId": "A49",
       "expected": "من (|aᵢ|−|bᵢ|)²≥0 اجمع؛ حد كوشي–شفارتز لا يزيد عن هذا الحد بمتباينة المتوسطين.",
       "steps": [
-        "من (|aᵢ|−|bᵢ|)²≥0 اجمع؛ حد كوشي–شفارتز لا يزيد عن هذا الحد بمتباينة المتوسطين.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "لكل i، (|aᵢ|−|bᵢ|)²≥0.",
+        "بالتوسيع 2|aᵢbᵢ|≤aᵢ²+bᵢ².",
+        "نجمع على i ونقسم على 2 فنحصل على المطلوب."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/83",
       "sourceSpecificCriteriaAr": [
-        "من (|aᵢ|−|bᵢ|)²≥0 اجمع؛ حد كوشي–شفارتز لا يزيد عن هذا الحد بمتباينة المتوسطين.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "لكل i، (|aᵢ|−|bᵢ|)²≥0.",
+        "بالتوسيع 2|aᵢbᵢ|≤aᵢ²+bᵢ².",
+        "نجمع على i ونقسم على 2 فنحصل على المطلوب.",
         "النتيجة المطلوبة: من (|aᵢ|−|bᵢ|)²≥0 اجمع؛ حد كوشي–شفارتز لا يزيد عن هذا الحد بمتباينة المتوسطين."
       ],
       "scope": "LESSON"
@@ -1357,15 +1505,17 @@
       "groupId": "A50",
       "expected": "طبق كوشي–شفارتز على متجه الآحاد؛ Σpᵢ²≥1/n وتتحقق عند pᵢ=1/n.",
       "steps": [
-        "طبق كوشي–شفارتز على متجه الآحاد؛ Σpᵢ²≥1/n وتتحقق عند pᵢ=1/n.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "طبق كوشي–شفارتز على (|a₁|,…,|aₙ|) و(1,…,1) فتحصل على (Σ|aᵢ|)²≤nΣaᵢ².",
+        "وبالنسبة إلى pᵢ≥0، ينتج 1=(Σpᵢ)²≤nΣpᵢ².",
+        "إذن Σpᵢ²≥1/n، وتتحقق القيمة عند pᵢ=1/n لكل i."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
       "sourceSpecificCriteriaAr": [
-        "طبق كوشي–شفارتز على متجه الآحاد؛ Σpᵢ²≥1/n وتتحقق عند pᵢ=1/n.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "طبق كوشي–شفارتز على (|a₁|,…,|aₙ|) و(1,…,1) فتحصل على (Σ|aᵢ|)²≤nΣaᵢ².",
+        "وبالنسبة إلى pᵢ≥0، ينتج 1=(Σpᵢ)²≤nΣpᵢ².",
+        "إذن Σpᵢ²≥1/n، وتتحقق القيمة عند pᵢ=1/n لكل i.",
         "النتيجة المطلوبة: طبق كوشي–شفارتز على متجه الآحاد؛ Σpᵢ²≥1/n وتتحقق عند pᵢ=1/n."
       ],
       "scope": "LESSON"
@@ -1374,15 +1524,17 @@
       "groupId": "A51",
       "expected": "طبق كوشي–شفارتز على |aᵢ|^(1/3) و|aᵢ|^(2/3).",
       "steps": [
-        "طبق كوشي–شفارتز على |aᵢ|^(1/3) و|aᵢ|^(2/3).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "ضع uᵢ=|aᵢ|^(1/3) وvᵢ=|aᵢ|^(2/3).",
+        "حاصل ضرب المركبتين |aᵢ|، ومجموعا مربعيهما Σ|aᵢ|^(2/3) وΣ|aᵢ|^(4/3).",
+        "بتطبيق كوشي–شفارتز على u,v نحصل مباشرة على المتباينة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/85",
       "sourceSpecificCriteriaAr": [
-        "طبق كوشي–شفارتز على |aᵢ|^(1/3) و|aᵢ|^(2/3).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "ضع uᵢ=|aᵢ|^(1/3) وvᵢ=|aᵢ|^(2/3).",
+        "حاصل ضرب المركبتين |aᵢ|، ومجموعا مربعيهما Σ|aᵢ|^(2/3) وΣ|aᵢ|^(4/3).",
+        "بتطبيق كوشي–شفارتز على u,v نحصل مباشرة على المتباينة.",
         "النتيجة المطلوبة: طبق كوشي–شفارتز على |aᵢ|^(1/3) و|aᵢ|^(2/3)."
       ],
       "scope": "LESSON"
@@ -1391,15 +1543,17 @@
       "groupId": "A52",
       "expected": "جداء المجاميع يتضمن حدود القطر وغير القطر غير السالبة؛ ثم طبق كوشي–شفارتز على (aᵢbᵢ) و(cᵢ).",
       "steps": [
-        "جداء المجاميع يتضمن حدود القطر وغير القطر غير السالبة؛ ثم طبق كوشي–شفارتز على (aᵢbᵢ) و(cᵢ).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "وسع (Σaᵢ²)(Σbⱼ²)=ΣᵢΣⱼaᵢ²bⱼ².",
+        "جميع الحدود غير سالبة، وحدود i=j تعطي Σaᵢ²bᵢ²≤(Σaᵢ²)(Σbᵢ²).",
+        "بتطبيق كوشي–شفارتز على (aᵢbᵢ) و(cᵢ) نحصل على (Σaᵢbᵢcᵢ)²≤(Σaᵢ²)(Σbᵢ²)(Σcᵢ²)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/86",
       "sourceSpecificCriteriaAr": [
-        "جداء المجاميع يتضمن حدود القطر وغير القطر غير السالبة؛ ثم طبق كوشي–شفارتز على (aᵢbᵢ) و(cᵢ).",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "وسع (Σaᵢ²)(Σbⱼ²)=ΣᵢΣⱼaᵢ²bⱼ².",
+        "جميع الحدود غير سالبة، وحدود i=j تعطي Σaᵢ²bᵢ²≤(Σaᵢ²)(Σbᵢ²).",
+        "بتطبيق كوشي–شفارتز على (aᵢbᵢ) و(cᵢ) نحصل على (Σaᵢbᵢcᵢ)²≤(Σaᵢ²)(Σbᵢ²)(Σcᵢ²).",
         "النتيجة المطلوبة: جداء المجاميع يتضمن حدود القطر وغير القطر غير السالبة؛ ثم طبق كوشي–شفارتز على (aᵢbᵢ) و(cᵢ)."
       ],
       "scope": "LESSON"
@@ -1408,15 +1562,17 @@
       "groupId": "A53",
       "expected": "طبق كوشي–شفارتز على الآحاد والجذور الثلاثة؛ مجموع مربعات الجذور 2.",
       "steps": [
-        "طبق كوشي–شفارتز على الآحاد والجذور الثلاثة؛ مجموع مربعات الجذور 2.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "ضع S=x+y+z>0 وu=(√((x+y)/S),√((y+z)/S),√((z+x)/S)).",
+        "مجموع مربعات مركبات u يساوي (2x+2y+2z)/S=2.",
+        "بكوشي–شفارتز مع (1,1,1)، يكون مجموع الجذور ≤√(3×2)=√6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/87",
       "sourceSpecificCriteriaAr": [
-        "طبق كوشي–شفارتز على الآحاد والجذور الثلاثة؛ مجموع مربعات الجذور 2.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "ضع S=x+y+z>0 وu=(√((x+y)/S),√((y+z)/S),√((z+x)/S)).",
+        "مجموع مربعات مركبات u يساوي (2x+2y+2z)/S=2.",
+        "بكوشي–شفارتز مع (1,1,1)، يكون مجموع الجذور ≤√(3×2)=√6.",
         "النتيجة المطلوبة: طبق كوشي–شفارتز على الآحاد والجذور الثلاثة؛ مجموع مربعات الجذور 2."
       ],
       "scope": "LESSON"
@@ -1425,15 +1581,17 @@
       "groupId": "A54",
       "expected": "وسع (a+b)·c/|c| باستعمال التوزيع، حيث c≠0.",
       "steps": [
-        "وسع (a+b)·c/|c| باستعمال التوزيع، حيث c≠0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "لـc≠0، comp_c(a+b)=((a+b)·c)/|c|.",
+        "بخاصية التوزيع البسط يساوي a·c+b·c.",
+        "نفصل الكسر إلى (a·c)/|c|+(b·c)/|c|=comp_c a+comp_c b."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/88",
       "sourceSpecificCriteriaAr": [
-        "وسع (a+b)·c/|c| باستعمال التوزيع، حيث c≠0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "لـc≠0، comp_c(a+b)=((a+b)·c)/|c|.",
+        "بخاصية التوزيع البسط يساوي a·c+b·c.",
+        "نفصل الكسر إلى (a·c)/|c|+(b·c)/|c|=comp_c a+comp_c b.",
         "النتيجة المطلوبة: وسع (a+b)·c/|c| باستعمال التوزيع، حيث c≠0."
       ],
       "scope": "LESSON"
@@ -1442,15 +1600,17 @@
       "groupId": "A55",
       "expected": "(a−(a·b)/(b·b)b)·b=0.",
       "steps": [
-        "(a−(a·b)/(b·b)b)·b=0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "لـb≠0، اكتب proj_b a=((a·b)/(b·b))b.",
+        "احسب (a−proj_b a)·b=a·b−((a·b)/(b·b))(b·b).",
+        "يلغى الحدان فيكون الضرب النقطي صفراً، أي إن المتبقي عمودي على b."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/89",
       "sourceSpecificCriteriaAr": [
-        "(a−(a·b)/(b·b)b)·b=0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "لـb≠0، اكتب proj_b a=((a·b)/(b·b))b.",
+        "احسب (a−proj_b a)·b=a·b−((a·b)/(b·b))(b·b).",
+        "يلغى الحدان فيكون الضرب النقطي صفراً، أي إن المتبقي عمودي على b.",
         "النتيجة المطلوبة: (a−(a·b)/(b·b)b)·b=0."
       ],
       "scope": "LESSON"
@@ -1542,15 +1702,17 @@
       "groupId": "A59a",
       "expected": "v·n=0؛ المركبتان −Wsinθ و−Wcosθ.",
       "steps": [
-        "v·n=0؛ المركبتان −Wsinθ و−Wcosθ.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "المتجهان v,n وحديان وv·n=−cosθsinθ+sinθcosθ=0.",
+        "المركبة الموازية الموقعة للوزن هي (0,−W)·v=−Wsinθ.",
+        "المركبة العمودية الموقعة هي (0,−W)·n=−Wcosθ؛ السالب يشير إلى اتجاه معاكس للمتجه المرجعي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/95",
       "sourceSpecificCriteriaAr": [
-        "v·n=0؛ المركبتان −Wsinθ و−Wcosθ.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "المتجهان v,n وحديان وv·n=−cosθsinθ+sinθcosθ=0.",
+        "المركبة الموازية الموقعة للوزن هي (0,−W)·v=−Wsinθ.",
+        "المركبة العمودية الموقعة هي (0,−W)·n=−Wcosθ؛ السالب يشير إلى اتجاه معاكس للمتجه المرجعي.",
         "النتيجة المطلوبة: v·n=0؛ المركبتان −Wsinθ و−Wcosθ."
       ],
       "scope": "LESSON"
@@ -1559,15 +1721,17 @@
       "groupId": "A59b",
       "expected": "في النموذج الساكن وحده Wsinθ>μWcosθ، أي tanθ>μ عند 0≤θ<90°.",
       "steps": [
-        "في النموذج الساكن وحده Wsinθ>μWcosθ، أي tanθ>μ عند 0≤θ<90°.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "على المنحدر المثالي مركبة الوزن نحو أسفل الميل Wsinθ والقوة العمودية N=Wcosθ.",
+        "أقصى احتكاك ساكن μN=μWcosθ؛ يحدث الانزلاق عندما تتجاوزه المركبة الموازية.",
+        "لـW>0 و0≤θ<90° نقسم على Wcosθ الموجب، فنجد tanθ>μ."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/96",
       "sourceSpecificCriteriaAr": [
-        "في النموذج الساكن وحده Wsinθ>μWcosθ، أي tanθ>μ عند 0≤θ<90°.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "على المنحدر المثالي مركبة الوزن نحو أسفل الميل Wsinθ والقوة العمودية N=Wcosθ.",
+        "أقصى احتكاك ساكن μN=μWcosθ؛ يحدث الانزلاق عندما تتجاوزه المركبة الموازية.",
+        "لـW>0 و0≤θ<90° نقسم على Wcosθ الموجب، فنجد tanθ>μ.",
         "النتيجة المطلوبة: في النموذج الساكن وحده Wsinθ>μWcosθ، أي tanθ>μ عند 0≤θ<90°."
       ],
       "scope": "LESSON"
@@ -1591,13 +1755,17 @@
       "groupId": "A61a",
       "expected": "3063.15 N؛ 17372.01 N",
       "steps": [
-        "استعمل mg ثم الإسقاط على الاتجاهين."
+        "الوزن W=mg=1800×9.8=17640 N.",
+        "المركبة الموازية للميل مقدارها Wsin10°=3063.15 N.",
+        "المركبة العمودية مقدارها Wcos10°=17372.01 N."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/98",
       "sourceSpecificCriteriaAr": [
-        "استعمل mg ثم الإسقاط على الاتجاهين.",
+        "الوزن W=mg=1800×9.8=17640 N.",
+        "المركبة الموازية للميل مقدارها Wsin10°=3063.15 N.",
+        "المركبة العمودية مقدارها Wcos10°=17372.01 N.",
         "النتيجة المطلوبة: 3063.15 N؛ 17372.01 N"
       ],
       "scope": "LESSON"
@@ -1606,13 +1774,17 @@
       "groupId": "A61b",
       "expected": "5580.14 N؛ 20825.36 N",
       "steps": [
-        "استعمل mg ثم الإسقاط على الاتجاهين."
+        "الوزن W=mg=2200×9.8=21560 N.",
+        "المركبة الموازية للميل مقدارها Wsin15°=5580.14 N.",
+        "المركبة العمودية مقدارها Wcos15°=20825.36 N."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "sourceSpecificCriteriaAr": [
-        "استعمل mg ثم الإسقاط على الاتجاهين.",
+        "الوزن W=mg=2200×9.8=21560 N.",
+        "المركبة الموازية للميل مقدارها Wsin15°=5580.14 N.",
+        "المركبة العمودية مقدارها Wcos15°=20825.36 N.",
         "النتيجة المطلوبة: 5580.14 N؛ 20825.36 N"
       ],
       "scope": "LESSON"
@@ -1621,15 +1793,17 @@
       "groupId": "A62",
       "expected": "23.79 m/s",
       "steps": [
-        "Ncosθ=mg وNsinθ=mv²/r؛ اقسم لتعطي v²=rg tanθ.",
-        "هذا نموذج مثالي؛ لا يحدد سرعة قيادة آمنة."
+        "من الاتزان الرأسي Ncos30°=mg، ومن القوة المركزية Nsin30°=mv²/100.",
+        "بقسمة المعادلتين: tan30°=v²/(100×9.8).",
+        "إذن v=√(980tan30°)≈23.79 m/s."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/100",
       "sourceSpecificCriteriaAr": [
-        "Ncosθ=mg وNsinθ=mv²/r؛ اقسم لتعطي v²=rg tanθ.",
-        "هذا نموذج مثالي؛ لا يحدد سرعة قيادة آمنة.",
+        "من الاتزان الرأسي Ncos30°=mg، ومن القوة المركزية Nsin30°=mv²/100.",
+        "بقسمة المعادلتين: tan30°=v²/(100×9.8).",
+        "إذن v=√(980tan30°)≈23.79 m/s.",
         "النتيجة المطلوبة: 23.79 m/s"
       ],
       "scope": "LESSON"
@@ -1653,15 +1827,17 @@
       "groupId": "A64",
       "expected": "0.8944",
       "steps": [
-        "متوسطا x وy هما 4 و3؛ r=(u·v)/(|u||v|).",
-        "الارتباط لا يثبت علاقة سببية."
+        "المتوسطان x̄=4 وȳ=3؛ المتجهان المركزيان u=(−3,−1,1,3) وv=(−1,−1,1,1).",
+        "نحسب u·v=8، و|u|²=20، و|v|²=4.",
+        "معامل الارتباط r=8/√80≈0.8944."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/102",
       "sourceSpecificCriteriaAr": [
-        "متوسطا x وy هما 4 و3؛ r=(u·v)/(|u||v|).",
-        "الارتباط لا يثبت علاقة سببية.",
+        "المتوسطان x̄=4 وȳ=3؛ المتجهان المركزيان u=(−3,−1,1,3) وv=(−1,−1,1,1).",
+        "نحسب u·v=8، و|u|²=20، و|v|²=4.",
+        "معامل الارتباط r=8/√80≈0.8944.",
         "النتيجة المطلوبة: 0.8944"
       ],
       "scope": "LESSON"
@@ -1670,15 +1846,17 @@
       "groupId": "AX1",
       "expected": "يفصل المسقط المتعامد على مستوى الشاشة عن المركبة الموازية لاتجاه الرؤية. قد تتراكب نقطتان إذا اتفقت إسقاطاتهما.",
       "steps": [
-        "يفصل المسقط المتعامد على مستوى الشاشة عن المركبة الموازية لاتجاه الرؤية. قد تتراكب نقطتان إذا اتفقت إسقاطاتهما.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اختر متجهي وحدة متعامدين e₁,e₂ في مستوى الشاشة ومتجهاً عمودياً n.",
+        "إحداثيا الصورة هما P·e₁ وP·e₂ بعد اختيار الأصل؛ المركبة P·n لا تظهر في الإسقاط المتعامد.",
+        "إذا اختلفت نقطتان فقط بمضاعف n تتطابق إحداثيات صورتيهما رغم اختلاف موضعهما الفراغي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/103",
       "sourceSpecificCriteriaAr": [
-        "يفصل المسقط المتعامد على مستوى الشاشة عن المركبة الموازية لاتجاه الرؤية. قد تتراكب نقطتان إذا اتفقت إسقاطاتهما.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اختر متجهي وحدة متعامدين e₁,e₂ في مستوى الشاشة ومتجهاً عمودياً n.",
+        "إحداثيا الصورة هما P·e₁ وP·e₂ بعد اختيار الأصل؛ المركبة P·n لا تظهر في الإسقاط المتعامد.",
+        "إذا اختلفت نقطتان فقط بمضاعف n تتطابق إحداثيات صورتيهما رغم اختلاف موضعهما الفراغي.",
         "النتيجة المطلوبة: يفصل المسقط المتعامد على مستوى الشاشة عن المركبة الموازية لاتجاه الرؤية. قد تتراكب نقطتان إذا اتفقت إسقاطاتهما."
       ],
       "scope": "LESSON"
@@ -1687,15 +1865,17 @@
       "groupId": "AX2",
       "expected": "h=(t+1)/√3؛ d=√(t²+1−(t+1)²/3)، 0≤t≤1.",
       "steps": [
-        "h=(t+1)/√3؛ d=√(t²+1−(t+1)²/3)، 0≤t≤1.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "ضع P=(0,t,1) وa=(1,1,1)، حيث 0≤t≤1.",
+        "المركبة على القطر h=P·a/|a|=(t+1)/√3؛ ومربع طول P هو t²+1.",
+        "بفيثاغورس، مربع البعد العمودي d²=t²+1−(t+1)²/3، فنأخذ الجذر غير السالب."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
       "sourceSpecificCriteriaAr": [
-        "h=(t+1)/√3؛ d=√(t²+1−(t+1)²/3)، 0≤t≤1.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "ضع P=(0,t,1) وa=(1,1,1)، حيث 0≤t≤1.",
+        "المركبة على القطر h=P·a/|a|=(t+1)/√3؛ ومربع طول P هو t²+1.",
+        "بفيثاغورس، مربع البعد العمودي d²=t²+1−(t+1)²/3، فنأخذ الجذر غير السالب.",
         "النتيجة المطلوبة: h=(t+1)/√3؛ d=√(t²+1−(t+1)²/3)، 0≤t≤1."
       ],
       "scope": "LESSON"
@@ -1704,15 +1884,17 @@
       "groupId": "BW1",
       "expected": "a×b=0، a·b=0، AB×AC=0، والضرب الثلاثي لفروق النقاط يساوي صفر على الترتيب.",
       "steps": [
-        "a×b=0، a·b=0، AB×AC=0، والضرب الثلاثي لفروق النقاط يساوي صفر على الترتيب.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "لغير الصفريين: التوازي يكافئ a×b=0، والتعامد يكافئ a·b=0.",
+        "استقامة A,B,C تختبر بانعدام AB×AC (مع نقطتي مرجع مختلفتين).",
+        "مستوية أربع نقاط تختبر بانعدام AB·(AC×AD)، أي انعدام المحدد الثلاثي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/105",
       "sourceSpecificCriteriaAr": [
-        "a×b=0، a·b=0، AB×AC=0، والضرب الثلاثي لفروق النقاط يساوي صفر على الترتيب.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "لغير الصفريين: التوازي يكافئ a×b=0، والتعامد يكافئ a·b=0.",
+        "استقامة A,B,C تختبر بانعدام AB×AC (مع نقطتي مرجع مختلفتين).",
+        "مستوية أربع نقاط تختبر بانعدام AB·(AC×AD)، أي انعدام المحدد الثلاثي.",
         "النتيجة المطلوبة: a×b=0، a·b=0، AB×AC=0، والضرب الثلاثي لفروق النقاط يساوي صفر على الترتيب."
       ],
       "scope": "LESSON"
@@ -1721,15 +1903,17 @@
       "groupId": "BW2",
       "expected": "الموازي ka؛ العمودي a×b مع b غير موازٍ له؛ ثم يمكن إنشاء ثالث عمودي على الاثنين.",
       "steps": [
-        "الموازي ka؛ العمودي a×b مع b غير موازٍ له؛ ثم يمكن إنشاء ثالث عمودي على الاثنين.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اختر k≠0؛ المتجه ka موازٍ لـa.",
+        "اختر b غير موازٍ لـa؛ عندئذ w=a×b غير صفري وa·w=0.",
+        "والمتجه a×w عمودي على a وw معاً، وهو غير صفري لأنهما متعامدان وغير صفريين."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/106",
       "sourceSpecificCriteriaAr": [
-        "الموازي ka؛ العمودي a×b مع b غير موازٍ له؛ ثم يمكن إنشاء ثالث عمودي على الاثنين.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اختر k≠0؛ المتجه ka موازٍ لـa.",
+        "اختر b غير موازٍ لـa؛ عندئذ w=a×b غير صفري وa·w=0.",
+        "والمتجه a×w عمودي على a وw معاً، وهو غير صفري لأنهما متعامدان وغير صفريين.",
         "النتيجة المطلوبة: الموازي ka؛ العمودي a×b مع b غير موازٍ له؛ ثم يمكن إنشاء ثالث عمودي على الاثنين."
       ],
       "scope": "LESSON"
@@ -1738,15 +1922,17 @@
       "groupId": "BW3",
       "expected": "r×(−F)=−(r×F)؛ المقدار ثابت والاتجاه ينعكس.",
       "steps": [
-        "r×(−F)=−(r×F)؛ المقدار ثابت والاتجاه ينعكس.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "العزم الأصلي τ=r×F.",
+        "عند استبدال F بـ−F يصبح τ′=r×(−F)=−(r×F) بخطية الضرب المتجهي.",
+        "إذن |τ′|=|τ| ويعكس اتجاهه إن لم يكن صفراً."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/107",
       "sourceSpecificCriteriaAr": [
-        "r×(−F)=−(r×F)؛ المقدار ثابت والاتجاه ينعكس.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "العزم الأصلي τ=r×F.",
+        "عند استبدال F بـ−F يصبح τ′=r×(−F)=−(r×F) بخطية الضرب المتجهي.",
+        "إذن |τ′|=|τ| ويعكس اتجاهه إن لم يكن صفراً.",
         "النتيجة المطلوبة: r×(−F)=−(r×F)؛ المقدار ثابت والاتجاه ينعكس."
       ],
       "scope": "LESSON"
@@ -1755,15 +1941,17 @@
       "groupId": "BW4",
       "expected": "الترتيب الدوري موجب والعكسي سالب حسب قاعدة اليد اليمنى.",
       "steps": [
-        "الترتيب الدوري موجب والعكسي سالب حسب قاعدة اليد اليمنى.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "في الأساس اليميني i×j=k وj×k=i وk×i=j بالتتابع الدوري.",
+        "بتبديل العاملين ينعكس اتجاه الضرب المتجهي.",
+        "بالتالي k×j=−(j×k)=−i، في حين k×i=j."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/108",
       "sourceSpecificCriteriaAr": [
-        "الترتيب الدوري موجب والعكسي سالب حسب قاعدة اليد اليمنى.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "في الأساس اليميني i×j=k وj×k=i وk×i=j بالتتابع الدوري.",
+        "بتبديل العاملين ينعكس اتجاه الضرب المتجهي.",
+        "بالتالي k×j=−(j×k)=−i، في حين k×i=j.",
         "النتيجة المطلوبة: الترتيب الدوري موجب والعكسي سالب حسب قاعدة اليد اليمنى."
       ],
       "scope": "LESSON"
@@ -1772,13 +1960,17 @@
       "groupId": "B1",
       "expected": "1",
       "steps": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة."
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (2×1−(0)×-1, 0×-2−(1)×1, 1×-1−(2)×-2)=(2,-1,3).",
+        "إذن المحدد (2)×(2)+(0)×(-1)+(-1)×(3)=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
       "sourceSpecificCriteriaAr": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة.",
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (2×1−(0)×-1, 0×-2−(1)×1, 1×-1−(2)×-2)=(2,-1,3).",
+        "إذن المحدد (2)×(2)+(0)×(-1)+(-1)×(3)=1.",
         "النتيجة المطلوبة: 1"
       ],
       "scope": "LESSON"
@@ -1787,13 +1979,17 @@
       "groupId": "B2",
       "expected": "0",
       "steps": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة."
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (-1×2−(3)×1, 3×1−(1)×2, 1×1−(-1)×1)=(-5,1,2).",
+        "إذن المحدد (0)×(-5)+(2)×(1)+(-1)×(2)=0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/110",
       "sourceSpecificCriteriaAr": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة.",
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (-1×2−(3)×1, 3×1−(1)×2, 1×1−(-1)×1)=(-5,1,2).",
+        "إذن المحدد (0)×(-5)+(2)×(1)+(-1)×(2)=0.",
         "النتيجة المطلوبة: 0"
       ],
       "scope": "LESSON"
@@ -1802,13 +1998,17 @@
       "groupId": "B3",
       "expected": "6",
       "steps": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة."
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (1×4−(0)×-1, 0×-2−(0)×4, 0×-1−(1)×-2)=(4,0,2).",
+        "إذن المحدد (2)×(4)+(3)×(0)+(-1)×(2)=6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/111",
       "sourceSpecificCriteriaAr": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة.",
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (1×4−(0)×-1, 0×-2−(0)×4, 0×-1−(1)×-2)=(4,0,2).",
+        "إذن المحدد (2)×(4)+(3)×(0)+(-1)×(2)=6.",
         "النتيجة المطلوبة: 6"
       ],
       "scope": "LESSON"
@@ -1817,13 +2017,17 @@
       "groupId": "B4",
       "expected": "-22",
       "steps": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة."
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (3×3−(-2)×1, -2×0−(0)×3, 0×1−(3)×0)=(11,0,0).",
+        "إذن المحدد (-2)×(11)+(2)×(0)+(-1)×(0)=-22."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/112",
       "sourceSpecificCriteriaAr": [
-        "وسع على الصف الأول بإشارات +،−،+ عند الرتبة الثالثة.",
+        "وسع المحدد على الصف الأول باستخدام المتممات ذات الإشارات +,−,+.",
+        "متجه المتممات هو (3×3−(-2)×1, -2×0−(0)×3, 0×1−(3)×0)=(11,0,0).",
+        "إذن المحدد (-2)×(11)+(2)×(0)+(-1)×(0)=-22.",
         "النتيجة المطلوبة: -22"
       ],
       "scope": "LESSON"
@@ -1934,15 +2138,17 @@
       "groupId": "B11",
       "expected": "±(12/√(161),1/√(161),-4/√(161))",
       "steps": [
-        "الضرب المتجهي (12,1,-4)، ومقداره √(161).",
-        "اقسم على المقدار وخذ الإشارتين."
+        "احسب a×b=(0×2−(3)×-4, 3×1−(1)×2, 1×-4−(0)×1)=(12,1,-4)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(161).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(12/√(161),1/√(161),-4/√(161))."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/119",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (12,1,-4)، ومقداره √(161).",
-        "اقسم على المقدار وخذ الإشارتين.",
+        "احسب a×b=(0×2−(3)×-4, 3×1−(1)×2, 1×-4−(0)×1)=(12,1,-4)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(161).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(12/√(161),1/√(161),-4/√(161)).",
         "النتيجة المطلوبة: ±(12/√(161),1/√(161),-4/√(161))"
       ],
       "scope": "LESSON"
@@ -1951,15 +2157,17 @@
       "groupId": "B12",
       "expected": "±(6/√(52),4/√(52),0/√(52))",
       "steps": [
-        "الضرب المتجهي (6,4,0)، ومقداره √(52).",
-        "اقسم على المقدار وخذ الإشارتين."
+        "احسب a×b=(-3×-2−(1)×0, 1×0−(2)×-2, 2×0−(-3)×0)=(6,4,0)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(52).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(6/√(52),4/√(52),0/√(52))."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/120",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (6,4,0)، ومقداره √(52).",
-        "اقسم على المقدار وخذ الإشارتين.",
+        "احسب a×b=(-3×-2−(1)×0, 1×0−(2)×-2, 2×0−(-3)×0)=(6,4,0)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(52).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(6/√(52),4/√(52),0/√(52)).",
         "النتيجة المطلوبة: ±(6/√(52),4/√(52),0/√(52))"
       ],
       "scope": "LESSON"
@@ -1968,15 +2176,17 @@
       "groupId": "B13",
       "expected": "±(-4/9,-8/9,1/9)",
       "steps": [
-        "الضرب المتجهي (-4,-8,1)، ومقداره 9.",
-        "اقسم على المقدار وخذ الإشارتين."
+        "احسب a×b=(-1×4−(0)×0, 0×1−(2)×4, 2×0−(-1)×1)=(-4,-8,1)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(81).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-4/9,-8/9,1/9)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/121",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (-4,-8,1)، ومقداره 9.",
-        "اقسم على المقدار وخذ الإشارتين.",
+        "احسب a×b=(-1×4−(0)×0, 0×1−(2)×4, 2×0−(-1)×1)=(-4,-8,1)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(81).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-4/9,-8/9,1/9).",
         "النتيجة المطلوبة: ±(-4/9,-8/9,1/9)"
       ],
       "scope": "LESSON"
@@ -1985,15 +2195,17 @@
       "groupId": "B14",
       "expected": "±(-4/√(21),1/√(21),-2/√(21))",
       "steps": [
-        "الضرب المتجهي (-4,1,-2)، ومقداره √(21).",
-        "اقسم على المقدار وخذ الإشارتين."
+        "احسب a×b=(2×-2−(1)×0, 1×1−(0)×-2, 0×0−(2)×1)=(-4,1,-2)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(21).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-4/√(21),1/√(21),-2/√(21))."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/122",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (-4,1,-2)، ومقداره √(21).",
-        "اقسم على المقدار وخذ الإشارتين.",
+        "احسب a×b=(2×-2−(1)×0, 1×1−(0)×-2, 0×0−(2)×1)=(-4,1,-2)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(21).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-4/√(21),1/√(21),-2/√(21)).",
         "النتيجة المطلوبة: ±(-4/√(21),1/√(21),-2/√(21))"
       ],
       "scope": "LESSON"
@@ -2002,15 +2214,17 @@
       "groupId": "B15",
       "expected": "±(-2/√(184),-6/√(184),12/√(184))",
       "steps": [
-        "الضرب المتجهي (-2,-6,12)، ومقداره √(184).",
-        "اقسم على المقدار وخذ الإشارتين."
+        "احسب a×b=(-1×2−(0)×4, 0×0−(3)×2, 3×4−(-1)×0)=(-2,-6,12)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(184).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-2/√(184),-6/√(184),12/√(184))."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/123",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (-2,-6,12)، ومقداره √(184).",
-        "اقسم على المقدار وخذ الإشارتين.",
+        "احسب a×b=(-1×2−(0)×4, 0×0−(3)×2, 3×4−(-1)×0)=(-2,-6,12)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(184).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-2/√(184),-6/√(184),12/√(184)).",
         "النتيجة المطلوبة: ±(-2/√(184),-6/√(184),12/√(184))"
       ],
       "scope": "LESSON"
@@ -2019,15 +2233,17 @@
       "groupId": "B16",
       "expected": "±(-3/√(145),-10/√(145),-6/√(145))",
       "steps": [
-        "الضرب المتجهي (-3,-10,-6)، ومقداره √(145).",
-        "اقسم على المقدار وخذ الإشارتين."
+        "احسب a×b=(3×-1−(-4)×0, -4×2−(-2)×-1, -2×0−(3)×2)=(-3,-10,-6)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(145).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-3/√(145),-10/√(145),-6/√(145))."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/124",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (-3,-10,-6)، ومقداره √(145).",
-        "اقسم على المقدار وخذ الإشارتين.",
+        "احسب a×b=(3×-1−(-4)×0, -4×2−(-2)×-1, -2×0−(3)×2)=(-3,-10,-6)؛ وهو غير صفري وعمودي على المتجهين.",
+        "طوله √(145).",
+        "قسم w على طوله ثم اعكس الإشارة للحصول على متجهي الوحدة: ±(-3/√(145),-10/√(145),-6/√(145)).",
         "النتيجة المطلوبة: ±(-3/√(145),-10/√(145),-6/√(145))"
       ],
       "scope": "LESSON"
@@ -2036,15 +2252,17 @@
       "groupId": "B17",
       "expected": "√(8)",
       "steps": [
-        "PQ=(1,2,-2)؛ PR=(3,0,0)؛ PQ×PR=(0,-6,-6).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي."
+        "خذ P=(0,1,2) وR=(3,1,2)؛ PQ=(1,2,-2) وPR=(3,0,0).",
+        "احسب PQ×PR=(0,-6,-6)، ومربع طوله 72؛ مربع طول PR يساوي 9.",
+        "من d=|PQ×PR|/|PR| نحصل على √(72/9)=√(8)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/125",
       "sourceSpecificCriteriaAr": [
-        "PQ=(1,2,-2)؛ PR=(3,0,0)؛ PQ×PR=(0,-6,-6).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي.",
+        "خذ P=(0,1,2) وR=(3,1,2)؛ PQ=(1,2,-2) وPR=(3,0,0).",
+        "احسب PQ×PR=(0,-6,-6)، ومربع طوله 72؛ مربع طول PR يساوي 9.",
+        "من d=|PQ×PR|/|PR| نحصل على √(72/9)=√(8).",
         "النتيجة المطلوبة: √(8)"
       ],
       "scope": "LESSON"
@@ -2053,15 +2271,17 @@
       "groupId": "B18",
       "expected": "1",
       "steps": [
-        "PQ=(1,2,0)؛ PR=(2,2,1)؛ PQ×PR=(2,-1,-2).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي."
+        "خذ P=(1,-2,2) وR=(3,0,3)؛ PQ=(1,2,0) وPR=(2,2,1).",
+        "احسب PQ×PR=(2,-1,-2)، ومربع طوله 9؛ مربع طول PR يساوي 9.",
+        "من d=|PQ×PR|/|PR| نحصل على √(9/9)=1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/126",
       "sourceSpecificCriteriaAr": [
-        "PQ=(1,2,0)؛ PR=(2,2,1)؛ PQ×PR=(2,-1,-2).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي.",
+        "خذ P=(1,-2,2) وR=(3,0,3)؛ PQ=(1,2,0) وPR=(2,2,1).",
+        "احسب PQ×PR=(2,-1,-2)، ومربع طوله 9؛ مربع طول PR يساوي 9.",
+        "من d=|PQ×PR|/|PR| نحصل على √(9/9)=1.",
         "النتيجة المطلوبة: 1"
       ],
       "scope": "LESSON"
@@ -2070,15 +2290,17 @@
       "groupId": "B19",
       "expected": "√(202/17)",
       "steps": [
-        "PQ=(1,-3,3)؛ PR=(-1,0,4)؛ PQ×PR=(-12,-7,-3).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي."
+        "خذ P=(2,1,-2) وR=(1,1,2)؛ PQ=(1,-3,3) وPR=(-1,0,4).",
+        "احسب PQ×PR=(-12,-7,-3)، ومربع طوله 202؛ مربع طول PR يساوي 17.",
+        "من d=|PQ×PR|/|PR| نحصل على √(202/17)=√(202/17)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/127",
       "sourceSpecificCriteriaAr": [
-        "PQ=(1,-3,3)؛ PR=(-1,0,4)؛ PQ×PR=(-12,-7,-3).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي.",
+        "خذ P=(2,1,-2) وR=(1,1,2)؛ PQ=(1,-3,3) وPR=(-1,0,4).",
+        "احسب PQ×PR=(-12,-7,-3)، ومربع طوله 202؛ مربع طول PR يساوي 17.",
+        "من d=|PQ×PR|/|PR| نحصل على √(202/17)=√(202/17).",
         "النتيجة المطلوبة: √(202/17)"
       ],
       "scope": "LESSON"
@@ -2087,15 +2309,17 @@
       "groupId": "B20",
       "expected": "√(72/5)",
       "steps": [
-        "PQ=(0,0,4)؛ PR=(0,-3,1)؛ PQ×PR=(12,0,0).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي."
+        "خذ P=(1,3,-2) وR=(1,0,-1)؛ PQ=(0,0,4) وPR=(0,-3,1).",
+        "احسب PQ×PR=(12,0,0)، ومربع طوله 144؛ مربع طول PR يساوي 10.",
+        "من d=|PQ×PR|/|PR| نحصل على √(144/10)=√(72/5)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/128",
       "sourceSpecificCriteriaAr": [
-        "PQ=(0,0,4)؛ PR=(0,-3,1)؛ PQ×PR=(12,0,0).",
-        "المسافة |PQ×PR|/|PR|؛ لا تقيس من رسم إسقاطي.",
+        "خذ P=(1,3,-2) وR=(1,0,-1)؛ PQ=(0,0,4) وPR=(0,-3,1).",
+        "احسب PQ×PR=(12,0,0)، ومربع طوله 144؛ مربع طول PR يساوي 10.",
+        "من d=|PQ×PR|/|PR| نحصل على √(144/10)=√(72/5).",
         "النتيجة المطلوبة: √(72/5)"
       ],
       "scope": "LESSON"
@@ -2104,15 +2328,17 @@
       "groupId": "B21",
       "expected": "5",
       "steps": [
-        "الضرب المتجهي (0,0,-5)، ومقداره 5.",
-        "تحقق من ترتيب الضرب."
+        "مساحة متوازي الأضلاع تساوي طول a×b.",
+        "احسب a×b=(4×0−(0)×3, 0×2−(1)×0, 1×3−(4)×2)=(0,0,-5).",
+        "المساحة √(25)=5."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/129",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (0,0,-5)، ومقداره 5.",
-        "تحقق من ترتيب الضرب.",
+        "مساحة متوازي الأضلاع تساوي طول a×b.",
+        "احسب a×b=(4×0−(0)×3, 0×2−(1)×0, 1×3−(4)×2)=(0,0,-5).",
+        "المساحة √(25)=5.",
         "النتيجة المطلوبة: 5"
       ],
       "scope": "LESSON"
@@ -2121,15 +2347,17 @@
       "groupId": "B22",
       "expected": "8",
       "steps": [
-        "الضرب المتجهي (0,0,8)، ومقداره 8.",
-        "تحقق من ترتيب الضرب."
+        "مساحة متوازي الأضلاع تساوي طول a×b.",
+        "احسب a×b=(3×0−(0)×2, 0×-2−(1)×0, 1×2−(3)×-2)=(0,0,8).",
+        "المساحة √(64)=8."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/130",
       "sourceSpecificCriteriaAr": [
-        "الضرب المتجهي (0,0,8)، ومقداره 8.",
-        "تحقق من ترتيب الضرب.",
+        "مساحة متوازي الأضلاع تساوي طول a×b.",
+        "احسب a×b=(3×0−(0)×2, 0×-2−(1)×0, 1×2−(3)×-2)=(0,0,8).",
+        "المساحة √(64)=8.",
         "النتيجة المطلوبة: 8"
       ],
       "scope": "LESSON"
@@ -2138,13 +2366,17 @@
       "groupId": "B23",
       "expected": "√(486)/2",
       "steps": [
-        "نصف مقدار AB×AC."
+        "من الرأس الأول، متجها الضلعين (2,3,-1) و(3,-1,5).",
+        "الضرب المتجهي (3×5−(-1)×-1, -1×3−(2)×5, 2×-1−(3)×3)=(14,-13,-11) ومربع طوله 486.",
+        "مساحة المثلث نصف مساحة متوازي الأضلاع: √(486)/2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/131",
       "sourceSpecificCriteriaAr": [
-        "نصف مقدار AB×AC.",
+        "من الرأس الأول، متجها الضلعين (2,3,-1) و(3,-1,5).",
+        "الضرب المتجهي (3×5−(-1)×-1, -1×3−(2)×5, 2×-1−(3)×3)=(14,-13,-11) ومربع طوله 486.",
+        "مساحة المثلث نصف مساحة متوازي الأضلاع: √(486)/2.",
         "النتيجة المطلوبة: √(486)/2"
       ],
       "scope": "LESSON"
@@ -2153,13 +2385,17 @@
       "groupId": "B24",
       "expected": "√(24)/2",
       "steps": [
-        "نصف مقدار AB×AC."
+        "من الرأس الأول، متجها الضلعين (-1,-3,1) و(0,-4,2).",
+        "الضرب المتجهي (-3×2−(1)×-4, 1×0−(-1)×2, -1×-4−(-3)×0)=(-2,2,4) ومربع طوله 24.",
+        "مساحة المثلث نصف مساحة متوازي الأضلاع: √(24)/2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/132",
       "sourceSpecificCriteriaAr": [
-        "نصف مقدار AB×AC.",
+        "من الرأس الأول، متجها الضلعين (-1,-3,1) و(0,-4,2).",
+        "الضرب المتجهي (-3×2−(1)×-4, 1×0−(-1)×2, -1×-4−(-3)×0)=(-2,2,4) ومربع طوله 24.",
+        "مساحة المثلث نصف مساحة متوازي الأضلاع: √(24)/2.",
         "النتيجة المطلوبة: √(24)/2"
       ],
       "scope": "LESSON"
@@ -2168,13 +2404,17 @@
       "groupId": "B25",
       "expected": "15",
       "steps": [
-        "a·(b×c)=15؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي."
+        "احسب b×c=(2×3−(0)×1, 0×1−(-1)×3, -1×1−(2)×1)=(6,3,-3).",
+        "الضرب الثلاثي a·(b×c)=(2)×(6)+(1)×(3)+(0)×(-3)=15.",
+        "الحجم الهندسي V=|15|=15 وحدة مكعبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/133",
       "sourceSpecificCriteriaAr": [
-        "a·(b×c)=15؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي.",
+        "احسب b×c=(2×3−(0)×1, 0×1−(-1)×3, -1×1−(2)×1)=(6,3,-3).",
+        "الضرب الثلاثي a·(b×c)=(2)×(6)+(1)×(3)+(0)×(-3)=15.",
+        "الحجم الهندسي V=|15|=15 وحدة مكعبة.",
         "النتيجة المطلوبة: 15"
       ],
       "scope": "LESSON"
@@ -2183,13 +2423,17 @@
       "groupId": "B26",
       "expected": "1",
       "steps": [
-        "a·(b×c)=1؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي."
+        "احسب b×c=(2×3−(-1)×0, -1×1−(0)×3, 0×0−(2)×1)=(6,-1,-2).",
+        "الضرب الثلاثي a·(b×c)=(0)×(6)+(-1)×(-1)+(0)×(-2)=1.",
+        "الحجم الهندسي V=|1|=1 وحدة مكعبة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/134",
       "sourceSpecificCriteriaAr": [
-        "a·(b×c)=1؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي.",
+        "احسب b×c=(2×3−(-1)×0, -1×1−(0)×3, 0×0−(2)×1)=(6,-1,-2).",
+        "الضرب الثلاثي a·(b×c)=(0)×(6)+(-1)×(-1)+(0)×(-2)=1.",
+        "الحجم الهندسي V=|1|=1 وحدة مكعبة.",
         "النتيجة المطلوبة: 1"
       ],
       "scope": "LESSON"
@@ -2198,13 +2442,17 @@
       "groupId": "B27",
       "expected": "14.142 N·m؛ أقصى مقدار 20 N·m",
       "steps": [
-        "|T|=rFsinθ؛ القيمة العظمى عند 90°."
+        "مقدار العزم |τ|=rFsinθ.",
+        "عوض r=0.25 m وF=80 N وθ=45°: |τ|=20sin45° N·m.",
+        "بالحساب |τ|≈14.142 N·m، وأقصى مقدار 20 N·m عند 90°."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/135",
       "sourceSpecificCriteriaAr": [
-        "|T|=rFsinθ؛ القيمة العظمى عند 90°.",
+        "مقدار العزم |τ|=rFsinθ.",
+        "عوض r=0.25 m وF=80 N وθ=45°: |τ|=20sin45° N·m.",
+        "بالحساب |τ|≈14.142 N·m، وأقصى مقدار 20 N·m عند 90°.",
         "النتيجة المطلوبة: 14.142 N·m؛ أقصى مقدار 20 N·m"
       ],
       "scope": "LESSON"
@@ -2213,13 +2461,17 @@
       "groupId": "B28",
       "expected": "55.426 N·m؛ أقصى مقدار 64 N·m",
       "steps": [
-        "|T|=rFsinθ؛ القيمة العظمى عند 90°."
+        "مقدار العزم |τ|=rFsinθ.",
+        "عوض r=0.4 m وF=160 N وθ=60°: |τ|=64sin60° N·m.",
+        "بالحساب |τ|≈55.426 N·m، وأقصى مقدار 64 N·m عند 90°."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/136",
       "sourceSpecificCriteriaAr": [
-        "|T|=rFsinθ؛ القيمة العظمى عند 90°.",
+        "مقدار العزم |τ|=rFsinθ.",
+        "عوض r=0.4 m وF=160 N وθ=60°: |τ|=64sin60° N·m.",
+        "بالحساب |τ|≈55.426 N·m، وأقصى مقدار 64 N·m عند 90°.",
         "النتيجة المطلوبة: 55.426 N·m؛ أقصى مقدار 64 N·m"
       ],
       "scope": "LESSON"
@@ -2228,15 +2480,17 @@
       "groupId": "B29",
       "expected": "عند قوة متساوية وزاوية ثابتة، |τ| يتناسب مع طول الذراع.",
       "steps": [
-        "عند قوة متساوية وزاوية ثابتة، |τ| يتناسب مع طول الذراع.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "العزم حول المفصلة مقداره |τ|=rFsinθ.",
+        "إذا بقي F والزاوية ثابتين فإن المقدار يتناسب طردياً مع r.",
+        "لذلك يزيد البعد عن المفصلة العزم للقوة نفسها، ويقل الجهد اللازم لفتح الباب بعزم محدد."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/137",
       "sourceSpecificCriteriaAr": [
-        "عند قوة متساوية وزاوية ثابتة، |τ| يتناسب مع طول الذراع.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "العزم حول المفصلة مقداره |τ|=rFsinθ.",
+        "إذا بقي F والزاوية ثابتين فإن المقدار يتناسب طردياً مع r.",
+        "لذلك يزيد البعد عن المفصلة العزم للقوة نفسها، ويقل الجهد اللازم لفتح الباب بعزم محدد.",
         "النتيجة المطلوبة: عند قوة متساوية وزاوية ثابتة، |τ| يتناسب مع طول الذراع."
       ],
       "scope": "LESSON"
@@ -2245,15 +2499,17 @@
       "groupId": "B30",
       "expected": "عندما يكون الذراع أفقياً، لأن زاوية القوة والذراع 90°؛ |τ|max=rF.",
       "steps": [
-        "عندما يكون الذراع أفقياً، لأن زاوية القوة والذراع 90°؛ |τ|max=rF.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "مقدار العزم |τ|=rF|sinθ|، حيث θ الزاوية بين الذراع والقوة.",
+        "أكبر قيمة لـ|sinθ| هي 1 عند 90°.",
+        "للقوة الرأسية يكون الذراع أفقياً عند التعامد، والعزم الأعظم rF."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/138",
       "sourceSpecificCriteriaAr": [
-        "عندما يكون الذراع أفقياً، لأن زاوية القوة والذراع 90°؛ |τ|max=rF.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "مقدار العزم |τ|=rF|sinθ|، حيث θ الزاوية بين الذراع والقوة.",
+        "أكبر قيمة لـ|sinθ| هي 1 عند 90°.",
+        "للقوة الرأسية يكون الذراع أفقياً عند التعامد، والعزم الأعظم rF.",
         "النتيجة المطلوبة: عندما يكون الذراع أفقياً، لأن زاوية القوة والذراع 90°؛ |τ|max=rF."
       ],
       "scope": "LESSON"
@@ -2398,15 +2654,17 @@
       "groupId": "B35",
       "expected": "لا؛ b−c يمكن أن يكون موازياً لـa.",
       "steps": [
-        "لا؛ b−c يمكن أن يكون موازياً لـa.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "من a×b=a×c نستنتج a×(b−c)=0.",
+        "إذا a≠0 فهذا يعني أن b−c موازٍ لـa أو صفري، وليس بالضرورة صفراً.",
+        "مثلاً a=i,b=j,c=i+j يعطيان a×b=a×c=k مع b≠c."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/147",
       "sourceSpecificCriteriaAr": [
-        "لا؛ b−c يمكن أن يكون موازياً لـa.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "من a×b=a×c نستنتج a×(b−c)=0.",
+        "إذا a≠0 فهذا يعني أن b−c موازٍ لـa أو صفري، وليس بالضرورة صفراً.",
+        "مثلاً a=i,b=j,c=i+j يعطيان a×b=a×c=k مع b≠c.",
         "النتيجة المطلوبة: لا؛ b−c يمكن أن يكون موازياً لـa."
       ],
       "scope": "LESSON"
@@ -2415,15 +2673,17 @@
       "groupId": "B36",
       "expected": "نعم؛ تبديل الصفين يعكس المحدد.",
       "steps": [
-        "نعم؛ تبديل الصفين يعكس المحدد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "كل مركبة للضرب المتجهي فرق حاصلَي ضرب.",
+        "مثلاً المركبة الأولى a₂b₃−a₃b₂ تصبح b₂a₃−b₃a₂ عند التبديل، وهي السالب.",
+        "ينطبق ذلك على المركبتين الأخريين أيضاً؛ إذن a×b=−b×a."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/148",
       "sourceSpecificCriteriaAr": [
-        "نعم؛ تبديل الصفين يعكس المحدد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "كل مركبة للضرب المتجهي فرق حاصلَي ضرب.",
+        "مثلاً المركبة الأولى a₂b₃−a₃b₂ تصبح b₂a₃−b₃a₂ عند التبديل، وهي السالب.",
+        "ينطبق ذلك على المركبتين الأخريين أيضاً؛ إذن a×b=−b×a.",
         "النتيجة المطلوبة: نعم؛ تبديل الصفين يعكس المحدد."
       ],
       "scope": "LESSON"
@@ -2432,15 +2692,17 @@
       "groupId": "B37",
       "expected": "لا؛ الأول متجه صفري والثاني عدد.",
       "steps": [
-        "لا؛ الأول متجه صفري والثاني عدد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "عند ضرب a متجهياً في نفسه تلغى كل مركبة، فيكون a×a=(0,0,0).",
+        "أما |a|²=Σaᵢ² فهو عدد غير سالب، وموجب إذا a≠0.",
+        "لذلك التعبيران مختلفان في النوع، ولا توجد مساواة متجهية من هذا الشكل."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/149",
       "sourceSpecificCriteriaAr": [
-        "لا؛ الأول متجه صفري والثاني عدد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "عند ضرب a متجهياً في نفسه تلغى كل مركبة، فيكون a×a=(0,0,0).",
+        "أما |a|²=Σaᵢ² فهو عدد غير سالب، وموجب إذا a≠0.",
+        "لذلك التعبيران مختلفان في النوع، ولا توجد مساواة متجهية من هذا الشكل.",
         "النتيجة المطلوبة: لا؛ الأول متجه صفري والثاني عدد."
       ],
       "scope": "LESSON"
@@ -2449,15 +2711,17 @@
       "groupId": "B38",
       "expected": "نعم؛ تبديل دوري للمحدد.",
       "steps": [
-        "نعم؛ تبديل دوري للمحدد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "الضرب a·(b×c) يساوي المحدد ذي الصفوف a,b,c.",
+        "المحدد ذو الصفوف c,a,b ينتج من الأول بتبديلين، فلا تتغير إشارته.",
+        "إذن a·(b×c)=c·(a×b)=(a×b)·c."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/150",
       "sourceSpecificCriteriaAr": [
-        "نعم؛ تبديل دوري للمحدد.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "الضرب a·(b×c) يساوي المحدد ذي الصفوف a,b,c.",
+        "المحدد ذو الصفوف c,a,b ينتج من الأول بتبديلين، فلا تتغير إشارته.",
+        "إذن a·(b×c)=c·(a×b)=(a×b)·c.",
         "النتيجة المطلوبة: نعم؛ تبديل دوري للمحدد."
       ],
       "scope": "LESSON"
@@ -2466,15 +2730,17 @@
       "groupId": "B39",
       "expected": "نعم بخطية الضرب المتجهي.",
       "steps": [
-        "نعم بخطية الضرب المتجهي.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "العزم τ=r×F.",
+        "عند F′=2F وثبات r نحصل على r×(2F)=2(r×F).",
+        "إذن τ′=2τ ويصبح مقداره ضعفي المقدار السابق."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/151",
       "sourceSpecificCriteriaAr": [
-        "نعم بخطية الضرب المتجهي.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "العزم τ=r×F.",
+        "عند F′=2F وثبات r نحصل على r×(2F)=2(r×F).",
+        "إذن τ′=2τ ويصبح مقداره ضعفي المقدار السابق.",
         "النتيجة المطلوبة: نعم بخطية الضرب المتجهي."
       ],
       "scope": "LESSON"
@@ -2483,15 +2749,17 @@
       "groupId": "B40",
       "expected": "تتضاعف القوة المتجهة.",
       "steps": [
-        "تتضاعف القوة المتجهة.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "القوة الأصلية F=c(s×v)، حيث c وv ثابتان.",
+        "بوضع s′=2s نحصل على F′=c((2s)×v)=2c(s×v).",
+        "إذن F′=2F؛ المقدار يتضاعف والاتجاه لا يتغير إذا F≠0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/152",
       "sourceSpecificCriteriaAr": [
-        "تتضاعف القوة المتجهة.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "القوة الأصلية F=c(s×v)، حيث c وv ثابتان.",
+        "بوضع s′=2s نحصل على F′=c((2s)×v)=2c(s×v).",
+        "إذن F′=2F؛ المقدار يتضاعف والاتجاه لا يتغير إذا F≠0.",
         "النتيجة المطلوبة: تتضاعف القوة المتجهة."
       ],
       "scope": "LESSON"
@@ -2560,13 +2828,17 @@
       "groupId": "B45",
       "expected": "(0,-3,0)",
       "steps": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس."
+        "أخرج العدد 3: i×(3k)=3(i×k).",
+        "بما أن k×i=j، فإن i×k=−j.",
+        "الناتج −3j=(0,−3,0)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/157",
       "sourceSpecificCriteriaAr": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس.",
+        "أخرج العدد 3: i×(3k)=3(i×k).",
+        "بما أن k×i=j، فإن i×k=−j.",
+        "الناتج −3j=(0,−3,0).",
         "النتيجة المطلوبة: (0,-3,0)"
       ],
       "scope": "LESSON"
@@ -2575,13 +2847,17 @@
       "groupId": "B46",
       "expected": "(0,2,0)",
       "steps": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس."
+        "أخرج العدد 2 من العامل الثاني.",
+        "بالتتابع الدوري للأساس k×i=j.",
+        "إذن k×(2i)=2j=(0,2,0)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/158",
       "sourceSpecificCriteriaAr": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس.",
+        "أخرج العدد 2 من العامل الثاني.",
+        "بالتتابع الدوري للأساس k×i=j.",
+        "إذن k×(2i)=2j=(0,2,0).",
         "النتيجة المطلوبة: (0,2,0)"
       ],
       "scope": "LESSON"
@@ -2590,13 +2866,17 @@
       "groupId": "B47",
       "expected": "(0,0,0)",
       "steps": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس."
+        "نفذ القوس الداخلي أولاً: j×k=i.",
+        "تصبح المسألة i×i.",
+        "ضرب المتجه في نفسه متجه صفري: (0,0,0)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
       "sourceSpecificCriteriaAr": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس.",
+        "نفذ القوس الداخلي أولاً: j×k=i.",
+        "تصبح المسألة i×i.",
+        "ضرب المتجه في نفسه متجه صفري: (0,0,0).",
         "النتيجة المطلوبة: (0,0,0)"
       ],
       "scope": "LESSON"
@@ -2605,13 +2885,17 @@
       "groupId": "B48",
       "expected": "(0,0,-1)",
       "steps": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس."
+        "القوس الداخلي j×k=i.",
+        "إذن التعبير j×i، وهو عكس i×j.",
+        "بما أن i×j=k فالناتج −k=(0,0,−1)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/160",
       "sourceSpecificCriteriaAr": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس.",
+        "القوس الداخلي j×k=i.",
+        "إذن التعبير j×i، وهو عكس i×j.",
+        "بما أن i×j=k فالناتج −k=(0,0,−1).",
         "النتيجة المطلوبة: (0,0,-1)"
       ],
       "scope": "LESSON"
@@ -2620,13 +2904,17 @@
       "groupId": "B49",
       "expected": "(-1,0,0)",
       "steps": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس."
+        "احسب j×i=−k أولاً.",
+        "ثم j×(−k)=−(j×k).",
+        "وبما أن j×k=i فالناتج −i=(−1,0,0)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/161",
       "sourceSpecificCriteriaAr": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس.",
+        "احسب j×i=−k أولاً.",
+        "ثم j×(−k)=−(j×k).",
+        "وبما أن j×k=i فالناتج −i=(−1,0,0).",
         "النتيجة المطلوبة: (-1,0,0)"
       ],
       "scope": "LESSON"
@@ -2635,13 +2923,17 @@
       "groupId": "B50",
       "expected": "(0,0,0)",
       "steps": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس."
+        "القوس الداخلي j×i=−k.",
+        "يتحول التعبير إلى (−k)×k=−(k×k).",
+        "لأن k×k=0، فالناتج (0,0,0)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/162",
       "sourceSpecificCriteriaAr": [
-        "استعمل قاعدة اليد اليمنى والترتيب الدوري، واحترم الأقواس.",
+        "القوس الداخلي j×i=−k.",
+        "يتحول التعبير إلى (−k)×k=−(k×k).",
+        "لأن k×k=0، فالناتج (0,0,0).",
         "النتيجة المطلوبة: (0,0,0)"
       ],
       "scope": "LESSON"
@@ -2650,13 +2942,17 @@
       "groupId": "B51",
       "expected": "في مستوى واحد",
       "steps": [
-        "a·(b×c)=0؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي."
+        "احسب b×c=(0×-3−(2)×3, 2×0−(1)×-3, 1×3−(0)×0)=(-6,3,3).",
+        "الضرب الثلاثي a·(b×c)=(2)×(-6)+(3)×(3)+(1)×(3)=0.",
+        "بما أن المحدد صفر، فالمتجهات تقع في مستوى واحد."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/163",
       "sourceSpecificCriteriaAr": [
-        "a·(b×c)=0؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي.",
+        "احسب b×c=(0×-3−(2)×3, 2×0−(1)×-3, 1×3−(0)×0)=(-6,3,3).",
+        "الضرب الثلاثي a·(b×c)=(2)×(-6)+(3)×(3)+(1)×(3)=0.",
+        "بما أن المحدد صفر، فالمتجهات تقع في مستوى واحد.",
         "النتيجة المطلوبة: في مستوى واحد"
       ],
       "scope": "LESSON"
@@ -2665,13 +2961,17 @@
       "groupId": "B52",
       "expected": "في مستوى واحد",
       "steps": [
-        "a·(b×c)=0؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي."
+        "احسب b×c=(-1×2−(0)×-5, 0×0−(2)×2, 2×-5−(-1)×0)=(-2,-4,-10).",
+        "الضرب الثلاثي a·(b×c)=(1)×(-2)+(-3)×(-4)+(1)×(-10)=0.",
+        "بما أن المحدد صفر، فالمتجهات تقع في مستوى واحد."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/164",
       "sourceSpecificCriteriaAr": [
-        "a·(b×c)=0؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي.",
+        "احسب b×c=(-1×2−(0)×-5, 0×0−(2)×2, 2×-5−(-1)×0)=(-2,-4,-10).",
+        "الضرب الثلاثي a·(b×c)=(1)×(-2)+(-3)×(-4)+(1)×(-10)=0.",
+        "بما أن المحدد صفر، فالمتجهات تقع في مستوى واحد.",
         "النتيجة المطلوبة: في مستوى واحد"
       ],
       "scope": "LESSON"
@@ -2680,13 +2980,17 @@
       "groupId": "B53",
       "expected": "ليست في مستوى واحد",
       "steps": [
-        "a·(b×c)=-7؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي."
+        "احسب b×c=(0×0−(1)×1, 1×2−(3)×0, 3×1−(0)×2)=(-1,2,3).",
+        "الضرب الثلاثي a·(b×c)=(1)×(-1)+(0)×(2)+(-2)×(3)=-7.",
+        "بما أن المحدد غير صفري، فالمتجهات لا تقع في مستوى واحد."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/165",
       "sourceSpecificCriteriaAr": [
-        "a·(b×c)=-7؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي.",
+        "احسب b×c=(0×0−(1)×1, 1×2−(3)×0, 3×1−(0)×2)=(-1,2,3).",
+        "الضرب الثلاثي a·(b×c)=(1)×(-1)+(0)×(2)+(-2)×(3)=-7.",
+        "بما أن المحدد غير صفري، فالمتجهات لا تقع في مستوى واحد.",
         "النتيجة المطلوبة: ليست في مستوى واحد"
       ],
       "scope": "LESSON"
@@ -2695,13 +2999,17 @@
       "groupId": "B54",
       "expected": "في مستوى واحد",
       "steps": [
-        "a·(b×c)=0؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي."
+        "احسب b×c=(-1×6−(0)×2, 0×3−(0)×6, 0×2−(-1)×3)=(-6,0,3).",
+        "الضرب الثلاثي a·(b×c)=(1)×(-6)+(1)×(0)+(2)×(3)=0.",
+        "بما أن المحدد صفر، فالمتجهات تقع في مستوى واحد."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/166",
       "sourceSpecificCriteriaAr": [
-        "a·(b×c)=0؛ الحجم قيمته المطلقة، والانعدام شرط الاعتماد الخطي.",
+        "احسب b×c=(-1×6−(0)×2, 0×3−(0)×6, 0×2−(-1)×3)=(-6,0,3).",
+        "الضرب الثلاثي a·(b×c)=(1)×(-6)+(1)×(0)+(2)×(3)=0.",
+        "بما أن المحدد صفر، فالمتجهات تقع في مستوى واحد.",
         "النتيجة المطلوبة: في مستوى واحد"
       ],
       "scope": "LESSON"
@@ -2710,15 +3018,17 @@
       "groupId": "B55",
       "expected": "وسع مربعات مركبات a×b لتجد |a|²|b|²−(a·b)².",
       "steps": [
-        "وسع مربعات مركبات a×b لتجد |a|²|b|²−(a·b)².",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "وسع |a×b|²=Σ_{i<j}(aᵢbⱼ−aⱼbᵢ)² في ثلاثة أبعاد.",
+        "ينتج Σ_{i≠j}aᵢ²bⱼ²−2Σ_{i<j}aᵢaⱼbᵢbⱼ.",
+        "بتوسيع |a|²|b|²−(a·b)² تلغى حدود i=j وينتج التعبير ذاته، فتثبت الهوية."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/167",
       "sourceSpecificCriteriaAr": [
-        "وسع مربعات مركبات a×b لتجد |a|²|b|²−(a·b)².",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "وسع |a×b|²=Σ_{i<j}(aᵢbⱼ−aⱼbᵢ)² في ثلاثة أبعاد.",
+        "ينتج Σ_{i≠j}aᵢ²bⱼ²−2Σ_{i<j}aᵢaⱼbᵢbⱼ.",
+        "بتوسيع |a|²|b|²−(a·b)² تلغى حدود i=j وينتج التعبير ذاته، فتثبت الهوية.",
         "النتيجة المطلوبة: وسع مربعات مركبات a×b لتجد |a|²|b|²−(a·b)²."
       ],
       "scope": "LESSON"
@@ -2727,15 +3037,17 @@
       "groupId": "B56",
       "expected": "وزع: a×a+a×b−b×a−b×b=2a×b.",
       "steps": [
-        "وزع: a×a+a×b−b×a−b×b=2a×b.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "وزع الضرب المتجهي: (a−b)×(a+b)=a×a+a×b−b×a−b×b.",
+        "احذف a×a وb×b لأنهما صفر.",
+        "عوض b×a=−a×b فتحصل على 2(a×b)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/168",
       "sourceSpecificCriteriaAr": [
-        "وزع: a×a+a×b−b×a−b×b=2a×b.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "وزع الضرب المتجهي: (a−b)×(a+b)=a×a+a×b−b×a−b×b.",
+        "احذف a×a وb×b لأنهما صفر.",
+        "عوض b×a=−a×b فتحصل على 2(a×b).",
         "النتيجة المطلوبة: وزع: a×a+a×b−b×a−b×b=2a×b."
       ],
       "scope": "LESSON"
@@ -2744,15 +3056,17 @@
       "groupId": "B57",
       "expected": "وسع المركبات الثلاث للضرب النقطي واجمع الحدود، وهي تساوي توسعة الطرف الأيمن.",
       "steps": [
-        "وسع المركبات الثلاث للضرب النقطي واجمع الحدود، وهي تساوي توسعة الطرف الأيمن.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "اكتب الطرف الأيسر كمجموع Σ_{i<j}(aᵢbⱼ−aⱼbᵢ)(cᵢdⱼ−cⱼdᵢ).",
+        "بتوسيع الأقواس ينتج Σ_{i≠j}aᵢbⱼcᵢdⱼ−Σ_{i≠j}aᵢbⱼdᵢcⱼ.",
+        "إضافة حدود i=j إلى المجموعين لا تغير الفرق لأنها تتلاشى؛ فيصبح (a·c)(b·d)−(a·d)(b·c)."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/169",
       "sourceSpecificCriteriaAr": [
-        "وسع المركبات الثلاث للضرب النقطي واجمع الحدود، وهي تساوي توسعة الطرف الأيمن.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "اكتب الطرف الأيسر كمجموع Σ_{i<j}(aᵢbⱼ−aⱼbᵢ)(cᵢdⱼ−cⱼdᵢ).",
+        "بتوسيع الأقواس ينتج Σ_{i≠j}aᵢbⱼcᵢdⱼ−Σ_{i≠j}aᵢbⱼdᵢcⱼ.",
+        "إضافة حدود i=j إلى المجموعين لا تغير الفرق لأنها تتلاشى؛ فيصبح (a·c)(b·d)−(a·d)(b·c).",
         "النتيجة المطلوبة: وسع المركبات الثلاث للضرب النقطي واجمع الحدود، وهي تساوي توسعة الطرف الأيمن."
       ],
       "scope": "LESSON"
@@ -2761,15 +3075,17 @@
       "groupId": "B58",
       "expected": "المركبة الأولى مثلاً a₂(b₁c₂−b₂c₁)−a₃(b₃c₁−b₁c₃)=b₁(a·c)−c₁(a·b)؛ وبالمثل الباقي.",
       "steps": [
-        "المركبة الأولى مثلاً a₂(b₁c₂−b₂c₁)−a₃(b₃c₁−b₁c₃)=b₁(a·c)−c₁(a·b)؛ وبالمثل الباقي.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "المركبة الأولى لـa×(b×c) هي a₂(b₁c₂−b₂c₁)−a₃(b₃c₁−b₁c₃).",
+        "اجمع حدود b₁ وحدود c₁، وأضف ثم اطرح a₁b₁c₁؛ فتحصل على b₁(a·c)−c₁(a·b).",
+        "بتدوير الفهارس تحصل على المركبتين الثانية والثالثة بالشكل ذاته، فتثبت الهوية."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/170",
       "sourceSpecificCriteriaAr": [
-        "المركبة الأولى مثلاً a₂(b₁c₂−b₂c₁)−a₃(b₃c₁−b₁c₃)=b₁(a·c)−c₁(a·b)؛ وبالمثل الباقي.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "المركبة الأولى لـa×(b×c) هي a₂(b₁c₂−b₂c₁)−a₃(b₃c₁−b₁c₃).",
+        "اجمع حدود b₁ وحدود c₁، وأضف ثم اطرح a₁b₁c₁؛ فتحصل على b₁(a·c)−c₁(a·b).",
+        "بتدوير الفهارس تحصل على المركبتين الثانية والثالثة بالشكل ذاته، فتثبت الهوية.",
         "النتيجة المطلوبة: المركبة الأولى مثلاً a₂(b₁c₂−b₂c₁)−a₃(b₃c₁−b₁c₃)=b₁(a·c)−c₁(a·b)؛ وبالمثل الباقي."
       ],
       "scope": "LESSON"
@@ -2778,15 +3094,17 @@
       "groupId": "B59",
       "expected": "20 عندما يتعامدان.",
       "steps": [
-        "20 عندما يتعامدان.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "|a×b|=4×5 sinθ=20sinθ، حيث θ∈[0,π].",
+        "بما أن 0≤sinθ≤1 فإن المقدار لا يتجاوز 20.",
+        "عند θ=90° يتحقق sinθ=1، ومن ثم الحد الأعظم 20."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/171",
       "sourceSpecificCriteriaAr": [
-        "20 عندما يتعامدان.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "|a×b|=4×5 sinθ=20sinθ، حيث θ∈[0,π].",
+        "بما أن 0≤sinθ≤1 فإن المقدار لا يتجاوز 20.",
+        "عند θ=90° يتحقق sinθ=1، ومن ثم الحد الأعظم 20.",
         "النتيجة المطلوبة: 20 عندما يتعامدان."
       ],
       "scope": "LESSON"
@@ -2795,15 +3113,17 @@
       "groupId": "B60",
       "expected": "20sin50°>20sin20°؛ الاتجاه يحتاج ترتيب المتجهين.",
       "steps": [
-        "20sin50°>20sin20°؛ الاتجاه يحتاج ترتيب المتجهين.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "المقدار عند الزاوية θ يساوي 4×5 sinθ.",
+        "عند 50° يساوي تقريباً 15.32، وعند 20° يساوي تقريباً 6.84.",
+        "لذلك مقدار الأول أكبر، ولا يستنتج اتجاه الناتج من المقدار وحده."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/172",
       "sourceSpecificCriteriaAr": [
-        "20sin50°>20sin20°؛ الاتجاه يحتاج ترتيب المتجهين.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "المقدار عند الزاوية θ يساوي 4×5 sinθ.",
+        "عند 50° يساوي تقريباً 15.32، وعند 20° يساوي تقريباً 6.84.",
+        "لذلك مقدار الأول أكبر، ولا يستنتج اتجاه الناتج من المقدار وحده.",
         "النتيجة المطلوبة: 20sin50°>20sin20°؛ الاتجاه يحتاج ترتيب المتجهين."
       ],
       "scope": "LESSON"
@@ -2812,15 +3132,17 @@
       "groupId": "B61",
       "expected": "الثاني والثالث؛ الضرب الداخلي ينتج عدداً.",
       "steps": [
-        "الثاني والثالث؛ الضرب الداخلي ينتج عدداً.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "الضرب المتجهي b×c ينتج متجهاً؛ لذلك a·(b×c) وa×(b×c) معرفان.",
+        "أما b·c فينتج عدداً لا متجهاً.",
+        "إذن a×(b·c) وa·(b·c) غير معرفين كضربين متجهي ونقطي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/173",
       "sourceSpecificCriteriaAr": [
-        "الثاني والثالث؛ الضرب الداخلي ينتج عدداً.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "الضرب المتجهي b×c ينتج متجهاً؛ لذلك a·(b×c) وa×(b×c) معرفان.",
+        "أما b·c فينتج عدداً لا متجهاً.",
+        "إذن a×(b·c) وa·(b·c) غير معرفين كضربين متجهي ونقطي.",
         "النتيجة المطلوبة: الثاني والثالث؛ الضرب الداخلي ينتج عدداً."
       ],
       "scope": "LESSON"
@@ -2829,15 +3151,17 @@
       "groupId": "B62",
       "expected": "الأول بالتعامد والثاني لأن a×a=0.",
       "steps": [
-        "الأول بالتعامد والثاني لأن a×a=0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "المتجه a×b عمودي على a، لذا a·(a×b)=0.",
+        "عند ضرب a في نفسه متجهياً نحصل على a×a=(0,0,0).",
+        "ومن ثم b·(a×a)=b·0=0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/174",
       "sourceSpecificCriteriaAr": [
-        "الأول بالتعامد والثاني لأن a×a=0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "المتجه a×b عمودي على a، لذا a·(a×b)=0.",
+        "عند ضرب a في نفسه متجهياً نحصل على a×a=(0,0,0).",
+        "ومن ثم b·(a×a)=b·0=0.",
         "النتيجة المطلوبة: الأول بالتعامد والثاني لأن a×a=0."
       ],
       "scope": "LESSON"
@@ -2846,13 +3170,17 @@
       "groupId": "B63",
       "expected": "(0,0,1) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(0)×1, 0×0−(1)×0, 1×1−(0)×0)=(0,0,1).",
+        "لذلك اتجاه القوة (0,0,1) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/175",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(0)×1, 0×0−(1)×0, 1×1−(0)×0)=(0,0,1).",
+        "لذلك اتجاه القوة (0,0,1) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (0,0,1) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2861,13 +3189,17 @@
       "groupId": "B64",
       "expected": "(0,0,-1) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(0)×1, 0×0−(-1)×0, -1×1−(0)×0)=(0,0,-1).",
+        "لذلك اتجاه القوة (0,0,-1) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/176",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(0)×1, 0×0−(-1)×0, -1×1−(0)×0)=(0,0,-1).",
+        "لذلك اتجاه القوة (0,0,-1) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (0,0,-1) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2876,13 +3208,17 @@
       "groupId": "B65",
       "expected": "(-1,0,0) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(1)×1, 1×0−(0)×0, 0×1−(0)×0)=(-1,0,0).",
+        "لذلك اتجاه القوة (-1,0,0) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/177",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(1)×1, 1×0−(0)×0, 0×1−(0)×0)=(-1,0,0).",
+        "لذلك اتجاه القوة (-1,0,0) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (-1,0,0) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2891,13 +3227,17 @@
       "groupId": "B66",
       "expected": "(1,0,0) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(-1)×1, -1×0−(0)×0, 0×1−(0)×0)=(1,0,0).",
+        "لذلك اتجاه القوة (1,0,0) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/178",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(-1)×1, -1×0−(0)×0, 0×1−(0)×0)=(1,0,0).",
+        "لذلك اتجاه القوة (1,0,0) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (1,0,0) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2906,13 +3246,17 @@
       "groupId": "B67",
       "expected": "(-1,0,1) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(1)×1, 1×0−(1)×0, 1×1−(0)×0)=(-1,0,1).",
+        "لذلك اتجاه القوة (-1,0,1) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/179",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(1)×1, 1×0−(1)×0, 1×1−(0)×0)=(-1,0,1).",
+        "لذلك اتجاه القوة (-1,0,1) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (-1,0,1) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2921,13 +3265,17 @@
       "groupId": "B68",
       "expected": "(-1,0,-1) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(1)×1, 1×0−(-1)×0, -1×1−(0)×0)=(-1,0,-1).",
+        "لذلك اتجاه القوة (-1,0,-1) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/180",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(1)×1, 1×0−(-1)×0, -1×1−(0)×0)=(-1,0,-1).",
+        "لذلك اتجاه القوة (-1,0,-1) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (-1,0,-1) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2936,13 +3284,17 @@
       "groupId": "B69",
       "expected": "(1,0,1) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(-1)×1, -1×0−(1)×0, 1×1−(0)×0)=(1,0,1).",
+        "لذلك اتجاه القوة (1,0,1) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/181",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(-1)×1, -1×0−(1)×0, 1×1−(0)×0)=(1,0,1).",
+        "لذلك اتجاه القوة (1,0,1) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (1,0,1) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2951,13 +3303,17 @@
       "groupId": "B70",
       "expected": "(1,0,-1) مضروباً في ثابت موجب",
       "steps": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج."
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(-1)×1, -1×0−(-1)×0, -1×1−(0)×0)=(1,0,-1).",
+        "لذلك اتجاه القوة (1,0,-1) مضروباً في ثابت موجب، كما في النموذج."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/182",
       "sourceSpecificCriteriaAr": [
-        "احسب الضرب المتجهي؛ اتجاه الانحراف هو اتجاه القوة في هذا النموذج.",
+        "نمثل اتجاه السرعة بمتجه الوحدة (0,1,0)؛ أي عامل سرعة موجب لا يغير الاتجاه.",
+        "s×(0,1,0)=(0×0−(-1)×1, -1×0−(-1)×0, -1×1−(0)×0)=(1,0,-1).",
+        "لذلك اتجاه القوة (1,0,-1) مضروباً في ثابت موجب، كما في النموذج.",
         "النتيجة المطلوبة: (1,0,-1) مضروباً في ثابت موجب"
       ],
       "scope": "LESSON"
@@ -2966,15 +3322,17 @@
       "groupId": "BX1",
       "expected": "قارن مربعيهما: |a×b|²=|a|²|b|²−(a·b)²، فتقارن |a|²|b|² بـ2(a·b)².",
       "steps": [
-        "قارن مربعيهما: |a×b|²=|a|²|b|²−(a·b)²، فتقارن |a|²|b|² بـ2(a·b)².",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "احسب S=|a|²|b|² وD=(a·b)².",
+        "هوية لاغرانج تعطي |a×b|²=S−D، بينما |a·b|²=D.",
+        "إذن مقارنة المقدارين غير السالبين تكافئ مقارنة S مع 2D: الأكبر أو المساوي أو الأصغر وفق الإشارة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/183",
       "sourceSpecificCriteriaAr": [
-        "قارن مربعيهما: |a×b|²=|a|²|b|²−(a·b)²، فتقارن |a|²|b|² بـ2(a·b)².",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "احسب S=|a|²|b|² وD=(a·b)².",
+        "هوية لاغرانج تعطي |a×b|²=S−D، بينما |a·b|²=D.",
+        "إذن مقارنة المقدارين غير السالبين تكافئ مقارنة S مع 2D: الأكبر أو المساوي أو الأصغر وفق الإشارة.",
         "النتيجة المطلوبة: قارن مربعيهما: |a×b|²=|a|²|b|²−(a·b)²، فتقارن |a|²|b|² بـ2(a·b)²."
       ],
       "scope": "LESSON"
@@ -2983,15 +3341,17 @@
       "groupId": "BX2",
       "expected": "(s×v)·v=0؛ أما مقاومة الهواء فجداؤها مع v سالب إذا v≠0.",
       "steps": [
-        "(s×v)·v=0؛ أما مقاومة الهواء فجداؤها مع v سالب إذا v≠0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة."
+        "القدرة اللحظية للقوة تساوي جداءها النقطي مع السرعة v.",
+        "حد ماغنوس يعطي c(s×v)·v=0 لأن s×v عمودي على v.",
+        "أما حد المقاومة فيعطي (−k|v|v)·v=−k|v|³، وهو سالب إذا k>0 وv≠0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/184",
       "sourceSpecificCriteriaAr": [
-        "(s×v)·v=0؛ أما مقاومة الهواء فجداؤها مع v سالب إذا v≠0.",
-        "بيّن الفرضيات واستخدم التعريف أو الهوية المناسبة.",
+        "القدرة اللحظية للقوة تساوي جداءها النقطي مع السرعة v.",
+        "حد ماغنوس يعطي c(s×v)·v=0 لأن s×v عمودي على v.",
+        "أما حد المقاومة فيعطي (−k|v|v)·v=−k|v|³، وهو سالب إذا k>0 وv≠0.",
         "النتيجة المطلوبة: (s×v)·v=0؛ أما مقاومة الهواء فجداؤها مع v سالب إذا v≠0."
       ],
       "scope": "LESSON"
@@ -3000,13 +3360,17 @@
       "groupId": "CD1",
       "expected": "12",
       "steps": [
-        "استعمل كوشي–شفارتز أو قاعدة اليد اليمنى أو القيمة المطلقة حسب المطلوب."
+        "من كوشي–شفارتز |a·b|≤|a||b|.",
+        "نعوض الطولين 3 و4، فيكون الحد 12.",
+        "يتحقق الحد عند التوازي في أي من الاتجاهين، لذا القيمة العظمى 12."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/185",
       "sourceSpecificCriteriaAr": [
-        "استعمل كوشي–شفارتز أو قاعدة اليد اليمنى أو القيمة المطلقة حسب المطلوب.",
+        "من كوشي–شفارتز |a·b|≤|a||b|.",
+        "نعوض الطولين 3 و4، فيكون الحد 12.",
+        "يتحقق الحد عند التوازي في أي من الاتجاهين، لذا القيمة العظمى 12.",
         "النتيجة المطلوبة: 12"
       ],
       "scope": "ORIGINAL_COOLDOWN"
@@ -3015,13 +3379,17 @@
       "groupId": "CD2",
       "expected": "−k",
       "steps": [
-        "استعمل كوشي–شفارتز أو قاعدة اليد اليمنى أو القيمة المطلقة حسب المطلوب."
+        "من ترتيب الأساس اليميني i×j=k.",
+        "الضرب المتجهي مضاد للتبديل: j×i=−(i×j).",
+        "إذن الناتج −k، أي (0,0,−1)."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/186",
       "sourceSpecificCriteriaAr": [
-        "استعمل كوشي–شفارتز أو قاعدة اليد اليمنى أو القيمة المطلقة حسب المطلوب.",
+        "من ترتيب الأساس اليميني i×j=k.",
+        "الضرب المتجهي مضاد للتبديل: j×i=−(i×j).",
+        "إذن الناتج −k، أي (0,0,−1).",
         "النتيجة المطلوبة: −k"
       ],
       "scope": "ORIGINAL_COOLDOWN"
@@ -3030,13 +3398,17 @@
       "groupId": "CD3",
       "expected": "15",
       "steps": [
-        "استعمل كوشي–شفارتز أو قاعدة اليد اليمنى أو القيمة المطلقة حسب المطلوب."
+        "الضرب الثلاثي القياسي يعطي الحجم الموقّع.",
+        "الحجم الهندسي هو قيمته المطلقة، V=|a·(b×c)|.",
+        "بالتعويض V=|−15|=15 وحدة مكعبة."
       ],
       "printedParts": [],
       "reviewRequired": false,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/187",
       "sourceSpecificCriteriaAr": [
-        "استعمل كوشي–شفارتز أو قاعدة اليد اليمنى أو القيمة المطلقة حسب المطلوب.",
+        "الضرب الثلاثي القياسي يعطي الحجم الموقّع.",
+        "الحجم الهندسي هو قيمته المطلقة، V=|a·(b×c)|.",
+        "بالتعويض V=|−15|=15 وحدة مكعبة.",
         "النتيجة المطلوبة: 15"
       ],
       "scope": "ORIGINAL_COOLDOWN"
