@@ -8,3 +8,7 @@ Direct visual inspection of local T1 Arabic student book, PDF 125–133 (printed
 - Teacher-only cooldown replaced by three original skill-aligned items. Cumulative Q50,Q52–63 kept separate from sphere mastery.
 
 103 source parent locations; 103 scoped actions; 18 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+## D.4 consolidated derivation remediation
+
+47 explicit mathematical derivations synchronized across native, canonical and draft content; sphere geometry, spherical geometry and similarity derivations reconciled with original question data. Canonical SHA256 37d8e80bcb66aa91fe53a3c054551189c52192480778f6ff7ee65b993dd91e19. Patch blob 43cea125cf84dcebe8f2ffcece9a4294b38ca27c. Source counts, questions, answers and visuals unchanged; runtime impact retest required. No D acceptance or release.
