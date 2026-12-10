@@ -74,3 +74,5 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - D.4 recovery continuation: 394 explicit polar-coordinate and complex-number derivations synchronized for G11-098 through G11-100, including corrected complex-number calculations and complete root answers and teacher rubric synchronization; patches c52f57acf35a28bceb72e7aedbb9d5d0eaa463d3, f9678c79ccf395e0231888e1cc07f1b08ee50e91, 09a6966441c361456a8b3a16f767dd7528748226; source counts unchanged; runtime NOT_RUN; no acceptance or release.
 
 - D.4: G11-102 168 substantive derivations synchronized, including exact rational sums, recurrence substitutions, convergence explanations and all 48 original plotted points across Q67–Q72. Patch a63aaf106e46c731450ed9b3a4ee758d1dbf2067; source counts unchanged; runtime NOT_RUN; no acceptance or release.
+
+- D.4 recovery continuation: 200 explicit mathematical derivations synchronized for G11 ordinals 103, 109. Patches 8ba854c822b0b71357b54c2ccacd87ac8db74dd2, 64df9edda1b681345540d5dbccf82d0202d819db; source counts unchanged; runtime NOT_RUN; no acceptance or release.

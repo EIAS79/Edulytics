@@ -6,3 +6,5 @@ Direct visual inspection of local M2 Arabic student book, PDF 231–238 (printed
 - Reuse Arabic arithmetic nth term and finite sum and existing sigma. Extend only arithmetic mean gap and source-aligned choice prompts. Three original cooldowns.
 
 253 source parent locations; 253 scoped actions; 2 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+- Stage D.4: 121 explicit mathematical derivations synchronized with canonical and teacher rubric; answer corrections none; patch 8ba854c822b0b71357b54c2ccacd87ac8db74dd2; source denominator unchanged; runtime NOT_RUN.
