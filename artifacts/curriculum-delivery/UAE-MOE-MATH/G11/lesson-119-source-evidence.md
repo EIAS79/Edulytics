@@ -6,3 +6,5 @@ Direct visual inspection of local M3 Arabic student book, PDF 43–51 (printed 6
 - Reuse expected value and frequency; extend exact rational variance; full plots and explanations teacher-reviewed. Three original cooldowns; tests written not run.
 
 148 source parent locations; 148 scoped actions; 18 original visuals; three original cooldowns. Related cumulative review is excluded from lesson mastery. No independently verified denominator or parity percentage. Tests WRITTEN_NOT_RUN; no CI or Stage D.
+
+- Stage D.4: 76 explicit mathematical derivations synchronized with canonical and teacher rubric; answer corrections none; patch cc16029da2b234f70399773c2818a9ebec28d0db; source denominator unchanged; runtime NOT_RUN.
