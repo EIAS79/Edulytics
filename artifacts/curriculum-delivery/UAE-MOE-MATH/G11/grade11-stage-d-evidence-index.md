@@ -108,3 +108,5 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - D.4 recovery continuation: 179 explicit mathematical derivations synchronized for G11 ordinals 125, 126. Patches 1456bbd9e7d1f4099295036e95c692b19cd8acef, bb84863275d9fa56981fdbff16b806637a867431; source counts unchanged; runtime NOT_RUN; no acceptance or release.
 
 - D.4 recovery continuation: 214 explicit mathematical derivations synchronized for G11 ordinals 127, 128. Patches 739929bc6d3525037b550e65aaa8e7d709165473, a39093267a1b96c3d27fa1769ab8b2a10363c183; source counts unchanged; runtime NOT_RUN; no acceptance or release.
+
+- D.4 recovery continuation: 87 explicit mathematical derivations synchronized for G11 ordinals 129, 130. Patches 815d97dd67ca671f80d16e2520bccdfebe0e8015, 9c87f9006baf2db61e892452a6e87bfd1a952458; source counts unchanged; runtime NOT_RUN; no acceptance or release.
