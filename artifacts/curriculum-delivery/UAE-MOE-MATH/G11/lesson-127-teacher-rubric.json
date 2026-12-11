@@ -7,13 +7,17 @@
       "groupId": "LAB0",
       "expected": "الميل التقريبي ['7', '25/4', '601/100', '60001/10000']؛ الحد 6.",
       "steps": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة."
+        "عند x=1 يعطي فرق القسمة المتماثل 6+h².",
+        "عند h=1، 1/2، 1/10، 1/100 تكون الميول 7، 25/4، 601/100، 60001/10000.",
+        "فرق القسمة الأحادي يساوي 6+6h+h²؛ نهايته 6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
       "sourceSpecificCriteriaAr": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة.",
+        "عند x=1 يعطي فرق القسمة المتماثل 6+h².",
+        "عند h=1، 1/2، 1/10، 1/100 تكون الميول 7، 25/4، 601/100، 60001/10000.",
+        "فرق القسمة الأحادي يساوي 6+6h+h²؛ نهايته 6.",
         "النتيجة المطلوبة: الميل التقريبي ['7', '25/4', '601/100', '60001/10000']؛ الحد 6."
       ],
       "scope": "LESSON"
@@ -22,13 +26,17 @@
       "groupId": "LAB1",
       "expected": "الميل التقريبي ['-6', '-6', '-6', '-6']؛ الحد -6.",
       "steps": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة."
+        "عند x=−5 يكون f(x+h)=(−3+h)².",
+        "فرق القسمة المتماثل −6 لكل h غير صفري، ومنه الميول الأربعة −6.",
+        "فرق القسمة الأحادي −6+h، ونهايته −6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
       "sourceSpecificCriteriaAr": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة.",
+        "عند x=−5 يكون f(x+h)=(−3+h)².",
+        "فرق القسمة المتماثل −6 لكل h غير صفري، ومنه الميول الأربعة −6.",
+        "فرق القسمة الأحادي −6+h، ونهايته −6.",
         "النتيجة المطلوبة: الميل التقريبي ['-6', '-6', '-6', '-6']؛ الحد -6."
       ],
       "scope": "LESSON"
@@ -37,13 +45,17 @@
       "groupId": "LAB2",
       "expected": "الميل التقريبي ['13', '49/4', '1201/100', '120001/10000']؛ الحد 12.",
       "steps": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة."
+        "عند x=2 يكون فرق القسمة المتماثل 12+h².",
+        "بالتعويض بالقيم الأربع نحصل على 13، 49/4، 1201/100، 120001/10000.",
+        "فرق القسمة الأحادي 12+6h+h²؛ نهايته 12."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
       "sourceSpecificCriteriaAr": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة.",
+        "عند x=2 يكون فرق القسمة المتماثل 12+h².",
+        "بالتعويض بالقيم الأربع نحصل على 13، 49/4، 1201/100، 120001/10000.",
+        "فرق القسمة الأحادي 12+6h+h²؛ نهايته 12.",
         "النتيجة المطلوبة: الميل التقريبي ['13', '49/4', '1201/100', '120001/10000']؛ الحد 12."
       ],
       "scope": "LESSON"
@@ -52,13 +64,17 @@
       "groupId": "LAB3",
       "expected": "الميل التقريبي ['9', '3', '27/25', '1251/1250']؛ الحد 1.",
       "steps": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة."
+        "عند x=1/2 يكون فرق القسمة المتماثل 1+8h².",
+        "عند القيم الأربع يكون الميل 9، 3، 27/25، 1251/1250.",
+        "فرق القسمة الأحادي 1+5h+8h²+4h³؛ نهايته 1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
       "sourceSpecificCriteriaAr": [
-        "استعمل [f(x+h)−f(x−h)]/(2h)؛ تحقق من النهاية الأحادية لفرق القسمة.",
+        "عند x=1/2 يكون فرق القسمة المتماثل 1+8h².",
+        "عند القيم الأربع يكون الميل 9، 3، 27/25، 1251/1250.",
+        "فرق القسمة الأحادي 1+5h+8h²+4h³؛ نهايته 1.",
         "النتيجة المطلوبة: الميل التقريبي ['9', '3', '27/25', '1251/1250']؛ الحد 1."
       ],
       "scope": "LESSON"
@@ -67,13 +83,17 @@
       "groupId": "LAB4",
       "expected": "1/4",
       "steps": [
-        "أنطق البسط في فرق القسمة؛ اختزل h؛ خذ النهاية."
+        "فرق القسمة [√(4+h)−2]/h.",
+        "بضرب المرافق واختزال h يصبح 1/[√(4+h)+2].",
+        "عند h→0 يكون الميل 1/4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
       "sourceSpecificCriteriaAr": [
-        "أنطق البسط في فرق القسمة؛ اختزل h؛ خذ النهاية.",
+        "فرق القسمة [√(4+h)−2]/h.",
+        "بضرب المرافق واختزال h يصبح 1/[√(4+h)+2].",
+        "عند h→0 يكون الميل 1/4.",
         "النتيجة المطلوبة: 1/4"
       ],
       "scope": "LESSON"
@@ -82,13 +102,17 @@
       "groupId": "LAB5",
       "expected": "يقترب من المماس إذا كان للدالة مشتقة منتهية عند النقطة.",
       "steps": [
-        "لا تكفي القواطع المتماثلة وحدها لإثبات الاشتقاق."
+        "ميل القاطع يساوي تغير y مقسوما على تغير x.",
+        "عند اقتراب النقطة الثانية من الأولى نختبر نهايتي فرق القسمة من الجانبين.",
+        "إذا تساوتا في قيمة منتهية، اقترب القاطع من المماس؛ التماثل وحده غير كاف."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
       "sourceSpecificCriteriaAr": [
-        "لا تكفي القواطع المتماثلة وحدها لإثبات الاشتقاق.",
+        "ميل القاطع يساوي تغير y مقسوما على تغير x.",
+        "عند اقتراب النقطة الثانية من الأولى نختبر نهايتي فرق القسمة من الجانبين.",
+        "إذا تساوتا في قيمة منتهية، اقترب القاطع من المماس؛ التماثل وحده غير كاف.",
         "النتيجة المطلوبة: يقترب من المماس إذا كان للدالة مشتقة منتهية عند النقطة."
       ],
       "scope": "LESSON"
@@ -97,15 +121,17 @@
       "groupId": "E1",
       "expected": "4",
       "steps": [
-        "f(2)=6؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 4."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+2.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=2 نحصل على 4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
       "sourceSpecificCriteriaAr": [
-        "f(2)=6؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 4.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+2.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=2 نحصل على 4.",
         "النتيجة المطلوبة: 4"
       ],
       "scope": "LESSON"
@@ -114,15 +140,17 @@
       "groupId": "G1a",
       "expected": "6",
       "steps": [
-        "f(3)=10؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=3 ثم خذ h→0؛ الناتج 6."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+1.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=3 نحصل على 6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
       "sourceSpecificCriteriaAr": [
-        "f(3)=10؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=3 ثم خذ h→0؛ الناتج 6.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+1.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=3 نحصل على 6.",
         "النتيجة المطلوبة: 6"
       ],
       "scope": "LESSON"
@@ -131,15 +159,17 @@
       "groupId": "G1b",
       "expected": "-4",
       "steps": [
-        "f(-2)=7؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=-2 ثم خذ h→0؛ الناتج -4."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+3.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=-2 نحصل على -4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
       "sourceSpecificCriteriaAr": [
-        "f(-2)=7؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=-2 ثم خذ h→0؛ الناتج -4.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+3.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=-2 نحصل على -4.",
         "النتيجة المطلوبة: -4"
       ],
       "scope": "LESSON"
@@ -148,13 +178,17 @@
       "groupId": "E2",
       "expected": "−6/(x+(0))²",
       "steps": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية."
+        "فرق القسمة هو [6/(x+0+h)−6/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −6/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −6/(x+0)²، مع استبعاد صفر المقام."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
       "sourceSpecificCriteriaAr": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية.",
+        "فرق القسمة هو [6/(x+0+h)−6/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −6/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −6/(x+0)²، مع استبعاد صفر المقام.",
         "النتيجة المطلوبة: −6/(x+(0))²"
       ],
       "scope": "LESSON"
@@ -163,15 +197,17 @@
       "groupId": "G2a",
       "expected": "2x−5",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-5)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−5x+3.",
+        "بتوسيع البسط وجمع الحدود: −5h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −5+2x+h.",
+        "عند h→0 تبقى −5+2x."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-5)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−5x+3.",
+        "بتوسيع البسط وجمع الحدود: −5h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −5+2x+h.",
+        "عند h→0 تبقى −5+2x.",
         "النتيجة المطلوبة: 2x−5"
       ],
       "scope": "LESSON"
@@ -180,15 +216,17 @@
       "groupId": "G2b",
       "expected": "3x^2",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2.",
         "النتيجة المطلوبة: 3x^2"
       ],
       "scope": "LESSON"
@@ -197,15 +235,17 @@
       "groupId": "E3",
       "expected": "9 m/s",
       "steps": [
-        "s(2)=24، s(3)=33.",
-        "فرق الموقع ÷ فرق الزمن = 9 m/s."
+        "بالتعويض في الموقع: s(2)=24، s(3)=33.",
+        "فرق الموقع 9 وفرق الزمن 1، فمتوسط السرعة المتجهة 9/1=9 m/s.",
+        "إذن المتوسط 9 m/s، مع مراعاة إشارة الإزاحة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
       "sourceSpecificCriteriaAr": [
-        "s(2)=24، s(3)=33.",
-        "فرق الموقع ÷ فرق الزمن = 9 m/s.",
+        "بالتعويض في الموقع: s(2)=24، s(3)=33.",
+        "فرق الموقع 9 وفرق الزمن 1، فمتوسط السرعة المتجهة 9/1=9 m/s.",
+        "إذن المتوسط 9 m/s، مع مراعاة إشارة الإزاحة.",
         "النتيجة المطلوبة: 9 m/s"
       ],
       "scope": "LESSON"
@@ -214,15 +254,17 @@
       "groupId": "G3",
       "expected": "3 m/s",
       "steps": [
-        "s(1)=16، s(2)=19.",
-        "فرق الموقع ÷ فرق الزمن = 3 m/s."
+        "بالتعويض في الموقع: s(1)=16، s(2)=19.",
+        "فرق الموقع 3 وفرق الزمن 1، فمتوسط السرعة المتجهة 3/1=3 m/s.",
+        "إذن المتوسط 3 m/s، مع مراعاة إشارة الإزاحة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
       "sourceSpecificCriteriaAr": [
-        "s(1)=16، s(2)=19.",
-        "فرق الموقع ÷ فرق الزمن = 3 m/s.",
+        "بالتعويض في الموقع: s(1)=16، s(2)=19.",
+        "فرق الموقع 3 وفرق الزمن 1، فمتوسط السرعة المتجهة 3/1=3 m/s.",
+        "إذن المتوسط 3 m/s، مع مراعاة إشارة الإزاحة.",
         "النتيجة المطلوبة: 3 m/s"
       ],
       "scope": "LESSON"
@@ -265,15 +307,17 @@
       "groupId": "E5",
       "expected": "−6t^2+20",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (20)x^0h^0 + (-6)x^2h^0 + (-6)x^1h^1 + (-2)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −2t^3+20t−1.",
+        "بتوسيع البسط وجمع الحدود: 20h−6t^2h−6th^2−2h^3؛ وبالقسمة على h≠0 نحصل على 20−6t^2−6th−2h^2.",
+        "عند h→0 تبقى 20−6t^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (20)x^0h^0 + (-6)x^2h^0 + (-6)x^1h^1 + (-2)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −2t^3+20t−1.",
+        "بتوسيع البسط وجمع الحدود: 20h−6t^2h−6th^2−2h^3؛ وبالقسمة على h≠0 نحصل على 20−6t^2−6th−2h^2.",
+        "عند h→0 تبقى 20−6t^2.",
         "النتيجة المطلوبة: −6t^2+20"
       ],
       "scope": "LESSON"
@@ -282,15 +326,17 @@
       "groupId": "G5",
       "expected": "−10t+28",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (28)x^0h^0 + (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+28t.",
+        "بتوسيع البسط وجمع الحدود: 28h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 28−10t−5h.",
+        "عند h→0 تبقى 28−10t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (28)x^0h^0 + (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+28t.",
+        "بتوسيع البسط وجمع الحدود: 28h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 28−10t−5h.",
+        "عند h→0 تبقى 28−10t.",
         "النتيجة المطلوبة: −10t+28"
       ],
       "scope": "LESSON"
@@ -299,15 +345,17 @@
       "groupId": "Q1a",
       "expected": "-4",
       "steps": [
-        "f(1)=-5؛ بعد التوسيع يصبح فرق القسمة (-6)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=1 ثم خذ h→0؛ الناتج -4."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−6x.",
+        "بتوسيع البسط وجمع الحدود: −6h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −6+2x+h.",
+        "عند h→0 تبقى −6+2x؛ بالتعويض x=1 نحصل على -4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
       "sourceSpecificCriteriaAr": [
-        "f(1)=-5؛ بعد التوسيع يصبح فرق القسمة (-6)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=1 ثم خذ h→0؛ الناتج -4.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−6x.",
+        "بتوسيع البسط وجمع الحدود: −6h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −6+2x+h.",
+        "عند h→0 تبقى −6+2x؛ بالتعويض x=1 نحصل على -4.",
         "النتيجة المطلوبة: -4"
       ],
       "scope": "LESSON"
@@ -316,15 +364,17 @@
       "groupId": "Q1b",
       "expected": "6",
       "steps": [
-        "f(6)=0؛ بعد التوسيع يصبح فرق القسمة (-6)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=6 ثم خذ h→0؛ الناتج 6."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−6x.",
+        "بتوسيع البسط وجمع الحدود: −6h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −6+2x+h.",
+        "عند h→0 تبقى −6+2x؛ بالتعويض x=6 نحصل على 6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19",
       "sourceSpecificCriteriaAr": [
-        "f(6)=0؛ بعد التوسيع يصبح فرق القسمة (-6)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=6 ثم خذ h→0؛ الناتج 6.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−6x.",
+        "بتوسيع البسط وجمع الحدود: −6h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −6+2x+h.",
+        "عند h→0 تبقى −6+2x؛ بالتعويض x=6 نحصل على 6.",
         "النتيجة المطلوبة: 6"
       ],
       "scope": "LESSON"
@@ -333,15 +383,17 @@
       "groupId": "Q2a",
       "expected": "-4",
       "steps": [
-        "f(-2)=16؛ بعد التوسيع يصبح فرق القسمة (-4)x^0h^0.",
-        "ضع x=-2 ثم خذ h→0؛ الناتج -4."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −4x+8.",
+        "بتوسيع البسط وجمع الحدود: −4h؛ وبالقسمة على h≠0 نحصل على −4.",
+        "عند h→0 تبقى −4؛ بالتعويض x=-2 نحصل على -4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20",
       "sourceSpecificCriteriaAr": [
-        "f(-2)=16؛ بعد التوسيع يصبح فرق القسمة (-4)x^0h^0.",
-        "ضع x=-2 ثم خذ h→0؛ الناتج -4.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −4x+8.",
+        "بتوسيع البسط وجمع الحدود: −4h؛ وبالقسمة على h≠0 نحصل على −4.",
+        "عند h→0 تبقى −4؛ بالتعويض x=-2 نحصل على -4.",
         "النتيجة المطلوبة: -4"
       ],
       "scope": "LESSON"
@@ -350,15 +402,17 @@
       "groupId": "Q2b",
       "expected": "-4",
       "steps": [
-        "f(5)=-12؛ بعد التوسيع يصبح فرق القسمة (-4)x^0h^0.",
-        "ضع x=5 ثم خذ h→0؛ الناتج -4."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −4x+8.",
+        "بتوسيع البسط وجمع الحدود: −4h؛ وبالقسمة على h≠0 نحصل على −4.",
+        "عند h→0 تبقى −4؛ بالتعويض x=5 نحصل على -4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
       "sourceSpecificCriteriaAr": [
-        "f(5)=-12؛ بعد التوسيع يصبح فرق القسمة (-4)x^0h^0.",
-        "ضع x=5 ثم خذ h→0؛ الناتج -4.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −4x+8.",
+        "بتوسيع البسط وجمع الحدود: −4h؛ وبالقسمة على h≠0 نحصل على −4.",
+        "عند h→0 تبقى −4؛ بالتعويض x=5 نحصل على -4.",
         "النتيجة المطلوبة: -4"
       ],
       "scope": "LESSON"
@@ -367,15 +421,17 @@
       "groupId": "Q3a",
       "expected": "4",
       "steps": [
-        "f(2)=9؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 4."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+5.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=2 نحصل على 4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22",
       "sourceSpecificCriteriaAr": [
-        "f(2)=9؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 4.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+5.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=2 نحصل على 4.",
         "النتيجة المطلوبة: 4"
       ],
       "scope": "LESSON"
@@ -384,15 +440,17 @@
       "groupId": "Q3b",
       "expected": "10",
       "steps": [
-        "f(5)=30؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=5 ثم خذ h→0؛ الناتج 10."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+5.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=5 نحصل على 10."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23",
       "sourceSpecificCriteriaAr": [
-        "f(5)=30؛ بعد التوسيع يصبح فرق القسمة (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=5 ثم خذ h→0؛ الناتج 10.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+5.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=5 نحصل على 10.",
         "النتيجة المطلوبة: 10"
       ],
       "scope": "LESSON"
@@ -401,15 +459,17 @@
       "groupId": "Q5a",
       "expected": "12",
       "steps": [
-        "f(-2)=-2؛ بعد التوسيع يصبح فرق القسمة (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "ضع x=-2 ثم خذ h→0؛ الناتج 12."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3+6.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2؛ بالتعويض x=-2 نحصل على 12."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24",
       "sourceSpecificCriteriaAr": [
-        "f(-2)=-2؛ بعد التوسيع يصبح فرق القسمة (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "ضع x=-2 ثم خذ h→0؛ الناتج 12.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3+6.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2؛ بالتعويض x=-2 نحصل على 12.",
         "النتيجة المطلوبة: 12"
       ],
       "scope": "LESSON"
@@ -418,15 +478,17 @@
       "groupId": "Q5b",
       "expected": "3",
       "steps": [
-        "f(1)=7؛ بعد التوسيع يصبح فرق القسمة (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "ضع x=1 ثم خذ h→0؛ الناتج 3."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3+6.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2؛ بالتعويض x=1 نحصل على 3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
       "sourceSpecificCriteriaAr": [
-        "f(1)=7؛ بعد التوسيع يصبح فرق القسمة (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "ضع x=1 ثم خذ h→0؛ الناتج 3.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3+6.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2؛ بالتعويض x=1 نحصل على 3.",
         "النتيجة المطلوبة: 3"
       ],
       "scope": "LESSON"
@@ -435,13 +497,17 @@
       "groupId": "Q4a",
       "expected": "-4",
       "steps": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية."
+        "فرق القسمة هو [4/(x+0+h)−4/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −4/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −4/(x+0)²؛ عند x=1 يساوي -4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
       "sourceSpecificCriteriaAr": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية.",
+        "فرق القسمة هو [4/(x+0+h)−4/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −4/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −4/(x+0)²؛ عند x=1 يساوي -4.",
         "النتيجة المطلوبة: -4"
       ],
       "scope": "LESSON"
@@ -450,13 +516,17 @@
       "groupId": "Q4b",
       "expected": "-1/4",
       "steps": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية."
+        "فرق القسمة هو [4/(x+0+h)−4/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −4/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −4/(x+0)²؛ عند x=4 يساوي -1/4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
       "sourceSpecificCriteriaAr": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية.",
+        "فرق القسمة هو [4/(x+0+h)−4/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −4/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −4/(x+0)²؛ عند x=4 يساوي -1/4.",
         "النتيجة المطلوبة: -1/4"
       ],
       "scope": "LESSON"
@@ -465,13 +535,17 @@
       "groupId": "Q6a",
       "expected": "-1/16",
       "steps": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية."
+        "فرق القسمة هو [1/(x+3+h)−1/(x+3)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −1/[(x+3)(x+3+h)].",
+        "عند h→0 يكون الميل −1/(x+3)²؛ عند x=1 يساوي -1/16."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
       "sourceSpecificCriteriaAr": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية.",
+        "فرق القسمة هو [1/(x+3+h)−1/(x+3)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −1/[(x+3)(x+3+h)].",
+        "عند h→0 يكون الميل −1/(x+3)²؛ عند x=1 يساوي -1/16.",
         "النتيجة المطلوبة: -1/16"
       ],
       "scope": "LESSON"
@@ -480,13 +554,17 @@
       "groupId": "Q6b",
       "expected": "-1",
       "steps": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية."
+        "فرق القسمة هو [1/(x+3+h)−1/(x+3)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −1/[(x+3)(x+3+h)].",
+        "عند h→0 يكون الميل −1/(x+3)²؛ عند x=-2 يساوي -1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
       "sourceSpecificCriteriaAr": [
-        "وحّد المقامات في فرق القسمة؛ يبقى −a/[(x+b)(x+b+h)]؛ خذ النهاية.",
+        "فرق القسمة هو [1/(x+3+h)−1/(x+3)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −1/[(x+3)(x+3+h)].",
+        "عند h→0 يكون الميل −1/(x+3)²؛ عند x=-2 يساوي -1.",
         "النتيجة المطلوبة: -1"
       ],
       "scope": "LESSON"
@@ -495,15 +573,17 @@
       "groupId": "Q7",
       "expected": "−3",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-3)x^0h^0.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −3x+6.",
+        "بتوسيع البسط وجمع الحدود: −3h؛ وبالقسمة على h≠0 نحصل على −3.",
+        "عند h→0 تبقى −3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-3)x^0h^0.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −3x+6.",
+        "بتوسيع البسط وجمع الحدود: −3h؛ وبالقسمة على h≠0 نحصل على −3.",
+        "عند h→0 تبقى −3.",
         "النتيجة المطلوبة: −3"
       ],
       "scope": "LESSON"
@@ -512,15 +592,17 @@
       "groupId": "Q8",
       "expected": "−2x+5",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (5)x^0h^0 + (-2)x^1h^0 + (-1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −x^2+5x.",
+        "بتوسيع البسط وجمع الحدود: 5h−2xh−h^2؛ وبالقسمة على h≠0 نحصل على 5−2x−h.",
+        "عند h→0 تبقى 5−2x."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (5)x^0h^0 + (-2)x^1h^0 + (-1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −x^2+5x.",
+        "بتوسيع البسط وجمع الحدود: 5h−2xh−h^2؛ وبالقسمة على h≠0 نحصل على 5−2x−h.",
+        "عند h→0 تبقى 5−2x.",
         "النتيجة المطلوبة: −2x+5"
       ],
       "scope": "LESSON"
@@ -529,15 +611,17 @@
       "groupId": "Q9",
       "expected": "2x",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (2)x^1h^0 + (1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+4.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (2)x^1h^0 + (1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+4.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x.",
         "النتيجة المطلوبة: 2x"
       ],
       "scope": "LESSON"
@@ -546,15 +630,17 @@
       "groupId": "Q10",
       "expected": "3x^2",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2.",
         "النتيجة المطلوبة: 3x^2"
       ],
       "scope": "LESSON"
@@ -563,15 +649,17 @@
       "groupId": "Q11",
       "expected": "−2x",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-2)x^1h^0 + (-1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −x^2+9.",
+        "بتوسيع البسط وجمع الحدود: −2xh−h^2؛ وبالقسمة على h≠0 نحصل على −2x−h.",
+        "عند h→0 تبقى −2x."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-2)x^1h^0 + (-1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −x^2+9.",
+        "بتوسيع البسط وجمع الحدود: −2xh−h^2؛ وبالقسمة على h≠0 نحصل على −2x−h.",
+        "عند h→0 تبقى −2x.",
         "النتيجة المطلوبة: −2x"
       ],
       "scope": "LESSON"
@@ -580,15 +668,17 @@
       "groupId": "Q12",
       "expected": "6x",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (6)x^1h^0 + (3)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 3x^2.",
+        "بتوسيع البسط وجمع الحدود: 6xh+3h^2؛ وبالقسمة على h≠0 نحصل على 6x+3h.",
+        "عند h→0 تبقى 6x."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (6)x^1h^0 + (3)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 3x^2.",
+        "بتوسيع البسط وجمع الحدود: 6xh+3h^2؛ وبالقسمة على h≠0 نحصل على 6x+3h.",
+        "عند h→0 تبقى 6x.",
         "النتيجة المطلوبة: 6x"
       ],
       "scope": "LESSON"
@@ -597,15 +687,17 @@
       "groupId": "Q13",
       "expected": "−9x^2",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-9)x^2h^0 + (-9)x^1h^1 + (-3)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −3x^3.",
+        "بتوسيع البسط وجمع الحدود: −9x^2h−9xh^2−3h^3؛ وبالقسمة على h≠0 نحصل على −9x^2−9xh−3h^2.",
+        "عند h→0 تبقى −9x^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-9)x^2h^0 + (-9)x^1h^1 + (-3)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −3x^3.",
+        "بتوسيع البسط وجمع الحدود: −9x^2h−9xh^2−3h^3؛ وبالقسمة على h≠0 نحصل على −9x^2−9xh−3h^2.",
+        "عند h→0 تبقى −9x^2.",
         "النتيجة المطلوبة: −9x^2"
       ],
       "scope": "LESSON"
@@ -614,15 +706,17 @@
       "groupId": "Q14",
       "expected": "2x+3",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+3x−4.",
+        "بتوسيع البسط وجمع الحدود: 3h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على 3+2x+h.",
+        "عند h→0 تبقى 3+2x."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+3x−4.",
+        "بتوسيع البسط وجمع الحدود: 3h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على 3+2x+h.",
+        "عند h→0 تبقى 3+2x.",
         "النتيجة المطلوبة: 2x+3"
       ],
       "scope": "LESSON"
@@ -631,13 +725,17 @@
       "groupId": "Q15",
       "expected": "−1/[2(x+(0))^(3/2)]",
       "steps": [
-        "وحّد المقامات ثم أنطق فرق الجذور؛ اختزل h؛ خذ النهاية."
+        "فرق القسمة لـ 1/√x يساوي [√x−√(x+h)]/[h√x√(x+h)].",
+        "بضرب المرافق واختزال h يصبح −1/[√x√(x+h)(√x+√(x+h))].",
+        "عند h→0 نحصل على −1/(2x^(3/2))، حيث x>0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
       "sourceSpecificCriteriaAr": [
-        "وحّد المقامات ثم أنطق فرق الجذور؛ اختزل h؛ خذ النهاية.",
+        "فرق القسمة لـ 1/√x يساوي [√x−√(x+h)]/[h√x√(x+h)].",
+        "بضرب المرافق واختزال h يصبح −1/[√x√(x+h)(√x+√(x+h))].",
+        "عند h→0 نحصل على −1/(2x^(3/2))، حيث x>0.",
         "النتيجة المطلوبة: −1/[2(x+(0))^(3/2)]"
       ],
       "scope": "LESSON"
@@ -646,13 +744,17 @@
       "groupId": "Q16",
       "expected": "−2/(x+(0))³",
       "steps": [
-        "وحّد المقامات؛ فرق مربعي المقامين يعطي −ah(2(x+b)+h)؛ اختزل h."
+        "فرق القسمة يساوي [x²−(x+h)²]/[hx²(x+h)²].",
+        "اختزال h بعد توسيع البسط يعطي −(2x+h)/[x²(x+h)²].",
+        "عند h→0 يكون الميل −2/x³، حيث x≠0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
       "sourceSpecificCriteriaAr": [
-        "وحّد المقامات؛ فرق مربعي المقامين يعطي −ah(2(x+b)+h)؛ اختزل h.",
+        "فرق القسمة يساوي [x²−(x+h)²]/[hx²(x+h)²].",
+        "اختزال h بعد توسيع البسط يعطي −(2x+h)/[x²(x+h)²].",
+        "عند h→0 يكون الميل −2/x³، حيث x≠0.",
         "النتيجة المطلوبة: −2/(x+(0))³"
       ],
       "scope": "LESSON"
@@ -661,15 +763,17 @@
       "groupId": "Q17a",
       "expected": "1/5x^2−2x",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-2)x^1h^0 + (-1)x^0h^1 + (1/5)x^2h^0 + (1/5)x^1h^1 + (1/15)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 1/15x^3−x^2+40.",
+        "بتوسيع البسط وجمع الحدود: −2xh−h^2+1/5x^2h+1/5xh^2+1/15h^3؛ وبالقسمة على h≠0 نحصل على −2x−h+1/5x^2+1/5xh+1/15h^2.",
+        "عند h→0 تبقى −2x+1/5x^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-2)x^1h^0 + (-1)x^0h^1 + (1/5)x^2h^0 + (1/5)x^1h^1 + (1/15)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 1/15x^3−x^2+40.",
+        "بتوسيع البسط وجمع الحدود: −2xh−h^2+1/5x^2h+1/5xh^2+1/15h^3؛ وبالقسمة على h≠0 نحصل على −2x−h+1/5x^2+1/5xh+1/15h^2.",
+        "عند h→0 تبقى −2x+1/5x^2.",
         "النتيجة المطلوبة: 1/5x^2−2x"
       ],
       "scope": "LESSON"
@@ -678,13 +782,17 @@
       "groupId": "Q17b",
       "expected": "-16/5, -24/5, -24/5",
       "steps": [
-        "عوض في دالة الميل."
+        "دالة الميل m(x)=x²/5−2x.",
+        "عند 2 و4: m(2)=4/5−4=−16/5، m(4)=16/5−8=−24/5.",
+        "عند 6: m(6)=36/5−12=−24/5."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
       "sourceSpecificCriteriaAr": [
-        "عوض في دالة الميل.",
+        "دالة الميل m(x)=x²/5−2x.",
+        "عند 2 و4: m(2)=4/5−4=−16/5، m(4)=16/5−8=−24/5.",
+        "عند 6: m(6)=36/5−12=−24/5.",
         "النتيجة المطلوبة: -16/5, -24/5, -24/5"
       ],
       "scope": "LESSON"
@@ -693,15 +801,17 @@
       "groupId": "Q18",
       "expected": "45 km/h",
       "steps": [
-        "s(3)=9/4، s(5)=15/4.",
-        "فرق الموقع ÷ فرق الزمن = 3/4 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(3)=9/4، s(5)=15/4.",
+        "فرق الموقع 3/2 وفرق الزمن 2، فمتوسط السرعة المتجهة 3/2/2=3/4 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/4×60=45 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
       "sourceSpecificCriteriaAr": [
-        "s(3)=9/4، s(5)=15/4.",
-        "فرق الموقع ÷ فرق الزمن = 3/4 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(3)=9/4، s(5)=15/4.",
+        "فرق الموقع 3/2 وفرق الزمن 2، فمتوسط السرعة المتجهة 3/2/2=3/4 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/4×60=45 km/h.",
         "النتيجة المطلوبة: 45 km/h"
       ],
       "scope": "LESSON"
@@ -710,15 +820,17 @@
       "groupId": "Q19",
       "expected": "72 km/h",
       "steps": [
-        "s(4)=-76/5، s(8)=-52/5.",
-        "فرق الموقع ÷ فرق الزمن = 6/5 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(4)=-76/5، s(8)=-52/5.",
+        "فرق الموقع 24/5 وفرق الزمن 4، فمتوسط السرعة المتجهة 24/5/4=6/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 6/5×60=72 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
       "sourceSpecificCriteriaAr": [
-        "s(4)=-76/5، s(8)=-52/5.",
-        "فرق الموقع ÷ فرق الزمن = 6/5 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(4)=-76/5، s(8)=-52/5.",
+        "فرق الموقع 24/5 وفرق الزمن 4، فمتوسط السرعة المتجهة 24/5/4=6/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 6/5×60=72 km/h.",
         "النتيجة المطلوبة: 72 km/h"
       ],
       "scope": "LESSON"
@@ -727,15 +839,17 @@
       "groupId": "Q20",
       "expected": "90 km/h",
       "steps": [
-        "s(2)=1، s(4)=4.",
-        "فرق الموقع ÷ فرق الزمن = 3/2 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(2)=1، s(4)=4.",
+        "فرق الموقع 3 وفرق الزمن 2، فمتوسط السرعة المتجهة 3/2=3/2 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/2×60=90 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
       "sourceSpecificCriteriaAr": [
-        "s(2)=1، s(4)=4.",
-        "فرق الموقع ÷ فرق الزمن = 3/2 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(2)=1، s(4)=4.",
+        "فرق الموقع 3 وفرق الزمن 2، فمتوسط السرعة المتجهة 3/2=3/2 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/2×60=90 km/h.",
         "النتيجة المطلوبة: 90 km/h"
       ],
       "scope": "LESSON"
@@ -744,15 +858,17 @@
       "groupId": "Q21",
       "expected": "246/5 km/h",
       "steps": [
-        "s(4)=12/25، s(7)=147/50.",
-        "فرق الموقع ÷ فرق الزمن = 41/50 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(4)=12/25، s(7)=147/50.",
+        "فرق الموقع 123/50 وفرق الزمن 3، فمتوسط السرعة المتجهة 123/50/3=41/50 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 41/50×60=246/5 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
       "sourceSpecificCriteriaAr": [
-        "s(4)=12/25، s(7)=147/50.",
-        "فرق الموقع ÷ فرق الزمن = 41/50 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(4)=12/25، s(7)=147/50.",
+        "فرق الموقع 123/50 وفرق الزمن 3، فمتوسط السرعة المتجهة 123/50/3=41/50 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 41/50×60=246/5 km/h.",
         "النتيجة المطلوبة: 246/5 km/h"
       ],
       "scope": "LESSON"
@@ -761,15 +877,17 @@
       "groupId": "Q22",
       "expected": "-15 km/h",
       "steps": [
-        "s(4)=0، s(9/2)=-1/8.",
-        "فرق الموقع ÷ فرق الزمن = -1/4 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(4)=0، s(9/2)=-1/8.",
+        "فرق الموقع -1/8 وفرق الزمن 1/2، فمتوسط السرعة المتجهة -1/8/1/2=-1/4 km/min.",
+        "للتحويل إلى km/h نضرب في 60: -1/4×60=-15 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
       "sourceSpecificCriteriaAr": [
-        "s(4)=0، s(9/2)=-1/8.",
-        "فرق الموقع ÷ فرق الزمن = -1/4 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(4)=0، s(9/2)=-1/8.",
+        "فرق الموقع -1/8 وفرق الزمن 1/2، فمتوسط السرعة المتجهة -1/8/1/2=-1/4 km/min.",
+        "للتحويل إلى km/h نضرب في 60: -1/4×60=-15 km/h.",
         "النتيجة المطلوبة: -15 km/h"
       ],
       "scope": "LESSON"
@@ -778,15 +896,17 @@
       "groupId": "Q23",
       "expected": "36 km/h",
       "steps": [
-        "s(19/5)=557/25، s(57/10)=1171/50.",
-        "فرق الموقع ÷ فرق الزمن = 3/5 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(19/5)=557/25، s(57/10)=1171/50.",
+        "فرق الموقع 57/50 وفرق الزمن 19/10، فمتوسط السرعة المتجهة 57/50/19/10=3/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/5×60=36 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
       "sourceSpecificCriteriaAr": [
-        "s(19/5)=557/25، s(57/10)=1171/50.",
-        "فرق الموقع ÷ فرق الزمن = 3/5 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(19/5)=557/25، s(57/10)=1171/50.",
+        "فرق الموقع 57/50 وفرق الزمن 19/10، فمتوسط السرعة المتجهة 57/50/19/10=3/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/5×60=36 km/h.",
         "النتيجة المطلوبة: 36 km/h"
       ],
       "scope": "LESSON"
@@ -795,13 +915,17 @@
       "groupId": "Q24a",
       "expected": "131/2",
       "steps": [
-        "فرق الكلمات على فرق الدقائق."
+        "w(3)=−27/2+108=189/2.",
+        "w(4)=−32+192=160.",
+        "المعدل (160−189/2)/(4−3)=131/2 كلمة/دقيقة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
       "sourceSpecificCriteriaAr": [
-        "فرق الكلمات على فرق الدقائق.",
+        "w(3)=−27/2+108=189/2.",
+        "w(4)=−32+192=160.",
+        "المعدل (160−189/2)/(4−3)=131/2 كلمة/دقيقة.",
         "النتيجة المطلوبة: 131/2"
       ],
       "scope": "LESSON"
@@ -810,13 +934,17 @@
       "groupId": "Q24b",
       "expected": "171/2",
       "steps": [
-        "فرق الكلمات على فرق الدقائق."
+        "w(4)=160، وw(7)=−343/2+588=833/2.",
+        "فرق الكلمات 833/2−160=513/2.",
+        "المعدل (513/2)/3=171/2 كلمة/دقيقة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49",
       "sourceSpecificCriteriaAr": [
-        "فرق الكلمات على فرق الدقائق.",
+        "w(4)=160، وw(7)=−343/2+588=833/2.",
+        "فرق الكلمات 833/2−160=513/2.",
+        "المعدل (513/2)/3=171/2 كلمة/دقيقة.",
         "النتيجة المطلوبة: 171/2"
       ],
       "scope": "LESSON"
@@ -961,15 +1089,17 @@
       "groupId": "Q33",
       "expected": "24t",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (24)x^1h^0 + (12)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 12t^2−7.",
+        "بتوسيع البسط وجمع الحدود: 24th+12h^2؛ وبالقسمة على h≠0 نحصل على 24t+12h.",
+        "عند h→0 تبقى 24t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (24)x^1h^0 + (12)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 12t^2−7.",
+        "بتوسيع البسط وجمع الحدود: 24th+12h^2؛ وبالقسمة على h≠0 نحصل على 24t+12h.",
+        "عند h→0 تبقى 24t.",
         "النتيجة المطلوبة: 24t"
       ],
       "scope": "LESSON"
@@ -978,15 +1108,17 @@
       "groupId": "Q34",
       "expected": "−8t+1",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (1)x^0h^0 + (-8)x^1h^0 + (-4)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −4t^2+t.",
+        "بتوسيع البسط وجمع الحدود: h−8th−4h^2؛ وبالقسمة على h≠0 نحصل على 1−8t−4h.",
+        "عند h→0 تبقى 1−8t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (1)x^0h^0 + (-8)x^1h^0 + (-4)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −4t^2+t.",
+        "بتوسيع البسط وجمع الحدود: h−8th−4h^2؛ وبالقسمة على h≠0 نحصل على 1−8t−4h.",
+        "عند h→0 تبقى 1−8t.",
         "النتيجة المطلوبة: −8t+1"
       ],
       "scope": "LESSON"
@@ -995,15 +1127,17 @@
       "groupId": "Q35",
       "expected": "6",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (6)x^0h^0.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 6t+8.",
+        "بتوسيع البسط وجمع الحدود: 6h؛ وبالقسمة على h≠0 نحصل على 6.",
+        "عند h→0 تبقى 6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (6)x^0h^0.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 6t+8.",
+        "بتوسيع البسط وجمع الحدود: 6h؛ وبالقسمة على h≠0 نحصل على 6.",
+        "عند h→0 تبقى 6.",
         "النتيجة المطلوبة: 6"
       ],
       "scope": "LESSON"
@@ -1012,15 +1146,17 @@
       "groupId": "Q36",
       "expected": "−2t+4",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (4)x^0h^0 + (-2)x^1h^0 + (-1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −t^2+4t+15.",
+        "بتوسيع البسط وجمع الحدود: 4h−2th−h^2؛ وبالقسمة على h≠0 نحصل على 4−2t−h.",
+        "عند h→0 تبقى 4−2t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (4)x^0h^0 + (-2)x^1h^0 + (-1)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −t^2+4t+15.",
+        "بتوسيع البسط وجمع الحدود: 4h−2th−h^2؛ وبالقسمة على h≠0 نحصل على 4−2t−h.",
+        "عند h→0 تبقى 4−2t.",
         "النتيجة المطلوبة: −2t+4"
       ],
       "scope": "LESSON"
@@ -1029,15 +1165,17 @@
       "groupId": "Q37",
       "expected": "3t^2−2t+1",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (1)x^0h^0 + (-2)x^1h^0 + (-1)x^0h^1 + (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة t^3−t^2+t.",
+        "بتوسيع البسط وجمع الحدود: h−2th−h^2+3t^2h+3th^2+h^3؛ وبالقسمة على h≠0 نحصل على 1−2t−h+3t^2+3th+h^2.",
+        "عند h→0 تبقى 1−2t+3t^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (1)x^0h^0 + (-2)x^1h^0 + (-1)x^0h^1 + (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة t^3−t^2+t.",
+        "بتوسيع البسط وجمع الحدود: h−2th−h^2+3t^2h+3th^2+h^3؛ وبالقسمة على h≠0 نحصل على 1−2t−h+3t^2+3th+h^2.",
+        "عند h→0 تبقى 1−2t+3t^2.",
         "النتيجة المطلوبة: 3t^2−2t+1"
       ],
       "scope": "LESSON"
@@ -1046,15 +1184,17 @@
       "groupId": "Q38",
       "expected": "24t−1",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-1)x^0h^0 + (24)x^1h^0 + (12)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 12t^2−t.",
+        "بتوسيع البسط وجمع الحدود: −h+24th+12h^2؛ وبالقسمة على h≠0 نحصل على −1+24t+12h.",
+        "عند h→0 تبقى −1+24t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-1)x^0h^0 + (24)x^1h^0 + (12)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 12t^2−t.",
+        "بتوسيع البسط وجمع الحدود: −h+24th+12h^2؛ وبالقسمة على h≠0 نحصل على −1+24t+12h.",
+        "عند h→0 تبقى −1+24t.",
         "النتيجة المطلوبة: 24t−1"
       ],
       "scope": "LESSON"
@@ -1063,15 +1203,17 @@
       "groupId": "Q40",
       "expected": "−6t^2+20t",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (20)x^1h^0 + (10)x^0h^1 + (-6)x^2h^0 + (-6)x^1h^1 + (-2)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −2t^3+10t^2.",
+        "بتوسيع البسط وجمع الحدود: 20th+10h^2−6t^2h−6th^2−2h^3؛ وبالقسمة على h≠0 نحصل على 20t+10h−6t^2−6th−2h^2.",
+        "عند h→0 تبقى 20t−6t^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (20)x^1h^0 + (10)x^0h^1 + (-6)x^2h^0 + (-6)x^1h^1 + (-2)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −2t^3+10t^2.",
+        "بتوسيع البسط وجمع الحدود: 20th+10h^2−6t^2h−6th^2−2h^3؛ وبالقسمة على h≠0 نحصل على 20t+10h−6t^2−6th−2h^2.",
+        "عند h→0 تبقى 20t−6t^2.",
         "النتيجة المطلوبة: −6t^2+20t"
       ],
       "scope": "LESSON"
@@ -1080,13 +1222,17 @@
       "groupId": "Q39",
       "expected": "1/(2√t)−8t",
       "steps": [
-        "أنطق جزء الجذر في فرق القسمة؛ وسع الجزء التربيعي."
+        "فرق القسمة لجزء الجذر بعد ضرب المرافق هو 1/[√(t+h)+√t].",
+        "فرق القسمة للجزء −4t² هو −8t−4h.",
+        "بأخذ النهاية v(t)=1/(2√t)−8t، حيث t>0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
       "sourceSpecificCriteriaAr": [
-        "أنطق جزء الجذر في فرق القسمة؛ وسع الجزء التربيعي.",
+        "فرق القسمة لجزء الجذر بعد ضرب المرافق هو 1/[√(t+h)+√t].",
+        "فرق القسمة للجزء −4t² هو −8t−4h.",
+        "بأخذ النهاية v(t)=1/(2√t)−8t، حيث t>0.",
         "النتيجة المطلوبة: 1/(2√t)−8t"
       ],
       "scope": "LESSON"
@@ -1095,15 +1241,17 @@
       "groupId": "Q41a",
       "expected": "-35 m/s",
       "steps": [
-        "s(2)=4480، s(5)=4375.",
-        "فرق الموقع ÷ فرق الزمن = -35 m/s."
+        "بالتعويض في الموقع: s(2)=4480، s(5)=4375.",
+        "فرق الموقع -105 وفرق الزمن 3، فمتوسط السرعة المتجهة -105/3=-35 m/s.",
+        "إذن المتوسط -35 m/s، مع مراعاة إشارة الإزاحة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66",
       "sourceSpecificCriteriaAr": [
-        "s(2)=4480، s(5)=4375.",
-        "فرق الموقع ÷ فرق الزمن = -35 m/s.",
+        "بالتعويض في الموقع: s(2)=4480، s(5)=4375.",
+        "فرق الموقع -105 وفرق الزمن 3، فمتوسط السرعة المتجهة -105/3=-35 m/s.",
+        "إذن المتوسط -35 m/s، مع مراعاة إشارة الإزاحة.",
         "النتيجة المطلوبة: -35 m/s"
       ],
       "scope": "LESSON"
@@ -1146,15 +1294,17 @@
       "groupId": "Q41c",
       "expected": "−10t",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+4500.",
+        "بتوسيع البسط وجمع الحدود: −10th−5h^2؛ وبالقسمة على h≠0 نحصل على −10t−5h.",
+        "عند h→0 تبقى −10t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+4500.",
+        "بتوسيع البسط وجمع الحدود: −10th−5h^2؛ وبالقسمة على h≠0 نحصل على −10t−5h.",
+        "عند h→0 تبقى −10t.",
         "النتيجة المطلوبة: −10t"
       ],
       "scope": "LESSON"
@@ -1163,13 +1313,17 @@
       "groupId": "Q42a",
       "expected": "-21/2",
       "steps": [
-        "استخدم قيمتي الطرفين."
+        "الارتفاع عند 1/2 ثانية هو 189/4، وعند 1 ثانية هو 42.",
+        "فرق الارتفاع 42−189/4=−21/4، وفرق الزمن 1/2.",
+        "المتوسط (−21/4)/(1/2)=−21/2 m/s."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
       "sourceSpecificCriteriaAr": [
-        "استخدم قيمتي الطرفين.",
+        "الارتفاع عند 1/2 ثانية هو 189/4، وعند 1 ثانية هو 42.",
+        "فرق الارتفاع 42−189/4=−21/4، وفرق الزمن 1/2.",
+        "المتوسط (−21/4)/(1/2)=−21/2 m/s.",
         "النتيجة المطلوبة: -21/2"
       ],
       "scope": "LESSON"
@@ -1178,13 +1332,17 @@
       "groupId": "Q42b",
       "expected": "s(t)=50−3t−5t²",
       "steps": [
-        "حل ثلاث معادلات لتحديد المعاملات؛ تحقق من بقية النقاط."
+        "ضع s(t)=at²+bt+c؛ من t=1،2،1/2 نحصل على a+b+c=42، 4a+2b+c=24، a/4+b/2+c=189/4.",
+        "بالطرح 3a+b=−18 و3a/4+b/2=−21/4؛ الحل a=−5، b=−3، c=50.",
+        "النموذج s=50−3t−5t²؛ عند 3/4،3/2،5/2 يعطي 719/16،137/4،45/4 كما في البيانات."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
       "sourceSpecificCriteriaAr": [
-        "حل ثلاث معادلات لتحديد المعاملات؛ تحقق من بقية النقاط.",
+        "ضع s(t)=at²+bt+c؛ من t=1،2،1/2 نحصل على a+b+c=42، 4a+2b+c=24، a/4+b/2+c=189/4.",
+        "بالطرح 3a+b=−18 و3a/4+b/2=−21/4؛ الحل a=−5، b=−3، c=50.",
+        "النموذج s=50−3t−5t²؛ عند 3/4،3/2،5/2 يعطي 719/16،137/4،45/4 كما في البيانات.",
         "النتيجة المطلوبة: s(t)=50−3t−5t²"
       ],
       "scope": "LESSON"
@@ -1193,13 +1351,17 @@
       "groupId": "Q42c",
       "expected": "−28 m/s",
       "steps": [
-        "v=−3−10t."
+        "من s(t)=50−3t−5t² نحسب فرق القسمة −3−10t−5h.",
+        "عند h→0 يكون v(t)=−3−10t.",
+        "v(2.5)=−3−25=−28 m/s."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
       "sourceSpecificCriteriaAr": [
-        "v=−3−10t.",
+        "من s(t)=50−3t−5t² نحسب فرق القسمة −3−10t−5h.",
+        "عند h→0 يكون v(t)=−3−10t.",
+        "v(2.5)=−3−25=−28 m/s.",
         "النتيجة المطلوبة: −28 m/s"
       ],
       "scope": "LESSON"
@@ -1208,15 +1370,17 @@
       "groupId": "Q43a",
       "expected": "−10t+24",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (24)x^0h^0 + (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+24t+2.",
+        "بتوسيع البسط وجمع الحدود: 24h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 24−10t−5h.",
+        "عند h→0 تبقى 24−10t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/73",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (24)x^0h^0 + (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+24t+2.",
+        "بتوسيع البسط وجمع الحدود: 24h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 24−10t−5h.",
+        "عند h→0 تبقى 24−10t.",
         "النتيجة المطلوبة: −10t+24"
       ],
       "scope": "LESSON"
@@ -1242,13 +1406,17 @@
       "groupId": "Q43cd",
       "expected": "t=12/5 s؛ h=154/5 m.",
       "steps": [
-        "v=24−10t=0؛ تتغير من موجبة إلى سالبة."
+        "h(t)=−5(t−12/5)²+154/5.",
+        "المربع غير سالب ومعامله سالب، فتتحقق العظمى عندما t=12/5.",
+        "الارتفاع الأقصى 154/5 m عند 12/5 s."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/75",
       "sourceSpecificCriteriaAr": [
-        "v=24−10t=0؛ تتغير من موجبة إلى سالبة.",
+        "h(t)=−5(t−12/5)²+154/5.",
+        "المربع غير سالب ومعامله سالب، فتتحقق العظمى عندما t=12/5.",
+        "الارتفاع الأقصى 154/5 m عند 12/5 s.",
         "النتيجة المطلوبة: t=12/5 s؛ h=154/5 m."
       ],
       "scope": "LESSON"
@@ -1257,13 +1425,17 @@
       "groupId": "Q44",
       "expected": "x₀=1/2؛ y=3x+(-1/4).",
       "steps": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀)."
+        "الميل العمودي على −1/3 هو 3؛ ومشتقة f تساوي 2x+2.",
+        "حل 2x+2=3 يعطي x₀=1/2 وf(x₀)=5/4.",
+        "y−5/4=3(x−1/2)، أي y=3x−1/4."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/76",
       "sourceSpecificCriteriaAr": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀).",
+        "الميل العمودي على −1/3 هو 3؛ ومشتقة f تساوي 2x+2.",
+        "حل 2x+2=3 يعطي x₀=1/2 وf(x₀)=5/4.",
+        "y−5/4=3(x−1/2)، أي y=3x−1/4.",
         "النتيجة المطلوبة: x₀=1/2؛ y=3x+(-1/4)."
       ],
       "scope": "LESSON"
@@ -1272,13 +1444,17 @@
       "groupId": "Q45",
       "expected": "x₀=1/3؛ y=-2x+(1/3).",
       "steps": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀)."
+        "الميل العمودي على 1/2 هو −2؛ ومشتقة f تساوي −6x.",
+        "حل −6x=−2 يعطي x₀=1/3 وf(x₀)=−1/3.",
+        "y+1/3=−2(x−1/3)، أي y=−2x+1/3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
       "sourceSpecificCriteriaAr": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀).",
+        "الميل العمودي على 1/2 هو −2؛ ومشتقة f تساوي −6x.",
+        "حل −6x=−2 يعطي x₀=1/3 وf(x₀)=−1/3.",
+        "y+1/3=−2(x−1/3)، أي y=−2x+1/3.",
         "النتيجة المطلوبة: x₀=1/3؛ y=-2x+(1/3)."
       ],
       "scope": "LESSON"
@@ -1287,13 +1463,17 @@
       "groupId": "Q46",
       "expected": "x₀=2؛ y=-1x+(1).",
       "steps": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀)."
+        "الميل العمودي على 1 هو −1؛ ومشتقة f تساوي −x/2.",
+        "حل −x/2=−1 يعطي x₀=2 وf(2)=−1.",
+        "y+1=−(x−2)، أي y=−x+1."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
       "sourceSpecificCriteriaAr": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀).",
+        "الميل العمودي على 1 هو −1؛ ومشتقة f تساوي −x/2.",
+        "حل −x/2=−1 يعطي x₀=2 وf(2)=−1.",
+        "y+1=−(x−2)، أي y=−x+1.",
         "النتيجة المطلوبة: x₀=2؛ y=-1x+(1)."
       ],
       "scope": "LESSON"
@@ -1302,13 +1482,17 @@
       "groupId": "Q47",
       "expected": "x₀=2؛ y=5x+(-2).",
       "steps": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀)."
+        "الميل العمودي على −1/5 هو 5؛ ومشتقة f تساوي x+3.",
+        "حل x+3=5 يعطي x₀=2 وf(2)=8.",
+        "y−8=5(x−2)، أي y=5x−2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
       "sourceSpecificCriteriaAr": [
-        "الميل المطلوب −1/m؛ حل 2ax+b=الميل؛ ثم y−y₀=mₜ(x−x₀).",
+        "الميل العمودي على −1/5 هو 5؛ ومشتقة f تساوي x+3.",
+        "حل x+3=5 يعطي x₀=2 وf(2)=8.",
+        "y−8=5(x−2)، أي y=5x−2.",
         "النتيجة المطلوبة: x₀=2؛ y=5x+(-2)."
       ],
       "scope": "LESSON"
@@ -1317,15 +1501,17 @@
       "groupId": "Q48a",
       "expected": "6t^2+8",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (8)x^0h^0 + (6)x^2h^0 + (6)x^1h^1 + (2)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 2t^3+8t+4.",
+        "بتوسيع البسط وجمع الحدود: 8h+6t^2h+6th^2+2h^3؛ وبالقسمة على h≠0 نحصل على 8+6t^2+6th+2h^2.",
+        "عند h→0 تبقى 8+6t^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (8)x^0h^0 + (6)x^2h^0 + (6)x^1h^1 + (2)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 2t^3+8t+4.",
+        "بتوسيع البسط وجمع الحدود: 8h+6t^2h+6th^2+2h^3؛ وبالقسمة على h≠0 نحصل على 8+6t^2+6th+2h^2.",
+        "عند h→0 تبقى 8+6t^2.",
         "النتيجة المطلوبة: 6t^2+8"
       ],
       "scope": "LESSON"
@@ -1385,13 +1571,17 @@
       "groupId": "Q49",
       "expected": "−a/x²؛ سالب على الفرعين",
       "steps": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها."
+        "فرق القسمة لـ a/x هو −a/[x(x+h)].",
+        "عند h→0 يكون الميل −a/x²، حيث x≠0.",
+        "المقام موجب وa>0، فالميل سالب على الفرعين."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
       "sourceSpecificCriteriaAr": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها.",
+        "فرق القسمة لـ a/x هو −a/[x(x+h)].",
+        "عند h→0 يكون الميل −a/x²، حيث x≠0.",
+        "المقام موجب وa>0، فالميل سالب على الفرعين.",
         "النتيجة المطلوبة: −a/x²؛ سالب على الفرعين"
       ],
       "scope": "LESSON"
@@ -1400,13 +1590,17 @@
       "groupId": "Q50",
       "expected": "5ax⁴؛ غير سالب ومتماثل",
       "steps": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها."
+        "وسع (x+h)^5−x^5 واقسم على h.",
+        "يبقى 5x⁴+10x³h+10x²h²+5xh³+h⁴؛ اضرب في a وخذ النهاية.",
+        "m=5ax⁴، غير سالب وزوجي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/85",
       "sourceSpecificCriteriaAr": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها.",
+        "وسع (x+h)^5−x^5 واقسم على h.",
+        "يبقى 5x⁴+10x³h+10x²h²+5xh³+h⁴؛ اضرب في a وخذ النهاية.",
+        "m=5ax⁴، غير سالب وزوجي.",
         "النتيجة المطلوبة: 5ax⁴؛ غير سالب ومتماثل"
       ],
       "scope": "LESSON"
@@ -1415,13 +1609,17 @@
       "groupId": "Q51",
       "expected": "4ax³؛ فردي",
       "steps": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها."
+        "وسع (x+h)^4−x^4 واقسم على h.",
+        "فرق القسمة a(4x³+6x²h+4xh²+h³).",
+        "m=4ax³، وهو فردي."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/86",
       "sourceSpecificCriteriaAr": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها.",
+        "وسع (x+h)^4−x^4 واقسم على h.",
+        "فرق القسمة a(4x³+6x²h+4xh²+h³).",
+        "m=4ax³، وهو فردي.",
         "النتيجة المطلوبة: 4ax³؛ فردي"
       ],
       "scope": "LESSON"
@@ -1430,13 +1628,17 @@
       "groupId": "Q52",
       "expected": "a/(2√x)؛ موجب متناقص لـ x>0",
       "steps": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها."
+        "فرق القسمة للجذر بعد ضرب المرافق هو a/[√(x+h)+√x].",
+        "عند h→0 يكون m=a/(2√x)، x>0.",
+        "لأن a>0 والمقام يزداد مع x، فالميل موجب متناقص."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/87",
       "sourceSpecificCriteriaAr": [
-        "حدد دالة الميل ثم اتجاهها وتماثلها.",
+        "فرق القسمة للجذر بعد ضرب المرافق هو a/[√(x+h)+√x].",
+        "عند h→0 يكون m=a/(2√x)، x>0.",
+        "لأن a>0 والمقام يزداد مع x، فالميل موجب متناقص.",
         "النتيجة المطلوبة: a/(2√x)؛ موجب متناقص لـ x>0"
       ],
       "scope": "LESSON"
@@ -1445,13 +1647,17 @@
       "groupId": "Q53",
       "expected": "v₀=10 m/s؛ المتوسط 40 m/s؛ اللحظية 70 m/s.",
       "steps": [
-        "240=180+6v₀؛ v=10t+v₀."
+        "240=5(6²)+6v₀؛ إذن v₀=10 m/s.",
+        "السرعة المتوسطة (240−0)/6=40 m/s.",
+        "v(t)=10t+10؛ عند t=6 نحصل على 70 m/s."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/88",
       "sourceSpecificCriteriaAr": [
-        "240=180+6v₀؛ v=10t+v₀.",
+        "240=5(6²)+6v₀؛ إذن v₀=10 m/s.",
+        "السرعة المتوسطة (240−0)/6=40 m/s.",
+        "v(t)=10t+10؛ عند t=6 نحصل على 70 m/s.",
         "النتيجة المطلوبة: v₀=10 m/s؛ المتوسط 40 m/s؛ اللحظية 70 m/s."
       ],
       "scope": "LESSON"
@@ -1460,13 +1666,17 @@
       "groupId": "Q54",
       "expected": "ميل القاطع 2؛ y=2x+7؛ الميل 10−2x؛ x=4؛ المماس y=2x+16.",
       "steps": [
-        "نظرية متوسط القيمة: الاتصال على [a,b] والاشتقاق داخلها؛ تحقق من x داخل الفترة."
+        "f(1)=9 وf(7)=21؛ ميل القاطع 12/6=2، ومعادلته y=2x+7.",
+        "فرق القسمة يعطي 10−2x−h، ومنه m(x)=10−2x.",
+        "حل 10−2x=2 يعطي x=4 داخل الفترة؛ f(4)=24، فالمماس y=2x+16."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/89",
       "sourceSpecificCriteriaAr": [
-        "نظرية متوسط القيمة: الاتصال على [a,b] والاشتقاق داخلها؛ تحقق من x داخل الفترة.",
+        "f(1)=9 وf(7)=21؛ ميل القاطع 12/6=2، ومعادلته y=2x+7.",
+        "فرق القسمة يعطي 10−2x−h، ومنه m(x)=10−2x.",
+        "حل 10−2x=2 يعطي x=4 داخل الفترة؛ f(4)=24، فالمماس y=2x+16.",
         "النتيجة المطلوبة: ميل القاطع 2؛ y=2x+7؛ الميل 10−2x؛ x=4؛ المماس y=2x+16."
       ],
       "scope": "LESSON"
@@ -1475,13 +1685,17 @@
       "groupId": "Q55",
       "expected": "لا؛ الميول الجانبية −1 و1.",
       "steps": [
-        "فرق القسمة |h|/h."
+        "|x| متصلة عند الصفر.",
+        "فرق القسمة عند الصفر |h|/h، يساوي −1 يسارا و1 يمينا.",
+        "اختلاف النهايتين يمنع وجود مشتقة منتهية عند الصفر."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/90",
       "sourceSpecificCriteriaAr": [
-        "فرق القسمة |h|/h.",
+        "|x| متصلة عند الصفر.",
+        "فرق القسمة عند الصفر |h|/h، يساوي −1 يسارا و1 يمينا.",
+        "اختلاف النهايتين يمنع وجود مشتقة منتهية عند الصفر.",
         "النتيجة المطلوبة: لا؛ الميول الجانبية −1 و1."
       ],
       "scope": "LESSON"
@@ -1490,15 +1704,17 @@
       "groupId": "Q56",
       "expected": "12x^3+6x^2−3",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-3)x^0h^0 + (6)x^2h^0 + (6)x^1h^1 + (2)x^0h^2 + (12)x^3h^0 + (18)x^2h^1 + (12)x^1h^2 + (3)x^0h^3.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 3x^4+2x^3−3x.",
+        "بتوسيع البسط وجمع الحدود: −3h+6x^2h+6xh^2+2h^3+12x^3h+18x^2h^2+12xh^3+3h^4؛ وبالقسمة على h≠0 نحصل على −3+6x^2+6xh+2h^2+12x^3+18x^2h+12xh^2+3h^3.",
+        "عند h→0 تبقى −3+6x^2+12x^3."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-3)x^0h^0 + (6)x^2h^0 + (6)x^1h^1 + (2)x^0h^2 + (12)x^3h^0 + (18)x^2h^1 + (12)x^1h^2 + (3)x^0h^3.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 3x^4+2x^3−3x.",
+        "بتوسيع البسط وجمع الحدود: −3h+6x^2h+6xh^2+2h^3+12x^3h+18x^2h^2+12xh^3+3h^4؛ وبالقسمة على h≠0 نحصل على −3+6x^2+6xh+2h^2+12x^3+18x^2h+12xh^2+3h^3.",
+        "عند h→0 تبقى −3+6x^2+12x^3.",
         "النتيجة المطلوبة: 12x^3+6x^2−3"
       ],
       "scope": "LESSON"
@@ -1507,13 +1723,17 @@
       "groupId": "Q57",
       "expected": "نعم، v=a.",
       "steps": [
-        "فرق القسمة ah/h=a."
+        "s(t+h)=a(t+h)+b.",
+        "فرق الموقع ah، وفرق القسمة ah/h=a.",
+        "نهاية الفرق a، فالسرعة ثابتة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/92",
       "sourceSpecificCriteriaAr": [
-        "فرق القسمة ah/h=a.",
+        "s(t+h)=a(t+h)+b.",
+        "فرق الموقع ah، وفرق القسمة ah/h=a.",
+        "نهاية الفرق a، فالسرعة ثابتة.",
         "النتيجة المطلوبة: نعم، v=a."
       ],
       "scope": "LESSON"
@@ -1522,13 +1742,17 @@
       "groupId": "Q58",
       "expected": "ضع h=x−a؛ عند x→a يكون h→0.",
       "steps": [
-        "البسطان والمقامان متطابقان بعد الاستبدال."
+        "في الصيغة [f(x)−f(a)]/(x−a) ضع h=x−a.",
+        "عندئذ x=a+h، ويصبح الفرق [f(a+h)−f(a)]/h.",
+        "x→a يكافئ h→0، فالنهايتان متكافئتان."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
       "sourceSpecificCriteriaAr": [
-        "البسطان والمقامان متطابقان بعد الاستبدال.",
+        "في الصيغة [f(x)−f(a)]/(x−a) ضع h=x−a.",
+        "عندئذ x=a+h، ويصبح الفرق [f(a+h)−f(a)]/h.",
+        "x→a يكافئ h→0، فالنهايتان متكافئتان.",
         "النتيجة المطلوبة: ضع h=x−a؛ عند x→a يكون h→0."
       ],
       "scope": "LESSON"
@@ -1537,13 +1761,17 @@
       "groupId": "Q59",
       "expected": "35 AED/سنة متوسط أول أربع سنوات؛ 40 AED/سنة معدل لحظي عند السنة الرابعة.",
       "steps": [
-        "فرق القسمة مقابل نهايته."
+        "المتوسط 35 درهما/سنة خلال أربع سنوات، فالتغير الكلي 140 درهما.",
+        "المشتقة B′(4) هي نهاية معدل التغير حول الزمن 4.",
+        "قيمتها 40 درهما/سنة، وهي معدل لحظي لا متوسط السنوات الأربع."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
       "sourceSpecificCriteriaAr": [
-        "فرق القسمة مقابل نهايته.",
+        "المتوسط 35 درهما/سنة خلال أربع سنوات، فالتغير الكلي 140 درهما.",
+        "المشتقة B′(4) هي نهاية معدل التغير حول الزمن 4.",
+        "قيمتها 40 درهما/سنة، وهي معدل لحظي لا متوسط السنوات الأربع.",
         "النتيجة المطلوبة: 35 AED/سنة متوسط أول أربع سنوات؛ 40 AED/سنة معدل لحظي عند السنة الرابعة."
       ],
       "scope": "LESSON"
@@ -1552,13 +1780,17 @@
       "groupId": "Q60",
       "expected": "21",
       "steps": [
-        "التعويض المباشر."
+        "كثير الحدود متصل عند 4.",
+        "عوّض x=4: 16+8−3.",
+        "النهاية 21."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/95",
       "sourceSpecificCriteriaAr": [
-        "التعويض المباشر.",
+        "كثير الحدود متصل عند 4.",
+        "عوّض x=4: 16+8−3.",
+        "النهاية 21.",
         "النتيجة المطلوبة: 21"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1567,13 +1799,17 @@
       "groupId": "Q61",
       "expected": "2",
       "steps": [
-        "التعويض المباشر."
+        "كثير الحدود متصل عند −1.",
+        "بالتعويض: −1−1+2+2.",
+        "النهاية 2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/96",
       "sourceSpecificCriteriaAr": [
-        "التعويض المباشر.",
+        "كثير الحدود متصل عند −1.",
+        "بالتعويض: −1−1+2+2.",
+        "النهاية 2.",
         "النتيجة المطلوبة: 2"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1582,13 +1818,17 @@
       "groupId": "Q62",
       "expected": "0",
       "steps": [
-        "التعويض المباشر."
+        "x وsin x متصلتان عند 0.",
+        "نهاية x تساوي 0 ونهاية sin x تساوي sin 0=0.",
+        "بجمع النهايتين نحصل على 0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/97",
       "sourceSpecificCriteriaAr": [
-        "التعويض المباشر.",
+        "x وsin x متصلتان عند 0.",
+        "نهاية x تساوي 0 ونهاية sin x تساوي sin 0=0.",
+        "بجمع النهايتين نحصل على 0.",
         "النتيجة المطلوبة: 0"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1597,13 +1837,17 @@
       "groupId": "Q63",
       "expected": "0",
       "steps": [
-        "التعويض المباشر."
+        "الجدار عند r=1، ونقترب منه داخل المجال 0≤r≤1.",
+        "v(r)=2(1−r²) متصلة عند 1.",
+        "النهاية اليسارية 2(1−1)=0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/98",
       "sourceSpecificCriteriaAr": [
-        "التعويض المباشر.",
+        "الجدار عند r=1، ونقترب منه داخل المجال 0≤r≤1.",
+        "v(r)=2(1−r²) متصلة عند 1.",
+        "النهاية اليسارية 2(1−1)=0.",
         "النتيجة المطلوبة: 0"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1612,13 +1856,17 @@
       "groupId": "Q64",
       "expected": "80.36",
       "steps": [
-        "التعويض أو التوزيع الطبيعي؛ حد أعلى 15% يقابل Φ=0.85."
+        "أعلى 15% تعني أن المساحة إلى يسار الحد 0.85.",
+        "من الطبيعي المعياري Φ⁻¹(0.85)≈1.03643.",
+        "x=70+10(1.03643)≈80.36."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
       "sourceSpecificCriteriaAr": [
-        "التعويض أو التوزيع الطبيعي؛ حد أعلى 15% يقابل Φ=0.85.",
+        "أعلى 15% تعني أن المساحة إلى يسار الحد 0.85.",
+        "من الطبيعي المعياري Φ⁻¹(0.85)≈1.03643.",
+        "x=70+10(1.03643)≈80.36.",
         "النتيجة المطلوبة: 80.36"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1627,13 +1875,17 @@
       "groupId": "Q65",
       "expected": "640",
       "steps": [
-        "اضرب في r^k."
+        "الحد الابتدائي a₀=40 والنسبة r=2.",
+        "الحد رقم 4 هو a₀r^4=40×(2)^4.",
+        "بالحساب نحصل على 640."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/100",
       "sourceSpecificCriteriaAr": [
-        "اضرب في r^k.",
+        "الحد الابتدائي a₀=40 والنسبة r=2.",
+        "الحد رقم 4 هو a₀r^4=40×(2)^4.",
+        "بالحساب نحصل على 640.",
         "النتيجة المطلوبة: 640"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1642,13 +1894,17 @@
       "groupId": "Q66",
       "expected": "1458",
       "steps": [
-        "اضرب في r^k."
+        "الحد الابتدائي a₀=2 والنسبة r=3.",
+        "الحد رقم 6 هو a₀r^6=2×(3)^6.",
+        "بالحساب نحصل على 1458."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101",
       "sourceSpecificCriteriaAr": [
-        "اضرب في r^k.",
+        "الحد الابتدائي a₀=2 والنسبة r=3.",
+        "الحد رقم 6 هو a₀r^6=2×(3)^6.",
+        "بالحساب نحصل على 1458.",
         "النتيجة المطلوبة: 1458"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1657,13 +1913,17 @@
       "groupId": "Q67",
       "expected": "-3/3125",
       "steps": [
-        "اضرب في r^k."
+        "الحد الابتدائي a₀=-3 والنسبة r=1/5.",
+        "الحد رقم 5 هو a₀r^5=-3×(1/5)^5.",
+        "بالحساب نحصل على -3/3125."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/102",
       "sourceSpecificCriteriaAr": [
-        "اضرب في r^k.",
+        "الحد الابتدائي a₀=-3 والنسبة r=1/5.",
+        "الحد رقم 5 هو a₀r^5=-3×(1/5)^5.",
+        "بالحساب نحصل على -3/3125.",
         "النتيجة المطلوبة: -3/3125"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1672,13 +1932,17 @@
       "groupId": "Q68",
       "expected": "810",
       "steps": [
-        "اضرب في r^k."
+        "الحد الابتدائي a₀=10 والنسبة r=-3.",
+        "الحد رقم 4 هو a₀r^4=10×(-3)^4.",
+        "بالحساب نحصل على 810."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/103",
       "sourceSpecificCriteriaAr": [
-        "اضرب في r^k.",
+        "الحد الابتدائي a₀=10 والنسبة r=-3.",
+        "الحد رقم 4 هو a₀r^4=10×(-3)^4.",
+        "بالحساب نحصل على 810.",
         "النتيجة المطلوبة: 810"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1687,13 +1951,17 @@
       "groupId": "Q69",
       "expected": "54, 46, 38, 30, 22, 14, 6",
       "steps": [
-        "d=(b−a)/(n+1)."
+        "عدد الفواصل 8 بين 62 و-2.",
+        "الفرق المشترك d=(-2−62)/8=-8.",
+        "بإضافة d تكرارا نحصل على 54، 46، 38، 30، 22، 14، 6؛ والحد التالي -2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
       "sourceSpecificCriteriaAr": [
-        "d=(b−a)/(n+1).",
+        "عدد الفواصل 8 بين 62 و-2.",
+        "الفرق المشترك d=(-2−62)/8=-8.",
+        "بإضافة d تكرارا نحصل على 54، 46، 38، 30، 22، 14، 6؛ والحد التالي -2.",
         "النتيجة المطلوبة: 54, 46, 38, 30, 22, 14, 6"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1702,13 +1970,17 @@
       "groupId": "Q70",
       "expected": "23, 29, 35, 41",
       "steps": [
-        "d=(b−a)/(n+1)."
+        "عدد الفواصل 5 بين 17 و47.",
+        "الفرق المشترك d=(47−17)/5=6.",
+        "بإضافة d تكرارا نحصل على 23، 29، 35، 41؛ والحد التالي 47."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/105",
       "sourceSpecificCriteriaAr": [
-        "d=(b−a)/(n+1).",
+        "عدد الفواصل 5 بين 17 و47.",
+        "الفرق المشترك d=(47−17)/5=6.",
+        "بإضافة d تكرارا نحصل على 23، 29، 35، 41؛ والحد التالي 47.",
         "النتيجة المطلوبة: 23, 29, 35, 41"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1717,13 +1989,17 @@
       "groupId": "Q71",
       "expected": "-2, 2, 6",
       "steps": [
-        "d=(b−a)/(n+1)."
+        "عدد الفواصل 4 بين -6 و10.",
+        "الفرق المشترك d=(10−-6)/4=4.",
+        "بإضافة d تكرارا نحصل على -2، 2، 6؛ والحد التالي 10."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/106",
       "sourceSpecificCriteriaAr": [
-        "d=(b−a)/(n+1).",
+        "عدد الفواصل 4 بين -6 و10.",
+        "الفرق المشترك d=(10−-6)/4=4.",
+        "بإضافة d تكرارا نحصل على -2، 2، 6؛ والحد التالي 10.",
         "النتيجة المطلوبة: -2, 2, 6"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1732,13 +2008,17 @@
       "groupId": "Q72",
       "expected": "-29, -13, 3, 19, 35, 51, 67, 83, 99",
       "steps": [
-        "d=(b−a)/(n+1)."
+        "عدد الفواصل 10 بين -45 و115.",
+        "الفرق المشترك d=(115−-45)/10=16.",
+        "بإضافة d تكرارا نحصل على -29، -13، 3، 19، 35، 51، 67، 83، 99؛ والحد التالي 115."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/107",
       "sourceSpecificCriteriaAr": [
-        "d=(b−a)/(n+1).",
+        "عدد الفواصل 10 بين -45 و115.",
+        "الفرق المشترك d=(115−-45)/10=16.",
+        "بإضافة d تكرارا نحصل على -29، -13، 3، 19، 35، 51، 67، 83، 99؛ والحد التالي 115.",
         "النتيجة المطلوبة: -29, -13, 3, 19, 35, 51, 67, 83, 99"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1747,13 +2027,17 @@
       "groupId": "Q73",
       "expected": "3π",
       "steps": [
-        "ربع المحيط."
+        "محيط الدائرة 2πr=12π.",
+        "ربع الدائرة يمثل ربع المحيط.",
+        "طول القوس 12π/4=3π."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/108",
       "sourceSpecificCriteriaAr": [
-        "ربع المحيط.",
+        "محيط الدائرة 2πr=12π.",
+        "ربع الدائرة يمثل ربع المحيط.",
+        "طول القوس 12π/4=3π.",
         "النتيجة المطلوبة: 3π"
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1762,13 +2046,17 @@
       "groupId": "Q74",
       "expected": "عظمى محلية؛ لا عظمى مطلقة.",
       "steps": [
-        "قرب صفر f=x⁴(x−1)≤0."
+        "حلل f(x)=x⁴(x−1)، وf(0)=0.",
+        "في جوار الصفر x−1<0 وx⁴≥0، فتكون f(x)≤0.",
+        "الصفر عظمى محلية؛ ومع x→∞ تزداد f بلا حد، فلا عظمى مطلقة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
       "sourceSpecificCriteriaAr": [
-        "قرب صفر f=x⁴(x−1)≤0.",
+        "حلل f(x)=x⁴(x−1)، وf(0)=0.",
+        "في جوار الصفر x−1<0 وx⁴≥0، فتكون f(x)≤0.",
+        "الصفر عظمى محلية؛ ومع x→∞ تزداد f بلا حد، فلا عظمى مطلقة.",
         "النتيجة المطلوبة: عظمى محلية؛ لا عظمى مطلقة."
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1794,13 +2082,17 @@
       "groupId": "Q76",
       "expected": "x=20، P=400.",
       "steps": [
-        "الرأس."
+        "أكمل المربع: P(x)=400−(x−20)².",
+        "المربع غير سالب، لذا P≤400.",
+        "تتحقق المساواة عند x=20 داخل المجال، والربح الأكبر 400."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/111",
       "sourceSpecificCriteriaAr": [
-        "الرأس.",
+        "أكمل المربع: P(x)=400−(x−20)².",
+        "المربع غير سالب، لذا P≤400.",
+        "تتحقق المساواة عند x=20 داخل المجال، والربح الأكبر 400.",
         "النتيجة المطلوبة: x=20، P=400."
       ],
       "scope": "CUMULATIVE_REVIEW"
@@ -1809,15 +2101,17 @@
       "groupId": "T18",
       "expected": "0",
       "steps": [
-        "f(2)=-4؛ بعد التوسيع يصبح فرق القسمة (-4)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 0."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−4x.",
+        "بتوسيع البسط وجمع الحدود: −4h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −4+2x+h.",
+        "عند h→0 تبقى −4+2x؛ بالتعويض x=2 نحصل على 0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/112",
       "sourceSpecificCriteriaAr": [
-        "f(2)=-4؛ بعد التوسيع يصبح فرق القسمة (-4)x^0h^0 + (2)x^1h^0 + (1)x^0h^1.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 0.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−4x.",
+        "بتوسيع البسط وجمع الحدود: −4h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −4+2x+h.",
+        "عند h→0 تبقى −4+2x؛ بالتعويض x=2 نحصل على 0.",
         "النتيجة المطلوبة: 0"
       ],
       "scope": "LESSON"
@@ -1826,15 +2120,17 @@
       "groupId": "T19",
       "expected": "-6",
       "steps": [
-        "f(2)=-9؛ بعد التوسيع يصبح فرق القسمة (-6)x^0h^0.",
-        "ضع x=2 ثم خذ h→0؛ الناتج -6."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −6x+3.",
+        "بتوسيع البسط وجمع الحدود: −6h؛ وبالقسمة على h≠0 نحصل على −6.",
+        "عند h→0 تبقى −6؛ بالتعويض x=2 نحصل على -6."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/113",
       "sourceSpecificCriteriaAr": [
-        "f(2)=-9؛ بعد التوسيع يصبح فرق القسمة (-6)x^0h^0.",
-        "ضع x=2 ثم خذ h→0؛ الناتج -6.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −6x+3.",
+        "بتوسيع البسط وجمع الحدود: −6h؛ وبالقسمة على h≠0 نحصل على −6.",
+        "عند h→0 تبقى −6؛ بالتعويض x=2 نحصل على -6.",
         "النتيجة المطلوبة: -6"
       ],
       "scope": "LESSON"
@@ -1843,15 +2139,17 @@
       "groupId": "T20",
       "expected": "0",
       "steps": [
-        "f(2)=-4؛ بعد التوسيع يصبح فرق القسمة (-6)x^1h^0 + (-3)x^0h^1 + (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 0."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3−3x^2.",
+        "بتوسيع البسط وجمع الحدود: −6xh−3h^2+3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على −6x−3h+3x^2+3xh+h^2.",
+        "عند h→0 تبقى −6x+3x^2؛ بالتعويض x=2 نحصل على 0."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/114",
       "sourceSpecificCriteriaAr": [
-        "f(2)=-4؛ بعد التوسيع يصبح فرق القسمة (-6)x^1h^0 + (-3)x^0h^1 + (3)x^2h^0 + (3)x^1h^1 + (1)x^0h^2.",
-        "ضع x=2 ثم خذ h→0؛ الناتج 0.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3−3x^2.",
+        "بتوسيع البسط وجمع الحدود: −6xh−3h^2+3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على −6x−3h+3x^2+3xh+h^2.",
+        "عند h→0 تبقى −6x+3x^2؛ بالتعويض x=2 نحصل على 0.",
         "النتيجة المطلوبة: 0"
       ],
       "scope": "LESSON"
@@ -1860,15 +2158,17 @@
       "groupId": "T21",
       "expected": "−10t+28",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (28)x^0h^0 + (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+28t+2.",
+        "بتوسيع البسط وجمع الحدود: 28h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 28−10t−5h.",
+        "عند h→0 تبقى 28−10t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (28)x^0h^0 + (-10)x^1h^0 + (-5)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+28t+2.",
+        "بتوسيع البسط وجمع الحدود: 28h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 28−10t−5h.",
+        "عند h→0 تبقى 28−10t.",
         "النتيجة المطلوبة: −10t+28"
       ],
       "scope": "LESSON"
@@ -1877,15 +2177,17 @@
       "groupId": "T22",
       "expected": "12x",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (12)x^1h^0 + (6)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 6x^2−3.",
+        "بتوسيع البسط وجمع الحدود: 12xh+6h^2؛ وبالقسمة على h≠0 نحصل على 12x+6h.",
+        "عند h→0 تبقى 12x."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (12)x^1h^0 + (6)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 6x^2−3.",
+        "بتوسيع البسط وجمع الحدود: 12xh+6h^2؛ وبالقسمة على h≠0 نحصل على 12x+6h.",
+        "عند h→0 تبقى 12x.",
         "النتيجة المطلوبة: 12x"
       ],
       "scope": "LESSON"
@@ -1894,15 +2196,17 @@
       "groupId": "T23",
       "expected": "138 km/h",
       "steps": [
-        "s(1)=253/10، s(4)=161/5.",
-        "فرق الموقع ÷ فرق الزمن = 23/10 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(1)=253/10، s(4)=161/5.",
+        "فرق الموقع 69/10 وفرق الزمن 3، فمتوسط السرعة المتجهة 69/10/3=23/10 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 23/10×60=138 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
       "sourceSpecificCriteriaAr": [
-        "s(1)=253/10، s(4)=161/5.",
-        "فرق الموقع ÷ فرق الزمن = 23/10 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(1)=253/10، s(4)=161/5.",
+        "فرق الموقع 69/10 وفرق الزمن 3، فمتوسط السرعة المتجهة 69/10/3=23/10 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 23/10×60=138 km/h.",
         "النتيجة المطلوبة: 138 km/h"
       ],
       "scope": "LESSON"
@@ -1911,15 +2215,17 @@
       "groupId": "T24",
       "expected": "144 km/h",
       "steps": [
-        "s(1)=132/5، s(4)=168/5.",
-        "فرق الموقع ÷ فرق الزمن = 12/5 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(1)=132/5، s(4)=168/5.",
+        "فرق الموقع 36/5 وفرق الزمن 3، فمتوسط السرعة المتجهة 36/5/3=12/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 12/5×60=144 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118",
       "sourceSpecificCriteriaAr": [
-        "s(1)=132/5، s(4)=168/5.",
-        "فرق الموقع ÷ فرق الزمن = 12/5 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(1)=132/5، s(4)=168/5.",
+        "فرق الموقع 36/5 وفرق الزمن 3، فمتوسط السرعة المتجهة 36/5/3=12/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 12/5×60=144 km/h.",
         "النتيجة المطلوبة: 144 km/h"
       ],
       "scope": "LESSON"
@@ -1928,15 +2234,17 @@
       "groupId": "T25",
       "expected": "150 km/h",
       "steps": [
-        "s(1)=55/2، s(4)=35.",
-        "فرق الموقع ÷ فرق الزمن = 5/2 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(1)=55/2، s(4)=35.",
+        "فرق الموقع 15/2 وفرق الزمن 3، فمتوسط السرعة المتجهة 15/2/3=5/2 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 5/2×60=150 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/119",
       "sourceSpecificCriteriaAr": [
-        "s(1)=55/2، s(4)=35.",
-        "فرق الموقع ÷ فرق الزمن = 5/2 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(1)=55/2، s(4)=35.",
+        "فرق الموقع 15/2 وفرق الزمن 3، فمتوسط السرعة المتجهة 15/2/3=5/2 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 5/2×60=150 km/h.",
         "النتيجة المطلوبة: 150 km/h"
       ],
       "scope": "LESSON"
@@ -1945,15 +2253,17 @@
       "groupId": "T26",
       "expected": "306 km/h",
       "steps": [
-        "s(1)=291/10، s(4)=222/5.",
-        "فرق الموقع ÷ فرق الزمن = 51/10 km/min؛ اضرب في 60."
+        "بالتعويض في الموقع: s(1)=291/10، s(4)=222/5.",
+        "فرق الموقع 153/10 وفرق الزمن 3، فمتوسط السرعة المتجهة 153/10/3=51/10 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 51/10×60=306 km/h."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/120",
       "sourceSpecificCriteriaAr": [
-        "s(1)=291/10، s(4)=222/5.",
-        "فرق الموقع ÷ فرق الزمن = 51/10 km/min؛ اضرب في 60.",
+        "بالتعويض في الموقع: s(1)=291/10، s(4)=222/5.",
+        "فرق الموقع 153/10 وفرق الزمن 3، فمتوسط السرعة المتجهة 153/10/3=51/10 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 51/10×60=306 km/h.",
         "النتيجة المطلوبة: 306 km/h"
       ],
       "scope": "LESSON"
@@ -1962,15 +2272,17 @@
       "groupId": "T27",
       "expected": "6t−8",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-8)x^0h^0 + (6)x^1h^0 + (3)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 3t^2−8t.",
+        "بتوسيع البسط وجمع الحدود: −8h+6th+3h^2؛ وبالقسمة على h≠0 نحصل على −8+6t+3h.",
+        "عند h→0 تبقى −8+6t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/121",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (-8)x^0h^0 + (6)x^1h^0 + (3)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 3t^2−8t.",
+        "بتوسيع البسط وجمع الحدود: −8h+6th+3h^2؛ وبالقسمة على h≠0 نحصل على −8+6t+3h.",
+        "عند h→0 تبقى −8+6t.",
         "النتيجة المطلوبة: 6t−8"
       ],
       "scope": "LESSON"
@@ -1979,15 +2291,17 @@
       "groupId": "T28",
       "expected": "−24t+3",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^0h^0 + (-24)x^1h^0 + (-12)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −12t^2+3t.",
+        "بتوسيع البسط وجمع الحدود: 3h−24th−12h^2؛ وبالقسمة على h≠0 نحصل على 3−24t−12h.",
+        "عند h→0 تبقى 3−24t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/122",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (3)x^0h^0 + (-24)x^1h^0 + (-12)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −12t^2+3t.",
+        "بتوسيع البسط وجمع الحدود: 3h−24th−12h^2؛ وبالقسمة على h≠0 نحصل على 3−24t−12h.",
+        "عند h→0 تبقى 3−24t.",
         "النتيجة المطلوبة: −24t+3"
       ],
       "scope": "LESSON"
@@ -1996,15 +2310,17 @@
       "groupId": "T29",
       "expected": "−12t+2",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (2)x^0h^0 + (-12)x^1h^0 + (-6)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −6t^2+2t.",
+        "بتوسيع البسط وجمع الحدود: 2h−12th−6h^2؛ وبالقسمة على h≠0 نحصل على 2−12t−6h.",
+        "عند h→0 تبقى 2−12t."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/123",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (2)x^0h^0 + (-12)x^1h^0 + (-6)x^0h^1.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −6t^2+2t.",
+        "بتوسيع البسط وجمع الحدود: 2h−12th−6h^2؛ وبالقسمة على h≠0 نحصل على 2−12t−6h.",
+        "عند h→0 تبقى 2−12t.",
         "النتيجة المطلوبة: −12t+2"
       ],
       "scope": "LESSON"
@@ -2013,15 +2329,17 @@
       "groupId": "T30",
       "expected": "−3t^2+10t",
       "steps": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (10)x^1h^0 + (5)x^0h^1 + (-3)x^2h^0 + (-3)x^1h^1 + (-1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h."
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −t^3+5t^2.",
+        "بتوسيع البسط وجمع الحدود: 10th+5h^2−3t^2h−3th^2−h^3؛ وبالقسمة على h≠0 نحصل على 10t+5h−3t^2−3th−h^2.",
+        "عند h→0 تبقى 10t−3t^2."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/124",
       "sourceSpecificCriteriaAr": [
-        "وسع f(x+h)−f(x)، ثم اقسم على h≠0: (10)x^1h^0 + (5)x^0h^1 + (-3)x^2h^0 + (-3)x^1h^1 + (-1)x^0h^2.",
-        "عند h→0 تبقى الحدود التي لا تحتوي h.",
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −t^3+5t^2.",
+        "بتوسيع البسط وجمع الحدود: 10th+5h^2−3t^2h−3th^2−h^3؛ وبالقسمة على h≠0 نحصل على 10t+5h−3t^2−3th−h^2.",
+        "عند h→0 تبقى 10t−3t^2.",
         "النتيجة المطلوبة: −3t^2+10t"
       ],
       "scope": "LESSON"
@@ -2030,15 +2348,17 @@
       "groupId": "CD1",
       "expected": "12",
       "steps": [
-        "f(3)=18؛ بعد التوسيع يصبح فرق القسمة (4)x^1h^0 + (2)x^0h^1.",
-        "ضع x=3 ثم خذ h→0؛ الناتج 12."
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 2x^2.",
+        "بتوسيع البسط وجمع الحدود: 4xh+2h^2؛ وبالقسمة على h≠0 نحصل على 4x+2h.",
+        "عند h→0 تبقى 4x؛ بالتعويض x=3 نحصل على 12."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/125",
       "sourceSpecificCriteriaAr": [
-        "f(3)=18؛ بعد التوسيع يصبح فرق القسمة (4)x^1h^0 + (2)x^0h^1.",
-        "ضع x=3 ثم خذ h→0؛ الناتج 12.",
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 2x^2.",
+        "بتوسيع البسط وجمع الحدود: 4xh+2h^2؛ وبالقسمة على h≠0 نحصل على 4x+2h.",
+        "عند h→0 تبقى 4x؛ بالتعويض x=3 نحصل على 12.",
         "النتيجة المطلوبة: 12"
       ],
       "scope": "ORIGINAL_COOLDOWN"
@@ -2047,15 +2367,17 @@
       "groupId": "CD2",
       "expected": "12 m/s",
       "steps": [
-        "s(1)=7، s(3)=31.",
-        "فرق الموقع ÷ فرق الزمن = 12 m/s."
+        "بالتعويض في الموقع: s(1)=7، s(3)=31.",
+        "فرق الموقع 24 وفرق الزمن 2، فمتوسط السرعة المتجهة 24/2=12 m/s.",
+        "إذن المتوسط 12 m/s، مع مراعاة إشارة الإزاحة."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/126",
       "sourceSpecificCriteriaAr": [
-        "s(1)=7، s(3)=31.",
-        "فرق الموقع ÷ فرق الزمن = 12 m/s.",
+        "بالتعويض في الموقع: s(1)=7، s(3)=31.",
+        "فرق الموقع 24 وفرق الزمن 2، فمتوسط السرعة المتجهة 24/2=12 m/s.",
+        "إذن المتوسط 12 m/s، مع مراعاة إشارة الإزاحة.",
         "النتيجة المطلوبة: 12 m/s"
       ],
       "scope": "ORIGINAL_COOLDOWN"
@@ -2064,13 +2386,17 @@
       "groupId": "CD3",
       "expected": "12 m/s في الاتجاه السالب.",
       "steps": [
-        "المقدار غير سالب."
+        "إشارة v=−12 تحدد الاتجاه السالب.",
+        "مقدار السرعة هو |v|=|−12|.",
+        "المقدار 12 m/s في الاتجاه السالب."
       ],
       "printedParts": [],
       "reviewRequired": true,
       "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/127",
       "sourceSpecificCriteriaAr": [
-        "المقدار غير سالب.",
+        "إشارة v=−12 تحدد الاتجاه السالب.",
+        "مقدار السرعة هو |v|=|−12|.",
+        "المقدار 12 m/s في الاتجاه السالب.",
         "النتيجة المطلوبة: 12 m/s في الاتجاه السالب."
       ],
       "scope": "ORIGINAL_COOLDOWN"
