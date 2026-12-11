@@ -1,0 +1,157 @@
+{
+  "ordinal": 21,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
+  "richV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l05-ar.rich-lesson-v2.json",
+  "originalNativeBlob": "1535229e8144d1ec63596f2a870ec30e9fb8f0c6",
+  "previousCanonicalBodySha256": "dd0217ffeb9d2133578a3280f8808238a6f356ef849b6e0c1f1e1345f8d87bf6",
+  "workedExampleCount": 33,
+  "preparedRepairCount": 8,
+  "canonicalSolutionIncludesCheck": false,
+  "patches": [
+    {
+      "index": 5,
+      "title": "مثال موجه EX2A",
+      "expectedQuestion": "هل A=[8، 4، 1] ؛ [-2، 5، 7] وB=[8، 4، 1] ؛ [-2، 5، 7] متساويتان؟",
+      "expectedAnswer": "نعم؛ الأبعاد 2×3 وكل عنصر مطابق.",
+      "expectedOldSteps": [
+        "قارن الأبعاد أولًا.",
+        "قارن جميع المواضع المناظرة."
+      ],
+      "expectedOldCheck": "قارن جميع المواضع المناظرة.",
+      "newSteps": [
+        "كل مصفوفة لها صفان وثلاثة أعمدة؛ الأبعاد 2×3 متساوية.",
+        "العناصر المناظرة في الصف الأول 8،4،1 وفي الثاني −2،5،7 متطابقة.",
+        "إذن A=B لأن الأبعاد والقيم المتناظرة متساوية."
+      ],
+      "newCheck": "لا يكفي تساوي عدد العناصر وحده."
+    },
+    {
+      "index": 6,
+      "title": "مثال موجه EX2B",
+      "expectedQuestion": "هل A=[4، 2] ؛ [7، 1] ؛ [3، 6] وB=[4، 2، 7] ؛ [1، 3، 6] متساويتان؟",
+      "expectedAnswer": "لا؛ 3×2 لا تساوي 2×3.",
+      "expectedOldSteps": [
+        "عدد العناصر متساو، لكن عدد الصفوف والأعمدة مختلف.",
+        "شرط الأبعاد غير محقق."
+      ],
+      "expectedOldCheck": "شرط الأبعاد غير محقق.",
+      "newSteps": [
+        "A تتكون من ثلاثة صفوف وعمودين؛ رتبتها 3×2.",
+        "B تتكون من صفين وثلاثة أعمدة؛ رتبتها 2×3.",
+        "الأبعاد مختلفة رغم أن كلًا منهما يحوي ستة عناصر؛ إذن A≠B."
+      ],
+      "newCheck": "لا حاجة إلى مقارنة العناصر بعد فشل شرط الأبعاد."
+    },
+    {
+      "index": 7,
+      "title": "مثال موجه G2",
+      "expectedQuestion": "أوجد قيم المتغيرات إذا كانت [x+2، -3] ؛ [5، 7] = [8، y] ؛ [z−4، 7].",
+      "expectedAnswer": "x=6، y=−3، z=9.",
+      "expectedOldSteps": [
+        "x+2=8؛ y=−3؛ z−4=5.",
+        "عوّض في كل عنصر متناظر للتحقق."
+      ],
+      "expectedOldCheck": "عوّض في كل عنصر متناظر للتحقق.",
+      "newSteps": [
+        "بمساواة العنصر (1,1): x+2=8 ⇒ x=6.",
+        "بمساواة (1,2): y=−3.",
+        "بمساواة (2,1): z−4=5 ⇒ z=9؛ والعنصر (2,2) مطابق أصلًا."
+      ],
+      "newCheck": "بالتعويض تصبح المصفوفتان [8,−3]؛[5,7]."
+    },
+    {
+      "index": 10,
+      "title": "تدريب محلول Q2",
+      "expectedQuestion": "في A=[7، 4، 0، 9] ؛ [5، -1، 2، 6] ؛ [8، 3، 1، 4]، أوجد a₂₃.",
+      "expectedAnswer": "2.",
+      "expectedOldSteps": [
+        "اختر الصف الثاني.",
+        "انتقل إلى العمود الثالث."
+      ],
+      "expectedOldCheck": "انتقل إلى العمود الثالث.",
+      "newSteps": [
+        "في الترميز a₂₃، الرقم الأول يحدد الصف 2.",
+        "الصف الثاني [5,−1,2,6]؛ الرقم الثاني يحدد العمود 3.",
+        "العنصر الثالث من هذا الصف هو 2."
+      ],
+      "newCheck": "لا تخلط بين a₂₃ وa₃₂=3."
+    },
+    {
+      "index": 18,
+      "title": "تدريب محلول Q12",
+      "expectedQuestion": "أوجد قيم المتغيرات إذا كانت [a+4، -2] ؛ [8، 6] = [9، b] ؛ [c−5، 6].",
+      "expectedAnswer": "a=5، b=−2، c=13.",
+      "expectedOldSteps": [
+        "a+4=9؛ b=−2؛ c−5=8.",
+        "عوّض في كل عنصر متناظر للتحقق."
+      ],
+      "expectedOldCheck": "عوّض في كل عنصر متناظر للتحقق.",
+      "newSteps": [
+        "من العنصر الأول a+4=9 ⇒ a=5.",
+        "من أعلى اليمين b=−2.",
+        "من أسفل اليسار c−5=8 ⇒ c=13."
+      ],
+      "newCheck": "تصبح المصفوفتان [9,−2]؛[8,6]."
+    },
+    {
+      "index": 23,
+      "title": "تدريب محلول Q17",
+      "expectedQuestion": "أوجد قيم المتغيرات إذا كانت [5x، 2y] = [15، -6].",
+      "expectedAnswer": "x=3، y=−3.",
+      "expectedOldSteps": [
+        "5x=15 و2y=−6.",
+        "عوّض في كل عنصر متناظر للتحقق."
+      ],
+      "expectedOldCheck": "عوّض في كل عنصر متناظر للتحقق.",
+      "newSteps": [
+        "ساو العنصر الأول: 5x=15.",
+        "ساو العنصر الثاني: 2y=−6.",
+        "بالقسمة نحصل على x=3 وy=−3."
+      ],
+      "newCheck": "5×3=15 و2×(−3)=−6."
+    },
+    {
+      "index": 24,
+      "title": "تدريب محلول Q18",
+      "expectedQuestion": "أوجد قيم المتغيرات إذا كانت [3x، 8، 2z] = [12، 4y، 10].",
+      "expectedAnswer": "x=4، y=2، z=5.",
+      "expectedOldSteps": [
+        "3x=12 و8=4y و2z=10.",
+        "عوّض في كل عنصر متناظر للتحقق."
+      ],
+      "expectedOldCheck": "عوّض في كل عنصر متناظر للتحقق.",
+      "newSteps": [
+        "من العنصر الأول 3x=12 ⇒ x=4.",
+        "من العنصر الثاني 8=4y ⇒ y=2.",
+        "من العنصر الثالث 2z=10 ⇒ z=5."
+      ],
+      "newCheck": "الصفان يصبحان [12,8,10]."
+    },
+    {
+      "index": 28,
+      "title": "تدريب محلول Q22",
+      "expectedQuestion": "أوجد قيم المتغيرات إذا كانت [3x−2، 5y] ؛ [4، 11] = [10، -15] ؛ [4، 2z+1].",
+      "expectedAnswer": "x=4، y=−3، z=5.",
+      "expectedOldSteps": [
+        "3x−2=10؛ 5y=−15؛ 2z+1=11.",
+        "عوّض في كل عنصر متناظر للتحقق."
+      ],
+      "expectedOldCheck": "عوّض في كل عنصر متناظر للتحقق.",
+      "newSteps": [
+        "ساو (1,1): 3x−2=10 ⇒ x=4.",
+        "ساو (1,2): 5y=−15 ⇒ y=−3.",
+        "ساو (2,2): 2z+1=11 ⇒ z=5، و(2,1) مطابق."
+      ],
+      "newCheck": "بالتعويض [10,−15]؛[4,11]."
+    }
+  ],
+  "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0]) (documented original convention)",
+  "canonicalTranslationSha256": "979c331a4aa3a15804988c8da22566d201a144cbf70367aaae26f36f591fd0fd",
+  "status": "D_REPAIR_APPLIED_STATIC_VALIDATION_PENDING_CI",
+  "remainingShortInBranch": 0,
+  "appliedRepairCount": 8,
+  "preparedNativeBlob": "7e6f1517f6ca65999159563df1361a9d99e45dc5",
+  "preparedCanonicalBodySha256": "d7d2de784cc147106dd7cb6ab4528fb92aa04091a2094d70299290265d83bd5e",
+  "applicationRunId": 47735263649,
+  "appliedAtUtc": "2026-12-07T02:28:26.599201+00:00"
+}

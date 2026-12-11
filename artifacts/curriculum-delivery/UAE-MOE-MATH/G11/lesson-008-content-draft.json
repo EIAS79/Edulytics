@@ -1,0 +1,3869 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-008",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:02",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "العلاقات والدوال الخطية",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "READY_FOR_STAGE_D",
+  "objectives": [
+    "تحديد العلاقات والدوال الخطية",
+    "كتابة المعادلات الخطية بالصورة القياسية"
+  ],
+  "sections": [
+    {
+      "title": "العلاقات والدوال الخطية",
+      "text": "العلاقة الخطية يكون تمثيلها مستقيمًا أو مجموعة نقاط تقع على مستقيم. المعادلة الخطية في متغيرين تأخذ صورة Ax+By=C، ولا يظهر فيها ضرب متغيرين أو قوة أعلى من الأولى أو متغير في مقام أو جذر. إذا B≠0 يمكن عزل y فنحصل على الدالة الخطية f(x)=mx+b، حيث m وb ثابتان. الدالة الثابتة m=0 خطية؛ المستقيم الرأسي x=a ليس دالة y في x.",
+      "example": "2x+3y=12 خطية، بينما y=x²+1 وy=3/x غير خطيتين."
+    },
+    {
+      "title": "القيمة الخطية والنموذج",
+      "text": "عوّض المدخل في f(x)=mx+b. يبين b المقدار الابتدائي، وm معدل التغير لكل وحدة من المدخل. لحساب المدخل عند مخرج معلوم حل المعادلة الخطية. قد يكون المجال الحقيقي للنموذج مقيدًا بزمن غير سالب أو أعداد صحيحة، ولا تفترض استمرار المعدل خارج الفترة المعطاة.",
+      "example": "L(t)=4.5t+3؛ L(4)=21، وL(0)=3."
+    },
+    {
+      "title": "الصيغة القياسية",
+      "text": "اكتب Ax+By=C حيث A,B,C أعداد صحيحة لا عامل مشترك أكبر من 1 بينها، وA≥0، وA وB لا يكونان صفرين معًا. عند A=0 نختار B>0 لتوحيد الإشارة. انقل المتغيرات إلى طرف والثابت إلى الآخر، واضرب بالمضاعف المشترك للمقامات، واختزل العامل المشترك.",
+      "example": "−2x/7=3y−8 ⇔ 2x+21y=56."
+    },
+    {
+      "title": "المقطعان والتمثيل البياني",
+      "text": "المقطع x هو إحداثي تقاطع المستقيم مع محور x، عند y=0. والمقطع y هو إحداثي تقاطعه مع محور y عند x=0. استخدم نقطتين مختلفتين لتحديد المستقيم. إذا انطبق المقطعان عند الأصل فاختر نقطة أخرى. المستقيم الأفقي غير الصفري لا يقطع محور x، والرأسي غير الصفري لا يقطع محور y؛ إذا انطبق على محور فكل نقاطه مشتركة مع ذلك المحور.",
+      "example": "3x−4y=−12 ⇒ (−4,0),(0,3)."
+    },
+    {
+      "title": "الواحد لواحد والشمول",
+      "text": "على المجال ℝ والمجموعة المستهدفة ℝ، الدالة f(x)=mx+b ذات m≠0 واحد لواحد وشاملة، لأن لكل مخرج y مدخلًا وحيدًا (y−b)/m. الدالة الثابتة ليست واحدًا لواحد ولا شاملة ℝ. قد تتغير نتيجة الشمول إذا تغيرت المجموعة المستهدفة.",
+      "example": "f(x)=−3x+6 شاملة وواحد لواحد؛ g(x)=5 ليست أيًا منهما على ℝ."
+    },
+    {
+      "title": "جذور المعادلات وأصفار الدالة",
+      "text": "جذر المعادلة حل يجعل طرفيها متساويين. صفر الدالة قيمة x تحقق f(x)=0؛ يظهر على الرسم عند التقاطع مع محور x. للدالة الخطية غير الثابتة صفر وحيد x=−b/m. الثابتة غير الصفرية لا أصفار لها، والثابتة الصفرية كل قيم مجالها أصفار.",
+      "example": "0=6x−18 جذره 3؛ وهو صفر الدالة f(x)=6x−18."
+    }
+  ],
+  "items": [
+    {
+      "id": "Q1",
+      "sourceElementId": "G11-008-T2-Q1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل f(x)=(x+15)/4 دالة خطية؟ علّل.",
+      "answer": "نعم",
+      "steps": [
+        "يساوي x/4+15/4."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 0
+    },
+    {
+      "id": "Q2",
+      "sourceElementId": "G11-008-T2-Q2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل g(x)=(8−x)/x دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "المقام متغير."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 2
+    },
+    {
+      "id": "Q3",
+      "sourceElementId": "G11-008-T2-Q3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل p(x)=2x²−5 دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "درجة x تساوي 2."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 1
+    },
+    {
+      "id": "Q4",
+      "sourceElementId": "G11-008-T2-Q4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل q(x)=−7x−19 دالة خطية؟ علّل.",
+      "answer": "نعم",
+      "steps": [
+        "ميل ومقطع ثابتان."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 0
+    },
+    {
+      "id": "Q5a",
+      "sourceElementId": "G11-008-T2-Q5a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "كل وسيط صوتي يحمل 0.6 ساعة. m(x)=0.6x. كم ساعة في 5 وسائط؟",
+      "answer": "3 ساعات",
+      "steps": [
+        "0.6×5=3."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 0
+    },
+    {
+      "id": "Q5b",
+      "sourceElementId": "G11-008-T2-Q5b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "كم وسيطًا يلزم لرحلة 7.2 ساعات؟",
+      "answer": "12 وسيطًا",
+      "steps": [
+        "0.6x=7.2؛ x=12."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 2
+    },
+    {
+      "id": "Q6",
+      "sourceElementId": "G11-008-T2-Q6",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب y=−5x−9 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "5x+1y=-9؛ (5,1,-9)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 5x+1y=-9."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 0,
+      "standard": [
+        5,
+        1,
+        -9
+      ]
+    },
+    {
+      "id": "Q7",
+      "sourceElementId": "G11-008-T2-Q7",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب y=7x+4 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "7x−1y=-4؛ (7,-1,-4)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 7x−1y=-4."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 0,
+      "standard": [
+        7,
+        -1,
+        -4
+      ]
+    },
+    {
+      "id": "Q8",
+      "sourceElementId": "G11-008-T2-Q8",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 4x=−3y−2 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "4x+3y=-2؛ (4,3,-2)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 4x+3y=-2."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 0,
+      "standard": [
+        4,
+        3,
+        -2
+      ]
+    },
+    {
+      "id": "Q9",
+      "sourceElementId": "G11-008-T2-Q9",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب −6x=7y−5 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "6x+7y=5؛ (6,7,5)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 6x+7y=5."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 0,
+      "standard": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "id": "Q10",
+      "sourceElementId": "G11-008-T2-Q10",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 15y=5x+10 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "1x−3y=-2؛ (1,-3,-2)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 1x−3y=-2."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 2,
+      "standard": [
+        1,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "Q11",
+      "sourceElementId": "G11-008-T2-Q11",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 6x−9y=30 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "2x−3y=10؛ (2,-3,10)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 2x−3y=10."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 2,
+      "standard": [
+        2,
+        -3,
+        10
+      ]
+    },
+    {
+      "id": "Q12",
+      "sourceElementId": "G11-008-T2-Q12",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم y=4x+9.",
+      "answer": "(-9/4,0)؛ (0,9)",
+      "steps": [
+        "ضع y=0: x=-9/4.",
+        "ضع x=0: y=9.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        4,
+        -1,
+        -9
+      ],
+      "nativeVisual": 2
+    },
+    {
+      "id": "Q13",
+      "sourceElementId": "G11-008-T2-Q13",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم y=3x−12.",
+      "answer": "(4,0)؛ (0,-12)",
+      "steps": [
+        "ضع y=0: x=4.",
+        "ضع x=0: y=-12.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        3,
+        -1,
+        12
+      ],
+      "nativeVisual": 3
+    },
+    {
+      "id": "Q14",
+      "sourceElementId": "G11-008-T2-Q14",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم 3x+4y=24.",
+      "answer": "(8,0)؛ (0,6)",
+      "steps": [
+        "ضع y=0: x=8.",
+        "ضع x=0: y=6.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        3,
+        4,
+        24
+      ],
+      "nativeVisual": 4
+    },
+    {
+      "id": "Q15",
+      "sourceElementId": "G11-008-T2-Q15",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم 5x−3y−7=13.",
+      "answer": "(4,0)؛ (0,-20/3)",
+      "steps": [
+        "ضع y=0: x=4.",
+        "ضع x=0: y=-20/3.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        5,
+        -3,
+        20
+      ],
+      "nativeVisual": 5
+    },
+    {
+      "id": "Q16",
+      "sourceElementId": "G11-008-T2-Q16",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل 4y−5x=24 دالة خطية؟ علّل.",
+      "answer": "نعم",
+      "steps": [
+        "المعادلة خطية وy له معامل غير صفري."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 0
+    },
+    {
+      "id": "Q17",
+      "sourceElementId": "G11-008-T2-Q17",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل y=x²−7 دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "قوة x الثانية."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 1
+    },
+    {
+      "id": "Q18",
+      "sourceElementId": "G11-008-T2-Q18",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل h(x)=8 دالة خطية؟ علّل.",
+      "answer": "نعم",
+      "steps": [
+        "دالة ثابتة ميلها صفر."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 5
+    },
+    {
+      "id": "Q19",
+      "sourceElementId": "G11-008-T2-Q19",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل j(x)=3x²+2x+6 دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "حد تربيعي."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 1
+    },
+    {
+      "id": "Q20",
+      "sourceElementId": "G11-008-T2-Q20",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل g(x)=4+7/x دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "مقام متغير."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 2
+    },
+    {
+      "id": "Q21",
+      "sourceElementId": "G11-008-T2-Q21",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل f(x)=√(9−x) دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "جذر متغير."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 3
+    },
+    {
+      "id": "Q22",
+      "sourceElementId": "G11-008-T2-Q22",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل 3x+√y=10 دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "الجذر ليس حدًا خطيًا؛ حتى إذا عزل y فالناتج غير خطي."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 3
+    },
+    {
+      "id": "Q23",
+      "sourceElementId": "G11-008-T2-Q23",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل 1/x+1/y=2 دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "متغيرات في المقامات."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 2
+    },
+    {
+      "id": "Q24",
+      "sourceElementId": "G11-008-T2-Q24",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل f(x)=7x/6+5/4 دالة خطية؟ علّل.",
+      "answer": "نعم",
+      "steps": [
+        "صورة mx+b."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 0
+    },
+    {
+      "id": "Q25a",
+      "sourceElementId": "G11-008-T2-Q25a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "يتحرك قطار تجريبي وفق d(t)=12.4t m. ما المسافة في 20 ثانية؟",
+      "answer": "248 m",
+      "steps": [
+        "12.4×20=248."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 0
+    },
+    {
+      "id": "Q25b",
+      "sourceElementId": "G11-008-T2-Q25b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "قطار آخر d(t)=31.5t. أيهما أسرع؟ علّل.",
+      "answer": "الثاني؛ 31.5>12.4 m/s",
+      "steps": [
+        "قارن معاملي t، لا المسافتين عند زمنين مختلفين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 3
+    },
+    {
+      "id": "Q26",
+      "sourceElementId": "G11-008-T2-Q26",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب −8x−6y=36 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "4x+3y=-18؛ (4,3,-18)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 4x+3y=-18."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 2,
+      "standard": [
+        4,
+        3,
+        -18
+      ]
+    },
+    {
+      "id": "Q27",
+      "sourceElementId": "G11-008-T2-Q27",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 9x+4y+7=0 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "9x+4y=-7؛ (9,4,-7)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 9x+4y=-7."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 0,
+      "standard": [
+        9,
+        4,
+        -7
+      ]
+    },
+    {
+      "id": "Q28",
+      "sourceElementId": "G11-008-T2-Q28",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 12y−5x+4=15 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "5x−12y=-11؛ (5,-12,-11)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 5x−12y=-11."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 0,
+      "standard": [
+        5,
+        -12,
+        -11
+      ]
+    },
+    {
+      "id": "Q29",
+      "sourceElementId": "G11-008-T2-Q29",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب −8x−4y−10=18 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "2x+1y=-7؛ (2,1,-7)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 2x+1y=-7."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 2,
+      "standard": [
+        2,
+        1,
+        -7
+      ]
+    },
+    {
+      "id": "Q30",
+      "sourceElementId": "G11-008-T2-Q30",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 4y=12x−16 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "3x−1y=4؛ (3,-1,4)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 3x−1y=4."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 2,
+      "standard": [
+        3,
+        -1,
+        4
+      ]
+    },
+    {
+      "id": "Q31",
+      "sourceElementId": "G11-008-T2-Q31",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 3.2y=−12.8x بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "4x+1y=0؛ (4,1,0)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 4x+1y=0."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 3,
+      "standard": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "Q32",
+      "sourceElementId": "G11-008-T2-Q32",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب (3/5)y−(2/3)x+1/6=0 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "20x−18y=5؛ (20,-18,5)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 20x−18y=5."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 1,
+      "standard": [
+        20,
+        -18,
+        5
+      ]
+    },
+    {
+      "id": "Q33",
+      "sourceElementId": "G11-008-T2-Q33",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب (5/6)y+x/4=3 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "3x+10y=36؛ (3,10,36)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 3x+10y=36."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 1,
+      "standard": [
+        3,
+        10,
+        36
+      ]
+    },
+    {
+      "id": "Q34",
+      "sourceElementId": "G11-008-T2-Q34",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب −0.12x=1.36y−2.80 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "3x+34y=70؛ (3,34,70)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 3x+34y=70."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 3,
+      "standard": [
+        3,
+        34,
+        70
+      ]
+    },
+    {
+      "id": "Q35",
+      "sourceElementId": "G11-008-T2-Q35",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم y=−6x−3.",
+      "answer": "(-1/2,0)؛ (0,-3)",
+      "steps": [
+        "ضع y=0: x=-1/2.",
+        "ضع x=0: y=-3.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        6,
+        1,
+        -3
+      ],
+      "nativeVisual": 6
+    },
+    {
+      "id": "Q36",
+      "sourceElementId": "G11-008-T2-Q36",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم 3y=12x−45.",
+      "answer": "(15/4,0)؛ (0,-15)",
+      "steps": [
+        "ضع y=0: x=15/4.",
+        "ضع x=0: y=-15.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        4,
+        -1,
+        15
+      ],
+      "nativeVisual": 7
+    },
+    {
+      "id": "Q37",
+      "sourceElementId": "G11-008-T2-Q37",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم −3y+5x=−45.",
+      "answer": "(-9,0)؛ (0,15)",
+      "steps": [
+        "ضع y=0: x=-9.",
+        "ضع x=0: y=15.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        5,
+        -3,
+        -45
+      ],
+      "nativeVisual": 8
+    },
+    {
+      "id": "Q38",
+      "sourceElementId": "G11-008-T2-Q38",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم -8x−5y=-40.",
+      "answer": "(5,0)؛ (0,8)",
+      "steps": [
+        "ضع y=0: x=5.",
+        "ضع x=0: y=8.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        -8,
+        -5,
+        -40
+      ],
+      "nativeVisual": 9
+    },
+    {
+      "id": "Q39",
+      "sourceElementId": "G11-008-T2-Q39",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم x/4−y/6=3.",
+      "answer": "(12,0)؛ (0,-18)",
+      "steps": [
+        "ضع y=0: x=12.",
+        "ضع x=0: y=-18.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 1,
+      "coefficients": [
+        3,
+        -2,
+        36
+      ],
+      "nativeVisual": 10
+    },
+    {
+      "id": "Q40",
+      "sourceElementId": "G11-008-T2-Q40",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم y/2−5x/12=6.",
+      "answer": "(-72/5,0)؛ (0,12)",
+      "steps": [
+        "ضع y=0: x=-72/5.",
+        "ضع x=0: y=12.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 1,
+      "coefficients": [
+        -5,
+        6,
+        72
+      ],
+      "nativeVisual": 11
+    },
+    {
+      "id": "Q41a",
+      "sourceElementId": "G11-008-T2-Q41a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "عمولة 2 AED لكل اشتراك من النوع x و1.5 AED للنوع y، والهدف 480 AED. اكتب معادلة الهدف.",
+      "answer": "2x+1.5y=480؛ 4x+3y=960",
+      "steps": [
+        "اجمع العمولة من النوعين ثم اضرب في 2."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 4,
+      "nativeVisual": 12
+    },
+    {
+      "id": "Q41b",
+      "sourceElementId": "G11-008-T2-Q41b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمثيل نموذج وتحديد داليته",
+      "prompt": "ارسم معادلة العمولة السابقة. هل تمثل y دالة في x؟",
+      "answer": "نعم؛ y=320−4x/3. في السياق المجال مقيد بالأعداد الصحيحة الملائمة.",
+      "steps": [
+        "لكل x ملائم مخرج واحد؛ لا نعتبر القيم السالبة اشتراكات."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 12
+    },
+    {
+      "id": "Q41c",
+      "sourceElementId": "G11-008-T2-Q41c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "هل تحقق 90 اشتراكًا من x و180 من y هدف 480 AED؟",
+      "answer": "لا؛ 450 AED",
+      "steps": [
+        "2×90+1.5×180=450<480."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 5
+    },
+    {
+      "id": "Q42a",
+      "sourceElementId": "G11-008-T2-Q42a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "طول حيوان في نموذج L(m)=2.5+3m cm. أوجد طوله عند 7 أشهر.",
+      "answer": "23.5 cm",
+      "steps": [
+        "2.5+21=23.5."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 0
+    },
+    {
+      "id": "Q42b",
+      "sourceElementId": "G11-008-T2-Q42b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "متى يبلغ الطول 29.5 cm؟",
+      "answer": "9 أشهر",
+      "steps": [
+        "(29.5−2.5)/3=9."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 2
+    },
+    {
+      "id": "Q43a",
+      "sourceElementId": "G11-008-T2-Q43a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "رسم دخول 9 AED ووقوف 4 AED، وطعام x AED، وكل لعبة 4 AED. اكتب تكلفة زيارة فيها y ألعاب.",
+      "answer": "C=13+x+4y",
+      "steps": [
+        "الثابت 9+4؛ أضف الطعام والألعاب."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 6
+    },
+    {
+      "id": "Q43b",
+      "sourceElementId": "G11-008-T2-Q43b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 85,
+          "printedPage": 284,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 94,
+          "printedPage": 72,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "ما التكلفة إذا كان الطعام 7 AED وعدد الألعاب 5؟",
+      "answer": "40 AED",
+      "steps": [
+        "13+7+4×5=40."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 7
+    },
+    {
+      "id": "Q44",
+      "sourceElementId": "G11-008-T2-Q44",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب (x+7)/4=−3y+5 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "1x+12y=13؛ (1,12,13)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 1x+12y=13."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 1,
+      "standard": [
+        1,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "Q45",
+      "sourceElementId": "G11-008-T2-Q45",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب (5x−2)/6=7y−9 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "5x−42y=-52؛ (5,-42,-52)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 5x−42y=-52."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 1,
+      "standard": [
+        5,
+        -42,
+        -52
+      ]
+    },
+    {
+      "id": "Q46",
+      "sourceElementId": "G11-008-T2-Q46",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب (−3x−9)/4=−10y+15 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "3x−40y=-69؛ (3,-40,-69)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 3x−40y=-69."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 1,
+      "standard": [
+        3,
+        -40,
+        -69
+      ]
+    },
+    {
+      "id": "Q47",
+      "sourceElementId": "G11-008-T2-Q47",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم (5x+7)/4=3y−12.",
+      "answer": "(-11,0)؛ (0,55/12)",
+      "steps": [
+        "ضع y=0: x=-11.",
+        "ضع x=0: y=55/12.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 1,
+      "coefficients": [
+        5,
+        -12,
+        -55
+      ],
+      "nativeVisual": 13
+    },
+    {
+      "id": "Q48",
+      "sourceElementId": "G11-008-T2-Q48",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم (−9x+15)/3=15y+25.",
+      "answer": "(-20/3,0)؛ (0,-4/3)",
+      "steps": [
+        "ضع y=0: x=-20/3.",
+        "ضع x=0: y=-4/3.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 1,
+      "coefficients": [
+        -9,
+        -45,
+        60
+      ],
+      "nativeVisual": 14
+    },
+    {
+      "id": "Q49",
+      "sourceElementId": "G11-008-T2-Q49",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم (5x+6)/2=(4y+6)/5.",
+      "answer": "(-18/25,0)؛ (0,9/4)",
+      "steps": [
+        "ضع y=0: x=-18/25.",
+        "ضع x=0: y=9/4.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 1,
+      "coefficients": [
+        25,
+        -8,
+        -18
+      ],
+      "nativeVisual": 15
+    },
+    {
+      "id": "Q50a",
+      "sourceElementId": "G11-008-T2-Q50a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "بدأ نادٍ بإنفاق 12 AED على مستلزمات، ويبيع الكوب بـ3 AED. اكتب صافي العائد بعد x أكواب.",
+      "answer": "R(x)=3x−12",
+      "steps": [
+        "الإيراد 3x؛ اطرح التكلفة الثابتة."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 8
+    },
+    {
+      "id": "Q50b",
+      "sourceElementId": "G11-008-T2-Q50b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمثيل دالة خطية سياقية",
+      "prompt": "مثّل نموذج عائد النادي السابق وفسّر المقطعين.",
+      "answer": "(0,−12)، (4,0)",
+      "steps": [
+        "الخسارة قبل المبيعات 12؛ التعادل بعد 4 أكواب."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 16
+    },
+    {
+      "id": "Q50c",
+      "sourceElementId": "G11-008-T2-Q50c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "احسب صافي العائد عند 24 كوبًا.",
+      "answer": "60 AED",
+      "steps": [
+        "3×24−12=60."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 0
+    },
+    {
+      "id": "Q50d",
+      "sourceElementId": "G11-008-T2-Q50d",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "كم كوبًا يلزم لصافي عائد 108 AED؟",
+      "answer": "40 كوبًا",
+      "steps": [
+        "3x−12=108؛ x=40."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 2
+    },
+    {
+      "id": "Q51a",
+      "sourceElementId": "G11-008-T2-Q51a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمثيل ثلاث دوال خطية",
+      "prompt": "ارسم في رسوم منفصلة f(x)=−3x+6، g(x)=5، h(x)=x/2+4.",
+      "answer": "الأولى تناقصية؛ الثانية أفقية؛ الثالثة تزايدية.",
+      "steps": [
+        "اختر نقطتين لكل مستقيم؛ للمستقيم الثابت المخرج 5 لكل x."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 17,
+      "nativeVisuals": [
+        17,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "Q51b",
+      "sourceElementId": "G11-008-T2-Q51b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تصنيف الدوال الخطية",
+      "prompt": "صنّف f,g,h السابقة من حيث الواحد لواحد والشمول في ℝ.",
+      "answer": "f وh: كلاهما؛ g: لا واحد منهما.",
+      "steps": [
+        "الميل غير الصفري يعطي معكوسًا على ℝ؛ الثابت مداه {5}."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_properties",
+      "variantMode": 0,
+      "nativeVisual": 18
+    },
+    {
+      "id": "Q51c",
+      "sourceElementId": "G11-008-T2-Q51c",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تعميم خصائص الدوال الخطية",
+      "prompt": "هل كل دالة خطية واحد لواحد وشاملة ℝ؟",
+      "answer": "لا؛ الدالة الثابتة مثال مضاد.",
+      "steps": [
+        "عندما m≠0 تتحقق الخاصيتان؛ عندما m=0 لا تتحققان على ℝ."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_properties",
+      "variantMode": 1
+    },
+    {
+      "id": "Q52",
+      "sourceElementId": "G11-008-T2-Q52",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "استنتاج معادلة من المقطعين",
+      "prompt": "اكتب دالة خطية ذات مقطعين (a,0) و(0,b) حيث a≠0.",
+      "answer": "y=b−(b/a)x",
+      "steps": [
+        "الميل (0−b)/(a−0)=−b/a؛ المقطع b. إذا a=0 وb≠0 فلا توجد دالة من هذا النوع، وإذا كلاهما صفر فالميل غير محدد من نقطة واحدة."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q53",
+      "sourceElementId": "G11-008-T2-Q53",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إنشاء مثال مفتوح",
+      "prompt": "اكتب معادلة مستقيم له مقطع x يساوي 4.",
+      "answer": "مثال y=2x−8",
+      "steps": [
+        "تحقق عند x=4 أن y=0؛ توجد اختيارات كثيرة للميل غير الصفري."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q54",
+      "sourceElementId": "G11-008-T2-Q54",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تمييز المستقيم الرأسي",
+      "prompt": "هل x=a حيث a ثابت دالة في x؟ هل يمثل معادلة خطية؟",
+      "answer": "معادلة خطية لكنها ليست دالة y في x.",
+      "steps": [
+        "كل قيمة y عند x=a ممكنة؛ يفشل اختبار الخط الرأسي."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_properties",
+      "variantMode": 2
+    },
+    {
+      "id": "Q55",
+      "sourceElementId": "G11-008-T2-Q55",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "مقارنة تمثيلات وتبرير",
+      "prompt": "أربع بطاقات: y=3x+2؛ جدول (0,6),(1,3),(2,0),(3,−3)؛ الرسم المرفق y=x+2؛ y=3xy. أيها مختلف؟",
+      "answer": "y=3xy؛ حاصل ضرب متغيرين، لا معادلة خطية.",
+      "steps": [
+        "الثلاثة الأولى تمثل مستقيمًا واحدًا في كل بطاقة. الرابعة تعطي y(1−3x)=0، أي y=0 أو x=1/3؛ اتحاد مستقيمين لا معادلة خطية واحدة."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisual": 19,
+      "nativeVisuals": [
+        19,
+        30
+      ]
+    },
+    {
+      "id": "Q56a",
+      "sourceElementId": "G11-008-T2-Q56a",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تقييم خطية علاقة سياقية",
+      "prompt": "هل ربح العامل بدلالة الساعات علاقة خطية دائمًا؟",
+      "answer": "فقط إذا كان الأجر لكل ساعة ثابتًا وأي مبلغ ابتدائي ثابتًا.",
+      "steps": [
+        "الأجر الإضافي المتغير قد يجعل النموذج غير خطي."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q56b",
+      "sourceElementId": "G11-008-T2-Q56b",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 86,
+          "printedPage": 285,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 95,
+          "printedPage": 73,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "إنشاء نموذج سياقي",
+      "prompt": "اذكر موقفًا يوميًا آخر لعلاقة خطية.",
+      "answer": "أجرة ثابتة 8 AED ثم 2 AED لكل km، C(d)=8+2d.",
+      "steps": [
+        "الثابت ومعدل التغير ثابتان في مجال النموذج."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q57",
+      "sourceElementId": "G11-008-T2-Q57",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "تدريب انتقالي: متوسط تكلفة",
+      "prompt": "اشترى شخص n>0 وحدات بتكلفة 18n−3 AED؛ ما تكلفة الوحدة في المتوسط؟",
+      "answer": "(18n−3)/n",
+      "steps": [
+        "قسّم الإجمالي على n."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q58",
+      "sourceElementId": "G11-008-T2-Q58",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "تدريب انتقالي: قيمة مطلقة",
+      "prompt": "حل |8−2x|=16.",
+      "answer": "x=−4 أو 12",
+      "steps": [
+        "8−2x=16 أو −16."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q59",
+      "sourceElementId": "G11-008-T2-Q59",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "تدريب انتقالي: أعداد صحيحة متتالية",
+      "prompt": "إذا a<b<c<d أعداد صحيحة متتالية، فكم يزيد c+d على a+b؟",
+      "answer": "4",
+      "steps": [
+        "b=a+1، c=a+2، d=a+3؛ الفرق 4."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q60",
+      "sourceElementId": "G11-008-T2-Q60",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "standardized_transfer",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "أي الدوال الآتية خطية: x²، √(x−1)، √(16−x²)، 3/x، 5x؟",
+      "answer": "f(x)=5x",
+      "steps": [
+        "فقط 5x لها صورة mx+b."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q61",
+      "sourceElementId": "G11-008-T2-Q61",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "مخطط اقتران: (7,2)،(−5,3)،(−5,8)،(−2,3). أوجد المجال والمدى وصنف.",
+      "answer": "D={−5,−2,7}؛ R={2,3,8}؛ ليست دالة.",
+      "steps": [
+        "المدخل −5 له مخرجان."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        31
+      ]
+    },
+    {
+      "id": "Q62",
+      "sourceElementId": "G11-008-T2-Q62",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "نقاط (−3,2),(1,5),(2,2),(4,1). أوجد المجال والمدى وصنف في ℝ.",
+      "answer": "D={−3,1,2,4}؛ R={1,2,5}؛ دالة لا واحد لواحد ولا شاملة ℝ.",
+      "steps": [
+        "كل مدخل له مخرج وحيد؛ 2 يتكرر."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        32
+      ]
+    },
+    {
+      "id": "Q63",
+      "sourceElementId": "G11-008-T2-Q63",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "جدول (−5,−3),(−2,1),(−2,1),(6,8). أوجد المجال والمدى وصنف في ℝ.",
+      "answer": "D={−5,−2,6}؛ R={−3,1,8}؛ دالة واحد لواحد غير شاملة ℝ.",
+      "steps": [
+        "تكرار الزوج نفسه لا ينقض تعريف الدالة."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null,
+      "nativeVisuals": [
+        33
+      ]
+    },
+    {
+      "id": "Q64",
+      "sourceElementId": "G11-008-T2-Q64",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "سعر اسمي 750 AED بهامش 280 AED. اكتب متباينة القيمة المطلقة وحلها.",
+      "answer": "|p−750|≤280؛ [470,1030]",
+      "steps": [
+        "اطرح وأضف الهامش."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q65",
+      "sourceElementId": "G11-008-T2-Q65",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "(6a−3c)/(2ab) عند a=−4,b=3,c=2",
+      "answer": "5/4",
+      "steps": [
+        "−30/−24=5/4."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q66",
+      "sourceElementId": "G11-008-T2-Q66",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "(a+7b)/(4bc) للقيم السابقة",
+      "answer": "17/24",
+      "steps": [
+        "(−4+21)/(4×3×2)."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q67",
+      "sourceElementId": "G11-008-T2-Q67",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "(b−c)/(a+c) للقيم السابقة",
+      "answer": "−1/2",
+      "steps": [
+        "(3−2)/(−4+2)."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q68",
+      "sourceElementId": "G11-008-T2-Q68",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "بيتزا بثلاثة أحجام وأربعة أنواع إضافات؛ اختر حجمًا ونوعًا.",
+      "answer": "12",
+      "steps": [
+        "3×4."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q69",
+      "sourceElementId": "G11-008-T2-Q69",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (15−(9))/(5−(-1)).",
+      "answer": "1",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q70",
+      "sourceElementId": "G11-008-T2-Q70",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (6−(11))/(-4−(-8)).",
+      "answer": "-5/4",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q71",
+      "sourceElementId": "G11-008-T2-Q71",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (-3−(9))/(4−(-5)).",
+      "answer": "-4/3",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q72",
+      "sourceElementId": "G11-008-T2-Q72",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (-3−(-8))/(-2−(-9)).",
+      "answer": "5/7",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q73",
+      "sourceElementId": "G11-008-T2-Q73",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (-8−(-14))/(-4−(8)).",
+      "answer": "-1/2",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q74",
+      "sourceElementId": "G11-008-T2-Q74",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (-2−(9))/(8−(-3)).",
+      "answer": "-1",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q75",
+      "sourceElementId": "G11-008-T2-Q75",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (-15−(-5))/(-7−(-3)).",
+      "answer": "5/2",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "Q76",
+      "sourceElementId": "G11-008-T2-Q76",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 87,
+          "printedPage": 286,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 96,
+          "printedPage": 74,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "cumulative_review",
+      "expectedMathematics": "مراجعة سابقة",
+      "prompt": "أوجد (7−(4))/(3−(7)).",
+      "answer": "-3/4",
+      "steps": [
+        "احسب الفرقين أولًا ثم اختزل."
+      ],
+      "assessmentRoute": "PREREQUISITE_REVIEW_ONLY",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "LAB1",
+      "sourceElementId": "G11-008-T2-LAB1",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "جذر المعادلة وصفر الدالة",
+      "prompt": "استعمل 0=5x+15 وf(x)=5x+15 للتمييز بين الجذر والحل والصفر.",
+      "answer": "x=−3 جذر وحل للمعادلة وصفر للدالة.",
+      "steps": [
+        "5x=−15؛ عوض −3 في الدالة."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_zero",
+      "variantMode": 0
+    },
+    {
+      "id": "LAB2",
+      "sourceElementId": "G11-008-T2-LAB2",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "تفسير الصفر هندسيًا",
+      "prompt": "اربط حلول المعادلة f(x)=0 بمحور x.",
+      "answer": "الحلول إحداثيات x لنقاط تقاطع الرسم مع المحور الأفقي.",
+      "steps": [
+        "على المحور x يكون y=0."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "LAB3",
+      "sourceElementId": "G11-008-T2-LAB3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "جذر المعادلة وصفر الدالة",
+      "prompt": "في الرسم المرفق x+3y=−6؛ هل −6 و−2 كلاهما صفر للدالة؟",
+      "answer": "خطأ؛ الصفر −6 فقط.",
+      "steps": [
+        "عند x=−6 يكون y=0؛ −2 مقطع y."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_zero",
+      "variantMode": 1,
+      "nativeVisual": 21
+    },
+    {
+      "id": "LAB4",
+      "sourceElementId": "G11-008-T2-LAB4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "جذر المعادلة وصفر الدالة",
+      "prompt": "هل −2.5 جذر 4x+10=0؟",
+      "answer": "صحيح",
+      "steps": [
+        "4(−2.5)+10=0."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_zero",
+      "variantMode": 1
+    },
+    {
+      "id": "LAB5",
+      "sourceElementId": "G11-008-T2-LAB5",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "جذر المعادلة وصفر الدالة",
+      "prompt": "هل f(0) هو صفر الدالة f(x)=−3x/4+9؟",
+      "answer": "خطأ؛ f(0)=9، والصفر x=12.",
+      "steps": [
+        "الصفر قيمة المدخل التي تجعل المخرج صفرًا."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_zero",
+      "variantMode": 1
+    },
+    {
+      "id": "LAB6",
+      "sourceElementId": "G11-008-T2-LAB6",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "lesson_assessment",
+      "expectedMathematics": "جذر المعادلة وصفر الدالة",
+      "prompt": "مثّل R(x)=3x−120 لمشروع بيع؛ أوجد صفرها وفسّره واربطه بجذر 3x−120=0.",
+      "answer": "40 وحدة؛ نقطة التعادل.",
+      "steps": [
+        "3x=120؛ x=40؛ الصافي صفر."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_zero",
+      "variantMode": 2,
+      "nativeVisual": 22
+    }
+  ],
+  "guidedExamples": [
+    {
+      "id": "EX1A",
+      "sourceElementId": "G11-008-T2-EX1A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 82,
+          "printedPage": 281,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 91,
+          "printedPage": 69,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل f(x)=9−2x/5 دالة خطية؟ علّل.",
+      "answer": "نعم",
+      "steps": [
+        "صورتها mx+b حيث m=−2/5 وb=9."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 0
+    },
+    {
+      "id": "EX1B",
+      "sourceElementId": "G11-008-T2-EX1B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 82,
+          "printedPage": 281,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 91,
+          "printedPage": 69,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل f(x)=7/x دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "x في المقام، وليست mx+b."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 2
+    },
+    {
+      "id": "EX1C",
+      "sourceElementId": "G11-008-T2-EX1C",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 82,
+          "printedPage": 281,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 91,
+          "printedPage": 69,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل g(x,y)=4xy−3 دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "حاصل ضرب متغيرين لا يمثل معادلة خطية في x,y."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 4
+    },
+    {
+      "id": "G1A",
+      "sourceElementId": "G11-008-T2-G1A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 82,
+          "printedPage": 281,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 91,
+          "printedPage": 69,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل f(x)=8/(x+3) دالة خطية؟ علّل.",
+      "answer": "لا",
+      "steps": [
+        "المقام يحتوي متغيرًا."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 2
+    },
+    {
+      "id": "G1B",
+      "sourceElementId": "G11-008-T2-G1B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 82,
+          "printedPage": 281,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 91,
+          "printedPage": 69,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تمييز الدالة الخطية",
+      "prompt": "هل g(x)=−5x/3+2/7 دالة خطية؟ علّل.",
+      "answer": "نعم",
+      "steps": [
+        "الميل والمقطع ثابتان."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_classify",
+      "variantMode": 0
+    },
+    {
+      "id": "EX2A",
+      "sourceElementId": "G11-008-T2-EX2A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 83,
+          "printedPage": 282,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 92,
+          "printedPage": 70,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "نبتة في نموذج قصير المدى L(t)=4.5t+3 cm. أوجد طولها بعد 4 أيام.",
+      "answer": "21 cm",
+      "steps": [
+        "L(4)=4.5×4+3=21."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 0
+    },
+    {
+      "id": "EX2B",
+      "sourceElementId": "G11-008-T2-EX2B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 83,
+          "printedPage": 282,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 92,
+          "printedPage": 70,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "كم مثلًا من طولها الابتدائي يبلغ طول النبتة بعد 4 أيام؟",
+      "answer": "7 أمثال",
+      "steps": [
+        "L(0)=3؛ 21÷3=7."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 1
+    },
+    {
+      "id": "G2A",
+      "sourceElementId": "G11-008-T2-G2A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 83,
+          "printedPage": 282,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 92,
+          "printedPage": 70,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "نمذجة دالة خطية وتفسيرها",
+      "prompt": "في النموذج نفسه، متى يبلغ الطول 39 cm؟",
+      "answer": "8 أيام",
+      "steps": [
+        "4.5t+3=39؛ t=36/4.5=8."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_context",
+      "variantMode": 2
+    },
+    {
+      "id": "G2B",
+      "sourceElementId": "G11-008-T2-G2B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 83,
+          "printedPage": 282,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 92,
+          "printedPage": 70,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "تقييم صلاحية نموذج",
+      "prompt": "هل يصلح نموذج نمو النبتة السابق لأي عدد من الأيام؟ علّل.",
+      "answer": "لا يلزم؛ النمو الحقيقي يتغير مع الظروف والوقت.",
+      "steps": [
+        "النموذج تقريب محدود، لا قانون نمو مطلق."
+      ],
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED",
+      "digitalFamily": null,
+      "variantMode": null
+    },
+    {
+      "id": "EX3",
+      "sourceElementId": "G11-008-T2-EX3",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 83,
+          "printedPage": 282,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 92,
+          "printedPage": 70,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب −2x/7=3y−8 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "2x+21y=56؛ (2,21,56)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 2x+21y=56."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 1,
+      "standard": [
+        2,
+        21,
+        56
+      ]
+    },
+    {
+      "id": "G3A",
+      "sourceElementId": "G11-008-T2-G3A",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 83,
+          "printedPage": 282,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 92,
+          "printedPage": 70,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 3y=5x+4 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "5x−3y=-4؛ (5,-3,-4)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 5x−3y=-4."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 0,
+      "standard": [
+        5,
+        -3,
+        -4
+      ]
+    },
+    {
+      "id": "G3B",
+      "sourceElementId": "G11-008-T2-G3B",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 83,
+          "printedPage": 282,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 92,
+          "printedPage": 70,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "كتابة الصيغة القياسية",
+      "prompt": "اكتب 4x−8y−12=0 بالصورة Ax+By=C وحدد A,B,C.",
+      "answer": "1x−2y=3؛ (1,-2,3)",
+      "steps": [
+        "انقل حدود المتغيرات إلى الطرف الأيسر والثابت إلى الأيمن.",
+        "أزل المقامات إن وجدت، ثم اختزل العامل المشترك واضبط إشارة A: 1x−2y=3."
+      ],
+      "assessmentRoute": "EXACT_SOURCE_VARIANT_AUTHORED_PENDING_D",
+      "digitalFamily": "uae.g11.unified.u02.l02.standard_form",
+      "variantMode": 2,
+      "standard": [
+        1,
+        -2,
+        3
+      ]
+    },
+    {
+      "id": "EX4",
+      "sourceElementId": "G11-008-T2-EX4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم 3x−4y+12=0.",
+      "answer": "(-4,0)؛ (0,3)",
+      "steps": [
+        "ضع y=0: x=-4.",
+        "ضع x=0: y=3.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        3,
+        -4,
+        -12
+      ],
+      "nativeVisual": 0
+    },
+    {
+      "id": "G4",
+      "sourceElementId": "G11-008-T2-G4",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 84,
+          "printedPage": 283,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 93,
+          "printedPage": 71,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "حساب المقطعين وتمثيل المستقيم",
+      "prompt": "أوجد المقطعين ثم ارسم المستقيم 3x−5y+15=0.",
+      "answer": "(-5,0)؛ (0,3)",
+      "steps": [
+        "ضع y=0: x=-5.",
+        "ضع x=0: y=3.",
+        "صل بين النقطتين بامتداد في الاتجاهين."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "coefficients": [
+        3,
+        -5,
+        -15
+      ],
+      "nativeVisual": 1
+    },
+    {
+      "id": "LABEX",
+      "sourceElementId": "G11-008-T2-LABEX",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "جذر المعادلة وصفر الدالة",
+      "prompt": "أوجد جذر 0=6x−18 واربطه بصفر f(x)=6x−18.",
+      "answer": "x=3",
+      "steps": [
+        "6x=18؛ x=3.",
+        "f(3)=0؛ المقطع (3,0)."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.linear_zero",
+      "variantMode": 0,
+      "nativeVisual": 20
+    },
+    {
+      "id": "COOLDOWN",
+      "sourceElementId": "G11-008-T2-COOLDOWN",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "file": "02.pdf",
+          "physicalPage": 88,
+          "printedPage": 287,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "sourceLanguage": "ar"
+        },
+        {
+          "book": "G1",
+          "file": "العام01.pdf",
+          "physicalPage": 97,
+          "printedPage": 75,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "sourceLanguage": "ar"
+        }
+      ],
+      "elementCategory": "guided_example",
+      "expectedMathematics": "صيغة قياسية ومقطعان وصفر",
+      "prompt": "حوّل y=−2x+8 إلى الصيغة القياسية، ثم أوجد المقطعين والصفر.",
+      "answer": "2x+y=8؛ (4,0),(0,8)؛ الصفر 4",
+      "steps": [
+        "انقل −2x إلى اليسار.",
+        "ضع y=0 ثم x=0؛ عوض f(4)=0."
+      ],
+      "assessmentRoute": "HYBRID_EXACT_AND_TEACHER_REVIEW",
+      "digitalFamily": "uae.g11.unified.u02.l02.intercepts",
+      "variantMode": 0,
+      "nativeVisual": 26
+    }
+  ],
+  "sourceBodyPages": [
+    {
+      "book": "T2",
+      "physical": "82–88",
+      "printed": "281–287"
+    },
+    {
+      "book": "G1",
+      "physical": "91–97",
+      "printed": "69–75"
+    }
+  ],
+  "sourceElementDenominatorVerified": true,
+  "sourceReviewNotes": [
+    "All 14 physical pages of paired T2/G1 visually inspected; matching lesson and algebra lab. Original variants, same teaching functions. Review tasks retained separately from current mastery. No source artwork republished.",
+    "Restricted the current-lesson allowlist to linear source families; retained shared engine arithmetic rather than allowing all modes of an earlier nonlinear evaluation family. Added separate graphs for the three-function comparison and actual prior-review visual forms; corrected factorization in the odd-card explanation."
+  ],
+  "nativeWorkedExampleCount": 51,
+  "nativeVisualCount": 34,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "canonicalBodySha256": "045d491b14ea72d84ad250d31803dc58468515c7997fdac933999d4f7ee0a82d"
+}

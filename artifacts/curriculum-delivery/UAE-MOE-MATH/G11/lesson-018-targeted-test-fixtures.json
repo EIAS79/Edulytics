@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-018",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:02",
+  "parameters": {
+    "a": 1,
+    "b": 2,
+    "m": 2,
+    "k": 3,
+    "c": 12,
+    "d": 4,
+    "mode": 0,
+    "flags": 0,
+    "x": 2,
+    "y": 2,
+    "u": 4,
+    "v": 2
+  },
+  "goldens": [
+    {
+      "family": "uae.g11.unified.u03.l02.linear_membership",
+      "overrides": {
+        "flags": 1
+      },
+      "answer": "0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.region_vertices",
+      "overrides": {
+        "mode": 1,
+        "flags": 2
+      },
+      "answer": "1,2,1;5,2,1;5,10/3,0;1,6,0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.region_classification",
+      "overrides": {
+        "mode": 4,
+        "flags": 1
+      },
+      "answer": "0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.mixed_membership",
+      "overrides": {
+        "x": -1,
+        "y": 2,
+        "flags": 2
+      },
+      "answer": "0,1,0"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.lattice_count",
+      "overrides": {
+        "flags": 2
+      },
+      "answer": "16"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.polygon_area",
+      "overrides": {
+        "mode": 2
+      },
+      "answer": "183"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.context_extrema",
+      "overrides": {},
+      "answer": "1600,2860"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.context_extrema",
+      "overrides": {
+        "mode": 2
+      },
+      "answer": "4000/3"
+    }
+  ],
+  "visualAlignment": [
+    {
+      "sourceItem": "GT-Q18",
+      "vertices": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sourceItem": "GT-G4B",
+      "vertices": [
+        [
+          14,
+          -9
+        ],
+        [
+          1.3333333333333333,
+          3.6666666666666665
+        ],
+        [
+          -2.2857142857142856,
+          1.8571428571428572
+        ]
+      ]
+    },
+    {
+      "sourceItem": "GT-Q45",
+      "vertices": [
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          -4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "area": "61/2"
+    },
+    {
+      "sourceItem": "GT-Q47",
+      "vertices": [
+        [
+          -2,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "latticeCount": 21
+    },
+    {
+      "sourceItem": "GT-Q36",
+      "floorEndpoint": [
+        9,
+        5
+      ],
+      "region": "empty"
+    }
+  ],
+  "negativeAndBoundaryCases": [
+    "duplicate vertices",
+    "zero denominator",
+    "incorrect strict inclusion",
+    "negative floor",
+    "parallel disjoint",
+    "one point",
+    "integer grid count on boundary",
+    "irregular polygon",
+    "financial minimum threshold",
+    "Arabic/WesternDigits",
+    "NoAnswerLeak",
+    "WrongPathway",
+    "EnglishFallbackRejected",
+    "ExactSourceLessonIdentity"
+  ],
+  "fixedSeed": [
+    20261130,
+    20261131,
+    20261132,
+    20261133
+  ],
+  "testsRun": "WRITTEN_NOT_RUN"
+}

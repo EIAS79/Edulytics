@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-036",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:04",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 37,
+  "nextEligibleLessonOrdinal": 37,
+  "sourceCounts": {
+    "numberedBodyLocations": 194,
+    "labNumberedLocations": 0,
+    "midpointReviewLocations": 0,
+    "instructionalLocations": 52,
+    "sharedGroups": 124,
+    "nativeVisualEntries": 7,
+    "sourceLearningActions": 272,
+    "printedMultipartChildren": 46,
+    "visualFunctions": 10
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "913f80de172f0bb1694a94380743cdf136f7f26c",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l04-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "e485148ef3952e0248620ee131614ba0a029e1da60afcfe3521d67ef19c71e84",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-036-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-036-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-036-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PowerRadical.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalExponentTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-036-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-036-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-036-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-036-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-036-EDITION-COMPARE",
+      "reason": "Two visible editions share matching exercise functions; no pixel-identity claim.",
+      "status": "VISIBLE_EDITION_SCOPE_REVIEWED",
+      "alternative": "Separate source locators, shared original equivalents."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent measured source coverage",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-02T03:27:18.276822+00:00",
+    "endUtc": "2026-12-02T03:27:18.448188+00:00",
+    "timingNote": "Local integration interval only; full elapsed time not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalExponentTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "scope": "D.4 shared Rich V2 strict worked-example validation; PREPARED_NOT_APPLIED",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "previousRun": 48173572949,
+    "repairedExamples": 124,
+    "reusedPrior": 38,
+    "newDerivations": 86,
+    "nativeWorkedExamplesChecked": 124,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "previousCanonicalBodySha256": "fb2f419dd5af66e4027bfee4aab20d401e8a9365062bac60b5e123c77eef8347",
+    "canonicalBodySha256": "e485148ef3952e0248620ee131614ba0a029e1da60afcfe3521d67ef19c71e84",
+    "hashAlgorithm": "SHA256 UTF-8 compact JSON.stringify(native.Lessons[0])",
+    "sourceDenominatorChanged": false
+  }
+}

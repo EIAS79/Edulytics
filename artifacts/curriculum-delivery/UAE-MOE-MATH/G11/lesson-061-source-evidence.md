@@ -1,0 +1,9 @@
+# G11-061 source evidence
+
+Direct local visual review G3 PDF148–156 and G5 PDF59–67: graph-translation lab activities, E1–4, G1–4, Q1–85, and G3/G5 study guide E11 Q53–58 and test Q23–25. The two Q79 penalty variants are recorded independently. Reused Grade 10 Arabic explanation and 059/060 native graph and bounded contracts; added exact structured degree/profile, extremum, equivalence, budget, fourth-power and temporal-response modes within shared engine. Independent Stage D verification remains pending; no runtime tests or CI.
+
+{"primaryBooksConfirmed": 9, "primaryBodySources": 1, "supplementaryBodySources": 1, "sourceParentLocationsRecorded": 226, "sourceLearningActionsRecorded": 410, "candidateExactCompanionActions": 244, "explicitTeacherReviewActions": 166, "nativeWorkedExamples": 117, "nativeVisualEntries": 86, "instructionalConceptCrosswalkEntries": 16, "originalCooldownItems": 3}. Canonical SHA256 05949ed40dcbcb55c9e3b4867891f1a3df2a54847fa36b811fa60421f62614cb. Status READY_FOR_STAGE_D. B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow. Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage. Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.
+
+## D.4 consolidated derivation remediation
+
+18 explicit mathematical derivations synchronized across native, canonical and draft content; canonical SHA256 5c0451198102774a5bf31987d55fb78db16cb94c8c128a7978f33905922e0cbb. 4 plotted coordinate-series comparisons. Patch blob 0df0af197a91439a6d78d7e266310066df09b748. Source counts and denominator unchanged; runtime impact retest required. No D acceptance or release.

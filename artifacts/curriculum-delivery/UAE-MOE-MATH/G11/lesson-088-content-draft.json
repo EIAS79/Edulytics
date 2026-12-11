@@ -1,0 +1,4284 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:07",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 51,
+      "count": 10,
+      "printedStart": 378,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-088",
+  "title": "الدوران المحوري للقطوع المخروطية",
+  "sections": [
+    {
+      "title": "الدوران المحوري",
+      "explanation": "تغيير المحاور حول الأصل يحفظ النقاط والمسافات لكنه يغير إحداثياتها. الحد المختلط xy قد ينتج من عدم محاذاة المحاور الأصلية لمحاور القطع.",
+      "example": "عند 90°: x=−y′، y=x′."
+    },
+    {
+      "title": "التحويل العكسي",
+      "explanation": "المصفوفة المتعامدة معكوسها منقولها. لتحويل المعادلة من المحاور المدورة إلى الأصلية استعمل التحويل العكسي.",
+      "example": "عند 45°: x′=(x+y)/√2؛ y′=(y−x)/√2."
+    },
+    {
+      "title": "حذف الحد المختلط",
+      "explanation": "بعد التعويض يكون معامل x′y′ هو Bcos2θ+(C−A)sin2θ. اختر θ ليكون صفراً.",
+      "example": "A=8,B=12,C=3 ⇒ cot2θ=5/12."
+    },
+    {
+      "title": "نصف الزاوية",
+      "explanation": "حدد الربع من إشارة sin2θ وcos2θ، ثم استعمل علاقات نصف الزاوية. يمكن اختيار محور رئيسي مكافئ يختلف 90°.",
+      "example": "cos2θ=5/13 ⇒ cosθ=3/√13 وsinθ=2/√13 في الربع الأول."
+    },
+    {
+      "title": "الصيغة القياسية",
+      "explanation": "بعد إزالة الحد المختلط أكمل المربعين، وحدد النوع واتجاهه في المحاور المدورة.",
+      "example": "x²+2xy+y²−x+y=0 يتحول عند 45° إلى 2x′²+√2y′=0."
+    },
+    {
+      "title": "الرسم بعد الدوران",
+      "explanation": "حول الرأس أو المركز والرؤوس والبؤر والنقاط المميزة من x′y′ إلى xy. ارسم المحاور المساعدة.",
+      "example": "(2,0) عند 30° تصبح (√3,1)."
+    },
+    {
+      "title": "حل العلاقة بالنسبة إلى y",
+      "explanation": "إذا C≠0 في المعادلة العامة، تعامل مع y باعتباره متغير المعادلة التربيعية. ارسم الفرعين مع مجال الجذر.",
+      "example": "x²+y²=4 ⇒ y=±√(4−x²)."
+    },
+    {
+      "title": "الأنظمة والحدود",
+      "explanation": "في نظام منحنيين ابحث عن نقاط التقاطع ثم تحقق جبرياً. في المتباينات ظلل التقاطع، وراع أن القطع المنحل قد يكون نقطة أو مستقيمين.",
+      "example": "x²=0 مستقيم مضاعف."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 52,
+      "printedPage": 379,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (5)x²+(4)xy+(8)y²+(-20)=0 بدلالة المحاور المدورة x′,y′ عند θ=45° ثم حدد النوع.",
+      "answer": "(17/2)x′²+(3)x′y′+(9/2)y′²+(-20)=0؛ قطع ناقص",
+      "steps": [
+        "x=x′(1/2×√2)−y′(1/2×√2)؛ y=x′(1/2×√2)+y′(1/2×√2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(17/2)x′²+(3)x′y′+(9/2)y′²+(-20)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1",
+      "physicalPage": 52,
+      "printedPage": 379,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (6)x²+(3)xy+(2)y²+(-18)=0 بدلالة المحاور المدورة x′,y′ عند θ=30° ثم حدد النوع.",
+      "answer": "(5+3/4×√3)x′²+(3/2−2×√3)x′y′+(3−3/4×√3)y′²+(-18)=0؛ قطع ناقص",
+      "steps": [
+        "x=x′(1/2×√3)−y′(1/2)؛ y=x′(1/2)+y′(1/2×√3).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(5+3/4×√3)x′²+(3/2−2×√3)x′y′+(3−3/4×√3)y′²+(-18)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 53,
+      "printedPage": 380,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (24)xy+(7)y²+(-144)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة arctan(4/3)؛ (x′−(0))²/9−(y′−(0))²/16=1؛ قطع زائد",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=arctan(4/3) يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(0))²/9−(y′−(0))²/16=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 53,
+      "printedPage": 380,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (1)x²+(2)xy+(1)y²+(2×√2)x+(−6×√2)y+(-14)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة 45°؛ (x′−(1))²=4(y′−(-2))؛ قطع مكافئ",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=45° يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(1))²=4(y′−(-2))."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 53,
+      "printedPage": 380,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (9)x²+(24)xy+(16)y²+(125)y+(25)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة arctan(4/3)؛ (x′−(-2))²=-3(y′−(1))؛ قطع مكافئ",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=arctan(4/3) يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(-2))²=-3(y′−(1))."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 54,
+      "printedPage": 381,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/25+(y′−(0))²/9=1. المحاور مدورة بزاوية 60°. اكتب المعادلة في xy.",
+      "answer": "(21)x²+(−8×√3)xy+(13)y²+(-225)=0",
+      "steps": [
+        "x′=(1/2)x+(1/2×√3)y؛ y′=−(1/2×√3)x+(1/2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(21)x²+(−8×√3)xy+(13)y²+(-225)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 54,
+      "printedPage": 381,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/16+(y′−(0))²/4=1. المحاور مدورة بزاوية 30°. اكتب المعادلة في xy.",
+      "answer": "(7)x²+(−6×√3)xy+(13)y²+(-64)=0",
+      "steps": [
+        "x′=(1/2×√3)x+(1/2)y؛ y′=−(1/2)x+(1/2×√3)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(7)x²+(−6×√3)xy+(13)y²+(-64)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(2))²=4(y′−(1)) في xy عندما θ=30°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع مكافئ؛ صورة (2,1) هي (-1/2+√3,1+1/2×√3)؛ (3)x²+(2×√3)xy+(1)y²+(8−8×√3)x+(-8−8×√3)y+(32)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع مكافئ؛ صورة (2,1) هي (-1/2+√3,1+1/2×√3)؛ (3)x²+(2×√3)xy+(1)y²+(8−8×√3)x+(-8−8×√3)y+(32)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4A",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9−(y′−(0))²/16=1 في xy عندما θ=60°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع زائد؛ صورة (0,0) هي (0,0)؛ (-11)x²+(50×√3)xy+(39)y²+(-576)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع زائد؛ صورة (0,0) هي (0,0)؛ (-11)x²+(50×√3)xy+(39)y²+(-576)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4B",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/16+(y′−(0))²/25=1 في xy عندما θ=30°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (91)x²+(18×√3)xy+(73)y²+(-1600)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (91)x²+(18×√3)xy+(73)y²+(-1600)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (2)x²+(6)xy+(3)y²+(-4)x+(-8)y+(-12)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((6)x+(-8))±√((12)x²+(-48)x+(208)))/(6)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (3)y²+[(6)x+(-8)]y+[(2)x²+(-4)x+(-12)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(6)x+(-8)]²−4(3)[(2)x²+(-4)x+(-12)]=(12)x²+(-48)x+(208).",
+        "طبق القانون العام: y=(−((6)x+(-8))±√((12)x²+(-48)x+(208)))/(6)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (3)x²+(-4)xy+(2)y²+(-6)x+(4)y+(-10)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((-4)x+(4))±√((-8)x²+(16)x+(96)))/(4)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (2)y²+[(-4)x+(4)]y+[(3)x²+(-6)x+(-10)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(-4)x+(4)]²−4(2)[(3)x²+(-6)x+(-10)]=(-8)x²+(16)x+(96).",
+        "طبق القانون العام: y=(−((-4)x+(4))±√((-8)x²+(16)x+(96)))/(4)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)x²+(-1)y²+(-16)=0 بدلالة المحاور المدورة x′,y′ عند θ=60° ثم حدد النوع.",
+      "answer": "(-1/2)x′²+(−√3)x′y′+(1/2)y′²+(-16)=0؛ قطع زائد",
+      "steps": [
+        "x=x′(1/2)−y′(1/2×√3)؛ y=x′(1/2×√3)+y′(1/2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(-1/2)x′²+(−√3)x′y′+(1/2)y′²+(-16)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)xy+(6)=0 بدلالة المحاور المدورة x′,y′ عند θ=45° ثم حدد النوع.",
+      "answer": "(1/2)x′²+(-1/2)y′²+(6)=0؛ قطع زائد",
+      "steps": [
+        "x=x′(1/2×√2)−y′(1/2×√2)؛ y=x′(1/2×√2)+y′(1/2×√2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(1/2)x′²+(-1/2)y′²+(6)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)x²+(-6)y=0 بدلالة المحاور المدورة x′,y′ عند θ=90° ثم حدد النوع.",
+      "answer": "(1)y′²+(-6)x′=0؛ قطع مكافئ",
+      "steps": [
+        "x=x′(0)−y′(1)؛ y=x′(1)+y′(0).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(1)y′²+(-6)x′=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (2)x²+(2)y²+(-18)=0 بدلالة المحاور المدورة x′,y′ عند θ=30° ثم حدد النوع.",
+      "answer": "(2)x′²+(2)y′²+(-18)=0؛ دائرة",
+      "steps": [
+        "x=x′(1/2×√3)−y′(1/2)؛ y=x′(1/2)+y′(1/2×√3).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(2)x′²+(2)y′²+(-18)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)y²+(6)x=0 بدلالة المحاور المدورة x′,y′ عند θ=30° ثم حدد النوع.",
+      "answer": "(1/4)x′²+(1/2×√3)x′y′+(3/4)y′²+(3×√3)x′+(-3)y′=0؛ قطع مكافئ",
+      "steps": [
+        "x=x′(1/2×√3)−y′(1/2)؛ y=x′(1/2)+y′(1/2×√3).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(1/4)x′²+(1/2×√3)x′y′+(3/4)y′²+(3×√3)x′+(-3)y′=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (3)x²+(7)y²+(-21)=0 بدلالة المحاور المدورة x′,y′ عند θ=30° ثم حدد النوع.",
+      "answer": "(4)x′²+(2×√3)x′y′+(6)y′²+(-21)=0؛ قطع ناقص",
+      "steps": [
+        "x=x′(1/2×√3)−y′(1/2)؛ y=x′(1/2)+y′(1/2×√3).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(4)x′²+(2×√3)x′y′+(6)y′²+(-21)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)x²+(1)y²+(-4)x+(-5)=0 بدلالة المحاور المدورة x′,y′ عند θ=45° ثم حدد النوع.",
+      "answer": "(1)x′²+(1)y′²+(−2×√2)x′+(2×√2)y′+(-5)=0؛ دائرة",
+      "steps": [
+        "x=x′(1/2×√2)−y′(1/2×√2)؛ y=x′(1/2×√2)+y′(1/2×√2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(1)x′²+(1)y′²+(−2×√2)x′+(2×√2)y′+(-5)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (16)x²+(-9)y²+(-144)=0 بدلالة المحاور المدورة x′,y′ عند θ=45° ثم حدد النوع.",
+      "answer": "(7/2)x′²+(-25)x′y′+(7/2)y′²+(-144)=0؛ قطع زائد",
+      "steps": [
+        "x=x′(1/2×√2)−y′(1/2×√2)؛ y=x′(1/2×√2)+y′(1/2×√2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(7/2)x′²+(-25)x′y′+(7/2)y′²+(-144)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (9)x²+(-16)y²+(-144)=0 بدلالة المحاور المدورة x′,y′ عند θ=90° ثم حدد النوع.",
+      "answer": "(-16)x′²+(9)y′²+(-144)=0؛ قطع زائد",
+      "steps": [
+        "x=x′(0)−y′(1)؛ y=x′(1)+y′(0).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(-16)x′²+(9)y′²+(-144)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (4)x²+(3)y²+(-24)=0 بدلالة المحاور المدورة x′,y′ عند θ=30° ثم حدد النوع.",
+      "answer": "(15/4)x′²+(−1/2×√3)x′y′+(13/4)y′²+(-24)=0؛ قطع ناقص",
+      "steps": [
+        "x=x′(1/2×√3)−y′(1/2)؛ y=x′(1/2)+y′(1/2×√3).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(15/4)x′²+(−1/2×√3)x′y′+(13/4)y′²+(-24)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (16)xy+(-64)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة 45°؛ (x′−(0))²/8−(y′−(0))²/8=1؛ قطع زائد",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=45° يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(0))²/8−(y′−(0))²/8=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (25)x²+(-14)xy+(25)y²+(-288)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة 45°؛ (x′−(0))²/16+(y′−(0))²/9=1؛ قطع ناقص",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=45° يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(0))²/16+(y′−(0))²/9=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (544)x²+(-216)xy+(481)y²+(-10000)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة arctan(4/3)؛ (x′−(0))²/25+(y′−(0))²/16=1؛ قطع ناقص",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=arctan(4/3) يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(0))²/25+(y′−(0))²/16=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (9)x²+(24)xy+(16)y²+(50)x+(-100)y+(-175)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة arctan(4/3)؛ (x′−(1))²=4(y′−(-2))؛ قطع مكافئ",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=arctan(4/3) يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(1))²=4(y′−(-2))."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (24)xy+(7)y²+(-24)x+(-62)y+(-89)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة arctan(4/3)؛ (x′−(2))²/9−(y′−(-1))²/16=1؛ قطع زائد",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=arctan(4/3) يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(2))²/9−(y′−(-1))²/16=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(2))²/9−(y′−(-3))²/4=1 في xy عندما θ=0°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع زائد؛ صورة (2,-3) هي (2,-3)؛ (4)x²+(-9)y²+(-16)x+(-54)y+(-101)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع زائد؛ صورة (2,-3) هي (2,-3)؛ (4)x²+(-9)y²+(-16)x+(-54)y+(-101)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (17)x²+(312)xy+(108)y²+(-900)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة arctan(4/3)؛ (x′−(0))²/4−(y′−(0))²/9=1؛ قطع زائد",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=arctan(4/3) يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(0))²/4−(y′−(0))²/9=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (481)x²+(-384)xy+(369)y²+(-2270)x+(1140)y+(-2900)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة arctan(4/3)؛ (x′−(1))²/25+(y′−(-2))²/9=1؛ قطع ناقص",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=arctan(4/3) يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(1))²/25+(y′−(-2))²/9=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/12+(y′−(0))²/4=1. المحاور مدورة بزاوية 45°. اكتب المعادلة في xy.",
+      "answer": "(8)x²+(-8)xy+(8)y²+(-48)=0",
+      "steps": [
+        "x′=(1/2×√2)x+(1/2×√2)y؛ y′=−(1/2×√2)x+(1/2×√2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(8)x²+(-8)xy+(8)y²+(-48)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/16−(y′−(0))²/64=1. المحاور مدورة بزاوية 45°. اكتب المعادلة في xy.",
+      "answer": "(24)x²+(80)xy+(24)y²+(-1024)=0",
+      "steps": [
+        "x′=(1/2×√2)x+(1/2×√2)y؛ y′=−(1/2×√2)x+(1/2×√2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(24)x²+(80)xy+(24)y²+(-1024)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/16−(y′−(0))²/25=1. المحاور مدورة بزاوية 60°. اكتب المعادلة في xy.",
+      "answer": "(-23)x²+(82×√3)xy+(59)y²+(-1600)=0",
+      "steps": [
+        "x′=(1/2)x+(1/2×√3)y؛ y′=−(1/2×√3)x+(1/2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(-23)x²+(82×√3)xy+(59)y²+(-1600)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²=6(y′−(0)). المحاور مدورة بزاوية 45°. اكتب المعادلة في xy.",
+      "answer": "(1)x²+(2)xy+(1)y²+(6×√2)x+(−6×√2)y=0",
+      "steps": [
+        "x′=(1/2×√2)x+(1/2×√2)y؛ y′=−(1/2×√2)x+(1/2×√2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(1)x²+(2)xy+(1)y²+(6×√2)x+(−6×√2)y=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/8+(y′−(0))²/32=1. المحاور مدورة بزاوية 30°. اكتب المعادلة في xy.",
+      "answer": "(26)x²+(12×√3)xy+(14)y²+(-256)=0",
+      "steps": [
+        "x′=(1/2×√3)x+(1/2)y؛ y′=−(1/2)x+(1/2×√3)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(26)x²+(12×√3)xy+(14)y²+(-256)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(1))²=-4(y′−(0)). المحاور مدورة بزاوية 30°. اكتب المعادلة في xy.",
+      "answer": "(3)x²+(2×√3)xy+(1)y²+(-8−4×√3)x+(-4+8×√3)y+(4)=0",
+      "steps": [
+        "x′=(1/2×√3)x+(1/2)y؛ y′=−(1/2)x+(1/2×√3)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(3)x²+(2×√3)xy+(1)y²+(-8−4×√3)x+(-4+8×√3)y+(4)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/36−(y′−(0))²/9=1. المحاور مدورة بزاوية 45°. اكتب المعادلة في xy.",
+      "answer": "(-27)x²+(90)xy+(-27)y²+(-648)=0",
+      "steps": [
+        "x′=(1/2×√2)x+(1/2×√2)y؛ y′=−(1/2×√2)x+(1/2×√2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(-27)x²+(90)xy+(-27)y²+(-648)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²=7(y′−(0)). المحاور مدورة بزاوية 60°. اكتب المعادلة في xy.",
+      "answer": "(1)x²+(2×√3)xy+(3)y²+(14×√3)x+(-14)y=0",
+      "steps": [
+        "x′=(1/2)x+(1/2×√3)y؛ y′=−(1/2×√3)x+(1/2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(1)x²+(2×√3)xy+(3)y²+(14×√3)x+(-14)y=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/9−(y′−(0))²/4=1. المحاور مدورة بزاوية 30°. اكتب المعادلة في xy.",
+      "answer": "(3)x²+(26×√3)xy+(-23)y²+(-144)=0",
+      "steps": [
+        "x′=(1/2×√3)x+(1/2)y؛ y′=−(1/2)x+(1/2×√3)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(3)x²+(26×√3)xy+(-23)y²+(-144)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/4+(y′−(0))²/9=1. المحاور مدورة بزاوية 60°. اكتب المعادلة في xy.",
+      "answer": "(21)x²+(10×√3)xy+(31)y²+(-144)=0",
+      "steps": [
+        "x′=(1/2)x+(1/2×√3)y؛ y′=−(1/2×√3)x+(1/2)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(21)x²+(10×√3)xy+(31)y²+(-144)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29a",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²/9+(y′−(0))²/4=1. المحاور مدورة بزاوية 30°. اكتب المعادلة في xy.",
+      "answer": "(21)x²+(−10×√3)xy+(31)y²+(-144)=0",
+      "steps": [
+        "x′=(1/2×√3)x+(1/2)y؛ y′=−(1/2)x+(1/2×√3)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(21)x²+(−10×√3)xy+(31)y²+(-144)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29b",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9+(y′−(0))²/4=1 في xy عندما θ=30°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (21)x²+(−10×√3)xy+(31)y²+(-144)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (21)x²+(−10×√3)xy+(31)y²+(-144)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9+(y′−(0))²/16=1 في xy عندما θ=60°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (43)x²+(14×√3)xy+(57)y²+(-576)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (43)x²+(14×√3)xy+(57)y²+(-576)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/16−(y′−(0))²/25=1 في xy عندما θ=45°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع زائد؛ صورة (0,0) هي (0,0)؛ (9)x²+(82)xy+(9)y²+(-800)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع زائد؛ صورة (0,0) هي (0,0)؛ (9)x²+(82)xy+(9)y²+(-800)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(-2))²=1(y′−(1)) في xy عندما θ=30°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع مكافئ؛ صورة (-2,1) هي (-1/2−√3,-1+1/2×√3)؛ (3)x²+(2×√3)xy+(1)y²+(2+8×√3)x+(8−2×√3)y+(20)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع مكافئ؛ صورة (-2,1) هي (-1/2−√3,-1+1/2×√3)؛ (3)x²+(2×√3)xy+(1)y²+(2+8×√3)x+(8−2×√3)y+(20)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9+(y′−(0))²/12=1 في xy عندما θ=30°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (45)x²+(6×√3)xy+(39)y²+(-432)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (45)x²+(6×√3)xy+(39)y²+(-432)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9−(y′−(0))²/16=1 في xy عندما θ=45°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع زائد؛ صورة (0,0) هي (0,0)؛ (7)x²+(50)xy+(7)y²+(-288)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع زائد؛ صورة (0,0) هي (0,0)؛ (7)x²+(50)xy+(7)y²+(-288)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(1))²=2(y′−(4)) في xy عندما θ=60°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع مكافئ؛ صورة (1,4) هي (1/2−2×√3,2+1/2×√3)؛ (1)x²+(2×√3)xy+(3)y²+(-4+4×√3)x+(-4−4×√3)y+(36)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع مكافئ؛ صورة (1,4) هي (1/2−2×√3,2+1/2×√3)؛ (1)x²+(2×√3)xy+(3)y²+(-4+4×√3)x+(-4−4×√3)y+(36)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36a",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "في المحاور x′,y′ المعادلة (x′−(0))²=8(y′−(0)). المحاور مدورة بزاوية 30°. اكتب المعادلة في xy.",
+      "answer": "(3)x²+(2×√3)xy+(1)y²+(16)x+(−16×√3)y=0",
+      "steps": [
+        "x′=(1/2×√3)x+(1/2)y؛ y′=−(1/2)x+(1/2×√3)y.",
+        "عوّض ووسع ثم اجمع الحدود.",
+        "(3)x²+(2×√3)xy+(1)y²+(16)x+(−16×√3)y=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36b",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²=8(y′−(0)) في xy عندما θ=30°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع مكافئ؛ صورة (0,0) هي (0,0)؛ (3)x²+(2×√3)xy+(1)y²+(16)x+(−16×√3)y=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع مكافئ؛ صورة (0,0) هي (0,0)؛ (3)x²+(2×√3)xy+(1)y²+(16)x+(−16×√3)y=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (1)x²+(-2)xy+(1)y²+(-4)x+(-4)y=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((-2)x+(-4))±√((0)x²+(32)x+(16)))/(2)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (1)y²+[(-2)x+(-4)]y+[(1)x²+(-4)x+(0)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(-2)x+(-4)]²−4(1)[(1)x²+(-4)x+(0)]=(0)x²+(32)x+(16).",
+        "طبق القانون العام: y=(−((-2)x+(-4))±√((0)x²+(32)x+(16)))/(2)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (3)x²+(8)xy+(6)y²+(-12)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((8)x+(0))±√((-8)x²+(0)x+(288)))/(12)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (6)y²+[(8)x+(0)]y+[(3)x²+(0)x+(-12)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(8)x+(0)]²−4(6)[(3)x²+(0)x+(-12)]=(-8)x²+(0)x+(288).",
+        "طبق القانون العام: y=(−((8)x+(0))±√((-8)x²+(0)x+(288)))/(12)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (5)x²+(3)xy+(-4)y²+(-6)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((3)x+(0))±√((89)x²+(0)x+(-96)))/(-8)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (-4)y²+[(3)x+(0)]y+[(5)x²+(0)x+(-6)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(3)x+(0)]²−4(-4)[(5)x²+(0)x+(-6)]=(89)x²+(0)x+(-96).",
+        "طبق القانون العام: y=(−((3)x+(0))±√((89)x²+(0)x+(-96)))/(-8)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (2)x²+(4)xy+(2)y²+(-2)x+(5)y+(-4)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((4)x+(5))±√((0)x²+(56)x+(57)))/(4)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (2)y²+[(4)x+(5)]y+[(2)x²+(-2)x+(-4)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(4)x+(5)]²−4(2)[(2)x²+(-2)x+(-4)]=(0)x²+(56)x+(57).",
+        "طبق القانون العام: y=(−((4)x+(5))±√((0)x²+(56)x+(57)))/(4)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (2)x²+(4)xy+(2)y²+(2)x+(-2)y+(8)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((4)x+(-2))±√((0)x²+(-32)x+(-60)))/(4)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (2)y²+[(4)x+(-2)]y+[(2)x²+(2)x+(8)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(4)x+(-2)]²−4(2)[(2)x²+(2)x+(8)]=(0)x²+(-32)x+(-60).",
+        "طبق القانون العام: y=(−((4)x+(-2))±√((0)x²+(-32)x+(-60)))/(4)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (7)x²+(2)xy+(4)y²+(-20)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((2)x+(0))±√((-108)x²+(0)x+(320)))/(8)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (4)y²+[(2)x+(0)]y+[(7)x²+(0)x+(-20)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(2)x+(0)]²−4(4)[(7)x²+(0)x+(-20)]=(-108)x²+(0)x+(320).",
+        "طبق القانون العام: y=(−((2)x+(0))±√((-108)x²+(0)x+(320)))/(8)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (2)x²+(6)xy+(8)y²+(-40)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((6)x+(0))±√((-28)x²+(0)x+(1280)))/(16)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (8)y²+[(6)x+(0)]y+[(2)x²+(0)x+(-40)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(6)x+(0)]²−4(8)[(2)x²+(0)x+(-40)]=(-28)x²+(0)x+(1280).",
+        "طبق القانون العام: y=(−((6)x+(0))±√((-28)x²+(0)x+(1280)))/(16)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (1)x²+(1)y²+(-9)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((0)x+(0))±√((-4)x²+(0)x+(36)))/(2)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (1)y²+[(0)x+(0)]y+[(1)x²+(0)x+(-9)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(0)x+(0)]²−4(1)[(1)x²+(0)x+(-9)]=(-4)x²+(0)x+(36).",
+        "طبق القانون العام: y=(−((0)x+(0))±√((-4)x²+(0)x+(36)))/(2)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (1)x²+(-4)xy+(-1)y²+(12)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((-4)x+(0))±√((20)x²+(0)x+(48)))/(-2)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (-1)y²+[(-4)x+(0)]y+[(1)x²+(0)x+(12)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(-4)x+(0)]²−4(-1)[(1)x²+(0)x+(12)]=(20)x²+(0)x+(48).",
+        "طبق القانون العام: y=(−((-4)x+(0))±√((20)x²+(0)x+(48)))/(-2)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (3)x²+(8)xy+(6)y²+(-9)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((8)x+(0))±√((-8)x²+(0)x+(216)))/(12)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (6)y²+[(8)x+(0)]y+[(3)x²+(0)x+(-9)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(8)x+(0)]²−4(6)[(3)x²+(0)x+(-9)]=(-8)x²+(0)x+(216).",
+        "طبق القانون العام: y=(−((8)x+(0))±√((-8)x²+(0)x+(216)))/(12)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "صف الحالة المنحلة y²−9x²=0.",
+      "answer": "مستقيمان y=±3x",
+      "steps": [
+        "انقل الحد: y²=9x².",
+        "حلل (y−3x)(y+3x)=0.",
+        "إذن y=±3x، مستقيمان متقاطعان عند الأصل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "صف الحالة المنحلة (x+2)²−(x−1)²=y+4.",
+      "answer": "مستقيم y=6x−1",
+      "steps": [
+        "طبق فرق المربعين: [(x+2)−(x−1)][(x+2)+(x−1)].",
+        "حاصل الضرب 3(2x+1)=6x+3.",
+        "بمساواته مع y+4 نحصل على y=6x−1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "topic": "الدوران المحوري",
+      "prompt": "صف الحالة المنحلة (x+2)²+(y+3)²−4x−6y−13=0.",
+      "answer": "نقطة (0,0)",
+      "steps": [
+        "وسع المربعين إلى x²+4x+4+y²+6y+9.",
+        "اختصر الحدود الخطية والثوابت لتصبح x²+y²=0.",
+        "مجموع مربعين غير سالبين يساوي صفراً فقط عند x=y=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²=9(y′−(0)) في xy عندما θ=45°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع مكافئ؛ صورة (0,0) هي (0,0)؛ (1)x²+(2)xy+(1)y²+(9×√2)x+(−9×√2)y=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع مكافئ؛ صورة (0,0) هي (0,0)؛ (1)x²+(2)xy+(1)y²+(9×√2)x+(−9×√2)y=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9+(y′−(0))²/16=1 في xy عندما θ=45°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (25)x²+(14)xy+(25)y²+(-288)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (25)x²+(14)xy+(25)y²+(-288)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9+(y′−(0))²/16=1 في xy عندما θ=arctan(4/3)؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (288)x²+(168)xy+(337)y²+(-3600)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (288)x²+(168)xy+(337)y²+(-3600)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9−(y′−(0))²/16=1 في xy عندما θ=arctan(4/3)؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع زائد؛ صورة (0,0) هي (0,0)؛ (24)xy+(7)y²+(-144)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع زائد؛ صورة (0,0) هي (0,0)؛ (24)xy+(7)y²+(-144)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54a",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (5)x²+(12)xy+(-3)y²+(-40)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((12)x+(0))±√((204)x²+(0)x+(-480)))/(-6)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (-3)y²+[(12)x+(0)]y+[(5)x²+(0)x+(-40)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(12)x+(0)]²−4(-3)[(5)x²+(0)x+(-40)]=(204)x²+(0)x+(-480).",
+        "طبق القانون العام: y=(−((12)x+(0))±√((204)x²+(0)x+(-480)))/(-6)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54b",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (5)x²+(12)xy+(-3)y²+(-40)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((12)x+(0))±√((204)x²+(0)x+(-480)))/(-6)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (-3)y²+[(12)x+(0)]y+[(5)x²+(0)x+(-40)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(12)x+(0)]²−4(-3)[(5)x²+(0)x+(-40)]=(204)x²+(0)x+(-480).",
+        "طبق القانون العام: y=(−((12)x+(0))±√((204)x²+(0)x+(-480)))/(-6)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54c",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "جد زاوية دوران المحاور الرئيسية في 5x²+12xy−3y²=40 لأقرب درجة.",
+      "answer": "28° تقريباً",
+      "steps": [
+        "A=5 وB=12 وC=−3.",
+        "tan(2θ)=B/(A−C)=12/8=1.5.",
+        "θ=arctan(1.5)/2≈28.15°، أي 28° لأقرب درجة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l07.rotation_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "56°",
+        "62°"
+      ]
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "أثبت أن A+C ثابت عند دوران المحاور.",
+      "answer": "A′+C′=A+C",
+      "steps": [
+        "بعد التعويض بالدوران يكون A′=A cos²θ+B sinθ cosθ+C sin²θ.",
+        "C′=A sin²θ−B sinθ cosθ+C cos²θ.",
+        "بالجمع تختفي حدود B وتكون A′+C′=(A+C)(cos²θ+sin²θ)=A+C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "جد تقاطعات النظام (1/2)x²+(1)xy+(1/2)y²+(1/2×√2)x+(−1/2×√2)y=0، (1)x²+(1)y²+(-2)=0.",
+      "answer": "(−√2,0)؛ (0,√2)",
+      "steps": [
+        "حوّل المحاور بزاوية 45°؛ المعادلتان (1)x′²+(-1)y′=0 و(1)x′²+(1)y′²+(-2)=0.",
+        "حل النظام في المحاور المساعدة ثم أعد كل نقطة إلى xy.",
+        "(−√2,0)؛ (0,√2)"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "جد تقاطعات النظام (1)x²+(1)y²+(-5)=0، (2)xy+(-3)=0.",
+      "answer": "(−1/2×√2,−3/2×√2)؛ (−3/2×√2,−1/2×√2)؛ (3/2×√2,1/2×√2)؛ (1/2×√2,3/2×√2)",
+      "steps": [
+        "حوّل المحاور بزاوية 45°؛ المعادلتان (1)x′²+(1)y′²+(-5)=0 و(1)x′²+(-1)y′²+(-3)=0.",
+        "حل النظام في المحاور المساعدة ثم أعد كل نقطة إلى xy.",
+        "(−1/2×√2,−3/2×√2)؛ (−3/2×√2,−1/2×√2)؛ (3/2×√2,1/2×√2)؛ (1/2×√2,3/2×√2)"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "جد تقاطعات النظام (2)xy+(-9)=0، (1)x²+(1)y²+(-4)=0.",
+      "answer": "لا تقاطع حقيقي",
+      "steps": [
+        "حوّل المحاور بزاوية 45°؛ المعادلتان (1)x′²+(-1)y′²+(-9)=0 و(1)x′²+(1)y′²+(-4)=0.",
+        "حل النظام في المحاور المساعدة ثم أعد كل نقطة إلى xy.",
+        "لا تقاطع حقيقي"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59a",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "حدد النوع وأصغر زاوية غير سالبة تكفي لمحاذاة المحاور: y=x²−4x+1؛ 2x²+5y²=10؛ 2xy=8.",
+      "answer": "مكافئ 0°؛ ناقص 0°؛ زائد 45°",
+      "steps": [
+        "y=x²−4x+1=(x−2)²−3 مكافئ محاذٍ للمحاور.",
+        "2x²+5y²=10 ناقص بلا حد مختلط، فلا يحتاج دوراناً.",
+        "2xy=8 يعطي x′²−y′²=8 عند θ=45°، وهو زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59b",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "كيف ترتبط محاور التماثل بزاوية المحاذاة؟",
+      "answer": "زاوية تجعل المحاور المساعدة على امتداد محاور التماثل؛ يمكن تبديل المحورين بإضافة 90°.",
+      "steps": [
+        "المعامل المختلط بعد الدوران B′=(C−A)sin2θ+B cos2θ.",
+        "اختيار B′=0 يجعل المحاور الرئيسية موازية لمحاور التماثل في القطوع المركزية.",
+        "إضافة 90° تبدل المحورين وتبقي B′=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59c",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "قطع ناقص غير دائري دُوّر 40° عكس عقارب الساعة. ما أصغر دوران إضافي موجب يعيد المحاور موازية للمحاور الأصلية؟",
+      "answer": "50°",
+      "steps": [
+        "محورا القطع الناقص متعامدان.",
+        "تعاد المحاذاة عند مضاعفات 90° من الاتجاه الأصلي.",
+        "أصغر إضافة موجبة هي 90°−40°=50°."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l07.rotation_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "40°",
+        "140°"
+      ]
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "هل x²+4xy+6y²+2x−3y=10 قطع مكافئ أم ناقص غير منحل؟",
+      "answer": "قطع ناقص",
+      "steps": [
+        "المميز 4²−4×1×6=−8 سالب.",
+        "بإكمال المربع: (x+2y+1)²+2(y−7/4)²=137/8.",
+        "الطرف الأيمن موجب والشكل التربيعي موجب التعريف، فهو ناقص غير منحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l07.rotation_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع زائد"
+      ]
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "برهن أن معادلة الدائرة x²+y²=r² ثابتة بدوران المحاور حول الأصل.",
+      "answer": "x′²+y′²=r²",
+      "steps": [
+        "عوّض x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "بجمع المربعين تلغى حدود x′y′، ومعامل كل مربع cos²θ+sin²θ=1.",
+        "إذن x′²+y′²=r²، دون تغير نصف القطر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "هل كل زاوية دوران محاور زاوية حادة بالضرورة؟",
+      "answer": "لا؛ يمكن أن تكون صفراً أو قائمة أو غير ذلك. عند اختيار إزالة xy يمكن اختيار ممثل ضمن مدى مناسب.",
+      "steps": [
+        "إذا كان B=0 فإن المعادلة محاذية أصلاً، وتكفي θ=0.",
+        "تبديل المحورين بدوران 90° يبقي الحد المختلط صفراً.",
+        "لذلك ليست الزاوية حادة بالضرورة، ويمكن اختيار ممثل مناسب."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l07.rotation_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم دائماً",
+        "لا توجد زوايا حادة"
+      ]
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "اشتق التحويل العكسي من x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+      "answer": "x′=xcosθ+ysinθ؛ y′=−xsinθ+ycosθ",
+      "steps": [
+        "اضرب المعادلة الأولى في cosθ والثانية في sinθ واجمع.",
+        "باستخدام cos²θ+sin²θ=1 نحصل على x′=x cosθ+y sinθ.",
+        "وبطرح الأولى مضروبة في sinθ من الثانية مضروبة في cosθ نحصل على y′=−x sinθ+y cosθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "لماذا عند A=C وB≠0 نختار θ=45° بدلاً من قسمة B على A−C؟",
+      "answer": "لأن المقام صفر؛ الشرط Bcos2θ=0 يعطي 2θ=90°.",
+      "steps": [
+        "شرط حذف الحد المختلط هو (C−A)sin2θ+B cos2θ=0.",
+        "عند A=C وB≠0 يتبقى cos2θ=0.",
+        "نختار 2θ=90° ومنه θ=45° دون قسمة على صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "كيف يصنف A′x′²+C′y′²+D′x′+E′y′+F=0 قطعاً حقيقياً غير منحل؟",
+      "answer": "دائرة A′=C′≠0؛ ناقص نفس الإشارة ومختلفان؛ زائد إشارتان مختلفتان؛ مكافئ أحدهما صفر والآخر غير صفري.",
+      "steps": [
+        "في القطع الحقيقي غير المنحل إذا كان المعاملان غير صفريين ومتساويين فهو دائرة، وإذا اتفقا في الإشارة واختلفا فهو ناقص.",
+        "إذا اختلفت الإشارتان يكون القطع زائداً.",
+        "إذا انعدم أحد المعاملين ووجد حد خطي في المتغير غير المربع يكون مكافئاً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "هل Δ=0 يكفي دائماً لضمان قطع مكافئ غير منحل؟",
+      "answer": "لا؛ x²=0 مستقيم مضاعف، وx²=1 مستقيمان متوازيان.",
+      "steps": [
+        "المميز B²−4AC=0 يحدد رتبة الشكل التربيعي فقط.",
+        "في x²=0 يتحقق x=0 لأي y، وهو مستقيم مضاعف.",
+        "أما x²=1 فيعطي x=±1، مستقيمين متوازيين لا قطعاً مكافئاً."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l07.rotation_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم دون شروط",
+        "يعني دائرة دائماً"
+      ]
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "ارسم x²/9−y²/16=1.",
+      "answer": "رأسان (±3,0)، تقارب y=±4x/3",
+      "steps": [
+        "الصيغة تعطي المركز (0,0) وa=3 وb=4.",
+        "المحور القاطع أفقي ورأساه (±3,0).",
+        "ارسم المستقيمين y=±4x/3 والفرعين المقتربين منهما."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "ارسم y²/16−x²/9=1.",
+      "answer": "رأسان (0,±4)، تقارب y=±4x/3",
+      "steps": [
+        "المركز (0,0) والحد الموجب y²/16 يعطي a=4 وb=3.",
+        "الرأسان (0,±4) والمحور القاطع رأسي.",
+        "خطا التقارب y=±4x/3، والفرعان يفتحان لأعلى ولأسفل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "ارسم (x−2)²/25−(y−3)²/9=1.",
+      "answer": "مركز (2,3)، رأسان (2±5,3)",
+      "steps": [
+        "المركز (2,3) وa=5 وb=3.",
+        "المحور القاطع أفقي والرأسان (2−5,3) و(2+5,3).",
+        "خطا التقارب y−3=±3(x−2)/5، وارسم الفرعين حولهما."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "جد e لقطع ناقص a=5,b=4.",
+      "answer": "3/5",
+      "steps": [
+        "للناقص c²=a²−b².",
+        "c=√(25−16)=3.",
+        "e=c/a=3/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "جد e لقطع ناقص a=7,b=3.",
+      "answer": "√40/7",
+      "steps": [
+        "c²=a²−b²=49−9=40.",
+        "المسافة البؤرية c=√40.",
+        "e=√40/7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "جد e لقطع ناقص a=13,b=5.",
+      "answer": "12/13",
+      "steps": [
+        "c²=169−25=144.",
+        "c=12.",
+        "e=c/a=12/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73a",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "استثمار 4000 بفائدتين 3% و5% وربح سنوي 160. اكتب النظام.",
+      "answer": "x+y=4000، 0.03x+0.05y=160",
+      "steps": [
+        "ليكن x مبلغ الاستثمار بنسبة 3% وy بنسبة 5%.",
+        "المبلغ الكلي يحقق x+y=4000.",
+        "الربح السنوي يحقق 0.03x+0.05y=160."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73b",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "حل النظام السابق بقاعدة كرامر.",
+      "answer": "x=2000، y=2000",
+      "steps": [
+        "محدد النظام D=0.05−0.03=0.02.",
+        "Dₓ=4000×0.05−160=40 وDᵧ=160−4000×0.03=40.",
+        "بقاعدة كرامر x=y=40/0.02=2000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "أثبت cotθ/cscθ=cosθ حيث تعرف الدوال.",
+      "answer": "صحيحة لأن (cosθ/sinθ)/(1/sinθ)=cosθ",
+      "steps": [
+        "يشترط sinθ≠0 لتعريف cotθ وcscθ.",
+        "عوّض cotθ=cosθ/sinθ وcscθ=1/sinθ.",
+        "القسمة على المقلوب تعطي (cosθ/sinθ)sinθ=cosθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "حل log₂(2n)+log₂(n−1)=2.",
+      "answer": "2",
+      "steps": [
+        "المجال n>1 من شرطي اللوغاريتمين.",
+        "اجمعهما: log₂[2n(n−1)]=2، إذن n(n−1)=2.",
+        "(n−2)(n+1)=0، ونستبعد −1 خارج المجال، فيبقى n=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "حل log₃(3p)+log₃(p+2)=2.",
+      "answer": "1",
+      "steps": [
+        "المجال p>0.",
+        "log₃[3p(p+2)]=2، أي p(p+2)=3.",
+        "(p−1)(p+3)=0، ونستبعد −3، فيبقى p=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "حدد هل x−2 وx+1 عاملان لـ x³−x²−4x+4.",
+      "answer": "x−2 عامل، x+1 ليس عاملاً",
+      "steps": [
+        "بتجميع الحدود نحصل على x²(x−1)−4(x−1).",
+        "حلل إلى (x−1)(x−2)(x+2).",
+        "إذن x−2 عامل، أما x+1 فليس عاملاً لأن قيمة كثيرة الحدود عند −1 تساوي 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "حلل x³+2x²−x−2 إذا كان x+2 عاملاً.",
+      "answer": "(x+2)(x−1)(x+1)",
+      "steps": [
+        "اجمع x³+2x² ثم −x−2.",
+        "استخرج x²(x+2)−1(x+2).",
+        "الناتج (x+2)(x²−1)=(x+2)(x−1)(x+1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "قطاع زاويته 60° ونصف قطره 6، أوجد مساحة القطاع ناقص المثلث المحصور.",
+      "answer": "6π−9√3",
+      "steps": [
+        "مساحة القطاع (60/360)π×6²=6π.",
+        "مساحة المثلث المحصور = (1/2)×6²×sin60°=9√3.",
+        "بطرح المثلث من القطاع نحصل على 6π−9√3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "أي ليست مكافئاً: y=x²؛ x=y²؛ x²+y²=1؟",
+      "answer": "x²+y²=1",
+      "steps": [
+        "y=x² له محور رأسي وهو مكافئ.",
+        "x=y² له محور أفقي وهو مكافئ.",
+        "x²+y²=1 جميع نقاطه على بعد 1 من الأصل، فهو دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "كم نقطة تقاطع للدائرة x²+y²=4 والزائد x²/9−y²/4=1؟",
+      "answer": "0",
+      "steps": [
+        "من الدائرة x²+y²=4 يلزم x²≤4.",
+        "من الزائد x²/9=1+y²/4 يلزم x²≥9.",
+        "الشرطان متعارضان، فلا توجد نقطة تقاطع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل (x′−(0))²/9+(y′−(0))²/4=1 في xy عندما θ=30°؛ حدد صورة المركز أو الرأس والمحاور.",
+      "answer": "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (21)x²+(−10×√3)xy+(31)y²+(-144)=0",
+      "steps": [
+        "حول نقاط المنحنى والمحورين باستخدام x=x′cosθ−y′sinθ وy=x′sinθ+y′cosθ.",
+        "احتفظ بزاوية الدوران ونوع القطع.",
+        "قطع ناقص؛ صورة (0,0) هي (0,0)؛ (21)x²+(−10×√3)xy+(31)y²+(-144)=0"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB1",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل x²+y²=25 وxy=12 باستخدام الرسم أو التعويض.",
+      "answer": "(−4,−3),(−3,−4),(3,4),(4,3)",
+      "steps": [
+        "من المعادلتين (x+y)²=25+24=49.",
+        "كذلك (x−y)²=25−24=1.",
+        "بحل x+y=±7 وx−y=±1 نحصل على (3,4),(4,3),(−3,−4),(−4,−3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L1",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل النظام xy=6 وx²−y²=5 بيانياً وتحقق جبرياً.",
+      "answer": "(3,2),(−3,−2)",
+      "steps": [
+        "من xy=6 يكون y=6/x وx≠0.",
+        "بالتعويض والضرب في x²: x⁴−5x²−36=(x²−9)(x²+4)=0.",
+        "إذن x=±3 وy=6/x، أي (3,2),(−3,−2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل النظام x=3 وx²+y²=25 بيانياً وتحقق جبرياً.",
+      "answer": "(3,±4)",
+      "steps": [
+        "المستقيم يثبت x=3.",
+        "عوّض في الدائرة: 9+y²=25 فيكون y²=16.",
+        "y=±4، وكلا الزوجين (3,±4) يحقق النظام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L3",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل النظام x=y+2 وx²+y²=10 بيانياً وتحقق جبرياً.",
+      "answer": "(3,1),(−1,−3)",
+      "steps": [
+        "عوّض x=y+2 في الدائرة: (y+2)²+y²=10.",
+        "رتب إلى 2(y+3)(y−1)=0.",
+        "عند y=1 يكون x=3 وعند y=−3 يكون x=−1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L4",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل النظام 4x²+y²=20 وy=−2x+2 بيانياً وتحقق جبرياً.",
+      "answer": "(2,−2),(−1,4)",
+      "steps": [
+        "عوّض y=−2x+2 في 4x²+y²=20.",
+        "ينتج 8x²−8x−16=8(x−2)(x+1)=0.",
+        "x=2 أو −1 ويقابلهما y=−2 أو 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L5",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل النظام 3x²+y²=13 وx²+2y²=11 بيانياً وتحقق جبرياً.",
+      "answer": "(±√3,±2)",
+      "steps": [
+        "اضرب المعادلة الأولى في 2: 6x²+2y²=26.",
+        "اطرح الثانية لتحصل على 5x²=15، أي x²=3.",
+        "من الأولى y²=4، فتنتج الأزواج الأربعة (±√3,±2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L6",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل النظام y=1−x وx+2=(y−1)² بيانياً وتحقق جبرياً.",
+      "answer": "(2,−1),(−1,2)",
+      "steps": [
+        "من y=1−x نحصل على (y−1)²=x².",
+        "إذن x²=x+2، أي (x−2)(x+1)=0.",
+        "عند x=2 يكون y=−1 وعند x=−1 يكون y=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L7a",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "غرفتان مربعتان مجموع مساحتيهما 200 م² والفرق 88 م². اكتب النظام.",
+      "answer": "x²+y²=200، x²−y²=88",
+      "steps": [
+        "ليكن x طول ضلع الغرفة الأكبر وy طول ضلع الأصغر.",
+        "مجموع المساحتين x²+y²=200.",
+        "فرق المساحتين x²−y²=88 مع x,y>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L7b",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "topic": "الدوران المحوري",
+      "prompt": "حل x²+y²=200 وx²−y²=88 للأطوال الموجبة.",
+      "answer": "12 م؛ √56 م تقريباً 7.5 م",
+      "steps": [
+        "بجمع المعادلتين: 2x²=288، ومنه x=12 موجباً.",
+        "بطرح الثانية من الأولى: 2y²=112.",
+        "y=√56≈7.48 م، والمساحتان 144 و56."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "topic": "الدوران المحوري",
+      "prompt": "مثل x²+y²≤25 وy>x².",
+      "answer": "فوق المكافئ غير المشمول وداخل القرص المشمول؛ المنطقة المشتركة.",
+      "steps": [
+        "ارسم الدائرة x²+y²=25 بحد متصل وظلل داخلها.",
+        "ارسم y=x² بحد متقطع لأن y>x² لا يشمل الحد.",
+        "خذ المنطقة المشتركة فوق المكافئ وداخل القرص، مثل (0,1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L8",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "topic": "الدوران المحوري",
+      "prompt": "حل بيانياً x²+y²≤16 وy²≤x+4.",
+      "answer": "داخل الدائرة ويمين المكافئ؛ الحدّان مشمولان.",
+      "steps": [
+        "الدائرة x²+y²=16 تحد قرصاً نصف قطره 4، والحد مشمول.",
+        "رتب y²≤x+4 إلى x≥y²−4، أي يمين المكافئ الأفقي.",
+        "التقاطع هو المنطقة المشتركة للقرص وهذا الجانب، وتشمل (0,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L9",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "topic": "الدوران المحوري",
+      "prompt": "حل بيانياً y+4≥x² و4y²≤16+x².",
+      "answer": "فوق y=x²−4 وبين ±√(16+x²)/2.",
+      "steps": [
+        "رتب الأولى إلى y≥x²−4.",
+        "من الثانية y²≤(16+x²)/4 فتكون −√(16+x²)/2≤y≤√(16+x²)/2.",
+        "ظلل تقاطع المنطقتين مع تضمين الحدود، وتحقق مثلاً من الأصل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L10",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "topic": "الدوران المحوري",
+      "prompt": "حل بيانياً x²+4y²≤25 و4x²+y²≤25.",
+      "answer": "داخل قطعتين ناقصتين متعامدتي المحاور.",
+      "steps": [
+        "الحد الأول ناقص نصفا محوريه 5 أفقياً و2.5 رأسياً.",
+        "الثاني نصفا محوريه 2.5 أفقياً و5 رأسياً.",
+        "الحل تقاطع داخلي القطعين، مع الحدين، والأصل يحقق الشرطين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RE8",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (1)x²+(2)xy+(1)y²+(2)x+(-4)y=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((2)x+(-4))±√((0)x²+(-24)x+(16)))/(2)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (1)y²+[(2)x+(-4)]y+[(1)x²+(2)x+(0)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(2)x+(-4)]²−4(1)[(1)x²+(2)x+(0)]=(0)x²+(-24)x+(16).",
+        "طبق القانون العام: y=(−((2)x+(-4))±√((0)x²+(-24)x+(16)))/(2)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R68",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (1)x²+(-3)xy+(1)y²+(-1)x+(3)y+(-2)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((-3)x+(3))±√((5)x²+(-14)x+(17)))/(2)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (1)y²+[(-3)x+(3)]y+[(1)x²+(-1)x+(-2)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(-3)x+(3)]²−4(1)[(1)x²+(-1)x+(-2)]=(5)x²+(-14)x+(17).",
+        "طبق القانون العام: y=(−((-3)x+(3))±√((5)x²+(-14)x+(17)))/(2)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R69",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (1)x²+(-4)xy+(1)y²+(-4)x+(2)y+(5)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((-4)x+(2))±√((12)x²+(0)x+(-16)))/(2)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (1)y²+[(-4)x+(2)]y+[(1)x²+(-4)x+(5)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(-4)x+(2)]²−4(1)[(1)x²+(-4)x+(5)]=(12)x²+(0)x+(-16).",
+        "طبق القانون العام: y=(−((-4)x+(2))±√((12)x²+(0)x+(-16)))/(2)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R70",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (2)x²+(-6)xy+(2)y²+(4)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((-6)x+(0))±√((20)x²+(0)x+(-32)))/(4)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (2)y²+[(-6)x+(0)]y+[(2)x²+(0)x+(4)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(-6)x+(0)]²−4(2)[(2)x²+(0)x+(4)]=(20)x²+(0)x+(-32).",
+        "طبق القانون العام: y=(−((-6)x+(0))±√((20)x²+(0)x+(-32)))/(4)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R71",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (3)x²+(8)xy+(1)y²=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((8)x+(0))±√((52)x²+(0)x+(0)))/(2)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (1)y²+[(8)x+(0)]y+[(3)x²+(0)x+(0)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(8)x+(0)]²−4(1)[(3)x²+(0)x+(0)]=(52)x²+(0)x+(0).",
+        "طبق القانون العام: y=(−((8)x+(0))±√((52)x²+(0)x+(0)))/(2)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R72",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "حل المعادلة (4)x²+(-3)xy+(6)y²+(-5)=0 بالنسبة إلى y ومثل الفرعين.",
+      "answer": "y=(−((-3)x+(0))±√((-87)x²+(0)x+(120)))/(12)؛ مجال الجذر ≥0.",
+      "steps": [
+        "رتب بالنسبة إلى y: (6)y²+[(-3)x+(0)]y+[(4)x²+(0)x+(-5)]=0.",
+        "مميز المعادلة التربيعية في y هو Δ(x)=[(-3)x+(0)]²−4(6)[(4)x²+(0)x+(-5)]=(-87)x²+(0)x+(120).",
+        "طبق القانون العام: y=(−((-3)x+(0))±√((-87)x²+(0)x+(120)))/(12)؛ مثل الفرعين عند قيم x التي تحقق Δ(x)≥0، ويلتقيان عند Δ(x)=0 إن وجد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R73",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)x²+(1)y²+(-9)=0 بدلالة المحاور المدورة x′,y′ عند θ=45° ثم حدد النوع.",
+      "answer": "(1)x′²+(1)y′²+(-9)=0؛ دائرة",
+      "steps": [
+        "x=x′(1/2×√2)−y′(1/2×√2)؛ y=x′(1/2×√2)+y′(1/2×√2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(1)x′²+(1)y′²+(-9)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R74",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)x²+(-2)x+(1)y+(-3)=0 بدلالة المحاور المدورة x′,y′ عند θ=60° ثم حدد النوع.",
+      "answer": "(1/4)x′²+(−1/2×√3)x′y′+(3/4)y′²+(-1+1/2×√3)x′+(1/2+√3)y′+(-3)=0؛ قطع مكافئ",
+      "steps": [
+        "x=x′(1/2)−y′(1/2×√3)؛ y=x′(1/2×√3)+y′(1/2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(1/4)x′²+(−1/2×√3)x′y′+(3/4)y′²+(-1+1/2×√3)x′+(1/2+√3)y′+(-3)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R75",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (1)x²+(-3)y²+(-9)=0 بدلالة المحاور المدورة x′,y′ عند θ=90° ثم حدد النوع.",
+      "answer": "(-3)x′²+(1)y′²+(-9)=0؛ قطع زائد",
+      "steps": [
+        "x=x′(0)−y′(1)؛ y=x′(1)+y′(0).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(-3)x′²+(1)y′²+(-9)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R76",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (4)x²+(9)y²+(-36)=0 بدلالة المحاور المدورة x′,y′ عند θ=90° ثم حدد النوع.",
+      "answer": "(9)x′²+(4)y′²+(-36)=0؛ قطع ناقص",
+      "steps": [
+        "x=x′(0)−y′(1)؛ y=x′(1)+y′(0).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(9)x′²+(4)y′²+(-36)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 52,
+      "printedPage": 379,
+      "topic": "الدوران المحوري",
+      "prompt": "اكتب (5)x²+(6)xy+(5)y²+(-16)=0 بدلالة المحاور المدورة x′,y′ عند θ=45° ثم حدد النوع.",
+      "answer": "(8)x′²+(2)y′²+(-16)=0؛ قطع ناقص",
+      "steps": [
+        "x=x′(1/2×√2)−y′(1/2×√2)؛ y=x′(1/2×√2)+y′(1/2×√2).",
+        "عوّض واجمع معاملات x′² وx′y′ وy′² والحدود الخطية.",
+        "(8)x′²+(2)y′²+(-16)=0",
+        "قد يبقى الحد المختلط إذا لم تكن الزاوية زاوية المحاور الرئيسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 53,
+      "printedPage": 380,
+      "topic": "الدوران المحوري",
+      "prompt": "اختر زاوية دوران مناسبة لحذف xy في (-5)x²+(26)xy+(-5)y²+(-72)=0 ثم اكتب الصيغة القياسية.",
+      "answer": "زاوية ممكنة 45°؛ (x′−(0))²/9−(y′−(0))²/4=1؛ قطع زائد",
+      "steps": [
+        "احسب cot(2θ)=(A−C)/B عندما B≠0، مع اختيار الربع المناسب؛ يمكن استعمال زاوية مكافئة تختلف 90° فتبدل المحورين.",
+        "الاختيار θ=45° يجعل الحد المختلط صفراً.",
+        "بعد التعويض وإكمال المربع: (x′−(0))²/9−(y′−(0))²/4=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l07.rotated_coefficients"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "topic": "الدوران المحوري",
+      "prompt": "إذا A=7,B=0,C=3، هل يلزم دوران المحاور لحذف xy؟",
+      "answer": "لا",
+      "steps": [
+        "معامل xy هو B=0.",
+        "لذلك لا يوجد حد مختلط في المعادلة قبل الدوران.",
+        "الزاوية θ=0 تحقق شرط الحذف بالفعل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l07.rotation_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "نعم، 45° دائماً",
+        "نعم، 30° دائماً"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 52,
+      "printedPage": 379,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 52,
+      "printedPage": 379,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 53,
+      "printedPage": 380,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 53,
+      "printedPage": 380,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 53,
+      "printedPage": 380,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 54,
+      "printedPage": 381,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 54,
+      "printedPage": 381,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "item": "G4A",
+      "group": "G4A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "item": "G4B",
+      "group": "G4B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 55,
+      "printedPage": 382,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q29a",
+      "group": "Q29a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q29b",
+      "group": "Q29b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q36a",
+      "group": "Q36a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q36b",
+      "group": "Q36b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 56,
+      "printedPage": 383,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q54a",
+      "group": "Q54a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q54b",
+      "group": "Q54b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q54c",
+      "group": "Q54c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q59a",
+      "group": "Q59a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q59b",
+      "group": "Q59b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q59c",
+      "group": "Q59c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q73a",
+      "group": "Q73a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q73b",
+      "group": "Q73b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q77",
+      "group": "Q77",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 58,
+      "printedPage": 385,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "LAB1",
+      "group": "LAB1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L1",
+      "group": "L1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L2",
+      "group": "L2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L3",
+      "group": "L3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L4",
+      "group": "L4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L5",
+      "group": "L5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L6",
+      "group": "L6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L7a",
+      "group": "L7a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 59,
+      "printedPage": 386,
+      "item": "L7b",
+      "group": "L7b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "item": "LAB2",
+      "group": "LAB2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "item": "L8",
+      "group": "L8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "item": "L9",
+      "group": "L9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 60,
+      "printedPage": 387,
+      "item": "L10",
+      "group": "L10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "RE8",
+      "group": "RE8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R68",
+      "group": "R68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R69",
+      "group": "R69",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R70",
+      "group": "R70",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R71",
+      "group": "R71",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R72",
+      "group": "R72",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R73",
+      "group": "R73",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R74",
+      "group": "R74",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R75",
+      "group": "R75",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 75,
+      "printedPage": 402,
+      "item": "R76",
+      "group": "R76",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 52,
+      "printedPage": 379,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 53,
+      "printedPage": 380,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 57,
+      "printedPage": 384,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E2 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية arctan(4/3).",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E3 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 60°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E4 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 30°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G4A — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 60°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "G4B — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 30°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "E5 — فرعا العلاقة",
+      "expected": "(2)x²+(6)xy+(3)y²+(-4)x+(-8)y+(-12)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "G5 — فرعا العلاقة",
+      "expected": "(3)x²+(-4)xy+(2)y²+(-6)x+(4)y+(-10)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q11 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q14 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية arctan(4/3).",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q15 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية arctan(4/3).",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q19 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q22 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q25 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q29b — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 30°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q30 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 60°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q31 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q32 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 30°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q33 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 30°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q34 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q35 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 60°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q36b — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 30°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "Q37 — فرعا العلاقة",
+      "expected": "(1)x²+(-2)xy+(1)y²+(-4)x+(-4)y=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q38 — فرعا العلاقة",
+      "expected": "(3)x²+(8)xy+(6)y²+(-12)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "Q41 — فرعا العلاقة",
+      "expected": "(2)x²+(4)xy+(2)y²+(2)x+(-2)y+(8)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "Q43 — فرعا العلاقة",
+      "expected": "(2)x²+(6)xy+(8)y²+(-40)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
+    },
+    {
+      "group": "Q45 — فرعا العلاقة",
+      "expected": "(1)x²+(-4)xy+(-1)y²+(12)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "Q50 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
+    },
+    {
+      "group": "Q51 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 45°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "Q52 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية arctan(4/3).",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "Q53 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية arctan(4/3).",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "Q54b — فرعا العلاقة",
+      "expected": "(5)x²+(12)xy+(-3)y²+(-40)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q81 — المحاور المدورة",
+      "expected": "المنحنى في xy؛ المحاور المساعدة مائلة بزاوية 30°.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "RE8 — فرعا العلاقة",
+      "expected": "(1)x²+(2)xy+(1)y²+(2)x+(-4)y=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "R68 — فرعا العلاقة",
+      "expected": "(1)x²+(-3)xy+(1)y²+(-1)x+(3)y+(-2)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "R72 — فرعا العلاقة",
+      "expected": "(4)x²+(-3)xy+(6)y²+(-5)=0",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-088-M2-51-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 51,
+        "printedPage": 378
+      },
+      "expectedMathematics": "الدوران المحوري",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-088-M2-54-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 54,
+        "printedPage": 381
+      },
+      "expectedMathematics": "التحويل العكسي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-088-M2-52-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 52,
+        "printedPage": 379
+      },
+      "expectedMathematics": "حذف الحد المختلط",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-088-M2-53-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 53,
+        "printedPage": 380
+      },
+      "expectedMathematics": "نصف الزاوية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-088-M2-53-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 53,
+        "printedPage": 380
+      },
+      "expectedMathematics": "الصيغة القياسية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-088-M2-55-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 55,
+        "printedPage": 382
+      },
+      "expectedMathematics": "الرسم بعد الدوران",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-088-M2-55-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 55,
+        "printedPage": 382
+      },
+      "expectedMathematics": "حل العلاقة بالنسبة إلى y",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-088-M2-59-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 59,
+        "printedPage": 386
+      },
+      "expectedMathematics": "الأنظمة والحدود",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:6-7 (ص PDF 51)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF51, direct visual review PDF51–60."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l07-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "9336ea1865477870591db429fd3f348b083371cbaaa48df1c89b2ab737907dea",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 88,
+    "parent": "7ba0c22a27dc2e1fa99384daba6e6f22493cf474",
+    "patchSha": "c3610b1d292015a5dd202e4d78a563c753cfc8d4",
+    "applied": [
+      "E5",
+      "G5",
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48",
+      "Q49",
+      "Q54a",
+      "Q54b",
+      "Q54c",
+      "Q55",
+      "Q59a",
+      "Q59b",
+      "Q59c",
+      "Q60",
+      "Q61",
+      "Q62",
+      "Q63",
+      "Q64",
+      "Q65",
+      "Q66",
+      "Q67",
+      "Q68",
+      "Q69",
+      "Q70",
+      "Q71",
+      "Q72",
+      "Q73a",
+      "Q73b",
+      "Q74",
+      "Q75",
+      "Q76",
+      "Q77",
+      "Q78",
+      "Q79",
+      "Q80",
+      "Q82",
+      "LAB1",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7a",
+      "L7b",
+      "LAB2",
+      "L8",
+      "L9",
+      "L10",
+      "RE8",
+      "R68",
+      "R69",
+      "R70",
+      "R71",
+      "R72",
+      "COOLDOWN-3"
+    ],
+    "beforeResultMarkers": 0,
+    "beforeShortExamples": 65,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "5e56244397024d8410185d0fe80cbe222a48a2766455c95c492a759e383e8fba",
+    "newCanonicalBodySha256": "9336ea1865477870591db429fd3f348b083371cbaaa48df1c89b2ab737907dea",
+    "hashDefinition": "nativeBytes",
+    "runtime": "NOT_RUN"
+  }
+}

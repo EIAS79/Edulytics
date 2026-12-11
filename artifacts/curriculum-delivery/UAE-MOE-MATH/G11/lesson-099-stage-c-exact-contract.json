@@ -1,0 +1,164 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u15.l04.polar_conic_context",
+    "uae.g11.unified.u15.l04.eccentricity_directrix_exact",
+    "uae.g11.unified.u15.l04.ellipse_vertex_radius"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u15.l04.polar_conic_context",
+      "skillId": "supporting.geometry.analytic",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u15.l04.eccentricity_directrix_exact",
+      "skillId": "supporting.geometry.analytic",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-099-M2-186-E1a-ACTION-1",
+        "G11-099-M2-186-E1b-ACTION-1",
+        "G11-099-M2-186-G1A-ACTION-1",
+        "G11-099-M2-186-G1B-ACTION-1",
+        "G11-099-M2-186-G1C-ACTION-1",
+        "G11-099-M2-187-E2a-ACTION-1",
+        "G11-099-M2-187-G2A-ACTION-1",
+        "G11-099-M2-189-Q1-ACTION-1",
+        "G11-099-M2-189-Q2-ACTION-1",
+        "G11-099-M2-189-Q3-ACTION-1",
+        "G11-099-M2-189-Q4-ACTION-1",
+        "G11-099-M2-189-Q5-ACTION-1",
+        "G11-099-M2-189-Q6-ACTION-1",
+        "G11-099-M2-189-Q7-ACTION-1",
+        "G11-099-M2-189-Q8-ACTION-1",
+        "G11-099-M2-189-Q9a-ACTION-1",
+        "G11-099-M2-189-Q9b-ACTION-1",
+        "G11-099-M2-189-Q10-ACTION-1",
+        "G11-099-M2-189-Q11-ACTION-1",
+        "G11-099-M2-189-Q12-ACTION-1",
+        "G11-099-M2-189-Q13-ACTION-1",
+        "G11-099-M2-189-Q14-ACTION-1",
+        "G11-099-M2-189-Q15-ACTION-1",
+        "G11-099-M2-189-Q30-ACTION-1",
+        "G11-099-M2-189-Q31-ACTION-1",
+        "G11-099-M2-189-Q32-ACTION-1",
+        "G11-099-M2-189-Q33-ACTION-1",
+        "G11-099-M2-189-Q34-ACTION-1",
+        "G11-099-M2-189-Q35-ACTION-1",
+        "G11-099-M2-189-Q36-ACTION-1",
+        "G11-099-M2-189-Q37-ACTION-1",
+        "G11-099-M2-190-Q49a1-ACTION-1",
+        "G11-099-M2-190-Q49a2-ACTION-1",
+        "G11-099-M2-190-Q49a3-ACTION-1",
+        "G11-099-M2-190-Q49a4-ACTION-1",
+        "G11-099-M2-190-Q49d1-ACTION-1",
+        "G11-099-M2-190-Q49d2-ACTION-1",
+        "G11-099-M2-190-Q49d3-ACTION-1",
+        "G11-099-M2-191-Q77-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u15.l04.ellipse_vertex_radius",
+      "skillId": "supporting.geometry.analytic",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-099-M2-187-E2b-ACTION-1",
+        "G11-099-M2-189-Q16-ACTION-1",
+        "G11-099-M2-190-Q55-ACTION-1",
+        "G11-099-M2-190-Q56-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [],
+  "reusedFamilySourceActions": [],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u15.l04.eccentricity_directrix_exact",
+    "uae.g11.unified.u15.l04.ellipse_vertex_radius",
+    "uae.g11.unified.u15.l04.polar_conic_context"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson099SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-099-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-099-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

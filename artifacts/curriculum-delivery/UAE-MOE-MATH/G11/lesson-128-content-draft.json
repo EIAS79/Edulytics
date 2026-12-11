@@ -1,0 +1,4001 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M3",
+      "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+      "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+      "edition": "UNKNOWN",
+      "start": 206,
+      "count": 9,
+      "printedStart": 810,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": false,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-128",
+  "title": "المشتقات",
+  "sections": [
+    {
+      "title": "تعريف المشتقة",
+      "explanation": "المشتقة هي نهاية فرق القسمة إن وجدت. رموزها f′ وdy/dx.",
+      "example": "لـ x² المشتقة 2x."
+    },
+    {
+      "title": "قاعدة القوة",
+      "explanation": "على المجال الذي تكون فيه القوة قابلة للاشتقاق؛ للأس الحقيقي العام نستعمل x>0.",
+      "example": "d(x^(3/2))/dx=(3/2)√x."
+    },
+    {
+      "title": "الثابت والمجموع",
+      "explanation": "مشتقة الثابت صفر؛ المضاعف الثابت يبقى؛ اشتق مجموع الحدود حدًا حدًا.",
+      "example": "d(3x²−5x+7)/dx=6x−5."
+    },
+    {
+      "title": "السرعة والقيم القصوى",
+      "explanation": "v=s′؛ في الفترة المغلقة لدالة متصلة قارن الطرفين وكل نقطة حرجة داخلية.",
+      "example": "رأس h=20t−5t² عند t=2."
+    },
+    {
+      "title": "قاعدة الضرب",
+      "explanation": "اشتق كل عامل مرة مع إبقاء الآخر.",
+      "example": "(x²(x+1))′=3x²+2x."
+    },
+    {
+      "title": "قاعدة القسمة",
+      "explanation": "المقام غير صفري؛ رتب الطرح ثم اقسم على مربع المقام.",
+      "example": "(x/(x+1))′=1/(x+1)²."
+    },
+    {
+      "title": "المماس والمشتقات العليا",
+      "explanation": "الميل f′(x₀)؛ المشتقة الثانية اشتقاق الأولى وهكذا.",
+      "example": "f=x³، f″=6x."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 206,
+      "printedPage": 810,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=3x^2−4x+7 باستعمال التعريف.",
+      "answer": "6x−4",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على −4h+6xh+3h^2؛ بعد القسمة على h≠0 يصبح −4+6x+3h.",
+        "عند h→0 تزول حدود h، وتبقى −4+6x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1a",
+      "physicalPage": 206,
+      "printedPage": 810,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=3x^2−4x+7 عند x=1.",
+      "answer": "2",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=6x−4.",
+        "عوّض x=1: f′(1)=6(1)−4.",
+        "بإجراء العمليات f′(1)=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 206,
+      "printedPage": 810,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=3x^2−4x+7 عند x=4.",
+      "answer": "20",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=6x−4.",
+        "عوّض x=4: f′(4)=6(4)−4.",
+        "بإجراء العمليات f′(4)=20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 207,
+      "printedPage": 811,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=x^(8)، x>0.",
+      "answer": "8x^(7)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (1)x^(8) = (1)×(8)x^(7) = 8x^(7).",
+        "بجمع الحدود المشتقة: f′(x)=8x^(7) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 207,
+      "printedPage": 811,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=x^(7/3)، x>0.",
+      "answer": "7/3x^(4/3)",
+      "steps": [
+        "الأس p=7/3، وx>0.",
+        "قاعدة القوة تعطي f′(x)=(7/3)x^(7/3−1).",
+        "بتبسيط الأس f′(x)=(7/3)x^(4/3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2c",
+      "physicalPage": 207,
+      "printedPage": 811,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=x^(-7)، x>0.",
+      "answer": "−7x^(-8)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (1)x^(-7) = (1)×(-7)x^(-8) = −7x^(-8).",
+        "بجمع الحدود المشتقة: f′(x)=−7x^(-8) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3a",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=4x^3+5.",
+      "answer": "12x^2",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (4)x^(3) = (4)×(3)x^(2) = 12x^(2).",
+        "مشتقة الحد الثابت 5 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=12x^(2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3b",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (x^(4))(3x^(2)+2) على المجال x>0.",
+      "answer": "18x^(5)+8x^(3)",
+      "steps": [
+        "ضع u=x^(4)، v=3x^(2)+2؛ إذن u′=4x^(3)، v′=6x.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (4x^(3))(3x^(2)+2)+(x^(4))(6x).",
+        "وزّع واجمع الحدود المتشابهة: 18x^(5)+8x^(3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3c",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=6x^(2)+4x^(3/2)−9، x>0.",
+      "answer": "12x+6x^(1/2)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (6)x^(2) = (6)×(2)x^(1) = 12x.",
+        "مشتقة (4)x^(3/2) = (4)×(3/2)x^(1/2) = 6x^(1/2).",
+        "مشتقة الحد الثابت -9 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=12x+6x^(1/2) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=−3x^3+22x−2.",
+      "answer": "−9x^2+22",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (-3)x^(3) = (-3)×(3)x^(2) = −9x^(2).",
+        "مشتقة (22)x^(1) = (22)×(1)x^(0) = 22.",
+        "مشتقة الحد الثابت -2 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=−9x^(2)+22."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 209,
+      "printedPage": 813,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=−1/3x^3+3x^2+2 على [1,10].",
+      "answer": "الصغرى -94/3 عند ['10']؛ العظمى 38 عند ['6'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=−x^2+6x.",
+        "حل f′(x)=0 داخل الفترة: 6؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(1)=14/3؛ f(10)=-94/3؛ f(6)=38.",
+        "بالمقارنة الصغرى -94/3 عند ['10']؛ العظمى 38 عند ['6'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6",
+      "physicalPage": 210,
+      "printedPage": 814,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (x^(3)−3x+4)(2x^(2)−5) على المجال x>0.",
+      "answer": "10x^(4)−33x^(2)+16x+15",
+      "steps": [
+        "ضع u=x^(3)−3x+4، v=2x^(2)−5؛ إذن u′=3x^(2)−3، v′=4x.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (3x^(2)−3)(2x^(2)−5)+(x^(3)−3x+4)(4x).",
+        "وزّع واجمع الحدود المتشابهة: 10x^(4)−33x^(2)+16x+15."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E7a",
+      "physicalPage": 211,
+      "printedPage": 815,
+      "topic": "المشتقات",
+      "prompt": "اشتق (4x^(2)−1)/(x^(2)−5) حيث المقام غير صفر.",
+      "answer": "(−38x)/(x^(2)−5)²",
+      "steps": [
+        "ضع u=4x^(2)−1، v=x^(2)−5؛ مشتقتاهما 8x و2x.",
+        "قاعدة القسمة: [(8x)(x^(2)−5)−(4x^(2)−1)(2x)]/(x^(2)−5)².",
+        "بالتوزيع والتجميع نحصل على (−38x)/(x^(2)−5)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E7b",
+      "physicalPage": 211,
+      "printedPage": 815,
+      "topic": "المشتقات",
+      "prompt": "اشتق (x^(2)+6)/(x^(3)−3) حيث المقام غير صفر.",
+      "answer": "(−x^(4)−18x^(2)−6x)/(x^(3)−3)²",
+      "steps": [
+        "ضع u=x^(2)+6، v=x^(3)−3؛ مشتقتاهما 2x و3x^(2).",
+        "قاعدة القسمة: [(2x)(x^(3)−3)−(x^(2)+6)(3x^(2))]/(x^(3)−3)².",
+        "بالتوزيع والتجميع نحصل على (−x^(4)−18x^(2)−6x)/(x^(3)−3)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=2x^2+x−3 باستعمال التعريف.",
+      "answer": "4x+1",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على h+4xh+2h^2؛ بعد القسمة على h≠0 يصبح 1+4x+2h.",
+        "عند h→0 تزول حدود h، وتبقى 1+4x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=2x^2+x−3 عند x=-2.",
+      "answer": "-7",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=4x+1.",
+        "عوّض x=-2: f′(-2)=4(-2)+1.",
+        "بإجراء العمليات f′(-2)=-7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1b",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=2x^2+x−3 عند x=3.",
+      "answer": "13",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=4x+1.",
+        "عوّض x=3: f′(3)=4(3)+1.",
+        "بإجراء العمليات f′(3)=13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=3x^2−2 باستعمال التعريف.",
+      "answer": "6x",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على 6xh+3h^2؛ بعد القسمة على h≠0 يصبح 6x+3h.",
+        "عند h→0 تزول حدود h، وتبقى 6x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=3x^2−2 عند x=-2.",
+      "answer": "-12",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=6x.",
+        "عوّض x=-2: f′(-2)=6(-2).",
+        "بإجراء العمليات f′(-2)=-12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2b",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=3x^2−2 عند x=3.",
+      "answer": "18",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=6x.",
+        "عوّض x=3: f′(3)=6(3).",
+        "بإجراء العمليات f′(3)=18."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=4x^2−x−1 باستعمال التعريف.",
+      "answer": "8x−1",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على −h+8xh+4h^2؛ بعد القسمة على h≠0 يصبح −1+8x+4h.",
+        "عند h→0 تزول حدود h، وتبقى −1+8x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=4x^2−x−1 عند x=-2.",
+      "answer": "-17",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=8x−1.",
+        "عوّض x=-2: f′(-2)=8(-2)−1.",
+        "بإجراء العمليات f′(-2)=-17."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3b",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=4x^2−x−1 عند x=3.",
+      "answer": "23",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=8x−1.",
+        "عوّض x=3: f′(3)=8(3)−1.",
+        "بإجراء العمليات f′(3)=23."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=x^2−2x باستعمال التعريف.",
+      "answer": "2x−2",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على −2h+2xh+h^2؛ بعد القسمة على h≠0 يصبح −2+2x+h.",
+        "عند h→0 تزول حدود h، وتبقى −2+2x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=x^2−2x عند x=-2.",
+      "answer": "-6",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=2x−2.",
+        "عوّض x=-2: f′(-2)=2(-2)−2.",
+        "بإجراء العمليات f′(-2)=-6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4b",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=x^2−2x عند x=3.",
+      "answer": "4",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=2x−2.",
+        "عوّض x=3: f′(3)=2(3)−2.",
+        "بإجراء العمليات f′(3)=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=x^3+2x^2−3x+1 باستعمال التعريف.",
+      "answer": "3x^2+4x−3",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على −3h+4xh+2h^2+3x^2h+3xh^2+h^3؛ بعد القسمة على h≠0 يصبح −3+4x+2h+3x^2+3xh+h^2.",
+        "عند h→0 تزول حدود h، وتبقى −3+4x+3x^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=x^3+2x^2−3x+1 عند x=-2.",
+      "answer": "1",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=3x^2+4x−3.",
+        "عوّض x=-2: f′(-2)=3(-2)^2+4(-2)−3.",
+        "بإجراء العمليات f′(-2)=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5b",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=x^3+2x^2−3x+1 عند x=3.",
+      "answer": "36",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=3x^2+4x−3.",
+        "عوّض x=3: f′(3)=3(3)^2+4(3)−3.",
+        "بإجراء العمليات f′(3)=36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=x^3+3x^2−4x+2 باستعمال التعريف.",
+      "answer": "3x^2+6x−4",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على −4h+6xh+3h^2+3x^2h+3xh^2+h^3؛ بعد القسمة على h≠0 يصبح −4+6x+3h+3x^2+3xh+h^2.",
+        "عند h→0 تزول حدود h، وتبقى −4+6x+3x^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=x^3+3x^2−4x+2 عند x=-2.",
+      "answer": "-4",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=3x^2+6x−4.",
+        "عوّض x=-2: f′(-2)=3(-2)^2+6(-2)−4.",
+        "بإجراء العمليات f′(-2)=-4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6b",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=x^3+3x^2−4x+2 عند x=3.",
+      "answer": "41",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=3x^2+6x−4.",
+        "عوّض x=3: f′(3)=3(3)^2+6(3)−4.",
+        "بإجراء العمليات f′(3)=41."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=3x^3+2x^2−4x+7.",
+      "answer": "9x^2+4x−4",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (3)x^(3) = (3)×(3)x^(2) = 9x^(2).",
+        "مشتقة (2)x^(2) = (2)×(2)x^(1) = 4x.",
+        "مشتقة (-4)x^(1) = (-4)×(1)x^(0) = −4.",
+        "مشتقة الحد الثابت 7 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=9x^(2)+4x−4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=2x^2−5x+8.",
+      "answer": "4x−5",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (2)x^(2) = (2)×(2)x^(1) = 4x.",
+        "مشتقة (-5)x^(1) = (-5)×(1)x^(0) = −5.",
+        "مشتقة الحد الثابت 8 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=4x−5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=x^3+2x^2−6x+9.",
+      "answer": "3x^2+4x−6",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (1)x^(3) = (1)×(3)x^(2) = 3x^(2).",
+        "مشتقة (2)x^(2) = (2)×(2)x^(1) = 4x.",
+        "مشتقة (-6)x^(1) = (-6)×(1)x^(0) = −6.",
+        "مشتقة الحد الثابت 9 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=3x^(2)+4x−6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=−2x^(5/2)+5x^(1/2)+3x^(-1/3)، x>0.",
+      "answer": "−5x^(3/2)+5/2x^(-1/2)−x^(-4/3)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (-2)x^(5/2) = (-2)×(5/2)x^(3/2) = −5x^(3/2).",
+        "مشتقة (5)x^(1/2) = (5)×(1/2)x^(-1/2) = 5/2x^(-1/2).",
+        "مشتقة (3)x^(-1/3) = (3)×(-1/3)x^(-4/3) = −x^(-4/3).",
+        "بجمع الحدود المشتقة: f′(x)=−5x^(3/2)+5/2x^(-1/2)−x^(-4/3) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=−2x^(5/2)+6x^(1/2)+3x^(-1/3)، x>0.",
+      "answer": "−5x^(3/2)+3x^(-1/2)−x^(-4/3)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (-2)x^(5/2) = (-2)×(5/2)x^(3/2) = −5x^(3/2).",
+        "مشتقة (6)x^(1/2) = (6)×(1/2)x^(-1/2) = 3x^(-1/2).",
+        "مشتقة (3)x^(-1/3) = (3)×(-1/3)x^(-4/3) = −x^(-4/3).",
+        "بجمع الحدود المشتقة: f′(x)=−5x^(3/2)+3x^(-1/2)−x^(-4/3) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=−2x^(5/2)+7x^(1/2)+3x^(-1/3)، x>0.",
+      "answer": "−5x^(3/2)+7/2x^(-1/2)−x^(-4/3)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (-2)x^(5/2) = (-2)×(5/2)x^(3/2) = −5x^(3/2).",
+        "مشتقة (7)x^(1/2) = (7)×(1/2)x^(-1/2) = 7/2x^(-1/2).",
+        "مشتقة (3)x^(-1/3) = (3)×(-1/3)x^(-4/3) = −x^(-4/3).",
+        "بجمع الحدود المشتقة: f′(x)=−5x^(3/2)+7/2x^(-1/2)−x^(-4/3) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=−2x^(5/2)+8x^(1/2)+3x^(-1/3)، x>0.",
+      "answer": "−5x^(3/2)+4x^(-1/2)−x^(-4/3)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (-2)x^(5/2) = (-2)×(5/2)x^(3/2) = −5x^(3/2).",
+        "مشتقة (8)x^(1/2) = (8)×(1/2)x^(-1/2) = 4x^(-1/2).",
+        "مشتقة (3)x^(-1/3) = (3)×(-1/3)x^(-4/3) = −x^(-4/3).",
+        "بجمع الحدود المشتقة: f′(x)=−5x^(3/2)+4x^(-1/2)−x^(-4/3) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=2x^3+2x^2−11x+14.",
+      "answer": "6x^2+4x−11",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (2)x^(3) = (2)×(3)x^(2) = 6x^(2).",
+        "مشتقة (2)x^(2) = (2)×(2)x^(1) = 4x.",
+        "مشتقة (-11)x^(1) = (-11)×(1)x^(0) = −11.",
+        "مشتقة الحد الثابت 14 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=6x^(2)+4x−11."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=−2x^(5/2)+10x^(1/2)+3x^(-1/3)، x>0.",
+      "answer": "−5x^(3/2)+5x^(-1/2)−x^(-4/3)",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (-2)x^(5/2) = (-2)×(5/2)x^(3/2) = −5x^(3/2).",
+        "مشتقة (10)x^(1/2) = (10)×(1/2)x^(-1/2) = 5x^(-1/2).",
+        "مشتقة (3)x^(-1/3) = (3)×(-1/3)x^(-4/3) = −x^(-4/3).",
+        "بجمع الحدود المشتقة: f′(x)=−5x^(3/2)+5x^(-1/2)−x^(-4/3) على x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=2x^2−13x+16.",
+      "answer": "4x−13",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (2)x^(2) = (2)×(2)x^(1) = 4x.",
+        "مشتقة (-13)x^(1) = (-13)×(1)x^(0) = −13.",
+        "مشتقة الحد الثابت 16 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=4x−13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=−1/3x^3+6x^2+20.",
+      "answer": "−x^2+12x",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (-1/3)x^(3) = (-1/3)×(3)x^(2) = −x^(2).",
+        "مشتقة (6)x^(2) = (6)×(2)x^(1) = 12x.",
+        "مشتقة الحد الثابت 20 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=−x^(2)+12x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17aa",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=−1/3x^3+6x^2+20 عند x=2.",
+      "answer": "20",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=−x^2+12x.",
+        "عوّض x=2: f′(2)=−(2)^2+12(2).",
+        "بإجراء العمليات f′(2)=20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17ab",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=−1/3x^3+6x^2+20 عند x=14.",
+      "answer": "-28",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=−x^2+12x.",
+        "عوّض x=14: f′(14)=−(14)^2+12(14).",
+        "بإجراء العمليات f′(14)=-28."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17ac",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=−1/3x^3+6x^2+20 عند x=20.",
+      "answer": "-160",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=−x^2+12x.",
+        "عوّض x=20: f′(20)=−(20)^2+12(20).",
+        "بإجراء العمليات f′(20)=-160."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17c",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=−1/3x^3+6x^2+20 على [0,24].",
+      "answer": "الصغرى -1132 عند ['24']؛ العظمى 308 عند ['12'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=−x^2+12x.",
+        "حل f′(x)=0 داخل الفترة: 12؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(0)=20؛ f(24)=-1132؛ f(12)=308.",
+        "بالمقارنة الصغرى -1132 عند ['24']؛ العظمى 308 عند ['12'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3+12x^2+24x+2 على [-5,0].",
+      "answer": "الصغرى -68 عند ['-5']؛ العظمى 2 عند ['0'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2+24x+24.",
+        "حل f′(x)=0 داخل الفترة: -2؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(-5)=-68؛ f(0)=2؛ f(-2)=-14.",
+        "بالمقارنة الصغرى -68 عند ['-5']؛ العظمى 2 عند ['0'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3−3x^2−12x+2 على [-3,3].",
+      "answer": "الصغرى -43 عند ['-3']؛ العظمى 9 عند ['-1'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2−6x−12.",
+        "حل f′(x)=0 داخل الفترة: 2، -1؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(-3)=-43؛ f(3)=-7؛ f(2)=-18؛ f(-1)=9.",
+        "بالمقارنة الصغرى -43 عند ['-3']؛ العظمى 9 عند ['-1'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3+2 على [1,4].",
+      "answer": "الصغرى 4 عند ['1']؛ العظمى 130 عند ['4'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2.",
+        "حل f′(x)=0 داخل الفترة: لا توجد جذور داخلية؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(1)=4؛ f(4)=130.",
+        "بالمقارنة الصغرى 4 عند ['1']؛ العظمى 130 عند ['4'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3+30x^2+150x+2 على [-6,-3].",
+      "answer": "الصغرى -250 عند ['-6']؛ العظمى -232 عند ['-3'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2+60x+150.",
+        "حل f′(x)=0 داخل الفترة: -5؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(-6)=-250؛ f(-3)=-232؛ f(-5)=-248.",
+        "بالمقارنة الصغرى -250 عند ['-6']؛ العظمى -232 عند ['-3'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3−6x^2+2 على [0,3].",
+      "answer": "الصغرى -6 عند ['2']؛ العظمى 2 عند ['0', '3'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2−12x.",
+        "حل f′(x)=0 داخل الفترة: 2؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(0)=2؛ f(3)=2؛ f(2)=-6.",
+        "بالمقارنة الصغرى -6 عند ['2']؛ العظمى 2 عند ['0', '3'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3+54x^2+486x+2 على [-11,-8].",
+      "answer": "الصغرى -1472 عند ['-11']؛ العظمى -1454 عند ['-8'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2+108x+486.",
+        "حل f′(x)=0 داخل الفترة: -9؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(-11)=-1472؛ f(-8)=-1454؛ f(-9)=-1456.",
+        "بالمقارنة الصغرى -1472 عند ['-11']؛ العظمى -1454 عند ['-8'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3−6x^2+6x+2 على [0,3].",
+      "answer": "الصغرى 2 عند ['0']؛ العظمى 20 عند ['3'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2−12x+6.",
+        "حل f′(x)=0 داخل الفترة: 1؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(0)=2؛ f(3)=20؛ f(1)=4.",
+        "بالمقارنة الصغرى 2 عند ['0']؛ العظمى 20 عند ['3'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3−9x^2+2 على [-1,4].",
+      "answer": "الصغرى -25 عند ['3']؛ العظمى 2 عند ['0'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2−18x.",
+        "حل f′(x)=0 داخل الفترة: 0، 3؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(-1)=-9؛ f(4)=-14؛ f(0)=2؛ f(3)=-25.",
+        "بالمقارنة الصغرى -25 عند ['3']؛ العظمى 2 عند ['0'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=2x^3+3x^2−36x+2 على [-5,5].",
+      "answer": "الصغرى -42 عند ['2']؛ العظمى 147 عند ['5'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=6x^2+6x−36.",
+        "حل f′(x)=0 داخل الفترة: 2، -3؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(-5)=7؛ f(5)=147؛ f(2)=-42؛ f(-3)=83.",
+        "بالمقارنة الصغرى -42 عند ['2']؛ العظمى 147 عند ['5'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=−5x^2+22x+3 على [0,4].",
+      "answer": "الصغرى 3 عند ['0']؛ العظمى 136/5 عند ['11/5'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=−10x+22.",
+        "حل f′(x)=0 داخل الفترة: 11/5؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(0)=3؛ f(4)=11؛ f(11/5)=136/5.",
+        "بالمقارنة الصغرى 3 عند ['0']؛ العظمى 136/5 عند ['11/5'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27c",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "هل يصل النموذج السابق إلى ارتفاع 25 m؟",
+      "answer": "نعم؛ العظمى 136/5 m=27.2 m.",
+      "steps": [
+        "النموذج f(t)=−5t²+22t+3 متصل على [0,4].",
+        "f(0)=3 وأقصى قيمة f(11/5)=136/5=27.2.",
+        "لأن 3<25<27.2، توجد لحظة يصل فيها الارتفاع إلى 25 m بنظرية القيمة المتوسطة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (6x)(3x^(3)−2x+1) على المجال x>0.",
+      "answer": "72x^(3)−24x+6",
+      "steps": [
+        "ضع u=6x، v=3x^(3)−2x+1؛ إذن u′=6، v′=9x^(2)−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (6)(3x^(3)−2x+1)+(6x)(9x^(2)−2).",
+        "وزّع واجمع الحدود المتشابهة: 72x^(3)−24x+6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (5x^(2)+2x)(3x^(4)−2x+1) على المجال x>0.",
+      "answer": "90x^(5)+30x^(4)−30x^(2)+2x+2",
+      "steps": [
+        "ضع u=5x^(2)+2x، v=3x^(4)−2x+1؛ إذن u′=10x+2، v′=12x^(3)−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (10x+2)(3x^(4)−2x+1)+(5x^(2)+2x)(12x^(3)−2).",
+        "وزّع واجمع الحدود المتشابهة: 90x^(5)+30x^(4)−30x^(2)+2x+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (x^(3)+2x)(3x^(2)−2x+1) على المجال x>0.",
+      "answer": "15x^(4)−8x^(3)+21x^(2)−8x+2",
+      "steps": [
+        "ضع u=x^(3)+2x، v=3x^(2)−2x+1؛ إذن u′=3x^(2)+2، v′=6x−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (3x^(2)+2)(3x^(2)−2x+1)+(x^(3)+2x)(6x−2).",
+        "وزّع واجمع الحدود المتشابهة: 15x^(4)−8x^(3)+21x^(2)−8x+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (2x^(3/2)+2x)(3x^(3)−2x+1) على المجال x>0.",
+      "answer": "27x^(7/2)+24x^(3)−10x^(3/2)−8x+3x^(1/2)+2",
+      "steps": [
+        "ضع u=2x^(3/2)+2x، v=3x^(3)−2x+1؛ إذن u′=3x^(1/2)+2، v′=9x^(2)−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (3x^(1/2)+2)(3x^(3)−2x+1)+(2x^(3/2)+2x)(9x^(2)−2).",
+        "وزّع واجمع الحدود المتشابهة: 27x^(7/2)+24x^(3)−10x^(3/2)−8x+3x^(1/2)+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (3x^(3/2)+2x)(3x^(4)−2x+1) على المجال x>0.",
+      "answer": "99/2x^(9/2)+30x^(4)−15x^(3/2)−8x+9/2x^(1/2)+2",
+      "steps": [
+        "ضع u=3x^(3/2)+2x، v=3x^(4)−2x+1؛ إذن u′=9/2x^(1/2)+2، v′=12x^(3)−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (9/2x^(1/2)+2)(3x^(4)−2x+1)+(3x^(3/2)+2x)(12x^(3)−2).",
+        "وزّع واجمع الحدود المتشابهة: 99/2x^(9/2)+30x^(4)−15x^(3/2)−8x+9/2x^(1/2)+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (4x^(2)+2x)(3x^(2)−2x+1) على المجال x>0.",
+      "answer": "48x^(3)−6x^(2)+2",
+      "steps": [
+        "ضع u=4x^(2)+2x، v=3x^(2)−2x+1؛ إذن u′=8x+2، v′=6x−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (8x+2)(3x^(2)−2x+1)+(4x^(2)+2x)(6x−2).",
+        "وزّع واجمع الحدود المتشابهة: 48x^(3)−6x^(2)+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (5x^(3/2)+2x)(3x^(3)−2x+1) على المجال x>0.",
+      "answer": "135/2x^(7/2)+24x^(3)−25x^(3/2)−8x+15/2x^(1/2)+2",
+      "steps": [
+        "ضع u=5x^(3/2)+2x، v=3x^(3)−2x+1؛ إذن u′=15/2x^(1/2)+2، v′=9x^(2)−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (15/2x^(1/2)+2)(3x^(3)−2x+1)+(5x^(3/2)+2x)(9x^(2)−2).",
+        "وزّع واجمع الحدود المتشابهة: 135/2x^(7/2)+24x^(3)−25x^(3/2)−8x+15/2x^(1/2)+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (x^(3/2)+2x)(3x^(4)−2x+1) على المجال x>0.",
+      "answer": "33/2x^(9/2)+30x^(4)−5x^(3/2)−8x+3/2x^(1/2)+2",
+      "steps": [
+        "ضع u=x^(3/2)+2x، v=3x^(4)−2x+1؛ إذن u′=3/2x^(1/2)+2، v′=12x^(3)−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (3/2x^(1/2)+2)(3x^(4)−2x+1)+(x^(3/2)+2x)(12x^(3)−2).",
+        "وزّع واجمع الحدود المتشابهة: 33/2x^(9/2)+30x^(4)−5x^(3/2)−8x+3/2x^(1/2)+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (4x)(3x^(2)−2x+1) على المجال x>0.",
+      "answer": "36x^(2)−16x+4",
+      "steps": [
+        "ضع u=4x، v=3x^(2)−2x+1؛ إذن u′=4، v′=6x−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (4)(3x^(2)−2x+1)+(4x)(6x−2).",
+        "وزّع واجمع الحدود المتشابهة: 36x^(2)−16x+4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (3x^(3/2)+2x)(3x^(3)−2x+1) على المجال x>0.",
+      "answer": "81/2x^(7/2)+24x^(3)−15x^(3/2)−8x+9/2x^(1/2)+2",
+      "steps": [
+        "ضع u=3x^(3/2)+2x، v=3x^(3)−2x+1؛ إذن u′=9/2x^(1/2)+2، v′=9x^(2)−2.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (9/2x^(1/2)+2)(3x^(3)−2x+1)+(3x^(3/2)+2x)(9x^(2)−2).",
+        "وزّع واجمع الحدود المتشابهة: 81/2x^(7/2)+24x^(3)−15x^(3/2)−8x+9/2x^(1/2)+2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38a",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (180x−12)/(x+1/5) حيث المقام غير صفر.",
+      "answer": "(48)/(x+1/5)²",
+      "steps": [
+        "ضع u=180x−12، v=x+1/5؛ مشتقتاهما 180 و1.",
+        "قاعدة القسمة: [(180)(x+1/5)−(180x−12)(1)]/(x+1/5)².",
+        "بالتوزيع والتجميع نحصل على (48)/(x+1/5)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38bc",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "للنموذج s(m)=(180m−12)/(m+1/5)، m≥0، صف معدل تغيره وكيف يؤثر اختيار الكتلة.",
+      "answer": "s′=48/(m+1/5)² موجب متناقص؛ الزيادة الحدية تتناقص؛ يلزم معيار للتحكم أيضاً.",
+      "steps": [
+        "من قاعدة القسمة s′(m)=48/(m+1/5)².",
+        "لـ m≥0 المقام موجب ومتزايد، فالمعدل موجب ويتناقص؛ s تزيد بمكاسب حدية متناقصة.",
+        "اختيار الكتلة يتطلب معيارا إضافيا للتحكم أو التكلفة، ولا تكفي زيادة السرعة وحدها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (2x+2)/(2x^(4)+2) حيث المقام غير صفر.",
+      "answer": "(−12x^(4)−16x^(3)+4)/(2x^(4)+2)²",
+      "steps": [
+        "ضع u=2x+2، v=2x^(4)+2؛ مشتقتاهما 2 و8x^(3).",
+        "قاعدة القسمة: [(2)(2x^(4)+2)−(2x+2)(8x^(3))]/(2x^(4)+2)².",
+        "بالتوزيع والتجميع نحصل على (−12x^(4)−16x^(3)+4)/(2x^(4)+2)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (x^(2)−3x+2)/(2x+3) حيث المقام غير صفر.",
+      "answer": "(2x^(2)+6x−13)/(2x+3)²",
+      "steps": [
+        "ضع u=x^(2)−3x+2، v=2x+3؛ مشتقتاهما 2x−3 و2.",
+        "قاعدة القسمة: [(2x−3)(2x+3)−(x^(2)−3x+2)(2)]/(2x+3)².",
+        "بالتوزيع والتجميع نحصل على (2x^(2)+6x−13)/(2x+3)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (2x^(3)−3x+2)/(2x^(2)+4) حيث المقام غير صفر.",
+      "answer": "(4x^(4)+30x^(2)−8x−12)/(2x^(2)+4)²",
+      "steps": [
+        "ضع u=2x^(3)−3x+2، v=2x^(2)+4؛ مشتقتاهما 6x^(2)−3 و4x.",
+        "قاعدة القسمة: [(6x^(2)−3)(2x^(2)+4)−(2x^(3)−3x+2)(4x)]/(2x^(2)+4)².",
+        "بالتوزيع والتجميع نحصل على (4x^(4)+30x^(2)−8x−12)/(2x^(2)+4)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (2)/(2x^(3)+2) حيث المقام غير صفر.",
+      "answer": "(−12x^(2))/(2x^(3)+2)²",
+      "steps": [
+        "ضع u=2، v=2x^(3)+2؛ مشتقتاهما 0 و6x^(2).",
+        "قاعدة القسمة: [(0)(2x^(3)+2)−(2)(6x^(2))]/(2x^(3)+2)².",
+        "بالتوزيع والتجميع نحصل على (−12x^(2))/(2x^(3)+2)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (4x^(2)−3x+2)/(2x^(4)+3) حيث المقام غير صفر.",
+      "answer": "(−16x^(5)+18x^(4)−16x^(3)+24x−9)/(2x^(4)+3)²",
+      "steps": [
+        "ضع u=4x^(2)−3x+2، v=2x^(4)+3؛ مشتقتاهما 8x−3 و8x^(3).",
+        "قاعدة القسمة: [(8x−3)(2x^(4)+3)−(4x^(2)−3x+2)(8x^(3))]/(2x^(4)+3)².",
+        "بالتوزيع والتجميع نحصل على (−16x^(5)+18x^(4)−16x^(3)+24x−9)/(2x^(4)+3)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (5x^(3)−3x+2)/(2x+4) حيث المقام غير صفر.",
+      "answer": "(20x^(3)+60x^(2)−16)/(2x+4)²",
+      "steps": [
+        "ضع u=5x^(3)−3x+2، v=2x+4؛ مشتقتاهما 15x^(2)−3 و2.",
+        "قاعدة القسمة: [(15x^(2)−3)(2x+4)−(5x^(3)−3x+2)(2)]/(2x+4)².",
+        "بالتوزيع والتجميع نحصل على (20x^(3)+60x^(2)−16)/(2x+4)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (−2x+2)/(2x^(2)+2) حيث المقام غير صفر.",
+      "answer": "(4x^(2)−8x−4)/(2x^(2)+2)²",
+      "steps": [
+        "ضع u=−2x+2، v=2x^(2)+2؛ مشتقتاهما −2 و4x.",
+        "قاعدة القسمة: [(−2)(2x^(2)+2)−(−2x+2)(4x)]/(2x^(2)+2)².",
+        "بالتوزيع والتجميع نحصل على (4x^(2)−8x−4)/(2x^(2)+2)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (2x^(2)−3x+2)/(2x^(3)+3) حيث المقام غير صفر.",
+      "answer": "(−4x^(4)+12x^(3)−12x^(2)+12x−9)/(2x^(3)+3)²",
+      "steps": [
+        "ضع u=2x^(2)−3x+2، v=2x^(3)+3؛ مشتقتاهما 4x−3 و6x^(2).",
+        "قاعدة القسمة: [(4x−3)(2x^(3)+3)−(2x^(2)−3x+2)(6x^(2))]/(2x^(3)+3)².",
+        "بالتوزيع والتجميع نحصل على (−4x^(4)+12x^(3)−12x^(2)+12x−9)/(2x^(3)+3)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (3x^(3)−3x+2)/(2x^(4)+4) حيث المقام غير صفر.",
+      "answer": "(−6x^(6)+18x^(4)−16x^(3)+36x^(2)−12)/(2x^(4)+4)²",
+      "steps": [
+        "ضع u=3x^(3)−3x+2، v=2x^(4)+4؛ مشتقتاهما 9x^(2)−3 و8x^(3).",
+        "قاعدة القسمة: [(9x^(2)−3)(2x^(4)+4)−(3x^(3)−3x+2)(8x^(3))]/(2x^(4)+4)².",
+        "بالتوزيع والتجميع نحصل على (−6x^(6)+18x^(4)−16x^(3)+36x^(2)−12)/(2x^(4)+4)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "topic": "المشتقات",
+      "prompt": "اشتق (x+2)/(2x+2) حيث المقام غير صفر.",
+      "answer": "(−2)/(2x+2)²",
+      "steps": [
+        "ضع u=x+2، v=2x+2؛ مشتقتاهما 1 و2.",
+        "قاعدة القسمة: [(1)(2x+2)−(x+2)(2)]/(2x+2)².",
+        "بالتوزيع والتجميع نحصل على (−2)/(2x+2)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49a",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=1/6x^3−21/2x^2+180x.",
+      "answer": "1/2x^2−21x+180",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (1/6)x^(3) = (1/6)×(3)x^(2) = 1/2x^(2).",
+        "مشتقة (-21/2)x^(2) = (-21/2)×(2)x^(1) = −21x.",
+        "مشتقة (180)x^(1) = (180)×(1)x^(0) = 180.",
+        "بجمع الحدود المشتقة: f′(x)=1/2x^(2)−21x+180."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49bc",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "إذا R(x)=x³/6−21x²/2+180x، جد نقاط انعدام المعدل الحدي وفسر.",
+      "answer": "x=12 و30؛ نقاط حرجة لا تضمن الربح الأعلى بلا مقارنة.",
+      "steps": [
+        "R′=x²/2−21x+180.",
+        "حل R′=0 يعطي x²−42x+360=(x−12)(x−30)=0.",
+        "النقطتان 12 و30؛ إشارة المشتقة تتغير من موجب لسالب عند 12 ومن سالب لموجب عند 30؛ يلزم فحص المجال والتكاليف لتقرير الربح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد معادلة مماس f=3x^2+2x−5 عند x=1.",
+      "answer": "y=8x+(-8)",
+      "steps": [
+        "عند x₀=1، f(x₀)=0؛ نقطة التماس (1،0).",
+        "نشتق: f′(x)=6x+2؛ ميل المماس f′(1)=8.",
+        "معادلة النقطة والميل: y−(0)=(8)(x−(1)).",
+        "بالتبسيط: y=8x−8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد معادلة مماس f=x^2+x−4 عند x=-2.",
+      "answer": "y=-3x+(-8)",
+      "steps": [
+        "عند x₀=-2، f(x₀)=-2؛ نقطة التماس (-2،-2).",
+        "نشتق: f′(x)=2x+1؛ ميل المماس f′(-2)=-3.",
+        "معادلة النقطة والميل: y−(-2)=(-3)(x−(-2)).",
+        "بالتبسيط: y=−3x−8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد معادلة مماس f=2x^2−3 عند x=5.",
+      "answer": "y=20x+(-53)",
+      "steps": [
+        "عند x₀=5، f(x₀)=47؛ نقطة التماس (5،47).",
+        "نشتق: f′(x)=4x؛ ميل المماس f′(5)=20.",
+        "معادلة النقطة والميل: y−(47)=(20)(x−(5)).",
+        "بالتبسيط: y=20x−53."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد معادلة مماس f=3x^2−x−2 عند x=-6/5.",
+      "answer": "y=-41/5x+(-158/25)",
+      "steps": [
+        "عند x₀=-6/5، f(x₀)=88/25؛ نقطة التماس (-6/5،88/25).",
+        "نشتق: f′(x)=6x−1؛ ميل المماس f′(-6/5)=-41/5.",
+        "معادلة النقطة والميل: y−(88/25)=(-41/5)(x−(-6/5)).",
+        "بالتبسيط: y=−41/5x−158/25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد معادلة مماس f=x^2−2x−1 عند x=10.",
+      "answer": "y=18x+(-101)",
+      "steps": [
+        "عند x₀=10، f(x₀)=79؛ نقطة التماس (10،79).",
+        "نشتق: f′(x)=2x−2؛ ميل المماس f′(10)=18.",
+        "معادلة النقطة والميل: y−(79)=(18)(x−(10)).",
+        "بالتبسيط: y=18x−101."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55a",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد المشتقة من الرتبة 2 لـ 4x^5−3x^3+6.",
+      "answer": "80x^3−18x",
+      "steps": [
+        "f′=20x⁴−9x².",
+        "اشتق الحدين مرة أخرى: 80x³ و−18x.",
+        "f″=80x³−18x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55b",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد المشتقة من الرتبة 3 لـ −2x^7+4x^4−6x^3+10x.",
+      "answer": "−420x^4+96x−36",
+      "steps": [
+        "f′=−14x⁶+16x³−18x²+10.",
+        "f″=−84x⁵+48x²−36x.",
+        "f‴=−420x⁴+96x−36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55c",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد المشتقة الرابعة لـ 4x^(2)+2x^(-2)+3x^(-3).",
+      "answer": "240x^(-6)+1080x^(-7)",
+      "steps": [
+        "f′=8x−4x^(−3)−9x^(−4)، وf″=8+12x^(−4)+36x^(−5).",
+        "f‴=−48x^(−5)−180x^(−6).",
+        "f⁽⁴⁾=240x^(−6)+1080x^(−7)، حيث x≠0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "أنشئ وارسم دالة تحقق f′(−2)=f′(2)=0.",
+      "answer": "f=x³−12x",
+      "steps": [
+        "اختر مشتقة 3(x+2)(x−2)=3x²−12.",
+        "دالة مناسبة f=x³−12x؛ للرسم تمر بالأصل ولها نقاط حرجة عند ±2.",
+        "بالاشتقاق f′(−2)=12−12=0 وf′(2)=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "أنشئ وارسم دالة تحقق f′(−1)=f′(0)=f′(2)=−2.",
+      "answer": "f=−2x",
+      "steps": [
+        "اختر دالة خطية ميلها −2، مثل f=−2x.",
+        "رسمها خط مستقيم يمر بالنقطتين (0,0) و(1,−2).",
+        "مشتقتها ثابتة −2؛ فتتحقق الشروط عند −1 و0 و2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "أنشئ وارسم دالة تحقق f′(−1)=f′(1)=f′(3)=0.",
+      "answer": "f=x⁴/4−x³−x²/2+3x",
+      "steps": [
+        "اختر f′=(x+1)(x−1)(x−3)=x³−3x²−x+3.",
+        "دالة تحقق ذلك f=x⁴/4−x³−x²/2+3x؛ ارسمها باستخدام نقاطها الحرجة الثلاث.",
+        "عند −1 و1 و3 ينعدم عامل من عوامل f′، فتتحقق الشروط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "أنشئ وارسم دالة تحقق المشتقة غير معرفة عند 3.",
+      "answer": "f=|x−3|",
+      "steps": [
+        "اختر f=|x−3|، ورسمها حرف V رأسه (3,0).",
+        "فرق القسمة عند 3 يساوي |h|/h.",
+        "الميل الأيسر −1 والأيمن 1؛ لذلك لا توجد مشتقة عند 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60a",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "بيانات زمن مذاكرة افتراضية: [(40, '64'), (80, '84'), (120, '96'), (160, '100'), (200, '96'), (240, '84')]؛ جد النموذج التربيعي.",
+      "answer": "−1/400t^2+4/5t+36",
+      "steps": [
+        "ضع f(t)=at²+bt+c؛ القيم عند 40 و80 و120 هي 64 و84 و96.",
+        "الفروق الثانية −8؛ 2a(40²)=−8، فينتج a=−1/400. من الفرق الأول 20 نحصل على b=4/5، ثم c=36.",
+        "النموذج −t²/400+4t/5+36؛ يعطي عند 160،200،240 القيم 100،96،84؛ يطابق البيانات كلها."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60b",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد القيم القصوى المطلقة لـ f=−1/400x^2+4/5x+36 على [40,240].",
+      "answer": "الصغرى 64 عند ['40']؛ العظمى 100 عند ['160'].",
+      "steps": [
+        "الدالة كثيرة حدود متصلة على الفترة المغلقة؛ f′(x)=−1/200x+4/5.",
+        "حل f′(x)=0 داخل الفترة: 160؛ اختبر هذه النقاط مع الطرفين.",
+        "القيم المحسوبة: f(40)=64؛ f(240)=84؛ f(160)=100.",
+        "بالمقارنة الصغرى 64 عند ['40']؛ العظمى 100 عند ['160'].."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60c",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "هل يثبت النموذج أن زيادة المذاكرة تقلل الدرجة بعد الذروة؟",
+      "answer": "لا؛ علاقة نموذجية وصفية وليست سبباً مثبتاً.",
+      "steps": [
+        "النموذج يصف القيم المعطاة، وذروته عند t=160.",
+        "الانخفاض في النموذج بعد الذروة لا يثبت أن المذاكرة هي سبب الانخفاض؛ قد توجد عوامل مربكة.",
+        "لا نستنتج علاقة سببية دون تصميم دراسة مناسب، ولا نعمم خارج نطاق البيانات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "اشتق مساحة الدائرة πr² وحجم الكرة 4πr³/3 ومساحة مربع a² وحجم مكعب a³.",
+      "answer": "2πr؛ 4πr²؛ 2a؛ 3a².",
+      "steps": [
+        "اشتق بالنسبة إلى المتغير المعني: (πr²)′=2πr و(4πr³/3)′=4πr².",
+        "(a²)′=2a و(a³)′=3a².",
+        "الأوليان محيط الدائرة ومساحة سطح الكرة، والأخريان نصف محيط المربع ونصف مساحة سطح المكعب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "قارن [f′(x)]² ومشتقة [f(x)]² عندما f=3x²+2x.",
+      "answer": "الأولى (6x+2)²؛ الثانية 2(3x²+2x)(6x+2).",
+      "steps": [
+        "f′=6x+2، ومن ثم مربع المشتقة (6x+2)².",
+        "مشتقة مربع الدالة بقاعدة الضرب f′f+ff′=2ff′.",
+        "فتساوي 2(3x²+2x)(6x+2)، وهي ليست مربع المشتقة عموما."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "اشتق 4x²y³+5xz²−3xy²+7x⁵−2x⁸yz بالنسبة إلى y مع ثبات x,z.",
+      "answer": "12x²y²−6xy−2x⁸z",
+      "steps": [
+        "اعتبر x,z ثابتين؛ مشتقة 4x²y³ هي 12x²y² ومشتقة −3xy² هي −6xy.",
+        "الحدان 5xz² و7x⁵ ثابتان بالنسبة إلى y فمشتقتهما صفر.",
+        "مشتقة −2x⁸yz هي −2x⁸z؛ الجمع 12x²y²−6xy−2x⁸z."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "برهن قاعدة الضرب بالتعريف.",
+      "answer": "أضف واطرح f(x)g(x+h) في البسط؛ احصل على g(x+h)Δf/h+f(x)Δg/h ثم خذ النهاية.",
+      "steps": [
+        "بسط فرق القسمة للضرب f(x+h)g(x+h)−f(x)g(x).",
+        "أضف واطرح f(x)g(x+h)، واقسم على h: g(x+h)Δf/h+f(x)Δg/h.",
+        "بالاتصال والاشتقاق تكون النهاية g(x)f′(x)+f(x)g′(x)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "إذا f=x^(4n+2) حيث n ثابت، فما مشتقتها على x>0؟",
+      "answer": "(4n+2)x^(4n+1)",
+      "steps": [
+        "الأس p=4n+2 ثابت لأن n ثابت.",
+        "قاعدة القوة: f′=p x^(p−1).",
+        "بالتعويض (4n+2)x^(4n+1)، حيث x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=4x^2−3x+5 باستعمال التعريف.",
+      "answer": "8x−3",
+      "steps": [
+        "اكتب [f(x+h)−f(x)]/h للدالة المعطاة.",
+        "بتوسيع البسط نحصل على −3h+8xh+4h^2؛ بعد القسمة على h≠0 يصبح −3+8x+4h.",
+        "عند h→0 تزول حدود h، وتبقى −3+8x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66a",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "جد قيمة مشتقة f(x)=4x^2−3x+5 عند x=1.",
+      "answer": "5",
+      "steps": [
+        "اشتق الدالة حدّا حدّا بقاعدة القوة؛ f′(x)=8x−3.",
+        "عوّض x=1: f′(1)=8(1)−3.",
+        "بإجراء العمليات f′(1)=5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "برهن قاعدة القسمة من تعريف المشتقة.",
+      "answer": "بعد توحيد المقامات، أضف واطرح f(x)g(x)؛ البسط g(x)Δf−f(x)Δg؛ المقام h g(x+h)g(x).",
+      "steps": [
+        "فرق القسمة لـ f/g بعد توحيد المقامات له مقام h g(x+h)g(x).",
+        "البسط g(x)f(x+h)−f(x)g(x+h)=g(x)Δf−f(x)Δg.",
+        "بعد القسمة وأخذ النهاية يكون (g f′−f g′)/g²، بشرط g(x)≠0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "topic": "المشتقات",
+      "prompt": "هل لدالتين مختلفتين المشتقة نفسها؟",
+      "answer": "نعم؛ x² وx²+7.",
+      "steps": [
+        "خذ f=x² وg=x²+7؛ تختلفان بثابت.",
+        "f′=2x، وg′=2x+0=2x.",
+        "إذن لهما المشتقة نفسها مع اختلاف قيمهما."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "جد ميل f=x^2+x−1 عند x=2.",
+      "answer": "5",
+      "steps": [
+        "طبق قاعدة القوة على x²+x−1.",
+        "f′=2x+1.",
+        "عند x=2 يكون الميل 4+1=5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "جد ميل f=x^2 عند x=2.",
+      "answer": "4",
+      "steps": [
+        "لدالة f=x² قاعدة القوة تعطي f′=2x.",
+        "الميل عند نقطة يساوي قيمة المشتقة عندها.",
+        "f′(2)=2×2=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "جد ميل f=x^2−x+1 عند x=2.",
+      "answer": "3",
+      "steps": [
+        "اشتق x²−x+1 حدّا حدّا.",
+        "f′=2x−1.",
+        "عند x=2 يكون الميل 4−1=3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "جد نهاية (x²−9)/(x−(3)) عند x→3.",
+      "answer": "6",
+      "steps": [
+        "حلل x²−9=(x−(3))(x+(3)).",
+        "عندما x≠3 يختزل الكسر إلى x+(3).",
+        "النهاية عند 3 تساوي 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "جد نهاية (x²−4)/(x−(-2)) عند x→-2.",
+      "answer": "-4",
+      "steps": [
+        "حلل x²−4=(x−(-2))(x+(-2)).",
+        "عندما x≠-2 يختزل الكسر إلى x+(-2).",
+        "النهاية عند -2 تساوي -4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "جد نهاية (x²−16)/(x−(4)) عند x→4.",
+      "answer": "8",
+      "steps": [
+        "حلل x²−16=(x−(4))(x+(4)).",
+        "عندما x≠4 يختزل الكسر إلى x+(4).",
+        "النهاية عند 4 تساوي 8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "لتكرارات القيم 0…5: [3, 4, 8, 7, 5, 3] جد التوزيع.",
+      "answer": "['1/10', '2/15', '4/15', '7/30', '1/6', '1/10']",
+      "steps": [
+        "مجموع التكرارات 3+4+8+7+5+3=30.",
+        "احتمال القيمة k هو تكرارها مقسوما على 30.",
+        "للقيم 0 إلى 5: 1/10،2/15،4/15،7/30،1/6،1/10؛ ومجموعها 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "صف توزيع [14, 16, 16, 18, 18, 20, 20, 22].",
+      "answer": "متماثل؛ المتوسط والوسيط 18؛ المدى 8.",
+      "steps": [
+        "القيم مرتبة؛ الأزواج حول 18 هي (14,22)،(16,20)،(16,20)،(18,18).",
+        "المجموع 144، فالمتوسط 144/8=18؛ الوسيط (18+18)/2=18.",
+        "التوزيع متماثل والمدى 22−14=8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "استخدم أول خمسة حدود لسلسلة cos عند x≈0.69813170.",
+      "answer": "0.766",
+      "steps": [
+        "بالراديان استخدم cos x≈1−x²/2!+x⁴/4!−x⁶/6!+x⁸/8!.",
+        "عوّض x=0.69813170 في الحدود الخمسة واجمعها.",
+        "القيمة ≈0.76604444، فتقريب ثلاث منازل 0.766."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "استخدم أول خمسة حدود لسلسلة sin عند x≈0.72498292.",
+      "answer": "0.663",
+      "steps": [
+        "بالراديان استخدم sin x≈x−x³/3!+x⁵/5!−x⁷/7!+x⁹/9!.",
+        "عوّض x=0.72498292 واجمع الحدود الخمسة.",
+        "القيمة ≈0.6631، فتقريب ثلاث منازل 0.663."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "استخدم أول خمسة حدود لسلسلة sin عند x≈0.20943951.",
+      "answer": "0.208",
+      "steps": [
+        "بالراديان استخدم sin x≈x−x³/3!+x⁵/5!−x⁷/7!+x⁹/9!.",
+        "عوّض x=0.20943951 واجمع الحدود الخمسة.",
+        "القيمة ≈0.20791169، فتقريب ثلاث منازل 0.208."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "متتالية هندسية a₁=5/4، r=-6/5؛ اكتب الصيغتين.",
+      "answer": "a_n=5/4(-6/5)^(n−1)؛ a_n=(-6/5)a_(n−1).",
+      "steps": [
+        "الحد الأول 5/4 والنسبة -6/5.",
+        "الصيغة الصريحة a_n=5/4(-6/5)^(n−1) لجميع n≥1.",
+        "الصيغة التكرارية a_n=(-6/5)a_(n−1) لكل n≥2 مع a₁=5/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "متتالية هندسية a₁=7/5، r=-5/2؛ اكتب الصيغتين.",
+      "answer": "a_n=7/5(-5/2)^(n−1)؛ a_n=(-5/2)a_(n−1).",
+      "steps": [
+        "الحد الأول 7/5 والنسبة -5/2.",
+        "الصيغة الصريحة a_n=7/5(-5/2)^(n−1) لجميع n≥1.",
+        "الصيغة التكرارية a_n=(-5/2)a_(n−1) لكل n≥2 مع a₁=7/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "متتالية هندسية a₁=1/8، r=2؛ اكتب الصيغتين.",
+      "answer": "a_n=1/8(2)^(n−1)؛ a_n=(2)a_(n−1).",
+      "steps": [
+        "الحد الأول 1/8 والنسبة 2.",
+        "الصيغة الصريحة a_n=1/8(2)^(n−1) لجميع n≥1.",
+        "الصيغة التكرارية a_n=(2)a_(n−1) لكل n≥2 مع a₁=1/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q83",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "كم بلاطة مساحتها 8 m² تغطي مساحة 240 m² دون هدر؟",
+      "answer": "30",
+      "steps": [
+        "المساحة الكلية 240 m² ومساحة البلاطة 8 m².",
+        "عدد البلاطات يساوي 240/8.",
+        "الحاصل 30 بلاطة دون هدر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q85",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "تكلفة C(x)=1000+12x−0.002x²؛ جد التكلفة الحدية عند 1000.",
+      "answer": "8 AED/نسخة",
+      "steps": [
+        "اشتق C(x)=1000+12x−0.002x².",
+        "C′=12−0.004x.",
+        "عند x=1000: 12−4=8 AED/نسخة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q86",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "اشتق f(x)=6x^(8/3)، x>0.",
+      "answer": "16x^(5/3)",
+      "steps": [
+        "المعامل 6 والأس 8/3.",
+        "قاعدة القوة تعطي 6×(8/3)x^(8/3−1).",
+        "بالتبسيط f′=16x^(5/3)، حيث x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 206,
+      "printedPage": 810,
+      "topic": "المشتقات",
+      "prompt": "جد مشتقة f(x)=4x^2−3x+8.",
+      "answer": "8x−3",
+      "steps": [
+        "نستخدم قاعدة القوة d(x^k)/dx=kx^(k−1) وقاعدة جمع المشتقات.",
+        "مشتقة (4)x^(2) = (4)×(2)x^(1) = 8x.",
+        "مشتقة (-3)x^(1) = (-3)×(1)x^(0) = −3.",
+        "مشتقة الحد الثابت 8 تساوي صفرًا.",
+        "بجمع الحدود المشتقة: f′(x)=8x−3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 210,
+      "printedPage": 814,
+      "topic": "المشتقات",
+      "prompt": "باستخدام قاعدة الضرب، اشتق (x^(2)+1)(x) على المجال x>0.",
+      "answer": "3x^(2)+1",
+      "steps": [
+        "ضع u=x^(2)+1، v=x؛ إذن u′=2x، v′=1.",
+        "باستخدام (uv)′=u′v+uv′ نحصل على (2x)(x)+(x^(2)+1)(1).",
+        "وزّع واجمع الحدود المتشابهة: 3x^(2)+1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 211,
+      "printedPage": 815,
+      "topic": "المشتقات",
+      "prompt": "اشتق (2x+1)/(x+3) حيث المقام غير صفر.",
+      "answer": "(5)/(x+3)²",
+      "steps": [
+        "ضع u=2x+1، v=x+3؛ مشتقتاهما 2 و1.",
+        "قاعدة القسمة: [(2)(x+3)−(2x+1)(1)]/(x+3)².",
+        "بالتوزيع والتجميع نحصل على (5)/(x+3)² مع استبعاد أصفار المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M3",
+      "physicalPage": 206,
+      "printedPage": 810,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 206,
+      "printedPage": 810,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 206,
+      "printedPage": 810,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 207,
+      "printedPage": 811,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 207,
+      "printedPage": 811,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 207,
+      "printedPage": 811,
+      "item": "E2c",
+      "group": "E2c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "item": "E3a",
+      "group": "E3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "item": "E3b",
+      "group": "E3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "item": "E3c",
+      "group": "E3c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 208,
+      "printedPage": 812,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 209,
+      "printedPage": 813,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 210,
+      "printedPage": 814,
+      "item": "E6",
+      "group": "E6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 211,
+      "printedPage": 815,
+      "item": "E7a",
+      "group": "E7a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 211,
+      "printedPage": 815,
+      "item": "E7b",
+      "group": "E7b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q1a",
+      "group": "Q1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q1b",
+      "group": "Q1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q2a",
+      "group": "Q2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q2b",
+      "group": "Q2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q3a",
+      "group": "Q3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q3b",
+      "group": "Q3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q4a",
+      "group": "Q4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q4b",
+      "group": "Q4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q5a",
+      "group": "Q5a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q5b",
+      "group": "Q5b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q6a",
+      "group": "Q6a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q6b",
+      "group": "Q6b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q17a",
+      "group": "Q17a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q17aa",
+      "group": "Q17aa",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q17ab",
+      "group": "Q17ab",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q17ac",
+      "group": "Q17ac",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q17c",
+      "group": "Q17c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q27c",
+      "group": "Q27c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q38a",
+      "group": "Q38a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q38bc",
+      "group": "Q38bc",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 212,
+      "printedPage": 816,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q49a",
+      "group": "Q49a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q49bc",
+      "group": "Q49bc",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q55a",
+      "group": "Q55a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q55b",
+      "group": "Q55b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q55c",
+      "group": "Q55c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q60a",
+      "group": "Q60a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q60b",
+      "group": "Q60b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q60c",
+      "group": "Q60c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q66a",
+      "group": "Q66a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 213,
+      "printedPage": 817,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q77",
+      "group": "Q77",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q83",
+      "group": "Q83",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q85",
+      "group": "Q85",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "item": "Q86",
+      "group": "Q86",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 206,
+      "printedPage": 810,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 210,
+      "printedPage": 814,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 211,
+      "printedPage": 815,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E5",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "Q17c",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "Q18",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "Q19",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q20",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q21",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q22",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q23",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q24",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q25",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q26",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q27",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q38",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q50",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q51",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q52",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q53",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q54",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-128-M3-206-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 206,
+        "printedPage": 810
+      },
+      "expectedMathematics": "تعريف المشتقة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-128-M3-207-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 207,
+        "printedPage": 811
+      },
+      "expectedMathematics": "قاعدة القوة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-128-M3-208-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 208,
+        "printedPage": 812
+      },
+      "expectedMathematics": "الثابت والمجموع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-128-M3-209-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 209,
+        "printedPage": 813
+      },
+      "expectedMathematics": "السرعة والقيم القصوى",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-128-M3-210-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 210,
+        "printedPage": 814
+      },
+      "expectedMathematics": "قاعدة الضرب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-128-M3-211-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 211,
+        "printedPage": 815
+      },
+      "expectedMathematics": "قاعدة القسمة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-128-M3-213-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 213,
+        "printedPage": 817
+      },
+      "expectedMathematics": "المماس والمشتقات العليا",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M3:12-4 (ص PDF 206)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M3 PDF206, direct visual review PDF206–214."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M3"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "1456546f88c53ab6f9981bb17e0de24397a9b43654b2eed64b7de527ddbcae22",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

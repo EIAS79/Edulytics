@@ -1,0 +1,2669 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:07",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 207,
+      "count": 8,
+      "printedStart": 194,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-116",
+  "title": "احتمالات الأحداث المنفصلة",
+  "sections": [
+    {
+      "title": "الاتحاد والتقاطع",
+      "explanation": "أو الشاملة تعني وقوع واحد على الأقل؛ و تعني وقوعهما معاً.",
+      "example": "في مكعب: 1 أو 2 اتحاد."
+    },
+    {
+      "title": "الأحداث المنفصلة",
+      "explanation": "لا يوجد ناتج مشترك بين الحدثين.",
+      "example": "المجموع 5 أو 9 في رمية مكعبين."
+    },
+    {
+      "title": "الأحداث غير المنفصلة",
+      "explanation": "الجزء المشترك يحسب مرتين عند الجمع؛ اطرحه مرة.",
+      "example": "0.4+0.5−0.2=0.7."
+    },
+    {
+      "title": "المتمم",
+      "explanation": "كل النتائج التي ليست في الحدث؛ الاتحاد مع الحدث يغطي الفضاء.",
+      "example": "1−0.65=0.35."
+    },
+    {
+      "title": "على الأقل وعلى الأكثر",
+      "explanation": "صنف الحالات حسب عدد النجاحات؛ احسب متمماً إذا كان أبسط.",
+      "example": "دون إعادة استعمل التوافيق."
+    },
+    {
+      "title": "تمييز قواعد الاحتمال",
+      "explanation": "الاستقلال يتعلق بتأثير معرفة حدث في الآخر، والانفصال يتعلق بعدم إمكان وقوعهما معاً.",
+      "example": "P(A∩B)=0 لا يساوي حاصل ضرب موجب."
+    },
+    {
+      "title": "مختبر الشبكات",
+      "explanation": "الرؤوس والحواف تمثل علاقات؛ تتبع كل حافة مرة في شبكة متصلة ممكن عند صفر أو درجتين فرديتين.",
+      "example": "المسار الفعال الأقل وزناً لا الأقل حوافاً بالضرورة."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "اختيار طالب من الصف الأول أو الثاني، وكل طالب في صف واحد.",
+      "answer": "منفصلان",
+      "steps": [
+        "الحدث A اختيار طالب في الصف الأول، والحدث B اختيار طالب في الصف الثاني.",
+        "بما أن كل طالب في صف واحد فلا طالب ينتمي إلى A وB معاً.",
+        "A∩B=∅، فالحدثان منفصلان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "اختيار طالب من الصف الأول أو عضو في نادي الرسم.",
+      "answer": "غير منفصلين بالضرورة",
+      "steps": [
+        "الحدث A اختيار طالب من الصف الأول، وB اختيار عضو في نادي الرسم.",
+        "قد يكون طالب من الصف الأول عضواً في النادي فيقع الحدثان معاً.",
+        "لا يمكن افتراض A∩B=∅؛ ليسا منفصلين بالضرورة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1c",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "سحب ملك أو بطاقة حمراء.",
+      "answer": "غير منفصلين",
+      "steps": [
+        "الحدث A سحب ملك، وB سحب بطاقة حمراء.",
+        "ملك القلوب وملك الماس يحققان الوصفين؛ التقاطع يحوي بطاقتين.",
+        "التقاطع غير خالٍ، فالحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1a",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "عدد من 1…60، قابل للقسمة على 3 أو 6.",
+      "answer": "غير منفصلين",
+      "steps": [
+        "A مضاعفات 3 وB مضاعفات 6 بين 1 و60.",
+        "كل مضاعف 6 هو مضاعف 3 أيضاً؛ مثلاً 6 يقع في الحدثين.",
+        "B⊆A وB غير فارغ؛ إذن الحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1b",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "سحب بطاقة تحمل 7 أو تنتمي لفئة القلوب.",
+      "answer": "غير منفصلين",
+      "steps": [
+        "A البطاقات ذات الرقم 7 وB بطاقات القلوب.",
+        "بطاقة 7 القلوب تنتمي إلى المجموعتين.",
+        "A∩B يحوي نتيجة، فالحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1c",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "رمي مكعبين؛ المجموع 4 أو 10.",
+      "answer": "منفصلان",
+      "steps": [
+        "نعرّف A مجموع الرقمين 4 وB مجموعهما 10.",
+        "لكل زوج من نتيجتي المكعبين مجموع واحد محدد، فلا يمكن أن يساوي 4 و10 معاً.",
+        "التقاطع خالٍ، والحدثان منفصلان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 208,
+      "printedPage": 195,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "قائمة 40 ملفاً: 15 من A و10 من B والباقي C، فئات منفصلة. احتمال A أو B؟",
+      "answer": "5/8",
+      "steps": [
+        "المجموع الكلي 40؛ A تضم 15 وB تضم 10؛ لا تقاطع بين الفئتين.",
+        "عدد عناصر A∪B=15+10−0=25.",
+        "P(A∪B)=25/40=5/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2a",
+      "physicalPage": 208,
+      "printedPage": 195,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مكعبان؛ احتمال عددين متطابقين أو مجموع 7؟",
+      "answer": "1/3",
+      "steps": [
+        "التطابق يتحقق في ستة أزواج (1،1) إلى (6،6)؛ المجموع 7 في ستة أزواج أخرى؛ مجموع الرقمين المتطابقين زوجي، فلا تقاطع.",
+        "قاعدة العد دون تكرار: |A∪B|=6+6−0=12.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=12/36=1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2b",
+      "physicalPage": 208,
+      "printedPage": 195,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "40 هدية منفصلة: 8 كتب و12 أقلاماً و5 حقائب والباقي ملصقات. احتمال كتاب أو قلم أو حقيبة؟",
+      "answer": "5/8",
+      "steps": [
+        "الكتب والأقلام والحقائب فئات منفصلة؛ الكتب أو الأقلام 8+12=20، والحقائب 5.",
+        "قاعدة العد دون تكرار: |A∪B|=20+5−0=25.",
+        "من 40 نتيجة متساوية الاحتمال نحصل على P=25/40=5/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 209,
+      "printedPage": 196,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "في 40 لوحة، 18 زيتية و16 صور أشخاص و7 كلاهما. احتمال زيتية أو صورة أشخاص؟",
+      "answer": "27/40",
+      "steps": [
+        "الزيتية 18، وصور الأشخاص 16؛ اللوحات السبع المشتركة محسوبة في العددين.",
+        "قاعدة العد دون تكرار: |A∪B|=18+16−7=27.",
+        "من 40 نتيجة متساوية الاحتمال نحصل على P=27/40=27/40."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 209,
+      "printedPage": 196,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة من 52؛ احتمال ملك أو بطاقة من فئة الماس؟",
+      "answer": "4/13",
+      "steps": [
+        "في المجموعة أربعة ملوك و13 ماسة، وملك الماس واحد مشترك.",
+        "قاعدة العد دون تكرار: |A∪B|=4+13−1=16.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=16/52=4/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 210,
+      "printedPage": 197,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 200 بطاقة فيها بطاقة مميزة واحدة، اختيرت 15 بطاقة دون إعادة؛ احتمال عدم اختيار المميزة؟",
+      "answer": "37/40",
+      "steps": [
+        "بالتناظر تكون البطاقة المميزة في واحد من 200 موضع متساوي الاحتمال؛ 15 منها مختارة.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−15/200.",
+        "بتوحيد المقام: (200−15)/200=185/200=37/40."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4",
+      "physicalPage": 210,
+      "printedPage": 197,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "احتمال حدث 0.65؛ احتمال عدم وقوعه؟",
+      "answer": "7/20",
+      "steps": [
+        "احتمال وقوع الحدث 0.65=65/100.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−65/100.",
+        "بتوحيد المقام: (100−65)/100=35/100=7/20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 211,
+      "printedPage": 198,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 100 شخص افتراضي 80 يحققون الصفة A. اختير اثنان دون إعادة. احتمال أن واحداً على الأقل لا يحققها؟",
+      "answer": "179/495",
+      "steps": [
+        "نريد أن واحداً على الأقل لا يحقق A؛ يتحقق ذلك باختيار صفر أو واحد من A. عدد غير A هو 20، وعدد المجموعات الكلي C(100,2)=4950.",
+        "عند 0 من A: C(80,0)×C(20,2)=1×190=190؛ عند 1 من A: C(80,1)×C(20,1)=80×20=1600.",
+        "نجمع الحالات المطلوبة: (190+1600)/4950=1790/4950=179/495."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.at_least_one_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5a",
+      "physicalPage": 211,
+      "printedPage": 198,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 100 عنصر، 40 من A، اختر 3 دون إعادة. احتمال اثنين على الأقل من A؟",
+      "answer": "2834/8085",
+      "steps": [
+        "نريد اثنين أو ثلاثة من A؛ الحالتان متنافيتان. عدد غير A هو 60، وعدد المجموعات الكلي C(100,3)=161700.",
+        "عند 2 من A: C(40,2)×C(60,1)=780×60=46800؛ عند 3 من A: C(40,3)×C(60,0)=9880×1=9880.",
+        "نجمع الحالات المطلوبة: (46800+9880)/161700=56680/161700=2834/8085."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5b",
+      "physicalPage": 211,
+      "printedPage": 198,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 100 عنصر، 40 من A، اختر 3 دون إعادة. احتمال واحد على الأكثر من A؟",
+      "answer": "5251/8085",
+      "steps": [
+        "نريد صفراً أو واحداً من A؛ الحالتان متنافيتان. عدد غير A هو 60، وعدد المجموعات الكلي C(100,3)=161700.",
+        "عند 0 من A: C(40,0)×C(60,3)=1×34220=34220؛ عند 1 من A: C(40,1)×C(60,2)=40×1770=70800.",
+        "نجمع الحالات المطلوبة: (34220+70800)/161700=105020/161700=5251/8085."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة تحمل بنتاً أو من فئة البستوني.",
+      "answer": "غير منفصلين",
+      "steps": [
+        "A البطاقات التي تحمل بنتاً، وB بطاقات البستوني.",
+        "بنت البستوني تحقق الوصفين في سحب واحد.",
+        "التقاطع غير خالٍ؛ الحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "شخص يعتني بقط أو حصان؛ هل الحدثان منفصلان بالضرورة؟",
+      "answer": "لا",
+      "steps": [
+        "A الاعتناء بقط وB الاعتناء بحصان.",
+        "لا يوجد في المعطيات قيد يمنع الشخص من الاعتناء بكليهما.",
+        "إمكان التقاطع يعني أننا لا نستطيع اعتبار الحدثين منفصلين بالضرورة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "جوائز من فئات منفصلة: 5 كتب و7 أكواب و8 بطاقات و10 أخرى. احتمال كتاب أو كوب أو بطاقة؟",
+      "answer": "2/3",
+      "steps": [
+        "المجموع 5+7+8+10=30؛ الكتب والأكواب 5+7=12، والبطاقات 8؛ الفئات منفصلة.",
+        "قاعدة العد دون تكرار: |A∪B|=12+8−0=20.",
+        "من 30 نتيجة متساوية الاحتمال نحصل على P=20/30=2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "نادي به 90 عضواً؛ 34 في الصف A و20 في المناظرة و8 كلاهما. احتمال A أو المناظرة؟",
+      "answer": "23/45",
+      "steps": [
+        "في A عدد 34 وفي المناظرة 20، والمشترك 8.",
+        "قاعدة العد دون تكرار: |A∪B|=34+20−8=46.",
+        "من 90 نتيجة متساوية الاحتمال نحصل على P=46/90=23/45."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "احتمال إصابة 3/10؛ احتمال عدم الإصابة؟",
+      "answer": "7/10",
+      "steps": [
+        "احتمال الإصابة المعطى 3/10.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−3/10.",
+        "بتوحيد المقام: (10−3)/10=7/10=7/10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "احتمال اختيار سكن A يساوي 80%. ما احتمال سكن آخر؟",
+      "answer": "1/5",
+      "steps": [
+        "احتمال السكن A يساوي 80/100؛ السكن الآخر متمم A.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−80/100.",
+        "بتوحيد المقام: (100−80)/100=20/100=1/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 60 طالباً حضر 48؛ اختر اثنين دون إعادة. احتمال غياب واحد على الأقل؟",
+      "answer": "107/295",
+      "steps": [
+        "وجود غائب واحد على الأقل يعني حضور صفر أو واحد من الطالبين. عدد غير A هو 12، وعدد المجموعات الكلي C(60,2)=1770.",
+        "عند 0 من A: C(48,0)×C(12,2)=1×66=66؛ عند 1 من A: C(48,1)×C(12,1)=48×12=576.",
+        "نجمع الحالات المطلوبة: (66+576)/1770=642/1770=107/295."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.at_least_one_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "سحب بطاقة من 52؛ احتمال بنت أو رقم 8؟",
+      "answer": "2/13",
+      "steps": [
+        "أربع بنات وأربع بطاقات تحمل 8؛ لا بطاقة تحمل الرتبتين.",
+        "قاعدة العد دون تكرار: |A∪B|=4+4−0=8.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=8/52=2/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مكعبان؛ احتمال تطابق الرقمين أو مجموع 10؟",
+      "answer": "2/9",
+      "steps": [
+        "التطابق ستة أزواج؛ المجموع 10 في (4،6)،(5،5)،(6،4)؛ المشترك (5،5) وحده.",
+        "قاعدة العد دون تكرار: |A∪B|=6+3−1=8.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=8/36=2/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "عدد من 1…30؛ احتمال زوجي أو مضاعف 5؟",
+      "answer": "3/5",
+      "steps": [
+        "الأعداد الزوجية 15، ومضاعفات 5 عددها 6؛ المشتركة مضاعفات 10 وهي 10،20،30.",
+        "قاعدة العد دون تكرار: |A∪B|=15+6−3=18.",
+        "من 30 نتيجة متساوية الاحتمال نحصل على P=18/30=3/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "رمي قطعة عادلة؛ احتمال صورة أو كتابة؟",
+      "answer": "1",
+      "steps": [
+        "القطعة العادلة نتيجتاها صورة وكتابة؛ لا يمكن أن تتحققا في رمية واحدة.",
+        "قاعدة العد دون تكرار: |A∪B|=1+1−0=2.",
+        "من 2 نتيجة متساوية الاحتمال نحصل على P=2/2=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة من 52؛ احتمال آس أو قلب؟",
+      "answer": "4/13",
+      "steps": [
+        "عدد الآسات 4، والقلوب 13؛ آس القلوب هو المشترك الوحيد.",
+        "قاعدة العد دون تكرار: |A∪B|=4+13−1=16.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=16/52=4/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مكعبان؛ احتمال مجموع 5 أو 9؟",
+      "answer": "2/9",
+      "steps": [
+        "المجموع 5 له الأزواج (1،4)،(2،3)،(3،2)،(4،1)؛ والمجموع 9 له (3،6)،(4،5)،(5،4)،(6،3)؛ لا تقاطع.",
+        "قاعدة العد دون تكرار: |A∪B|=4+4−0=8.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=8/36=2/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "في نادي 120 عضواً، 40 بعمر 14 و50 في كرة السلة و16 كلاهما. احتمال عمر 14 أو السلة؟",
+      "answer": "37/60",
+      "steps": [
+        "عدد ذوي عمر 14 هو 40، ولاعبي السلة 50؛ المشتركون 16.",
+        "قاعدة العد دون تكرار: |A∪B|=40+50−16=74.",
+        "من 120 نتيجة متساوية الاحتمال نحصل على P=74/120=37/60."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 36 إجابة لفئات هدية منفصلة، 11 بطاقة و7 سوار. احتمال اختيار أحدهما؟",
+      "answer": "1/2",
+      "steps": [
+        "البطاقات 11 والأساور 7 من 36؛ الفئتان منفصلتان.",
+        "قاعدة العد دون تكرار: |A∪B|=11+7−0=18.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=18/36=1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مكعبان؛ احتمال ألا يكون المجموع 4؟",
+      "answer": "11/12",
+      "steps": [
+        "المجموع 4 يتحقق في (1،3)،(2،2)،(3،1) من 36 زوجاً.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−3/36.",
+        "بتوحيد المقام: (36−3)/36=33/36=11/12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة من 52؛ احتمال غير الماس؟",
+      "answer": "3/4",
+      "steps": [
+        "عدد بطاقات الماس 13 من 52.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−13/52.",
+        "بتوحيد المقام: (52−13)/52=39/52=3/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "قطعة عادلة؛ احتمال غير الصورة؟",
+      "answer": "1/2",
+      "steps": [
+        "للعملة وجهان متساويا الاحتمال؛ الصورة أحدهما.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−1/2.",
+        "بتوحيد المقام: (2−1)/2=1/2=1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "قرص 1…10 متساوي القطاعات؛ احتمال غير الرقم 7؟",
+      "answer": "9/10",
+      "steps": [
+        "الرقم 7 قطاع واحد من عشرة قطاعات متساوية.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−1/10.",
+        "بتوحيد المقام: (10−1)/10=9/10=9/10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 400 كتاب يوجد كتاب تالف واحد، اختير 12 دون إعادة. ما احتمال الحصول عليه؟",
+      "answer": "3/100",
+      "steps": [
+        "بالتناظر يمكن أن يشغل الكتاب التالف أي موضع من 400؛ نختار 12 موضعاً.",
+        "نقسم عدد النتائج المفضلة 12 على العدد الكلي 400.",
+        "P=12/400=3/100."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 100 فرداً منهم 60 يحققون A، اختير 2 دون إعادة. احتمال واحد فقط؟",
+      "answer": "16/33",
+      "steps": [
+        "نختار واحداً من A وواحداً من غير A. عدد غير A هو 40، وعدد المجموعات الكلي C(100,2)=4950.",
+        "عند 1 من A: C(60,1)×C(40,1)=60×40=2400.",
+        "نجمع الحالات المطلوبة: (2400)/4950=2400/4950=16/33."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "من 50 فرداً منهم 20 يحققون A، اختير 2 دون إعادة. احتمال واحد على الأكثر؟",
+      "answer": "207/245",
+      "steps": [
+        "نختار صفراً أو واحداً من A؛ الحالتان متنافيتان. عدد غير A هو 30، وعدد المجموعات الكلي C(50,2)=1225.",
+        "عند 0 من A: C(20,0)×C(30,2)=1×435=435؛ عند 1 من A: C(20,1)×C(30,1)=20×30=600.",
+        "نجمع الحالات المطلوبة: (435+600)/1225=1035/1225=207/245."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة من 52؛ احتمال الرقم 6؟",
+      "answer": "1/13",
+      "steps": [
+        "لكل فئة بطاقة تحمل 6؛ في أربع فئات توجد أربع بطاقات تحمل 6.",
+        "نقسم عدد النتائج المفضلة 4 على العدد الكلي 52.",
+        "P=4/52=1/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة من 52؛ احتمال حمراء؟",
+      "answer": "1/2",
+      "steps": [
+        "الفئتان الحمراوان كل منهما 13 بطاقة، أي 26.",
+        "نقسم عدد النتائج المفضلة 26 على العدد الكلي 52.",
+        "P=26/52=1/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة من 52؛ احتمال صورة؟",
+      "answer": "3/13",
+      "steps": [
+        "في كل فئة ثلاث صور J وQ وK؛ العدد 4×3=12.",
+        "نقسم عدد النتائج المفضلة 12 على العدد الكلي 52.",
+        "P=12/52=3/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "بطاقة من 52؛ احتمال غير صورة؟",
+      "answer": "10/13",
+      "steps": [
+        "عدد الصور 4×3=12؛ غير الصور 52−12=40.",
+        "نقسم عدد النتائج المفضلة 40 على العدد الكلي 52.",
+        "P=40/52=10/13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27a",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مخطط فن: A فقط 30،B فقط 25،C فقط 20، AB فقط 10،AC فقط 8،BC فقط 7،ABC=5، خارجها 15. جد احتمال A أو C.",
+      "answer": "2/3",
+      "steps": [
+        "المناطق داخل A أو C دون تكرار: A فقط 30،C فقط 20،AB فقط 10،AC فقط 8،BC فقط 7،ABC 5؛ مجموعها 80.",
+        "نقسم عدد النتائج المفضلة 80 على العدد الكلي 120.",
+        "P=80/120=2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27b",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مخطط فن: A فقط 30،B فقط 25،C فقط 20، AB فقط 10،AC فقط 8،BC فقط 7،ABC=5، خارجها 15. جد احتمال (A وB) أو (B وC).",
+      "answer": "11/60",
+      "steps": [
+        "مناطق (A∩B)∪(B∩C) هي AB فقط 10 وBC فقط 7 وABC 5؛ مجموعها 22.",
+        "نقسم عدد النتائج المفضلة 22 على العدد الكلي 120.",
+        "P=22/120=11/60."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27c",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مخطط فن: A فقط 30،B فقط 25،C فقط 20، AB فقط 10،AC فقط 8،BC فقط 7،ABC=5، خارجها 15. جد احتمال C دون B.",
+      "answer": "7/30",
+      "steps": [
+        "داخل C وخارج B توجد C فقط 20 وAC فقط 8؛ المجموع 28.",
+        "نقسم عدد النتائج المفضلة 28 على العدد الكلي 120.",
+        "P=28/120=7/30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27d",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مخطط فن: A فقط 30،B فقط 25،C فقط 20، AB فقط 10،AC فقط 8،BC فقط 7،ABC=5، خارجها 15. جد احتمال الثلاثة.",
+      "answer": "1/24",
+      "steps": [
+        "التقاطع الثلاثي منطقة ABC وعددها 5؛ لا تدخل أي منطقة أخرى.",
+        "نقسم عدد النتائج المفضلة 5 على العدد الكلي 120.",
+        "P=5/120=1/24."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "كيس فيه 5 حمراء و8 زرقاء و2 خضراء. طالب قال P(R)=1−5/15. صحح.",
+      "answer": "P(R)=1/3",
+      "steps": [
+        "المجموع 5+8+2=15، وعدد الحمراء 5.",
+        "احتمال الحمراء P(R)=5/15=1/3.",
+        "أما 1−5/15=2/3 فهو احتمال غير الحمراء؛ خلط الطالب الحدث بمتممه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "ثلاثة مكعبات عادلة مستقلة؛ احتمال أن يكون اثنان على الأقل من الأرقام ≤4؟",
+      "answer": "20/27",
+      "steps": [
+        "نجاح كل مكعب هو ظهور أحد الأعداد 1،2،3،4، فيكون p=4/6=2/3.",
+        "احتمال نجاح اثنين بالضبط C(3,2)(2/3)²(1/3)=4/9، واحتمال نجاح الثلاثة (2/3)³=8/27.",
+        "الحالتان متنافيتان؛ المجموع 4/9+8/27=12/27+8/27=20/27."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مربع أو مستطيل",
+      "answer": "غير منفصلين",
+      "steps": [
+        "A الأشكال المربعة وB المستطيلات.",
+        "المربع له أربع زوايا قائمة، لذا يحقق تعريف المستطيل.",
+        "A⊆B والتقاطع غير فارغ؛ الحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مثلث متساوي الأضلاع أو متساوي الزوايا",
+      "answer": "غير منفصلين",
+      "steps": [
+        "في المثلث الإقليدي تساوي الأضلاع يستلزم تساوي الزوايا.",
+        "وتساوي الزوايا يستلزم تساوي الأضلاع المقابلة لها.",
+        "الوصفان يحددان المجموعة نفسها، فلا يكونان حدثين منفصلين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "عدد صحيح موجب مركب أو عدد طبيعي",
+      "answer": "غير منفصلين",
+      "steps": [
+        "الأعداد الصحيحة الموجبة المركبة مجموعة جزئية من الأعداد الطبيعية.",
+        "مثلاً 4 عدد طبيعي موجب ومركب لأنه 2×2.",
+        "وجود 4 في التقاطع يكفي لإثبات عدم الانفصال."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "أعط مثالين لأحداث منفصلة وغير منفصلة.",
+      "answer": "في رمية: 1 أو 2 منفصلان؛ زوجي أو أكبر من 3 غير منفصلين.",
+      "steps": [
+        "في رمية مكعب نأخذ A={1} وB={2}؛ لا نتيجة مشتركة، فهما منفصلان.",
+        "نأخذ C={2،4،6} للأعداد الزوجية وD={4،5،6} للأعداد فوق 3.",
+        "C∩D={4،6}؛ لذلك المثال الثاني لحدثين غير منفصلين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "لماذا لا يلزم أن يكون مجموع احتمالين منفصلين 1؟",
+      "answer": "قد لا يغطي اتحادهما الفضاء كله.",
+      "steps": [
+        "إذا A وB منفصلان فإن P(A∪B)=P(A)+P(B).",
+        "لكن الاتحاد قد لا يغطي كل الفضاء؛ في المكعب A={1} وB={2}.",
+        "P(A)+P(B)=1/6+1/6=1/3≠1؛ المجموع يساوي 1 فقط عند تغطية الفضاء باحتمال 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "20 جائزة بفئات منفصلة؛ 8 كتب و5 أدوات و7 أخرى. احتمال كتاب أو أداة؟",
+      "answer": "13/20",
+      "steps": [
+        "الكتب 8 والأدوات 5 من 20؛ الفئتان منفصلتان.",
+        "قاعدة العد دون تكرار: |A∪B|=8+5−0=13.",
+        "من 20 نتيجة متساوية الاحتمال نحصل على P=13/20=13/20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مكعب عادل؛ احتمال رقم أصغر من 4 أو فردي؟",
+      "answer": "2/3",
+      "steps": [
+        "الأعداد دون 4 هي {1،2،3}، والفردية {1،3،5}؛ التقاطع {1،3} وعدده 2.",
+        "قاعدة العد دون تكرار: |A∪B|=3+3−2=4.",
+        "من 6 نتيجة متساوية الاحتمال نحصل على P=4/6=2/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "خط يقطع محور y عند 4 ومحور x عند −2. إذا صار تقاطع x عند −1 مع ثبات y، ماذا يحدث للميل؟",
+      "answer": "يزيد من 2 إلى 4.",
+      "steps": [
+        "نقطتا التقاطع الأصلية (−2،0) و(0،4)؛ الميل (4−0)/(0−(−2))=2.",
+        "بعد التغيير النقطتان (−1،0) و(0،4)؛ الميل (4−0)/(0−(−1))=4.",
+        "يتضاعف الميل من 2 إلى 4 مع ثبات المقطع الصادي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "كيس 80 قطعة من ثلاث فئات منفصلة، نسبتا الأولى والثانية 0.2 و0.35. عدد الثالثة؟",
+      "answer": "36",
+      "steps": [
+        "الفئات الثلاث منفصلة وتغطي جميع القطع، فمجموع نسبها 1.",
+        "نسبة الثالثة 1−0.2−0.35=0.45.",
+        "عدد قطع الفئة الثالثة 80×0.45=36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "سحب ملكين متتاليين دون إعادة من 52؛ الاحتمال؟",
+      "answer": "1/221",
+      "steps": [
+        "قبل السحب الأول يوجد 4 ملوك من 52؛ احتمال الأول 4/52.",
+        "بعد سحب ملك دون إعادة تبقى 3 ملوك من 51.",
+        "احتمال المسار (4/52)(3/51)=12/2652=1/221."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "مكعبان مستقلان؛ احتمال الأول 3 والثاني 5؟",
+      "answer": "1/36",
+      "steps": [
+        "احتمال ظهور 3 على الأول 1/6، وظهور 5 على الثاني 1/6.",
+        "المكعبان مستقلان؛ نضرب الاحتمالين.",
+        "P=(1/6)(1/6)=1/36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "صمم محاكاة لأربع فئات 20%،25%،30%،25%.",
+      "answer": "1–20؛21–45؛46–75؛76–100.",
+      "steps": [
+        "نستخدم مولداً منتظماً للأعداد 1–100 لتكون لكل عدد فرصة 1%.",
+        "نخصص للفئات على الترتيب 20،25،30،25 عدداً: 1–20؛21–45؛46–75؛76–100، دون تداخل.",
+        "نكرر السحب مع الإعادة ونعد كل فئة؛ نقسم التكرارات على عدد المحاولات ونقارن بالنسب النظرية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "تمدد مركزه الأصل بمعامل 1/2 للرؤوس [(0, 0), (4, 0), (6, 2), (2, 2)]. جد الصورة.",
+      "answer": "[('0', '0'), ('2', '0'), ('3', '1'), ('1', '1')]",
+      "steps": [
+        "التمدد حول الأصل بمعامل 1/2 يحول (x,y) إلى (1/2x،1/2y).",
+        "(0،0)↦(0،0)؛ (4،0)↦(2،0)؛ (6،2)↦(3،1)؛ (2،2)↦(1،1).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 1/2 وتبقى الزوايا. الصورة: (0،0)، (2،0)، (3،1)، (1،1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "تمدد مركزه الأصل بمعامل 3 للرؤوس [(0, 0), (2, 0), (0, 2)]. جد الصورة.",
+      "answer": "[('0', '0'), ('6', '0'), ('0', '6')]",
+      "steps": [
+        "التمدد حول الأصل بمعامل 3 يحول (x,y) إلى (3x،3y).",
+        "(0،0)↦(0،0)؛ (2،0)↦(6،0)؛ (0،2)↦(0،6).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 3 وتبقى الزوايا. الصورة: (0،0)، (6،0)، (0،6)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "تمدد مركزه الأصل بمعامل 1/5 للرؤوس [(5, 0), (3, 4), (-3, 4), (-5, 0), (-3, -4), (3, -4)]. جد الصورة.",
+      "answer": "[('1', '0'), ('3/5', '4/5'), ('-3/5', '4/5'), ('-1', '0'), ('-3/5', '-4/5'), ('3/5', '-4/5')]",
+      "steps": [
+        "التمدد حول الأصل بمعامل 1/5 يحول (x,y) إلى (1/5x،1/5y).",
+        "(5،0)↦(1،0)؛ (3،4)↦(3/5،4/5)؛ (-3،4)↦(-3/5،4/5)؛ (-5،0)↦(-1،0)؛ (-3،-4)↦(-3/5،-4/5)؛ (3،-4)↦(3/5،-4/5).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 1/5 وتبقى الزوايا. الصورة: (1،0)، (3/5،4/5)، (-3/5،4/5)، (-1،0)، (-3/5،-4/5)، (3/5،-4/5)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "LAB1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "شبكة مثلثين يشتركان في A، الحواف AB,BC,CA,AD,DE,EA. هل يمكن المرور بكل حافة مرة واحدة بدءاً من A؟ كم مساراً موجهاً يبدأ عند A؟",
+      "answer": "نعم؛ 8 مسارات. مثال ABCADEA.",
+      "steps": [
+        "درجات A أربع، وB وC وD وE درجتان؛ الشبكة متصلة وكل الدرجات زوجية.",
+        "بدءاً من A يمكن إتمام أي مثلث أولاً بطريقتين للاتجاه، ثم المثلث الثاني بطريقتين.",
+        "ترتيب المثلثين بطريقتين، فيكون العدد 2×2×2=8 مسارات موجهة، مثل A-B-C-A-D-E-A."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "إذا كان البدء بأي رأس من الشبكة السابقة مسموحاً والاتجاهان مميزين، كم مساراً مغلقاً يبدأ برأس محدد في كل تسجيل؟",
+      "answer": "24",
+      "steps": [
+        "عند البدء من A يوجد اختيار ترتيب المثلثين واتجاه كل منهما؛ 2×2×2=8.",
+        "عند البدء من رأس آخر، نختار أحد اتجاهين حول مثلثه، ثم أحد اتجاهين للمثلث الآخر عند الوصول إلى A؛ 4 لكل رأس.",
+        "هناك أربعة رؤوس غير A؛ العدد الكلي 8+4×4=24 تسجيلاً، مع تمييز نقطة البدء والاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB3",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "هل يمكن تتبع كل حافة مرة واحدة في شبكة متصلة حوافها [('A', 'B'), ('B', 'C'), ('C', 'D'), ('D', 'A')]؟",
+      "answer": "نعم",
+      "steps": [
+        "نحسب درجات الرؤوس من الحواف: A=2، B=2، C=2، D=2.",
+        "الرؤوس فردية الدرجة: لا يوجد؛ عددها 0.",
+        "الشبكة متصلة؛ شرط أويلر متحقق لدورة مغلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB4",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "هل يمكن تتبع كل حافة مرة واحدة في شبكة متصلة حوافها [('A', 'B'), ('A', 'C'), ('A', 'D'), ('B', 'C'), ('B', 'D'), ('C', 'D')]؟",
+      "answer": "لا",
+      "steps": [
+        "نحسب درجات الرؤوس من الحواف: A=3، B=3، C=3، D=3.",
+        "الرؤوس فردية الدرجة: A، B، C، D؛ عددها 4.",
+        "الشبكة متصلة؛ شرط أويلر غير متحقق لأن أكثر من رأسين فرديا الدرجة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB5",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "هل يمكن تتبع كل حافة مرة واحدة في شبكة متصلة حوافها [('A', 'B'), ('B', 'C'), ('C', 'D'), ('D', 'A'), ('C', 'E')]؟",
+      "answer": "نعم",
+      "steps": [
+        "نحسب درجات الرؤوس من الحواف: A=2، B=2، C=3، D=2، E=1.",
+        "الرؤوس فردية الدرجة: C، E؛ عددها 2.",
+        "الشبكة متصلة؛ شرط أويلر متحقق لمسار مفتوح يبدأ بأحد C أو E وينتهي بالآخر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB6",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "خمسة مبانٍ كل زوج متصل بممر، ثم نموذج آخر فيه ممر فقط بين المتجاورين في دورة. هل يمكن تتبع كل حافة مرة؟",
+      "answer": "نعم في النموذجين؛ درجات الرؤوس 4 في K₅ و2 في الدورة.",
+      "steps": [
+        "في K₅ كل رأس متصل بالأربعة الأخرى؛ درجته 4 والشبكة متصلة.",
+        "في دورة من خمسة رؤوس لكل رأس جاران فقط؛ درجته 2 والشبكة متصلة.",
+        "كل الدرجات زوجية في النموذجين، فتوجد دورة أويلرية تمر بكل حافة مرة واحدة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB7",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "اذكر شرط وجود مسار أويلري في شبكة متصلة ذات حواف.",
+      "answer": "صفر أو رأسان فقط بدرجة فردية؛ صفر لدورة مغلقة.",
+      "steps": [
+        "عند كل رأس داخلي في مسار يستخدم كل حافة مرة واحدة يقترن الدخول بالخروج، فتكون درجته زوجية.",
+        "إذا كان المسار مفتوحاً يمكن أن تكون نقطتا البدء والنهاية فرديتي الدرجة، ولا توجد رؤوس فردية أخرى.",
+        "لشبكة متصلة ذات حواف: توجد دورة أويلرية عند صفر رؤوس فردية، ومسار مفتوح عند رأسين فرديين بالضبط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB8",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "في شبكة أوزانها AB غير موجود، AC=4، CB=9، AD=8، DB=3، CD=2. جد أطول مسار A إلى B دون تكرار حافة.",
+      "answer": "ADCB؛ 19",
+      "steps": [
+        "حواف الشبكة AC=4،CB=9،AD=8،DB=3،CD=2.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=4+9=13، ADB=8+3=11، ACDB=4+2+3=9، ADCB=8+2+9=19.",
+        "أطول مسار هو ADCB ووزنه 19؛ في هذه الشبكة لا يمكن إضافة دورة إلى مسار A–B دون إعادة استعمال حافة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB9",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "جد المسار الأقل وزناً من A إلى B للحواف [('A', 'C', 3), ('C', 'B', 8), ('A', 'D', 6), ('D', 'B', 2), ('C', 'D', 1)].",
+      "answer": "ACDB؛ 6",
+      "steps": [
+        "حواف الشبكة AC=3،CB=8،AD=6،DB=2،CD=1.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=3+8=11، ADB=6+2=8، ACDB=3+1+2=6، ADCB=6+1+8=15.",
+        "أقصر مسار هو ACDB ووزنه 6؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB10",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "جد المسار الأقل وزناً من A إلى B للحواف [('A', 'C', 7), ('C', 'B', 4), ('A', 'D', 2), ('D', 'B', 8), ('C', 'D', 2)].",
+      "answer": "ADCB؛ 8",
+      "steps": [
+        "حواف الشبكة AC=7،CB=4،AD=2،DB=8،CD=2.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=7+4=11، ADB=2+8=10، ACDB=7+2+8=17، ADCB=2+2+4=8.",
+        "أقصر مسار هو ADCB ووزنه 8؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB11",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "جد المسار الأقل وزناً من A إلى B للحواف [('A', 'C', 9), ('C', 'B', 2), ('A', 'D', 3), ('D', 'B', 12), ('C', 'D', 4)].",
+      "answer": "ADCB؛ 9",
+      "steps": [
+        "حواف الشبكة AC=9،CB=2،AD=3،DB=12،CD=4.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=9+2=11، ADB=3+12=15، ACDB=9+4+12=25، ADCB=3+4+2=9.",
+        "أقصر مسار هو ADCB ووزنه 9؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB12",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "أنشئ شبكة بثمانية رؤوس فيها أقصر مسار بين طرفين وزنه 25.",
+      "answer": "سلسلة A–H بحواف أوزانها 3،3،3،4،4،4،4.",
+      "steps": [
+        "نختار ثمانية رؤوس A إلى H ونربط المتتالية فقط: AB،BC،CD،DE،EF،FG،GH.",
+        "نعطي الحواف بالتتابع الأوزان 3،3،3،4،4،4،4؛ جميعها موجبة.",
+        "المسار الوحيد البسيط من A إلى H هو السلسلة الكاملة؛ وزنه 3+3+3+4+4+4+4=25، فهو الأقصر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB13",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "اشرح طريقة إيجاد المسار الفعال.",
+      "answer": "لشبكة صغيرة احصر المسارات البسيطة وقارن الأوزان؛ للأوزان غير السالبة يمكن استخدام خوارزمية ديكسترا.",
+      "steps": [
+        "نحدد رأس البداية والنهاية وأوزان الحواف؛ لا نخلط وزن المسار بعدد حوافه.",
+        "في شبكة صغيرة ذات أوزان غير سالبة نحصر المسارات البسيطة الممكنة ونجمع أوزان كل منها.",
+        "نختار أصغر مجموع؛ في الشبكات الأكبر يمكن استخدام ديكسترا للأوزان غير السالبة، مع تسجيل المسار عند التعادل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB14",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "شبكة رمزية: AC=5،CB=7،AD=4،DB=9،CD=1. جد أقصر مسار A إلى B وأقصر مسار D إلى B.",
+      "answer": "A-C-B أو A-D-C-B، كلاهما 12؛ D-C-B وزنه 8.",
+      "steps": [
+        "حواف الشبكة AC=5،CB=7،AD=4،DB=9،CD=1.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=5+7=12، ADB=4+9=13، ACDB=5+1+9=15، ADCB=4+1+7=12.",
+        "الأقصر من A إلى B وزنه 12 (ACB أو ADCB)؛ من D إلى B نقارن DB=9 وDCB=8 وDACB=16، فالأقصر DCB وزنه 8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB15",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "في شبكة معارف رمزية A–B–C–D وA–E، ما المسافة بعدد الحواف من A إلى D؟",
+      "answer": "3",
+      "steps": [
+        "من A يمكن الانتقال إلى B أو E فقط في الشبكة المعطاة.",
+        "للوصول إلى D يجب المرور عبر C، والوصول إلى C من A يكون عبر B.",
+        "المسار A-B-C-D فيه ثلاث حواف، ولا يوجد طريق أقصر في هذه الشبكة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 208,
+      "printedPage": 195,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "حدثان منفصلان باحتمالين 1/5 و2/5. جد الاتحاد.",
+      "answer": "3/5",
+      "steps": [
+        "الحدثان منفصلان، لذا P(A∩B)=0.",
+        "P(A∪B)=P(A)+P(B)=1/5+2/5.",
+        "بجمع البسطين مع المقام نفسه نحصل على 3/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.mutually_exclusive_union"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 209,
+      "printedPage": 196,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "P(A)=0.4 وP(B)=0.5 وP(A∩B)=0.2. جد الاتحاد.",
+      "answer": "0.7",
+      "steps": [
+        "مجموع احتمالَي A وB يساوي 0.4+0.5=0.9 لكنه يحسب التقاطع مرتين.",
+        "نطرح احتمال التقاطع مرة واحدة: P(A∪B)=0.4+0.5−0.2.",
+        "الناتج 0.7، وهو ضمن [0,1]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l07.overlapping_union"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 210,
+      "printedPage": 197,
+      "topic": "اتحاد الأحداث ومتمماتها",
+      "prompt": "احتمال وقوع حدث 7/8. جد متممه.",
+      "answer": "1/8",
+      "steps": [
+        "احتمال الحدث المعطى 7/8.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−7/8.",
+        "بتوحيد المقام: (8−7)/8=1/8=1/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l05.single_event_boundary"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "item": "E1c",
+      "group": "E1c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "item": "G1a",
+      "group": "G1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "item": "G1b",
+      "group": "G1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 207,
+      "printedPage": 194,
+      "item": "G1c",
+      "group": "G1c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 208,
+      "printedPage": 195,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 208,
+      "printedPage": 195,
+      "item": "G2a",
+      "group": "G2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 208,
+      "printedPage": 195,
+      "item": "G2b",
+      "group": "G2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 209,
+      "printedPage": 196,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 209,
+      "printedPage": 196,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 210,
+      "printedPage": 197,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 210,
+      "printedPage": 197,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 211,
+      "printedPage": 198,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 211,
+      "printedPage": 198,
+      "item": "G5a",
+      "group": "G5a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 211,
+      "printedPage": 198,
+      "item": "G5b",
+      "group": "G5b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 212,
+      "printedPage": 199,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q27a",
+      "group": "Q27a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q27b",
+      "group": "Q27b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q27c",
+      "group": "Q27c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q27d",
+      "group": "Q27d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 213,
+      "printedPage": 200,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 214,
+      "printedPage": 201,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "item": "LAB1",
+      "group": "LAB1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "item": "LAB2",
+      "group": "LAB2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "item": "LAB3",
+      "group": "LAB3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "item": "LAB4",
+      "group": "LAB4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "item": "LAB5",
+      "group": "LAB5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "item": "LAB6",
+      "group": "LAB6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 215,
+      "printedPage": 202,
+      "item": "LAB7",
+      "group": "LAB7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB8",
+      "group": "LAB8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB9",
+      "group": "LAB9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB10",
+      "group": "LAB10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB11",
+      "group": "LAB11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB12",
+      "group": "LAB12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB13",
+      "group": "LAB13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB14",
+      "group": "LAB14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 216,
+      "printedPage": 203,
+      "item": "LAB15",
+      "group": "LAB15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 208,
+      "printedPage": 195,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 209,
+      "printedPage": 196,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 210,
+      "printedPage": 197,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "Q27",
+      "expected": "ثلاث مجموعات متقاطعة A وB وC؛ أعداد المناطق موضحة في نص النشاط.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "Q42",
+      "expected": "الشكل قبل التمدد وبعده.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "Q43",
+      "expected": "الشكل قبل التمدد وبعده.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "Q44",
+      "expected": "الشكل قبل التمدد وبعده.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "LAB1",
+      "expected": "شبكة غير موجهة؛ الأوزان بجوار الحواف في نص السؤال.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "LAB8",
+      "expected": "شبكة غير موجهة؛ الأوزان بجوار الحواف في نص السؤال.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "LAB9",
+      "expected": "شبكة غير موجهة؛ الأوزان بجوار الحواف في نص السؤال.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "LAB10",
+      "expected": "شبكة غير موجهة؛ الأوزان بجوار الحواف في نص السؤال.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "LAB11",
+      "expected": "شبكة غير موجهة؛ الأوزان بجوار الحواف في نص السؤال.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-116-T1-207-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 207,
+        "printedPage": 194
+      },
+      "expectedMathematics": "الاتحاد والتقاطع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-116-T1-208-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 208,
+        "printedPage": 195
+      },
+      "expectedMathematics": "الأحداث المنفصلة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-116-T1-209-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 209,
+        "printedPage": 196
+      },
+      "expectedMathematics": "الأحداث غير المنفصلة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-116-T1-210-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 210,
+        "printedPage": 197
+      },
+      "expectedMathematics": "المتمم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-116-T1-211-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 211,
+        "printedPage": 198
+      },
+      "expectedMathematics": "على الأقل وعلى الأكثر",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-116-T1-210-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 210,
+        "printedPage": 197
+      },
+      "expectedMathematics": "تمييز قواعد الاحتمال",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-116-T1-215-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 215,
+        "printedPage": 202
+      },
+      "expectedMathematics": "مختبر الشبكات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:3-7 (ص PDF 207)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index T1 PDF207, direct visual review PDF207–214."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "dd104735f7d88f548f9801e342627637ee59795d2a7f3ed438484efa9b38b2ea",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:05",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRemainderFactorTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "all-four-families",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRemainderFactorTests.cs",
+      "detail": "All 21 modes per extension, fixed seed, route resolution, valid and corrupted answers, wrong slot counts and invalid parameters."
+    },
+    {
+      "id": "arabic-western-digits",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRemainderFactorTests.cs",
+      "detail": "Equivalent Arabic and Western digits."
+    },
+    {
+      "id": "source-goldens",
+      "cases": [
+        {
+          "group": "IG-INTRO",
+          "expected": "q=-2x-1; r=-1; f(4)=-1"
+        },
+        {
+          "group": "IA2",
+          "expected": "q=4x²-2x+9/2; r=-19/2"
+        },
+        {
+          "group": "G34",
+          "expected": "k=2,5"
+        },
+        {
+          "group": "A67",
+          "expected": "d=-2,1,4"
+        },
+        {
+          "group": "A52",
+          "expected": "x=2; V=416"
+        },
+        {
+          "group": "A60",
+          "expected": "Nonnegative upper-bound row and alternating lower-bound row; sufficient not necessary."
+        }
+      ]
+    },
+    {
+      "id": "visual-alignment",
+      "detail": "Check original long-division rows, synthetic table, graph overlap, folded box and midpoint review, including axes/units, no answer leakage; Stage D pending."
+    },
+    {
+      "id": "ExactSourceLessonIdentity-WrongPathway-EnglishFallbackRejected",
+      "detail": "Verify UAE-MOE-MATH/Grade 11/Unified/ar selects PED:UAE-MOE-MATH:L11:UNIFIED:04:05 and its Arabic native content and allowed exact families; wrong grade, retired path, English fallback and foreign families rejected. No runtime test run."
+    },
+    {
+      "id": "NoAnswerLeak-boundary",
+      "detail": "Check zero coefficients, nonmonic divisor, rational inputs, accepted/rejected factors, multi-root parameter, bound sign condition, and absence of solution coefficients in question-only rendering. Stage D pending."
+    }
+  ],
+  "remaining": []
+}

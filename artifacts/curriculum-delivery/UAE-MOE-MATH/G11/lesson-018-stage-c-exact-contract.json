@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-018",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:02",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "physical": "160–167",
+      "printed": "138–145",
+      "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac"
+    },
+    {
+      "book": "T2",
+      "file": "02.pdf",
+      "physical": "151–158",
+      "printed": "350–357",
+      "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb"
+    }
+  ],
+  "engineExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.Inequalities.cs",
+  "sharedEngine": "src/Edulytics.Services/Mathematics/ExactSkillContractQuestionEngine.cs",
+  "newFamilies": [
+    "uae.g11.unified.u03.l02.linear_membership",
+    "uae.g11.unified.u03.l02.region_vertices",
+    "uae.g11.unified.u03.l02.region_classification",
+    "uae.g11.unified.u03.l02.mixed_membership",
+    "uae.g11.unified.u03.l02.lattice_count",
+    "uae.g11.unified.u03.l02.polygon_area",
+    "uae.g11.unified.u03.l02.context_extrema"
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u03.l02.linear_membership",
+    "uae.g11.unified.u03.l02.region_vertices",
+    "uae.g11.unified.u03.l02.region_classification",
+    "uae.g11.unified.u03.l02.mixed_membership",
+    "uae.g11.unified.u03.l02.lattice_count",
+    "uae.g11.unified.u03.l02.polygon_area",
+    "uae.g11.unified.u03.l02.context_extrema",
+    "uae.g10.general.u03.l02.feasible_point_membership",
+    "uae.g10.general.u03.l02.boundary_point_membership",
+    "uae.g11.unified.u02.l10.linear_boundary",
+    "uae.g11.unified.u02.l10.absolute_boundary",
+    "uae.g11.unified.u02.l10.piecewise_membership"
+  ],
+  "forbiddenQuestionFamilies": [
+    "unrelated Grade11 lesson or foreign pathway",
+    "English emitting families",
+    "automated success for free graph or proof"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l02.linear_membership",
+      "skillId": "algebra.linear.inequalities.systems_two_variables",
+      "ranges": "عضوية نقطة كسرية في ثلاثة أو أربعة أنصاف مستويات، مع الشمول والاستبعاد",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "التعويض في جميع أنصاف المستويات بصيغة المعاملات الأصلية",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.region_vertices",
+      "skillId": "algebra.linear.inequalities.systems_two_variables",
+      "ranges": "رؤوس مثلث أو رباعي، إحداثيات كسرية وشمول كل رأس",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "فحص كل زوج كسري بالقيود الضعيفة وبحدين فعالين غير متوازيين ثم فحص الشمول والتكرار",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.region_classification",
+      "skillId": "algebra.linear.inequalities.systems_two_variables",
+      "ranges": "خلو أو مستقيم أو منطقة غير محدودة أو نقطة أو مضلع محدود، وحالة القيمة المطلقة والدرج",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "مقارنة الحدود المتوازية أو غير المتوازية وإثبات الحالة الحدية للقيمة المطلقة والدرج",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.mixed_membership",
+      "skillId": "algebra.linear.inequalities.systems_two_variables",
+      "ranges": "عضوية في شروط القيمة المطلقة والدرجة أو الحد الخطي، بما فيها قيم سالبة وكسرية",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "مقارنة مضاعفات صحيحة وحساب floor للقيم السالبة مستقلًا عن الحل العشري",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.lattice_count",
+      "skillId": "algebra.linear.inequalities.systems_two_variables",
+      "ranges": "عدد نقاط الشبكة في منطقة مغلقة أو ذات حدود صارمة",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "حصر نقاط الشبكة مباشرة بدل جمع أطوال الصفوف",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.polygon_area",
+      "skillId": "algebra.linear.inequalities.systems_two_variables",
+      "ranges": "مساحة مثلث أو شبه منحرف أو رباعي غير منتظم من أربعة حدود",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "استخراج التقاطعات من المعادلات الحدية وحساب المساحة بصيغة الحذاء الدقيقة",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l02.context_extrema",
+      "skillId": "algebra.linear.inequalities.systems_two_variables",
+      "ranges": "أدنى وأكبر تكلفة عند رؤوس منطقة ممكنة أو الحد الأدنى للاستثمار",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "حصر الدقائق الصحيحة الممكنة أو التحقق من مساواة عائد الحد الأدنى ورتابة العائد",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "reusedFamilies": [
+    {
+      "family": "uae.g10.general.u03.l02.feasible_point_membership",
+      "reason": "Arabic point/boundary checks and exact single-constraint representation retained as matching companions."
+    },
+    {
+      "family": "uae.g10.general.u03.l02.boundary_point_membership",
+      "reason": "Arabic point/boundary checks and exact single-constraint representation retained as matching companions."
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.linear_boundary",
+      "reason": "Arabic point/boundary checks and exact single-constraint representation retained as matching companions."
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.absolute_boundary",
+      "reason": "Arabic point/boundary checks and exact single-constraint representation retained as matching companions."
+    },
+    {
+      "family": "uae.g11.unified.u02.l10.piecewise_membership",
+      "reason": "Arabic point/boundary checks and exact single-constraint representation retained as matching companions."
+    }
+  ],
+  "teacherReviewRequiredFor": [
+    "رسم وتظليل المنطقة والحدود الحرة",
+    "قراءة الرسم وتكوين النموذج وتفسير الوحدات",
+    "التبرير والإنشاءات والاستقصاء المفتوح",
+    "ضبط الحاسبة ونمطي التظليل والنافذة"
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l02-ar.rich-lesson-v2.json",
+    "freeGraphScoring": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalitySystemsTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": []
+}

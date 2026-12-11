@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-007",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:01",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l01.finite_relation",
+    "uae.g11.unified.u02.l01.equation_classification",
+    "uae.g11.unified.u02.l01.exact_evaluation",
+    "uae.g11.unified.u02.l01.polynomial_substitution",
+    "uae.g11.unified.u02.l01.implicit_domain",
+    "uae.g11.unified.u02.l01.piecewise_value",
+    "uae.g11.unified.u02.l01.interval_notation",
+    "uae.g11.unified.u02.l01.discrete_set_rule",
+    "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+    "uae.g11.unified.u02.l01.context_function",
+    "uae.g11.unified.u02.l01.function_truth",
+    "uae.g11.unified.u02.l01.rational_substitution",
+    "uae.g11.unified.u02.l01.radical_substitution",
+    "uae.g11.unified.u02.l01.rational_difference_quotient",
+    "uae.g11.unified.u02.l01.radical_difference_quotient",
+    "uae.g11.unified.u02.l01.symbolic_input_expansion",
+    "uae.g11.unified.u02.l01.graph_classification",
+    "uae.g11.unified.u02.l01.context_domain",
+    "uae.g11.unified.u02.l01.geometry_function_model"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic functions families as direct G11 student routes",
+    "numeric-only grading for complete source domain, mapping or symbolic function identity",
+    "other-pathway/grade fallback",
+    "review-only items in current mastery"
+  ],
+  "reuseEngine": [
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "UaeG11U01L06CompoundInequalities.VerifyIntervalPredicate/EquivalentInterval",
+    "RichV2 CoordinatePlane/ComparisonTable/InequalityNumberLine/DimensionedGeometry",
+    "LessonPracticeInteractionRegistry.StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l01.finite_relation",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–7: finite pairs, repeated inputs/outputs, codomain extra, rational values",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Compare original pairs in both directions, unique outputs, codomain inclusion; exact numeric-set membership.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–21: affine, vertical, polynomial powers, implicit, reciprocal, radical, absolute, circle, excluded point",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact interval equivalence for D/R, function, injection and surjection; graph construction teacher-led.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–8: signed integer/fraction inputs, affine, quadratic, cubic, rational, radical with exact output",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact numerator/denominator and original substitution.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_substitution",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–2: signed monomial/affine expression input to quadratic",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent three-point polynomial identity against original composition.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–11: polynomial denominator roots, sums of rationals, radical numerator/denominator, symmetric excluded points",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent original denominator/radicand predicate on all original/candidate boundaries and cells.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–4: boundary ownership, signed linear/quadratic/constant/rational, cumulative tariff",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact value of original selected branch, including boundaries.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.interval_notation",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–3: both/one side, strict/inclusive endpoints and union",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact set equivalence by rational cell membership.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.discrete_set_rule",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–4: integer sequence, multiples, recurring years, rational steps and π multiples",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact initial value and step or prescribed integer multiplier; symbolic set notation teacher-led.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–5: degree 0,1,2,3,5, mixed quadratic; h≠0",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Compare submitted coefficient polynomial against original difference at sufficient exact samples.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–11: linear context, rectangle, circle, depreciation, recurrence, race, error comparison",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact arithmetic from original source model; open modeling teacher-led.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "skillId": "supporting.functions.core",
+      "answerType": "enum_text",
+      "ranges": "0–8: definition, injection, surjection, discrete/continuous, contextual function and counterexample",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Deterministic mathematical truth; explanation teacher-led.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_substitution",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–4: rational expressions with square/product/linear denominator, cubic numerator, split constant",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent polynomial evaluation of numerator/denominator and original nonzero-denominator predicate.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_substitution",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–3: radical with signed quadratic radicand, perfect-square absolute value, irrational radical coefficient",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent polynomial identity of radicand/absolute inner expression plus original domain predicate.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–8: positive/negative linear denominators, symbolic f(a), f(a+h), quotient, fractional linear coefficient",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original rational subtraction with common denominator; prescribed coefficients and domain restrictions.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_difference_quotient",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–2: radical f(a), f(a+h), rationalized difference quotient",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check original shift and radical coefficient by exact radical sample and conjugate identity.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.symbolic_input_expansion",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–5: f(a), f(a+h) for constant/linear/quadratic/cubic/quintic/mixed polynomial",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent original polynomial evaluation over exact (a,h) samples.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–7: possible horizontal intersections, overlapping endpoints, rational branches, shaded region, separated radical branches",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact classification from stated graph relation; actual native graph reading/creation teacher-reviewed.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_domain",
+      "skillId": "supporting.functions.core",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–3: physical positive length, depreciation, total elapsed time, stated validity period",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact interval equivalence with original contextual limits.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.geometry_function_model",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–2: rectangular area in length/height, circle area in circumference",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact coefficient and domain from geometric constraints.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l01-ar.rich-lesson-v2.json",
+    "required": [
+      "mapping arrows with actual codomain",
+      "unconnected measured data",
+      "continuous curves, separate branches, excluded point and region shading",
+      "exact intervals and domains, shared powers comparison",
+      "context geometry and piecewise model",
+      "free drawing and reasoning teacher rubric"
+    ]
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedFunctionTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-007-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

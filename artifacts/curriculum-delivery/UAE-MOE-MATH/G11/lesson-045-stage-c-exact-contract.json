@@ -1,0 +1,761 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:04",
+  "status": "STAGE_C_AUTHORED_PENDING_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u07.l04.cross_base_log_intersection",
+    "uae.g11.unified.u07.l04.cross_base_log_interval",
+    "uae.g11.unified.u07.l04.shifted_log_power_interval",
+    "uae.g11.unified.u07.l04.ln_reciprocal_argument_interval"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u07.l04.cross_base_log_intersection",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-045-G2-64-LAB-Q1-ACTION-1"
+      ],
+      "independentVerifier": "Exact domain and quadratic root checks; rounded endpoint residual sign checks and open/closed interval verification."
+    },
+    {
+      "family": "uae.g11.unified.u07.l04.cross_base_log_interval",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-045-G2-64-LAB-Q8-ACTION-1"
+      ],
+      "independentVerifier": "Exact domain and quadratic root checks; rounded endpoint residual sign checks and open/closed interval verification."
+    },
+    {
+      "family": "uae.g11.unified.u07.l04.shifted_log_power_interval",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q15-ACTION-1",
+        "G11-045-G2-65-Q44-ACTION-1",
+        "G11-045-G2-65-Q45-ACTION-1",
+        "G11-045-G2-65-EX5b-ACTION-1",
+        "G11-045-G2-REVIEW-66-Q43-ACTION-1"
+      ],
+      "independentVerifier": "Exact domain and quadratic root checks; rounded endpoint residual sign checks and open/closed interval verification."
+    },
+    {
+      "family": "uae.g11.unified.u07.l04.ln_reciprocal_argument_interval",
+      "skillId": "logarithms.g10.natural_exponential_continuous",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q46-ACTION-1"
+      ],
+      "independentVerifier": "Exact domain and quadratic root checks; rounded endpoint residual sign checks and open/closed interval verification."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u05.l06.common_log_rounded",
+    "uae.g10.general.u05.l06.energy_scaled",
+    "uae.g10.general.u05.l06.exponential_equation",
+    "uae.g10.general.u05.l06.exponential_quadratic_roots",
+    "uae.g10.general.u05.l06.exponential_two_bases",
+    "uae.g10.general.u05.l06.exponential_inequality",
+    "uae.g10.general.u05.l06.change_base_rounded",
+    "uae.g10.general.u05.l06.sound_intensity_micro",
+    "uae.g10.general.u05.l06.sound_reduction_percent",
+    "uae.g10.general.u05.l06.log_model_population",
+    "uae.g10.general.u05.l06.log_model_time",
+    "uae.g10.general.u05.l06.observed_growth_rate",
+    "uae.g10.general.u05.l06.observed_growth_time",
+    "uae.g10.general.u05.l06.music_cents",
+    "uae.g10.general.u05.l06.music_frequency",
+    "uae.g10.general.u05.l06.ph_from_concentration",
+    "uae.g10.general.u05.l06.mass_ppm",
+    "uae.g10.general.u05.l05.ph_concentration",
+    "uae.g11.unified.u07.l03.mixed_base_identity",
+    "uae.g10.general.u05.l07.inverse_identity",
+    "uae.g11.unified.u02.l08.composition_evaluation",
+    "uae.g11.unified.u03.l08.cramer_system_3",
+    "uae.g11.unified.u02.l01.geometry_function_model",
+    "uae.g11.unified.u02.l07.point_transform",
+    "uae.g10.general.u05.l05.property_root_set",
+    "uae.g10.general.u05.l07.natural_log_equation",
+    "uae.g10.general.u05.l07.natural_log_interval",
+    "uae.g11.unified.u02.l02.linear_context",
+    "uae.g10.general.u05.l07.convert_equivalent",
+    "uae.g10.general.u05.l06.lab_intersection",
+    "uae.g10.general.u05.l06.lab_interval",
+    "uae.g10.general.u05.l07.ln_condense_ratio",
+    "uae.g10.general.u05.l07.natural_exponential_equation",
+    "uae.g10.general.u05.l07.natural_exponential_interval",
+    "uae.g10.general.u05.l07.continuous_time",
+    "uae.g10.general.u05.l07.positive_rhs_possible",
+    "uae.g10.general.u05.l07.continuous_depreciation",
+    "uae.g10.general.u05.l07.continuous_half_time",
+    "uae.g10.general.u05.l07.continuous_threshold",
+    "uae.g10.general.u05.l07.continuous_balance",
+    "uae.g10.general.u05.l07.continuous_rate",
+    "uae.g10.general.u05.l07.continuous_principal",
+    "uae.g10.general.u05.l07.ln_expand_vector",
+    "uae.g10.general.u05.l07.cooling_constant",
+    "uae.g10.general.u05.l07.cooling_temperature",
+    "uae.g10.general.u05.l07.cooling_time",
+    "uae.g10.general.u05.l07.exponential_substitution",
+    "uae.g10.general.u05.l05.property_truth",
+    "uae.g10.general.u05.l07.ln_value",
+    "uae.g11.unified.u03.l01.system_break_even",
+    "uae.g11.unified.u01.l04.affine_absolute_roots",
+    "uae.g11.unified.u04.l05.candidate_factorization",
+    "uae.g10.general.u05.l03.scale_ratio"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u05.l06.common_log_rounded",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q1-ACTION-1",
+        "G11-045-G2-64-Q2-ACTION-1",
+        "G11-045-G2-64-Q3-ACTION-1",
+        "G11-045-G2-64-Q4-ACTION-1",
+        "G11-045-G2-64-Q16-ACTION-1",
+        "G11-045-G2-64-Q17-ACTION-1",
+        "G11-045-G2-64-Q18-ACTION-1",
+        "G11-045-G2-64-Q19-ACTION-1",
+        "G11-045-G2-64-Q20-ACTION-1",
+        "G11-045-G2-64-Q21-ACTION-1",
+        "G11-045-G2-64-OBJECTIVES-ACTION-1",
+        "G11-045-G2-64-EX1a-ACTION-1",
+        "G11-045-G2-64-EX1b-ACTION-1",
+        "G11-045-G2-64-GUIDE1a-ACTION-1",
+        "G11-045-G2-64-GUIDE1b-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.energy_scaled",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q5-ACTION-1",
+        "G11-045-G2-64-GUIDE2-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.exponential_equation",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q6-ACTION-1",
+        "G11-045-G2-64-Q7-ACTION-1",
+        "G11-045-G2-64-Q23-ACTION-1",
+        "G11-045-G2-64-Q24-ACTION-1",
+        "G11-045-G2-64-Q25-ACTION-1",
+        "G11-045-G2-64-Q41-ACTION-1",
+        "G11-045-G2-64-Q42-ACTION-1",
+        "G11-045-G2-64-Q43-ACTION-1",
+        "G11-045-G2-64-Q44-ACTION-1",
+        "G11-045-G2-64-Q45-ACTION-1",
+        "G11-045-G2-64-Q46-ACTION-1",
+        "G11-045-G2-64-Q67-ACTION-1",
+        "G11-045-G2-64-Q67-ACTION-2",
+        "G11-045-G2-64-Q67-ACTION-3",
+        "G11-045-G2-64-Q68-ACTION-1",
+        "G11-045-G2-65-Q52-ACTION-1",
+        "G11-045-G2-65-Q53-ACTION-1",
+        "G11-045-G2-65-Q54-ACTION-1",
+        "G11-045-G2-65-Q55-ACTION-1",
+        "G11-045-G2-65-Q67-ACTION-1",
+        "G11-045-G2-65-Q72-ACTION-1",
+        "G11-045-G2-65-Q77-ACTION-1",
+        "G11-045-G2-65-Q78-ACTION-1",
+        "G11-045-G2-65-Q79-ACTION-1",
+        "G11-045-G2-65-Q80-ACTION-1",
+        "G11-045-G2-65-Q81-ACTION-1",
+        "G11-045-G2-65-Q82-ACTION-1",
+        "G11-045-G2-64-EX3-ACTION-1",
+        "G11-045-G2-64-GUIDE3a-ACTION-1",
+        "G11-045-G2-64-GUIDE3b-ACTION-1",
+        "G11-045-G2-REVIEW-65-Q32-ACTION-1",
+        "G11-045-G2-REVIEW-65-Q34-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.exponential_quadratic_roots",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q8-ACTION-1",
+        "G11-045-G2-64-Q27-ACTION-1",
+        "G11-045-G2-64-Q28-ACTION-1",
+        "G11-045-G2-64-Q60-ACTION-1",
+        "G11-045-G2-64-Q61-ACTION-1",
+        "G11-045-G2-65-Q68-ACTION-1",
+        "G11-045-G2-REVIEW-65-Q33-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.exponential_two_bases",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q9-ACTION-1",
+        "G11-045-G2-64-Q26-ACTION-1",
+        "G11-045-G2-64-Q62-ACTION-1",
+        "G11-045-G2-64-Q63-ACTION-1",
+        "G11-045-G2-64-Q64-ACTION-1",
+        "G11-045-G2-64-Q65-ACTION-1",
+        "G11-045-G2-65-Q70-ACTION-1",
+        "G11-045-G2-REVIEW-65-Q35-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.exponential_inequality",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q10-ACTION-1",
+        "G11-045-G2-64-Q11-ACTION-1",
+        "G11-045-G2-64-Q29-ACTION-1",
+        "G11-045-G2-64-Q30-ACTION-1",
+        "G11-045-G2-64-Q31-ACTION-1",
+        "G11-045-G2-64-Q32-ACTION-1",
+        "G11-045-G2-64-Q47-ACTION-1",
+        "G11-045-G2-64-Q48-ACTION-1",
+        "G11-045-G2-64-Q49-ACTION-1",
+        "G11-045-G2-64-Q50-ACTION-1",
+        "G11-045-G2-64-Q51-ACTION-1",
+        "G11-045-G2-64-Q52-ACTION-1",
+        "G11-045-G2-65-Q69-ACTION-1",
+        "G11-045-G2-65-Q71-ACTION-1",
+        "G11-045-G2-64-EX4-ACTION-1",
+        "G11-045-G2-64-GUIDE4a-ACTION-1",
+        "G11-045-G2-64-GUIDE4b-ACTION-1",
+        "G11-045-G2-REVIEW-65-EX6-ACTION-1",
+        "G11-045-G2-REVIEW-65-Q36-ACTION-1",
+        "G11-045-G2-REVIEW-65-Q37-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.change_base_rounded",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q12-ACTION-1",
+        "G11-045-G2-64-Q13-ACTION-1",
+        "G11-045-G2-64-Q14-ACTION-1",
+        "G11-045-G2-64-Q15-ACTION-1",
+        "G11-045-G2-64-Q33-ACTION-1",
+        "G11-045-G2-64-Q34-ACTION-1",
+        "G11-045-G2-64-Q35-ACTION-1",
+        "G11-045-G2-64-Q36-ACTION-1",
+        "G11-045-G2-64-Q37-ACTION-1",
+        "G11-045-G2-64-Q38-ACTION-1",
+        "G11-045-G2-64-Q53-ACTION-1",
+        "G11-045-G2-64-Q54-ACTION-1",
+        "G11-045-G2-64-Q55-ACTION-1",
+        "G11-045-G2-64-Q56-ACTION-1",
+        "G11-045-G2-64-Q57-ACTION-1",
+        "G11-045-G2-64-Q58-ACTION-1",
+        "G11-045-G2-64-Q70-ACTION-1",
+        "G11-045-G2-64-CHANGE-BASE-PROOF-ACTION-1",
+        "G11-045-G2-64-EX5-ACTION-1",
+        "G11-045-G2-64-GUIDE5-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.sound_intensity_micro",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q22-ACTION-1",
+        "G11-045-G2-64-Q22-ACTION-2",
+        "G11-045-G2-64-EX2-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.sound_reduction_percent",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q22-ACTION-1",
+        "G11-045-G2-64-Q22-ACTION-2",
+        "G11-045-G2-65-Q73-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.log_model_population",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q39-ACTION-1",
+        "G11-045-G2-64-Q39-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.log_model_time",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q39-ACTION-1",
+        "G11-045-G2-64-Q39-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.observed_growth_rate",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q40-ACTION-1",
+        "G11-045-G2-64-Q40-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.observed_growth_time",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q40-ACTION-1",
+        "G11-045-G2-64-Q40-ACTION-2",
+        "G11-045-G2-REVIEW-65-Q38-ACTION-1",
+        "G11-045-G2-REVIEW-65-Q38-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.music_cents",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q59-ACTION-1",
+        "G11-045-G2-64-Q59-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.music_frequency",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q59-ACTION-1",
+        "G11-045-G2-64-Q59-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.ph_from_concentration",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q66-ACTION-1",
+        "G11-045-G2-64-Q66-ACTION-2",
+        "G11-045-G2-64-Q66-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.mass_ppm",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q66-ACTION-1",
+        "G11-045-G2-64-Q66-ACTION-2",
+        "G11-045-G2-64-Q66-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l05.ph_concentration",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q66-ACTION-1",
+        "G11-045-G2-64-Q66-ACTION-2",
+        "G11-045-G2-64-Q66-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u07.l03.mixed_base_identity",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q69-ACTION-1",
+        "G11-045-G2-64-Q71-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.inverse_identity",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q72-ACTION-1",
+        "G11-045-G2-65-Q57-ACTION-1",
+        "G11-045-G2-65-Q57-ACTION-2",
+        "G11-045-G2-65-Q57-ACTION-3",
+        "G11-045-G2-65-Q61-ACTION-1",
+        "G11-045-G2-65-INVERSE-IDENTITIES-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u02.l08.composition_evaluation",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q73-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l08.cramer_system_3",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q74-ACTION-1",
+        "G11-045-G2-64-Q74-ACTION-2"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.geometry_function_model",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q75-ACTION-1",
+        "G11-045-G2-64-Q85-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u02.l07.point_transform",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q76-ACTION-1",
+        "G11-045-G2-65-Q63-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l05.property_root_set",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q77-ACTION-1",
+        "G11-045-G2-64-Q78-ACTION-1",
+        "G11-045-G2-64-Q79-ACTION-1",
+        "G11-045-G2-64-Q80-ACTION-1",
+        "G11-045-G2-64-Q82-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.natural_log_equation",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q81-ACTION-1",
+        "G11-045-G2-64-LAB-Q3-ACTION-1",
+        "G11-045-G2-65-Q13-ACTION-1",
+        "G11-045-G2-65-Q14-ACTION-1",
+        "G11-045-G2-65-EX5a-ACTION-1",
+        "G11-045-G2-65-GUIDE5a-ACTION-1",
+        "G11-045-G2-REVIEW-66-Q40-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.natural_log_interval",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q83-ACTION-1",
+        "G11-045-G2-64-Q84-ACTION-1",
+        "G11-045-G2-64-LAB-Q6-ACTION-1",
+        "G11-045-G2-65-Q16-ACTION-1",
+        "G11-045-G2-65-Q43-ACTION-1",
+        "G11-045-G2-65-GUIDE5b-ACTION-1",
+        "G11-045-G2-REVIEW-66-Q42-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u02.l02.linear_context",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q86-ACTION-1",
+        "G11-045-G2-64-Q86-ACTION-2",
+        "G11-045-G2-65-Q66-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.convert_equivalent",
+      "sourceActionIds": [
+        "G11-045-G2-64-Q87-ACTION-1",
+        "G11-045-G2-64-Q88-ACTION-1",
+        "G11-045-G2-64-Q89-ACTION-1",
+        "G11-045-G2-64-Q90-ACTION-1",
+        "G11-045-G2-64-Q91-ACTION-1",
+        "G11-045-G2-64-Q92-ACTION-1",
+        "G11-045-G2-65-Q1-ACTION-1",
+        "G11-045-G2-65-Q2-ACTION-1",
+        "G11-045-G2-65-Q3-ACTION-1",
+        "G11-045-G2-65-Q4-ACTION-1",
+        "G11-045-G2-65-Q20-ACTION-1",
+        "G11-045-G2-65-Q21-ACTION-1",
+        "G11-045-G2-65-Q22-ACTION-1",
+        "G11-045-G2-65-Q23-ACTION-1",
+        "G11-045-G2-65-Q24-ACTION-1",
+        "G11-045-G2-65-Q25-ACTION-1",
+        "G11-045-G2-65-Q26-ACTION-1",
+        "G11-045-G2-65-Q27-ACTION-1",
+        "G11-045-G2-65-EX1a-ACTION-1",
+        "G11-045-G2-65-EX1b-ACTION-1",
+        "G11-045-G2-65-GUIDE1a-ACTION-1",
+        "G11-045-G2-65-GUIDE1b-ACTION-1",
+        "G11-045-G2-65-EX2a-ACTION-1",
+        "G11-045-G2-65-EX2b-ACTION-1",
+        "G11-045-G2-65-GUIDE2a-ACTION-1",
+        "G11-045-G2-65-GUIDE2b-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.lab_intersection",
+      "sourceActionIds": [
+        "G11-045-G2-64-LAB-ACT1-ACTION-1",
+        "G11-045-G2-64-LAB-ACT1-ACTION-2",
+        "G11-045-G2-64-LAB-ACT1-ACTION-3",
+        "G11-045-G2-64-LAB-Q2-ACTION-1",
+        "G11-045-G2-64-LAB-Q4-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l06.lab_interval",
+      "sourceActionIds": [
+        "G11-045-G2-64-LAB-ACT2-ACTION-1",
+        "G11-045-G2-64-LAB-ACT2-ACTION-2",
+        "G11-045-G2-64-LAB-ACT2-ACTION-3",
+        "G11-045-G2-64-LAB-Q5-ACTION-1",
+        "G11-045-G2-64-LAB-Q7-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.ln_condense_ratio",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q5-ACTION-1",
+        "G11-045-G2-65-Q6-ACTION-1",
+        "G11-045-G2-65-Q7-ACTION-1",
+        "G11-045-G2-65-Q8-ACTION-1",
+        "G11-045-G2-65-Q28-ACTION-1",
+        "G11-045-G2-65-Q29-ACTION-1",
+        "G11-045-G2-65-Q30-ACTION-1",
+        "G11-045-G2-65-Q31-ACTION-1",
+        "G11-045-G2-65-Q32-ACTION-1",
+        "G11-045-G2-65-Q33-ACTION-1",
+        "G11-045-G2-65-EX3a-ACTION-1",
+        "G11-045-G2-65-EX3b-ACTION-1",
+        "G11-045-G2-65-GUIDE3a-ACTION-1",
+        "G11-045-G2-65-GUIDE3b-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.natural_exponential_equation",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q9-ACTION-1",
+        "G11-045-G2-65-Q10-ACTION-1",
+        "G11-045-G2-65-Q11-ACTION-1",
+        "G11-045-G2-65-Q12-ACTION-1",
+        "G11-045-G2-65-Q34-ACTION-1",
+        "G11-045-G2-65-Q35-ACTION-1",
+        "G11-045-G2-65-Q36-ACTION-1",
+        "G11-045-G2-65-Q37-ACTION-1",
+        "G11-045-G2-65-Q39-ACTION-1",
+        "G11-045-G2-65-Q62-ACTION-1",
+        "G11-045-G2-65-EX4-ACTION-1",
+        "G11-045-G2-65-GUIDE4a-ACTION-1",
+        "G11-045-G2-65-GUIDE4b-ACTION-1",
+        "G11-045-G2-REVIEW-66-EX7-ACTION-1",
+        "G11-045-G2-REVIEW-66-Q39-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.natural_exponential_interval",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q17-ACTION-1",
+        "G11-045-G2-65-Q18-ACTION-1",
+        "G11-045-G2-65-Q41-ACTION-1",
+        "G11-045-G2-65-Q42-ACTION-1",
+        "G11-045-G2-REVIEW-66-Q41-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_time",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q19-ACTION-1",
+        "G11-045-G2-65-Q47-ACTION-1",
+        "G11-045-G2-65-Q47-ACTION-2",
+        "G11-045-G2-65-Q47-ACTION-3",
+        "G11-045-G2-65-Q47-ACTION-4",
+        "G11-045-G2-65-EX6b-ACTION-1",
+        "G11-045-G2-REVIEW-66-Q45-ACTION-1",
+        "G11-045-G2-REVIEW-67-Q7-ACTION-1",
+        "G11-045-G2-REVIEW-67-Q7-ACTION-2",
+        "G11-045-G2-REVIEW-67-Q7-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.positive_rhs_possible",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q38-ACTION-1",
+        "G11-045-G2-REVIEW-66-Q44-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_depreciation",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q40-ACTION-1",
+        "G11-045-G2-65-Q40-ACTION-2",
+        "G11-045-G2-65-Q40-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_half_time",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q40-ACTION-1",
+        "G11-045-G2-65-Q40-ACTION-2",
+        "G11-045-G2-65-Q40-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_threshold",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q40-ACTION-1",
+        "G11-045-G2-65-Q40-ACTION-2",
+        "G11-045-G2-65-Q40-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_balance",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q47-ACTION-1",
+        "G11-045-G2-65-Q47-ACTION-2",
+        "G11-045-G2-65-Q47-ACTION-3",
+        "G11-045-G2-65-Q47-ACTION-4",
+        "G11-045-G2-65-EX6a-ACTION-1",
+        "G11-045-G2-65-GUIDE6a-ACTION-1",
+        "G11-045-G2-REVIEW-67-Q7-ACTION-1",
+        "G11-045-G2-REVIEW-67-Q7-ACTION-2",
+        "G11-045-G2-REVIEW-67-Q7-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_rate",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q47-ACTION-1",
+        "G11-045-G2-65-Q47-ACTION-2",
+        "G11-045-G2-65-Q47-ACTION-3",
+        "G11-045-G2-65-Q47-ACTION-4",
+        "G11-045-G2-65-GUIDE6b-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.continuous_principal",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q47-ACTION-1",
+        "G11-045-G2-65-Q47-ACTION-2",
+        "G11-045-G2-65-Q47-ACTION-3",
+        "G11-045-G2-65-Q47-ACTION-4",
+        "G11-045-G2-65-EX6c-ACTION-1",
+        "G11-045-G2-65-GUIDE6c-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.ln_expand_vector",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q48-ACTION-1",
+        "G11-045-G2-65-Q49-ACTION-1",
+        "G11-045-G2-65-Q50-ACTION-1",
+        "G11-045-G2-65-Q51-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.cooling_constant",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q56-ACTION-1",
+        "G11-045-G2-65-Q56-ACTION-2",
+        "G11-045-G2-65-Q56-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.cooling_temperature",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q56-ACTION-1",
+        "G11-045-G2-65-Q56-ACTION-2",
+        "G11-045-G2-65-Q56-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.cooling_time",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q56-ACTION-1",
+        "G11-045-G2-65-Q56-ACTION-2",
+        "G11-045-G2-65-Q56-ACTION-3"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.exponential_substitution",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q58-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l05.property_truth",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q59-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l07.ln_value",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q60-ACTION-1",
+        "G11-045-G2-65-OBJECTIVES-ACTION-1",
+        "G11-045-G2-REVIEW-63-COMMON-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l01.system_break_even",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q64-ACTION-1",
+        "G11-045-G2-65-Q76-ACTION-1",
+        "G11-045-G2-65-Q76-ACTION-2",
+        "G11-045-G2-65-Q76-ACTION-3",
+        "G11-045-G2-65-Q76-ACTION-4"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u01.l04.affine_absolute_roots",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q65-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u04.l05.candidate_factorization",
+      "sourceActionIds": [
+        "G11-045-G2-65-Q74-ACTION-1",
+        "G11-045-G2-65-Q75-ACTION-1"
+      ]
+    },
+    {
+      "family": "uae.g10.general.u05.l03.scale_ratio",
+      "sourceActionIds": [
+        "G11-045-G2-64-INTRO-TABLE-ACTION-1"
+      ]
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u05.l06.common_log_rounded",
+    "uae.g10.general.u05.l06.energy_scaled",
+    "uae.g10.general.u05.l06.exponential_equation",
+    "uae.g10.general.u05.l06.exponential_quadratic_roots",
+    "uae.g10.general.u05.l06.exponential_two_bases",
+    "uae.g10.general.u05.l06.exponential_inequality",
+    "uae.g10.general.u05.l06.change_base_rounded",
+    "uae.g10.general.u05.l06.sound_intensity_micro",
+    "uae.g10.general.u05.l06.sound_reduction_percent",
+    "uae.g10.general.u05.l06.log_model_population",
+    "uae.g10.general.u05.l06.log_model_time",
+    "uae.g10.general.u05.l06.observed_growth_rate",
+    "uae.g10.general.u05.l06.observed_growth_time",
+    "uae.g10.general.u05.l06.music_cents",
+    "uae.g10.general.u05.l06.music_frequency",
+    "uae.g10.general.u05.l06.ph_from_concentration",
+    "uae.g10.general.u05.l06.mass_ppm",
+    "uae.g10.general.u05.l05.ph_concentration",
+    "uae.g11.unified.u07.l03.mixed_base_identity",
+    "uae.g10.general.u05.l07.inverse_identity",
+    "uae.g11.unified.u02.l08.composition_evaluation",
+    "uae.g11.unified.u03.l08.cramer_system_3",
+    "uae.g11.unified.u02.l01.geometry_function_model",
+    "uae.g11.unified.u02.l07.point_transform",
+    "uae.g10.general.u05.l05.property_root_set",
+    "uae.g10.general.u05.l07.natural_log_equation",
+    "uae.g10.general.u05.l07.natural_log_interval",
+    "uae.g11.unified.u02.l02.linear_context",
+    "uae.g10.general.u05.l07.convert_equivalent",
+    "uae.g10.general.u05.l06.lab_intersection",
+    "uae.g10.general.u05.l06.lab_interval",
+    "uae.g11.unified.u07.l04.cross_base_log_intersection",
+    "uae.g11.unified.u07.l04.cross_base_log_interval",
+    "uae.g10.general.u05.l07.ln_condense_ratio",
+    "uae.g10.general.u05.l07.natural_exponential_equation",
+    "uae.g11.unified.u07.l04.shifted_log_power_interval",
+    "uae.g10.general.u05.l07.natural_exponential_interval",
+    "uae.g10.general.u05.l07.continuous_time",
+    "uae.g10.general.u05.l07.positive_rhs_possible",
+    "uae.g10.general.u05.l07.continuous_depreciation",
+    "uae.g10.general.u05.l07.continuous_half_time",
+    "uae.g10.general.u05.l07.continuous_threshold",
+    "uae.g11.unified.u07.l04.ln_reciprocal_argument_interval",
+    "uae.g10.general.u05.l07.continuous_balance",
+    "uae.g10.general.u05.l07.continuous_rate",
+    "uae.g10.general.u05.l07.continuous_principal",
+    "uae.g10.general.u05.l07.ln_expand_vector",
+    "uae.g10.general.u05.l07.cooling_constant",
+    "uae.g10.general.u05.l07.cooling_temperature",
+    "uae.g10.general.u05.l07.cooling_time",
+    "uae.g10.general.u05.l07.exponential_substitution",
+    "uae.g10.general.u05.l05.property_truth",
+    "uae.g10.general.u05.l07.ln_value",
+    "uae.g11.unified.u03.l01.system_break_even",
+    "uae.g11.unified.u01.l04.affine_absolute_roots",
+    "uae.g11.unified.u04.l05.candidate_factorization",
+    "uae.g10.general.u05.l03.scale_ratio"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCommonNaturalLogTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remaining": [],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-045-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l04-ar.rich-lesson-v2.json"
+}

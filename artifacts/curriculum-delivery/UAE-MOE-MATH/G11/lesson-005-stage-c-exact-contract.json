@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-005",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:05",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u01.l05.affine_interval",
+    "uae.g11.unified.u01.l05.number_line_solution",
+    "uae.g11.unified.u01.l05.verbal_interval",
+    "uae.g11.unified.u01.l05.verbal_model",
+    "uae.g11.unified.u01.l05.context_boundary",
+    "uae.g11.unified.u01.l05.context_model",
+    "uae.g11.unified.u01.l05.point_truth_table",
+    "uae.g11.unified.u01.l05.ratio_bounds",
+    "uae.g11.unified.u01.l05.triangle_bound",
+    "uae.g11.unified.u01.l05.truth_classification"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting algebra.linear.inequality families as direct G11 student routes",
+    "numeric-only grading for complete intervals or endpoint inclusion",
+    "generic other-course/other-pathway fallback",
+    "review-only items in current mastery"
+  ],
+  "reuseRegistered": [],
+  "reuseEngine": [
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "RichLessonVisualKind.InequalityNumberLine",
+    "LessonPracticeInteractionRegistry.StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u01.l05.affine_interval",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–27; a,b,c,d,e,g=2..9; op 0..3",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify original comparison at proposed rational boundary and both adjacent sides, including zero slope.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.number_line_solution",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0–27; exact rational endpoint, inclusion and ray direction; full/empty degenerate",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify original boundary and both sides plus mark and direction consistency.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.verbal_interval",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0–5; Arabic word operators, fractions and both sides",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Cross-multiply positive denominators and verify original bound/orientation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.verbal_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0–5; ordered four coefficients and relation after positive denominator clearing",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact coefficient and comparison relation check; no relocation of source terms.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.context_boundary",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0–8; integer count, rational score/time/geometry, strict tariff crossover",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Original context constraint at bound; for integer counts test adjacent infeasible candidate.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.context_model",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0–8; explicit ordered coefficients in requested model shape",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check required model coefficients, not merely numeric outcome; explanations teacher-led.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.point_truth_table",
+      "skillId": "supporting.algebra.systems_inequalities",
+      "answerType": "contract_defined",
+      "ranges": "0–1; five points; negative rational slope; strict/inclusive",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Substitute all ordered pairs in original inequality with integer cross-products.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.ratio_bounds",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "contract_defined",
+      "ranges": "0; x spans zero, y>0, open sharp quotient endpoints plus sum",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact limiting endpoint products and sum; proof of sharpness teacher-led.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.triangle_bound",
+      "skillId": "algebra.linear.inequality.solve",
+      "answerType": "exact_interval_or_union",
+      "ranges": "0; positive lengths and strict triangle inequalities",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify original three positive sides and triangle inequalities at/on either side of boundary.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u01.l05.truth_classification",
+      "skillId": "algebra.equivalent_properties",
+      "answerType": "enum_text",
+      "ranges": "0–3; sign, absolute value and order transformation",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify mathematically determined always/sometimes/never with bounded witnesses; reasoning teacher-led.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l05-ar.rich-lesson-v2.json",
+    "required": [
+      "rational boundary with exact fraction label",
+      "open/closed point and correct ray",
+      "equal translation preserving order",
+      "original expanded square/rectangle",
+      "negative-slope solid boundary and true/false point classification"
+    ],
+    "freeDrawing": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalityTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-005-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

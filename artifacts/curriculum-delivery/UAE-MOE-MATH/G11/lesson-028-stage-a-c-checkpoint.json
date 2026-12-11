@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-028",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:03",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 29,
+  "nextEligibleLessonOrdinal": 29,
+  "sourceCounts": {
+    "numberedBodyLocations": 536,
+    "labNumberedLocations": 56,
+    "midUnitNumberedLocations": 42,
+    "instructionalLocations": 208,
+    "sharedGroups": 356,
+    "nativeVisualEntries": 382,
+    "sourceLearningActions": 1146,
+    "printedMultipartChildren": 430,
+    "visualFunctions": 278
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "33ee7890656e14e3d01bbbc9857899eab9fc3d10",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l03-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "776e36ff239c31c16c231f17e4f5c19c9bddb1866e56d2ef97967d4e9a9176f9",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PolynomialGraphs.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialGraphsTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-028-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    }
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-01T08:53:24.621337+00:00",
+    "endUtc": "2026-12-01T14:01:44.227080+00:00",
+    "timingNote": "Recorded closure timestamp; full elapsed authoring and prior disconnected sessions are not measured.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialGraphsTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "lastStaticCorrectionUtc": "2026-12-01T13:53:49.111031+00:00",
+  "stageDOutstanding": [
+    "Independent measured source coverage and source-profile sampling",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "stageDWorkedExampleRepair": {
+    "previousRecordedCanonicalBodySha256": "a1f0fbeaee3d7b67801e763082e5e372d8cde4d37fd1e700fcff864b0390b2a9",
+    "previousActualCanonicalBodySha256": "b6aa8aa1048c3e945f88f48aa3c2143256a792f2104ba946d7752029a501f2f7",
+    "repairedExamples": 249,
+    "remainingShortExamples": 0,
+    "runtimeRetest": "REQUIRED",
+    "defectClassification": "CONTENT",
+    "failedCandidateSha": "fb64a09678978a82f2b221f3025fcf05da3bf902",
+    "failedActionsRunId": 47814306843,
+    "failedJobId": 146612429651,
+    "repairCommitSha": "af7c876040d2c6983279072749e723341845135c",
+    "sourceVisualReview": "NOT_RUN",
+    "note": "Targeted static repair of worked solution steps in native Rich V2; canonical synchronization and runtime re-test remain required. No source parity, runtime or independent acceptance asserted.",
+    "repairedExamplesThisContinuation": 197,
+    "expectedNativeBodySha256": "03a53b36e12d6afd3017379577d4e79e3335d7f5dacbe7da0b961f2d43903f7e",
+    "currentCanonicalRecordedBodySha256": "8dc0a36ab9c923bfcd109f25258460fa6849fe3204361d0d2648c1e559dc0da6",
+    "canonicalSync": "BLOCKED_WRITE_TRANSPORT",
+    "canonicalSyncError": "Full canonical pack replacement and blob creation failed with HTTP/2 body transport errors; canonical file remains unchanged."
+  },
+  "stageDMirrorReconciliation": {
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-028-stage-d-mirror-reconciliation.json",
+    "oldRecordedCanonicalHash": "8dc0a36ab9c923bfcd109f25258460fa6849fe3204361d0d2648c1e559dc0da6",
+    "oldActualCanonicalHash": "a8c3465553f8761c7ab739109af1eea228d21ac04f62ee14f38ddc42e48bb6e4",
+    "newCanonicalHash": "776e36ff239c31c16c231f17e4f5c19c9bddb1866e56d2ef97967d4e9a9176f9",
+    "status": "PREPARED_NOT_APPLIED",
+    "runtime": "NOT_RUN"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:01",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialOperationsTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "new-family-routing",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialOperationsTests.cs",
+      "detail": "All nine extensions, 21 modes, three denominator variants; routing, valid and malformed submissions."
+    },
+    {
+      "id": "monomial-canonical",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialOperationsTests.cs",
+      "detail": "Nine slots; nonnegative powers and disjoint numerator/denominator powers."
+    },
+    {
+      "id": "degree-and-sparse-products",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialOperationsTests.cs",
+      "detail": "Reject radical/variable denominator/negative exponent as polynomial; reject omitted or changed product coefficient."
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-007",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:01",
+  "fixtureBase": {
+    "a": 2,
+    "b": 3,
+    "c": 4,
+    "d": 5,
+    "e": 6,
+    "g": 8,
+    "op": 0
+  },
+  "goldens": [
+    {
+      "family": "uae.g11.unified.u02.l01.finite_relation",
+      "mode": 0,
+      "answer": "-2,0,3,7;-5,6,8,14;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.finite_relation",
+      "mode": 1,
+      "answer": "-2,0,3;-5,6,8,14;0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.finite_relation",
+      "mode": 2,
+      "answer": "-2,0,3,7;-5,6,14;1;0;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.finite_relation",
+      "mode": 3,
+      "answer": "-2,0,3,7;-5,6,8,14;1;1;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.finite_relation",
+      "mode": 6,
+      "answer": "-1/5,0,3/10,7/10;-1/2,3/5,4/5,7/5;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 0,
+      "answer": "ℝ;ℝ;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 1,
+      "answer": "ℝ;[-3,∞);1;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 2,
+      "answer": "ℝ;(-∞,3];1;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 3,
+      "answer": "[2,2];ℝ;0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 4,
+      "answer": "ℝ;ℝ;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 5,
+      "answer": "[-2,∞);ℝ;0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 6,
+      "answer": "[-2,2];[-2,2];0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 7,
+      "answer": "(-∞,0)∪(0,∞);(-∞,0)∪(0,∞);1;1;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 8,
+      "answer": "[0,∞);[0,∞);1;1;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 9,
+      "answer": "ℝ;[-3,∞);1;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 10,
+      "answer": "ℝ;ℝ;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 11,
+      "answer": "(-∞,0];ℝ;0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 12,
+      "answer": "[0,∞);ℝ;0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 13,
+      "answer": "[-3,∞);ℝ;0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 14,
+      "answer": "ℝ;ℝ;1;0;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 15,
+      "answer": "[-4,∞);(-∞,0)∪(0,∞);0;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 16,
+      "answer": "ℝ;ℝ;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 17,
+      "answer": "ℝ;[0,∞);1;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 18,
+      "answer": "ℝ;ℝ;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 19,
+      "answer": "ℝ;[0,∞);1;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 20,
+      "answer": "ℝ;ℝ;1;1;1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.equation_classification",
+      "mode": 21,
+      "answer": "ℝ;[0,∞);1;0;0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 0,
+      "answer": "-13"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 1,
+      "answer": "69"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 2,
+      "answer": "253"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 3,
+      "answer": "21/25"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 4,
+      "answer": "3/22"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 5,
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 6,
+      "answer": "30"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 7,
+      "answer": "55/29"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.exact_evaluation",
+      "mode": 8,
+      "answer": "1331/45"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_substitution",
+      "mode": 0,
+      "answer": "50,-15,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_substitution",
+      "mode": 1,
+      "answer": "50,105,58"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_substitution",
+      "mode": 2,
+      "answer": "50,105,58"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 0,
+      "answer": "(-∞,0)∪(0,2)∪(2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 1,
+      "answer": "(-∞,-5)∪(-5,-2)∪(-2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 2,
+      "answer": "[2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 3,
+      "answer": "[-2,2]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 4,
+      "answer": "(-∞,-2]∪[2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 5,
+      "answer": "(-∞,-2)∪(2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 6,
+      "answer": "(-2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 7,
+      "answer": "(-∞,-4)∪(-4,0)∪(0,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 8,
+      "answer": "ℝ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 9,
+      "answer": "(-∞,-5)∪(-5,-2)∪(-2,4)∪(4,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 10,
+      "answer": "(-∞,-2)∪(-2,4)∪(4,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.implicit_domain",
+      "mode": 11,
+      "answer": "(-∞,-2)∪(-2,2)∪(2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "mode": 0,
+      "answer": "9"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "mode": 1,
+      "answer": "4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "mode": 2,
+      "answer": "2/5"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "mode": 3,
+      "answer": "4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.piecewise_value",
+      "mode": 4,
+      "answer": "4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.interval_notation",
+      "mode": 0,
+      "answer": "(-2,3)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.interval_notation",
+      "mode": 1,
+      "answer": "(-∞,3)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.interval_notation",
+      "mode": 2,
+      "answer": "(-2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.interval_notation",
+      "mode": 3,
+      "answer": "(-∞,-2)∪(3,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.discrete_set_rule",
+      "mode": 0,
+      "answer": "-2,1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.discrete_set_rule",
+      "mode": 1,
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.discrete_set_rule",
+      "mode": 2,
+      "answer": "2002,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.discrete_set_rule",
+      "mode": 3,
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.discrete_set_rule",
+      "mode": 4,
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+      "mode": 0,
+      "answer": "0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+      "mode": 1,
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+      "mode": 2,
+      "answer": "4,2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+      "mode": 3,
+      "answer": "6,6,2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+      "mode": 4,
+      "answer": "10,20,20,10,2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.polynomial_difference_quotient",
+      "mode": 5,
+      "answer": "4,2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 0,
+      "answer": "32"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 1,
+      "answer": "32"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 2,
+      "answer": "4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 3,
+      "answer": "2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 4,
+      "answer": "11/4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 5,
+      "answer": "12"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 6,
+      "answer": "6"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 7,
+      "answer": "25/4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 8,
+      "answer": "1/9"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 9,
+      "answer": "44/17"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 10,
+      "answer": "1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_function",
+      "mode": 11,
+      "answer": "1/9"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 0,
+      "answer": "صحيح"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 1,
+      "answer": "خطأ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 2,
+      "answer": "خطأ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 3,
+      "answer": "صحيح"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 4,
+      "answer": "صحيح"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 5,
+      "answer": "خطأ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 6,
+      "answer": "صحيح"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 7,
+      "answer": "خطأ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.function_truth",
+      "mode": 8,
+      "answer": "خطأ"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_substitution",
+      "mode": 0,
+      "answer": "10,15,5,2;(-∞,-2/5)∪(-2/5,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_substitution",
+      "mode": 1,
+      "answer": "10,15,25,120,140;(-∞,-14/5)∪(-14/5,-2)∪(-2,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_substitution",
+      "mode": 2,
+      "answer": "250,900,1080,432,25,40,-20;(-∞,-2)∪(-2,2/5)∪(2/5,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_substitution",
+      "mode": 3,
+      "answer": "2,3,20,32;(-∞,-8/5)∪(-8/5,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_substitution",
+      "mode": 4,
+      "answer": "1,4,5,6;(-∞,-6/5)∪(-6/5,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_substitution",
+      "mode": 0,
+      "answer": "2,25,60,27;(-∞,-9/5]∪[-3/5,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_substitution",
+      "mode": 1,
+      "answer": "6,5,6"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_substitution",
+      "mode": 2,
+      "answer": "50"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_substitution",
+      "mode": 3,
+      "answer": "2,5,6"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 0,
+      "answer": "-2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 1,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 2,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 3,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 4,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 5,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 6,
+      "answer": "-2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 7,
+      "answer": "-2,3,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.rational_difference_quotient",
+      "mode": 8,
+      "answer": "-2,3,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_difference_quotient",
+      "mode": 0,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_difference_quotient",
+      "mode": 1,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.radical_difference_quotient",
+      "mode": 2,
+      "answer": "2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.symbolic_input_expansion",
+      "mode": 0,
+      "answer": "6"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.symbolic_input_expansion",
+      "mode": 1,
+      "answer": "2,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.symbolic_input_expansion",
+      "mode": 2,
+      "answer": "2,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.symbolic_input_expansion",
+      "mode": 3,
+      "answer": "2,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.symbolic_input_expansion",
+      "mode": 4,
+      "answer": "2,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.symbolic_input_expansion",
+      "mode": 5,
+      "answer": "2,3,4"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 0,
+      "answer": "0,1,2"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 1,
+      "answer": "0,1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 2,
+      "answer": "1,2,3"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 3,
+      "answer": "1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 4,
+      "answer": "0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 5,
+      "answer": "1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 6,
+      "answer": "0"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.graph_classification",
+      "mode": 7,
+      "answer": "1"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_domain",
+      "mode": 0,
+      "answer": "[0,2]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_domain",
+      "mode": 1,
+      "answer": "(0,∞)"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_domain",
+      "mode": 2,
+      "answer": "[0,9]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.context_domain",
+      "mode": 3,
+      "answer": "[2002,2005]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.geometry_function_model",
+      "mode": 0,
+      "answer": "1/3;[6,18]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.geometry_function_model",
+      "mode": 1,
+      "answer": "3;[2,6]"
+    },
+    {
+      "family": "uae.g11.unified.u02.l01.geometry_function_model",
+      "mode": 2,
+      "answer": "1/4;(0,∞)"
+    }
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "negativeAndBoundaryCases": [
+    "repeated input vs output",
+    "codomain not exhausted",
+    "interval missing/extra points",
+    "radical strict denominator",
+    "decimal Arabic digits",
+    "piecewise boundary ownership",
+    "polynomial and rational coefficient error",
+    "rational domain exclusion",
+    "fractional and irrational symbolic components",
+    "wrong pathway and English fallback"
+  ],
+  "fixedSeed": [
+    20261129,
+    20261130,
+    20261201,
+    20261202
+  ],
+  "staticAuthoringChecks": {
+    "parameterizedPolynomialDraftsChecked": 15,
+    "sourceNumberPresence": {
+      "core": 64,
+      "advanced": 110
+    },
+    "canonicalBodySha256": "a9378afb6d002903964a4adbb0bd89738370cafb7cb9ebffe8ae4b7baf74e7df"
+  },
+  "visualAlignment": [
+    "mapping actual codomain",
+    "disconnected scatter, continuous branch, holes, shading, domain endpoint exactness",
+    "original pendulum, envelope and circle geometry"
+  ]
+}

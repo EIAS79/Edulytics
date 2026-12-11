@@ -1,0 +1,5 @@
+# G11-069 source evidence
+
+Direct local review: G3 PDF31–37 and G4 PDF13–19; unit review and test translation tasks. Original Arabic equivalents; prior reflection family reused for cumulative review. Independent audit and execution pending Stage D.
+
+{"primaryBooksConfirmed": 9, "primaryBodySources": 1, "supplementaryBodySources": 1, "sourceParentLocationsRecorded": 148, "sourceLearningActionsRecorded": 208, "candidateExactCompanionActions": 140, "explicitTeacherReviewActions": 68, "nativeWorkedExamples": 77, "nativeVisualEntries": 52, "instructionalConceptCrosswalkEntries": 10, "originalCooldownItems": 3}. Canonical SHA256 debb93c0f50f21e278c45a90996e5225610af291a0eafe2aa6103c92178875de. Status READY_FOR_STAGE_D. B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow. Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage. Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.

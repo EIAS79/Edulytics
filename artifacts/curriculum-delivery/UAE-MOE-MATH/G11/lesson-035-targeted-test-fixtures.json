@@ -1,0 +1,48 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalOperationsTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "four-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalOperationsTests.cs",
+      "detail": "21 modes, correct/wrong values, slot length, malformed responses, invalid parameter and Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "EX1A",
+          "expected": "5|x|⁵√2"
+        },
+        {
+          "group": "Q17",
+          "expected": "(598+32√3)/61"
+        },
+        {
+          "group": "Q59",
+          "expected": "4√2≠4; area=8"
+        },
+        {
+          "group": "Q62",
+          "expected": "a=0"
+        },
+        {
+          "group": "Q69",
+          "expected": "7|a|b⁴√5"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "4√5; √5+1"
+        }
+      ]
+    },
+    {
+      "id": "native-visual-and-practice",
+      "detail": "Check source diagrams, denominator restrictions, rationalized equivalent forms, Arabic RTL and no answer leakage; Stage D pending."
+    }
+  ],
+  "remaining": []
+}

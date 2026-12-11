@@ -1,0 +1,10 @@
+# G11-013 — الدوال الأصلية والتحويلات
+
+- Source identity `PED:UAE-MOE-MATH:L11:UNIFIED:02:07`, UAE Grade 11 unified Arabic RTL; approved V2 index.
+- Attached source physical pages: G1 123–130, T2 114–121, M3 135–146 (739–750 printed, includes laboratory). Prior verified SHA snapshot retained. Source locations and individual occurrence IDs in artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-source-elements.json.
+- 224 main numbered items and 8 lab questions plus lab activity; 579 numbered/lab actions, 223 instructional actions, 327 mapped visual functions. Shared equivalents used for matching General/Applied examples; cumulative review excluded from current mastery.
+- 278 original worked examples/checks and 194 referenced native visual groups; 20870 finite graph coordinates statically shape-checked. Corrected floor reflection endpoints, taxi rounding, reciprocal branch exclusions, and parent zero case. No source artwork republished.
+- Native canonical body SHA-256 `a123976c0a32f7ce74db9ada623009a56e6df615131e425c62f163027a07f57b` (SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])).
+- Shared unit 02 engine extended with three genuinely needed response contracts and root/reciprocal recovery, reusing six matching existing families. Free graphs, source reading, explanation and context remain teacher-scored.
+- Tests written in tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedTransformationTests.cs and artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-targeted-test-fixtures.json, `WRITTEN_NOT_RUN`. Runtime Arabic-only, build, CI and measured parity remain Stage D; no publication claim.
+- Checkpoint artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-stage-a-c-checkpoint.json; content src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l07-ar.rich-lesson-v2.json; canonical src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json; contract artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-stage-c-exact-contract.json; rubric artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-013-teacher-rubric.json.

@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 126,
+      "count": 22,
+      "printedStart": 453,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-095",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "7_CANDIDATE_FAMILIES; 82_BOUNDED_COMPANIONS; 183_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 0,
+    "sourceParentLocationsRecorded": 185,
+    "sourceLearningActionsRecorded": 185,
+    "candidateExactCompanionActions": 82,
+    "explicitTeacherReviewActions": 183,
+    "cumulativeReviewActions": 0,
+    "nativeWorkedExamples": 188,
+    "nativeVisualEntries": 2,
+    "instructionalConceptCrosswalkEntries": 10,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "M2 PDF126–147; related unit review PDF",
+  "firstIncompleteLessonOrdinal": 96,
+  "nextEligibleLessonOrdinal": 96,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-095-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l06-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-095-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-095-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-095-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-095-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-095-source-evidence.md",
+    "canonicalBodySha256": "53bd02419e5b65cb73425e40f561e857dd8f16c30c25c29ebb4284dd751e9737",
+    "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson095SourceContractsTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-05T23:12:04.750342+00:00",
+  "endUtc": "2026-12-05T23:12:04.981157+00:00",
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 95,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:06",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 54,
+    "applied": [
+      {
+        "id": "E1",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "E2",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "E3",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "E4a",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "E4b",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A1",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A2",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A3",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A4",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A5",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A6",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A7",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A8",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A9",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A10",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A11",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A12",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A13",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A14",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A29",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A30",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A57",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A60",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "A63",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "B41",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "B42",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "B43",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "B44",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "E5",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "E9",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A19",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A20",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A21",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A22",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A23",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A24",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A56a",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A56b",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A58a",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "A58b",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B5",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B6",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B7",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B8",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B9",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B10",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B31a",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B31b",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B32a",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B32b",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B33a",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B33b",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B34a",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "B34b",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 134,
+    "oldCanonicalBodySha256": "21927adfc16a2b715528b68c3ce0ce75bdf6b00fb320064500e00feaf06a8b2f",
+    "newCanonicalBodySha256": "f0da634f64248a15be13e757d7c2ca8d8dd90487bc074bfeae2c64adfdc197ae",
+    "hashDefinition": "nativeBytes",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 95,
+    "parent": "00bced301592b2c2ca3e580d798ed3d594810f11",
+    "patchSha": "1500b0a6173c031c831f6c6cd0f2f49ab57327e8",
+    "applied": [
+      "T1a",
+      "T1b",
+      "T2",
+      "T3",
+      "T4",
+      "E6",
+      "E7",
+      "E8",
+      "T5",
+      "T6",
+      "T7a",
+      "T7b",
+      "T8",
+      "T9",
+      "T10",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "W1",
+      "W2",
+      "W3",
+      "W4",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A25",
+      "A26",
+      "A27",
+      "A28",
+      "A31a",
+      "A31b",
+      "A31c",
+      "A31d",
+      "A31e",
+      "A32",
+      "A33",
+      "A34",
+      "A35",
+      "A36",
+      "A37",
+      "A38",
+      "A39",
+      "A40",
+      "A41",
+      "A42",
+      "A43",
+      "A44",
+      "A45",
+      "A46",
+      "A47",
+      "A48",
+      "A49",
+      "A50",
+      "A51",
+      "A52",
+      "A53",
+      "A54",
+      "A55",
+      "A59a",
+      "A59b",
+      "A61a",
+      "A61b",
+      "A62",
+      "A64",
+      "AX1",
+      "AX2",
+      "BW1",
+      "BW2",
+      "BW3",
+      "BW4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B15",
+      "B16",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21",
+      "B22",
+      "B23",
+      "B24",
+      "B25",
+      "B26",
+      "B27",
+      "B28",
+      "B29",
+      "B30",
+      "B35",
+      "B36",
+      "B37",
+      "B38",
+      "B39",
+      "B40",
+      "B45",
+      "B46",
+      "B47",
+      "B48",
+      "B49",
+      "B50",
+      "B51",
+      "B52",
+      "B53",
+      "B54",
+      "B55",
+      "B56",
+      "B57",
+      "B58",
+      "B59",
+      "B60",
+      "B61",
+      "B62",
+      "B63",
+      "B64",
+      "B65",
+      "B66",
+      "B67",
+      "B68",
+      "B69",
+      "B70",
+      "BX1",
+      "BX2",
+      "COOLDOWN-1",
+      "COOLDOWN-2",
+      "COOLDOWN-3"
+    ],
+    "beforeResultMarkers": 0,
+    "beforeShortExamples": 134,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "f0da634f64248a15be13e757d7c2ca8d8dd90487bc074bfeae2c64adfdc197ae",
+    "newCanonicalBodySha256": "53bd02419e5b65cb73425e40f561e857dd8f16c30c25c29ebb4284dd751e9737",
+    "hashDefinition": "nativeBytes",
+    "runtime": "NOT_RUN",
+    "answerCorrections": [
+      {
+        "id": "A15",
+        "before": "(1,3,0)؛ k=2/3",
+        "after": "(1,3,0)؛ k=−6"
+      },
+      {
+        "id": "A16",
+        "before": "(1,5,0)؛ k=8/5",
+        "after": "(1,5,0)؛ k=−10"
+      },
+      {
+        "id": "A17",
+        "before": "(-2,5,0)؛ k=-7/5",
+        "after": "(-2,5,0)؛ k=5"
+      },
+      {
+        "id": "A18",
+        "before": "(0,2,0)؛ k=-6",
+        "after": "(2,0,1)؛ k=3/2"
+      }
+    ]
+  }
+}

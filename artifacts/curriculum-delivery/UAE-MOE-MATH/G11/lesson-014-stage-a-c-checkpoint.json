@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-014",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:08",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "ELEVEN_BOUNDED_FAMILIES_AND_FIVE_EXISTING_MATCHED_FAMILIES; WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 15,
+  "nextEligibleLessonOrdinal": 15,
+  "sourceCounts": {
+    "numberedItems": 280,
+    "uniqueNumberedAlternatives": 194,
+    "numberedActions": 1151,
+    "instructionalActions": 253,
+    "visualFunctions": 69,
+    "originalCoolDownActions": 5,
+    "nativeWorkedExamples": 226,
+    "nativeVisualEntries": 40,
+    "finiteGraphCoordinates": 3520
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "8f96bdd0fd47613816f9436298fc2f36fee6b252",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l08-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "873851b01355fb6d0def3c96bc9b2fa9173e817f061408728a523231dfb5406e",
+    "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-targeted-test-fixtures.json"
+  },
+  "continuationLog": {
+    "StartedUtc": "2026-11-30T00:27:02.586Z",
+    "ClosedUtc": "2026-11-30T01:03:17.121Z",
+    "DurationSeconds": 2175,
+    "DesktopCalls": 0,
+    "GitHubCalls": null,
+    "ModifiedPaths": [
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-content-draft.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l08-ar.rich-lesson-v2.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-stage-a-c-checkpoint.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-stage-c-exact-contract.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-teacher-rubric.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-source-evidence.md",
+      "src/Edulytics.Services/Mathematics/UaeG11Unit2FunctionQuestions.cs",
+      "src/Edulytics.Core/Mathematics/Generation/question-family-registry.v1.json",
+      "src/Edulytics.Core/Mathematics/Curriculum/lesson-skill-mappings.v1.json",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCompositionTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-targeted-test-fixtures.json"
+    ],
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCompositionTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-targeted-test-fixtures.json"
+    ],
+    "TestsRun": "NOT_RUN",
+    "note": "Elapsed wall-clock includes pauses between user turns; total GitHub call count across earlier turns not reliably recorded. ClosedUtc is static authoring gate; commit timestamp confirms persistence."
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-teacher-rubric.json",
+  "stageDOutstanding": [
+    "Build, targeted/runtime/visual/Arabic-only routing tests and independent measured coverage confirmation; not run during A–B–C."
+  ]
+}

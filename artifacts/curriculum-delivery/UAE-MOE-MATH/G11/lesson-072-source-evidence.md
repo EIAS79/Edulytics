@@ -1,0 +1,5 @@
+# G11-072 source evidence
+
+Local G3 PDF62–70 visual review; parallel G4 PDF44–52 text review, including 2D/3D symmetries, graph symmetry and mirror construction. Original coordinate and shape tasks with source-specific mathematical rubrics.
+
+{"primaryBooksConfirmed": 9, "primaryBodySources": 1, "supplementaryBodySources": 1, "sourceParentLocationsRecorded": 166, "sourceLearningActionsRecorded": 248, "candidateExactCompanionActions": 144, "explicitTeacherReviewActions": 104, "nativeWorkedExamples": 86, "nativeVisualEntries": 50, "instructionalConceptCrosswalkEntries": 14, "originalCooldownItems": 3}. Canonical SHA256 92ea2aa107ba13a4c2a2cedeb5da15c760dfa7c35154f94a51b3edd7874c230f. Status READY_FOR_STAGE_D. B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow. Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage. Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.

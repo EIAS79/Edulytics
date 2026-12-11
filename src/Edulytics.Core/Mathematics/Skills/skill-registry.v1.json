@@ -126,7 +126,14 @@
       ],
       "v2QuestionFamilies": [
         "algebra.linear.ax_plus_b_equals_c",
-        "algebra.linear.variables_both_sides"
+        "algebra.linear.variables_both_sides",
+        "uae.g11.unified.u01.l03.solve_exact_equation",
+        "uae.g11.unified.u01.l03.equation_context_value",
+        "uae.g11.unified.u01.l03.equation_context_pair",
+        "uae.g11.unified.u01.l03.equation_solution_kind",
+        "uae.g11.unified.u01.l04.affine_absolute_roots",
+        "uae.g11.unified.u01.l04.tolerance_bounds",
+        "uae.g11.unified.u01.l04.tolerance_equation"
       ]
     },
     {
@@ -142,7 +149,8 @@
       ],
       "v2QuestionFamilies": [
         "algebra.linear.inequality.ax_plus_b_relation_c",
-        "algebra.linear.inequality.variables_both_sides"
+        "algebra.linear.inequality.variables_both_sides",
+        "uae.g11.unified.u01.l04.translated_inequality_table"
       ]
     },
     {
@@ -5708,7 +5716,11 @@
         "uae.g6.u06.l10.distribution_true_false",
         "uae.g6.u06.l10.expand_two_term",
         "uae.g6.u06.l10.factor_common",
-        "uae.g6.u06.l10.mixed_decimal_distribute"
+        "uae.g6.u06.l10.mixed_decimal_distribute",
+        "uae.g11.unified.u01.l02.signed_fractional_distribution",
+        "uae.g11.unified.u01.l02.distributive_context_value",
+        "uae.g11.unified.u01.l02.defined_expression_multiple",
+        "uae.g11.unified.u01.l02.distributive_expression_forms"
       ]
     },
     {
@@ -5852,7 +5864,10 @@
         "uae.g4.u03.l06.grouped_product",
         "uae.g6.u06.l08.classify_property",
         "uae.g6.u06.l08.rewrite_associative",
-        "uae.g6.u06.l08.triangle_area_reordered"
+        "uae.g6.u06.l08.triangle_area_reordered",
+        "uae.g11.unified.u01.l02.property_identification",
+        "uae.g11.unified.u01.l03.equality_property",
+        "uae.g11.unified.u01.l04.absolute_truth_classification"
       ]
     },
     {
@@ -5885,7 +5900,8 @@
         "uae.g6.u06.l05.more_than",
         "uae.g6.u06.l05.operation_type",
         "uae.g6.u06.l05.part_of",
-        "uae.g6.u06.l05.repeated"
+        "uae.g6.u06.l05.repeated",
+        "uae.g11.unified.u01.l03.word_to_symbolic_expression"
       ]
     },
     {
@@ -6076,7 +6092,16 @@
         "uae.g6.u06.l04.substitute_division",
         "uae.g6.u06.l04.substitute_linear",
         "uae.g6.u06.l04.substitute_product",
-        "uae.g6.u06.l04.two_variable_expression"
+        "uae.g6.u06.l04.two_variable_expression",
+        "uae.g11.unified.u01.l01.signed_substitution",
+        "uae.g11.unified.u01.l01.decimal_substitution",
+        "uae.g11.unified.u01.l01.rational_substitution",
+        "uae.g11.unified.u01.l01.source_expression",
+        "uae.g11.unified.u01.l01.source_formula",
+        "uae.g11.unified.u01.l01.rounded_formula",
+        "uae.g11.unified.u01.l01.source_symbolic",
+        "uae.g11.unified.u01.l03.related_expression_value",
+        "uae.g11.unified.u01.l04.signed_rational_absolute_value"
       ]
     },
     {
@@ -6619,7 +6644,8 @@
         "uae.g6.u05.l01.opposite_integer",
         "uae.g6.u05.l01.signed_position",
         "uae.g6.u05.l03.absolute_distance",
-        "uae.g6.u05.l04.absolute_expression"
+        "uae.g6.u05.l04.absolute_expression",
+        "uae.g11.unified.u01.l03.absolute_distance_table"
       ]
     },
     {
@@ -7288,7 +7314,9 @@
       ],
       "v2QuestionFamilies": [
         "algebra.linear.ax_plus_b_equals_c",
-        "ratio.unit_rate.direct"
+        "ratio.unit_rate.direct",
+        "uae.g11.unified.u01.l03.literal_formula_isolation",
+        "uae.g11.unified.u01.l03.distance_formula_branches"
       ]
     },
     {
@@ -11386,6 +11414,37 @@
       "v2Status": "StageCAuthoredPendingD",
       "v2Capabilities": [],
       "v2QuestionFamilies": []
+    },
+    {
+      "id": "number.real.classify",
+      "domain": "number",
+      "canonicalName": "تصنيف الأعداد الحقيقية",
+      "v2Status": "StageCAuthoredPendingD",
+      "v2Capabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "v2QuestionFamilies": [
+        "uae.g11.unified.u01.l02.number_sets",
+        "uae.g11.unified.u01.l02.order_real_numbers",
+        "uae.g11.unified.u01.l02.interval_witness",
+        "uae.g11.unified.u01.l02.classify_real_number_table",
+        "uae.g11.unified.u01.l02.odd_root_classification"
+      ]
+    },
+    {
+      "id": "number.real.inverses",
+      "domain": "number",
+      "canonicalName": "المعكوس الجمعي والضربي للأعداد الحقيقية",
+      "v2Status": "StageCAuthoredPendingD",
+      "v2Capabilities": [
+        "lesson.practice.exact.generate",
+        "lesson.practice.exact.verify"
+      ],
+      "v2QuestionFamilies": [
+        "uae.g11.unified.u01.l02.rational_inverses",
+        "uae.g11.unified.u01.l02.radical_inverses"
+      ]
     }
   ]
 }

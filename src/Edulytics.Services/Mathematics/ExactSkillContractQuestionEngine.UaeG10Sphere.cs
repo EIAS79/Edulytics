@@ -2,7 +2,9 @@ using Edulytics.Core.Enums;
 namespace Edulytics.Services.Mathematics;
 public sealed partial class ExactSkillContractQuestionEngine {
     private static ExactProblem BuildG10Sphere(string family,Random random,ExactSkillQuestionDifficulty difficulty){
-        int r=random.Next(2,13);
+        // G11-079 reuses these exact sphere skills and requests twelve distinct items.
+        // Its authored measurement contract permits values through 20.
+        int r=random.Next(2,21);
         string prompt=family switch{
         UaeG10SphereResponse.Surface=>$"كرة نصف قطرها {r} سم. أوجد معامل π في مساحة سطحها بالسم².",
         UaeG10SphereResponse.Volume=>$"كرة نصف قطرها {r} سم. أوجد معامل π في حجمها بالسم³؛ اكتب كسرًا دقيقًا أو عددًا صحيحًا.",
@@ -17,7 +19,7 @@ public sealed partial class ExactSkillContractQuestionEngine {
 internal static class UaeG10SphereResponse {
     internal const string Surface="uae.g10.general.u15.l04.surface_pi_coefficient",Volume="uae.g10.general.u15.l04.volume_pi_coefficient",HemiS="uae.g10.general.u15.l04.hemisphere_total_surface_pi_coefficient",HemiV="uae.g10.general.u15.l04.hemisphere_volume_pi_coefficient",RadiusS="uae.g10.general.u15.l04.radius_from_surface",RadiusV="uae.g10.general.u15.l04.radius_from_volume",RadiusC="uae.g10.general.u15.l04.radius_from_great_circle";
     internal static bool Supports(string? f)=>f is Surface or Volume or HemiS or HemiV or RadiusS or RadiusV or RadiusC;
-    private static bool Valid(string f,IReadOnlyDictionary<string,int> p)=>Supports(f)&&p.Count==1&&p.TryGetValue("r",out int r)&&r>=2&&r<=12;
+    private static bool Valid(string f,IReadOnlyDictionary<string,int> p)=>Supports(f)&&p.Count==1&&p.TryGetValue("r",out int r)&&r>=2&&r<=20;
     internal static string Format(string f,IReadOnlyDictionary<string,int> p){
         if(!Valid(f,p))throw new InvalidOperationException("Invalid sphere parameters");
         int r=p["r"],n=f switch{Surface=>4*r*r,Volume=>4*r*r*r,HemiS=>3*r*r,HemiV=>2*r*r*r,_=>r};

@@ -1,0 +1,67 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:06",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRootsZerosTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "four-families",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRootsZerosTests.cs",
+      "detail": "21 bounded modes per extension, fixed seed, route resolution, valid/corrupted/malformed answers, wrong slot counts and invalid parameters."
+    },
+    {
+      "id": "ArabicWesternDigits",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRootsZerosTests.cs",
+      "detail": "Arabic and Western digits equivalent."
+    },
+    {
+      "id": "multiplicity-conjugate-order",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRootsZerosTests.cs",
+      "detail": "Root tuples order-independent; reject zero denominator and incomplete root multiset."
+    },
+    {
+      "id": "primitive-polynomial",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRootsZerosTests.cs",
+      "detail": "Reject scaled nonprimitive answer and wrong constant."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "A-EX1A",
+          "expected": "x³+3x+2: no rational zero among ±1,±2"
+        },
+        {
+          "group": "A-EX8",
+          "expected": "3±2i and 2±√3; all four roots"
+        },
+        {
+          "group": "A9",
+          "expected": "h=5; dimensions 5,2,11"
+        },
+        {
+          "group": "A-G3",
+          "expected": "t=0.5 and 1.5"
+        },
+        {
+          "group": "A67",
+          "expected": "x=40 or60"
+        },
+        {
+          "group": "G53",
+          "expected": "12.35≈12.4 outside observed domain"
+        }
+      ]
+    },
+    {
+      "id": "ExactSourceLessonIdentity-WrongPathway-EnglishFallbackRejected",
+      "detail": "Check exact G11 Unified Arabic source code PED:UAE-MOE-MATH:L11:UNIFIED:04:06, reject wrong grade and retired pathway/English fallback in Stage D."
+    },
+    {
+      "id": "NoAnswerLeak-visual-alignment",
+      "detail": "Check question-only view for no correct root list, solution factors or sign table leakage; check axes, repeated roots, graphical lab, geometric hatching and matrix table. Stage D pending."
+    }
+  ],
+  "remaining": []
+}

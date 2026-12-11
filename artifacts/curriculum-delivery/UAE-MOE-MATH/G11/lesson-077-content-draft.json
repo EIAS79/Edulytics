@@ -1,0 +1,3744 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 108,
+      "count": 10,
+      "printedStart": 95,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-077",
+  "title": "حجم المنشور والأسطوانة",
+  "sections": [
+    {
+      "title": "حجم المنشور",
+      "explanation": "الحجم عدد وحدات مكعبة تملأ المجسم. للمجسم ذي المقطع الثابت الموازي للقاعدة V=Bh، حيث B مساحة القاعدة وh الارتفاع العمودي بين القاعدتين.",
+      "example": "منشور 6×4×3 حجمه 72 وحدة³."
+    },
+    {
+      "title": "حساب مساحة القاعدة",
+      "explanation": "حدد شكل القاعدة قبل التعويض. مساحة المثلث نصف حاصل ضرب القاعدة في ارتفاعها، ومساحة شبه المنحرف نصف مجموع القاعدتين في ارتفاعه، ومساحة المضلع المنتظم نصف المحيط في عمود القاعدة.",
+      "example": "منشور ثلاثي قاعدته 3×4/2 وارتفاعه5: V=30."
+    },
+    {
+      "title": "حجم الأسطوانة",
+      "explanation": "مساحة القاعدة الدائرية πr²، إذن V=πr²h. إذا أعطي القطر فاقسمه على2. وحدات الحجم مكعبة، ولا تخلط الحجم بالمساحة الجانبية.",
+      "example": "r=3,h=4 ⇒ V=36π وحدة³."
+    },
+    {
+      "title": "مبدأ كافاليري",
+      "explanation": "إذا تساوى ارتفاع مجسمين وتساوت مساحة مقطعيهما المتوازيين عند كل ارتفاع، تساوى الحجم. لذلك ينطبق V=Bh على المنشور أو الأسطوانة المائلة أيضاً، مع استعمال الارتفاع العمودي.",
+      "example": "منشور قائم ومائل مساحة قاعدتهما20 وارتفاعهما5: حجماهما100."
+    },
+    {
+      "title": "المجسمات المركبة والسعة",
+      "explanation": "قسّم المجسم إلى أجزاء غير متداخلة أو اطرح حجم الفراغ. 1م³=1000 لتر، 1سم³=1مل. الكثافة الكتلية=الكتلة/الحجم، مع توحيد الوحدات.",
+      "example": "صندوق 8×5×4 ناقص فراغ 2×3×4: V=136 سم³."
+    },
+    {
+      "title": "العكس والتغير في الأبعاد",
+      "explanation": "حل h=V/B أو r=√(V/(πh)). إذا ضرب نصف القطر في k مع ثبات h، يتغير الحجم بعامل k²؛ وإذا تغيرت كل الأبعاد بعامل k فالحجم k³. المساحة تتغير بعامل k² عند التمدد المتجانس.",
+      "example": "أسطوانة تضاعف r ثلاث مرات مع ثبات h: حجمها تسعة أمثال."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "EX1",
+      "physicalPage": 108,
+      "printedPage": 95,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 10 و14 سم، والارتفاع العمودي للمنشور 9 سم. احسب الحجم.",
+      "answer": "630 سم³",
+      "steps": [
+        "مساحة المثلث القائم B=(10×14)/2=70.",
+        "حجم المنشور V=Bh؛ نعوض h=9.",
+        "V=70×9=630 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 108,
+      "printedPage": 95,
+      "topic": "حجم المجسم",
+      "prompt": "منشور خماسي منتظم قائم مساحة قاعدته 60 مم² وارتفاعه العمودي 9 مم. احسب حجمه.",
+      "answer": "540 مم³",
+      "steps": [
+        "مساحة القاعدة B=60 مم² والارتفاع العمودي h=9.",
+        "حجم المنشور V=Bh، نعوض 60×9.",
+        "V=540 مم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.oblique_prism_volume"
+      ]
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 108,
+      "printedPage": 95,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 8 و15 م، والارتفاع العمودي للمنشور 12 م. احسب الحجم.",
+      "answer": "720 م³",
+      "steps": [
+        "مساحة المثلث القائم B=(8×15)/2=60.",
+        "حجم المنشور V=Bh؛ نعوض h=12.",
+        "V=60×12=720 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "EX2",
+      "physicalPage": 109,
+      "printedPage": 96,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة قطر قاعدتها 8 سم، وارتفاعها العمودي 7 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "351.9 سم³",
+      "steps": [
+        "نصف القطر = القطر/2 r=4 سم؛ الارتفاع العمودي h=7 سم.",
+        "مساحة القاعدة B=πr²=π×4²=16π سم².",
+        "V=Bh=16π×7=112π≈351.9 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "G2",
+      "physicalPage": 109,
+      "printedPage": 96,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 5 سم، وارتفاعها العمودي 6 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "471.2 سم³",
+      "steps": [
+        "نصف القطر المعطى r=5 سم؛ الارتفاع العمودي h=6 سم.",
+        "مساحة القاعدة B=πr²=π×5²=25π سم².",
+        "V=Bh=25π×6=150π≈471.2 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "EX3",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "topic": "حجم المجسم",
+      "prompt": "منشور سداسي مائل مساحة قاعدته 18.5 سم² وارتفاعه العمودي 6.2 سم. احسب حجمه.",
+      "answer": "1147/10 سم³",
+      "steps": [
+        "مساحة القاعدة B=18.5 سم² والارتفاع العمودي h=6.2.",
+        "حجم المنشور V=Bh، نعوض 18.5×6.2.",
+        "V=114.7 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.oblique_prism_volume"
+      ]
+    },
+    {
+      "id": "G3",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة مائلة نصف قطر قاعدتها 6 سم، وارتفاعها العمودي 4 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "452.4 سم³",
+      "steps": [
+        "نصف القطر المعطى r=6 سم؛ الارتفاع العمودي h=4 سم.",
+        "مساحة القاعدة B=πr²=π×6²=36π سم².",
+        "V=Bh=36π×4=144π≈452.4 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "EX4",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "topic": "حجم وتطبيق",
+      "prompt": "منشوران مستطيلان لهما العرض نفسه 5سم والطول المجهول نفسه x، ارتفاعاهما 11سم و7سم، والفرق بين حجميهما 180سم³. أوجد x.",
+      "answer": "9سم",
+      "steps": [
+        "الحجم الأول V₁=5x×11=55x.",
+        "الحجم الثاني V₂=5x×7=35x، والفرق 55x−35x=20x.",
+        "20x=180 ⟹ x=9 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice",
+        "uae.g10.general.u15.l05.equal_volume_prism_height"
+      ]
+    },
+    {
+      "id": "G4",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانتان ارتفاعهما واحد وقطراهما 12 و18سم. ما نسبة حجم الكبرى إلى الصغرى؟",
+      "answer": "9/4",
+      "steps": [
+        "نصفا القطر 6 سم و9 سم.",
+        "عند الارتفاع المشترك h تكون نسبة الحجمين (π×9²h)/(π×6²h).",
+        "نختصر πh فنحصل على 81/36=9/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 8 و5 م، والارتفاع العمودي للمنشور 12 م. احسب الحجم.",
+      "answer": "240 م³",
+      "steps": [
+        "مساحة المثلث القائم B=(8×5)/2=20.",
+        "حجم المنشور V=Bh؛ نعوض h=12.",
+        "V=20×12=240 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قائم قاعدته شبه منحرف قاعدتاه 8 و14سم وارتفاعه4سم. طول المنشور10سم. احسب الحجم.",
+      "answer": "440 سم³",
+      "steps": [
+        "مساحة شبه المنحرف B=(8+14)×4/2=44 سم².",
+        "طول المنشور العمودي h=10 سم، وحجمه V=Bh.",
+        "V=44×10=440 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.composite_and_inverse_volume"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور مستطيل مائل قاعدته 5/2×24/5 م وارتفاعه العمودي 3 م. احسب الحجم.",
+      "answer": "36 م³",
+      "steps": [
+        "مساحة القاعدة B=(5/2)×(24/5)=12 م².",
+        "الارتفاع العمودي h=3 م، بصرف النظر عن الميل.",
+        "V=Bh=12×3=36 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.oblique_prism_volume"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور خماسي مائل مساحة قاعدته 45 سم² وارتفاعه العمودي 5.4 سم. احسب حجمه.",
+      "answer": "243 سم³",
+      "steps": [
+        "مساحة القاعدة B=45 سم² والارتفاع العمودي h=5.4.",
+        "حجم المنشور V=Bh، نعوض 45×5.4.",
+        "V=243 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.oblique_prism_volume"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 7/2 م، وارتفاعها العمودي 26/5 م. احسب الحجم لأقرب عُشر.",
+      "answer": "200.1 م³",
+      "steps": [
+        "نصف القطر المعطى r=3.5 م؛ الارتفاع العمودي h=5.2 م.",
+        "مساحة القاعدة B=πr²=π×3.5²=12.25π م².",
+        "V=Bh=12.25π×5.2=63.7π≈200.1 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة مائلة نصف قطر قاعدتها 5 م، وارتفاعها العمودي 13 م. احسب الحجم لأقرب عُشر.",
+      "answer": "1021.0 م³",
+      "steps": [
+        "نصف القطر المعطى r=5 م؛ الارتفاع العمودي h=13 م.",
+        "مساحة القاعدة B=πr²=π×5²=25π م².",
+        "V=Bh=25π×13=325π≈1021.0 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة قطر قاعدتها 14 سم، وارتفاعها العمودي 61/10 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "939.0 سم³",
+      "steps": [
+        "نصف القطر = القطر/2 r=7 سم؛ الارتفاع العمودي h=6.1 سم.",
+        "مساحة القاعدة B=πr²=π×7²=49π سم².",
+        "V=Bh=49π×6.1=298.9π≈939.0 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 22/5 سم، وارتفاعها العمودي 15/2 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "456.2 سم³",
+      "steps": [
+        "نصف القطر المعطى r=4.4 سم؛ الارتفاع العمودي h=7.5 سم.",
+        "مساحة القاعدة B=πr²=π×4.4²=19.36π سم².",
+        "V=Bh=19.36π×7.5=145.2π≈456.2 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم وتطبيق",
+      "prompt": "حوض مستطيل طوله 9م وعرضه4م وعمق الماء1.5م. كم لتراً من الماء يحتاج؟",
+      "answer": "54000 لتر",
+      "steps": [
+        "مساحة قاع الحوض 9×4=36 م².",
+        "حجم الماء 36×1.5=54 م³.",
+        "54 م³×1000 لتر/م³=54000 لتر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور مستطيل قائم قاعدته 6×3 سم وارتفاعه العمودي 4 سم. احسب الحجم.",
+      "answer": "72 سم³",
+      "steps": [
+        "مساحة القاعدة B=6×3=18 سم².",
+        "قانون الحجم V=Bh؛ الارتفاع العمودي h=4 سم.",
+        "V=18×4=72 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.volume.rectangular_prism"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 8 و12 م، والارتفاع العمودي للمنشور 15 م. احسب الحجم.",
+      "answer": "720 م³",
+      "steps": [
+        "مساحة المثلث القائم B=(8×12)/2=48.",
+        "حجم المنشور V=Bh؛ نعوض h=15.",
+        "V=48×15=720 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور ثلاثي قاعدته مثلث قائم وتره17سم وأحد ضلعي القائمة8سم، وارتفاع المنشور6سم. احسب الحجم.",
+      "answer": "360 سم³",
+      "steps": [
+        "الضلع القائم الآخر √(17²−8²)=√225=15 سم.",
+        "مساحة المثلث B=8×15/2=60 سم².",
+        "V=60×6=360 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور خماسي مائل مساحة قاعدته 12.6 م² وارتفاعه العمودي 5.5 م. احسب حجمه.",
+      "answer": "693/10 م³",
+      "steps": [
+        "مساحة القاعدة B=12.6 م² والارتفاع العمودي h=5.5.",
+        "حجم المنشور V=Bh، نعوض 12.6×5.5.",
+        "V=69.3 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.oblique_prism_volume"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور سداسي مائل مساحة قاعدته 128 سم² وارتفاعه العمودي 16 سم. احسب حجمه.",
+      "answer": "2048 سم³",
+      "steps": [
+        "مساحة القاعدة B=128 سم² والارتفاع العمودي h=16.",
+        "حجم المنشور V=Bh، نعوض 128×16.",
+        "V=2048 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.oblique_prism_volume"
+      ]
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "topic": "حجم المجسم",
+      "prompt": "منشور مستطيل قائم قاعدته 17/2×17/2 سم وارتفاعه العمودي 18 سم. احسب الحجم.",
+      "answer": "2601/2 سم³",
+      "steps": [
+        "مساحة القاعدة B=17/2×17/2=72.25 سم².",
+        "قانون الحجم V=Bh؛ الارتفاع العمودي h=18 سم.",
+        "V=72.25×18=1300.5 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.volume.rectangular_prism"
+      ]
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 4 م، وارتفاعها العمودي 20 م. احسب الحجم لأقرب عُشر.",
+      "answer": "1005.3 م³",
+      "steps": [
+        "نصف القطر المعطى r=4 م؛ الارتفاع العمودي h=20 م.",
+        "مساحة القاعدة B=πr²=π×4²=16π م².",
+        "V=Bh=16π×20=320π≈1005.3 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة قطر قاعدتها 14 سم، وارتفاعها العمودي 21/5 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "646.5 سم³",
+      "steps": [
+        "نصف القطر = القطر/2 r=7 سم؛ الارتفاع العمودي h=4.2 سم.",
+        "مساحة القاعدة B=πr²=π×7²=49π سم².",
+        "V=Bh=49π×4.2=205.8π≈646.5 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة قطرها12سم وقطر المستطيل في مقطعها المحوري 13سم. أوجد حجمها بدلالة π.",
+      "answer": "180π سم³",
+      "steps": [
+        "في المقطع المحوري، قطر المستطيل 13 وعرضه 12؛ ارتفاعه √(13²−12²)=5 سم.",
+        "نصف قطر القاعدة r=12/2=6 سم، ومساحتها 36π سم².",
+        "V=36π×5=180π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة مائلة نصف قطر قاعدتها 8 مم، وارتفاعها العمودي 29/2 مم. احسب الحجم لأقرب عُشر.",
+      "answer": "2915.4 مم³",
+      "steps": [
+        "نصف القطر المعطى r=8 مم؛ الارتفاع العمودي h=14.5 مم.",
+        "مساحة القاعدة B=πr²=π×8²=64π مم².",
+        "V=Bh=64π×14.5=928π≈2915.4 مم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "حوض تربة مستطيل داخله 20×15سم وارتفاعه12سم، تُترك مسافة 2سم خالية عند الحافة. احسب حجم التربة.",
+      "answer": "3000سم³",
+      "steps": [
+        "ارتفاع التربة 12−2=10 سم.",
+        "مساحة القاعدة 20×15=300 سم².",
+        "V=300×10=3000 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "صندوق 20×10×15سم يحوي أسطوانتين متجاورتين، قطر كل منهما10سم وارتفاعها15سم. احسب حجم الفراغ بدلالة π.",
+      "answer": "3000−750π سم³",
+      "steps": [
+        "حجم الصندوق 20×10×15=3000 سم³.",
+        "حجم الأسطوانتين 2×π×5²×15=750π سم³.",
+        "حجم الفراغ 3000−750π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.composite_and_inverse_volume",
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة طولها 2 قدم، يجب أن تحتوي 12π قدم³ من الرمل. ما قطرها بدقة؟",
+      "answer": "2√6 قدم",
+      "steps": [
+        "V=πr²h؛ بالتعويض 12π=2πr².",
+        "نقسم على 2π فنجد r²=6، ومنه r=√6 قدم.",
+        "القطر d=2r=2√6 قدم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice",
+        "uae.g10.general.u15.l05.cylinder_radius"
+      ]
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 12 و16 سم، والارتفاع العمودي للمنشور 18 سم. احسب الحجم.",
+      "answer": "1728 سم³",
+      "steps": [
+        "مساحة المثلث القائم B=(12×16)/2=96.",
+        "حجم المنشور V=Bh؛ نعوض h=18.",
+        "V=96×18=1728 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "شبكة تمثل أسطوانة مائلة قاعدتها دائرة نصف قطرها2م، والمسافة العمودية بين القاعدتين 5م؛ طول المحور المائل 6م. احسب الحجم.",
+      "answer": "20π م³",
+      "steps": [
+        "مساحة القاعدة B=π×2²=4π م².",
+        "الارتفاع العمودي بين القاعدتين 5 م، لا طول المحور المائل 6.",
+        "V=4π×5=20π م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "علبة أسطوانية ارتفاعها25سم؛ تريد الشركة زيادة حجمها 20% مع ثبات نصف القطر. ما ارتفاع العلبة الجديدة؟",
+      "answer": "30سم",
+      "steps": [
+        "V₁=πr²×25 عند نصف قطر ثابت.",
+        "V₂=1.2V₁؛ إذن πr²h₂=1.2πr²×25.",
+        "نختصر مساحة القاعدة فنجد h₂=30 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q26a",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة r=4,h=9. ما عامل تغير الحجم عند مضاعفة الارتفاع فقط؟",
+      "answer": "2",
+      "steps": [
+        "V=π×4²×9=144π.",
+        "الارتفاع الجديد 18 ونصف القطر 4؛ V′=π×16×18=288π.",
+        "V′/V=288/144=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q26b",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة r=4,h=9. ما عامل تغير الحجم عند ضرب نصف القطر في3 فقط؟",
+      "answer": "9",
+      "steps": [
+        "V=π×4²×9=144π.",
+        "نصف القطر الجديد 12 والارتفاع 9؛ V′=π×144×9=1296π.",
+        "V′/V=1296/144=9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q26c",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة r=4,h=9. ما عامل تغير الحجم عند ضرب نصف القطر والارتفاع في3؟",
+      "answer": "27",
+      "steps": [
+        "V=π×4²×9=144π.",
+        "الأبعاد الجديدة r′=12 وh′=27؛ V′=π×144×27=3888π.",
+        "V′/V=3888/144=27."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q26d",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة r=4,h=9. ما عامل تغير الحجم عند تبديل r=4,h=9 إلى r=9,h=4؟",
+      "answer": "9/4",
+      "steps": [
+        "V=π×4²×9=144π.",
+        "بعد التبديل V′=π×9²×4=324π.",
+        "V′/V=324/144=9/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q27a",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "وعاء أسطواني نصف قطره8سم وارتفاعه20سم، كتلة الوعاء مع التربة 1.4كغ والفارغ 0.8كغ. احسب كثافة التربة غ/سم³ لأقرب ثلاثة أجزاء عشرية.",
+      "answer": "0.149 غ/سم³",
+      "steps": [
+        "كتلة التربة 1.4−0.8=0.6 كغ=600 غ.",
+        "حجم التربة V=π×8²×20=1280π سم³.",
+        "الكثافة 600/(1280π)≈0.149 غ/سم³ لأقرب ثلاثة أجزاء عشرية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q27b",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "إنشاء واستدلال",
+      "prompt": "إذا كانت كثافة التربة المناسبة لجذور نبات لا تتجاوز 0.12غ/سم³، هل العينة السابقة مناسبة حسب هذا المعيار وحده؟",
+      "answer": "لا؛ 600/(1280π)≈0.149>0.12.",
+      "steps": [
+        "الكثافة المحسوبة 600/(1280π)≈0.1492 غ/سم³.",
+        "الحد الأعلى المقبول وفق السؤال 0.12 غ/سم³.",
+        "0.1492>0.12؛ إذن لا تناسب المعيار المحدد وحده."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q27c",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "كثافة التربة 0.15غ/سم³. ما كتلة 0.08م³ منها بالكيلوغرام؟",
+      "answer": "12كغ",
+      "steps": [
+        "0.08 م³=0.08×10⁶=80000 سم³.",
+        "الكتلة=الكثافة×الحجم=0.15×80000=12000 غ.",
+        "12000÷1000=12 كغ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "مجسم على شكل درج: صندوق سفلي 12×4×5سم، وصندوق فوقه 4×4×6سم، لا تداخل. احسب الحجم.",
+      "answer": "336سم³",
+      "steps": [
+        "حجم الصندوق السفلي 12×4×5=240 سم³.",
+        "حجم الصندوق العلوي 4×4×6=96 سم³.",
+        "لا تداخل بينهما؛ V=240+96=336 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.removed_rectangular_volume",
+        "uae.g11.unified.u12.l04.composite_and_inverse_volume",
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "مجسم صندوق 8×5×4م، فوقه منشور ثلاثي قائم، قاعدته مثلث قاعدته5م وارتفاعه3م وطول امتداده8م. ما الحجم؟",
+      "answer": "220م³",
+      "steps": [
+        "حجم الصندوق 8×5×4=160 م³.",
+        "مساحة المثلث 5×3/2=7.5 م² وحجم المنشور 7.5×8=60 م³.",
+        "V=160+60=220 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "مقطع مجسم أفقي على هيئة مستطيل 6×4سم ونصفي دائرة قطرها4سم عند الطرفين؛ ارتفاع المجسم8سم. أوجد حجمه بدلالة π.",
+      "answer": "192+32π سم³",
+      "steps": [
+        "مساحة المستطيل 6×4=24 سم².",
+        "نصفا الدائرة يشكلان دائرة نصف قطرها 2، ومساحتها 4π سم².",
+        "V=(24+4π)×8=192+32π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "حامل أسطواني عازل: نصف القطر الخارجي5سم والداخلي4سم، الارتفاع الخارجي12سم والعمق الداخلي11سم. أوجد حجم المادة بدلالة π.",
+      "answer": "124π سم³",
+      "steps": [
+        "حجم الأسطوانة الخارجية π×5²×12=300π سم³.",
+        "حجم التجويف π×4²×11=176π سم³.",
+        "حجم المادة 300π−176π=124π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.composite_and_inverse_volume",
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "علبة أسطوانية حجمها 400π سم³ وقطرها10سم. ما ارتفاعها؟",
+      "answer": "16سم",
+      "steps": [
+        "نصف القطر 10/2=5 سم ومساحة القاعدة 25π سم².",
+        "V=Bh؛ إذن 400π=25πh.",
+        "h=400π/(25π)=16 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice",
+        "uae.g10.general.u15.l05.cylinder_height"
+      ]
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة مغلقة مساحة سطحها 120π سم² وارتفاعها7سم. أوجد حجمها.",
+      "answer": "175π سم³",
+      "steps": [
+        "S=2πr²+2πrh=120π؛ ومع h=7 نحصل على r²+7r=60.",
+        "(r−5)(r+12)=0؛ الجذر الموجب r=5 سم.",
+        "V=π×5²×7=175π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.composite_and_inverse_volume",
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "منشور مستطيل مساحته الكلية 472سم² وعرضه10سم وارتفاعه6سم. أوجد حجمه.",
+      "answer": "660سم³",
+      "steps": [
+        "S=2(10l+6l+10×6)=472.",
+        "32l=472−120=352، ومنه l=11 سم.",
+        "V=11×10×6=660 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.composite_and_inverse_volume",
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "عمودان أسطوانيان ارتفاعهما 400سم، وقطراهما 30 و90سم. أوجد فرق حجميهما بدلالة π.",
+      "answer": "720000π سم³",
+      "steps": [
+        "نصفا القطر 45 و15 سم.",
+        "فرق مساحتي القاعدتين π(45²−15²)=1800π سم².",
+        "فرق الحجمين 1800π×400=720000π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "مسبح عرضه5م وطوله10م. العمق 2م في أول4م، ثم ينخفض خطياً إلى 1م في آخر6م. احسب حجم الماء عند امتلائه.",
+      "answer": "85م³",
+      "steps": [
+        "مساحة الجزء الثابت من المقطع الطولي 4×2=8 م².",
+        "مساحة الجزء المتدرج شبه منحرف: 6×(2+1)/2=9 م².",
+        "V=(8+9)×5=85 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.composite_and_inverse_volume",
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "حجم وتطبيق",
+      "prompt": "علبة لها قاعدة ثابتة وارتفاعها12سم؛ يراد زيادة الحجم25%. ما الارتفاع؟",
+      "answer": "15سم",
+      "steps": [
+        "V₁=12B، ومساحة القاعدة B ثابتة.",
+        "V₂=1.25×12B=15B.",
+        "بقسمة V₂ على B نجد h₂=15 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "topic": "إنشاء واستدلال",
+      "prompt": "صمم ثلاثة أوعية منشورية مستطيلة مختلفة، سعة كل منها 240سم³ تقريباً. اعرض رسومات وأبعاداً صحيحة.",
+      "answer": "مثلاً 4×6×10، 3×8×10، 5×6×8 سم؛ كل حاصل ضرب240.",
+      "steps": [
+        "اختر وعاء مستطيلاً أبعاده 4،6،10؛ حجمه 4×6×10=240.",
+        "اختر وعاء أبعاده 3،8،10؛ حجمه 3×8×10=240.",
+        "اختر وعاء أبعاده 5،6،8؛ حجمه 5×6×8=240 سم³؛ ارسم الأبعاد الثلاثة لكل وعاء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "حجم وتطبيق",
+      "prompt": "منشور قائم قاعدته خماسي منتظم طول ضلعه10سم وعمود القاعدة 6.9سم تقريباً؛ ارتفاعه8سم. قسّم القاعدة إلى خمسة مثلثات واحسب الحجم.",
+      "answer": "1380سم³ تقريباً",
+      "steps": [
+        "مساحة أحد المثلثات الخمسة ≈10×6.9/2=34.5 سم².",
+        "مساحة الخماسي ≈5×34.5=172.5 سم².",
+        "V≈172.5×8=1380 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "حجم وتطبيق",
+      "prompt": "فناء 18×10م، سماكة خرسانته5سم. عرض أول 5400 درهم شاملاً كل شيء؛ عرض ثان 480 درهماً لكل م³ إضافة إلى 600 درهم. أيهما أقل وكم الفرق؟",
+      "answer": "الثاني؛ 480 درهماً",
+      "steps": [
+        "السماكة 5 سم=0.05 م؛ V=18×10×0.05=9 م³.",
+        "العرض الثاني 480×9+600=4920 درهماً.",
+        "5400−4920=480؛ العرض الثاني أوفر بـ480 درهماً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q41a",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم أسطوانة قائمة وأخرى مائلة لهما نصف القطر3م والارتفاع العمودي8م. قارن الحجم.",
+      "answer": "كلاهما72π م³.",
+      "steps": [
+        "ارسم قاعدتين دائريتين متوازيتين لكل أسطوانة بنصف قطر 3 م، ومحوراً مائلاً للأخرى.",
+        "اجعل المسافة العمودية بين القاعدتين 8 م في كل رسم؛ مساحة كل قاعدة 9π.",
+        "حجم كل منهما B h=9π×8=72π م³؛ ميل المحور لا يغير الحجم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q41b",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "حجم وتطبيق",
+      "prompt": "منشور مربع ضلع قاعدته6م وارتفاعه8م، وأسطوانة قطرها6م وارتفاعها8م. أيهما أكبر حجماً؟",
+      "answer": "المنشور؛ 288>72π",
+      "steps": [
+        "مساحة قاعدة المنشور 6²=36 م².",
+        "مساحة قاعدة الأسطوانة π×(6/2)²=9π م².",
+        "الحجمان 288 و72π≈226.2 م³؛ المنشور أكبر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q41c",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "أيهما يزيد حجم الأسطوانة أكثر، ضرب الارتفاع في x>1 أم ضرب نصف القطر في x نفسه؟",
+      "answer": "ضرب نصف القطر؛ العامل x² مقابل x.",
+      "steps": [
+        "V=πr²h.",
+        "مضاعفة h بعامل x تنتج V′=xV، ومضاعفة r بالعامل نفسه تنتج V″=x²V.",
+        "لأن x>1 فإن x²>x؛ تأثير تغيير نصف القطر أكبر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "منشور قاعدته مثلث متساوي الأضلاع عمود قاعدته a=3سم، وارتفاع المنشور5سم. طالب استعمل B=(√3/2)s² وآخر B=Pa/2. حدد الصحيح.",
+      "answer": "الثاني؛ s=2a√3=6√3؛ B=27√3؛ V=135√3 سم³. الصيغة الصحيحة بدلالة s هي √3s²/4.",
+      "steps": [
+        "في نصف المثلث المركزي، tan30°=a/(s/2)؛ لذا s=2a√3=6√3.",
+        "المحيط P=3s=18√3؛ المساحة الصحيحة B=Pa/2=27√3 سم²، وكذلك √3s²/4.",
+        "الحجم V=27√3×5=135√3 سم³؛ إذن صيغة الطالب الثاني صحيحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "أسطوانة r=2سم,h=6سم حجمها24π. صمم منشوراً مستطيلاً، ومنشوراً مربعاً، ومنشوراً ثلاثياً قائماً لكل منها الحجم نفسه.",
+      "answer": "مثال مستطيل 3×4×2π؛ مربع ضلع4 وارتفاع3π/2؛ مثلث قائم ضلعاه4 و6 وارتفاع المنشور2π.",
+      "steps": [
+        "الحجم المطلوب π×2²×6=24π سم³؛ اختر لكل قاعدة ارتفاعاً يساوي 24π/B.",
+        "مستطيل 3×4: B=12 وh=2π؛ مربع ضلع4: B=16 وh=3π/2.",
+        "مثلث قائم ضلعاه4 و6: B=12 وh=2π؛ كل تصميم يعطي B h=24π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ماذا يعني أن حمولة الشاحنة 5م³ من التربة؟",
+      "answer": "الحجم يعادل خمسة مكعبات طول حرف كل منها متر، أو 5000 لتر. لا يحدد الكتلة دون الكثافة.",
+      "steps": [
+        "المتر المكعب حجم مكعب أبعاده 1×1×1 م.",
+        "5 م³ تعادل حجم خمسة مكعبات كهذه، وتساوي 5×1000=5000 لتر.",
+        "هذه سعة حجمية لا كتلة؛ يلزم معرفة كثافة التربة لحساب الكتلة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "أوجد أبعاد منشور حجمُه 60سم³ وارسمه.",
+      "answer": "مثلاً 3×4×5 سم.",
+      "steps": [
+        "اختر قاعدة مستطيلة طولها 3 وعرضها 4 سم.",
+        "مساحة القاعدة 12 سم²، والارتفاع المطلوب 60/12=5 سم.",
+        "ارسم منشوراً بالأبعاد 3،4،5؛ تحقق من 3×4×5=60 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "هل أسطوانتان قائمتان لهما الارتفاع نفسه والمساحة الجانبية نفسها لهما الحجم نفسه؟ برر.",
+      "answer": "نعم عند h>0؛ من L=2πrh وثبات L,h ينتج تساوي r؛ إذن V متساوٍ.",
+      "steps": [
+        "المساحة الجانبية L=2πrh لكل أسطوانة قائمة.",
+        "إذا تساوى L وh>0 فإن r=L/(2πh) متساوٍ في الاثنتين.",
+        "إذن V=πr²h متساوٍ؛ الجواب نعم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "topic": "إنشاء واستدلال",
+      "prompt": "قارن صيغ حجم المنشور والأسطوانة.",
+      "answer": "كلاهما V=Bh. للمنشور B مساحة مضلع، وللأسطوانة πr².",
+      "steps": [
+        "في المنشور المقاطع الموازية للقاعدة مساحتها الثابتة B.",
+        "في الأسطوانة مساحة كل مقطع موازٍ للقاعدة πr²، وهي B.",
+        "حجم كل منهما حاصل ضرب المساحة الثابتة في الارتفاع العمودي: V=Bh."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "منشور ثلاثي حجمُه 1440سم³، قاعدته مثلث قائم ضلعاه 12 و16سم. أوجد ارتفاع المنشور.",
+      "answer": "15سم",
+      "steps": [
+        "B=12×16/2=96 سم².",
+        "1440=96h.",
+        "h=1440/96=15 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "خزان أسطواني حجمُه 90000π سم³ وارتفاعه 100سم. أوجد نصف قطره.",
+      "answer": "30سم",
+      "steps": [
+        "V=πr²h؛ إذن 90000π=100πr².",
+        "نقسم على 100π فنجد r²=900.",
+        "نأخذ الجذر الموجب r=30 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice",
+        "uae.g10.general.u15.l05.cylinder_radius"
+      ]
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "دائرة نصف قطرها 3x (x>0) محاطة بمربع. ما نسبة مساحة الدائرة إلى المربع؟",
+      "answer": "π/4",
+      "steps": [
+        "مساحة الدائرة π(3x)²=9πx².",
+        "ضلع المربع المحيط هو القطر 6x ومساحته 36x².",
+        "النسبة 9πx²/(36x²)=π/4، حيث x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "ضريبة 0.5% على قيمة 96000 درهم. ما مبلغها؟",
+      "answer": "480 درهماً",
+      "steps": [
+        "حوّل 0.5% إلى 0.5/100=0.005.",
+        "قيمة الضريبة 96000×0.005.",
+        "المبلغ 480 درهماً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حساب",
+      "prompt": "هرم منتظم قاعدته 4 أضلاع طول الواحد 10 وارتفاع الوجه 13. أوجد L وS لأقرب عُشر.",
+      "answer": "260.0؛360.0 وحدة²",
+      "steps": [
+        "P=4×10=40؛ L=Pℓ/2=40×13/2=260.",
+        "B=ns²/(4tan(π/n))=4×10²/(4tan(π/4))≈100.000.",
+        "S=L+B≈360.0؛ المساحة الجانبية 260.0 وحدة²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l03.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حساب",
+      "prompt": "هرم منتظم قاعدته 4 أضلاع طول الواحد 8 وارتفاع الوجه 10. أوجد L وS لأقرب عُشر.",
+      "answer": "160.0؛224.0 وحدة²",
+      "steps": [
+        "P=4×8=32؛ L=Pℓ/2=32×10/2=160.",
+        "B=ns²/(4tan(π/n))=4×8²/(4tan(π/4))≈64.000.",
+        "S=L+B≈224.0؛ المساحة الجانبية 160.0 وحدة²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l03.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حساب",
+      "prompt": "هرم منتظم قاعدته 6 أضلاع طول الواحد 9 وارتفاع الوجه 15. أوجد L وS لأقرب عُشر.",
+      "answer": "405.0؛615.4 وحدة²",
+      "steps": [
+        "P=6×9=54؛ L=Pℓ/2=54×15/2=405.",
+        "B=ns²/(4tan(π/n))=6×9²/(4tan(π/6))≈210.444.",
+        "S=L+B≈615.4؛ المساحة الجانبية 405.0 وحدة²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l03.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "صينية مفتوحة من الأعلى أبعاد قاعدتها 14×10 بوصات، وارتفاع جوانبها3 بوصات. ما مساحة الطلاء الداخلي؟",
+      "answer": "284 بوصة²",
+      "steps": [
+        "مساحة القاع 14×10=140 بوصة².",
+        "مساحة الجوانب الأربعة 2(14+10)×3=144 بوصة².",
+        "لا سطح علوي؛ مساحة الطلاء 140+144=284 بوصة²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "أوجد قطر دائرة مساحتها60م² لأقرب عُشر.",
+      "answer": "8.7",
+      "steps": [
+        "A=πr²؛ إذن r²=60/π.",
+        "r=√(60/π)≈4.370193722.",
+        "d=2r≈8.740387445؛ لأقرب عُشر 8.7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "أوجد قطر دائرة مساحتها120سم² لأقرب عُشر.",
+      "answer": "12.4",
+      "steps": [
+        "A=πr²؛ إذن r²=120/π.",
+        "r=√(120/π)≈6.180387232.",
+        "d=2r≈12.360774465؛ لأقرب عُشر 12.4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "أوجد نصف قطر دائرة مساحتها200م² لأقرب عُشر.",
+      "answer": "8.0",
+      "steps": [
+        "A=πr²=200 م².",
+        "r²=200/π؛ نأخذ الجذر الموجب r=√(200/π).",
+        "r≈7.9788 م، أي 8.0 م لأقرب عُشر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "أوجد نصف قطر دائرة مساحتها300سم² لأقرب عُشر.",
+      "answer": "9.8",
+      "steps": [
+        "A=πr²=300 سم².",
+        "r=√(300/π) لأن نصف القطر موجب.",
+        "r≈9.7721 سم، أي 9.8 سم لأقرب عُشر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "أوجد مساحة طائرة ورقية قطراها 14 و22سم.",
+      "answer": "154",
+      "steps": [
+        "مساحة الطائرة الورقية نصف حاصل ضرب القطرين.",
+        "A=(14×22)/2=308/2.",
+        "A=154 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "أوجد مساحة شبه منحرف قاعدتاه18،26م وارتفاعه16م.",
+      "answer": "352",
+      "steps": [
+        "مجموع القاعدتين 18+26=44 م.",
+        "متوسطهما 44/2=22 م.",
+        "A=22×16=352 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "topic": "حجم وتطبيق",
+      "prompt": "أوجد مساحة معين قطراه20،24م.",
+      "answer": "240",
+      "steps": [
+        "مساحة المعين نصف حاصل ضرب القطرين.",
+        "A=(20×24)/2=480/2.",
+        "A=240 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-ACT",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "topic": "إنشاء واستدلال",
+      "prompt": "أنشئ جدولاً لأبعاد منشور مستطيل l,w,h ومساحة سطحه وحجمه. ابدأ (2,3,4) ثم غيّر بعداً واحداً وبعدين وثلاثة أبعاد.",
+      "answer": "أعمدة l,w,h,S=2(lw+lh+wh),V=lwh. املأ الجدول بالقيم من القوانين.",
+      "steps": [
+        "استخدم S=2(lw+lh+wh)، V=lwh؛ للأبعاد (2,3,4) نجد S=52 وV=24.",
+        "غيّر الارتفاع فقط إلى8: (2,3,8) يعطي S=92 وV=48؛ ثم غيّر العرض إلى6: (2,6,8) يعطي S=152 وV=96.",
+        "ضاعف الأبعاد الأصلية كلها: (4,6,8) يعطي S=208 وV=192؛ سجل كل صف مع الوحدات المربعة والمكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "LAB-Q1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "topic": "حجم وتطبيق",
+      "prompt": "منشور 2×3×4؛ ما المساحات عند مضاعفة الارتفاع، ثم العرض والارتفاع، ثم الأبعاد كلها؟",
+      "answer": "92،152،208",
+      "steps": [
+        "مضاعفة الارتفاع فقط: S=2(2×3+2×8+3×8)=92.",
+        "مضاعفة العرض والارتفاع: S=2(2×6+2×8+6×8)=152.",
+        "مضاعفة الأبعاد كلها: S=2(4×6+4×8+6×8)=208."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q2",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "topic": "حجم وتطبيق",
+      "prompt": "للمنشور السابق ما الأحجام عند مضاعفة بعد واحد ثم بعدين ثم الأبعاد الثلاثة؟",
+      "answer": "48،96،192",
+      "steps": [
+        "مضاعفة بعد واحد: V=2×3×8=48.",
+        "مضاعفة بعدين: V=2×6×8=96.",
+        "مضاعفة الأبعاد الثلاثة: V=4×6×8=192."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q3",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "topic": "حجم وتطبيق",
+      "prompt": "ما عامل المساحة عند ضرب الأبعاد الثلاثة في3؟",
+      "answer": "9",
+      "steps": [
+        "S=2(lw+lh+wh).",
+        "S′=2[(3l)(3w)+(3l)(3h)+(3w)(3h)].",
+        "نستخرج 3²=9؛ S′=9S."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q4",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "topic": "حجم وتطبيق",
+      "prompt": "ما عامل الحجم عند ضرب الأبعاد الثلاثة في3؟",
+      "answer": "27",
+      "steps": [
+        "V=lwh.",
+        "V′=(3l)(3w)(3h)=27lwh.",
+        "V′/V=27."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q5",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "topic": "حجم وتطبيق",
+      "prompt": "إذا ضربت كل الأبعاد في5، ما نسبة S′/S وV′/V؟",
+      "answer": "25،125",
+      "steps": [
+        "كل مساحة وجه تتضاعف بعامل 5×5=25.",
+        "الحجم الجديد (5l)(5w)(5h)=125lwh.",
+        "إذن S′/S=25 وV′/V=125."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "LAB-Q6",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "topic": "حجم وتطبيق",
+      "prompt": "إذا ضُربت جميع الأبعاد في k>0، ما القاعدتان العامتان؟",
+      "answer": "S′=k²S؛ V′=k³V",
+      "steps": [
+        "S′=2[(kl)(kw)+(kl)(kh)+(kw)(kh)].",
+        "نستخرج k² فنجد S′=k²S.",
+        "V′=(kl)(kw)(kh)=k³V."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "MID-Q1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم بمنظور متساوي القياس منشوراً مستطيلاً أبعاده 4,3,2.",
+      "answer": "قاعدتان متطابقتان وأحرف متوازية؛ الأبعاد المطلوبة مبينة.",
+      "steps": [
+        "ارسم قاعدة متساوية القياس بمحورين مائلين وطولي ضلعين 4 و3.",
+        "من رؤوس القاعدة ارفع أحرفاً متوازية بطول 2.",
+        "صل النهايات لتكوين قاعدة علوية مطابقة، وبيّن الأحرف المخفية والأبعاد 4،3،2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "MID-Q2",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم بمنظور متساوي القياس منشوراً مستطيلاً أبعاده 6,4,3.",
+      "answer": "قاعدتان متطابقتان وأحرف متوازية؛ الأبعاد المطلوبة مبينة.",
+      "steps": [
+        "ارسم متوازي أضلاع يمثل قاعدة مستطيلة ضلعاه 6 و4.",
+        "ارفع من رؤوسه أحرفاً متوازية طولها 3.",
+        "صل النهايات بالترتيب وارسم الأحرف المخفية متقطعة؛ بيّن الأبعاد 6،4،3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "MID-Q3",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم بمنظور متساوي القياس منشوراً ثلاثياً قاعدته قائمة أبعاده 3,4,6.",
+      "answer": "قاعدتان متطابقتان وأحرف متوازية؛ الأبعاد المطلوبة مبينة.",
+      "steps": [
+        "ارسم مثلث قاعدة قائم ضلعاه القائمان 3 و4 ووتره 5 على المحورين المناسبين.",
+        "انقل الرؤوس الثلاثة على أحرف متوازية طولها 6.",
+        "صل الرؤوس المناظرة والمثلث الثاني، وبيّن القاعدتين المتطابقتين والأبعاد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "MID-Q4",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "منشور قائم محيط قاعدته 24م وارتفاعه 10م. أوجد المساحة الجانبية.",
+      "answer": "240 م²",
+      "steps": [
+        "محيط القاعدة P=24 م.",
+        "المساحة الجانبية للمنشور القائم L=Ph.",
+        "L=24×10=240 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l02.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q5",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "منشور قائم محيط قاعدته 30م وارتفاعه 9م. أوجد المساحة الجانبية.",
+      "answer": "270 م²",
+      "steps": [
+        "محيط القاعدة P=30 م.",
+        "L=P×h عند h=9 م.",
+        "L=30×9=270 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l02.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q6",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم وتطبيق",
+      "prompt": "كابل أسطواني قطره4سم وطوله50م. ما مساحة سطحه الجانبي لأقرب عُشر بالمتر المربع؟",
+      "answer": "6.3م²",
+      "steps": [
+        "القطر 4 سم=0.04 م.",
+        "المساحة الجانبية L=πdh=π×0.04×50=2π.",
+        "L≈6.283 م²، أي 6.3 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "MID-Q7",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "أسطوانة قائمة مغلقة r=7 م وh=5 م. احسب L ثم S لأقرب عُشر.",
+      "answer": "219.9؛527.8 م²",
+      "steps": [
+        "L=2πrh=2π×7×5=70π≈219.9.",
+        "مساحة القاعدتين 2πr²=2π×7²=98π.",
+        "S=70π+98π=168π≈527.8 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l02.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q8",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "أسطوانة قائمة مغلقة r=12 ياردة وh=28 ياردة. احسب L ثم S لأقرب عُشر.",
+      "answer": "2111.2؛3015.9 ياردة²",
+      "steps": [
+        "L=2πrh=2π×12×28=672π≈2111.2.",
+        "مساحة القاعدتين 2πr²=2π×12²=288π.",
+        "S=672π+288π=960π≈3015.9 ياردة²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l02.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q9",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "أسطوانة قائمة مغلقة r=4 م وh=12 م. احسب L ثم S لأقرب عُشر.",
+      "answer": "301.6؛402.1 م²",
+      "steps": [
+        "L=2πrh=2π×4×12=96π≈301.6.",
+        "مساحة القاعدتين 2πr²=2π×4²=32π.",
+        "S=96π+32π=128π≈402.1 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l02.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q10",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "أسطوانة قائمة مغلقة r=8 سم وh=22 سم. احسب L ثم S لأقرب عُشر.",
+      "answer": "1105.8؛1508.0 سم²",
+      "steps": [
+        "L=2πrh=2π×8×22=352π≈1105.8.",
+        "مساحة القاعدتين 2πr²=2π×8²=128π.",
+        "S=352π+128π=480π≈1508.0 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l02.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q11a",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "إنشاء واستدلال",
+      "prompt": "ارسم شبكة هرم رباعي منتظم ضلع قاعدته4سم وارتفاع وجهه5سم.",
+      "answer": "مربع4×4 وأربعة مثلثات قاعدتها4 وارتفاعها5.",
+      "steps": [
+        "ارسم مربعاً طول ضلعه 4 سم يمثل القاعدة.",
+        "على كل ضلع ارسم مثلثاً قاعدته 4 وارتفاعه على الوجه 5.",
+        "احرص على تطابق المثلثات الأربعة وإمكان طيها حول القاعدة دون تداخل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "MID-Q11b",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "هرم رباعي منتظم ضلع قاعدته4 وارتفاع وجهه5. ما مساحة سطحه؟",
+      "answer": "56سم²",
+      "steps": [
+        "محيط القاعدة P=4×4=16 سم؛ L=Pℓ/2.",
+        "L=16×5/2=40 سم².",
+        "مساحة القاعدة 4²=16؛ S=40+16=56 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l03.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q12",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "مخروط قائم r=6,h=8؛ S بدلالة π",
+      "answer": "96π",
+      "steps": [
+        "المولد ℓ=√(6²+8²)=10.",
+        "المساحة الجانبية πrℓ=60π.",
+        "الكلية S=60π+π×6²=96π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l03.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q13",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حساب",
+      "prompt": "هرم مربع ضلع قاعدته6 وارتفاعه العمودي4؛ S",
+      "answer": "96",
+      "steps": [
+        "عمود القاعدة المربعة 6/2=3؛ ارتفاع الوجه √(4²+3²)=5.",
+        "L=(4×6)×5/2=60.",
+        "S=L+6²=60+36=96."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l03.lateral_total_pair"
+      ]
+    },
+    {
+      "id": "MID-Q14",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 12 و16 مم، والارتفاع العمودي للمنشور 7 مم. احسب الحجم.",
+      "answer": "672 مم³",
+      "steps": [
+        "مساحة المثلث القائم B=(12×16)/2=96.",
+        "حجم المنشور V=Bh؛ نعوض h=7.",
+        "V=96×7=672 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "MID-Q15",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 4 م، وارتفاعها العمودي 8 م. احسب الحجم لأقرب عُشر.",
+      "answer": "402.1 م³",
+      "steps": [
+        "نصف القطر المعطى r=4 م؛ الارتفاع العمودي h=8 م.",
+        "مساحة القاعدة B=πr²=π×4²=16π م².",
+        "V=Bh=16π×8=128π≈402.1 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "MID-Q16",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم المجسم",
+      "prompt": "منشور مستطيل قائم قاعدته 10×6 سم وارتفاعه العمودي 3 سم. احسب الحجم.",
+      "answer": "180 سم³",
+      "steps": [
+        "مساحة القاعدة B=10×6=60 سم².",
+        "قانون الحجم V=Bh؛ الارتفاع العمودي h=3 سم.",
+        "V=60×3=180 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.volume.rectangular_prism"
+      ]
+    },
+    {
+      "id": "MID-Q17",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 6 مم، وارتفاعها العمودي 3 مم. احسب الحجم لأقرب عُشر.",
+      "answer": "339.3 مم³",
+      "steps": [
+        "نصف القطر المعطى r=6 مم؛ الارتفاع العمودي h=3 مم.",
+        "مساحة القاعدة B=πr²=π×6²=36π مم².",
+        "V=Bh=36π×3=108π≈339.3 مم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "MID-Q18",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 3 و4 مم، والارتفاع العمودي للمنشور 14 مم. احسب الحجم.",
+      "answer": "84 مم³",
+      "steps": [
+        "مساحة المثلث القائم B=(3×4)/2=6.",
+        "حجم المنشور V=Bh؛ نعوض h=14.",
+        "V=6×14=84 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "MID-Q19",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم المجسم",
+      "prompt": "منشور مستطيل قائم قاعدته 7×5 م وارتفاعه العمودي 12 م. احسب الحجم.",
+      "answer": "420 م³",
+      "steps": [
+        "مساحة القاعدة B=7×5=35 م².",
+        "قانون الحجم V=Bh؛ الارتفاع العمودي h=12 م.",
+        "V=35×12=420 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "geometry.volume.rectangular_prism"
+      ]
+    },
+    {
+      "id": "MID-Q20",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "topic": "حجم وتطبيق",
+      "prompt": "قمر صناعي نموذج أسطوانة طولها 40 بوصة وقطرها18 بوصة. احسب حجمها لأقرب عُشر.",
+      "answer": "10178.8 بوصة³",
+      "steps": [
+        "نصف القطر 18/2=9 بوصات.",
+        "V=π×9²×40=3240π بوصة³.",
+        "V≈10178.760؛ لأقرب عُشر 10178.8 بوصة³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "REV-E4",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 6 سم، وارتفاعها العمودي 10 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "1131.0 سم³",
+      "steps": [
+        "نصف القطر المعطى r=6 سم؛ الارتفاع العمودي h=10 سم.",
+        "مساحة القاعدة B=πr²=π×6²=36π سم².",
+        "V=Bh=36π×10=360π≈1131.0 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "REV-Q20",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة V=180π سم³ وh=5سم. ما نصف قطرها؟",
+      "answer": "6سم",
+      "steps": [
+        "180π=πr²×5.",
+        "r²=180/5=36.",
+        "r=6 سم؛ نأخذ الجذر الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice",
+        "uae.g10.general.u15.l05.cylinder_radius"
+      ]
+    },
+    {
+      "id": "REV-Q21",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 10 و12 سم، والارتفاع العمودي للمنشور 20 سم. احسب الحجم.",
+      "answer": "1200 سم³",
+      "steps": [
+        "مساحة المثلث القائم B=(10×12)/2=60.",
+        "حجم المنشور V=Bh؛ نعوض h=20.",
+        "V=60×20=1200 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "REV-Q22",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حجم وتطبيق",
+      "prompt": "حيز شاحنة داخلي ارتفاعه 110سم وعرضه2.2م وطوله5م. ما حجمه بالمتر المكعب؟",
+      "answer": "12.1م³",
+      "steps": [
+        "حوّل الارتفاع 110 سم إلى1.1 م.",
+        "مساحة القاعدة 2.2×5=11 م².",
+        "V=11×1.1=12.1 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice"
+      ]
+    },
+    {
+      "id": "TEST-Q7",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 3/2 سم، وارتفاعها العمودي 7 سم. احسب الحجم لأقرب عُشر.",
+      "answer": "49.5 سم³",
+      "steps": [
+        "نصف القطر المعطى r=1.5 سم؛ الارتفاع العمودي h=7 سم.",
+        "مساحة القاعدة B=πr²=π×1.5²=2.25π سم².",
+        "V=Bh=2.25π×7=15.75π≈49.5 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "TEST-Q19",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "إنشاء واستدلال",
+      "prompt": "منشور مستطيل قاعدته x وx+2 وارتفاعه3x (x>0). أوجد الحجم ومساحة السطح.",
+      "answer": "V=3x³+6x²؛ S=14x²+16x.",
+      "steps": [
+        "V=x(x+2)×3x=3x³+6x².",
+        "S=2[x(x+2)+3x×x+3x(x+2)].",
+        "S=2(7x²+8x)=14x²+16x، حيث x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "COOLDOWN-1",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "حجم المجسم",
+      "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 6 و8 سم، والارتفاع العمودي للمنشور 10 سم. احسب الحجم.",
+      "answer": "240 سم³",
+      "steps": [
+        "مساحة المثلث القائم B=(6×8)/2=24.",
+        "حجم المنشور V=Bh؛ نعوض h=10.",
+        "V=24×10=240 وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.triangular_prism_volume"
+      ]
+    },
+    {
+      "id": "COOLDOWN-2",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "حجم المجسم",
+      "prompt": "أسطوانة قائمة نصف قطر قاعدتها 4 سم، وارتفاعها العمودي 9 سم. احسب الحجم بدلالة π.",
+      "answer": "144π سم³",
+      "steps": [
+        "نصف القطر المعطى r=4 سم؛ الارتفاع العمودي h=9 سم.",
+        "مساحة القاعدة B=πr²=π×4²=16π سم².",
+        "V=Bh=16π×9=144π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u15.l05.cylinder_volume_pi_coefficient"
+      ]
+    },
+    {
+      "id": "COOLDOWN-3",
+      "physicalPage": null,
+      "printedPage": null,
+      "topic": "حجم وتطبيق",
+      "prompt": "أسطوانة حجمها 150π وارتفاعها6. ما نصف قطرها؟",
+      "answer": "5",
+      "steps": [
+        "V=πr²h=150π عند h=6.",
+        "6r²=150 ⟹ r²=25.",
+        "نصف القطر الموجب r=5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u12.l04.proof_step_choice",
+        "uae.g10.general.u15.l05.cylinder_radius"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 108,
+      "printedPage": 95,
+      "item": "EX1",
+      "group": "EX1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 108,
+      "printedPage": 95,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 108,
+      "printedPage": 95,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 109,
+      "printedPage": 96,
+      "item": "EX2",
+      "group": "EX2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 109,
+      "printedPage": 96,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "item": "EX3",
+      "group": "EX3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "item": "EX4",
+      "group": "EX4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 110,
+      "printedPage": 97,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 111,
+      "printedPage": 98,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q26a",
+      "group": "Q26a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q26b",
+      "group": "Q26b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q26c",
+      "group": "Q26c",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 112,
+      "printedPage": 99,
+      "item": "Q26d",
+      "group": "Q26d",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q27a",
+      "group": "Q27a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q27b",
+      "group": "Q27b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q27c",
+      "group": "Q27c",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 113,
+      "printedPage": 100,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q41a",
+      "group": "Q41a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q41b",
+      "group": "Q41b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q41c",
+      "group": "Q41c",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 114,
+      "printedPage": 101,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 115,
+      "printedPage": 102,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "item": "ACTIVITY",
+      "group": "LAB-ACT",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "item": "Q1",
+      "group": "LAB-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "item": "Q2",
+      "group": "LAB-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "item": "Q3",
+      "group": "LAB-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "item": "Q4",
+      "group": "LAB-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "item": "Q5",
+      "group": "LAB-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 116,
+      "printedPage": 103,
+      "item": "Q6",
+      "group": "LAB-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q1",
+      "group": "MID-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q2",
+      "group": "MID-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q3",
+      "group": "MID-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q4",
+      "group": "MID-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q5",
+      "group": "MID-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q6",
+      "group": "MID-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q7",
+      "group": "MID-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q8",
+      "group": "MID-Q8",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q9",
+      "group": "MID-Q9",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q10",
+      "group": "MID-Q10",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q11a",
+      "group": "MID-Q11a",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q11b",
+      "group": "MID-Q11b",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q12",
+      "group": "MID-Q12",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q13",
+      "group": "MID-Q13",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q14",
+      "group": "MID-Q14",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q15",
+      "group": "MID-Q15",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q16",
+      "group": "MID-Q16",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q17",
+      "group": "MID-Q17",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q18",
+      "group": "MID-Q18",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q19",
+      "group": "MID-Q19",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 117,
+      "printedPage": 104,
+      "item": "Q20",
+      "group": "MID-Q20",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "EX4",
+      "group": "REV-E4",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "Q20",
+      "group": "REV-Q20",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "Q21",
+      "group": "REV-Q21",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "Q22",
+      "group": "REV-Q22",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "Q7",
+      "group": "TEST-Q7",
+      "printedParts": []
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "Q19",
+      "group": "TEST-Q19",
+      "printedParts": []
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "COOLDOWN-1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+      ]
+    },
+    {
+      "group": "COOLDOWN-2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "EX1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "EX2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "G1B",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "G2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "LAB-ACT",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "MID-Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
+    },
+    {
+      "group": "MID-Q14",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "MID-Q15",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "MID-Q16",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "MID-Q17",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "MID-Q18",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "MID-Q19",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "MID-Q2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "MID-Q3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
+    },
+    {
+      "group": "Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q10",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q11",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q12",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q15",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q16",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q17",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q18",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q23",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q36",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q38-0",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q38-1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q38-2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "Q41a",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q45",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q7",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q8",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "REV-E4",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "REV-Q21",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    },
+    {
+      "group": "TEST-Q7",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-077-T1-108-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 108,
+        "printedPage": 95
+      },
+      "expectedMathematics": "حجم المنشور",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-108-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 108,
+        "printedPage": 95
+      },
+      "expectedMathematics": "حساب مساحة القاعدة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-111-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 111,
+        "printedPage": 98
+      },
+      "expectedMathematics": "حساب مساحة القاعدة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-109-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 109,
+        "printedPage": 96
+      },
+      "expectedMathematics": "حجم الأسطوانة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-109-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 109,
+        "printedPage": 96
+      },
+      "expectedMathematics": "مبدأ كافاليري",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-110-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 110,
+        "printedPage": 97
+      },
+      "expectedMathematics": "مبدأ كافاليري",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-112-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 112,
+        "printedPage": 99
+      },
+      "expectedMathematics": "المجسمات المركبة والسعة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-113-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 113,
+        "printedPage": 100
+      },
+      "expectedMathematics": "المجسمات المركبة والسعة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-112-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 112,
+        "printedPage": 99
+      },
+      "expectedMathematics": "العكس والتغير في الأبعاد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-077-T1-116-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 116,
+        "printedPage": 103
+      },
+      "expectedMathematics": "العكس والتغير في الأبعاد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:2-4 (ص PDF 108)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Explicit indexed body locator"
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l04-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "a228b7c775d00d9d541377a776be0c511aecc8f6cb416ebde9828a80dcdd90bd",
+  "cooldown": {
+    "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
+    "items": [
+      {
+        "id": "COOLDOWN-1",
+        "prompt": "منشور قاعدته مثلث قائم ضلعا قائمته 6 و8 سم، والارتفاع العمودي للمنشور 10 سم. احسب الحجم.",
+        "answer": "240 سم³"
+      },
+      {
+        "id": "COOLDOWN-2",
+        "prompt": "أسطوانة قائمة نصف قطر قاعدتها 4 سم، وارتفاعها العمودي 9 سم. احسب الحجم بدلالة π.",
+        "answer": "144π سم³"
+      },
+      {
+        "id": "COOLDOWN-3",
+        "prompt": "أسطوانة حجمها 150π وارتفاعها6. ما نصف قطرها؟",
+        "answer": "5"
+      }
+    ]
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 77,
+    "parent": "759c904917bde9a36ac880ce3ae4b2a98041d302",
+    "patchSha": "586672ed8201b30f22efca10d716719c330209e6",
+    "applied": [
+      "EX1",
+      "G1A",
+      "G1B",
+      "EX2",
+      "G2",
+      "EX3",
+      "G3",
+      "EX4",
+      "G4",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q25",
+      "Q26a",
+      "Q26b",
+      "Q26c",
+      "Q26d",
+      "Q27a",
+      "Q27b",
+      "Q27c",
+      "Q28",
+      "Q29",
+      "Q30",
+      "Q31",
+      "Q32",
+      "Q33",
+      "Q34",
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41a",
+      "Q41b",
+      "Q41c",
+      "Q42",
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48",
+      "Q49",
+      "Q50",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54",
+      "Q55",
+      "Q56",
+      "Q57",
+      "Q58",
+      "Q59",
+      "Q60",
+      "Q61",
+      "Q62",
+      "LAB-ACT",
+      "LAB-Q1",
+      "LAB-Q2",
+      "LAB-Q3",
+      "LAB-Q4",
+      "LAB-Q5",
+      "LAB-Q6",
+      "MID-Q1",
+      "MID-Q2",
+      "MID-Q3",
+      "MID-Q4",
+      "MID-Q5",
+      "MID-Q6",
+      "MID-Q7",
+      "MID-Q8",
+      "MID-Q9",
+      "MID-Q10",
+      "MID-Q11a",
+      "MID-Q11b",
+      "MID-Q12",
+      "MID-Q13",
+      "MID-Q14",
+      "MID-Q15",
+      "MID-Q16",
+      "MID-Q17",
+      "MID-Q18",
+      "MID-Q19",
+      "MID-Q20",
+      "REV-E4",
+      "REV-Q20",
+      "REV-Q21",
+      "REV-Q22",
+      "TEST-Q7",
+      "TEST-Q19",
+      "COOLDOWN-1",
+      "COOLDOWN-2",
+      "COOLDOWN-3"
+    ],
+    "beforeResultMarkers": 115,
+    "beforeShortExamples": 101,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "5ccf87dd24a44ad32efd55aff81b7f8ffd12b6ff51517094cfc3e60c43383534",
+    "newCanonicalBodySha256": "a228b7c775d00d9d541377a776be0c511aecc8f6cb416ebde9828a80dcdd90bd",
+    "hashDefinition": "translationCompact",
+    "runtime": "NOT_RUN"
+  }
+}

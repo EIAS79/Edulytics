@@ -1,0 +1,473 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u11.l01.proof_step_choice",
+    "uae.g11.unified.u11.l01.point_coordinates",
+    "uae.g11.unified.u11.l01.polygon_coordinates"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u11.l01.proof_step_choice",
+      "skillId": "geometry.transformations.reflection",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-068-G3-23-EX2-ACTION-1",
+        "G11-068-G4-5-EX2-ACTION-1",
+        "G11-068-G3-23-G2-ACTION-1",
+        "G11-068-G4-5-G2-ACTION-1",
+        "G11-068-G3-26-Q4-ACTION-1",
+        "G11-068-G4-8-Q4-ACTION-1",
+        "G11-068-G3-27-Q10-ACTION-1",
+        "G11-068-G4-9-Q10-ACTION-1",
+        "G11-068-G3-27-Q11-ACTION-1",
+        "G11-068-G4-9-Q11-ACTION-1",
+        "G11-068-G3-27-Q15-ACTION-1",
+        "G11-068-G4-9-Q15-ACTION-1",
+        "G11-068-G3-28-Q16-ACTION-1",
+        "G11-068-G4-10-Q16-ACTION-1",
+        "G11-068-G3-28-Q22-ACTION-1",
+        "G11-068-G4-10-Q22-ACTION-1",
+        "G11-068-G3-28-Q25-ACTION-1",
+        "G11-068-G4-10-Q25-ACTION-1",
+        "G11-068-G3-29-Q30-ACTION-1",
+        "G11-068-G4-11-Q30-ACTION-1",
+        "G11-068-G3-29-Q32-ACTION-1",
+        "G11-068-G4-11-Q32-ACTION-1",
+        "G11-068-G3-29-Q33-ACTION-1",
+        "G11-068-G4-11-Q33-ACTION-1",
+        "G11-068-G3-29-Q34-ACTION-1",
+        "G11-068-G4-11-Q34-ACTION-1",
+        "G11-068-G3-29-Q35-ACTION-1",
+        "G11-068-G4-11-Q35-ACTION-1",
+        "G11-068-G3-29-Q36-ACTION-1",
+        "G11-068-G4-11-Q36-ACTION-1",
+        "G11-068-G3-29-Q37-ACTION-1",
+        "G11-068-G4-11-Q37-ACTION-1",
+        "G11-068-G3-29-Q39-ACTION-1",
+        "G11-068-G4-11-Q39-ACTION-1",
+        "G11-068-G3-30-Q41-ACTION-1",
+        "G11-068-G4-12-Q41-ACTION-1",
+        "G11-068-G3-30-Q42-ACTION-1",
+        "G11-068-G4-12-Q42-ACTION-1",
+        "G11-068-G3-30-Q43-ACTION-1",
+        "G11-068-G4-12-Q43-ACTION-1",
+        "G11-068-G3-30-Q44-ACTION-1",
+        "G11-068-G4-12-Q44-ACTION-1",
+        "G11-068-G3-30-Q45-ACTION-1",
+        "G11-068-G4-12-Q45-ACTION-1",
+        "G11-068-G3-30-Q46-ACTION-1",
+        "G11-068-G4-12-Q46-ACTION-1",
+        "G11-068-G3-30-Q47-ACTION-1",
+        "G11-068-G4-12-Q47-ACTION-1",
+        "G11-068-G3-30-Q48-ACTION-1",
+        "G11-068-G4-12-Q48-ACTION-1",
+        "G11-068-G3-30-Q49-ACTION-1",
+        "G11-068-G4-12-Q49-ACTION-1",
+        "G11-068-G3-30-Q50-ACTION-1",
+        "G11-068-G4-12-Q50-ACTION-1",
+        "G11-068-G3-30-Q51-ACTION-1",
+        "G11-068-G4-12-Q51-ACTION-1",
+        "G11-068-G3-30-Q52-ACTION-1",
+        "G11-068-G4-12-Q52-ACTION-1",
+        "G11-068-G3-30-Q53-ACTION-1",
+        "G11-068-G4-12-Q53-ACTION-1",
+        "G11-068-G3-30-Q54-ACTION-1",
+        "G11-068-G4-12-Q54-ACTION-1",
+        "G11-068-G3-30-Q55-ACTION-1",
+        "G11-068-G4-12-Q55-ACTION-1",
+        "G11-068-G3-30-Q56-ACTION-1",
+        "G11-068-G4-12-Q56-ACTION-1",
+        "G11-068-G3-30-Q57-ACTION-1",
+        "G11-068-G4-12-Q57-ACTION-1",
+        "G11-068-G3-37-Q43-ACTION-1",
+        "G11-068-G4-19-Q43-ACTION-1",
+        "G11-068-G3-81-Q5-ACTION-1",
+        "G11-068-G4-63-Q5-ACTION-1",
+        "G11-068-G3-81-Q9-ACTION-1",
+        "G11-068-G4-63-Q9-ACTION-1",
+        "G11-068-G3-82-Q14-ACTION-1",
+        "G11-068-G4-64-Q14-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u11.l01.point_coordinates",
+      "skillId": "geometry.transformations.reflection",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-068-G3-27-Q12-ACTION-1",
+        "G11-068-G4-9-Q12-ACTION-1",
+        "G11-068-G3-28-Q17-ACTION-1",
+        "G11-068-G4-10-Q17-ACTION-1",
+        "G11-068-G3-28-Q18-ACTION-1",
+        "G11-068-G4-10-Q18-ACTION-1",
+        "G11-068-G3-28-Q19-ACTION-1",
+        "G11-068-G4-10-Q19-ACTION-1",
+        "G11-068-G3-28-Q21-ACTION-1",
+        "G11-068-G4-10-Q21-ACTION-1",
+        "G11-068-G3-28-Q23-ACTION-1",
+        "G11-068-G4-10-Q23-ACTION-1",
+        "G11-068-G3-28-Q27-ACTION-1",
+        "G11-068-G4-10-Q27-ACTION-1",
+        "G11-068-G3-29-Q28-ACTION-1",
+        "G11-068-G4-11-Q28-ACTION-1",
+        "G11-068-G3-29-Q31-ACTION-1",
+        "G11-068-G4-11-Q31-ACTION-1",
+        "G11-068-G3-29-Q38-ACTION-1",
+        "G11-068-G4-11-Q38-ACTION-1",
+        "G11-068-G3-30-Q40-ACTION-1",
+        "G11-068-G4-12-Q40-ACTION-1",
+        "G11-068-G3-37-Q40-ACTION-1",
+        "G11-068-G4-19-Q40-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    },
+    {
+      "family": "uae.g11.unified.u11.l01.polygon_coordinates",
+      "skillId": "geometry.transformations.reflection",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-068-G3-22-EX1-ACTION-1",
+        "G11-068-G4-4-EX1-ACTION-1",
+        "G11-068-G3-22-G1A-ACTION-1",
+        "G11-068-G4-4-G1A-ACTION-1",
+        "G11-068-G3-22-G1B-ACTION-1",
+        "G11-068-G4-4-G1B-ACTION-1",
+        "G11-068-G3-22-G1C-ACTION-1",
+        "G11-068-G4-4-G1C-ACTION-1",
+        "G11-068-G3-23-EX3A-ACTION-1",
+        "G11-068-G4-5-EX3A-ACTION-1",
+        "G11-068-G3-23-EX3B-ACTION-1",
+        "G11-068-G4-5-EX3B-ACTION-1",
+        "G11-068-G3-24-G3A-ACTION-1",
+        "G11-068-G4-6-G3A-ACTION-1",
+        "G11-068-G3-24-G3B-ACTION-1",
+        "G11-068-G4-6-G3B-ACTION-1",
+        "G11-068-G3-24-EX4A-ACTION-1",
+        "G11-068-G4-6-EX4A-ACTION-1",
+        "G11-068-G3-24-EX4B-ACTION-1",
+        "G11-068-G4-6-EX4B-ACTION-1",
+        "G11-068-G3-24-G4A-ACTION-1",
+        "G11-068-G4-6-G4A-ACTION-1",
+        "G11-068-G3-24-G4B-ACTION-1",
+        "G11-068-G4-6-G4B-ACTION-1",
+        "G11-068-G3-25-EX5-ACTION-1",
+        "G11-068-G4-7-EX5-ACTION-1",
+        "G11-068-G3-25-G5-ACTION-1",
+        "G11-068-G4-7-G5-ACTION-1",
+        "G11-068-G3-26-Q1-ACTION-1",
+        "G11-068-G4-8-Q1-ACTION-1",
+        "G11-068-G3-26-Q2-ACTION-1",
+        "G11-068-G4-8-Q2-ACTION-1",
+        "G11-068-G3-26-Q3-ACTION-1",
+        "G11-068-G4-8-Q3-ACTION-1",
+        "G11-068-G3-26-Q5-ACTION-1",
+        "G11-068-G4-8-Q5-ACTION-1",
+        "G11-068-G3-26-Q6-ACTION-1",
+        "G11-068-G4-8-Q6-ACTION-1",
+        "G11-068-G3-26-Q7-ACTION-1",
+        "G11-068-G4-8-Q7-ACTION-1",
+        "G11-068-G3-26-Q8-ACTION-1",
+        "G11-068-G4-8-Q8-ACTION-1",
+        "G11-068-G3-26-Q9-ACTION-1",
+        "G11-068-G4-8-Q9-ACTION-1",
+        "G11-068-G3-27-Q13-ACTION-1",
+        "G11-068-G4-9-Q13-ACTION-1",
+        "G11-068-G3-27-Q14-ACTION-1",
+        "G11-068-G4-9-Q14-ACTION-1",
+        "G11-068-G3-28-Q20-ACTION-1",
+        "G11-068-G4-10-Q20-ACTION-1",
+        "G11-068-G3-28-Q24-ACTION-1",
+        "G11-068-G4-10-Q24-ACTION-1",
+        "G11-068-G3-28-Q26-ACTION-1",
+        "G11-068-G4-10-Q26-ACTION-1",
+        "G11-068-G3-29-Q29-ACTION-1",
+        "G11-068-G4-11-Q29-ACTION-1",
+        "G11-068-G3-37-Q41-ACTION-1",
+        "G11-068-G4-19-Q41-ACTION-1",
+        "G11-068-G3-37-Q42-ACTION-1",
+        "G11-068-G4-19-Q42-ACTION-1",
+        "G11-068-G3-82-E1-ACTION-1",
+        "G11-068-G4-64-E1-ACTION-1",
+        "G11-068-G3-82-Q11-ACTION-1",
+        "G11-068-G4-64-Q11-ACTION-1",
+        "G11-068-G3-82-Q12-ACTION-1",
+        "G11-068-G4-64-Q12-ACTION-1",
+        "G11-068-G3-82-Q13-ACTION-1",
+        "G11-068-G4-64-Q13-ACTION-1",
+        "G11-068-G3-86-Q1-ACTION-1",
+        "G11-068-G4-68-Q1-ACTION-1",
+        "G11-068-G3-86-Q2-ACTION-1",
+        "G11-068-G4-68-Q2-ACTION-1",
+        "G11-068-G3-86-Q9-ACTION-1",
+        "G11-068-G4-68-Q9-ACTION-1"
+      ],
+      "independentVerifier": "Defining mathematical relations; source-specific Arabic rubric.",
+      "teacherReview": "Original open construction, explanation or full multi-step response assessed with rubric.",
+      "visualRequirements": "Source-specific original diagrams and tables; bounded generated tasks explicitly label units and requested outputs."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u08.l01.reflection_diagonal_y",
+    "uae.g10.general.u08.l01.reflection_horizontal_y",
+    "uae.g10.general.u08.l01.reflection_vertical_x",
+    "uae.g10.general.u14.l16.coordinate_distance_squared",
+    "uae.g11.unified.u08.l04.inverse_angle_rounded",
+    "uae.g11.unified.u08.l04.two_selected_ratios",
+    "uae.g5.u11.l08.arithmetic_mean_five",
+    "vectors.between_points.exact",
+    "vectors.magnitude.exact"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u08.l01.reflection_diagonal_y",
+      "sourceActionIds": [
+        "G11-068-G3-22-EX1-ACTION-1",
+        "G11-068-G4-4-EX1-ACTION-1",
+        "G11-068-G3-25-EX5-ACTION-1",
+        "G11-068-G4-7-EX5-ACTION-1",
+        "G11-068-G3-25-G5-ACTION-1",
+        "G11-068-G4-7-G5-ACTION-1",
+        "G11-068-G3-26-Q9-ACTION-1",
+        "G11-068-G4-8-Q9-ACTION-1",
+        "G11-068-G3-29-Q29-ACTION-1",
+        "G11-068-G4-11-Q29-ACTION-1",
+        "G11-068-G3-29-Q31-ACTION-1",
+        "G11-068-G4-11-Q31-ACTION-1",
+        "G11-068-G3-37-Q42-ACTION-1",
+        "G11-068-G4-19-Q42-ACTION-1",
+        "G11-068-G3-82-Q13-ACTION-1",
+        "G11-068-G4-64-Q13-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u08.l01.reflection_horizontal_y",
+      "sourceActionIds": [
+        "G11-068-G3-24-EX4A-ACTION-1",
+        "G11-068-G4-6-EX4A-ACTION-1",
+        "G11-068-G3-24-G4A-ACTION-1",
+        "G11-068-G4-6-G4A-ACTION-1",
+        "G11-068-G3-26-Q8-ACTION-1",
+        "G11-068-G4-8-Q8-ACTION-1",
+        "G11-068-G3-27-Q12-ACTION-1",
+        "G11-068-G4-9-Q12-ACTION-1",
+        "G11-068-G3-28-Q17-ACTION-1",
+        "G11-068-G4-10-Q17-ACTION-1",
+        "G11-068-G3-28-Q20-ACTION-1",
+        "G11-068-G4-10-Q20-ACTION-1",
+        "G11-068-G3-28-Q23-ACTION-1",
+        "G11-068-G4-10-Q23-ACTION-1",
+        "G11-068-G3-28-Q26-ACTION-1",
+        "G11-068-G4-10-Q26-ACTION-1",
+        "G11-068-G3-29-Q28-ACTION-1",
+        "G11-068-G4-11-Q28-ACTION-1",
+        "G11-068-G3-37-Q41-ACTION-1",
+        "G11-068-G4-19-Q41-ACTION-1",
+        "G11-068-G3-82-E1-ACTION-1",
+        "G11-068-G4-64-E1-ACTION-1",
+        "G11-068-G3-82-Q11-ACTION-1",
+        "G11-068-G4-64-Q11-ACTION-1",
+        "G11-068-G3-86-Q9-ACTION-1",
+        "G11-068-G4-68-Q9-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u08.l01.reflection_vertical_x",
+      "sourceActionIds": [
+        "G11-068-G3-24-EX4B-ACTION-1",
+        "G11-068-G4-6-EX4B-ACTION-1",
+        "G11-068-G3-24-G4B-ACTION-1",
+        "G11-068-G4-6-G4B-ACTION-1",
+        "G11-068-G3-26-Q7-ACTION-1",
+        "G11-068-G4-8-Q7-ACTION-1",
+        "G11-068-G3-27-Q14-ACTION-1",
+        "G11-068-G4-9-Q14-ACTION-1",
+        "G11-068-G3-28-Q18-ACTION-1",
+        "G11-068-G4-10-Q18-ACTION-1",
+        "G11-068-G3-28-Q19-ACTION-1",
+        "G11-068-G4-10-Q19-ACTION-1",
+        "G11-068-G3-28-Q21-ACTION-1",
+        "G11-068-G4-10-Q21-ACTION-1",
+        "G11-068-G3-28-Q27-ACTION-1",
+        "G11-068-G4-10-Q27-ACTION-1",
+        "G11-068-G3-29-Q38-ACTION-1",
+        "G11-068-G4-11-Q38-ACTION-1",
+        "G11-068-G3-30-Q40-ACTION-1",
+        "G11-068-G4-12-Q40-ACTION-1",
+        "G11-068-G3-37-Q40-ACTION-1",
+        "G11-068-G4-19-Q40-ACTION-1",
+        "G11-068-G3-82-Q12-ACTION-1",
+        "G11-068-G4-64-Q12-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u14.l16.coordinate_distance_squared",
+      "sourceActionIds": [
+        "G11-068-G3-30-Q43-ACTION-1",
+        "G11-068-G4-12-Q43-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.inverse_angle_rounded",
+      "sourceActionIds": [
+        "G11-068-G3-30-Q51-ACTION-1",
+        "G11-068-G4-12-Q51-ACTION-1",
+        "G11-068-G3-30-Q52-ACTION-1",
+        "G11-068-G4-12-Q52-ACTION-1",
+        "G11-068-G3-30-Q53-ACTION-1",
+        "G11-068-G4-12-Q53-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.two_selected_ratios",
+      "sourceActionIds": [
+        "G11-068-G3-30-Q44-ACTION-1",
+        "G11-068-G4-12-Q44-ACTION-1",
+        "G11-068-G3-30-Q45-ACTION-1",
+        "G11-068-G4-12-Q45-ACTION-1",
+        "G11-068-G3-30-Q46-ACTION-1",
+        "G11-068-G4-12-Q46-ACTION-1",
+        "G11-068-G3-30-Q47-ACTION-1",
+        "G11-068-G4-12-Q47-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g5.u11.l08.arithmetic_mean_five",
+      "sourceActionIds": [
+        "G11-068-G3-30-Q41-ACTION-1",
+        "G11-068-G4-12-Q41-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "vectors.between_points.exact",
+      "sourceActionIds": [
+        "G11-068-G3-30-Q54-ACTION-1",
+        "G11-068-G4-12-Q54-ACTION-1",
+        "G11-068-G3-30-Q55-ACTION-1",
+        "G11-068-G4-12-Q55-ACTION-1",
+        "G11-068-G3-30-Q56-ACTION-1",
+        "G11-068-G4-12-Q56-ACTION-1",
+        "G11-068-G3-30-Q57-ACTION-1",
+        "G11-068-G4-12-Q57-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "vectors.magnitude.exact",
+      "sourceActionIds": [
+        "G11-068-G3-30-Q54-ACTION-1",
+        "G11-068-G4-12-Q54-ACTION-1",
+        "G11-068-G3-30-Q55-ACTION-1",
+        "G11-068-G4-12-Q55-ACTION-1",
+        "G11-068-G3-30-Q56-ACTION-1",
+        "G11-068-G4-12-Q56-ACTION-1",
+        "G11-068-G3-30-Q57-ACTION-1",
+        "G11-068-G4-12-Q57-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u08.l01.reflection_diagonal_y",
+    "uae.g10.general.u08.l01.reflection_horizontal_y",
+    "uae.g10.general.u08.l01.reflection_vertical_x",
+    "uae.g10.general.u14.l16.coordinate_distance_squared",
+    "uae.g11.unified.u08.l04.inverse_angle_rounded",
+    "uae.g11.unified.u08.l04.two_selected_ratios",
+    "uae.g11.unified.u11.l01.point_coordinates",
+    "uae.g11.unified.u11.l01.polygon_coordinates",
+    "uae.g11.unified.u11.l01.proof_step_choice",
+    "uae.g5.u11.l08.arithmetic_mean_five",
+    "vectors.between_points.exact",
+    "vectors.magnitude.exact"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson068ReflectionTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-068-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-068-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l01-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ]
+}

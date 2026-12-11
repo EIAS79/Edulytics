@@ -1,0 +1,171 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u16.l02.sequence_convergence",
+    "uae.g11.unified.u16.l02.sigma_linear_sum",
+    "uae.g11.unified.u16.l02.recursive_integer_term"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u16.l02.sequence_convergence",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u16.l02.sigma_linear_sum",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-102-M2-225-E6a-ACTION-1",
+        "G11-102-M2-225-E6b-ACTION-1",
+        "G11-102-M2-226-Q36-ACTION-1",
+        "G11-102-M2-226-Q37-ACTION-1",
+        "G11-102-M2-226-Q40-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u16.l02.recursive_integer_term",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-102-M2-222-E2-ACTION-1",
+        "G11-102-M2-222-G2A-ACTION-1",
+        "G11-102-M2-222-G2B-ACTION-1",
+        "G11-102-M2-226-Q12-ACTION-1",
+        "G11-102-M2-227-Q55-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u17.l01.sequence_function_term",
+    "uae.g10.general.u17.l02.arithmetic_nth_term",
+    "uae.g10.general.u17.l03.geometric_nth_term"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u17.l01.sequence_function_term",
+      "sourceActionIds": [
+        "G11-102-M2-226-Q11c-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u17.l02.arithmetic_nth_term",
+      "sourceActionIds": [
+        "G11-102-M2-226-Q11a-ACTION-1",
+        "G11-102-M2-227-Q49-ACTION-1",
+        "G11-102-M2-227-Q50-ACTION-1",
+        "G11-102-M2-227-Q53-ACTION-1",
+        "G11-102-M2-228-Q78-ACTION-1",
+        "G11-102-M2-228-Q79-ACTION-1",
+        "G11-102-M2-229-Q109-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u17.l03.geometric_nth_term",
+      "sourceActionIds": [
+        "G11-102-M2-226-Q16a-ACTION-1",
+        "G11-102-M2-227-Q51-ACTION-1",
+        "G11-102-M2-227-Q52-ACTION-1",
+        "G11-102-M2-227-Q54-ACTION-1",
+        "G11-102-M2-228-Q80-ACTION-1",
+        "G11-102-M2-229-Q111-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u17.l01.sequence_function_term",
+    "uae.g10.general.u17.l02.arithmetic_nth_term",
+    "uae.g10.general.u17.l03.geometric_nth_term",
+    "uae.g11.unified.u16.l02.recursive_integer_term",
+    "uae.g11.unified.u16.l02.sequence_convergence",
+    "uae.g11.unified.u16.l02.sigma_linear_sum"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson102SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-102-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-102-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l02-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

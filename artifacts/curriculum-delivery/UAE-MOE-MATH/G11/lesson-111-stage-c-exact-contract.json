@@ -1,0 +1,144 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u17.l02.circular_permutation_probability"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u17.l02.circular_permutation_probability",
+      "skillId": "probability.permutations_combinations",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-111-T1-170-E4a-ACTION-1",
+        "G11-111-T1-170-E4b-ACTION-1",
+        "G11-111-T1-171-G4a-ACTION-1",
+        "G11-111-T1-171-G4b-ACTION-1",
+        "G11-111-T1-172-Q4a-ACTION-1",
+        "G11-111-T1-172-Q4b-ACTION-1",
+        "G11-111-T1-173-Q13-ACTION-1",
+        "G11-111-T1-173-Q14-ACTION-1",
+        "G11-111-T1-173-Q17d-ACTION-1",
+        "G11-111-T1-173-Q19a-ACTION-1",
+        "G11-111-T1-173-Q19b-ACTION-1",
+        "G11-111-T1-174-Q20c-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u16.l02.combination_probability",
+    "uae.g10.general.u16.l02.combinations_two_members",
+    "uae.g10.general.u16.l02.permutations_two_positions",
+    "uae.g11.unified.u03.l07.review_multiset_permutation"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u16.l02.combination_probability",
+      "sourceActionIds": [
+        "G11-111-T1-171-E5-ACTION-1",
+        "G11-111-T1-171-G5-ACTION-1",
+        "G11-111-T1-172-Q5-ACTION-1",
+        "G11-111-T1-172-Q8a-ACTION-1",
+        "G11-111-T1-173-Q15-ACTION-1",
+        "G11-111-T1-173-Q16-ACTION-1",
+        "G11-111-T1-174-Q20b-ACTION-1",
+        "G11-111-T1-174-Q23-ACTION-1",
+        "G11-111-T1-175-Q29-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u16.l02.combinations_two_members",
+      "sourceActionIds": [
+        "G11-111-T1-171-E5-ACTION-1",
+        "G11-111-T1-172-Q5-ACTION-1",
+        "G11-111-T1-172-Q8a-ACTION-1",
+        "G11-111-T1-173-Q15-ACTION-1",
+        "G11-111-T1-173-Q16-ACTION-1",
+        "G11-111-T1-173-Q18-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u16.l02.permutations_two_positions",
+      "sourceActionIds": [
+        "G11-111-T1-167-E1-ACTION-1",
+        "G11-111-T1-167-G1-ACTION-1",
+        "G11-111-T1-168-E2-ACTION-1",
+        "G11-111-T1-168-G2a-ACTION-1",
+        "G11-111-T1-168-G2b-ACTION-1",
+        "G11-111-T1-172-Q1-ACTION-1",
+        "G11-111-T1-172-Q2-ACTION-1",
+        "G11-111-T1-172-Q6-ACTION-1",
+        "G11-111-T1-172-Q7-ACTION-1",
+        "G11-111-T1-172-Q9-ACTION-1",
+        "G11-111-T1-172-Q10-ACTION-1",
+        "G11-111-T1-172-Q8b-ACTION-1",
+        "G11-111-T1-173-Q17a-ACTION-1",
+        "G11-111-T1-173-Q17b-ACTION-1",
+        "G11-111-T1-174-Q20a-ACTION-1",
+        "G11-111-T1-174-Q21-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u03.l07.review_multiset_permutation",
+      "sourceActionIds": [
+        "G11-111-T1-169-E3-ACTION-1",
+        "G11-111-T1-169-G3-ACTION-1",
+        "G11-111-T1-172-Q3-ACTION-1",
+        "G11-111-T1-173-Q11-ACTION-1",
+        "G11-111-T1-173-Q12-ACTION-1",
+        "G11-111-T1-173-Q17c-ACTION-1",
+        "G11-111-T1-175-Q30-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u16.l02.combination_probability",
+    "uae.g10.general.u16.l02.combinations_two_members",
+    "uae.g10.general.u16.l02.permutations_two_positions",
+    "uae.g11.unified.u03.l07.review_multiset_permutation",
+    "uae.g11.unified.u17.l02.circular_permutation_probability"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson111SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-111-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-111-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

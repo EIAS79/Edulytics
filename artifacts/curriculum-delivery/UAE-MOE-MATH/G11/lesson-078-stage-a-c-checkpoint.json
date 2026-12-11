@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 118,
+      "count": 7,
+      "printedStart": 105,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-078",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "7_CANDIDATE_FAMILIES; 71_BOUNDED_COMPANIONS; 4_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 0,
+    "sourceParentLocationsRecorded": 75,
+    "sourceLearningActionsRecorded": 75,
+    "candidateExactCompanionActions": 71,
+    "explicitTeacherReviewActions": 4,
+    "nativeWorkedExamples": 75,
+    "nativeVisualEntries": 15,
+    "instructionalConceptCrosswalkEntries": 5,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "T1 PDF118–124: الهرم والمخروط، المائل والقائم، التطبيقات والمجسمات المركبة وتغير الأبعاد والمراجعة؛ أدلة الوحدة 150 و152 و154.",
+  "firstIncompleteLessonOrdinal": 79,
+  "nextEligibleLessonOrdinal": 79,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l05-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-078-source-evidence.md",
+    "canonicalBodySha256": "303acbf40b248a05fc1e5818fbb553ebbbea31ea8de437c431bc5da7741eec21",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson078PyramidConeVolumeTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-05T13:30:10.382299+00:00",
+  "endUtc": "2026-12-05T13:30:11.207892+00:00",
+  "timingNote": "Authoring script start/end only; local source reading preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 78,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:05",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 9,
+    "applied": [
+      {
+        "id": "G1A",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q9",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q14",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "QG2B",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q7",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q18",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q22",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q45",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q47",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 23,
+    "oldCanonicalBodySha256": "597747b7c1a32e722e1773a2de9705dc6d12ee9a0c965efde1c61e9b42bc6329",
+    "newCanonicalBodySha256": "8a023b74f87d40f300eca285e170fb445a995e30e4a745416d7a69506da45a91",
+    "hashDefinition": "translation",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 78,
+    "parent": "759c904917bde9a36ac880ce3ae4b2a98041d302",
+    "patchSha": "a22841019b174486829d9a7a849109ae218440ed",
+    "applied": [
+      "E1",
+      "G1A",
+      "G1B",
+      "E2a",
+      "E2b",
+      "G2A",
+      "QG2B",
+      "G2C",
+      "E3",
+      "G3",
+      "Q1",
+      "Q3",
+      "Q4",
+      "Q10",
+      "Q12",
+      "Q2",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q11",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q25",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q29",
+      "Q30",
+      "Q31a",
+      "Q31b",
+      "Q31c",
+      "Q32",
+      "Q33",
+      "Q34",
+      "Q35a",
+      "Q35b",
+      "Q35c",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48",
+      "Q49",
+      "Q50",
+      "Q51",
+      "Q52",
+      "R5",
+      "R23",
+      "R24",
+      "R25",
+      "T8",
+      "T5",
+      "CD1",
+      "CD2",
+      "CD3"
+    ],
+    "beforeResultMarkers": 75,
+    "beforeShortExamples": 23,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "8a023b74f87d40f300eca285e170fb445a995e30e4a745416d7a69506da45a91",
+    "newCanonicalBodySha256": "303acbf40b248a05fc1e5818fbb553ebbbea31ea8de437c431bc5da7741eec21",
+    "hashDefinition": "translationCompact",
+    "runtime": "NOT_RUN"
+  }
+}

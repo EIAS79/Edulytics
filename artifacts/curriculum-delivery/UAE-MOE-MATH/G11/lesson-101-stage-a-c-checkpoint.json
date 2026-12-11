@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 214,
+      "count": 7,
+      "printedStart": 541,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G2",
+      "file": "02-1.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+      "sha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+      "edition": "UNKNOWN",
+      "start": 131,
+      "count": 7,
+      "printedStart": 481,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-101",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "5_CANDIDATE_FAMILIES; 51_BOUNDED_COMPANIONS; 89_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 2,
+    "supplementaryBodySources": 0,
+    "sourceParentLocationsRecorded": 206,
+    "sourceLearningActionsRecorded": 206,
+    "candidateExactCompanionActions": 51,
+    "explicitTeacherReviewActions": 89,
+    "cumulativeReviewActions": 18,
+    "nativeWorkedExamples": 106,
+    "nativeVisualEntries": 24,
+    "instructionalConceptCrosswalkEntries": 12,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "M2 PDF214–220; related unit review PDF; G2 PDF131–137",
+  "firstIncompleteLessonOrdinal": 102,
+  "nextEligibleLessonOrdinal": 102,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l01-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-source-evidence.md",
+    "canonicalBodySha256": "5cb91462decee2ca6d1f3ed462895a1266e75443ba975f58feeb99c4e2649662",
+    "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson101SourceContractsTests.cs"
+    ]
+  },
+  "stageDWorkedExampleRepair": {"previousCanonicalBodySha256": "4a10cc6692bde800b466ddb1095d13b50aa0d4a196835478e68fe890e9a7880b", "nativeRepairCommit": "63b952a3cb632ec9fb1579b9d83922ee4300f5f5", "nativeBlobSha": "f33cf3df4eb1c47b2151acfc837b54acd53789cf", "workedExamplesRepaired": 106, "runtimeRetest": "REQUIRED"},
+  "startUtc": "2026-12-06T01:04:18.790773+00:00",
+  "endUtc": "2026-12-06T01:04:18.866897+00:00",
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script."
+}

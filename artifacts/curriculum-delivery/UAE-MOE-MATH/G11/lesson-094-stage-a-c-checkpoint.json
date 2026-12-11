@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 119,
+      "count": 7,
+      "printedStart": 446,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-094",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "3_CANDIDATE_FAMILIES; 66_BOUNDED_COMPANIONS; 112_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 0,
+    "sourceParentLocationsRecorded": 117,
+    "sourceLearningActionsRecorded": 117,
+    "candidateExactCompanionActions": 66,
+    "explicitTeacherReviewActions": 112,
+    "cumulativeReviewActions": 18,
+    "nativeWorkedExamples": 120,
+    "nativeVisualEntries": 5,
+    "instructionalConceptCrosswalkEntries": 7,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "M2 PDF119–125; related unit review PDF150,152",
+  "firstIncompleteLessonOrdinal": 95,
+  "nextEligibleLessonOrdinal": 95,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-094-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l05-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-094-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-094-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-094-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-094-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-094-source-evidence.md",
+    "canonicalBodySha256": "539fe1ffc59e0ae17e978b25503e85914d86fd135f0dfe3a195a876908389252",
+    "canonicalBodyHashAlgorithm": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson094SourceContractsTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-05T23:08:11.804000+00:00",
+  "endUtc": "2026-12-05T23:08:11.981304+00:00",
+  "timingNote": "Authoring script start/end only; visual source review and content preparation preceded script.",
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 94,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:05",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 43,
+    "applied": [
+      {
+        "id": "E2",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "G2",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q9",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q10",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q11",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q12",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q13",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q14",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "Q15",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "T16",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "T17",
+        "source": "d84520099be08404f72c0123d0a1551c8de539b9"
+      },
+      {
+        "id": "E1a",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "E1b",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "G1A",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "G1B",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "E3",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "G3A",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "G3B",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q1",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q2",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q3",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q4",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q5",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q6",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q7",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q8",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q16",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q17",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q18",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q19",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q20",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q21",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q69",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q70",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q71",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "Q84",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "RE5",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "R49",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "R50",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "R51",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "R52",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "T18",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      },
+      {
+        "id": "T19",
+        "source": "1c533e2f4a53a7d15c1d287893a564967fc8d164"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 77,
+    "oldCanonicalBodySha256": "bb40705ba2532fc299b8618385ce1ab7b268d44b546e59716f25488e009752ff",
+    "newCanonicalBodySha256": "f51f96ee4d86df6ffc5c13ec281363b556a4f48aaaf6f300faad8059d207ec3f",
+    "hashDefinition": "nativeBytes",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 94,
+    "parent": "00bced301592b2c2ca3e580d798ed3d594810f11",
+    "patchSha": "4fdbb432eec4e2b67cdf26b46a5d384ed53bb4a3",
+    "applied": [
+      "E4",
+      "G4",
+      "E5",
+      "G5",
+      "E6",
+      "G6",
+      "Q22",
+      "Q23a",
+      "Q23b",
+      "Q24",
+      "Q25",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q29",
+      "Q30",
+      "Q31",
+      "Q32",
+      "Q33",
+      "Q34",
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48",
+      "Q49",
+      "Q50",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54",
+      "Q55",
+      "Q56",
+      "Q57a",
+      "Q57b",
+      "Q58",
+      "Q59",
+      "Q60",
+      "Q61",
+      "Q62",
+      "Q63",
+      "Q64",
+      "Q65",
+      "Q66",
+      "Q67",
+      "Q68",
+      "Q72",
+      "Q73",
+      "Q74",
+      "Q75",
+      "Q76",
+      "Q77",
+      "Q78",
+      "Q79",
+      "Q80",
+      "Q81",
+      "Q82",
+      "Q83",
+      "Q85a",
+      "Q85b",
+      "Q85c",
+      "Q85d",
+      "Q85e",
+      "Q85f",
+      "T20",
+      "COOLDOWN-1",
+      "COOLDOWN-2",
+      "COOLDOWN-3"
+    ],
+    "beforeResultMarkers": 0,
+    "beforeShortExamples": 77,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "f51f96ee4d86df6ffc5c13ec281363b556a4f48aaaf6f300faad8059d207ec3f",
+    "newCanonicalBodySha256": "539fe1ffc59e0ae17e978b25503e85914d86fd135f0dfe3a195a876908389252",
+    "hashDefinition": "nativeBytes",
+    "runtime": "NOT_RUN",
+    "answerCorrections": [
+      {
+        "id": "Q85f",
+        "before": "N arctan(2√3/3)°W (الزاوية بالراديان أو بالدرجات حسب وضع الآلة)",
+        "after": "N49.1°W تقريباً؛ β=arctan(2√3/3)."
+      }
+    ]
+  }
+}

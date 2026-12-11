@@ -1,0 +1,3306 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 259,
+      "count": 6,
+      "printedStart": 586,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-106",
+  "title": "التكرار والإعادة",
+  "sections": [
+    {
+      "title": "المتتاليات الخاصة",
+      "explanation": "في التكرارية نحتاج قيمة أو قيماً ابتدائية وقاعدة تستعمل الحدود السابقة. فيبوناتشي مثال يحتاج حدين.",
+      "example": "1،1،2،3،5،8."
+    },
+    {
+      "title": "الصيغة الصريحة والتكرارية",
+      "explanation": "الصريحة تعطي الحد مباشرة؛ التكرارية تصف الانتقال. الحسابية والهندسية حالتان خاصتان.",
+      "example": "a₁=4,d=3 ⇒ aₙ₊₁=aₙ+3."
+    },
+    {
+      "title": "حساب الحدود",
+      "explanation": "طبق العلاقة على الحد السابق والرتبة المحددة؛ العلاقة من رتبة ثانية تحتاج حدين سابقين.",
+      "example": "a₁=2، aₙ₊₁=2aₙ+1 ⇒ 2،5،11."
+    },
+    {
+      "title": "الإعادة",
+      "explanation": "الإعادة تركيب الدالة مع نفسها، بدءاً من x₀. أول إعادة x₁ وليست x₀.",
+      "example": "f(x)=2x+3، x₀=1 ⇒ 5،13،29."
+    },
+    {
+      "title": "النمو والرصيد",
+      "explanation": "نموذج الرصيد يضيف نسبة إلى السابق ثم يضيف إيداعاً أو يطرح دفعة. رتبة الزمن صفر مفيدة لتحديد البداية.",
+      "example": "B₀=1000، i=0.01، P=−100 ⇒ B₁=910."
+    },
+    {
+      "title": "القيمة الثابتة",
+      "explanation": "في xₙ₊₁=rxₙ+b، إذا |r|<1 فإن xₙ يقترب من L=b/(1−r)؛ الفرق عن L يضرب في r.",
+      "example": "r=1/2,b=5 ⇒ L=10."
+    },
+    {
+      "title": "ورقة البيانات",
+      "explanation": "ضع البداية في خلية ثم اكتب علاقة تستعمل الخلية السابقة؛ ثبت مراجع المعاملات الثابتة وغيّر مرجع الرصيد.",
+      "example": "انسخ للأسفل، وتحقق من أول صفين."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 259,
+      "printedPage": 586,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=-2 وaₙ₊₁=4aₙ−3، n≥1، جد أول 5 حدود.",
+      "answer": "-2، -11، -47، -191، -767",
+      "steps": [
+        "الحد الأول a₁=-2؛ العلاقة aₙ₊₁=4aₙ+(-3).",
+        "a2=4×(-2)+(-3)=-11.",
+        "a3=4×(-11)+(-3)=-47.",
+        "a4=4×(-47)+(-3)=-191.",
+        "a5=4×(-191)+(-3)=-767.",
+        "الحدود بالترتيب: -2، -11، -47، -191، -767."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1",
+      "physicalPage": 259,
+      "printedPage": 586,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=7 وaₙ₊₁=−3aₙ+5، n≥1، جد أول 5 حدود.",
+      "answer": "7، -16، 53، -154، 467",
+      "steps": [
+        "الحد الأول a₁=7؛ العلاقة aₙ₊₁=-3aₙ+(5).",
+        "a2=-3×(7)+(5)=-16.",
+        "a3=-3×(-16)+(5)=53.",
+        "a4=-3×(53)+(5)=-154.",
+        "a5=-3×(-154)+(5)=467.",
+        "الحدود بالترتيب: 7، -16، 53، -154، 467."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 3، 10، 17، 24، 31…",
+      "answer": "a₁=3؛ aₙ₊₁=(1)aₙ+(7).",
+      "steps": [
+        "a₁=3؛ الفرقان الأولان 7 و7.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=7/(7)=1 وb=10−(1)(3)=7.",
+        "aₙ₊₁=(1)aₙ+(7)؛ تولد الحدود 3، 10، 17، 24، 31."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 12، 30، 75، 375/2، 1875/4…",
+      "answer": "a₁=12؛ aₙ₊₁=(5/2)aₙ.",
+      "steps": [
+        "a₁=12؛ الفرقان الأولان 18 و45.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=45/(18)=5/2 وb=30−(5/2)(12)=0.",
+        "aₙ₊₁=(5/2)aₙ+(0)؛ تولد الحدود 12، 30، 75، 375/2، 1875/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2c",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a4=135 وr=3 لمتتالية هندسية، اكتب صيغة تكرارية.",
+      "answer": "a₁=5؛ aₙ₊₁=(3)aₙ.",
+      "steps": [
+        "a_4=135، r=3؛ aₖ=a₁r^(k−1).",
+        "a₁=135/(3)^3=5.",
+        "a₁=5، aₙ₊₁=(3)aₙ؛ بالتعويض في الرتبة 4 يعود الحد 135."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 6، 15، 75/2، 375/4، 1875/8…",
+      "answer": "a₁=6؛ aₙ₊₁=(5/2)aₙ.",
+      "steps": [
+        "a₁=6؛ الفرقان الأولان 9 و45/2.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=45/2/(9)=5/2 وb=15−(5/2)(6)=0.",
+        "aₙ₊₁=(5/2)aₙ+(0)؛ تولد الحدود 6، 15، 75/2، 375/4، 1875/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 9، 17، 25، 33، 41…",
+      "answer": "a₁=9؛ aₙ₊₁=(1)aₙ+(8).",
+      "steps": [
+        "a₁=9؛ الفرقان الأولان 8 و8.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=8/(8)=1 وb=17−(1)(9)=8.",
+        "aₙ₊₁=(1)aₙ+(8)؛ تولد الحدود 9، 17، 25، 33، 41."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2C",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a3=36 وr=3 لمتتالية هندسية، اكتب صيغة تكرارية.",
+      "answer": "a₁=4؛ aₙ₊₁=(3)aₙ.",
+      "steps": [
+        "a_3=36، r=3؛ aₖ=a₁r^(k−1).",
+        "a₁=36/(3)^2=4.",
+        "a₁=4، aₙ₊₁=(3)aₙ؛ بالتعويض في الرتبة 3 يعود الحد 36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نموذج رصيد يبدأ بـ12000 درهم عند الزمن صفر، يتغير كل فترة وفق Bₖ₊₁=(51/50)Bₖ+(-350). جد الأرصدة بعد الفترات 1 إلى 5.",
+      "answer": "11890.00؛ 11777.80؛ 11663.36؛ 11546.62؛ 11427.56 درهم",
+      "steps": [
+        "B₀=12000؛ Bₖ₊₁=(51/50)Bₖ+(-350)، دون تقريب وسيط.",
+        "B_1=(51/50)×(12000)+(-350)=11890≈11890.00.",
+        "B_2=(51/50)×(11890)+(-350)=58889/5≈11777.80.",
+        "B_3=(51/50)×(58889/5)+(-350)=2915839/250≈11663.36.",
+        "B_4=(51/50)×(2915839/250)+(-350)=144332789/12500≈11546.62.",
+        "B_5=(51/50)×(144332789/12500)+(-350)=7142222239/625000≈11427.56."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نموذج رصيد يبدأ بـ9000 درهم عند الزمن صفر، يتغير كل فترة وفق Bₖ₊₁=(41/40)Bₖ+(-500). جد الأرصدة بعد الفترات 1 إلى 5.",
+      "answer": "8725.00؛ 8443.12؛ 8154.20؛ 7858.06؛ 7554.51 درهم",
+      "steps": [
+        "B₀=9000؛ Bₖ₊₁=(41/40)Bₖ+(-500)، دون تقريب وسيط.",
+        "B_1=(41/40)×(9000)+(-500)=8725≈8725.00.",
+        "B_2=(41/40)×(8725)+(-500)=67545/8≈8443.12.",
+        "B_3=(41/40)×(67545/8)+(-500)=521869/64≈8154.20.",
+        "B_4=(41/40)×(521869/64)+(-500)=20116629/2560≈7858.06.",
+        "B_5=(41/40)×(20116629/2560)+(-500)=773581789/102400≈7554.51."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=4x+5 وx₀=3، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "17، 73، 297",
+      "steps": [
+        "نبدأ من x₀=3؛ قاعدة التكرار xₖ₊₁=4xₖ+(5).",
+        "x1=4×(3)+(5)=17.",
+        "x2=4×(17)+(5)=73.",
+        "x3=4×(73)+(5)=297.",
+        "الحدود المطلوبة: 17، 73، 297."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=−3x+7 وx₀=5، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "-8، 31، -86",
+      "steps": [
+        "نبدأ من x₀=5؛ قاعدة التكرار xₖ₊₁=-3xₖ+(7).",
+        "x1=-3×(5)+(7)=-8.",
+        "x2=-3×(-8)+(7)=31.",
+        "x3=-3×(31)+(7)=-86.",
+        "الحدود المطلوبة: -8، 31، -86."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=14 وaₙ₊₁=(1)aₙ+(5)، n≥1، جد أول 5 حدود.",
+      "answer": "14، 19، 24، 29، 34",
+      "steps": [
+        "a₁=14؛ نعوض الرتبة والحد السابق.",
+        "a_2=(1)(14)+(5)+(0)×1=19.",
+        "a_3=(1)(19)+(5)+(0)×2=24.",
+        "a_4=(1)(24)+(5)+(0)×3=29.",
+        "a_5=(1)(29)+(5)+(0)×4=34."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=-4 وaₙ₊₁=(1)aₙ+(7)، n≥1، جد أول 5 حدود.",
+      "answer": "-4، 3، 10، 17، 24",
+      "steps": [
+        "a₁=-4؛ نعوض الرتبة والحد السابق.",
+        "a_2=(1)(-4)+(7)+(0)×1=3.",
+        "a_3=(1)(3)+(7)+(0)×2=10.",
+        "a_4=(1)(10)+(7)+(0)×3=17.",
+        "a_5=(1)(17)+(7)+(0)×4=24."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=6 وaₙ₊₁=(3)aₙ+(1)، n≥1، جد أول 5 حدود.",
+      "answer": "6، 19، 58، 175، 526",
+      "steps": [
+        "a₁=6؛ نعوض الرتبة والحد السابق.",
+        "a_2=(3)(6)+(1)+(0)×1=19.",
+        "a_3=(3)(19)+(1)+(0)×2=58.",
+        "a_4=(3)(58)+(1)+(0)×3=175.",
+        "a_5=(3)(175)+(1)+(0)×4=526."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=-5 وaₙ₊₁=(2)aₙ+(-4)، n≥1، جد أول 5 حدود.",
+      "answer": "-5، -14، -32، -68، -140",
+      "steps": [
+        "a₁=-5؛ نعوض الرتبة والحد السابق.",
+        "a_2=(2)(-5)+(-4)+(0)×1=-14.",
+        "a_3=(2)(-14)+(-4)+(0)×2=-32.",
+        "a_4=(2)(-32)+(-4)+(0)×3=-68.",
+        "a_5=(2)(-68)+(-4)+(0)×4=-140."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l02.recursive_integer_term"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 4، 9، 19، 39، 79…",
+      "answer": "a₁=4؛ aₙ₊₁=(2)aₙ+(1).",
+      "steps": [
+        "a₁=4؛ الفرقان الأولان 5 و10.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=10/(5)=2 وb=9−(2)(4)=1.",
+        "aₙ₊₁=(2)aₙ+(1)؛ تولد الحدود 4، 9، 19، 39، 79."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 6، 16، 46، 136، 406…",
+      "answer": "a₁=6؛ aₙ₊₁=(3)aₙ+(-2).",
+      "steps": [
+        "a₁=6؛ الفرقان الأولان 10 و30.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=30/(10)=3 وb=16−(3)(6)=-2.",
+        "aₙ₊₁=(3)aₙ+(-2)؛ تولد الحدود 6، 16، 46، 136، 406."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7a",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "نموذج دين 1800 درهم يزداد 1% شهرياً ثم تسدد 120 درهماً في نهاية الشهر. اكتب التكرارية.",
+      "answer": "B₀=1800؛ Bₙ₊₁=1.01Bₙ−120",
+      "steps": [
+        "B₀=1800 درهم.",
+        "يضاف نمو 1% إلى الرصيد السابق فيصبح 1.01Bₙ.",
+        "تطرح دفعة 120 في النهاية: Bₙ₊₁=1.01Bₙ−120."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7b",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نموذج رصيد يبدأ بـ1800 درهم عند الزمن صفر، يتغير كل فترة وفق Bₖ₊₁=(101/100)Bₖ+(-120). جد الأرصدة بعد الفترات 1 إلى 4.",
+      "answer": "1698.00؛ 1594.98؛ 1490.93؛ 1385.84 درهم",
+      "steps": [
+        "B₀=1800؛ Bₖ₊₁=(101/100)Bₖ+(-120)، دون تقريب وسيط.",
+        "B_1=(101/100)×(1800)+(-120)=1698≈1698.00.",
+        "B_2=(101/100)×(1698)+(-120)=79749/50≈1594.98.",
+        "B_3=(101/100)×(79749/50)+(-120)=7454649/5000≈1490.93.",
+        "B_4=(101/100)×(7454649/5000)+(-120)=692919549/500000≈1385.84."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7c",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نموذج الدين السابق، ما مجموع الزيادة المضافة للرصيد بعد 6 دفعات؟",
+      "answer": "92.49 درهم",
+      "steps": [
+        "B₀=1800، Bₙ₊₁=1.01Bₙ−120.",
+        "B₅≈1279.70، B₆≈1172.49 درهم.",
+        "I=B₆−1800+6×120≈92.49 درهم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=4x+(3) وx₀=7، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "31، 127، 511",
+      "steps": [
+        "قيمة البدء x₀=7؛ نطبق f ثلاث مرات.",
+        "x_1=f(7)=(0)(7)²+(4)(7)+(3)=31.",
+        "x_2=f(31)=(0)(31)²+(4)(31)+(3)=127.",
+        "x_3=f(127)=(0)(127)²+(4)(127)+(3)=511."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=-5x+(3) وx₀=4، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "-17، 88، -437",
+      "steps": [
+        "قيمة البدء x₀=4؛ نطبق f ثلاث مرات.",
+        "x_1=f(4)=(0)(4)²+(-5)(4)+(3)=-17.",
+        "x_2=f(-17)=(0)(-17)²+(-5)(-17)+(3)=88.",
+        "x_3=f(88)=(0)(88)²+(-5)(88)+(3)=-437."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=7x+(2) وx₀=-3، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "-19، -131، -915",
+      "steps": [
+        "قيمة البدء x₀=-3؛ نطبق f ثلاث مرات.",
+        "x_1=f(-3)=(0)(-3)²+(7)(-3)+(2)=-19.",
+        "x_2=f(-19)=(0)(-19)²+(7)(-19)+(2)=-131.",
+        "x_3=f(-131)=(0)(-131)²+(7)(-131)+(2)=-915."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=6x+(-5) وx₀=-5، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "-35، -215، -1295",
+      "steps": [
+        "قيمة البدء x₀=-5؛ نطبق f ثلاث مرات.",
+        "x_1=f(-5)=(0)(-5)²+(6)(-5)+(-5)=-35.",
+        "x_2=f(-35)=(0)(-35)²+(6)(-35)+(-5)=-215.",
+        "x_3=f(-215)=(0)(-215)²+(6)(-215)+(-5)=-1295."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=9 وaₙ₊₁=(4)aₙ+(2)+(0)n، n≥1، جد أول 5 حدود.",
+      "answer": "9، 38، 154، 618، 2474",
+      "steps": [
+        "a₁=9؛ نعوض الرتبة والحد السابق.",
+        "a_2=(4)(9)+(2)+(0)×1=38.",
+        "a_3=(4)(38)+(2)+(0)×2=154.",
+        "a_4=(4)(154)+(2)+(0)×3=618.",
+        "a_5=(4)(618)+(2)+(0)×4=2474."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=-8 وaₙ₊₁=(2)aₙ+(7)+(0)n، n≥1، جد أول 5 حدود.",
+      "answer": "-8، -9، -11، -15، -23",
+      "steps": [
+        "a₁=-8؛ نعوض الرتبة والحد السابق.",
+        "a_2=(2)(-8)+(7)+(0)×1=-9.",
+        "a_3=(2)(-9)+(7)+(0)×2=-11.",
+        "a_4=(2)(-11)+(7)+(0)×3=-15.",
+        "a_5=(2)(-15)+(7)+(0)×4=-23."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=10 وaₙ₊₁=(1)aₙ+(0)+(1)n، n≥1، جد أول 5 حدود.",
+      "answer": "10، 11، 13، 16، 20",
+      "steps": [
+        "a₁=10؛ نعوض الرتبة والحد السابق.",
+        "a_2=(1)(10)+(0)+(1)×1=11.",
+        "a_3=(1)(11)+(0)+(1)×2=13.",
+        "a_4=(1)(13)+(0)+(1)×3=16.",
+        "a_5=(1)(16)+(0)+(1)×4=20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=-3 وaₙ₊₁=(2)aₙ+(0)+(1)n، n≥1، جد أول 5 حدود.",
+      "answer": "-3، -5، -8، -13، -22",
+      "steps": [
+        "a₁=-3؛ نعوض الرتبة والحد السابق.",
+        "a_2=(2)(-3)+(0)+(1)×1=-5.",
+        "a_3=(2)(-5)+(0)+(1)×2=-8.",
+        "a_4=(2)(-8)+(0)+(1)×3=-13.",
+        "a_5=(2)(-13)+(0)+(1)×4=-22."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=7 وaₙ₊₁=(3)aₙ+(0)+(-1)n، n≥1، جد أول 5 حدود.",
+      "answer": "7، 20، 58، 171، 509",
+      "steps": [
+        "a₁=7؛ نعوض الرتبة والحد السابق.",
+        "a_2=(3)(7)+(0)+(-1)×1=20.",
+        "a_3=(3)(20)+(0)+(-1)×2=58.",
+        "a_4=(3)(58)+(0)+(-1)×3=171.",
+        "a_5=(3)(171)+(0)+(-1)×4=509."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=-3 وaₙ₊₁=(5)aₙ+(0)+(2)n، n≥1، جد أول 5 حدود.",
+      "answer": "-3، -13، -61، -299، -1487",
+      "steps": [
+        "a₁=-3؛ نعوض الرتبة والحد السابق.",
+        "a_2=(5)(-3)+(0)+(2)×1=-13.",
+        "a_3=(5)(-13)+(0)+(2)×2=-61.",
+        "a_4=(5)(-61)+(0)+(2)×3=-299.",
+        "a_5=(5)(-299)+(0)+(2)×4=-1487."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=6، a₂=9، aₙ₊₂=(1)aₙ₊₁+(2)aₙ، جد أول خمسة حدود.",
+      "answer": "6، 9، 21، 39، 81",
+      "steps": [
+        "a₁=6 وa₂=9.",
+        "a_3=(1)(9)+(2)(6)=21.",
+        "a_4=(1)(21)+(2)(9)=39.",
+        "a_5=(1)(39)+(2)(21)=81."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.second_order_integer"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=3، a₂=5، aₙ₊₂=(-2)aₙ₊₁+(4)aₙ، جد أول خمسة حدود.",
+      "answer": "3، 5، 2، 16، -24",
+      "steps": [
+        "a₁=3 وa₂=5.",
+        "a_3=(-2)(5)+(4)(3)=2.",
+        "a_4=(-2)(2)+(4)(5)=16.",
+        "a_5=(-2)(16)+(4)(2)=-24."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.second_order_integer"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=3 وa₂=2x+(0) وaₙ=(1)aₙ₋₁+(4)aₙ₋₂، جد أول خمسة حدود.",
+      "answer": "3، 2x+(0)، 2x+(12)، 10x+(12)، 18x+(60)",
+      "steps": [
+        "a₁=3 وa₂=2x+(0).",
+        "a_3=1(2x+(0))+(4)(0x+(3))=2x+(12).",
+        "a_4=1(2x+(12))+(4)(2x+(0))=10x+(12).",
+        "a_5=1(10x+(12))+(4)(2x+(12))=18x+(60)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=4 وa₂=3x+(0) وaₙ=(4)aₙ₋₁+(-3)aₙ₋₂، جد أول خمسة حدود.",
+      "answer": "4، 3x+(0)، 12x+(-12)، 39x+(-48)، 120x+(-156)",
+      "steps": [
+        "a₁=4 وa₂=3x+(0).",
+        "a_3=4(3x+(0))+(-3)(0x+(4))=12x+(-12).",
+        "a_4=4(12x+(-12))+(-3)(3x+(0))=39x+(-48).",
+        "a_5=4(39x+(-48))+(-3)(12x+(-12))=120x+(-156)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=3 وa₂=1x+(2) وaₙ=(1)aₙ₋₁+(5)aₙ₋₂، جد أول خمسة حدود.",
+      "answer": "3، 1x+(2)، 1x+(17)، 6x+(27)، 11x+(112)",
+      "steps": [
+        "a₁=3 وa₂=1x+(2).",
+        "a_3=1(1x+(2))+(5)(0x+(3))=1x+(17).",
+        "a_4=1(1x+(17))+(5)(1x+(2))=6x+(27).",
+        "a_5=1(6x+(27))+(5)(1x+(17))=11x+(112)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=2 وa₂=1x+(0) وaₙ=(3)aₙ₋₁+(5)aₙ₋₂، جد أول خمسة حدود.",
+      "answer": "2، 1x+(0)، 3x+(10)، 14x+(30)، 57x+(140)",
+      "steps": [
+        "a₁=2 وa₂=1x+(0).",
+        "a_3=3(1x+(0))+(5)(0x+(2))=3x+(10).",
+        "a_4=3(3x+(10))+(5)(1x+(0))=14x+(30).",
+        "a_5=3(14x+(30))+(5)(3x+(10))=57x+(140)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 18، 12، 9، 15/2، 27/4…",
+      "answer": "a₁=18؛ aₙ₊₁=(1/2)aₙ+(3).",
+      "steps": [
+        "a₁=18؛ الفرقان الأولان -6 و-3.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=-3/(-6)=1/2 وb=12−(1/2)(18)=3.",
+        "aₙ₊₁=(1/2)aₙ+(3)؛ تولد الحدود 18، 12، 9، 15/2، 27/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 30، 25/2، 65/8، 225/32، 865/128…",
+      "answer": "a₁=30؛ aₙ₊₁=(1/4)aₙ+(5).",
+      "steps": [
+        "a₁=30؛ الفرقان الأولان -35/2 و-35/8.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=-35/8/(-35/2)=1/4 وb=25/2−(1/4)(30)=5.",
+        "aₙ₊₁=(1/4)aₙ+(5)؛ تولد الحدود 30، 25/2، 65/8، 225/32، 865/128."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 10، 38، 150، 598، 2390…",
+      "answer": "a₁=10؛ aₙ₊₁=(4)aₙ+(-2).",
+      "steps": [
+        "a₁=10؛ الفرقان الأولان 28 و112.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=112/(28)=4 وb=38−(4)(10)=-2.",
+        "aₙ₊₁=(4)aₙ+(-2)؛ تولد الحدود 10، 38، 150، 598، 2390."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 360، 97، 125/4، 237/16، 685/64…",
+      "answer": "a₁=360؛ aₙ₊₁=(1/4)aₙ+(7).",
+      "steps": [
+        "a₁=360؛ الفرقان الأولان -263 و-263/4.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=-263/4/(-263)=1/4 وb=97−(1/4)(360)=7.",
+        "aₙ₊₁=(1/4)aₙ+(7)؛ تولد الحدود 360، 97، 125/4، 237/16، 685/64."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 300، 102، 36، 14، 20/3…",
+      "answer": "a₁=300؛ aₙ₊₁=(1/3)aₙ+(2).",
+      "steps": [
+        "a₁=300؛ الفرقان الأولان -198 و-66.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=-66/(-198)=1/3 وb=102−(1/3)(300)=2.",
+        "aₙ₊₁=(1/3)aₙ+(2)؛ تولد الحدود 300، 102، 36، 14، 20/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للمتتالية 70، 110، 190، 350، 670…",
+      "answer": "a₁=70؛ aₙ₊₁=(2)aₙ+(-30).",
+      "steps": [
+        "a₁=70؛ الفرقان الأولان 40 و80.",
+        "نختار قاعدة خطية aₙ₊₁=raₙ+b، فنحسب r=80/(40)=2 وb=110−(2)(70)=-30.",
+        "aₙ₊₁=(2)aₙ+(-30)؛ تولد الحدود 70، 110، 190، 350، 670."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية ممكنة للمتتالية 3، 7، 47، 2207…",
+      "answer": "a₁=3؛ aₙ₊₁=aₙ²+(-2)",
+      "steps": [
+        "3²−2=7.",
+        "7²−2=47، ثم 47²−2=2207.",
+        "قاعدة ممكنة a₁=3، aₙ₊₁=aₙ²−2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية ممكنة للمتتالية 2، 5، 26، 677…",
+      "answer": "a₁=2؛ aₙ₊₁=aₙ²+(1)",
+      "steps": [
+        "2²+1=5.",
+        "5²+1=26، ثم 26²+1=677.",
+        "قاعدة ممكنة a₁=2، aₙ₊₁=aₙ²+1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32a",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نموذج ادخار يبدأ من صفر ويضاف 18000 درهم في نهاية كل عام بعد نمو الرصيد السابق 6%. اكتب التكرارية.",
+      "answer": "B₀=0؛ Bₙ₊₁=1.06Bₙ+18000",
+      "steps": [
+        "B₀=0.",
+        "ينمو الرصيد السابق بنسبة 6% فيصبح 1.06Bₙ.",
+        "يضاف الإيداع آخر العام: Bₙ₊₁=1.06Bₙ+18000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32b",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نموذج رصيد يبدأ بـ0 درهم عند الزمن صفر، يتغير كل فترة وفق Bₖ₊₁=(53/50)Bₖ+(18000). جد الأرصدة بعد الفترات 1 إلى 8.",
+      "answer": "18000.00؛ 37080.00؛ 57304.80؛ 78743.09؛ 101467.67؛ 125555.73؛ 151089.08؛ 178154.42 درهم",
+      "steps": [
+        "B₀=0؛ Bₖ₊₁=(53/50)Bₖ+(18000)، دون تقريب وسيط.",
+        "B_1=(53/50)×(0)+(18000)=18000≈18000.00.",
+        "B_2=(53/50)×(18000)+(18000)=37080≈37080.00.",
+        "B_3=(53/50)×(37080)+(18000)=286524/5≈57304.80.",
+        "B_4=(53/50)×(286524/5)+(18000)=9842886/125≈78743.09.",
+        "B_5=(53/50)×(9842886/125)+(18000)=317086479/3125≈101467.67.",
+        "B_6=(53/50)×(317086479/3125)+(18000)=19618083387/156250≈125555.73.",
+        "B_7=(53/50)×(19618083387/156250)+(18000)=1180383419511/7812500≈151089.08.",
+        "B_8=(53/50)×(1180383419511/7812500)+(18000)=69591571234083/390625000≈178154.42."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=10x+(7) وx₀=3، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "37، 377، 3777",
+      "steps": [
+        "قيمة البدء x₀=3؛ نطبق f ثلاث مرات.",
+        "x_1=f(3)=(0)(3)²+(10)(3)+(7)=37.",
+        "x_2=f(37)=(0)(37)²+(10)(37)+(7)=377.",
+        "x_3=f(377)=(0)(377)²+(10)(377)+(7)=3777."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=-8x+(2) وx₀=-5، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "42، -334، 2674",
+      "steps": [
+        "قيمة البدء x₀=-5؛ نطبق f ثلاث مرات.",
+        "x_1=f(-5)=(0)(-5)²+(-8)(-5)+(2)=42.",
+        "x_2=f(42)=(0)(42)²+(-8)(42)+(2)=-334.",
+        "x_3=f(-334)=(0)(-334)²+(-8)(-334)+(2)=2674."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=-7x+(4) وx₀=7، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "-45، 319، -2229",
+      "steps": [
+        "قيمة البدء x₀=7؛ نطبق f ثلاث مرات.",
+        "x_1=f(7)=(0)(7)²+(-7)(7)+(4)=-45.",
+        "x_2=f(-45)=(0)(-45)²+(-7)(-45)+(4)=319.",
+        "x_3=f(319)=(0)(319)²+(-7)(319)+(4)=-2229."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=9x+(2) وx₀=-3، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "-25، -223، -2005",
+      "steps": [
+        "قيمة البدء x₀=-3؛ نطبق f ثلاث مرات.",
+        "x_1=f(-3)=(0)(-3)²+(9)(-3)+(2)=-25.",
+        "x_2=f(-25)=(0)(-25)²+(9)(-25)+(2)=-223.",
+        "x_3=f(-223)=(0)(-223)²+(9)(-223)+(2)=-2005."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=(-2)x²+(0)x+(7) وx₀=2، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "-1، 5، -43",
+      "steps": [
+        "قيمة البدء x₀=2؛ نطبق f ثلاث مرات.",
+        "x_1=f(2)=(-2)(2)²+(0)(2)+(7)=-1.",
+        "x_2=f(-1)=(-2)(-1)²+(0)(-1)+(7)=5.",
+        "x_3=f(5)=(-2)(5)²+(0)(5)+(7)=-43."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=(3)x²+(0)x+(4) وx₀=-2، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "16، 772، 1787956",
+      "steps": [
+        "قيمة البدء x₀=-2؛ نطبق f ثلاث مرات.",
+        "x_1=f(-2)=(3)(-2)²+(0)(-2)+(4)=16.",
+        "x_2=f(16)=(3)(16)²+(0)(16)+(4)=772.",
+        "x_3=f(772)=(3)(772)²+(0)(772)+(4)=1787956."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=(2)x²+(-4)x+(1) وx₀=5، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "31، 1799، 6465607",
+      "steps": [
+        "قيمة البدء x₀=5؛ نطبق f ثلاث مرات.",
+        "x_1=f(5)=(2)(5)²+(-4)(5)+(1)=31.",
+        "x_2=f(31)=(2)(31)²+(-4)(31)+(1)=1799.",
+        "x_3=f(1799)=(2)(1799)²+(-4)(1799)+(1)=6465607."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=(-1/4)x²+(1)x+(5) وx₀=6، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "2، 6، 2",
+      "steps": [
+        "قيمة البدء x₀=6؛ نطبق f ثلاث مرات.",
+        "x_1=f(6)=(-1/4)(6)²+(1)(6)+(5)=2.",
+        "x_2=f(2)=(-1/4)(2)²+(1)(2)+(5)=6.",
+        "x_3=f(6)=(-1/4)(6)²+(1)(6)+(5)=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=(1)x²+(2)x+(2) وx₀=1/2، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "13/4، 305/16، 103297/256",
+      "steps": [
+        "قيمة البدء x₀=1/2؛ نطبق f ثلاث مرات.",
+        "x_1=f(1/2)=(1)(1/2)²+(2)(1/2)+(2)=13/4.",
+        "x_2=f(13/4)=(1)(13/4)²+(2)(13/4)+(2)=305/16.",
+        "x_3=f(305/16)=(1)(305/16)²+(2)(305/16)+(2)=103297/256."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=(2)x²+(1)x+(2) وx₀=-1/2، جد x₁ إلى x3 حيث xₖ₊₁=f(xₖ).",
+      "answer": "2، 12، 302",
+      "steps": [
+        "قيمة البدء x₀=-1/2؛ نطبق f ثلاث مرات.",
+        "x_1=f(-1/2)=(2)(-1/2)²+(1)(-1/2)+(2)=2.",
+        "x_2=f(2)=(2)(2)²+(1)(2)+(2)=12.",
+        "x_3=f(12)=(2)(12)²+(1)(12)+(2)=302."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43a",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نمط المثلثات الموضح، تبدأ بمثلث واحد ويحل محل كل مثلث ثلاثة أصغر. اكتب التكرارية.",
+      "answer": "a₁=1؛ aₙ₊₁=3aₙ",
+      "steps": [
+        "الشكل الأول يحتوي مثلثاً واحداً a₁=1.",
+        "يستبدل كل مثلث بثلاثة، فيكون عامل الانتقال 3.",
+        "aₙ₊₁=3aₙ؛ الحدود الأولى 1،3،9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l03.geometric_nth_term"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43b",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "كم مثلثاً ملوناً في الشكل السابع من النمط السابق؟",
+      "answer": "729",
+      "steps": [
+        "a₁=1 والنسبة 3.",
+        "للوصول إلى الشكل السابع نكرر الضرب ست مرات.",
+        "a₇=1×3⁶=729."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u17.l03.geometric_nth_term"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "في نموذج رصيد يبدأ بـ8000 درهم عند الزمن صفر، يتغير كل فترة وفق Bₖ₊₁=(201/200)Bₖ+(-180). جد الأرصدة بعد الفترات 1 إلى 8.",
+      "answer": "7860.00؛ 7719.30؛ 7577.90؛ 7435.79؛ 7292.96؛ 7149.43؛ 7005.18؛ 6860.20 درهم",
+      "steps": [
+        "B₀=8000؛ Bₖ₊₁=(201/200)Bₖ+(-180)، دون تقريب وسيط.",
+        "B_1=(201/200)×(8000)+(-180)=7860≈7860.00.",
+        "B_2=(201/200)×(7860)+(-180)=77193/10≈7719.30.",
+        "B_3=(201/200)×(77193/10)+(-180)=15155793/2000≈7577.90.",
+        "B_4=(201/200)×(15155793/2000)+(-180)=2974314393/400000≈7435.79.",
+        "B_5=(201/200)×(2974314393/400000)+(-180)=583437192993/80000000≈7292.96.",
+        "B_6=(201/200)×(583437192993/80000000)+(-180)=114390875791593/16000000000≈7149.43.",
+        "B_7=(201/200)×(114390875791593/16000000000)+(-180)=22416566034110193/3200000000000≈7005.18.",
+        "B_8=(201/200)×(22416566034110193/3200000000000)+(-180)=4390529772856148793/640000000000000≈6860.20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "بحيرة فيها 10000 سمكة؛ في النموذج يبقى 25% كل عام ثم تضاف 6000 سمكة. هل يقترب العدد من قيمة؟",
+      "answer": "نعم؛ يقترب العدد من 8000 سمكة.",
+      "steps": [
+        "القانون Bₙ₊₁=0.25Bₙ+6000، B₀=10000.",
+        "القيمة الثابتة L=0.25L+6000، ومنه L=8000.",
+        "Bₙ−8000=2000(0.25)^n→0؛ يقترب العدد من 8000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46a",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "مثلث طول ضلعه n وحدات مقسم إلى مثلثات صغيرة متطابقة؛ جد عدد الوحدات للستة أشكال الأولى.",
+      "answer": "1،4،9،16،25،36",
+      "steps": [
+        "عدد الوحدات في الصفوف 1،3،5،…،2n−1.",
+        "مجموع أول n أعداد فردية يساوي n².",
+        "عند n=1…6 نحصل على 1،4،9،16،25،36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46b",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب صيغة تكرارية للنمط السابق.",
+      "answer": "a₁=1؛ aₙ₊₁=aₙ+2n+1",
+      "steps": [
+        "aₙ=n²؛ a₁=1.",
+        "فرق الشكل التالي عن الحالي (n+1)²−n²=2n+1.",
+        "إذن aₙ₊₁=aₙ+2n+1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "كم وحدة في الشكل الحادي عشر؟",
+      "answer": "121",
+      "steps": [
+        "عدد الوحدات في الشكل n هو n².",
+        "نعوض n=11 فنحصل على 11×11.",
+        "عدد الوحدات 121."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47a",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "في ورقة بيانات أدخل x₀=16000 ثم الصيغة =0.4*A1+3600 في A2. ما x₁؟",
+      "answer": "10000",
+      "steps": [
+        "A1 يحتوي قيمة البدء x₀=16000.",
+        "الصيغة في A2 تضرب السابق في 0.4 وتضيف 3600.",
+        "x₁=6400+3600=10000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47b",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "انسخ الصيغة للأسفل حتى A70. إلى أي قيمة تتجه النتائج؟",
+      "answer": "6000",
+      "steps": [
+        "L=0.4L+3600؛ إذن 0.6L=3600.",
+        "L=6000، والفرق xₙ−L=(0.4)^n(16000−6000).",
+        "لأن مقدار النسبة أقل من 1 يزول الفرق، فتتجه القيم إلى 6000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47c",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "كيف تساعد ورقة البيانات في تحليل التكرار؟",
+      "answer": "تطبق القاعدة تلقائياً على الصف السابق وتعرض الجدول والرسم؛ لا تثبت التقارب وحدها.",
+      "steps": [
+        "نضع قيمة البدء في A1 والعلاقة =0.4*A1+3600 في A2.",
+        "عند النسخ يصبح المرجع A2 ثم A3 وهكذا، فتظهر القيم المتتابعة ويمكن رسمها.",
+        "للبرهان نحسب L=6000 ونثبت أن الفرق يضرب في 0.4؛ الرسم وحده لا يثبت النهاية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "في لعبة افتراضية، طاقة خصم تبدأ 100 نقطة؛ كل دورة تزيد 10% ثم تنقص 15 نقطة. هل تصل الطاقة إلى الصفر في النموذج؟",
+      "answer": "نعم، في الدورة 12؛ نوقف النموذج عند الصفر.",
+      "steps": [
+        "قبل التوقف x₀=100، xₙ₊₁=1.1xₙ−15؛ القيمة الثابتة 150.",
+        "xₙ−150=−50(1.1)^n؛ بلوغ الصفر أو تجاوزه يتطلب (1.1)^n≥3.",
+        "1.1^11≈2.853 و1.1^12≈3.138؛ نوقف النموذج عند الصفر في الدورة 12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "لدالة f(x)=4x−3 وx₀=3، هل أول ثلاث إعادات 3،9،33؟",
+      "answer": "لا؛ 9،33،129",
+      "steps": [
+        "x₀=3 هي قيمة البدء وليست إعادة.",
+        "x₁=4×3−3=9، x₂=4×9−3=33.",
+        "x₃=4×33−3=129؛ الإعادات الثلاث 9،33،129."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "أوجد تكرارية ممكنة لـ 4،18،76،310،… من الشكل aₙ₊₁=4aₙ+cn.",
+      "answer": "a₁=4؛ c=2؛ aₙ₊₁=4aₙ+2n",
+      "steps": [
+        "من a₁=4 وa₂=18 نحصل على 18=4×4+c، أي c=2.",
+        "عند n=2: 4×18+2×2=76.",
+        "عند n=3: 4×76+2×3=310؛ القاعدة aₙ₊₁=4aₙ+2n."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "هل تساوي أول ثلاثة حدود يمنع أن تكون المتتالية تكرارية؟",
+      "answer": "لا؛ مثال a₁=5 وaₙ₊₁=aₙ.",
+      "steps": [
+        "التكرارية تحدد كيفية إنتاج الحد التالي من السابق.",
+        "مثلاً a₁=5 والعلاقة aₙ₊₁=aₙ تعطي a₂=5 وa₃=5.",
+        "تساوي الحدود لا يمنع التكرارية؛ بل القاعدة تولد متتالية ثابتة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب دالة وقيمة بدء تكون أول ثلاث إعادات لها 7،15،31.",
+      "answer": "f(x)=2x+1؛ x₀=3",
+      "steps": [
+        "نختار x₀=3 وf(x)=2x+1.",
+        "f(3)=7 وf(7)=15.",
+        "f(15)=31؛ تحققت الإعادات الثلاث."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "topic": "التكرار والإعادة",
+      "prompt": "متى تفضل الصيغة الصريحة على التكرارية؟",
+      "answer": "الصريحة لحساب رتبة بعيدة مباشرة؛ التكرارية حين تعتمد القاعدة على السابق أو لا تتاح صيغة مباشرة.",
+      "steps": [
+        "المتتالية 3،6،12،… لها صيغة صريحة aₙ=3×2^(n−1) وتكرارية aₙ₊₁=2aₙ.",
+        "لحساب a₁₀₀ مباشرة تكون الصريحة أسرع من المرور عبر 99 انتقالاً.",
+        "حين تعتمد القاعدة على حدود سابقة ولا نعرف صيغة مغلقة، تكون التكرارية أنسب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "ما مجموع زاوية خارجية واحدة عند كل رأس لمثلث؟",
+      "answer": "360°",
+      "steps": [
+        "الزاوية الخارجية المكملة عند كل رأس تساوي 180°−الداخلية.",
+        "مجموع ثلاث زوايا داخلية للمثلث 180°.",
+        "إذن مجموع الخارجية 3×180°−180°=360°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55a",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "نموذج ارتفاع h(t)=−5t²+50t، ما أعلى ارتفاع؟",
+      "answer": "125 m",
+      "steps": [
+        "نكمل المربع: h(t)=−5(t−5)²+125.",
+        "المربع غير سالب ومعامله سالب، فتكون أكبر قيمة عندما t=5.",
+        "h(5)=125 m."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55b",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "متى يبلغ النموذج السابق أقصى ارتفاع؟",
+      "answer": "5 s",
+      "steps": [
+        "رأس القطع المكافئ h(t)=−5t²+50t عند t=−b/(2a).",
+        "t=−50/(2×(−5))=5.",
+        "لأن a سالب فهو موضع القيمة العظمى؛ الزمن 5 s."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55c",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "متى يعود إلى ارتفاع صفر بعد البدء؟",
+      "answer": "10 s",
+      "steps": [
+        "نضع h(t)=0: −5t²+50t=0.",
+        "نحلل −5t(t−10)=0 فنحصل على t=0 أو t=10.",
+        "نستبعد لحظة البدء t=0؛ يعود إلى الصفر بعد 10 s."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "قارن y=2(x−3)²+4 وy=2(x+3)²+4.",
+      "answer": "نفس الشكل؛ الرأسان (3,4) و(−3,4).",
+      "steps": [
+        "كلا المنحنيين من الصورة y=2(x−h)²+4، ولهما معامل فتح 2.",
+        "في الأولى h=3، فرأسها (3,4)؛ وفي الثانية h=−3، فرأسها (−3,4).",
+        "الشكل والفتح متماثلان، والثاني مزاح 6 وحدات إلى اليسار بالنسبة للأول."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "حلل 9x⁴−16y².",
+      "answer": "(3x²−4y)(3x²+4y)",
+      "steps": [
+        "نكتب 9x⁴=(3x²)² و16y²=(4y)².",
+        "نستخدم فرق مربعين A²−B²=(A−B)(A+B).",
+        "التحليل (3x²−4y)(3x²+4y)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "حوّل 0.(8) إلى كسر اعتيادي.",
+      "answer": "8/9",
+      "steps": [
+        "ضع y=0.88…؛ طول الدورة 1 منازل.",
+        "نضرب في 10 ثم نطرح y؛ نحصل على 9y=8.",
+        "بالقسمة والتبسيط: y=8/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "حوّل 4.(135) إلى كسر اعتيادي.",
+      "answer": "153/37",
+      "steps": [
+        "ضع y=4.135135…؛ طول الدورة 3 منازل.",
+        "نضرب في 1000 ثم نطرح y؛ نحصل على 999y=4131.",
+        "بالقسمة والتبسيط: y=153/37."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "حوّل 7.(247) إلى كسر اعتيادي.",
+      "answer": "7240/999",
+      "steps": [
+        "ضع y=7.247247…؛ طول الدورة 3 منازل.",
+        "نضرب في 1000 ثم نطرح y؛ نحصل على 999y=7240.",
+        "بالقسمة والتبسيط: y=7240/999."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61a",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "نموذج مسافة تدريب تبدأ 3 km وتصبح 1.5 من السابق كل يوم؛ اكتب أول خمسة حدود.",
+      "answer": "3، 9/2، 27/4، 81/8، 243/16 km",
+      "steps": [
+        "a₁=3 km والنسبة 3/2.",
+        "كل حد يساوي السابق مضروباً في 3/2: a₂=9/2، a₃=27/4.",
+        "ثم a₄=81/8 وa₅=243/16 km."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61b",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "متى تتجاوز مسافة اليوم 25 km في النموذج السابق؟",
+      "answer": "اليوم 7",
+      "steps": [
+        "aₙ=3(3/2)^(n−1)، والنسبة أكبر من 1 فتزيد الحدود.",
+        "a₆=729/32≈22.78 km.",
+        "a₇=2187/64≈34.17 km؛ أول يوم يتجاوز 25 هو 7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61c",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "متى يبلغ المجموع التراكمي 100 km على الأقل؟",
+      "answer": "اليوم 8",
+      "steps": [
+        "Sₙ=3[(3/2)^n−1]/(1/2)=6[(3/2)^n−1].",
+        "S₇≈96.52 km وS₈≈147.77 km.",
+        "لأن المجاميع متزايدة، أول يوم يبلغ 100 هو 8؛ هذا نموذج رياضي فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "هل رمي عملة عادلة ومكعب مستقل حدثان مستقلان؟",
+      "answer": "نعم",
+      "steps": [
+        "نرمز لنتيجة العملة بحدث A ولنتيجة المكعب بحدث B.",
+        "في تجربة مستقلة، معرفة A لا تغير احتمال B؛ مثلاً P(B)=1/6=P(B",
+        "A).",
+        "إذن P(A∩B)=P(A)P(B)، والحدثان مستقلان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "هل اختيار الأول ثم الثاني من فريق دون إعادة مستقل؟",
+      "answer": "لا",
+      "steps": [
+        "عند اختيار الأول من فريق حجمه N يوجد N أفراد قبل الاختيار.",
+        "دون إعادة يصبح عدد المتاحين N−1، ويستحيل اختيار الفرد نفسه ثانياً.",
+        "يتغير توزيع الاختيار الثاني باختلاف الأول؛ لذلك الاختياران غير مستقلان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "وسع (1x+(5))(1x+(2)).",
+      "answer": "1x²+(7)x+(10)",
+      "steps": [
+        "نضرب الحدود الأربعة: (1x)(1x)+(1x)(2)+(5)(1x)+(5)(2).",
+        "النواتج 1x²+(2)x+(5)x+(10).",
+        "نجمع معاملي x: 2+(5)=7؛ الناتج 1x²+(7)x+(10)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "وسع (1x+(-3))(1x+(7)).",
+      "answer": "1x²+(4)x+(-21)",
+      "steps": [
+        "نضرب الحدود الأربعة: (1x)(1x)+(1x)(7)+(-3)(1x)+(-3)(7).",
+        "النواتج 1x²+(7)x+(-3)x+(-21).",
+        "نجمع معاملي x: 7+(-3)=4؛ الناتج 1x²+(4)x+(-21)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "وسع (1x+(-6))(1x+(4)).",
+      "answer": "1x²+(-2)x+(-24)",
+      "steps": [
+        "نضرب الحدود الأربعة: (1x)(1x)+(1x)(4)+(-6)(1x)+(-6)(4).",
+        "النواتج 1x²+(4)x+(-6)x+(-24).",
+        "نجمع معاملي x: 4+(-6)=-2؛ الناتج 1x²+(-2)x+(-24)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "وسع (3x+(4))(1x+(6)).",
+      "answer": "3x²+(22)x+(24)",
+      "steps": [
+        "نضرب الحدود الأربعة: (3x)(1x)+(3x)(6)+(4)(1x)+(4)(6).",
+        "النواتج 3x²+(18)x+(4)x+(24).",
+        "نجمع معاملي x: 18+(4)=22؛ الناتج 3x²+(22)x+(24)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "وسع (8x+(-2))(2x+(-3)).",
+      "answer": "16x²+(-28)x+(6)",
+      "steps": [
+        "نضرب الحدود الأربعة: (8x)(2x)+(8x)(-3)+(-2)(2x)+(-2)(-3).",
+        "النواتج 16x²+(-24)x+(-4)x+(6).",
+        "نجمع معاملي x: -24+(-4)=-28؛ الناتج 16x²+(-28)x+(6)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "topic": "التكرار والإعادة",
+      "prompt": "وسع (3x+(5))(4x+(-7)).",
+      "answer": "12x²+(-1)x+(-35)",
+      "steps": [
+        "نضرب الحدود الأربعة: (3x)(4x)+(3x)(-7)+(5)(4x)+(5)(-7).",
+        "النواتج 12x²+(-21)x+(20)x+(-35).",
+        "نجمع معاملي x: -21+(20)=-1؛ الناتج 12x²+(-1)x+(-35)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "LABE",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "topic": "التكرار والإعادة",
+      "prompt": "نموذج شراء بالتقسيط: أصل 660 درهم، معدل شهري 1%، دفعة 60 درهماً في النهاية. أنشئ جدولاً لأول 6 أشهر.",
+      "answer": "606.60؛ 552.67؛ 498.19؛ 443.17؛ 387.61؛ 331.48",
+      "steps": [
+        "B₀=660؛ Bₖ₊₁=(101/100)Bₖ+(-60)، دون تقريب وسيط.",
+        "B_1=(101/100)×(660)+(-60)=3033/5≈606.60.",
+        "B_2=(101/100)×(3033/5)+(-60)=276333/500≈552.67.",
+        "B_3=(101/100)×(276333/500)+(-60)=24909633/50000≈498.19.",
+        "B_4=(101/100)×(24909633/50000)+(-60)=2215872933/5000000≈443.17.",
+        "B_5=(101/100)×(2215872933/5000000)+(-60)=193803166233/500000000≈387.61.",
+        "B_6=(101/100)×(193803166233/500000000)+(-60)=16574119789533/50000000000≈331.48."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB1",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "topic": "التكرار والإعادة",
+      "prompt": "اكتب العلاقة بين الرصيدين المتتاليين في الجدول السابق.",
+      "answer": "Bₙ₊₁=1.01Bₙ−60",
+      "steps": [
+        "B₀=660 يمثل أصل المبلغ.",
+        "النمو الشهري يضيف 0.01Bₙ فيصبح الرصيد 1.01Bₙ.",
+        "بعد طرح الدفعة 60 تصبح العلاقة Bₙ₊₁=1.01Bₙ−60."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "topic": "التكرار والإعادة",
+      "prompt": "ما النسبة المسددة من أصل القرض بعد ست دفعات وفق النموذج؟",
+      "answer": "49.78%",
+      "steps": [
+        "نكرر Bₙ₊₁=1.01Bₙ−60 ست مرات.",
+        "B₆≈331.48، والمسدد من الأصل ≈328.52.",
+        "النسبة (660−B₆)/660×100≈49.78%."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB3",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "topic": "التكرار والإعادة",
+      "prompt": "ما الرصيد النظري بعد 12 دفعة ثابتة؟ وكيف تعالج دفعة نهائية تزيد عن المتبقي؟",
+      "answer": "-17.25 درهم؛ لا يسمح برصيد دين سالب، فتخفض الدفعة الأخيرة.",
+      "steps": [
+        "نكرر Bₙ₊₁=1.01Bₙ−60 من B₀=660.",
+        "B₁₁≈42.33، B₁₂≈-17.25.",
+        "إذا تجاوزت الدفعة الرصيد بعد النمو، نخفضها إلى المستحق ونوقف الرصيد عند الصفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB4",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا أصبحت الدفعة 75 درهماً، فما أول شهر يكفي لإغلاق الدين؟",
+      "answer": "10",
+      "steps": [
+        "B₀=660، Bₙ₊₁=1.01Bₙ−75.",
+        "B_9≈19.19 موجب، B_10≈-55.62 غير موجب.",
+        "أول شهر للإغلاق 10 مع ضبط الدفعة الأخيرة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB5",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "topic": "التكرار والإعادة",
+      "prompt": "كيف تعدل جدول الأقساط إذا اختلفت الدفعة الإضافية كل شهر؟",
+      "answer": "ضع الدفعة الشهرية الفعلية في عمود منفصل واستخدم مرجع الصف الموافق في العلاقة.",
+      "steps": [
+        "نضع الدفعة المتغيرة Pₙ في عمود منفصل، ونثبت خلية المعدل بعلامتي $.",
+        "في الصف التالي نستخدم Bₙ₊₁=max(0,(1+i)Bₙ−Pₙ₊₁)، مع مرجع الدفعة في الصف الموافق.",
+        "لا تتجاوز الدفعة الفعلية الرصيد بعد النمو، ونوقف الجدول عند الصفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB6",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "topic": "التكرار والإعادة",
+      "prompt": "نموذج قرض 10000 درهم ومعدل 0.5% شهرياً وقسط 300. ما الرصيد بعد خمس دفعات؟",
+      "answer": "8737.44 درهم",
+      "steps": [
+        "B₀=10000؛ Bₖ₊₁=(201/200)Bₖ+(-300)، دون تقريب وسيط.",
+        "B_1=(201/200)×(10000)+(-300)=9750≈9750.00.",
+        "B_2=(201/200)×(9750)+(-300)=37995/4≈9498.75.",
+        "B_3=(201/200)×(37995/4)+(-300)=1479399/160≈9246.24.",
+        "B_4=(201/200)×(1479399/160)+(-300)=287759199/32000≈8992.47.",
+        "B_5=(201/200)×(287759199/32000)+(-300)=55919598999/6400000≈8737.44."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 259,
+      "printedPage": 586,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=4 وaₙ₊₁=2aₙ+3 فما a₃؟",
+      "answer": "25",
+      "steps": [
+        "a₁=4؛ القاعدة aₙ₊₁=2aₙ+3.",
+        "a₂=2×4+3=11.",
+        "a₃=2×11+3=25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l02.recursive_integer_term",
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا f(x)=3x−1 وx₀=2 فما x₂؟",
+      "answer": "14",
+      "steps": [
+        "x₀=2 وf(x)=3x−1.",
+        "x₁=f(2)=6−1=5.",
+        "x₂=f(5)=15−1=14."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.affine_iteration"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 259,
+      "printedPage": 586,
+      "topic": "التكرار والإعادة",
+      "prompt": "إذا a₁=2،a₂=3،aₙ₊₂=aₙ₊₁+aₙ، فما a₄؟",
+      "answer": "8",
+      "steps": [
+        "a₁=2 وa₂=3.",
+        "a₃=a₂+a₁=3+2=5.",
+        "a₄=a₃+a₂=5+3=8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l06.second_order_integer"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 259,
+      "printedPage": 586,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 259,
+      "printedPage": 586,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "item": "E2c",
+      "group": "E2c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 260,
+      "printedPage": 587,
+      "item": "G2C",
+      "group": "G2C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 261,
+      "printedPage": 588,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q7a",
+      "group": "Q7a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q7b",
+      "group": "Q7b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q7c",
+      "group": "Q7c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q32a",
+      "group": "Q32a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q32b",
+      "group": "Q32b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 262,
+      "printedPage": 589,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q43a",
+      "group": "Q43a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q43b",
+      "group": "Q43b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q46a",
+      "group": "Q46a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q46b",
+      "group": "Q46b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q46c",
+      "group": "Q46c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q47a",
+      "group": "Q47a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q47b",
+      "group": "Q47b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q47c",
+      "group": "Q47c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 263,
+      "printedPage": 590,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q55a",
+      "group": "Q55a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q55b",
+      "group": "Q55b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q55c",
+      "group": "Q55c",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q61a",
+      "group": "Q61a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q61b",
+      "group": "Q61b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q61c",
+      "group": "Q61c",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 264,
+      "printedPage": 591,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "item": "LABE",
+      "group": "LABE",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "item": "LAB1",
+      "group": "LAB1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "item": "LAB2",
+      "group": "LAB2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "item": "LAB3",
+      "group": "LAB3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "item": "LAB4",
+      "group": "LAB4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "item": "LAB5",
+      "group": "LAB5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 265,
+      "printedPage": 592,
+      "item": "LAB6",
+      "group": "LAB6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 259,
+      "printedPage": 586,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 261,
+      "printedPage": 588,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 259,
+      "printedPage": 586,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "Q43 — الشكل 1",
+      "expected": "تقسيم مثلث إلى ثلاثة مثلثات ركنية متشابهة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "Q43 — الشكل 2",
+      "expected": "تقسيم مثلث إلى ثلاثة مثلثات ركنية متشابهة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "Q43 — الشكل 3",
+      "expected": "تقسيم مثلث إلى ثلاثة مثلثات ركنية متشابهة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "Q46 — الشكل 1",
+      "expected": "مثلث مقسم إلى n صفوف من الوحدات المثلثة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q46 — الشكل 2",
+      "expected": "مثلث مقسم إلى n صفوف من الوحدات المثلثة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q46 — الشكل 3",
+      "expected": "مثلث مقسم إلى n صفوف من الوحدات المثلثة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q47",
+      "expected": "قيم الإعادة عند عدد صحيح من الخطوات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-106-M2-259-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 259,
+        "printedPage": 586
+      },
+      "expectedMathematics": "المتتاليات الخاصة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-106-M2-260-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 260,
+        "printedPage": 587
+      },
+      "expectedMathematics": "الصيغة الصريحة والتكرارية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-106-M2-259-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 259,
+        "printedPage": 586
+      },
+      "expectedMathematics": "حساب الحدود",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-106-M2-261-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 261,
+        "printedPage": 588
+      },
+      "expectedMathematics": "الإعادة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-106-M2-261-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 261,
+        "printedPage": 588
+      },
+      "expectedMathematics": "النمو والرصيد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-106-M2-263-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 263,
+        "printedPage": 590
+      },
+      "expectedMathematics": "القيمة الثابتة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-106-M2-265-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 265,
+        "printedPage": 592
+      },
+      "expectedMathematics": "ورقة البيانات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:9-6 (ص PDF 259)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF259, direct visual review PDF259–264."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "5c826395bfa2a8760eecc06c4b132195b2d4912cc71d0f7a789f2421c0ee6960",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

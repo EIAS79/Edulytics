@@ -1,0 +1,25 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:03",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialGraphsTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "all-new-families",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialGraphsTests.cs",
+      "detail": "All fourteen extensions, mode sweep, valid/invalid submissions and route resolution."
+    },
+    {
+      "id": "root-and-regression-identity",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialGraphsTests.cs",
+      "detail": "Reject omitted or changed root/least-squares coefficients; independently verify exact synthetic divisions and normal equations."
+    },
+    {
+      "id": "graph-estimate-boundary",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialGraphsTests.cs",
+      "detail": "All modes; valid noninteger roots rounded to 0.01, invalid, missing, and incorrect bracket or root slots rejected. Written only."
+    }
+  ],
+  "remaining": []
+}

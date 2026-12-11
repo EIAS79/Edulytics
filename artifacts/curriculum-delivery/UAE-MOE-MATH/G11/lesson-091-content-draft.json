@@ -1,0 +1,5047 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 93,
+      "count": 8,
+      "printedStart": 420,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-091",
+  "title": "المتجهات في المستوى الإحداثي",
+  "sections": [
+    {
+      "title": "الصورة المركبة",
+      "explanation": "يمثل المتجه في المستوى الإحداثي بزوج مرتب من مركبتين؛ نقطة نهاية متجه الوضع القياسي هي المركبتان. المتجهات المتكافئة لها المركبتان نفسيهما.",
+      "example": "A=(−2,1)، B=(3,4) ⇒ AB=(5,3)."
+    },
+    {
+      "title": "المقدار",
+      "explanation": "المقدار هو طول المتجه، ويمكن حسابه بفيثاغورس أو بصيغة المسافة من نقطة البداية للنهاية.",
+      "example": "v=(3,−4) ⇒ |v|=5."
+    },
+    {
+      "title": "العمليات",
+      "explanation": "نجمع أو نطرح المركبات المتناظرة؛ ونضرب كل مركبة في المعامل العددي.",
+      "example": "(2,3)+(−1,4)=(1,7)."
+    },
+    {
+      "title": "متجه الوحدة",
+      "explanation": "لأي متجه غير صفري، نحصل على متجه وحدة له الاتجاه نفسه بقسمته على مقداره الموجب.",
+      "example": "v=(3,4) ⇒ u=(3/5,4/5)."
+    },
+    {
+      "title": "التوفيق الخطي",
+      "explanation": "متجها الوحدة القياسيان i=(1,0)، j=(0,1). كل متجه (a,b) يكتب a i+b j.",
+      "example": "(−3,2)=−3i+2j."
+    },
+    {
+      "title": "المقدار والاتجاه",
+      "explanation": "إذا علم المقدار والزاوية القياسية، نستخرج المركبتين بالجيب وجيب التمام؛ ونستعيد الزاوية باستعمال الربع الصحيح.",
+      "example": "v=(0,−4) ⇒ θ=270°."
+    },
+    {
+      "title": "تطبيق العمليات",
+      "explanation": "السرعات والقوى تجمع بالمركبات؛ في الملاحة السرعة الأرضية = الجوية + الرياح. في التوازن مجموع القوى صفر.",
+      "example": "(4,0)+(0,3)=(4,3)؛ المقدار 5."
+    },
+    {
+      "title": "الإزاحة والخواص",
+      "explanation": "إزاحة شكل تعني إضافة متجه إلى كل رأس. خصائص الجمع والضرب تتبع خصائص الأعداد الحقيقية في كل مركبة.",
+      "example": "(2,1)+(−3,4)=(−1,5)."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 93,
+      "printedPage": 420,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-3,1) إلى B(4,-4)، أوجد الصورة المركبة.",
+      "answer": "(7,-5)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (4، -4)−(-3، 1).",
+        "المركبات المحسوبة: (4)−(-3)=7؛ (-4)−(1)=-5، ومن ثم AB=(7، -5).",
+        "التحقق بإضافة الإزاحة إلى A: (-3، 1)+(7، -5)=(4، -4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 93,
+      "printedPage": 420,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,-5) إلى B(5,3)، أوجد الصورة المركبة.",
+      "answer": "(7,8)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (5، 3)−(-2، -5).",
+        "المركبات المحسوبة: (5)−(-2)=7؛ (3)−(-5)=8، ومن ثم AB=(7، 8).",
+        "التحقق بإضافة الإزاحة إلى A: (-2، -5)+(7، 8)=(5، 3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 93,
+      "printedPage": 420,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(1,6) إلى B(-7,-2)، أوجد الصورة المركبة.",
+      "answer": "(-8,-8)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-7، -2)−(1، 6).",
+        "المركبات المحسوبة: (-7)−(1)=-8؛ (-2)−(6)=-8، ومن ثم AB=(-8، -8).",
+        "التحقق بإضافة الإزاحة إلى A: (1، 6)+(-8، -8)=(-7، -2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-3,1) إلى B(4,-4)، أوجد المقدار.",
+      "answer": "√(74)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (4، -4)−(-3، 1).",
+        "المركبات المحسوبة: (4)−(-3)=7؛ (-4)−(1)=-5، ومن ثم AB=(7، -5).",
+        "المقدار |AB|=√((7)²+(-5)²)=√(74)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,-5) إلى B(5,3)، أوجد المقدار.",
+      "answer": "√(113)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (5، 3)−(-2، -5).",
+        "المركبات المحسوبة: (5)−(-2)=7؛ (3)−(-5)=8، ومن ثم AB=(7، 8).",
+        "المقدار |AB|=√((7)²+(8)²)=√(113)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(1,6) إلى B(-7,-2)، أوجد المقدار.",
+      "answer": "√(128)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-7، -2)−(1، 6).",
+        "المركبات المحسوبة: (-7)−(1)=-8؛ (-2)−(6)=-8، ومن ثم AB=(-8، -8).",
+        "المقدار |AB|=√((-8)²+(-8)²)=√(128)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3a",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (1)a+(1)b+(0)c.",
+      "answer": "(1,3)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (1)×(4) + (1)×(−3) + (0)×(2) = 1.",
+        "المركبة 2: (1)×(−2) + (1)×(5) + (0)×(3) = 3.",
+        "المتجه الناتج (1، 3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3b",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (0)a+(-2)b+(1)c.",
+      "answer": "(8,-7)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (0)×(4) + (-2)×(−3) + (1)×(2) = 8.",
+        "المركبة 2: (0)×(−2) + (-2)×(5) + (1)×(3) = −7.",
+        "المتجه الناتج (8، −7)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (4)a+(0)b+(1)c.",
+      "answer": "(18,-5)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (4)×(4) + (0)×(−3) + (1)×(2) = 18.",
+        "المركبة 2: (4)×(−2) + (0)×(5) + (1)×(3) = −5.",
+        "المتجه الناتج (18، −5)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (-3)a+(0)b+(0)c.",
+      "answer": "(-12,6)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (-3)×(4) + (0)×(−3) + (0)×(2) = −12.",
+        "المركبة 2: (-3)×(−2) + (0)×(5) + (0)×(3) = 6.",
+        "المتجه الناتج (−12، 6)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3C",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (2)a+(4)b+(-1)c.",
+      "answer": "(-6,13)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (2)×(4) + (4)×(−3) + (-1)×(2) = −6.",
+        "المركبة 2: (2)×(−2) + (4)×(5) + (-1)×(3) = 13.",
+        "المتجه الناتج (−6، 13)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 95,
+      "printedPage": 422,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-3,4).",
+      "answer": "(-3/(5),4/(5))",
+      "steps": [
+        "|v|=5.",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4A",
+      "physicalPage": 95,
+      "printedPage": 422,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(5,-2).",
+      "answer": "(5/(√(29)),-2/(√(29)))",
+      "steps": [
+        "|v|=√(29).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4B",
+      "physicalPage": 95,
+      "printedPage": 422,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-4,-7).",
+      "answer": "(-4/(√(65)),-7/(√(65)))",
+      "steps": [
+        "|v|=√(65).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-3,2) إلى B(5,4)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "8i+(2)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (5، 4)−(-3، 2).",
+        "المركبات المحسوبة: (5)−(-3)=8؛ (4)−(2)=2، ومن ثم AB=(8، 2).",
+        "وباستعمال متجهي الوحدة يكون AB=8i+(2)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5A",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-5,0) إلى B(2,4)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "7i+(4)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (2، 4)−(-5، 0).",
+        "المركبات المحسوبة: (2)−(-5)=7؛ (4)−(0)=4، ومن ثم AB=(7، 4).",
+        "وباستعمال متجهي الوحدة يكون AB=7i+(4)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5B",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,-7) إلى B(-6,2)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "-4i+(9)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-6، 2)−(-2، -7).",
+        "المركبات المحسوبة: (-6)−(-2)=-4؛ (2)−(-7)=9، ومن ثم AB=(-4، 9).",
+        "وباستعمال متجهي الوحدة يكون AB=-4i+(9)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E6",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 12 وزاويته القياسية 120°.",
+      "answer": "(12cos120°,12sin120°)≈(-6.000,10.392)",
+      "steps": [
+        "المقدار r=12 والزاوية القياسية θ=120°.",
+        "x=r cosθ=12cos(120°)≈−6.",
+        "y=r sinθ=12sin(120°)≈10.392304845.",
+        "المركبتان (−6، 10.392304845)؛ التحقق √(x²+y²)=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G6A",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 10 وزاويته القياسية 45°.",
+      "answer": "(10cos45°,10sin45°)≈(7.071,7.071)",
+      "steps": [
+        "المقدار r=10 والزاوية القياسية θ=45°.",
+        "x=r cosθ=10cos(45°)≈7.071067812.",
+        "y=r sinθ=10sin(45°)≈7.071067812.",
+        "المركبتان (7.071067812، 7.071067812)؛ التحقق √(x²+y²)=10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G6B",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 18 وزاويته القياسية 210°.",
+      "answer": "(18cos210°,18sin210°)≈(-15.588,-9.000)",
+      "steps": [
+        "المقدار r=18 والزاوية القياسية θ=210°.",
+        "x=r cosθ=18cos(210°)≈−15.588457268.",
+        "y=r sinθ=18sin(210°)≈−9.",
+        "المركبتان (−15.588457268، −9)؛ التحقق √(x²+y²)=18."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E7a",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (3,7) لأقرب عُشر درجة.",
+      "answer": "66.8°",
+      "steps": [
+        "مركبتا المتجه هما x=3 وy=7؛ مقداره √(3²+7²) ≈ 7.6157731059.",
+        "نستعمل atan2(7، 3) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 66.8014094864° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 66.8°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E7b",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (4,-5) لأقرب عُشر درجة.",
+      "answer": "308.7°",
+      "steps": [
+        "مركبتا المتجه هما x=4 وy=−5؛ مقداره √(4²+(−5)²) ≈ 6.4031242374.",
+        "نستعمل atan2(−5، 4) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 308.6598082541° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 308.7°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G7A",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (-5,2) لأقرب عُشر درجة.",
+      "answer": "158.2°",
+      "steps": [
+        "مركبتا المتجه هما x=−5 وy=2؛ مقداره √((−5)²+2²) ≈ 5.3851648071.",
+        "نستعمل atan2(2، −5) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 158.1985905136° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 158.2°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G7B",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (-2,-7) لأقرب عُشر درجة.",
+      "answer": "254.1°",
+      "steps": [
+        "مركبتا المتجه هما x=−2 وy=−7؛ مقداره √((−2)²+(−7)²) ≈ 7.2801098893.",
+        "نستعمل atan2(−7، −2) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 254.0546040991° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 254.1°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E8",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "عداء يتحرك للأمام بسرعة 4 م/ث ويطلق كرة بسرعة 20 م/ث بالنسبة إليه عند 40° فوق الأفقي الموجب. جد السرعة المحصلة بالنسبة للأرض ومقدارها واتجاهها.",
+      "answer": "(19.321,12.856)؛ المقدار 23.207؛ زاوية قياسية 33.639°",
+      "steps": [
+        "سرعة الكرة النسبية مركباتها (20cos40°,20sin40°)=(15.321,12.856).",
+        "أضف سرعة العداء (4,0) لتحصل على (19.321,12.856).",
+        "المقدار √(19.321²+12.856²)≈23.207 والاتجاه arctan(12.856/19.321)≈33.639°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G8",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا تحرك العداء في المثال السابق للخلف بسرعة 4 م/ث، وبقيت سرعة الكرة النسبية 20 م/ث عند 40° فوق الأفقي الموجب، فما المحصلة؟",
+      "answer": "(11.321,12.856)؛ المقدار 17.130؛ زاوية قياسية 48.633°",
+      "steps": [
+        "مركبات الكرة النسبية (20cos40°,20sin40°)≈(15.321,12.856).",
+        "أضف سرعة العداء (−4,0) لتصبح المحصلة (11.321,12.856).",
+        "المقدار ≈√(11.321²+12.856²)=17.130 والاتجاه arctan(12.856/11.321)≈48.633°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,1) إلى B(5,6)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(7,5)؛ المقدار √(74)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (5، 6)−(-2، 1).",
+        "المركبات المحسوبة: (5)−(-2)=7؛ (6)−(1)=5، ومن ثم AB=(7، 5).",
+        "المقدار |AB|=√((7)²+(5)²)=√(74)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(3,-6) إلى B(-5,8)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-8,14)؛ المقدار √(260)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-5، 8)−(3، -6).",
+        "المركبات المحسوبة: (-5)−(3)=-8؛ (8)−(-6)=14، ومن ثم AB=(-8، 14).",
+        "المقدار |AB|=√((-8)²+(14)²)=√(260)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(9,-3) إلى B(2,-6)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-7,-3)؛ المقدار √(58)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (2، -6)−(9، -3).",
+        "المركبات المحسوبة: (2)−(9)=-7؛ (-6)−(-3)=-3، ومن ثم AB=(-7، -3).",
+        "المقدار |AB|=√((-7)²+(-3)²)=√(58)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-3,6) إلى B(-8,-2)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-5,-8)؛ المقدار √(89)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-8، -2)−(-3، 6).",
+        "المركبات المحسوبة: (-8)−(-3)=-5؛ (-2)−(6)=-8، ومن ثم AB=(-5، -8).",
+        "المقدار |AB|=√((-5)²+(-8)²)=√(89)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-4,-5) إلى B(7,-1)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(11,4)؛ المقدار √(137)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (7، -1)−(-4، -5).",
+        "المركبات المحسوبة: (7)−(-4)=11؛ (-1)−(-5)=4، ومن ثم AB=(11، 4).",
+        "المقدار |AB|=√((11)²+(4)²)=√(137)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-3,5) إلى B(2,11)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(5,6)؛ المقدار √(61)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (2، 11)−(-3، 5).",
+        "المركبات المحسوبة: (2)−(-3)=5؛ (11)−(5)=6، ومن ثم AB=(5، 6).",
+        "المقدار |AB|=√((5)²+(6)²)=√(61)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(3/2,-4) إلى B(-3,5/2)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-9/2,13/2)؛ المقدار √(125/2)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-3، 5/2)−(3/2، -4).",
+        "المركبات المحسوبة: (-3)−(3/2)=-9/2؛ (5/2)−(-4)=13/2، ومن ثم AB=(-9/2، 13/2).",
+        "المقدار |AB|=√((-9/2)²+(13/2)²)=√(125/2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-16/5,19/10) إلى B(17/2,-51/10)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(117/10,-7)؛ المقدار √(18589/100)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (17/2، -51/10)−(-16/5، 19/10).",
+        "المركبات المحسوبة: (17/2)−(-16/5)=117/10؛ (-51/10)−(19/10)=-7، ومن ثم AB=(117/10، -7).",
+        "المقدار |AB|=√((117/10)²+(-7)²)=√(18589/100)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(1/3,-8) إلى B(5,3/2)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(14/3,19/2)؛ المقدار √(4033/36)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (5، 3/2)−(1/3، -8).",
+        "المركبات المحسوبة: (5)−(1/3)=14/3؛ (3/2)−(-8)=19/2، ومن ثم AB=(14/3، 19/2).",
+        "المقدار |AB|=√((14/3)²+(19/2)²)=√(4033/36)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(2/5,-3/5) إلى B(-2,6)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-12/5,33/5)؛ المقدار √(1233/25)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-2، 6)−(2/5، -3/5).",
+        "المركبات المحسوبة: (-2)−(2/5)=-12/5؛ (6)−(-3/5)=33/5، ومن ثم AB=(-12/5، 33/5).",
+        "المقدار |AB|=√((-12/5)²+(33/5)²)=√(1233/25)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (0)a+(-1)b+(4)c.",
+      "answer": "(11,7)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (0)×(4) + (-1)×(−3) + (4)×(2) = 11.",
+        "المركبة 2: (0)×(−2) + (-1)×(5) + (4)×(3) = 7.",
+        "المتجه الناتج (11، 7)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (1)a+(0)b+(2)c.",
+      "answer": "(8,4)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (1)×(4) + (0)×(−3) + (2)×(2) = 8.",
+        "المركبة 2: (1)×(−2) + (0)×(5) + (2)×(3) = 4.",
+        "المتجه الناتج (8، 4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (-5)a+(3)b+(1)c.",
+      "answer": "(-27,28)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (-5)×(4) + (3)×(−3) + (1)×(2) = −27.",
+        "المركبة 2: (-5)×(−2) + (3)×(5) + (1)×(3) = 28.",
+        "المتجه الناتج (−27، 28)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (2)a+(1)b+(-3)c.",
+      "answer": "(-1,-8)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (2)×(4) + (1)×(−3) + (-3)×(2) = −1.",
+        "المركبة 2: (2)×(−2) + (1)×(5) + (-3)×(3) = −8.",
+        "المتجه الناتج (−1، −8)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (1)a+(-2)b+(-2)c.",
+      "answer": "(6,-18)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (1)×(4) + (-2)×(−3) + (-2)×(2) = 6.",
+        "المركبة 2: (1)×(−2) + (-2)×(5) + (-2)×(3) = −18.",
+        "المتجه الناتج (6، −18)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (-4)a+(5)b+(1)c.",
+      "answer": "(-29,36)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (-4)×(4) + (5)×(−3) + (1)×(2) = −29.",
+        "المركبة 2: (-4)×(−2) + (5)×(5) + (1)×(3) = 36.",
+        "المتجه الناتج (−29، 36)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (-3)a+(4)b+(1)c.",
+      "answer": "(-22,29)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (-3)×(4) + (4)×(−3) + (1)×(2) = −22.",
+        "المركبة 2: (-3)×(−2) + (4)×(5) + (1)×(3) = 29.",
+        "المتجه الناتج (−22، 29)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (5)a+(-10)b+(6)c.",
+      "answer": "(62,-42)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (5)×(4) + (-10)×(−3) + (6)×(2) = 62.",
+        "المركبة 2: (5)×(−2) + (-10)×(5) + (6)×(3) = −42.",
+        "المتجه الناتج (62، −42)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19a",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "على طفل ينزلق تؤثر قوة احتكاك 〈−8,6〉 N وقوة عمودية 〈60,80〉 N ووزن 100 N رأسياً للأسفل. اكتب القوى في صورة مركبة.",
+      "answer": "(−8,6)، (60,80)، (0,−100) N",
+      "steps": [
+        "اختر x موجباً لليمين وy موجباً للأعلى.",
+        "الاحتكاك (−8,6) والقوة العمودية (60,80) معطاتان بمركبتيهما.",
+        "الوزن للأسفل بلا مركبة أفقية، لذا (0,−100) N."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19b",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "متجهات مركباتها (-8.000,6.000) و(60.000,80.000) و(0.000,-100.000). جد المحصلة ومقدارها واتجاهها.",
+      "answer": "(52.000,-14.000)؛ المقدار 53.852؛ زاوية قياسية 344.932°",
+      "steps": [
+        "اجمع مركبات x: −8+60+0=52.",
+        "اجمع مركبات y: 6+80−100=−14؛ المحصلة (52,−14).",
+        "المقدار √(52²+14²)≈53.852، والاتجاه 360°−arctan(14/52)≈344.932°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-2,5).",
+      "answer": "(-2/(√(29)),5/(√(29)))",
+      "steps": [
+        "|v|=√(29).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(8,-3).",
+      "answer": "(8/(√(73)),-3/(√(73)))",
+      "steps": [
+        "|v|=√(73).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-7,-4).",
+      "answer": "(-7/(√(65)),-4/(√(65)))",
+      "steps": [
+        "|v|=√(65).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(5,2).",
+      "answer": "(5/(√(29)),2/(√(29)))",
+      "steps": [
+        "|v|=√(29).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-3,8).",
+      "answer": "(-3/(√(73)),8/(√(73)))",
+      "steps": [
+        "|v|=√(73).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-1,-4).",
+      "answer": "(-1/(√(17)),-4/(√(17)))",
+      "steps": [
+        "|v|=√(17).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(2,7).",
+      "answer": "(2/(√(53)),7/(√(53)))",
+      "steps": [
+        "|v|=√(53).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(3,-4).",
+      "answer": "(3/(5),-4/(5))",
+      "steps": [
+        "|v|=5.",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(3,-2) إلى B(6,-8)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "3i+(-6)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (6، -8)−(3، -2).",
+        "المركبات المحسوبة: (6)−(3)=3؛ (-8)−(-2)=-6، ومن ثم AB=(3، -6).",
+        "وباستعمال متجهي الوحدة يكون AB=3i+(-6)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(8,-5) إلى B(-6,3)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "-14i+(8)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-6، 3)−(8، -5).",
+        "المركبات المحسوبة: (-6)−(8)=-14؛ (3)−(-5)=8، ومن ثم AB=(-14، 8).",
+        "وباستعمال متجهي الوحدة يكون AB=-14i+(8)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(2,10) إلى B(-1,-7)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "-3i+(-17)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-1، -7)−(2، 10).",
+        "المركبات المحسوبة: (-1)−(2)=-3؛ (-7)−(10)=-17، ومن ثم AB=(-3، -17).",
+        "وباستعمال متجهي الوحدة يكون AB=-3i+(-17)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(17/2,2) إلى B(0,-63/10)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "-17/2i+(-83/10)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (0، -63/10)−(17/2، 2).",
+        "المركبات المحسوبة: (0)−(17/2)=-17/2؛ (-63/10)−(2)=-83/10، ومن ثم AB=(-17/2، -83/10).",
+        "وباستعمال متجهي الوحدة يكون AB=-17/2i+(-83/10)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,-47/10) إلى B(5,-71/10)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "7i+(-12/5)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (5، -71/10)−(-2، -47/10).",
+        "المركبات المحسوبة: (5)−(-2)=7؛ (-71/10)−(-47/10)=-12/5، ومن ثم AB=(7، -12/5).",
+        "وباستعمال متجهي الوحدة يكون AB=7i+(-12/5)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-3,-5) إلى B(8,4)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "11i+(9)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (8، 4)−(-3، -5).",
+        "المركبات المحسوبة: (8)−(-3)=11؛ (4)−(-5)=9، ومن ثم AB=(11، 9).",
+        "وباستعمال متجهي الوحدة يكون AB=11i+(9)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(1/4,2) إلى B(-3,3/7)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "-13/4i+(-11/7)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-3، 3/7)−(1/4، 2).",
+        "المركبات المحسوبة: (-3)−(1/4)=-13/4؛ (3/7)−(2)=-11/7، ومن ثم AB=(-13/4، -11/7).",
+        "وباستعمال متجهي الوحدة يكون AB=-13/4i+(-11/7)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,3/2) إلى B(-2,3/2)، أوجد التوفيق الخطي لمتجهي الوحدة i,j.",
+      "answer": "0i+(0)j",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-2، 3/2)−(-2، 3/2).",
+        "المركبات المحسوبة: (-2)−(-2)=0؛ (3/2)−(3/2)=0، ومن ثم AB=(0، 0).",
+        "وباستعمال متجهي الوحدة يكون AB=0i+(0)j."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "مسار إلى المدرسة: 2 كم شمالاً ثم 3 غرباً ثم 5 شرقاً. اكتب الإزاحة النهائية كتوفيق خطي.",
+      "answer": "2i+2j كم",
+      "steps": [
+        "اختر i شرقاً وj شمالاً.",
+        "الإزاحات 2j و−3i و5i.",
+        "اجمع: (−3+5)i+2j=2i+2j كم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37a",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "قارب سرعته بالنسبة للماء 4 كم/س عمودياً على الشاطئ، والتيار 3 كم/س موازياً للشاطئ. ما سرعته بالنسبة للأرض؟",
+      "answer": "5 كم/س",
+      "steps": [
+        "اختر محوراً موازياً للشاطئ وآخر عمودياً عليه.",
+        "مركبتا السرعة الأرضية (3,4) كم/س.",
+        "مقدارها √(3²+4²)=5 كم/س."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "7 كم/س",
+        "1 كم/س"
+      ]
+    },
+    {
+      "id": "Q37b",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "في الحالة السابقة، ما الزاوية الحادة التي يصنعها المسار مع الشاطئ؟",
+      "answer": "53.130°",
+      "steps": [
+        "المركبة الموازية للشاطئ 3 والعمودية 4.",
+        "للزاوية مع الشاطئ tanθ=4/3.",
+        "θ=arctan(4/3)≈53.130°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 14 وزاويته القياسية 60°.",
+      "answer": "(14cos60°,14sin60°)≈(7.000,12.124)",
+      "steps": [
+        "المقدار r=14 والزاوية القياسية θ=60°.",
+        "x=r cosθ=14cos(60°)≈7.",
+        "y=r sinθ=14sin(60°)≈12.124355653.",
+        "المركبتان (7، 12.124355653)؛ التحقق √(x²+y²)=14."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 6 وزاويته القياسية 135°.",
+      "answer": "(6cos135°,6sin135°)≈(-4.243,4.243)",
+      "steps": [
+        "المقدار r=6 والزاوية القياسية θ=135°.",
+        "x=r cosθ=6cos(135°)≈−4.242640687.",
+        "y=r sinθ=6sin(135°)≈4.242640687.",
+        "المركبتان (−4.242640687، 4.242640687)؛ التحقق √(x²+y²)=6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 8 وزاويته القياسية 240°.",
+      "answer": "(8cos240°,8sin240°)≈(-4.000,-6.928)",
+      "steps": [
+        "المقدار r=8 والزاوية القياسية θ=240°.",
+        "x=r cosθ=8cos(240°)≈−4.",
+        "y=r sinθ=8sin(240°)≈−6.92820323.",
+        "المركبتان (−4، −6.92820323)؛ التحقق √(x²+y²)=8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 12 وزاويته القياسية 330°.",
+      "answer": "(12cos330°,12sin330°)≈(10.392,-6.000)",
+      "steps": [
+        "المقدار r=12 والزاوية القياسية θ=330°.",
+        "x=r cosθ=12cos(330°)≈10.392304845.",
+        "y=r sinθ=12sin(330°)≈−6.",
+        "المركبتان (10.392304845، −6)؛ التحقق √(x²+y²)=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 25 وزاويته القياسية 275°.",
+      "answer": "(25cos275°,25sin275°)≈(2.179,-24.905)",
+      "steps": [
+        "المقدار r=25 والزاوية القياسية θ=275°.",
+        "x=r cosθ=25cos(275°)≈2.178893569.",
+        "y=r sinθ=25sin(275°)≈−24.904867452.",
+        "المركبتان (2.178893569، −24.904867452)؛ التحقق √(x²+y²)=25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 17 وزاويته القياسية 125°.",
+      "answer": "(17cos125°,17sin125°)≈(-9.751,13.926)",
+      "steps": [
+        "المقدار r=17 والزاوية القياسية θ=125°.",
+        "x=r cosθ=17cos(125°)≈−9.750799418.",
+        "y=r sinθ=17sin(125°)≈13.925584753.",
+        "المركبتان (−9.750799418، 13.925584753)؛ التحقق √(x²+y²)=17."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (2,5) لأقرب عُشر درجة.",
+      "answer": "68.2°",
+      "steps": [
+        "مركبتا المتجه هما x=2 وy=5؛ مقداره √(2²+5²) ≈ 5.3851648071.",
+        "نستعمل atan2(5، 2) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 68.1985905136° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 68.2°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (-3,4) لأقرب عُشر درجة.",
+      "answer": "126.9°",
+      "steps": [
+        "مركبتا المتجه هما x=−3 وy=4؛ مقداره √((−3)²+4²) ≈ 5.",
+        "نستعمل atan2(4، −3) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 126.8698976458° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 126.9°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (7,-2) لأقرب عُشر درجة.",
+      "answer": "344.1°",
+      "steps": [
+        "مركبتا المتجه هما x=7 وy=−2؛ مقداره √(7²+(−2)²) ≈ 7.2801098893.",
+        "نستعمل atan2(−2، 7) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 344.0546040991° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 344.1°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (-5,-3) لأقرب عُشر درجة.",
+      "answer": "211.0°",
+      "steps": [
+        "مركبتا المتجه هما x=−5 وy=−3؛ مقداره √((−5)²+(−3)²) ≈ 5.8309518948.",
+        "نستعمل atan2(−3، −5) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 210.9637565321° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 211.0°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (-4,8) لأقرب عُشر درجة.",
+      "answer": "116.6°",
+      "steps": [
+        "مركبتا المتجه هما x=−4 وy=8؛ مقداره √((−4)²+8²) ≈ 8.94427191.",
+        "نستعمل atan2(8، −4) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 116.5650511771° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 116.6°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (6,6) لأقرب عُشر درجة.",
+      "answer": "45.0°",
+      "steps": [
+        "مركبتا المتجه هما x=6 وy=6؛ مقداره √(6²+6²) ≈ 8.4852813742.",
+        "نستعمل atan2(6، 6) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 45° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 45.0°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (-5,-4) لأقرب عُشر درجة.",
+      "answer": "218.7°",
+      "steps": [
+        "مركبتا المتجه هما x=−5 وy=−4؛ مقداره √((−5)²+(−4)²) ≈ 6.4031242374.",
+        "نستعمل atan2(−4، −5) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 218.6598082541° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 218.7°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد زاوية الاتجاه القياسية للمتجه (2,-7) لأقرب عُشر درجة.",
+      "answer": "285.9°",
+      "steps": [
+        "مركبتا المتجه هما x=2 وy=−7؛ مقداره √(2²+(−7)²) ≈ 7.2801098893.",
+        "نستعمل atan2(−7، 2) لتحديد الربع الصحيح.",
+        "بعد إضافة 360° عند الحاجة تصبح الزاوية القياسية 285.9453959009° ضمن [0°,360°).",
+        "إلى أقرب عُشر درجة: 285.9°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "تؤثر قوتان على زلاجة، إحداهما 240 N بزاوية قياسية 122° والأخرى 300 N غرباً. جد محصلة القوة ومقدارها واتجاهها.",
+      "answer": "(-427.181,203.532)؛ المقدار 473.190؛ زاوية قياسية 154.524°",
+      "steps": [
+        "القوة الأولى (240cos122°,240sin122°)≈(−127.181,203.532).",
+        "أضف (−300,0) لتصبح المحصلة (−427.181,203.532).",
+        "المقدار ≈473.190 N، والاتجاه في الربع الثاني 180°−arctan(203.532/427.181)≈154.524°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53a",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "طائرة تطير شرقاً بسرعة 500 ميل/س ورياح تتحرك نحو S59°E بسرعة 70 ميل/س. جد السرعة الأرضية.",
+      "answer": "561.161 ميل/س",
+      "steps": [
+        "اختر x شرقاً وy شمالاً؛ الرياح S59°E مركباتها (70sin59°,−70cos59°).",
+        "السرعة الأرضية (500+70sin59°,−70cos59°)≈(560.002,−36.053).",
+        "المقدار √(560.002²+36.053²)≈561.161 ميل/س."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53b",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "في الحالة السابقة، جد الاتجاه الحقيقي للسرعة الأرضية.",
+      "answer": "93.684°",
+      "steps": [
+        "المركبات الأرضية (560.002,−36.053) تقريباً، أي جنوب الشرق.",
+        "الانحراف جنوب الشرق arctan(36.053/560.002)≈3.684°.",
+        "الاتجاه الحقيقي يقاس مع عقارب الساعة من الشمال: 90°+3.684°=93.684°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "يريد طيار سرعة أرضية 450 ميل/س غرباً، والرياح تتحرك نحو 210° بسرعة 80 ميل/س. جد السرعة الجوية المطلوبة واتجاهها.",
+      "answer": "(-410.000,69.282)؛ 415.812 ميل/س؛ اتجاه حقيقي 279.591°",
+      "steps": [
+        "الرياح باتجاه حقيقي 210° تعطي (80sin210°,80cos210°)=(−40,−69.282).",
+        "اطرح الرياح من السرعة الأرضية (−450,0): الجوية (−410,69.282).",
+        "المقدار ≈415.812 ميل/س، والاتجاه الحقيقي 270°+arctan(69.282/410)≈279.591°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "هل المتجه من (2,4) إلى (5,8) والمتجه من (-4,-3) إلى (-1,1) متكافئان؟",
+      "answer": "متكافئان",
+      "steps": [
+        "متجه الأول (5−2,8−4)=(3,4).",
+        "متجه الثاني (−1−(−4),1−(−3))=(3,4).",
+        "تساوي المركبتين يثبت التكافؤ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متكافئين",
+        "لا يمكن تحديد ذلك"
+      ]
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "هل المتجه من (-3,-4) إلى (-7,1) والمتجه من (3,-2) إلى (0,3) متكافئان؟",
+      "answer": "غير متكافئين",
+      "steps": [
+        "متجه الأول (−7−(−3),1−(−4))=(−4,5).",
+        "متجه الثاني (0−3,3−(−2))=(−3,5).",
+        "المركبتان الأفقيتان مختلفتان، فلا تكافؤ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "متكافئان",
+        "لا يمكن تحديد ذلك"
+      ]
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "هل المتجه من (2,-2) إلى (1,-8) والمتجه من (9,6) إلى (8,0) متكافئان؟",
+      "answer": "متكافئان",
+      "steps": [
+        "متجه الأول (1−2,−8−(−2))=(−1,−6).",
+        "متجه الثاني (8−9,0−6)=(−1,−6).",
+        "تساوي المركبات يعني التكافؤ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "غير متكافئين",
+        "لا يمكن تحديد ذلك"
+      ]
+    },
+    {
+      "id": "Q58a",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "نهر عرضه 120 م، قارب يتجه عمودياً على الشاطئ بسرعة 2 م/ث في الماء، والتيار 1.5 م/ث مواز للشاطئ. ما السرعة الأرضية؟",
+      "answer": "2.5 م/ث",
+      "steps": [
+        "المركبة العمودية على الشاطئ 2 م/ث.",
+        "المركبة الموازية 1.5 م/ث.",
+        "السرعة الأرضية √(2²+1.5²)=2.5 م/ث."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "3.5 م/ث",
+        "0.5 م/ث"
+      ]
+    },
+    {
+      "id": "Q58b",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "في الحالة السابقة، كم ينجرف القارب على طول الشاطئ أثناء عبور النهر؟",
+      "answer": "90 م",
+      "steps": [
+        "مدة العبور تعتمد على المركبة العمودية: t=120/2=60 ثانية.",
+        "التيار الموازي للشاطئ سرعته 1.5 م/ث.",
+        "الانجراف 1.5×60=90 م."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58c",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "كم يستغرق عبور النهر مباشرة من ضفة إلى الأخرى إذا وجه القارب عكس التيار ليبقى المركب الموازي للشاطئ صفراً، وسرعته في الماء 2 م/ث؟",
+      "answer": "240/√7 ثانية≈90.711 ثانية",
+      "steps": [
+        "لإلغاء التيار يجب أن تكون المركبة الموازية للقارب −1.5 م/ث.",
+        "من مقدار السرعة 2 تكون المركبة العمودية √(2²−1.5²)=√7/2.",
+        "الزمن 120/(√7/2)=240/√7≈90.711 ثانية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59a",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "سرعة جوية 460 ميل/س باتجاه 080° وسرعة أرضية 500 ميل/س باتجاه 076°. ارسم متجهي السرعتين والرياح.",
+      "answer": "متجه الرياح = الأرضية − الجوية؛ صل طرف الجوية بطرف الأرضية بعد توحيد الذيلين.",
+      "steps": [
+        "ارسم متجه الجوية من الأصل بطول نسبي 460 واتجاه حقيقي 80°.",
+        "ارسم متجه الأرضية من الأصل بطول 500 واتجاه 76°.",
+        "من العلاقة الجوية+الرياح=الأرضية، الرياح سهم من طرف الجوية إلى طرف الأرضية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59b",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احسب مقدار واتجاه الرياح في الحالة السابقة.",
+      "answer": "52.159 ميل/س؛ 38.034°",
+      "steps": [
+        "المركبات للاتجاه الحقيقي β هي (v sinβ,v cosβ).",
+        "اطرح الجوية من الأرضية: (500sin76°−460sin80°,500cos76°−460cos80°).",
+        "المقدار بجذر مجموع مربعي المركبتين ≈52.159، والاتجاه الحقيقي arctan(x/y)≈38.034°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59c",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا زادت السرعة الجوية إلى 480 ميل/س مع ثبات اتجاهها 080° والرياح المحسوبة سابقاً، جد السرعة الأرضية.",
+      "answer": "519.953 ميل/س",
+      "steps": [
+        "متجه الرياح ثابت ويساوي (500sin76°−460sin80°,500cos76°−460cos80°).",
+        "أضف إليه الجوية الجديدة (480sin80°,480cos80°) فتكون الأرضية (500sin76°+20sin80°,500cos76°+20cos80°).",
+        "جذر مجموع مربعي المركبتين ≈519.953 ميل/س."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60a",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "نقل مثلث رؤوسه (1,−2),(1,−5),(4,−5) إلى (3,3),(3,0),(6,0). اكتب متجه الإزاحة.",
+      "answer": "(2,5)",
+      "steps": [
+        "اطرح الرأس الأول الأصلي من مقابله: (3−1,3−(−2))=(2,5).",
+        "للرأس الثاني (3−1,0−(−5))=(2,5).",
+        "للثالث (6−4,0−(−5))=(2,5)، إذن الإزاحة المشتركة (2,5)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60b",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أزح الصورة الثانية السابقة بالمتجه (−3,−6). حدد الرؤوس.",
+      "answer": "(0,−3),(0,−6),(3,−6)",
+      "steps": [
+        "أضف (−3,−6) إلى (3,3) فتحصل على (0,−3).",
+        "أضفه إلى (3,0) لتحصل على (0,−6).",
+        "أضفه إلى (6,0) لتحصل على (3,−6)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60c",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "ما متجه الإزاحة الكلي من المثلث الأول إلى الصورة النهائية؟",
+      "answer": "(−1,−1)",
+      "steps": [
+        "الإزاحة الأولى (2,5).",
+        "الإزاحة الثانية (−3,−6).",
+        "اجمع المركبات: (2−3,5−6)=(−1,−1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "متجه يبدأ من (-1,3) ومقداره √13. أعط نقطة نهاية محتملة.",
+      "answer": "(1,6)",
+      "steps": [
+        "اختر إزاحة (2,3) لأن 2²+3²=13.",
+        "أضفها إلى البداية (−1,3): (−1+2,3+3)=(1,6).",
+        "المسافة √((1+1)²+(6−3)²)=√13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "متجه يبدأ من (-2,-6) ومقداره 10. أعط نقطة نهاية محتملة.",
+      "answer": "(4,2)",
+      "steps": [
+        "اختر إزاحة (6,8) لأن 6²+8²=100.",
+        "أضفها إلى (−2,−6): (4,2).",
+        "المسافة √(6²+8²)=10 كما طلب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63a",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "كاميرا تشدها ثلاثة كابلات بقوى 1000 N عند 130°، و800 N عند 25°، و500 N عند 320° (زوايا قياسية). اكتب المركبات.",
+      "answer": "(-642.788,766.044) N؛ (725.046,338.095) N؛ (383.022,-321.394) N",
+      "steps": [
+        "قانون المركبات (F cosθ,F sinθ).",
+        "للقوة الأولى (1000cos130°,1000sin130°)≈(−642.788,766.044)، وللثانية (800cos25°,800sin25°)≈(725.046,338.095).",
+        "للثالثة (500cos320°,500sin320°)≈(383.022,−321.394) N."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63b",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احسب الصورة المركبة لمحصلة الكابلات السابقة.",
+      "answer": "(465.281,782.745) N",
+      "steps": [
+        "اجمع مركبات x دون تقريب وسيط: 1000cos130°+800cos25°+500cos320°≈465.281.",
+        "اجمع مركبات y: 1000sin130°+800sin25°+500sin320°≈782.745.",
+        "المحصلة (465.281,782.745) N."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63c",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احسب مقدار وزاوية محصلة الكابلات السابقة.",
+      "answer": "910.591 N؛ 59.272°",
+      "steps": [
+        "مركبات المحصلة تقريباً (465.281,782.745).",
+        "المقدار √(465.281²+782.745²)≈910.591 N.",
+        "المتجه في الربع الأول، والزاوية arctan(782.745/465.281)≈59.272°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "صندوق ثابت على سطح مائل بزاوية θ. كيف ترتبط قوة الاحتكاك الساكنة بمركبة الوزن الموازية للسطح في غياب قوى موازية أخرى؟",
+      "answer": "تساويها مقداراً وتعاكسها اتجاهاً: f=mg sinθ ما دام الحد الأقصى للاحتكاك يسمح.",
+      "steps": [
+        "حلل الوزن إلى مركبة موازية للسطح مقدارها mg sinθ نحو أسفل الميل.",
+        "الجسم ثابت، لذا مجموع القوى الموازية صفر.",
+        "الاحتكاك الساكن يعاكس الانزلاق المحتمل: f=mg sinθ نحو أعلى الميل بشرط ألا يتجاوز حد الاحتكاك الساكن."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا كان a وb غير صفريين ومتوازيين، ما العلاقة بينهما؟",
+      "answer": "b=ka لبعض k≠0",
+      "steps": [
+        "التوازي يعني أن المتجهين لهما اتجاه واحد أو اتجاهان متعاكسان.",
+        "لأن a غير صفري يمكن تحديد معامل مقياس k بحيث b=ka.",
+        "بما أن b غير صفري فإن k≠0، وإشارته تحدد توافق الاتجاهين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "b=a دائماً",
+        "a+b=0 دائماً"
+      ]
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "قوة سحب 150 N عند 60°، ومحصلتها 60 N عند 30°، والقوتان الأخريان أفقية لليسار ورأسية للأسفل. أوجد مقداريهما.",
+      "answer": "الأفقية 23.038 N؛ الرأسية 99.904 N",
+      "steps": [
+        "مركبات السحب (150cos60°,150sin60°)=(75,129.904) تقريباً.",
+        "مركبات المحصلة (60cos30°,60sin30°)=(51.962,30).",
+        "مقدار القوة يساراً 75−51.962=23.038 N، وللأسفل 129.904−30=99.904 N."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا ثبتت نقطة البداية A ومقدار المتجه r>0 فقط، صف المحل الهندسي لنهايته.",
+      "answer": "دائرة مركزها A ونصف قطرها r",
+      "steps": [
+        "ليكن A=(a,b) ونقطة النهاية P=(x,y).",
+        "المقدار الثابت يحقق √((x−a)²+(y−b)²)=r.",
+        "بالتربيع (x−a)²+(y−b)²=r²، وهي دائرة مركزها A ونصف قطرها r."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "مستقيم يمر بـ A",
+        "نقطة A فقط"
+      ]
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "كيف تجد الزاوية القياسية لمتجه في الربع الرابع؟",
+      "answer": "احسب الزاوية المرجعية α=arctan(|y/x|)، ثم θ=360°−α.",
+      "steps": [
+        "في الربع الرابع x>0 وy<0.",
+        "احسب الزاوية المرجعية α=arctan(|y/x|).",
+        "الزاوية القياسية الموجبة من محور x هي 360°−α."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا كانت زاوية اتجاه المتجه (x,y) تساوي (3y)° حيث 0<3y<90، فاكتب x بدلالة y.",
+      "answer": "x=y/tan((3y)°)",
+      "steps": [
+        "الزاوية الحادة (3y)° تجعل tan((3y)°)=y/x.",
+        "اضرب في x واقسم على tan((3y)°) غير الصفري.",
+        "إذن x=y/tan((3y)°)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أثبت الخاصية a+b=b+a.",
+      "answer": "(a₁+b₁,a₂+b₂)=(b₁+a₁,b₂+a₂)",
+      "steps": [
+        "اكتب a=(a₁,a₂) وb=(b₁,b₂).",
+        "a+b=(a₁+b₁,a₂+b₂).",
+        "بخاصية الإبدال للأعداد الحقيقية تساوي (b₁+a₁,b₂+a₂)=b+a."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أثبت الخاصية (a+b)+c=a+(b+c).",
+      "answer": "(a₁+b₁+c₁,a₂+b₂+c₂) نفسها على الطرفين",
+      "steps": [
+        "المركبتان في (a+b)+c هما ((a₁+b₁)+c₁,(a₂+b₂)+c₂).",
+        "بخاصية التجميع تساويان (a₁+(b₁+c₁),a₂+(b₂+c₂)).",
+        "هذه بالضبط مركبتا a+(b+c)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أثبت الخاصية k(a+b)=ka+kb.",
+      "answer": "(k(a₁+b₁),k(a₂+b₂))=(ka₁+kb₁,ka₂+kb₂)",
+      "steps": [
+        "k(a+b)=(k(a₁+b₁),k(a₂+b₂)).",
+        "وزع k على كل مركبة لتحصل على (ka₁+kb₁,ka₂+kb₂).",
+        "افصل المجموع إلى (ka₁,ka₂)+(kb₁,kb₂)=ka+kb."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أثبت الخاصية |ka|=|k||a|.",
+      "answer": "√(k²a₁²+k²a₂²)=|k|√(a₁²+a₂²)",
+      "steps": [
+        "إذا a=(a₁,a₂) فإن ka=(ka₁,ka₂).",
+        "مقداره √((ka₁)²+(ka₂)²)=√(k²(a₁²+a₂²)).",
+        "وبما أن √k²=|k| ينتج |ka|=|k||a|."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q74a",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 2 وزاويته القياسية 50°.",
+      "answer": "(2cos50°,2sin50°)≈(1.286,1.532)",
+      "steps": [
+        "المقدار r=2 والزاوية القياسية θ=50°.",
+        "x=r cosθ=2cos(50°)≈1.285575219.",
+        "y=r sinθ=2sin(50°)≈1.532088886.",
+        "المركبتان (1.285575219، 1.532088886)؛ التحقق √(x²+y²)=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74b",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد الصورة المركبة لمتجه مقداره 2 وزاويته القياسية 75°.",
+      "answer": "(2cos75°,2sin75°)≈(0.518,1.932)",
+      "steps": [
+        "المقدار r=2 والزاوية القياسية θ=75°.",
+        "x=r cosθ=2cos(75°)≈0.51763809.",
+        "y=r sinθ=2sin(75°)≈1.931851653.",
+        "المركبتان (0.51763809، 1.931851653)؛ التحقق √(x²+y²)=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احذف t من y=t²+3، x=2t−4.",
+      "answer": "y=(x+4)²/4+3",
+      "steps": [
+        "من x=2t−4 اعزل t=(x+4)/2.",
+        "عوّض في y=t²+3.",
+        "إذن y=(x+4)²/4+3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احذف t من y=t²−6، x=3t+9.",
+      "answer": "y=(x−9)²/9−6",
+      "steps": [
+        "من x=3t+9 اعزل t=(x−9)/3.",
+        "عوّض في y=t²−6.",
+        "الناتج y=(x−9)²/9−6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احذف t من y=5t، x=t²−2.",
+      "answer": "x=y²/25−2",
+      "steps": [
+        "من y=5t يكون t=y/5.",
+        "عوّض في x=t²−2.",
+        "الناتج x=y²/25−2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "قوس مكافئ رأسه الأصل وينخفض 2 قدم عند طرفيه x=±4. اكتب المعادلة.",
+      "answer": "y=−x²/8",
+      "steps": [
+        "مع الرأس عند الأصل تكون الصيغة y=ax².",
+        "النقطة (4,−2) تعطي −2=16a.",
+        "إذن a=−1/8 والمعادلة y=−x²/8، وتحقق الطرف −4 أيضاً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "حلل (5z−3)/((z−1)(z+2)) إلى كسور جزئية.",
+      "answer": "(2/3)/(z−1)+(13/3)/(z+2)",
+      "steps": [
+        "اكتب 5z−3=A(z+2)+B(z−1) بعد توحيد المقامات.",
+        "عند z=1 نحصل على 2=3A، وعند z=−2 نحصل على −13=−3B.",
+        "A=2/3 وB=13/3؛ عوّض في الكسرين مع استبعاد 1 و−2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "حلل (3x²+2x−1)/((x−1)(x+1)(x+2)).",
+      "answer": "(2/3)/(x−1)+0/(x+1)+(7/3)/(x+2)",
+      "steps": [
+        "ضع 3x²+2x−1=A(x+1)(x+2)+B(x−1)(x+2)+C(x−1)(x+1).",
+        "عند x=1: 4=6A، وعند x=−1: 0=−2B، وعند x=−2: 7=3C.",
+        "إذن A=2/3 وB=0 وC=7/3؛ مع استبعاد 1 و−1 و−2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "حلل (4−4x)/(x²−4).",
+      "answer": "−1/(x−2)−3/(x+2)",
+      "steps": [
+        "حلل المقام x²−4=(x−2)(x+2)، وضع 4−4x=A(x+2)+B(x−2).",
+        "عند x=2: −4=4A، وعند x=−2: 12=−4B.",
+        "إذن A=−1 وB=−3، والناتج −1/(x−2)−3/(x+2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أثبت sin(θ+180°)=−sinθ.",
+      "answer": "sinθcos180°+cosθsin180°=−sinθ",
+      "steps": [
+        "طبق صيغة مجموع الزاويتين sin(θ+180°)=sinθ cos180°+cosθ sin180°.",
+        "نعلم cos180°=−1 وsin180°=0.",
+        "إذن sinθ(−1)+cosθ(0)=−sinθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q83",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أثبت sin(30°+θ)+sin(30°−θ)=cosθ.",
+      "answer": "2sin30°cosθ=cosθ",
+      "steps": [
+        "وسع sin(30°+θ)=sin30°cosθ+cos30°sinθ.",
+        "وسع sin(30°−θ)=sin30°cosθ−cos30°sinθ.",
+        "بجمعهما تختفي حدود sinθ ويتبقى 2sin30°cosθ=cosθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q84",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "اكتب ln147 بدلالة ln3 وln7.",
+      "answer": "ln3+2ln7",
+      "steps": [
+        "حلل 147=3×49=3×7².",
+        "ln147=ln3+ln7².",
+        "باستخدام قاعدة القوة نحصل على ln3+2ln7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q85",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "اكتب ln(7/3).",
+      "answer": "ln7−ln3",
+      "steps": [
+        "العدد 7/3 موجب.",
+        "طبق قاعدة ln(a/b)=ln a−ln b.",
+        "إذن ln(7/3)=ln7−ln3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q86",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "اكتب ln441.",
+      "answer": "2ln3+2ln7",
+      "steps": [
+        "حلل 441=21²=(3×7)².",
+        "ln441=2ln(3×7).",
+        "وزع باستخدام قاعدة حاصل الضرب: 2ln3+2ln7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q87",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "اكتب ln(27/49).",
+      "answer": "3ln3−2ln7",
+      "steps": [
+        "27=3³ و49=7².",
+        "ln(27/49)=ln3³−ln7².",
+        "إذن 3ln3−2ln7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q88",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احسب f(2) إذا f(x)=3x⁴−2x³+5x−1.",
+      "answer": "41",
+      "steps": [
+        "عوّض x=2: 3×2⁴−2×2³+5×2−1.",
+        "احسب القوى: 3×16−2×8+10−1.",
+        "اجمع 48−16+10−1=41."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q89",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "احسب f(3) إذا f(x)=2x³−4x²+6x−8.",
+      "answer": "28",
+      "steps": [
+        "عوّض x=3: 2×3³−4×3²+6×3−8.",
+        "احسب القوى: 54−36+18−8.",
+        "الناتج 28."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q90",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "مثلث متساوي الساقين كل ساق 8 وزاوية القاعدة 30°. جد المساحة.",
+      "answer": "16√3",
+      "steps": [
+        "زاوية الرأس المحصورة بين الساقين 180°−2×30°=120°.",
+        "مساحة المثلث (1/2)×8×8×sin120°.",
+        "sin120°=√3/2، فالمساحة 16√3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q91",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "دائرة نصف قطرها 12 مقسمة إلى 8 قطاعات متساوية. مساحة قطاع؟",
+      "answer": "18π",
+      "steps": [
+        "مساحة الدائرة π×12²=144π.",
+        "كل قطاع من الثمانية المتساوية يشكل 1/8 من المساحة.",
+        "مساحة القطاع 144π/8=18π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q93",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "جد مركز ونصف قطر (x−3)²+y²−25=0.",
+      "answer": "(3,0)، 5",
+      "steps": [
+        "انقل الثابت: (x−3)²+y²=25.",
+        "قارن مع (x−h)²+(y−k)²=r²، فنجد h=3 وk=0.",
+        "r=√25=5، والمركز (3,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q92",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "عاملان يدفعان جسماً بقوتين 120 N عند 60° و180 N عند 40° مع الأفقي في الاتجاه الموجب نفسه. ما مجموع المركبتين الأفقيتين؟",
+      "answer": "197.888 N",
+      "steps": [
+        "المركبة الأفقية الأولى 120cos60°=60 N.",
+        "الثانية 180cos40°≈137.888 N.",
+        "كلاهما في الاتجاه الموجب، فالمجموع ≈197.888 N."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RV4",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "هل مقدار متجه من (−1,2) إلى (2,−2) هو (3,−4)؟",
+      "answer": "لا؛ هذه مركباته، ومقداره 5.",
+      "steps": [
+        "اطرح إحداثيات البداية من النهاية: (2−(−1),−2−2)=(3,−4).",
+        "هذه مركبات وليست مقداراً عددياً.",
+        "المقدار √(3²+(−4)²)=5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم، المقدار زوج مرتب",
+        "المقدار −5"
+      ]
+    },
+    {
+      "id": "RV10",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "لمتجه غير صفري v، اختر متجه الوحدة الذي له اتجاهه.",
+      "answer": "v/|v|",
+      "steps": [
+        "بما أن v غير صفري فإن |v|>0.",
+        "اقسم المتجه على مقداره: u=v/|v|.",
+        "مقدار u=|v|/|v|=1 ومعامل القياس موجب، فيحفظ الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "|v|v",
+        "−v/|v|"
+      ]
+    },
+    {
+      "id": "RE2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(2,-3) إلى B(5,1)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(3,4)؛ المقدار 5",
+      "steps": [
+        "AB=(5−2,1−(−3))=(3,4).",
+        "المقدار √(3²+4²)=√25.",
+        "الناتج 5، والصورة المركبة (3,4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R19",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,3) إلى B(4,5)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(6,2)؛ المقدار √(40)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (4، 5)−(-2، 3).",
+        "المركبات المحسوبة: (4)−(-2)=6؛ (5)−(3)=2، ومن ثم AB=(6، 2).",
+        "المقدار |AB|=√((6)²+(2)²)=√(40)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R20",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(6,-1) إلى B(-8,5)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-14,6)؛ المقدار √(232)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-8، 5)−(6، -1).",
+        "المركبات المحسوبة: (-8)−(6)=-14؛ (5)−(-1)=6، ومن ثم AB=(-14، 6).",
+        "المقدار |AB|=√((-14)²+(6)²)=√(232)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R21",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-7,-3) إلى B(5,2)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(12,5)؛ المقدار 13",
+      "steps": [
+        "AB=(5−(−7),2−(−3))=(12,5).",
+        "المقدار √(12²+5²)=√169.",
+        "الناتج 13، والصورة المركبة (12,5)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R22",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(1,-9) إلى B(2,-4)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(1,5)؛ المقدار √(26)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (2، -4)−(1، -9).",
+        "المركبات المحسوبة: (2)−(1)=1؛ (-4)−(-9)=5، ومن ثم AB=(1، 5).",
+        "المقدار |AB|=√((1)²+(5)²)=√(26)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R23",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (-1)a+(2)b+(0)c.",
+      "answer": "(-10,12)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (-1)×(4) + (2)×(−3) + (0)×(2) = −10.",
+        "المركبة 2: (-1)×(−2) + (2)×(5) + (0)×(3) = 12.",
+        "المتجه الناتج (−10، 12)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R24",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (1)a+(0)b+(2)c.",
+      "answer": "(8,4)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (1)×(4) + (0)×(−3) + (2)×(2) = 8.",
+        "المركبة 2: (1)×(−2) + (0)×(5) + (2)×(3) = 4.",
+        "المتجه الناتج (8، 4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R25",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (-3)a+(1)b+(1)c.",
+      "answer": "(-13,14)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (-3)×(4) + (1)×(−3) + (1)×(2) = −13.",
+        "المركبة 2: (-3)×(−2) + (1)×(5) + (1)×(3) = 14.",
+        "المتجه الناتج (−13، 14)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R26",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (2)a+(-3)b+(1)c.",
+      "answer": "(19,-16)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (2)×(4) + (-3)×(−3) + (1)×(2) = 19.",
+        "المركبة 2: (2)×(−2) + (-3)×(5) + (1)×(3) = −16.",
+        "المتجه الناتج (19، −16)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R27",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-6,2).",
+      "answer": "(-6/(√(40)),2/(√(40)))",
+      "steps": [
+        "|v|=√(40).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R28",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(4,-4).",
+      "answer": "(4/(√(32)),-4/(√(32)))",
+      "steps": [
+        "|v|=√(32).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R29",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-4,-7).",
+      "answer": "(-4/(√(65)),-7/(√(65)))",
+      "steps": [
+        "|v|=√(65).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R30",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(8,3).",
+      "answer": "(8/(√(73)),3/(√(73)))",
+      "steps": [
+        "|v|=√(73).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T3",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(2,-2) إلى B(-4,2)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-6,4)؛ المقدار √(52)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-4، 2)−(2، -2).",
+        "المركبات المحسوبة: (-4)−(2)=-6؛ (2)−(-2)=4، ومن ثم AB=(-6، 4).",
+        "المقدار |AB|=√((-6)²+(4)²)=√(52)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T4",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(1/3,2/3) إلى B(-1,6)، أوجد الصورة المركبة والمقدار.",
+      "answer": "(-4/3,16/3)؛ المقدار √(272/9)",
+      "steps": [
+        "متجه الإزاحة AB=B−A؛ نطرح الإحداثيات المناظرة: (-1، 6)−(1/3، 2/3).",
+        "المركبات المحسوبة: (-1)−(1/3)=-4/3؛ (6)−(2/3)=16/3، ومن ثم AB=(-4/3، 16/3).",
+        "المقدار |AB|=√((-4/3)²+(16/3)²)=√(272/9)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T5",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "لاعبة تجري للأمام بسرعة 3 م/ث وترمي كرة بسرعة نسبية 25 م/ث عند 30° فوق الأفقي. جد السرعة المحصلة ومقدارها واتجاهها.",
+      "answer": "(24.651,12.500)؛ المقدار 27.639؛ زاوية قياسية 26.889°",
+      "steps": [
+        "مركبات الكرة النسبية (25cos30°,25sin30°)≈(21.651,12.500).",
+        "أضف سرعة اللاعبة (3,0)، فتكون المحصلة (24.651,12.500).",
+        "المقدار √(24.651²+12.5²)≈27.639 والزاوية arctan(12.5/24.651)≈26.889°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations",
+        "uae.g11.unified.u14.l01.vector_resultant_components"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T6",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-2,5).",
+      "answer": "(-2/(√(29)),5/(√(29)))",
+      "steps": [
+        "|v|=√(29).",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T7",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(8,-6).",
+      "answer": "(8/(10),-6/(10))",
+      "steps": [
+        "|v|=10.",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 93,
+      "printedPage": 420,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "للمتجه من A(-2,3) إلى B(4,-1)، أوجد الصورة المركبة.",
+      "answer": "(6,-4)",
+      "steps": [
+        "متجه الإزاحة هو B−A.",
+        "المركبة الأولى 4−(−2)=6 والثانية −1−3=−4.",
+        "إذن AB=(6,−4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "إذا a=(4,−2)، b=(−3,5)، c=(2,3)، أوجد (2)a+(-1)b+(0)c.",
+      "answer": "(11,-9)",
+      "steps": [
+        "المتجهات a=(4، −2)، b=(−3، 5)، c=(2، 3)؛ نضرب كل متجه في معامله.",
+        "المركبة 1: (2)×(4) + (-1)×(−3) + (0)×(2) = 11.",
+        "المركبة 2: (2)×(−2) + (-1)×(5) + (0)×(3) = −9.",
+        "المتجه الناتج (11، −9)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_coordinate_operations"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 95,
+      "printedPage": 422,
+      "topic": "المتجهات في المستوى الإحداثي",
+      "prompt": "أوجد متجه وحدة له اتجاه v=(-3,4).",
+      "answer": "(-3/(5),4/(5))",
+      "steps": [
+        "|v|=5.",
+        "اقسم كل مركبة على المقدار الموجب.",
+        "تحقق من أن مجموع مربعي المركبتين يساوي 1 ومن بقاء الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u14.l02.vector_unit_exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 93,
+      "printedPage": 420,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 93,
+      "printedPage": 420,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 93,
+      "printedPage": 420,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "E3a",
+      "group": "E3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "E3b",
+      "group": "E3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "G3C",
+      "group": "G3C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 95,
+      "printedPage": 422,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 95,
+      "printedPage": 422,
+      "item": "G4A",
+      "group": "G4A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 95,
+      "printedPage": 422,
+      "item": "G4B",
+      "group": "G4B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "item": "G5A",
+      "group": "G5A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "item": "G5B",
+      "group": "G5B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "item": "E6",
+      "group": "E6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "item": "G6A",
+      "group": "G6A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 96,
+      "printedPage": 423,
+      "item": "G6B",
+      "group": "G6B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "item": "E7a",
+      "group": "E7a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "item": "E7b",
+      "group": "E7b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "item": "G7A",
+      "group": "G7A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "item": "G7B",
+      "group": "G7B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "item": "E8",
+      "group": "E8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 97,
+      "printedPage": 424,
+      "item": "G8",
+      "group": "G8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q19a",
+      "group": "Q19a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q19b",
+      "group": "Q19b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q37a",
+      "group": "Q37a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q37b",
+      "group": "Q37b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q53a",
+      "group": "Q53a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 98,
+      "printedPage": 425,
+      "item": "Q53b",
+      "group": "Q53b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q58a",
+      "group": "Q58a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q58b",
+      "group": "Q58b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q58c",
+      "group": "Q58c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q59a",
+      "group": "Q59a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q59b",
+      "group": "Q59b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q59c",
+      "group": "Q59c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q60a",
+      "group": "Q60a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q60b",
+      "group": "Q60b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q60c",
+      "group": "Q60c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q63a",
+      "group": "Q63a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q63b",
+      "group": "Q63b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q63c",
+      "group": "Q63c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 99,
+      "printedPage": 426,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q74a",
+      "group": "Q74a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q74b",
+      "group": "Q74b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q77",
+      "group": "Q77",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q83",
+      "group": "Q83",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q84",
+      "group": "Q84",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q85",
+      "group": "Q85",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q86",
+      "group": "Q86",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q87",
+      "group": "Q87",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q88",
+      "group": "Q88",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q89",
+      "group": "Q89",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q90",
+      "group": "Q90",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q91",
+      "group": "Q91",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q93",
+      "group": "Q93",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 100,
+      "printedPage": 427,
+      "item": "Q92",
+      "group": "Q92",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "item": "RV4",
+      "group": "RV4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 148,
+      "printedPage": 475,
+      "item": "RV10",
+      "group": "RV10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "RE2",
+      "group": "RE2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R19",
+      "group": "R19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R20",
+      "group": "R20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R21",
+      "group": "R21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R22",
+      "group": "R22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R23",
+      "group": "R23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R24",
+      "group": "R24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R25",
+      "group": "R25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R26",
+      "group": "R26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R27",
+      "group": "R27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R28",
+      "group": "R28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R29",
+      "group": "R29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 149,
+      "printedPage": 476,
+      "item": "R30",
+      "group": "R30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T3",
+      "group": "T3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T4",
+      "group": "T4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T5",
+      "group": "T5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T6",
+      "group": "T6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 152,
+      "printedPage": 479,
+      "item": "T7",
+      "group": "T7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 93,
+      "printedPage": 420,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 94,
+      "printedPage": 421,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 95,
+      "printedPage": 422,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E2 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E3a — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "E4 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "E5 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "E6 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "E7a — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "E7b — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "E8 — المحصلة",
+      "expected": "(19.321,12.856)؛ المقدار 23.207؛ زاوية قياسية 33.639°",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q1 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q7 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q19b — المحصلة",
+      "expected": "(52.000,-14.000)؛ المقدار 53.852؛ زاوية قياسية 344.932°",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q20 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q27 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q38 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q40 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q42 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q45 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q46 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q52 — المحصلة",
+      "expected": "(-427.181,203.532)؛ المقدار 473.190؛ زاوية قياسية 154.524°",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q59a — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "RE2 — متجه ومركبتاه",
+      "expected": "الانتقال من نقطة البداية إلى نقطة النهاية؛ الأسهم تبين الاتجاه.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "T5 — المحصلة",
+      "expected": "(24.651,12.500)؛ المقدار 27.639؛ زاوية قياسية 26.889°",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-091-M2-93-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 93,
+        "printedPage": 420
+      },
+      "expectedMathematics": "الصورة المركبة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-091-M2-94-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 94,
+        "printedPage": 421
+      },
+      "expectedMathematics": "المقدار",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-091-M2-94-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 94,
+        "printedPage": 421
+      },
+      "expectedMathematics": "العمليات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-091-M2-95-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 95,
+        "printedPage": 422
+      },
+      "expectedMathematics": "متجه الوحدة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-091-M2-96-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 96,
+        "printedPage": 423
+      },
+      "expectedMathematics": "التوفيق الخطي",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-091-M2-96-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 96,
+        "printedPage": 423
+      },
+      "expectedMathematics": "المقدار والاتجاه",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-091-M2-97-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 97,
+        "printedPage": 424
+      },
+      "expectedMathematics": "تطبيق العمليات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-091-M2-99-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 99,
+        "printedPage": 426
+      },
+      "expectedMathematics": "الإزاحة والخواص",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:7-2 (ص PDF 93)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF93, direct visual review PDF93–100."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u14-l02-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "d39e256fc9dd3b3f8ef99e6d4df66ddb9fcf60f75f76d196c6cd2a77e6fc185a",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 91,
+    "parent": "799cda6f056b8eb50e51e4d0adf4d64e0135963c",
+    "patchSha": "a85865a3514672506a047f8da3a5d6a3c8fea26b",
+    "applied": [
+      "E8",
+      "G8",
+      "Q19a",
+      "Q19b",
+      "Q36",
+      "Q37a",
+      "Q37b",
+      "Q52",
+      "Q53a",
+      "Q53b",
+      "Q54",
+      "Q55",
+      "Q56",
+      "Q57",
+      "Q58a",
+      "Q58b",
+      "Q58c",
+      "Q59a",
+      "Q59b",
+      "Q59c",
+      "Q60a",
+      "Q60b",
+      "Q60c",
+      "Q61",
+      "Q62",
+      "Q63a",
+      "Q63b",
+      "Q63c",
+      "Q64",
+      "Q65",
+      "Q66",
+      "Q67",
+      "Q68",
+      "Q69",
+      "Q70",
+      "Q71",
+      "Q72",
+      "Q73",
+      "Q75",
+      "Q76",
+      "Q77",
+      "Q78",
+      "Q79",
+      "Q80",
+      "Q81",
+      "Q82",
+      "Q83",
+      "Q84",
+      "Q85",
+      "Q86",
+      "Q87",
+      "Q88",
+      "Q89",
+      "Q90",
+      "Q91",
+      "Q93",
+      "Q92",
+      "RV4",
+      "RV10",
+      "RE2",
+      "R21",
+      "T5",
+      "COOLDOWN-1"
+    ],
+    "beforeResultMarkers": 0,
+    "beforeShortExamples": 63,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "ca95d3c2cbba1d1b7ee36a68c71adbaee25f1062c323a04bd6efe8b889d49e0a",
+    "newCanonicalBodySha256": "d39e256fc9dd3b3f8ef99e6d4df66ddb9fcf60f75f76d196c6cd2a77e6fc185a",
+    "hashDefinition": "nativeBytes",
+    "runtime": "NOT_RUN"
+  }
+}

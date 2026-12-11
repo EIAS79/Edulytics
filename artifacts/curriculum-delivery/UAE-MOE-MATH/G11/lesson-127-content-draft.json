@@ -1,0 +1,4069 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M3",
+      "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+      "sha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+      "edition": "UNKNOWN",
+      "start": 198,
+      "count": 7,
+      "printedStart": 802,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": false,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-127",
+  "title": "المماسات والسرعة المتجهة",
+  "sections": [
+    {
+      "title": "القاطع والمماس",
+      "explanation": "ميل القاطع متوسط التغير بين نقطتين، وميل المماس نهاية ميل القاطع عند اقتراب النقطة الثانية.",
+      "example": "لـ x² عند x=2 الميل 4."
+    },
+    {
+      "title": "فرق القسمة",
+      "explanation": "وسع البسط ثم اختزل h لغير الصفر قبل حساب النهاية.",
+      "example": "عند h→0 الميل 2ax+b."
+    },
+    {
+      "title": "ميل عند أي نقطة",
+      "explanation": "يمكن إيجاد دالة الميل بصيغة عامة؛ للنسبية وحد المقامات وللجذر استعمل المرافق.",
+      "example": "6/x ميلها −6/x²."
+    },
+    {
+      "title": "معادلة المماس",
+      "explanation": "إذا كان الميل منتهياً عند x₀ فإن المماس يمر بالنقطة (x₀,f(x₀)).",
+      "example": "ميل المماس العمودي على ميل غير صفري k هو −1/k."
+    },
+    {
+      "title": "متوسط السرعة المتجهة",
+      "explanation": "فرق الموقع على فرق الزمن؛ ليست المسافة الكلية على الزمن إلا للسرعة القياسية.",
+      "example": "تحويل km/min إلى km/h بالضرب في 60."
+    },
+    {
+      "title": "السرعة اللحظية",
+      "explanation": "نهاية السرعة المتجهة المتوسطة عند تقلص الفترة.",
+      "example": "h=400−5t²؛ v=−10t m/s."
+    },
+    {
+      "title": "تحليل الحركة",
+      "explanation": "إشارة السرعة تحدد الاتجاه؛ مقدارها هو السرعة القياسية. قد يشير v=0 إلى انعكاس؛ افحص الإشارة.",
+      "example": "الاتصال وحده لا يضمن مشتقة؛ |x| مثال."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "LAB0",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "ارسم f(x)=x^3+3x^2−3x+1 قرب x=1؛ قدر الميل باستخدام القواطع المتماثلة h=1،1/2،1/10،1/100.",
+      "answer": "الميل التقريبي ['7', '25/4', '601/100', '60001/10000']؛ الحد 6.",
+      "steps": [
+        "عند x=1 يعطي فرق القسمة المتماثل 6+h².",
+        "عند h=1، 1/2، 1/10، 1/100 تكون الميول 7، 25/4، 601/100، 60001/10000.",
+        "فرق القسمة الأحادي يساوي 6+6h+h²؛ نهايته 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB1",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "ارسم f(x)=x^2+4x+4 قرب x=-5؛ قدر الميل باستخدام القواطع المتماثلة h=1،1/2،1/10،1/100.",
+      "answer": "الميل التقريبي ['-6', '-6', '-6', '-6']؛ الحد -6.",
+      "steps": [
+        "عند x=−5 يكون f(x+h)=(−3+h)².",
+        "فرق القسمة المتماثل −6 لكل h غير صفري، ومنه الميول الأربعة −6.",
+        "فرق القسمة الأحادي −6+h، ونهايته −6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "ارسم f(x)=x^3−2 قرب x=2؛ قدر الميل باستخدام القواطع المتماثلة h=1،1/2،1/10،1/100.",
+      "answer": "الميل التقريبي ['13', '49/4', '1201/100', '120001/10000']؛ الحد 12.",
+      "steps": [
+        "عند x=2 يكون فرق القسمة المتماثل 12+h².",
+        "بالتعويض بالقيم الأربع نحصل على 13، 49/4، 1201/100، 120001/10000.",
+        "فرق القسمة الأحادي 12+6h+h²؛ نهايته 12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB3",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "ارسم f(x)=4x^4−x^2 قرب x=1/2؛ قدر الميل باستخدام القواطع المتماثلة h=1،1/2،1/10،1/100.",
+      "answer": "الميل التقريبي ['9', '3', '27/25', '1251/1250']؛ الحد 1.",
+      "steps": [
+        "عند x=1/2 يكون فرق القسمة المتماثل 1+8h².",
+        "عند القيم الأربع يكون الميل 9، 3، 27/25، 1251/1250.",
+        "فرق القسمة الأحادي 1+5h+8h²+4h³؛ نهايته 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB4",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل √(x+(0)) عند x=4.",
+      "answer": "1/4",
+      "steps": [
+        "فرق القسمة [√(4+h)−2]/h.",
+        "بضرب المرافق واختزال h يصبح 1/[√(4+h)+2].",
+        "عند h→0 يكون الميل 1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB5",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "ما الذي يحدث للقاطع عند اقتراب النقطتين؟",
+      "answer": "يقترب من المماس إذا كان للدالة مشتقة منتهية عند النقطة.",
+      "steps": [
+        "ميل القاطع يساوي تغير y مقسوما على تغير x.",
+        "عند اقتراب النقطة الثانية من الأولى نختبر نهايتي فرق القسمة من الجانبين.",
+        "إذا تساوتا في قيمة منتهية، اقترب القاطع من المماس؛ التماثل وحده غير كاف."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2+2 عند x=2.",
+      "answer": "4",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+2.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=2 نحصل على 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1a",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2+1 عند x=3.",
+      "answer": "6",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+1.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=3 نحصل على 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1b",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2+3 عند x=-2.",
+      "answer": "-4",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+3.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=-2 نحصل على -4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل f(x)=6/(x+(0))^1 عند أي نقطة في المجال.",
+      "answer": "−6/(x+(0))²",
+      "steps": [
+        "فرق القسمة هو [6/(x+0+h)−6/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −6/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −6/(x+0)²، مع استبعاد صفر المقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2a",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=x^2−5x+3.",
+      "answer": "2x−5",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−5x+3.",
+        "بتوسيع البسط وجمع الحدود: −5h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −5+2x+h.",
+        "عند h→0 تبقى −5+2x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2b",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=x^3.",
+      "answer": "3x^2",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 200,
+      "printedPage": 804,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−t^2+14t بالمتر والزمن بالثانية؛ جد السرعة المتجهة المتوسطة بين 2 و3.",
+      "answer": "9 m/s",
+      "steps": [
+        "بالتعويض في الموقع: s(2)=24، s(3)=33.",
+        "فرق الموقع 9 وفرق الزمن 1، فمتوسط السرعة المتجهة 9/1=9 m/s.",
+        "إذن المتوسط 9 m/s، مع مراعاة إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 200,
+      "printedPage": 804,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+18t+3 بالمتر والزمن بالثانية؛ جد السرعة المتجهة المتوسطة بين 1 و2.",
+      "answer": "3 m/s",
+      "steps": [
+        "بالتعويض في الموقع: s(1)=16، s(2)=19.",
+        "فرق الموقع 3 وفرق الزمن 1، فمتوسط السرعة المتجهة 3/1=3 m/s.",
+        "إذن المتوسط 3 m/s، مع مراعاة إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+500 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=4.",
+      "answer": "-40 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة الحد الثابت 500 تساوي صفرًا.",
+        "v(t)=−10t.",
+        "عند t=4 s، v=-40 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+400 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=6.",
+      "answer": "-60 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة الحد الثابت 400 تساوي صفرًا.",
+        "v(t)=−10t.",
+        "عند t=6 s، v=-60 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−2t^3+20t−1.",
+      "answer": "−6t^2+20",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −2t^3+20t−1.",
+        "بتوسيع البسط وجمع الحدود: 20h−6t^2h−6th^2−2h^3؛ وبالقسمة على h≠0 نحصل على 20−6t^2−6th−2h^2.",
+        "عند h→0 تبقى 20−6t^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−5t^2+28t.",
+      "answer": "−10t+28",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+28t.",
+        "بتوسيع البسط وجمع الحدود: 28h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 28−10t−5h.",
+        "عند h→0 تبقى 28−10t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2−6x عند x=1.",
+      "answer": "-4",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−6x.",
+        "بتوسيع البسط وجمع الحدود: −6h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −6+2x+h.",
+        "عند h→0 تبقى −6+2x؛ بالتعويض x=1 نحصل على -4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2−6x عند x=6.",
+      "answer": "6",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−6x.",
+        "بتوسيع البسط وجمع الحدود: −6h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −6+2x+h.",
+        "عند h→0 تبقى −6+2x؛ بالتعويض x=6 نحصل على 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=−4x+8 عند x=-2.",
+      "answer": "-4",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −4x+8.",
+        "بتوسيع البسط وجمع الحدود: −4h؛ وبالقسمة على h≠0 نحصل على −4.",
+        "عند h→0 تبقى −4؛ بالتعويض x=-2 نحصل على -4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=−4x+8 عند x=5.",
+      "answer": "-4",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −4x+8.",
+        "بتوسيع البسط وجمع الحدود: −4h؛ وبالقسمة على h≠0 نحصل على −4.",
+        "عند h→0 تبقى −4؛ بالتعويض x=5 نحصل على -4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2+5 عند x=2.",
+      "answer": "4",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+5.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=2 نحصل على 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2+5 عند x=5.",
+      "answer": "10",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+5.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x؛ بالتعويض x=5 نحصل على 10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^3+6 عند x=-2.",
+      "answer": "12",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3+6.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2؛ بالتعويض x=-2 نحصل على 12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^3+6 عند x=1.",
+      "answer": "3",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3+6.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2؛ بالتعويض x=1 نحصل على 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل f(x)=4/(x+(0))^1 عند x=1.",
+      "answer": "-4",
+      "steps": [
+        "فرق القسمة هو [4/(x+0+h)−4/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −4/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −4/(x+0)²؛ عند x=1 يساوي -4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل f(x)=4/(x+(0))^1 عند x=4.",
+      "answer": "-1/4",
+      "steps": [
+        "فرق القسمة هو [4/(x+0+h)−4/(x+0)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −4/[(x+0)(x+0+h)].",
+        "عند h→0 يكون الميل −4/(x+0)²؛ عند x=4 يساوي -1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل f(x)=1/(x+(3))^1 عند x=1.",
+      "answer": "-1/16",
+      "steps": [
+        "فرق القسمة هو [1/(x+3+h)−1/(x+3)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −1/[(x+3)(x+3+h)].",
+        "عند h→0 يكون الميل −1/(x+3)²؛ عند x=1 يساوي -1/16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل f(x)=1/(x+(3))^1 عند x=-2.",
+      "answer": "-1",
+      "steps": [
+        "فرق القسمة هو [1/(x+3+h)−1/(x+3)]/h.",
+        "بتوحيد المقامات واختزال h نحصل على −1/[(x+3)(x+3+h)].",
+        "عند h→0 يكون الميل −1/(x+3)²؛ عند x=-2 يساوي -1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=−3x+6.",
+      "answer": "−3",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −3x+6.",
+        "بتوسيع البسط وجمع الحدود: −3h؛ وبالقسمة على h≠0 نحصل على −3.",
+        "عند h→0 تبقى −3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=−x^2+5x.",
+      "answer": "−2x+5",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −x^2+5x.",
+        "بتوسيع البسط وجمع الحدود: 5h−2xh−h^2؛ وبالقسمة على h≠0 نحصل على 5−2x−h.",
+        "عند h→0 تبقى 5−2x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=x^2+4.",
+      "answer": "2x",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+4.",
+        "بتوسيع البسط وجمع الحدود: 2xh+h^2؛ وبالقسمة على h≠0 نحصل على 2x+h.",
+        "عند h→0 تبقى 2x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=x^3.",
+      "answer": "3x^2",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3.",
+        "بتوسيع البسط وجمع الحدود: 3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على 3x^2+3xh+h^2.",
+        "عند h→0 تبقى 3x^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=−x^2+9.",
+      "answer": "−2x",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −x^2+9.",
+        "بتوسيع البسط وجمع الحدود: −2xh−h^2؛ وبالقسمة على h≠0 نحصل على −2x−h.",
+        "عند h→0 تبقى −2x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=3x^2.",
+      "answer": "6x",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 3x^2.",
+        "بتوسيع البسط وجمع الحدود: 6xh+3h^2؛ وبالقسمة على h≠0 نحصل على 6x+3h.",
+        "عند h→0 تبقى 6x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=−3x^3.",
+      "answer": "−9x^2",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −3x^3.",
+        "بتوسيع البسط وجمع الحدود: −9x^2h−9xh^2−3h^3؛ وبالقسمة على h≠0 نحصل على −9x^2−9xh−3h^2.",
+        "عند h→0 تبقى −9x^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=x^2+3x−4.",
+      "answer": "2x+3",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2+3x−4.",
+        "بتوسيع البسط وجمع الحدود: 3h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على 3+2x+h.",
+        "عند h→0 تبقى 3+2x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل 1/√(x+(0)) حيث x>0.",
+      "answer": "−1/[2(x+(0))^(3/2)]",
+      "steps": [
+        "فرق القسمة لـ 1/√x يساوي [√x−√(x+h)]/[h√x√(x+h)].",
+        "بضرب المرافق واختزال h يصبح −1/[√x√(x+h)(√x+√(x+h))].",
+        "عند h→0 نحصل على −1/(2x^(3/2))، حيث x>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد ميل f(x)=1/(x+(0))^2 عند أي نقطة في المجال.",
+      "answer": "−2/(x+(0))³",
+      "steps": [
+        "فرق القسمة يساوي [x²−(x+h)²]/[hx²(x+h)²].",
+        "اختزال h بعد توسيع البسط يعطي −(2x+h)/[x²(x+h)²].",
+        "عند h→0 يكون الميل −2/x³، حيث x≠0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=1/15x^3−x^2+40.",
+      "answer": "1/5x^2−2x",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 1/15x^3−x^2+40.",
+        "بتوسيع البسط وجمع الحدود: −2xh−h^2+1/5x^2h+1/5xh^2+1/15h^3؛ وبالقسمة على h≠0 نحصل على −2x−h+1/5x^2+1/5xh+1/15h^2.",
+        "عند h→0 تبقى −2x+1/5x^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "لتضاريس افتراضية y=1/15x^3−x^2+40، جد الميل عند x=2،4،6.",
+      "answer": "-16/5, -24/5, -24/5",
+      "steps": [
+        "دالة الميل m(x)=x²/5−2x.",
+        "عند 2 و4: m(2)=4/5−4=−16/5، m(4)=16/5−8=−24/5.",
+        "عند 6: m(6)=36/5−12=−24/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−1/20t^3+2/5t^2 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 3 و5.",
+      "answer": "45 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(3)=9/4، s(5)=15/4.",
+        "فرق الموقع 3/2 وفرق الزمن 2، فمتوسط السرعة المتجهة 3/2/2=3/4 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/4×60=45 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=6/5t−20 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 4 و8.",
+      "answer": "72 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(4)=-76/5، s(8)=-52/5.",
+        "فرق الموقع 24/5 وفرق الزمن 4، فمتوسط السرعة المتجهة 24/5/4=6/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 6/5×60=72 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=1/4t^2 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 2 و4.",
+      "answer": "90 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(2)=1، s(4)=4.",
+        "فرق الموقع 3 وفرق الزمن 2، فمتوسط السرعة المتجهة 3/2=3/2 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/2×60=90 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=1/100t^3−1/100t^2 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 4 و7.",
+      "answer": "246/5 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(4)=12/25، s(7)=147/50.",
+        "فرق الموقع 123/50 وفرق الزمن 3، فمتوسط السرعة المتجهة 123/50/3=41/50 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 41/50×60=246/5 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−1/2t^2+4t−8 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 4 و9/2.",
+      "answer": "-15 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(4)=0، s(9/2)=-1/8.",
+        "فرق الموقع -1/8 وفرق الزمن 1/2، فمتوسط السرعة المتجهة -1/8/1/2=-1/4 km/min.",
+        "للتحويل إلى km/h نضرب في 60: -1/4×60=-15 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=3/5t+20 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 19/5 و57/10.",
+      "answer": "36 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(19/5)=557/25، s(57/10)=1171/50.",
+        "فرق الموقع 57/50 وفرق الزمن 19/10، فمتوسط السرعة المتجهة 57/50/19/10=3/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 3/5×60=36 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "عدد الكلمات w(t)=−1/2t^3+12t^2؛ جد معدل الكتابة المتوسط من 3 إلى 4 دقيقة.",
+      "answer": "131/2",
+      "steps": [
+        "w(3)=−27/2+108=189/2.",
+        "w(4)=−32+192=160.",
+        "المعدل (160−189/2)/(4−3)=131/2 كلمة/دقيقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "عدد الكلمات w(t)=−1/2t^3+12t^2؛ جد معدل الكتابة المتوسط من 4 إلى 7 دقيقة.",
+      "answer": "171/2",
+      "steps": [
+        "w(4)=160، وw(7)=−343/2+588=833/2.",
+        "فرق الكلمات 833/2−160=513/2.",
+        "المعدل (513/2)/3=171/2 كلمة/دقيقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+100 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=3.",
+      "answer": "-30 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة الحد الثابت 100 تساوي صفرًا.",
+        "v(t)=−10t.",
+        "عند t=3 s، v=-30 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+36t بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=4/5.",
+      "answer": "28 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة (36)t^(1) = (36)×(1)t^(0) = 36.",
+        "v(t)=−10t+36.",
+        "عند t=4/5 s، v=28 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2−40t+300 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=3/2.",
+      "answer": "-55 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة (-40)t^(1) = (-40)×(1)t^(0) = −40.",
+        "مشتقة الحد الثابت 300 تساوي صفرًا.",
+        "v(t)=−10t−40.",
+        "عند t=3/2 s، v=-55 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2−25t+500 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=4.",
+      "answer": "-65 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة (-25)t^(1) = (-25)×(1)t^(0) = −25.",
+        "مشتقة الحد الثابت 500 تساوي صفرًا.",
+        "v(t)=−10t−25.",
+        "عند t=4 s، v=-65 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2−380t+2000 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=7/2.",
+      "answer": "-415 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة (-380)t^(1) = (-380)×(1)t^(0) = −380.",
+        "مشتقة الحد الثابت 2000 تساوي صفرًا.",
+        "v(t)=−10t−380.",
+        "عند t=7/2 s، v=-415 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+140t بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=27/10.",
+      "answer": "113 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة (140)t^(1) = (140)×(1)t^(0) = 140.",
+        "v(t)=−10t+140.",
+        "عند t=27/10 s، v=113 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+1300 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=19/5.",
+      "answer": "-38 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة الحد الثابت 1300 تساوي صفرًا.",
+        "v(t)=−10t.",
+        "عند t=19/5 s، v=-38 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2−45t+900 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=13/10.",
+      "answer": "-58 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة (-45)t^(1) = (-45)×(1)t^(0) = −45.",
+        "مشتقة الحد الثابت 900 تساوي صفرًا.",
+        "v(t)=−10t−45.",
+        "عند t=13/10 s، v=-58 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=12t^2−7.",
+      "answer": "24t",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 12t^2−7.",
+        "بتوسيع البسط وجمع الحدود: 24th+12h^2؛ وبالقسمة على h≠0 نحصل على 24t+12h.",
+        "عند h→0 تبقى 24t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−4t^2+t.",
+      "answer": "−8t+1",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −4t^2+t.",
+        "بتوسيع البسط وجمع الحدود: h−8th−4h^2؛ وبالقسمة على h≠0 نحصل على 1−8t−4h.",
+        "عند h→0 تبقى 1−8t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=6t+8.",
+      "answer": "6",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 6t+8.",
+        "بتوسيع البسط وجمع الحدود: 6h؛ وبالقسمة على h≠0 نحصل على 6.",
+        "عند h→0 تبقى 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−t^2+4t+15.",
+      "answer": "−2t+4",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −t^2+4t+15.",
+        "بتوسيع البسط وجمع الحدود: 4h−2th−h^2؛ وبالقسمة على h≠0 نحصل على 4−2t−h.",
+        "عند h→0 تبقى 4−2t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=t^3−t^2+t.",
+      "answer": "3t^2−2t+1",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة t^3−t^2+t.",
+        "بتوسيع البسط وجمع الحدود: h−2th−h^2+3t^2h+3th^2+h^3؛ وبالقسمة على h≠0 نحصل على 1−2t−h+3t^2+3th+h^2.",
+        "عند h→0 تبقى 1−2t+3t^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=12t^2−t.",
+      "answer": "24t−1",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 12t^2−t.",
+        "بتوسيع البسط وجمع الحدود: −h+24th+12h^2؛ وبالقسمة على h≠0 نحصل على −1+24t+12h.",
+        "عند h→0 تبقى −1+24t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−2t^3+10t^2.",
+      "answer": "−6t^2+20t",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −2t^3+10t^2.",
+        "بتوسيع البسط وجمع الحدود: 20th+10h^2−6t^2h−6th^2−2h^3؛ وبالقسمة على h≠0 نحصل على 20t+10h−6t^2−6th−2h^2.",
+        "عند h→0 تبقى 20t−6t^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "s(t)=√t−4t²، t>0؛ جد v(t).",
+      "answer": "1/(2√t)−8t",
+      "steps": [
+        "فرق القسمة لجزء الجذر بعد ضرب المرافق هو 1/[√(t+h)+√t].",
+        "فرق القسمة للجزء −4t² هو −8t−4h.",
+        "بأخذ النهاية v(t)=1/(2√t)−8t، حيث t>0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+4500 بالمتر والزمن بالثانية؛ جد السرعة المتجهة المتوسطة بين 2 و5.",
+      "answer": "-35 m/s",
+      "steps": [
+        "بالتعويض في الموقع: s(2)=4480، s(5)=4375.",
+        "فرق الموقع -105 وفرق الزمن 3، فمتوسط السرعة المتجهة -105/3=-35 m/s.",
+        "إذن المتوسط -35 m/s، مع مراعاة إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41b1",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+4500 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=2.",
+      "answer": "-20 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة الحد الثابت 4500 تساوي صفرًا.",
+        "v(t)=−10t.",
+        "عند t=2 s، v=-20 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41b2",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+4500 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=5.",
+      "answer": "-50 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة الحد الثابت 4500 تساوي صفرًا.",
+        "v(t)=−10t.",
+        "عند t=5 s، v=-50 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41c",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−5t^2+4500.",
+      "answer": "−10t",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+4500.",
+        "بتوسيع البسط وجمع الحدود: −10th−5h^2؛ وبالقسمة على h≠0 نحصل على −10t−5h.",
+        "عند h→0 تبقى −10t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42a",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "بيانات ارتفاع بالمتر: [('1/2', '189/4'), ('3/4', '719/16'), ('1', '42'), ('3/2', '137/4'), ('2', '24'), ('5/2', '45/4')]؛ جد السرعة المتجهة المتوسطة من 0.5 إلى 1.",
+      "answer": "-21/2",
+      "steps": [
+        "الارتفاع عند 1/2 ثانية هو 189/4، وعند 1 ثانية هو 42.",
+        "فرق الارتفاع 42−189/4=−21/4، وفرق الزمن 1/2.",
+        "المتوسط (−21/4)/(1/2)=−21/2 m/s."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42b",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد نموذجاً تربيعياً للبيانات السابقة وتحقق منه.",
+      "answer": "s(t)=50−3t−5t²",
+      "steps": [
+        "ضع s(t)=at²+bt+c؛ من t=1،2،1/2 نحصل على a+b+c=42، 4a+2b+c=24، a/4+b/2+c=189/4.",
+        "بالطرح 3a+b=−18 و3a/4+b/2=−21/4؛ الحل a=−5، b=−3، c=50.",
+        "النموذج s=50−3t−5t²؛ عند 3/4،3/2،5/2 يعطي 719/16،137/4،45/4 كما في البيانات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42c",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "من النموذج السابق قدر السرعة عند t=2.5.",
+      "answer": "−28 m/s",
+      "steps": [
+        "من s(t)=50−3t−5t² نحسب فرق القسمة −3−10t−5h.",
+        "عند h→0 يكون v(t)=−3−10t.",
+        "v(2.5)=−3−25=−28 m/s."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43a",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−5t^2+24t+2.",
+      "answer": "−10t+24",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+24t+2.",
+        "بتوسيع البسط وجمع الحدود: 24h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 24−10t−5h.",
+        "عند h→0 تبقى 24−10t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43b",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=−5t^2+24t+2 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=1/2.",
+      "answer": "19 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (-5)t^(2) = (-5)×(2)t^(1) = −10t.",
+        "مشتقة (24)t^(1) = (24)×(1)t^(0) = 24.",
+        "مشتقة الحد الثابت 2 تساوي صفرًا.",
+        "v(t)=−10t+24.",
+        "عند t=1/2 s، v=19 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43cd",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "h(t)=2+24t−5t²؛ متى يبلغ الارتفاع أقصاه وما قيمته؟",
+      "answer": "t=12/5 s؛ h=154/5 m.",
+      "steps": [
+        "h(t)=−5(t−12/5)²+154/5.",
+        "المربع غير سالب ومعامله سالب، فتتحقق العظمى عندما t=12/5.",
+        "الارتفاع الأقصى 154/5 m عند 12/5 s."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد معادلة مماس f=x^2+2x العمودي على خط ميله -1/3.",
+      "answer": "x₀=1/2؛ y=3x+(-1/4).",
+      "steps": [
+        "الميل العمودي على −1/3 هو 3؛ ومشتقة f تساوي 2x+2.",
+        "حل 2x+2=3 يعطي x₀=1/2 وf(x₀)=5/4.",
+        "y−5/4=3(x−1/2)، أي y=3x−1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد معادلة مماس f=−3x^2 العمودي على خط ميله 1/2.",
+      "answer": "x₀=1/3؛ y=-2x+(1/3).",
+      "steps": [
+        "الميل العمودي على 1/2 هو −2؛ ومشتقة f تساوي −6x.",
+        "حل −6x=−2 يعطي x₀=1/3 وf(x₀)=−1/3.",
+        "y+1/3=−2(x−1/3)، أي y=−2x+1/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد معادلة مماس f=−1/4x^2 العمودي على خط ميله 1.",
+      "answer": "x₀=2؛ y=-1x+(1).",
+      "steps": [
+        "الميل العمودي على 1 هو −1؛ ومشتقة f تساوي −x/2.",
+        "حل −x/2=−1 يعطي x₀=2 وf(2)=−1.",
+        "y+1=−(x−2)، أي y=−x+1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "جد معادلة مماس f=1/2x^2+3x العمودي على خط ميله -1/5.",
+      "answer": "x₀=2؛ y=5x+(-2).",
+      "steps": [
+        "الميل العمودي على −1/5 هو 5؛ ومشتقة f تساوي x+3.",
+        "حل x+3=5 يعطي x₀=2 وf(2)=8.",
+        "y−8=5(x−2)، أي y=5x−2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48a",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=2t^3+8t+4.",
+      "answer": "6t^2+8",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 2t^3+8t+4.",
+        "بتوسيع البسط وجمع الحدود: 8h+6t^2h+6th^2+2h^3؛ وبالقسمة على h≠0 نحصل على 8+6t^2+6th+2h^2.",
+        "عند h→0 تبقى 8+6t^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48b2",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=2t^3+8t+4 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=2.",
+      "answer": "32 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (2)t^(3) = (2)×(3)t^(2) = 6t^(2).",
+        "مشتقة (8)t^(1) = (8)×(1)t^(0) = 8.",
+        "مشتقة الحد الثابت 4 تساوي صفرًا.",
+        "v(t)=6t^(2)+8.",
+        "عند t=2 s، v=32 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48b4",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=2t^3+8t+4 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=4.",
+      "answer": "104 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (2)t^(3) = (2)×(3)t^(2) = 6t^(2).",
+        "مشتقة (8)t^(1) = (8)×(1)t^(0) = 8.",
+        "مشتقة الحد الثابت 4 تساوي صفرًا.",
+        "v(t)=6t^(2)+8.",
+        "عند t=4 s، v=104 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48b6",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=2t^3+8t+4 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=6.",
+      "answer": "224 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (2)t^(3) = (2)×(3)t^(2) = 6t^(2).",
+        "مشتقة (8)t^(1) = (8)×(1)t^(0) = 8.",
+        "مشتقة الحد الثابت 4 تساوي صفرًا.",
+        "v(t)=6t^(2)+8.",
+        "عند t=6 s، v=224 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "طابق دالة الميل مع شكلها لـ a/x (a>0).",
+      "answer": "−a/x²؛ سالب على الفرعين",
+      "steps": [
+        "فرق القسمة لـ a/x هو −a/[x(x+h)].",
+        "عند h→0 يكون الميل −a/x²، حيث x≠0.",
+        "المقام موجب وa>0، فالميل سالب على الفرعين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "طابق دالة الميل مع شكلها لـ ax⁵ (a>0).",
+      "answer": "5ax⁴؛ غير سالب ومتماثل",
+      "steps": [
+        "وسع (x+h)^5−x^5 واقسم على h.",
+        "يبقى 5x⁴+10x³h+10x²h²+5xh³+h⁴؛ اضرب في a وخذ النهاية.",
+        "m=5ax⁴، غير سالب وزوجي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "طابق دالة الميل مع شكلها لـ ax⁴ (a>0).",
+      "answer": "4ax³؛ فردي",
+      "steps": [
+        "وسع (x+h)^4−x^4 واقسم على h.",
+        "فرق القسمة a(4x³+6x²h+4xh²+h³).",
+        "m=4ax³، وهو فردي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "طابق دالة الميل مع شكلها لـ a√x (a>0).",
+      "answer": "a/(2√x)؛ موجب متناقص لـ x>0",
+      "steps": [
+        "فرق القسمة للجذر بعد ضرب المرافق هو a/[√(x+h)+√x].",
+        "عند h→0 يكون m=a/(2√x)، x>0.",
+        "لأن a>0 والمقام يزداد مع x، فالميل موجب متناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "مسافة سقوط d(t)=5t²+v₀t؛ وصل الجسم إلى 240 m بعد 6 s. جد v₀ والمتوسط واللحظية عند الوصول.",
+      "answer": "v₀=10 m/s؛ المتوسط 40 m/s؛ اللحظية 70 m/s.",
+      "steps": [
+        "240=5(6²)+6v₀؛ إذن v₀=10 m/s.",
+        "السرعة المتوسطة (240−0)/6=40 m/s.",
+        "v(t)=10t+10؛ عند t=6 نحصل على 70 m/s."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "للدالة f=10x−x² على [1,7] جد القاطع ودالة الميل ونقطة المماس الموازي له.",
+      "answer": "ميل القاطع 2؛ y=2x+7؛ الميل 10−2x؛ x=4؛ المماس y=2x+16.",
+      "steps": [
+        "f(1)=9 وf(7)=21؛ ميل القاطع 12/6=2، ومعادلته y=2x+7.",
+        "فرق القسمة يعطي 10−2x−h، ومنه m(x)=10−2x.",
+        "حل 10−2x=2 يعطي x=4 داخل الفترة؛ f(4)=24، فالمماس y=2x+16."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "هل اتصال |x| يكفي لوجود ميل المماس عند 0؟",
+      "answer": "لا؛ الميول الجانبية −1 و1.",
+      "steps": [
+        "|x| متصلة عند الصفر.",
+        "فرق القسمة عند الصفر |h|/h، يساوي −1 يسارا و1 يمينا.",
+        "اختلاف النهايتين يمنع وجود مشتقة منتهية عند الصفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=3x^4+2x^3−3x.",
+      "answer": "12x^3+6x^2−3",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 3x^4+2x^3−3x.",
+        "بتوسيع البسط وجمع الحدود: −3h+6x^2h+6xh^2+2h^3+12x^3h+18x^2h^2+12xh^3+3h^4؛ وبالقسمة على h≠0 نحصل على −3+6x^2+6xh+2h^2+12x^3+18x^2h+12xh^2+3h^3.",
+        "عند h→0 تبقى −3+6x^2+12x^3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "s(t)=at+b؛ هل السرعة ثابتة؟",
+      "answer": "نعم، v=a.",
+      "steps": [
+        "s(t+h)=a(t+h)+b.",
+        "فرق الموقع ah، وفرق القسمة ah/h=a.",
+        "نهاية الفرق a، فالسرعة ثابتة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "برهن تكافؤ صيغتي فرق القسمة h→0 وx→a.",
+      "answer": "ضع h=x−a؛ عند x→a يكون h→0.",
+      "steps": [
+        "في الصيغة [f(x)−f(a)]/(x−a) ضع h=x−a.",
+        "عندئذ x=a+h، ويصبح الفرق [f(a+h)−f(a)]/h.",
+        "x→a يكافئ h→0، فالنهايتان متكافئتان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "رصيد B(t) بالدرهم، متوسط تغيّره في أربع سنوات 35، وB′(4)=40. فسر.",
+      "answer": "35 AED/سنة متوسط أول أربع سنوات؛ 40 AED/سنة معدل لحظي عند السنة الرابعة.",
+      "steps": [
+        "المتوسط 35 درهما/سنة خلال أربع سنوات، فالتغير الكلي 140 درهما.",
+        "المشتقة B′(4) هي نهاية معدل التغير حول الزمن 4.",
+        "قيمتها 40 درهما/سنة، وهي معدل لحظي لا متوسط السنوات الأربع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "x²+2x−3 عند x→4",
+      "answer": "21",
+      "steps": [
+        "كثير الحدود متصل عند 4.",
+        "عوّض x=4: 16+8−3.",
+        "النهاية 21."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "−x⁴+x³−2x+2 عند x→−1",
+      "answer": "2",
+      "steps": [
+        "كثير الحدود متصل عند −1.",
+        "بالتعويض: −1−1+2+2.",
+        "النهاية 2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "x+sin x عند x→0",
+      "answer": "0",
+      "steps": [
+        "x وsin x متصلتان عند 0.",
+        "نهاية x تساوي 0 ونهاية sin x تساوي sin 0=0.",
+        "بجمع النهايتين نحصل على 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "v(r)=2(1−r²)، 0≤r≤1؛ الحد عند الجدار",
+      "answer": "0",
+      "steps": [
+        "الجدار عند r=1، ونقترب منه داخل المجال 0≤r≤1.",
+        "v(r)=2(1−r²) متصلة عند 1.",
+        "النهاية اليسارية 2(1−1)=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "N(70,10²)؛ حد أعلى 15% (تقريباً)",
+      "answer": "80.36",
+      "steps": [
+        "أعلى 15% تعني أن المساحة إلى يسار الحد 0.85.",
+        "من الطبيعي المعياري Φ⁻¹(0.85)≈1.03643.",
+        "x=70+10(1.03643)≈80.36."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "حد معلوم a₀=40 ونسبة 2؛ جد a_4.",
+      "answer": "640",
+      "steps": [
+        "الحد الابتدائي a₀=40 والنسبة r=2.",
+        "الحد رقم 4 هو a₀r^4=40×(2)^4.",
+        "بالحساب نحصل على 640."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "حد معلوم a₀=2 ونسبة 3؛ جد a_6.",
+      "answer": "1458",
+      "steps": [
+        "الحد الابتدائي a₀=2 والنسبة r=3.",
+        "الحد رقم 6 هو a₀r^6=2×(3)^6.",
+        "بالحساب نحصل على 1458."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "حد معلوم a₀=-3 ونسبة 1/5؛ جد a_5.",
+      "answer": "-3/3125",
+      "steps": [
+        "الحد الابتدائي a₀=-3 والنسبة r=1/5.",
+        "الحد رقم 5 هو a₀r^5=-3×(1/5)^5.",
+        "بالحساب نحصل على -3/3125."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "حد معلوم a₀=10 ونسبة -3؛ جد a_4.",
+      "answer": "810",
+      "steps": [
+        "الحد الابتدائي a₀=10 والنسبة r=-3.",
+        "الحد رقم 4 هو a₀r^4=10×(-3)^4.",
+        "بالحساب نحصل على 810."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "أدخل 7 أوساط حسابية بين 62 و-2.",
+      "answer": "54, 46, 38, 30, 22, 14, 6",
+      "steps": [
+        "عدد الفواصل 8 بين 62 و-2.",
+        "الفرق المشترك d=(-2−62)/8=-8.",
+        "بإضافة d تكرارا نحصل على 54، 46، 38، 30، 22، 14، 6؛ والحد التالي -2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "أدخل 4 أوساط حسابية بين 17 و47.",
+      "answer": "23, 29, 35, 41",
+      "steps": [
+        "عدد الفواصل 5 بين 17 و47.",
+        "الفرق المشترك d=(47−17)/5=6.",
+        "بإضافة d تكرارا نحصل على 23، 29، 35، 41؛ والحد التالي 47."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "أدخل 3 أوساط حسابية بين -6 و10.",
+      "answer": "-2, 2, 6",
+      "steps": [
+        "عدد الفواصل 4 بين -6 و10.",
+        "الفرق المشترك d=(10−-6)/4=4.",
+        "بإضافة d تكرارا نحصل على -2، 2، 6؛ والحد التالي 10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "أدخل 9 أوساط حسابية بين -45 و115.",
+      "answer": "-29, -13, 3, 19, 35, 51, 67, 83, 99",
+      "steps": [
+        "عدد الفواصل 10 بين -45 و115.",
+        "الفرق المشترك d=(115−-45)/10=16.",
+        "بإضافة d تكرارا نحصل على -29، -13، 3، 19، 35، 51، 67، 83، 99؛ والحد التالي 115."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "طول قوس ربع دائرة نصف قطرها 6؟",
+      "answer": "3π",
+      "steps": [
+        "محيط الدائرة 2πr=12π.",
+        "ربع الدائرة يمثل ربع المحيط.",
+        "طول القوس 12π/4=3π."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "صنف الأصل لـ f(x)=x⁵−x⁴.",
+      "answer": "عظمى محلية؛ لا عظمى مطلقة.",
+      "steps": [
+        "حلل f(x)=x⁴(x−1)، وf(0)=0.",
+        "في جوار الصفر x−1<0 وx⁴≥0، فتكون f(x)≤0.",
+        "الصفر عظمى محلية؛ ومع x→∞ تزداد f بلا حد، فلا عظمى مطلقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=5t^2 بالمتر والزمن بالثانية؛ جد السرعة المتجهة اللحظية عند t=3.",
+      "answer": "30 m/s",
+      "steps": [
+        "السرعة اللحظية هي مشتقة الموضع بالنسبة للزمن: v(t)=s′(t).",
+        "مشتقة (5)t^(2) = (5)×(2)t^(1) = 10t.",
+        "v(t)=10t.",
+        "عند t=3 s، v=30 m/s؛ الإشارة تحدد الاتجاه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "P(x)=−x²+40x؛ 0≤x≤40، جد أكبر ربح.",
+      "answer": "x=20، P=400.",
+      "steps": [
+        "أكمل المربع: P(x)=400−(x−20)².",
+        "المربع غير سالب، لذا P≤400.",
+        "تتحقق المساواة عند x=20 داخل المجال، والربح الأكبر 400."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "T18",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^2−4x عند x=2.",
+      "answer": "0",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^2−4x.",
+        "بتوسيع البسط وجمع الحدود: −4h+2xh+h^2؛ وبالقسمة على h≠0 نحصل على −4+2x+h.",
+        "عند h→0 تبقى −4+2x؛ بالتعويض x=2 نحصل على 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T19",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=−6x+3 عند x=2.",
+      "answer": "-6",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة −6x+3.",
+        "بتوسيع البسط وجمع الحدود: −6h؛ وبالقسمة على h≠0 نحصل على −6.",
+        "عند h→0 تبقى −6؛ بالتعويض x=2 نحصل على -6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T20",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=x^3−3x^2 عند x=2.",
+      "answer": "0",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة x^3−3x^2.",
+        "بتوسيع البسط وجمع الحدود: −6xh−3h^2+3x^2h+3xh^2+h^3؛ وبالقسمة على h≠0 نحصل على −6x−3h+3x^2+3xh+h^2.",
+        "عند h→0 تبقى −6x+3x^2؛ بالتعويض x=2 نحصل على 0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T21",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−5t^2+28t+2.",
+      "answer": "−10t+28",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −5t^2+28t+2.",
+        "بتوسيع البسط وجمع الحدود: 28h−10th−5h^2؛ وبالقسمة على h≠0 نحصل على 28−10t−5h.",
+        "عند h→0 تبقى 28−10t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T22",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد دالة ميل المماس لـ f(x)=6x^2−3.",
+      "answer": "12x",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 6x^2−3.",
+        "بتوسيع البسط وجمع الحدود: 12xh+6h^2؛ وبالقسمة على h≠0 نحصل على 12x+6h.",
+        "عند h→0 تبقى 12x."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T23",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=23/10t+23 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 1 و4.",
+      "answer": "138 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(1)=253/10، s(4)=161/5.",
+        "فرق الموقع 69/10 وفرق الزمن 3، فمتوسط السرعة المتجهة 69/10/3=23/10 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 23/10×60=138 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T24",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=12/5t+24 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 1 و4.",
+      "answer": "144 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(1)=132/5، s(4)=168/5.",
+        "فرق الموقع 36/5 وفرق الزمن 3، فمتوسط السرعة المتجهة 36/5/3=12/5 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 12/5×60=144 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T25",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=5/2t+25 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 1 و4.",
+      "answer": "150 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(1)=55/2، s(4)=35.",
+        "فرق الموقع 15/2 وفرق الزمن 3، فمتوسط السرعة المتجهة 15/2/3=5/2 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 5/2×60=150 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T26",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=1/2t^2+13/5t+26 بالكيلومتر والزمن بالدقيقة؛ جد السرعة المتجهة المتوسطة بين 1 و4.",
+      "answer": "306 km/h",
+      "steps": [
+        "بالتعويض في الموقع: s(1)=291/10، s(4)=222/5.",
+        "فرق الموقع 153/10 وفرق الزمن 3، فمتوسط السرعة المتجهة 153/10/3=51/10 km/min.",
+        "للتحويل إلى km/h نضرب في 60: 51/10×60=306 km/h."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T27",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=3t^2−8t.",
+      "answer": "6t−8",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة 3t^2−8t.",
+        "بتوسيع البسط وجمع الحدود: −8h+6th+3h^2؛ وبالقسمة على h≠0 نحصل على −8+6t+3h.",
+        "عند h→0 تبقى −8+6t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T28",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−12t^2+3t.",
+      "answer": "−24t+3",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −12t^2+3t.",
+        "بتوسيع البسط وجمع الحدود: 3h−24th−12h^2؛ وبالقسمة على h≠0 نحصل على 3−24t−12h.",
+        "عند h→0 تبقى 3−24t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T29",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−6t^2+2t.",
+      "answer": "−12t+2",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −6t^2+2t.",
+        "بتوسيع البسط وجمع الحدود: 2h−12th−6h^2؛ وبالقسمة على h≠0 نحصل على 2−12t−6h.",
+        "عند h→0 تبقى 2−12t."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T30",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة جد السرعة اللحظية لـ f(t)=−t^3+5t^2.",
+      "answer": "−3t^2+10t",
+      "steps": [
+        "اكتب فرق القسمة [f(t+h)−f(t)]/h للدالة −t^3+5t^2.",
+        "بتوسيع البسط وجمع الحدود: 10th+5h^2−3t^2h−3th^2−h^3؛ وبالقسمة على h≠0 نحصل على 10t+5h−3t^2−3th−h^2.",
+        "عند h→0 تبقى 10t−3t^2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "calculus.polynomial.derivative.exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "باستخدام نهاية فرق القسمة، جد ميل مماس f(x)=2x^2 عند x=3.",
+      "answer": "12",
+      "steps": [
+        "اكتب فرق القسمة [f(x+h)−f(x)]/h للدالة 2x^2.",
+        "بتوسيع البسط وجمع الحدود: 4xh+2h^2؛ وبالقسمة على h≠0 نحصل على 4x+2h.",
+        "عند h→0 تبقى 4x؛ بالتعويض x=3 نحصل على 12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 200,
+      "printedPage": 804,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "موقع جسم s(t)=2t^2+4t+1 بالمتر والزمن بالثانية؛ جد السرعة المتجهة المتوسطة بين 1 و3.",
+      "answer": "12 m/s",
+      "steps": [
+        "بالتعويض في الموقع: s(1)=7، s(3)=31.",
+        "فرق الموقع 24 وفرق الزمن 2، فمتوسط السرعة المتجهة 24/2=12 m/s.",
+        "إذن المتوسط 12 m/s، مع مراعاة إشارة الإزاحة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u19.l02.polynomial_secant_exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "topic": "المماسات والسرعة المتجهة",
+      "prompt": "إذا v=−12 m/s، ما مقدار السرعة واتجاه الحركة؟",
+      "answer": "12 m/s في الاتجاه السالب.",
+      "steps": [
+        "إشارة v=−12 تحدد الاتجاه السالب.",
+        "مقدار السرعة هو |v|=|−12|.",
+        "المقدار 12 m/s في الاتجاه السالب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M3",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "item": "LAB0",
+      "group": "LAB0",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "item": "LAB1",
+      "group": "LAB1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "item": "LAB2",
+      "group": "LAB2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "item": "LAB3",
+      "group": "LAB3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "item": "LAB4",
+      "group": "LAB4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 197,
+      "printedPage": 801,
+      "item": "LAB5",
+      "group": "LAB5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "item": "G1a",
+      "group": "G1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "item": "G1b",
+      "group": "G1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "item": "G2a",
+      "group": "G2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 199,
+      "printedPage": 803,
+      "item": "G2b",
+      "group": "G2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 200,
+      "printedPage": 804,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 200,
+      "printedPage": 804,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 201,
+      "printedPage": 805,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q1a",
+      "group": "Q1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q1b",
+      "group": "Q1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q2a",
+      "group": "Q2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q2b",
+      "group": "Q2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q3a",
+      "group": "Q3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q3b",
+      "group": "Q3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q5a",
+      "group": "Q5a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q5b",
+      "group": "Q5b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q4a",
+      "group": "Q4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q4b",
+      "group": "Q4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q6a",
+      "group": "Q6a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q6b",
+      "group": "Q6b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q17a",
+      "group": "Q17a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q17b",
+      "group": "Q17b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q24a",
+      "group": "Q24a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q24b",
+      "group": "Q24b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q41a",
+      "group": "Q41a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q41b1",
+      "group": "Q41b1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q41b2",
+      "group": "Q41b2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q41c",
+      "group": "Q41c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q42a",
+      "group": "Q42a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q42b",
+      "group": "Q42b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 202,
+      "printedPage": 806,
+      "item": "Q42c",
+      "group": "Q42c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q43a",
+      "group": "Q43a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q43b",
+      "group": "Q43b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q43cd",
+      "group": "Q43cd",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q48a",
+      "group": "Q48a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q48b2",
+      "group": "Q48b2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q48b4",
+      "group": "Q48b4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q48b6",
+      "group": "Q48b6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 203,
+      "printedPage": 807,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 204,
+      "printedPage": 808,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T18",
+      "group": "T18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T19",
+      "group": "T19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T20",
+      "group": "T20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T21",
+      "group": "T21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T22",
+      "group": "T22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T23",
+      "group": "T23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T24",
+      "group": "T24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T25",
+      "group": "T25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T26",
+      "group": "T26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T27",
+      "group": "T27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T28",
+      "group": "T28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T29",
+      "group": "T29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 205,
+      "printedPage": 809,
+      "item": "T30",
+      "group": "T30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 199,
+      "printedPage": 803,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 200,
+      "printedPage": 804,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 201,
+      "printedPage": 805,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "LAB0",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "LAB1",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "LAB2",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "LAB3",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "E1",
+      "expected": "المماس عند (2,6)",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q42",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q44",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q45",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q46",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q47",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q54",
+      "expected": "منحنى أصلي",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-127-M3-198-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 198,
+        "printedPage": 802
+      },
+      "expectedMathematics": "القاطع والمماس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-127-M3-199-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 199,
+        "printedPage": 803
+      },
+      "expectedMathematics": "فرق القسمة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-127-M3-199-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 199,
+        "printedPage": 803
+      },
+      "expectedMathematics": "ميل عند أي نقطة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-127-M3-203-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 203,
+        "printedPage": 807
+      },
+      "expectedMathematics": "معادلة المماس",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-127-M3-200-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 200,
+        "printedPage": 804
+      },
+      "expectedMathematics": "متوسط السرعة المتجهة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-127-M3-201-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 201,
+        "printedPage": 805
+      },
+      "expectedMathematics": "السرعة اللحظية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-127-M3-203-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M3",
+        "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 203,
+        "printedPage": 807
+      },
+      "expectedMathematics": "تحليل الحركة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M3:12-3 (ص PDF 198)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M3 PDF198, direct visual review PDF198–204."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M3"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l05-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "05f040df540bb711c6ffe64b13ec60eec8eff81397596afabfe9a883da7bc009",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}
