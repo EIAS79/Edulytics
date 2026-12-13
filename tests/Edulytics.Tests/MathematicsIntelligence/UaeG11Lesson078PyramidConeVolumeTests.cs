@@ -41,8 +41,8 @@ public sealed class UaeG11Lesson078PyramidConeVolumeTests
         };
         foreach (var item in expected)
         {
-            var example = Assert.Single(rich!.WorkedExamples.Where(v =>
-                v.Title.StartsWith(item.Id + " —", StringComparison.Ordinal)));
+            var example = Assert.Single(rich!.WorkedExamples, v =>
+                v.Title.StartsWith(item.Id + " —", StringComparison.Ordinal));
             Assert.Equal(item.Answer, example.Answer);
             Assert.True(example.Steps.Count() >= 3, item.Id);
         }
