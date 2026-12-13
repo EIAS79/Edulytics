@@ -31,6 +31,20 @@ public sealed class UaeG11Lesson078PyramidConeVolumeTests
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH",Lesson.Replace("UNIFIED","ADVANCED")));
         var rich=RichLessonContentV2Registry.Find(Lesson,"ar");
         Assert.NotNull(rich);Assert.Null(RichLessonContentV2Registry.Find(Lesson,"en"));
-        Assert.Contains(rich!.WorkedExamples,v=>v.Title.StartsWith("COOLDOWN-3",StringComparison.Ordinal));
+        // G11-078 uses the original authoring IDs CD1–CD3 in both native and canonical content.
+        // Verify all three actual cooldowns, not an identifier from a different lesson.
+        var expected = new[]
+        {
+            (Id: "CD1", Answer: "108π سم³"),
+            (Id: "CD2", Answer: "80 سم³"),
+            (Id: "CD3", Answer: "3")
+        };
+        foreach (var item in expected)
+        {
+            var example = Assert.Single(rich!.WorkedExamples.Where(v =>
+                v.Title.StartsWith(item.Id + " —", StringComparison.Ordinal)));
+            Assert.Equal(item.Answer, example.Answer);
+            Assert.True(example.Steps.Count() >= 3, item.Id);
+        }
     }
 }
