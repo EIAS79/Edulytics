@@ -8,6 +8,11 @@ on:
       - ".github/workflows/uae-g11-stage-d-rehearsal.yml"
       - "tools/curriculum/uae_g11_stage_d_rehearsal_fixture.py"
       - "tools/curriculum/uae_g11_stage_d_runtime.py"
+      - ".github/workflows/uae-g11-stage-d-source-terms.yml"
+      - "tools/curriculum/uae_g11_stage_d_source_term_reconciliation.py"
+      - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-*-source-elements.json"
+      - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/source-inventory.json"
+      - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-source-term-reconciliation.json"
 
 permissions:
   contents: read
