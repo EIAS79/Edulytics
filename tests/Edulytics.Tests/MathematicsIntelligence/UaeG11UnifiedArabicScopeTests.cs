@@ -53,6 +53,39 @@ public sealed class UaeG11UnifiedArabicScopeTests
     }
 
     [Fact]
+    public void FirstLessonRetainsMeasuredActivityThresholdApproximationAndErrorReasoning()
+    {
+        var rich = RichLessonContentV2Registry.Find(Lesson, "ar");
+        Assert.NotNull(rich);
+        var pack = Assert.Single(MathematicsCanonicalLessonContentSeeder.LoadEmbeddedDocuments(),
+            x => x.Lessons.Any(y => y.LessonCode == Lesson));
+        var canonical = Assert.Single(Assert.Single(pack.Lessons, x => x.LessonCode == Lesson).Translations);
+        var cone = Assert.Single(rich!.WorkedExamples, x => x.Title.Contains("E05", StringComparison.Ordinal));
+        var threshold = Assert.Single(rich.WorkedExamples, x => x.Title.Contains("E27", StringComparison.Ordinal));
+        var error = Assert.Single(rich.WorkedExamples, x => x.Title.Contains("E43", StringComparison.Ordinal));
+        var activity = Assert.Single(rich.WorkedExamples, x => x.Title == "\u0646\u0634\u0627\u0637 \u062a\u0637\u0628\u064a\u0642\u064a: \u0631\u0633\u0645 \u0627\u0644\u0623\u0633\u0637\u0648\u0627\u0646\u062a\u064a\u0646");
+        Assert.Contains("24\u03c0", cone.Answer);
+        Assert.Contains("75.4", cone.Answer);
+        Assert.Contains("390", threshold.Question);
+        Assert.Contains("400", threshold.Question);
+        Assert.Contains("435", threshold.Check);
+        Assert.Contains("\u22126\u221212 \u062e\u0637\u0623\u064b \u0625\u0644\u0649 \u22126+12", string.Join(" ", error.Steps));
+        Assert.Contains("\u0642\u0650\u0633 \u0646\u0635\u0641 \u0627\u0644\u0642\u0637\u0631 \u0648\u0627\u0644\u0627\u0631\u062a\u0641\u0627\u0639 \u0628\u0627\u0644\u0645\u0633\u0637\u0631\u0629", activity.Question);
+        Assert.Contains("20\u03c0", activity.Answer);
+        Assert.Contains("36\u03c0", activity.Answer);
+        Assert.Contains("16\u03c0", activity.Answer);
+        Assert.Contains("\u0645\u0631\u0628\u0639 x", canonical.KeyConceptsAndRules);
+        Assert.Contains("\u0645\u0643\u0639\u0628 x", canonical.KeyConceptsAndRules);
+        foreach (var example in new[] { cone, threshold, error, activity })
+        {
+            Assert.Contains(example.Question, canonical.WorkedExamples);
+            Assert.Contains(example.Answer, canonical.WorkedExamples);
+            foreach (var step in example.Steps)
+                Assert.Contains(step, canonical.StepByStepSolutions);
+        }
+    }
+
+    [Fact]
     public void FirstLessonHasExactArabicRichAndCanonicalBody()
     {
         var pack = Assert.Single(MathematicsCanonicalLessonContentSeeder.LoadEmbeddedDocuments(),

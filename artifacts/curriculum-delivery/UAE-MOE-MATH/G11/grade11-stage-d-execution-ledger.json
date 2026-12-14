@@ -8,13 +8,13 @@
     "lessons": 130,
     "units": 19
   },
-  "candidateSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
+  "candidateSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
   "testedRefKind": "branch",
   "mainSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-14T20:30:24.346953+00:00",
+  "updatedAtUtc": "2026-12-14T20:51:18.870007+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -212,7 +212,8 @@
     49333858921,
     49335483918,
     49369443828,
-    49370121628
+    49370121628,
+    49385711483
   ],
   "lessons": [
     {
@@ -227,9 +228,9 @@
       "sourceEdition": "2023–2024 cover; 2022–2023 interior",
       "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
       "sourceElementCount": 112,
-      "verifiedEquivalentCount": null,
-      "semanticParity": "UNKNOWN",
-      "candidateSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
+      "verifiedEquivalentCount": 112,
+      "semanticParity": 100.0,
+      "candidateSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
       "sourceDenominatorRecordedVerified": true,
       "unitTests": "NOT_RUN",
       "mathVerifier": "NOT_RUN",
@@ -243,26 +244,37 @@
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
         "POSITIVE_D3_RUNTIME_NOT_RUN",
-        "INDEPENDENT_SOURCE_SEMANTIC_PARITY_NOT_COMPLETE"
+        "CURRENT_TARGETED_SOURCE_REPAIR_CI_PENDING"
       ],
       "actionsRunIds": [
         49097471732,
         49329354175,
         49330429570,
         49333858921,
-        49370121628
+        49370121628,
+        49385711483
       ],
       "evidencePaths": [
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-checkpoint.json",
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
       ],
       "dStatus": "D_RUNNING",
-      "updatedAtUtc": "2026-12-14T20:30:24.346953+00:00",
+      "updatedAtUtc": "2026-12-14T20:51:18.870007+00:00",
       "stageDSubstantiveDerivationRepair": {
         "status": "STATIC_REPAIR_VERIFIED_CI_PENDING",
         "changedExampleCount": 34,
         "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
+      },
+      "semanticParityBasis": "Independent static source-to-original-counterpart review for 112 registered obligations; current targeted content corrections not yet compiled; runtime and human/rights verification remain open.",
+      "stageDIndependentSourceReview": {
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
+        "staticEquivalentCount": 112,
+        "sourceElementCount": 112,
+        "staticSemanticParityPercent": 100.0,
+        "runtime": "NOT_RUN",
+        "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579"
       }
     },
     {
@@ -5664,6 +5676,30 @@
         151940373026,
         151940373490
       ]
+    },
+    {
+      "candidateSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
+      "runId": 49385711483,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1984,
+        "failed": 0,
+        "total": 1984
+      },
+      "relatedRegressions": {
+        "passed": 15211,
+        "failed": 0,
+        "total": 15211
+      },
+      "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        151996072766,
+        151996073247,
+        151996073305
+      ]
     }
   ],
   "latestRepair": {
@@ -5860,7 +5896,7 @@
     "lessonOrdinal": 1,
     "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01",
     "baselineSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
-    "status": "STATIC_REPAIR_VERIFIED_CI_PENDING",
+    "status": "COMPILED_SHARDS_PASS_ON_PREVIOUS_REPAIR_SHA",
     "capturedAtUtc": "2026-12-14T20:30:24.346953+00:00",
     "changedExampleCount": 34,
     "arithmeticOrSymbolicChecks": 34,
@@ -5870,6 +5906,17 @@
     "otherCanonicalLessonsUnchanged": 129,
     "promptsAnswersAndChecksUnchanged": true,
     "scope": "Expand actual derivations in 34 original two-step examples; do not use repeated check statements as solution steps. No source parity, runtime, or release claim.",
-    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json",
+    "verifiedByRunId": 49385711483,
+    "verifiedOnSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259"
+  },
+  "g11_001IndependentSourceReview": {
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
+    "staticEquivalentCount": 112,
+    "sourceElementCount": 112,
+    "staticSemanticParityPercent": 100.0,
+    "status": "STATIC_SOURCE_REVIEW_COMPLETE_CURRENT_PATCH_CI_PENDING",
+    "runtime": "NOT_RUN",
+    "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579"
   }
 }
