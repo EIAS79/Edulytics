@@ -3,6 +3,11 @@ name: UAE Grade 11 Stage D - targeted notation repair
 on:
   push:
     branches: [feat/uae-g11-stage-d-targeted]
+    paths-ignore:
+      - ".github/workflows/uae-g11-stage-d-targeted.yml"
+      - ".github/workflows/uae-g11-stage-d-rehearsal.yml"
+      - "tools/curriculum/uae_g11_stage_d_rehearsal_fixture.py"
+      - "tools/curriculum/uae_g11_stage_d_runtime.py"
 
 permissions:
   contents: read

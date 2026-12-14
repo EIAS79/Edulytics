@@ -1,0 +1,121 @@
+name: UAE Grade 11 Stage D - disposable positive runtime rehearsal
+
+on:
+  push:
+    branches: [feat/uae-g11-stage-d-targeted]
+    paths:
+      - '.github/workflows/uae-g11-stage-d-rehearsal.yml'
+      - 'tools/curriculum/uae_g11_stage_d_rehearsal_fixture.py'
+      - 'tools/curriculum/uae_g11_stage_d_runtime.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uae-g11-stage-d-rehearsal-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  positive-runtime-rehearsal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_DB: edulytics_clean_ci
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd="pg_isready -U postgres -d edulytics_clean_ci"
+          --health-interval=5s --health-timeout=5s --health-retries=20
+    env:
+      CI: 'true'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+      EDULYTICS_CI_REHEARSAL: 'true'
+      EDULYTICS_CI_REHEARSAL_PROGRAMME: UAE-G11
+      EDULYTICS_G11_CI_RELEASE_REHEARSAL: DERIVED_TEST_FIXTURE_ONLY
+      EDULYTICS_CLEAN_DATABASE_NAME: edulytics_clean_ci
+      EDULYTICS_CLEAN_SEED_CONFIRM: I_CONFIRM_NEW_EMPTY_DATABASE
+      ConnectionStrings__DefaultConnection: 'Host=127.0.0.1;Port=5432;Database=edulytics_clean_ci;Username=postgres;Password=postgres;SSL Mode=Disable'
+      ConnectionStrings__MigrationConnection: 'Host=127.0.0.1;Port=5432;Database=edulytics_clean_ci;Username=postgres;Password=postgres;SSL Mode=Disable'
+      EDULYTICS_CLEAN_DATABASE_CONNECTION: 'Host=127.0.0.1;Port=5432;Database=edulytics_clean_ci;Username=postgres;Password=postgres;SSL Mode=Disable'
+      ASPNETCORE_ENVIRONMENT: Staging
+      PGPASSWORD: postgres
+      Edulytics__LessonContent__ReadFromJson: 'true'
+      Edulytics__Deployment__CleanBootstrap: 'true'
+      Edulytics__Deployment__RunStartupDataMaintenance: 'false'
+      Edulytics__Deployment__SeedCurriculum: 'false'
+      Edulytics__PresentationDemo__Provision: 'false'
+      Edulytics__MeetingDemo__ResetAndSeed: 'false'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare disposable derived fixture (never commit or deploy)
+        run: python3 tools/curriculum/uae_g11_stage_d_rehearsal_fixture.py
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.200'
+      - name: Shared restore and build
+        id: build
+        run: |
+          dotnet tool restore
+          dotnet restore src/Edulytics.Web/Edulytics.Web.csproj
+          dotnet restore tools/Edulytics.CleanSeed/Edulytics.CleanSeed.csproj
+          dotnet restore tools/Edulytics.CiFixtures/Edulytics.CiFixtures.csproj
+          dotnet build src/Edulytics.Web/Edulytics.Web.csproj -c Release --no-restore
+          dotnet build tools/Edulytics.CleanSeed/Edulytics.CleanSeed.csproj -c Release --no-restore -p:BuildProjectReferences=false
+          dotnet build tools/Edulytics.CiFixtures/Edulytics.CiFixtures.csproj -c Release --no-restore -p:BuildProjectReferences=false
+      - name: D.3 disposable derived-fixture catalogue and Practice diagnostic
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/curriculum/uae_g11_stage_d_runtime.py
+          dotnet publish src/Edulytics.Web/Edulytics.Web.csproj -c Release --no-build --no-restore -o /tmp/g11-web-publish
+          dotnet ef database update --project src/Edulytics.Data/Edulytics.Data.csproj --startup-project src/Edulytics.Web/Edulytics.Web.csproj --context EdulyticsDbContext --configuration Release --no-build
+          dotnet run --project tools/Edulytics.CleanSeed/Edulytics.CleanSeed.csproj -c Release --no-build --no-restore
+          export Edulytics__MeetingDemo__Password="$(openssl rand -hex 24)Aa1!"
+          echo "::add-mask::$Edulytics__MeetingDemo__Password"
+          export Edulytics__MeetingDemo__ResetAndSeed='true'
+          if ! dotnet run --project tools/Edulytics.CiFixtures/Edulytics.CiFixtures.csproj -c Release --no-build --no-restore -- academic >/tmp/g11-fixture.log 2>&1; then
+            tail -n 80 /tmp/g11-fixture.log | grep -Eiv 'password|credential|secret|connection' || true
+            exit 1
+          fi
+          grep -q 'MEETING_DEMO_SEED_COMPLETED' /tmp/g11-fixture.log
+          if python3 -c 'import json; from pathlib import Path; exit(0 if json.loads(Path("src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json").read_text(encoding="utf-8-sig"))["Status"]=="Published" else 1)'; then
+            python3 -m pip install --disable-pip-version-check 'playwright==1.56.0'
+            python3 -m playwright install --with-deps chromium
+          fi
+          openssl req -x509 -newkey rsa:2048 -nodes -days 1 -keyout /tmp/g11-key.pem -out /tmp/phase-uat-cert.pem -subj '/CN=localhost' -addext 'subjectAltName=DNS:localhost,IP:127.0.0.1' >/dev/null 2>&1
+          openssl pkcs12 -export -out /tmp/g11-identity.pfx -inkey /tmp/g11-key.pem -in /tmp/phase-uat-cert.pem -passout pass:local-test-tls >/dev/null 2>&1
+          export ASPNETCORE_URLS='https://127.0.0.1:5052'
+          export ASPNETCORE_Kestrel__Certificates__Default__Path=/tmp/g11-identity.pfx
+          export ASPNETCORE_Kestrel__Certificates__Default__Password=local-test-tls
+          export Edulytics__MeetingDemo__ResetAndSeed='false'
+          export Edulytics__Deployment__CleanBootstrap='false'
+          export Edulytics__Deployment__RunStartupMigrations='false'
+          export ASPNETCORE_CONTENTROOT=/tmp/g11-web-publish
+          dotnet /tmp/g11-web-publish/Edulytics.Web.dll >/tmp/g11-web.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          ready=false
+          for attempt in $(seq 1 90); do
+            if curl --fail --silent --cacert /tmp/phase-uat-cert.pem https://localhost:5052/health/ready >/dev/null; then ready=true; break; fi
+            if ! kill -0 "$server_pid" 2>/dev/null; then break; fi
+            sleep 3
+          done
+          if [ "$ready" != true ]; then
+            tail -n 80 /tmp/g11-web.log | grep -Eiv 'password|credential|secret|connection' || true
+            exit 1
+          fi
+          python3 tools/curriculum/uae_g11_stage_d_runtime.py
+      - name: Preserve D.3 diagnostic evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g11-derived-runtime-diagnostic-${{ github.sha }}
+          path: /tmp/uae-g11-stage-d-runtime/
+          if-no-files-found: warn
+          retention-days: 30
