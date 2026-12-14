@@ -9,10 +9,10 @@
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "sourceEdition": "2023–2024 cover; 2022–2023 interior",
   "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
-  "sourceElementCount": null,
+  "sourceElementCount": 112,
   "verifiedEquivalentCount": null,
   "semanticParity": "UNKNOWN",
-  "candidateSha": "eaa75d7cb1a1f9355cbe1b59e1e25877dcc57b01",
+  "candidateSha": "65366f9ba6f27209dc0e285d21ec49aeca716174",
   "sourceDenominatorRecordedVerified": true,
   "unitTests": "NOT_RUN",
   "mathVerifier": "NOT_RUN",
@@ -25,12 +25,15 @@
   "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
   "humanReviewStatus": "NOT_VERIFIED",
   "openDefects": [
-    "D3_RUNTIME_NOT_RUN",
-    "INDEPENDENT_SOURCE_SEMANTIC_PARITY_NOT_COMPLETE"
+    "POSITIVE_D3_RUNTIME_NOT_RUN",
+    "INDEPENDENT_SOURCE_SEMANTIC_PARITY_NOT_COMPLETE",
+    "Q42_VISUAL_PATCH_PENDING_CI",
+    "G11_PRACTICE_SCOPE_GUARD_PATCH_PENDING_CI"
   ],
   "actionsRunIds": [
     49097471732,
-    49329354175
+    49329354175,
+    49330429570
   ],
   "evidencePaths": [
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
@@ -39,7 +42,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-evidence-index.md"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-14T16:04:41Z",
+  "updatedAtUtc": "2026-12-14T16:12:48Z",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -47,7 +50,7 @@
   "stageDSourceReview": {
     "primarySource": "T2 PDF18–23",
     "primarySourceSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
-    "supplementarySource": "G1 PDF27–32; hash matches but remote rendered text is unreadable in current direct preview",
+    "supplementarySource": "G1 physical PDF27–32 directly rendered with PyMuPDF at 1.7x, all six pages readable; same 67 numbered questions and source action sequence as T2; distinct printed page numbering and cover/edition retained.",
     "numberedItemsVisuallyConfirmed": 67,
     "numberedSubpartActions": 77,
     "registeredInstructionalActions": 26,
@@ -56,17 +59,20 @@
     "sourceShapeLocatorsClarified": 12,
     "teacherActivityLocatorsCorrected": 4,
     "independentCompleteSemanticParity": "UNKNOWN",
-    "sourceDenominatorChanged": false
+    "sourceDenominatorChanged": false,
+    "supplementaryReadability": "RESOLVED",
+    "sourceElementCount": 112,
+    "visualDefect": "Q42 activity versus prior E22 equal-volume diagram mismatch corrected; new test pending"
   },
   "stageDTechnicalEvidence": {
-    "scope": "aggregate, not per-lesson test result",
-    "runId": 49329354175,
+    "scope": "previous tested SHA; aggregate not per-lesson result",
+    "runId": 49330429570,
     "compiledGrade11Passed": 1975,
     "compiledGrade11Total": 1975,
     "sharedRegressionPassed": 15202,
     "sharedRegressionTotal": 15202,
-    "runtimeDiagnostic": "FAILED_BEFORE_DATABASE_MIGRATION",
+    "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
     "sourceGate": "FAIL"
   },
-  "timestampNote": "Latest completed CI evidence time; not a claim of source review exact timestamp."
+  "timestampNote": "Latest completed CI evidence time; current patch is untested."
 }

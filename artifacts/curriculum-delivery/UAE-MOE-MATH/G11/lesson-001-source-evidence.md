@@ -62,3 +62,10 @@ Checkpoint: READY_FOR_STAGE_D means authoring complete for the approved source s
 Reopened primary T2 PDF18–23 with matching SHA-256, visually counted 67 numbered questions and 77 numbered/subpart actions. Registered instructional actions (26) and visual obligations (9) remain separately tracked; this does not certify complete independent semantic coverage. G1 file hash also matched, but the remote six-page rendered preview does not show readable text, so no additional independent full G1 confirmation is asserted.
 
 For Q7–9, Q13–14, Q18, Q20–23, Q32–33 the existing source_expression modes preserve the corresponding source operation structure. Their previous native example pointers are supporting explanations, not exact task-shaped proof. The source ledger now identifies the original exact engine and mode explicitly. Q42a–d map primarily to the existing drawing, table, verbal and algebraic activity (native WorkedExamples index 53) and rubric item 0; the prior numerical comparison remains supplemental. No duplicate content authored or existing valid content removed. No independent complete source parity or actual runtime success claimed.
+
+
+## Stage D continuation — G11-001 source and visual correction
+
+Re-rendered the six G1 physical pages 27–32 directly at 1.7x in PyMuPDF: all readable, matching T2 physical pages 18–23 in the 67 numbered-question sequence and 77 numbered/subpart obligations. 26 instructional obligations and 9 visual obligations remain separately recorded (112 total). Both sources are now readable for this lesson. Independent complete semantic-equivalence numerator, final source parity and D_VERIFIED are not asserted.
+
+Q42 drawing/measurement/table/word/algebra activity previously pointed to a diagram of the E22 equal-volume comparison. Corrected the existing activity visual labels and original measurement instructions to r1=2,h1=5, r2=3,h2=4, giving 20π,36π and difference 16π. Teacher rubric now explicitly checks actual ruler measurement, units, and explanation of deviations. Existing E22 equal-volume worked example and table retained. Added a focused native visual/activity alignment test; runtime pending.

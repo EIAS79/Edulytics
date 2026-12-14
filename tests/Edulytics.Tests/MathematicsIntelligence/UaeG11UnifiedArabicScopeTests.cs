@@ -36,6 +36,23 @@ public sealed class UaeG11UnifiedArabicScopeTests
     }
 
     [Fact]
+    public void CylinderActivityVisualMatchesItsOwnUnequalVolumeTask()
+    {
+        var rich = RichLessonContentV2Registry.Find(Lesson, "ar");
+        Assert.NotNull(rich);
+        var diagram = Assert.Single(rich!.Visuals, v =>
+            v.Kind == RichLessonVisualKind.DimensionedGeometry && v.PrimaryLabel == "cylinders");
+        Assert.Equal(new[] { "r=2", "h=5", "r=3", "h=4" }, diagram.Items);
+        Assert.Contains("20π", diagram.Description);
+        Assert.Contains("36π", diagram.Description);
+        Assert.Contains("16π", diagram.Description);
+        var activity = Assert.Single(rich.WorkedExamples, x => x.Title == "نشاط تطبيقي: رسم الأسطوانتين");
+        Assert.Contains("20π", activity.Answer);
+        Assert.Contains("36π", activity.Answer);
+        Assert.Contains("16π", activity.Answer);
+    }
+
+    [Fact]
     public void FirstLessonHasExactArabicRichAndCanonicalBody()
     {
         var pack = Assert.Single(MathematicsCanonicalLessonContentSeeder.LoadEmbeddedDocuments(),

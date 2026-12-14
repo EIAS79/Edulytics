@@ -8,7 +8,7 @@
     "lessons": 130,
     "units": 19
   },
-  "candidateSha": "eaa75d7cb1a1f9355cbe1b59e1e25877dcc57b01",
+  "candidateSha": "65366f9ba6f27209dc0e285d21ec49aeca716174",
   "testedRefKind": "branch",
   "mainSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
@@ -207,7 +207,8 @@
     48171317851,
     48172354907,
     49097471732,
-    49329354175
+    49329354175,
+    49330429570
   ],
   "lessons": [
     {
@@ -221,10 +222,10 @@
       "contentVersion": "g11-unified-ar-v2-020-authored",
       "sourceEdition": "2023–2024 cover; 2022–2023 interior",
       "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
-      "sourceElementCount": null,
+      "sourceElementCount": 112,
       "verifiedEquivalentCount": null,
       "semanticParity": "UNKNOWN",
-      "candidateSha": "d9868e843edf805c0d061e42d41b385bf36b8949",
+      "candidateSha": "65366f9ba6f27209dc0e285d21ec49aeca716174",
       "sourceDenominatorRecordedVerified": true,
       "unitTests": "NOT_RUN",
       "mathVerifier": "NOT_RUN",
@@ -236,17 +237,23 @@
       "practicePassedCount": null,
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
-      "openDefects": [],
+      "openDefects": [
+        "POSITIVE_D3_RUNTIME_NOT_RUN",
+        "INDEPENDENT_SOURCE_SEMANTIC_PARITY_NOT_COMPLETE",
+        "Q42_VISUAL_PATCH_PENDING_CI",
+        "G11_PRACTICE_SCOPE_GUARD_PATCH_PENDING_CI"
+      ],
       "actionsRunIds": [
         49097471732,
-        49329354175
+        49329354175,
+        49330429570
       ],
       "evidencePaths": [
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-checkpoint.json"
       ],
       "dStatus": "D_RUNNING",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-14T16:12:48Z"
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
@@ -5529,6 +5536,33 @@
         151793896599,
         151793896207
       ]
+    },
+    {
+      "candidateSha": "65366f9ba6f27209dc0e285d21ec49aeca716174",
+      "runId": 49330429570,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1975,
+        "failed": 0,
+        "total": 1975
+      },
+      "relatedRegressions": {
+        "passed": 15202,
+        "failed": 0,
+        "total": 15202
+      },
+      "authenticatedE2E": "NOT_RUN",
+      "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
+      "compiledArtifactId": 16779035302,
+      "runtimeArtifactId": 16777825829,
+      "sourceGateArtifactId": 16774959885,
+      "jobs": [
+        151797758853,
+        151797758805,
+        151797758257
+      ]
     }
   ],
   "latestRepair": {
@@ -5708,5 +5742,5 @@
     "sourceEditionM2": "UNKNOWN; approved index explicitly records no cover proving year",
     "acceptance": "unchanged; sequential ledger closure; no D_VERIFIED or release without source/runtime gates"
   },
-  "latestCompletedTechnicalRunAtUtc": "2026-12-14T16:04:41Z"
+  "latestCompletedTechnicalRunAtUtc": "2026-12-14T16:12:48Z"
 }
