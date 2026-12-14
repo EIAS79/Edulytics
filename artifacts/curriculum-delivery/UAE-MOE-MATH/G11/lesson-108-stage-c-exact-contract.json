@@ -1,0 +1,64 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:08",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u16.l08.induction_step_choice"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u16.l08.induction_step_choice",
+      "skillId": "supporting.algebra.expressions",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-108-M2-275-Q34-ACTION-1",
+        "G11-108-M2-275-Q35-ACTION-1",
+        "G11-108-M2-276-Q41-ACTION-1",
+        "G11-108-G2-164-G2C1-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [],
+  "reusedFamilySourceActions": [],
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u16.l08.induction_step_choice"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson108SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-108-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-108-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-021",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "TEACHER_REVIEW_REQUIRED",
+  "scale": "0 غير محقق، 1 جزئي، 2 محقق لكل معيار.",
+  "rubrics": [
+    {
+      "id": "MATRIX",
+      "criteria": [
+        {
+          "name": "المعيار 1",
+          "points": 2,
+          "standard": "يحدد عدد الصفوف والأعمدة بالترتيب الصحيح."
+        },
+        {
+          "name": "المعيار 2",
+          "points": 2,
+          "standard": "يحدد المدخل وفق مؤشري الصف والعمود ويميز نوع المصفوفة."
+        },
+        {
+          "name": "المعيار 3",
+          "points": 2,
+          "standard": "يتحقق من الأبعاد وموقع العنصر."
+        }
+      ],
+      "appliesTo": [
+        "G11-021-INTRO",
+        "G11-021-TYPES",
+        "G11-021-G1A",
+        "G11-021-G1B",
+        "G11-021-Q1",
+        "G11-021-Q2",
+        "G11-021-Q3",
+        "G11-021-Q4",
+        "G11-021-Q5",
+        "G11-021-Q6",
+        "G11-021-COOLDOWN"
+      ]
+    },
+    {
+      "id": "EQUALITY",
+      "criteria": [
+        {
+          "name": "المعيار 1",
+          "points": 2,
+          "standard": "يقارن أبعاد المصفوفتين ثم جميع العناصر المتناظرة."
+        },
+        {
+          "name": "المعيار 2",
+          "points": 2,
+          "standard": "يكتب المعادلات الصحيحة ويحل المجاهيل."
+        },
+        {
+          "name": "المعيار 3",
+          "points": 2,
+          "standard": "يعوض في كل مدخل للتأكد من التساوي."
+        }
+      ],
+      "appliesTo": [
+        "G11-021-EX2A",
+        "G11-021-EX2B",
+        "G11-021-G2",
+        "G11-021-Q12",
+        "G11-021-Q17",
+        "G11-021-Q18",
+        "G11-021-Q19",
+        "G11-021-Q20",
+        "G11-021-Q21",
+        "G11-021-Q22"
+      ]
+    },
+    {
+      "id": "DATA",
+      "criteria": [
+        {
+          "name": "المعيار 1",
+          "points": 2,
+          "standard": "يحدد مدلول الصفوف والأعمدة والوحدات ويحافظ على كل سجل."
+        },
+        {
+          "name": "المعيار 2",
+          "points": 2,
+          "standard": "ينقل البيانات أو يفرز الصف كاملاً دون فصل القيم."
+        },
+        {
+          "name": "المعيار 3",
+          "points": 2,
+          "standard": "يحسب المجاميع أو الإيرادات ويفسرها ويبرر الاستنتاج."
+        }
+      ],
+      "appliesTo": [
+        "G11-021-EX1",
+        "G11-021-Q10",
+        "G11-021-Q11",
+        "G11-021-Q13",
+        "G11-021-Q14",
+        "G11-021-Q15",
+        "G11-021-Q16",
+        "G11-021-Q23"
+      ]
+    },
+    {
+      "id": "SPREADSHEET",
+      "criteria": [
+        {
+          "name": "المعيار 1",
+          "points": 2,
+          "standard": "يضع العناوين والبيانات في الخلايا الصحيحة."
+        },
+        {
+          "name": "المعيار 2",
+          "points": 2,
+          "standard": "يستخدم SUM بالنطاق الصحيح للصف أو العمود."
+        },
+        {
+          "name": "المعيار 3",
+          "points": 2,
+          "standard": "يفسر المجاميع ويبرهن أن المجموعين متساويان ويقارن الورقة بالمصفوفة."
+        }
+      ],
+      "appliesTo": [
+        "G11-021-EX3",
+        "G11-021-Q24-ACTIVITY"
+      ]
+    },
+    {
+      "id": "OPEN",
+      "criteria": [
+        {
+          "name": "المعيار 1",
+          "points": 2,
+          "standard": "ينشئ مصفوفة تحقق الشكل المطلوب."
+        },
+        {
+          "name": "المعيار 2",
+          "points": 2,
+          "standard": "يشرح سبب تحقق الخاصية، مع قبول الأمثلة المختلفة الصحيحة."
+        }
+      ],
+      "appliesTo": [
+        "G11-021-Q9"
+      ]
+    },
+    {
+      "id": "REVIEW",
+      "criteria": [
+        {
+          "name": "المعيار 1",
+          "points": 2,
+          "standard": "يختبر قيمة مستقلة للتعبير."
+        },
+        {
+          "name": "المعيار 2",
+          "points": 2,
+          "standard": "يقدم مثالًا مضادًا صحيحًا ويبرر نفي التعميم."
+        }
+      ],
+      "appliesTo": [
+        "G11-021-Q24-REVIEW"
+      ]
+    }
+  ],
+  "digitalCompanionRouting": [
+    {
+      "sourceElementId": "G11-021-INTRO",
+      "sourceItem": "INTRO",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_entry",
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-TYPES",
+      "sourceItem": "TYPES",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_type"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-EX1",
+      "sourceItem": "EX1",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_data_order",
+        "uae.g11.unified.u03.l05.matrix_dimensions",
+        "uae.g11.unified.u03.l05.matrix_entry"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-G1A",
+      "sourceItem": "G1A",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-G1B",
+      "sourceItem": "G1B",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-EX2A",
+      "sourceItem": "EX2A",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-EX2B",
+      "sourceItem": "EX2B",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-G2",
+      "sourceItem": "G2",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-EX3",
+      "sourceItem": "EX3",
+      "rubric": "SPREADSHEET",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_data_order",
+        "uae.g11.unified.u03.l05.matrix_totals"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q1",
+      "sourceItem": "Q1",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q2",
+      "sourceItem": "Q2",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_entry"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q3",
+      "sourceItem": "Q3",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q4",
+      "sourceItem": "Q4",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q5",
+      "sourceItem": "Q5",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q6",
+      "sourceItem": "Q6",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q9",
+      "sourceItem": "Q9",
+      "rubric": "OPEN",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_type"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q10",
+      "sourceItem": "Q10",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q11",
+      "sourceItem": "Q11",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_weighted_revenue"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q12",
+      "sourceItem": "Q12",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q13",
+      "sourceItem": "Q13",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q14",
+      "sourceItem": "Q14",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q15",
+      "sourceItem": "Q15",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q16",
+      "sourceItem": "Q16",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_data_order",
+        "uae.g11.unified.u03.l05.matrix_dimensions",
+        "uae.g11.unified.u03.l05.matrix_entry"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q17",
+      "sourceItem": "Q17",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q18",
+      "sourceItem": "Q18",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q19",
+      "sourceItem": "Q19",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q20",
+      "sourceItem": "Q20",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q21",
+      "sourceItem": "Q21",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q22",
+      "sourceItem": "Q22",
+      "rubric": "EQUALITY",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q23",
+      "sourceItem": "Q23",
+      "rubric": "DATA",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_table_comparison"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-Q24-REVIEW",
+      "sourceItem": "Q24-REVIEW",
+      "rubric": "REVIEW",
+      "families": [],
+      "scope": "PREREQUISITE_REVIEW",
+      "assessmentRoute": "TEACHER_REVIEW_REQUIRED"
+    },
+    {
+      "sourceElementId": "G11-021-Q24-ACTIVITY",
+      "sourceItem": "Q24-ACTIVITY",
+      "rubric": "SPREADSHEET",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_data_order"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    },
+    {
+      "sourceElementId": "G11-021-COOLDOWN",
+      "sourceItem": "COOLDOWN",
+      "rubric": "MATRIX",
+      "families": [
+        "uae.g11.unified.u03.l05.matrix_dimensions",
+        "uae.g11.unified.u03.l05.matrix_entry",
+        "uae.g11.unified.u03.l05.matrix_totals",
+        "uae.g11.unified.u03.l05.matrix_equality_variables"
+      ],
+      "scope": "CORE",
+      "assessmentRoute": "EXACT_COMPANION_AND_TEACHER_REVIEW"
+    }
+  ],
+  "testsRun": "WRITTEN_NOT_RUN"
+}

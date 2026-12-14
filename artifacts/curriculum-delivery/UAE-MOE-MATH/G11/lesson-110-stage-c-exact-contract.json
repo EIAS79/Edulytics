@@ -1,0 +1,92 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [],
+  "implementedFamilies": [],
+  "reusedFamilies": [
+    "uae.g10.general.u16.l01.sample_space_product_count",
+    "uae.g10.general.u16.l01.sample_space_three_stages",
+    "uae.g10.general.u16.l02.combinations_two_members"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u16.l01.sample_space_product_count",
+      "sourceActionIds": [
+        "G11-110-T1-160-E1-ACTION-1",
+        "G11-110-T1-163-Q1-ACTION-1",
+        "G11-110-T1-163-Q2-ACTION-1",
+        "G11-110-T1-163-Q6-ACTION-1",
+        "G11-110-T1-163-Q7-ACTION-1",
+        "G11-110-T1-163-Q8-ACTION-1",
+        "G11-110-T1-163-Q9-ACTION-1",
+        "G11-110-T1-163-Q10-ACTION-1",
+        "G11-110-T1-164-Q11-ACTION-1",
+        "G11-110-T1-164-Q19-ACTION-1",
+        "G11-110-T1-164-Q20a-ACTION-1",
+        "G11-110-T1-165-Q23a-ACTION-1",
+        "G11-110-T1-165-Q23b-ACTION-1",
+        "G11-110-T1-165-Q26-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u16.l01.sample_space_three_stages",
+      "sourceActionIds": [
+        "G11-110-T1-160-G1-ACTION-1",
+        "G11-110-T1-161-E2-ACTION-1",
+        "G11-110-T1-161-G2-ACTION-1",
+        "G11-110-T1-162-E3-ACTION-1",
+        "G11-110-T1-162-G3a-ACTION-1",
+        "G11-110-T1-162-G3b-ACTION-1",
+        "G11-110-T1-162-G3c-ACTION-1",
+        "G11-110-T1-163-Q3-ACTION-1",
+        "G11-110-T1-163-Q4-ACTION-1",
+        "G11-110-T1-163-Q5-ACTION-1",
+        "G11-110-T1-164-Q12-ACTION-1",
+        "G11-110-T1-164-Q13-ACTION-1",
+        "G11-110-T1-164-Q14-ACTION-1",
+        "G11-110-T1-164-Q15-ACTION-1",
+        "G11-110-T1-164-Q16-ACTION-1",
+        "G11-110-T1-164-Q17-ACTION-1",
+        "G11-110-T1-164-Q18-ACTION-1",
+        "G11-110-T1-164-Q20b-ACTION-1",
+        "G11-110-T1-165-Q22a-ACTION-1",
+        "G11-110-T1-165-Q22b-ACTION-1",
+        "G11-110-T1-165-Q25-ACTION-1",
+        "G11-110-T1-165-Q29-ACTION-1",
+        "G11-110-T1-166-Q33-ACTION-1",
+        "G11-110-T1-166-Q34-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u16.l02.combinations_two_members",
+      "sourceActionIds": [
+        "G11-110-T1-166-Q31-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u16.l01.sample_space_product_count",
+    "uae.g10.general.u16.l01.sample_space_three_stages",
+    "uae.g10.general.u16.l02.combinations_two_members"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson110SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-110-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-110-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l01-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

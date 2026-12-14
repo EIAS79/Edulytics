@@ -1,0 +1,205 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u08.l05.line_of_sight_context",
+    "uae.g11.unified.u08.l05.centroid_coordinates_exact"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u08.l05.line_of_sight_context",
+      "skillId": "trigonometry.right_triangle.sin_cos_tan",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-053-T1-61-E1-ACTION-1",
+        "G11-053-T1-63-E3-ACTION-1",
+        "G11-053-T1-64-Q3-ACTION-1",
+        "G11-053-T1-64-Q4-ACTION-1",
+        "G11-053-T1-64-Q8-ACTION-1",
+        "G11-053-T1-65-Q9-ACTION-1",
+        "G11-053-T1-65-Q14-ACTION-1",
+        "G11-053-T1-66-Q16-ACTION-1",
+        "G11-053-T1-67-Q21-ACTION-1",
+        "G11-053-T1-67-Q24-ACTION-1"
+      ],
+      "independentVerifier": "Independent defining trig or centroid equation; source drawing and explanation retained in Arabic rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l05.centroid_coordinates_exact",
+      "skillId": "geometry.triangles.centroid_orthocenter",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-053-T1-68-Q41-ACTION-1",
+        "G11-053-T1-68-Q42-ACTION-1",
+        "G11-053-T1-68-Q43-ACTION-1",
+        "G11-053-T1-68-Q44-ACTION-1"
+      ],
+      "independentVerifier": "Independent defining trig or centroid equation; source drawing and explanation retained in Arabic rubric."
+    }
+  ],
+  "reusedFamilies": [
+    "algebra.linear.systems.two_by_two.integer_coefficients",
+    "uae.g10.general.u11.l01.proportion_missing_term",
+    "uae.g11.unified.u08.l02.exact_fractional_length",
+    "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+    "uae.g11.unified.u08.l04.compound_right_triangle",
+    "uae.g11.unified.u08.l04.inverse_angle_rounded",
+    "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "algebra.linear.systems.two_by_two.integer_coefficients",
+      "sourceActionIds": [
+        "G11-053-T1-68-Q30-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+    },
+    {
+      "family": "uae.g10.general.u11.l01.proportion_missing_term",
+      "sourceActionIds": [
+        "G11-053-T1-67-Q27-ACTION-1",
+        "G11-053-T1-68-Q45-ACTION-1",
+        "G11-053-T1-68-Q46-ACTION-1",
+        "G11-053-T1-68-Q47-ACTION-1",
+        "G11-053-T1-68-Q48-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.exact_fractional_length",
+      "sourceActionIds": [
+        "G11-053-T1-75-STD-Q1-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+      "sourceActionIds": [
+        "G11-053-T1-62-E2-ACTION-1",
+        "G11-053-T1-62-G2-ACTION-1",
+        "G11-053-T1-64-Q1-ACTION-1",
+        "G11-053-T1-64-Q2-ACTION-1",
+        "G11-053-T1-65-Q12-ACTION-1",
+        "G11-053-T1-65-Q15-ACTION-1",
+        "G11-053-T1-66-Q17-ACTION-1",
+        "G11-053-T1-66-Q19-ACTION-2",
+        "G11-053-T1-66-Q20-ACTION-1",
+        "G11-053-T1-66-Q20-ACTION-2",
+        "G11-053-T1-68-Q29-ACTION-1",
+        "G11-053-T1-72-REV-Q35-ACTION-1",
+        "G11-053-T1-73-TEST-Q14-ACTION-1",
+        "G11-053-T1-73-TEST-Q20-ACTION-1",
+        "G11-053-T1-77-STD-Q6-ACTION-1",
+        "G11-053-T1-77-STD-Q9-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.compound_right_triangle",
+      "sourceActionIds": [
+        "G11-053-T1-63-G3-ACTION-1",
+        "G11-053-T1-64-Q6-ACTION-1",
+        "G11-053-T1-65-Q10-ACTION-1",
+        "G11-053-T1-65-Q11-ACTION-1",
+        "G11-053-T1-66-Q18-ACTION-1",
+        "G11-053-T1-68-Q28-ACTION-1",
+        "G11-053-T1-68-Q38-ACTION-1",
+        "G11-053-T1-72-REV-E5-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.inverse_angle_rounded",
+      "sourceActionIds": [
+        "G11-053-T1-62-G1-ACTION-1",
+        "G11-053-T1-64-Q5-ACTION-1",
+        "G11-053-T1-64-Q7-ACTION-1",
+        "G11-053-T1-65-Q13-ACTION-1",
+        "G11-053-T1-66-Q19-ACTION-1",
+        "G11-053-T1-68-Q31-ACTION-1",
+        "G11-053-T1-72-REV-Q34-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+    },
+    {
+      "family": "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded",
+      "sourceActionIds": [
+        "G11-053-T1-68-Q32-ACTION-1",
+        "G11-053-T1-68-Q33-ACTION-1",
+        "G11-053-T1-68-Q34-ACTION-1",
+        "G11-053-T1-68-Q35-ACTION-1",
+        "G11-053-T1-68-Q36-ACTION-1",
+        "G11-053-T1-68-Q37-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill; full open or multi-step task retains teacher rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "algebra.linear.systems.two_by_two.integer_coefficients",
+    "uae.g10.general.u11.l01.proportion_missing_term",
+    "uae.g11.unified.u08.l02.exact_fractional_length",
+    "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+    "uae.g11.unified.u08.l04.compound_right_triangle",
+    "uae.g11.unified.u08.l04.inverse_angle_rounded",
+    "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded",
+    "uae.g11.unified.u08.l05.centroid_coordinates_exact",
+    "uae.g11.unified.u08.l05.line_of_sight_context"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson053ElevationTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-053-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-053-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l05-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run written Stage D tests for Arabic/native canonical parity, exact grading, visuals, fallback and learner flows.",
+    "Independent Stage D source-level verification; no independently certified source parity percentage.",
+    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
+  ]
+}

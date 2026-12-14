@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-021",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_ELEMENTS_RECONCILED; DOCUMENTED_SOURCE_OMISSION; DENOMINATOR_INCOMPLETE",
+  "stageB": "VISIBLE_SOURCE_ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; RUNTIME_UNVERIFIED",
+  "stageC": "NINE_SOURCE_SPECIFIC_EXTENSIONS; WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": false,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 22,
+  "nextEligibleLessonOrdinal": 22,
+  "sourceCounts": {
+    "visibleNumberedItems": 23,
+    "referencedUnavailableItems": 2,
+    "uniqueAuthoredNumberedAlternatives": 23,
+    "numberedActions": 70,
+    "printedMultipartChildren": 13,
+    "instructionalActions": 56,
+    "visualFunctions": 56,
+    "originalCoolDownActions": 3,
+    "nativeWorkedExamples": 33,
+    "nativeVisualEntries": 57
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [
+    {
+      "sourceElementId": "G11-021-T2-Q7-UNAVAILABLE",
+      "status": "SOURCE_UNAVAILABLE",
+      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
+      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
+      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
+      "nonBlockingForVisibleContentAuthoring": true
+    },
+    {
+      "sourceElementId": "G11-021-T2-Q8-UNAVAILABLE",
+      "status": "SOURCE_UNAVAILABLE",
+      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
+      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
+      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
+      "nonBlockingForVisibleContentAuthoring": true
+    }
+  ],
+  "authoringEvidence": {
+    "parentCommit": "943826bb6434a9a1a50f8fee5af5a2b56eafd4c7",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l05-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "dd0217ffeb9d2133578a3280f8808238a6f356ef849b6e0c1f1e1345f8d87bf6",
+    "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-targeted-test-fixtures.json"
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-teacher-rubric.json",
+  "continuationLog": {
+    "StartedUtc": null,
+    "RecordedUtc": "2026-11-30T23:10:48.206Z",
+    "DurationSeconds": null,
+    "DesktopCalls": 2,
+    "GitHubCalls": null,
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixFundamentalsTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-targeted-test-fixtures.json"
+    ],
+    "TestsRun": "NOT_RUN",
+    "note": "Actual source lookup two directory reads; cumulative elapsed time unavailable. Cross-edition PDF source review and disposition; exact cumulative timing not available.",
+    "ModifiedPaths": [
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-stage-a-c-checkpoint.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-stage-c-exact-contract.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-evidence.md",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-content-draft.json"
+    ]
+  },
+  "sourceGapFollowUp": {
+    "date": "2026-12-01",
+    "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+    "pdfPagesReviewed": [
+      177,
+      178,
+      179
+    ],
+    "result": "SOURCE_GAP_RECONFIRMED",
+    "rasterPage178": true,
+    "sourceTextLayerCharactersPage178": 0,
+    "deviceInventoryOutcome": "NO_ADDITIONAL_APPLIED_TERM_2_EDITION_IDENTIFIED",
+    "supplementaryPublicSearchOutcome": "NO_VERIFIED_RECOVERY; EXAM_STRUCTURE_CORROBORATES_VISIBLE_EXERCISES_3_TO_6_ONLY",
+    "externalContentAdopted": false,
+    "testsRun": "NOT_RUN",
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-evidence.md",
+    "nextAction": "Obtain complete matching source page or documented owner resolution of source omission."
+  },
+  "sourceOmissionDisposition": {
+    "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
+    "status": "SOURCE_UNAVAILABLE",
+    "supplementarySource": {
+      "file": "UAE_G11_General_StudentBook_Vol1_2025-2026.pdf",
+      "pathway": "General",
+      "edition": "2025–2026",
+      "pages": 529,
+      "sha256": "c9388e41b3bfbc054b21b2f7a6369b6d319ce3d0efbffdc87574945553f109",
+      "lesson": "7-5",
+      "physicalPages": [
+        483,
+        486,
+        487
+      ],
+      "printedPages": [
+        472,
+        475,
+        476
+      ]
+    },
+    "observations": [
+      "Both Arabic editions visibly omit exercise bodies 7 and 8 between identical Q3–6 and Q9; both homework tables still refer to example 1.",
+      "Example 1 is matrix data organization; existing source-scoped matrix_data_order, matrix_dimensions and matrix_entry contracts already cover the demonstrated skills. No additional distinct skill was established."
+    ],
+    "disposition": "Authoring can continue for visible source and evidenced skills; retain both unavailable references in denominator and defer exact source reconciliation. Do not claim recovered question bodies or 100% parity.",
+    "ownerInstruction": "كمل",
+    "interpretation": "Continuation requested in direct response to the stated source-omission decision; interpreted as permission to proceed with documented omission, not as explicit confirmation of exact source parity or official deletion.",
+    "officialDeletionVerified": false,
+    "sourceDenominatorVerified": false,
+    "sourceParityPercent": null,
+    "nonBlockingForVisibleContentAuthoring": true,
+    "stageDReviewRequired": true,
+    "approvedSourceSnapshotUnchanged": true
+  },
+  "stageDOutstanding": [
+    "Independent runtime/build/visual and Arabic-only routing tests; not executed.",
+    "Source denominator remains incomplete for two unprinted exercise references; no claim of exact 100% parity. Reconcile if complete bodies become available."
+  ]
+}

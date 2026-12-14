@@ -1,0 +1,137 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:03",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u17.l03.geometric_ring_sector_probability",
+      "skillId": "probability.geometric_measure",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-112-T1-178-E3-ACTION-1",
+        "G11-112-T1-178-G3a-ACTION-1",
+        "G11-112-T1-178-G3b-ACTION-1",
+        "G11-112-T1-178-E4a-ACTION-1",
+        "G11-112-T1-178-E4b-ACTION-1",
+        "G11-112-T1-178-E4c-ACTION-1",
+        "G11-112-T1-178-G4a-ACTION-1",
+        "G11-112-T1-178-G4b-ACTION-1",
+        "G11-112-T1-179-Q4-ACTION-1",
+        "G11-112-T1-179-Q5-ACTION-1",
+        "G11-112-T1-179-Q13-ACTION-1",
+        "G11-112-T1-180-Q15-ACTION-1",
+        "G11-112-T1-180-Q16-ACTION-1",
+        "G11-112-T1-180-Q17-ACTION-1",
+        "G11-112-T1-180-Q18-ACTION-1",
+        "G11-112-T1-180-Q19-ACTION-1",
+        "G11-112-T1-180-Q22-ACTION-1",
+        "G11-112-T1-182-Q42a-ACTION-1",
+        "G11-112-T1-182-Q42b-ACTION-1",
+        "G11-112-T1-183-T13-ACTION-1",
+        "G11-112-T1-183-T14-ACTION-1",
+        "G11-112-T1-183-T15-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u16.l03.geometric_rectangle_probability",
+    "uae.g10.general.u16.l03.geometric_segment_probability"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u16.l03.geometric_rectangle_probability",
+      "sourceActionIds": [
+        "G11-112-T1-179-Q12-ACTION-1",
+        "G11-112-T1-179-Q14-ACTION-1",
+        "G11-112-T1-180-Q23-ACTION-1",
+        "G11-112-T1-180-Q24-ACTION-1",
+        "G11-112-T1-180-Q26b-ACTION-1",
+        "G11-112-T1-180-Q28a-ACTION-1",
+        "G11-112-T1-180-Q28b-ACTION-1",
+        "G11-112-T1-180-Q28c-ACTION-1",
+        "G11-112-T1-181-Q34a-ACTION-1",
+        "G11-112-T1-181-Q34b-ACTION-1",
+        "G11-112-T1-183-T7-ACTION-1",
+        "G11-112-T1-183-T16a-ACTION-1",
+        "G11-112-T1-183-T16b-ACTION-1",
+        "G11-112-T1-183-T16c-ACTION-1",
+        "G11-112-T1-183-T16d-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u16.l03.geometric_segment_probability",
+      "sourceActionIds": [
+        "G11-112-T1-176-E1-ACTION-1",
+        "G11-112-T1-176-G1a-ACTION-1",
+        "G11-112-T1-176-G1b-ACTION-1",
+        "G11-112-T1-177-E2-ACTION-1",
+        "G11-112-T1-177-G2a-ACTION-1",
+        "G11-112-T1-177-G2b-ACTION-1",
+        "G11-112-T1-179-Q1-ACTION-1",
+        "G11-112-T1-179-Q2-ACTION-1",
+        "G11-112-T1-179-Q6-ACTION-1",
+        "G11-112-T1-179-Q7-ACTION-1",
+        "G11-112-T1-179-Q8-ACTION-1",
+        "G11-112-T1-179-Q9-ACTION-1",
+        "G11-112-T1-179-Q10-ACTION-1",
+        "G11-112-T1-179-Q11-ACTION-1",
+        "G11-112-T1-180-Q21-ACTION-1",
+        "G11-112-T1-182-Q43-ACTION-1",
+        "G11-112-T1-183-T8a-ACTION-1",
+        "G11-112-T1-183-T8b-ACTION-1",
+        "G11-112-T1-183-T9-ACTION-1",
+        "G11-112-T1-183-T10-ACTION-1",
+        "G11-112-T1-183-T11-ACTION-1",
+        "G11-112-T1-183-T12-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u16.l03.geometric_rectangle_probability",
+    "uae.g10.general.u16.l03.geometric_segment_probability",
+    "uae.g11.unified.u17.l03.geometric_ring_sector_probability"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson112SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-112-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-112-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l03-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

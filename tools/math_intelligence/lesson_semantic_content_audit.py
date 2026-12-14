@@ -275,16 +275,31 @@ def load_effective_snapshot() -> tuple[dict[str, dict[str, Any]], list[str]]:
     actual_g10 = {code for code in by_code if code.startswith(G10_PREFIX)}
     if actual_g10 != candidate_g10 or retired_g10 & set(by_code):
         errors.append("Effective learner snapshot G10 identities differ from the approved 148 General blueprint or contain retired identities.")
+    grade11_prefix = "PED:UAE-MOE-MATH:L11:"
+    grade11_unit_counts = (6, 10, 9, 7, 5, 4, 7, 7, 7, 5, 6, 8, 8, 6, 5, 9, 7, 6, 8)
+    expected_g11 = {f"{grade11_prefix}UNIFIED:{u:02}:{n:02}"
+                    for u, count in enumerate(grade11_unit_counts, 1)
+                    for n in range(1, count + 1)}
+    actual_g11 = {code for code in by_code if code.startswith(grade11_prefix)}
+    if actual_g11 != expected_g11:
+        errors.append("Effective snapshot G11 does not match the exact 130-lesson Unified Arabic index or contains retired IDs.")
+    for code in actual_g11:
+        row = by_code[code]
+        if (row.get("packCode") != "UAE-MOE-MATH" or row.get("academicLanguage") != "ar"
+                or [t.get("cultureCode") for t in (row.get("translations") or [])] != ["ar"]
+                or row.get("outcomeCodes") or row.get("officialReferenceCode")):
+            errors.append(f"Unexpected G11 language or formal source mapping: {code}")
     untouched_base = (set(by_code) - supplemental -
                       grade4_replacement - grade6_replacement -
                       grade7_replacement - grade8_replacement -
-                      grade9_first_party - actual_g10)
+                      grade9_first_party - actual_g10 - actual_g11)
     # Preserve the 5,009 pre-G9 embedded identities and make the new G9
     # owner-authored 82 an explicit independent scope. Do not treat these as
     # 82 additional old-programme lessons or certify third-party item parity.
     # The Grade9 source/structural, 80-digital/2-teacher and authenticated
     # release gates remain separate and mandatory.
-    if (len(by_code) != 5016 or any(code.startswith("PED:UAE-MOE-MATH:L11:") for code in by_code) or len(supplemental) != 73 or
+    if (len(by_code) != 5146 or len(by_code) - len(actual_g11) != 5016
+            or len(actual_g11) != 130 or len(supplemental) != 73 or
         len(grade4_replacement) != 132 or
         len(grade6_replacement) != 128 or
         len(grade7_replacement) != 78 or
@@ -295,14 +310,14 @@ def load_effective_snapshot() -> tuple[dict[str, dict[str, Any]], list[str]]:
             "132 approved UAE G4, 128 Arabic G6, 78 Arabic G7 General, "
             "76 Arabic G8 General, 73 independently certified G12, "
             "82 owner-authored Grade9 General Arabic lessons and 148 G10 General Arabic candidates, "
-            "totaling exactly 5,016; "
+            "plus 130 UAE G11 Unified Arabic candidates, totaling exactly 5,146 (5,016 pre-G11); "
             f"got {len(untouched_base)} unaffected, "
             f"{len(grade4_replacement)} G4, "
             f"{len(grade6_replacement)} G6, "
             f"{len(grade7_replacement)} G7, "
             f"{len(grade8_replacement)} G8, "
             f"{len(grade9_first_party)} G9, {len(actual_g10)} G10, "
-            f"{len(supplemental)} G12, {len(by_code)} total."
+            f"{len(actual_g11)} G11, {len(supplemental)} G12, {len(by_code)} total."
         )
 
     return by_code, errors

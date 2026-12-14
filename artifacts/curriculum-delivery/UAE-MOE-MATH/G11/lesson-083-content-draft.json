@@ -1,0 +1,4728 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 11,
+      "count": 8,
+      "printedStart": 338,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-083",
+  "title": "الدوائر",
+  "sections": [
+    {
+      "title": "تعريف الدائرة",
+      "explanation": "الدائرة محل نقاط في مستوى تبعد مسافة ثابتة موجبة r عن نقطة ثابتة (h,k).",
+      "example": "المركز (2,−1) وr=3 يعطيان (x−2)²+(y+1)²=9."
+    },
+    {
+      "title": "المركز ونقطة على المحيط",
+      "explanation": "احسب مربع نصف القطر بقانون المسافة بين المركز والنقطة.",
+      "example": "المركز (1,2) والنقطة (4,6): r²=25."
+    },
+    {
+      "title": "طرفا القطر",
+      "explanation": "المركز نقطة منتصف طرفي القطر ونصف القطر نصف طوله.",
+      "example": "طرفان (−1,2),(5,2): مركز (2,2)، r=3."
+    },
+    {
+      "title": "إكمال المربعين",
+      "explanation": "في الصيغة العامة، وحّد معاملي x²,y² إلى 1؛ انقل الثابت ثم أكمل المربعين في الطرفين.",
+      "example": "x²+y²−4x+6y−3=0 ⇒ (x−2)²+(y+3)²=16."
+    },
+    {
+      "title": "التمثيل البياني",
+      "explanation": "ارسم المركز وأربع نقاط محورية على بعد r؛ استعمل المقياس نفسه على المحورين. تغيير h,k ينقل الدائرة وتغيير r يغير حجمها.",
+      "example": "x²+y²=25 يمر بـ (±5,0),(0,±5)."
+    },
+    {
+      "title": "المماسات واتحاد المركز",
+      "explanation": "المسافة العمودية إلى المستقيم المماس تساوي نصف القطر. الدوائر المتحدة المركز تشترك في h,k وتختلف في r.",
+      "example": "مركز (3,2) وتمس y=0: r=2."
+    },
+    {
+      "title": "الرسم بدالتين",
+      "explanation": "الدائرة الكاملة ليست دالة واحدة في x؛ يمكن تمثيلها بفرعين علوي وسفلي.",
+      "example": "x²+y²=9 ⇒ y=±√(9−x²)."
+    },
+    {
+      "title": "النمذجة",
+      "explanation": "تدل المعادلة على الحد الخارجي للمناطق الدائرية مثل البث والتوصيل والمدارات. القرص الداخلي يمثل متباينة ≤ وليس المحيط وحده.",
+      "example": "مركز الأصل ومدى 10: x²+y²=100."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "LAB",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "ارسم دائرة مركزها (2,1) ونصف قطرها 3 باستخدام شبكة. ارسم نصف قطر ثم غيّر r إلى 5، وبعدها انقل المركز إلى (−2,1).",
+      "answer": "(x−2)²+(y−1)²=9 ثم =25؛ وبعد النقل (x+2)²+(y−1)²=25.",
+      "steps": [
+        "ثبت المركز عند تغيير الحجم.",
+        "ثبت r عند تحريك المركز.",
+        "تحقق من مركز كل رسم ونقاطه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L1",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "إذا تحرك محيط دائرة إلى الخارج دون تحريك المركز، فما أثره في معادلتها؟",
+      "answer": "يزداد الطرف r² فقط",
+      "steps": [
+        "الصيغة القياسية (x−h)²+(y−k)²=r².",
+        "المركز (h,k) لا يتغير عندما يتحرك المحيط إلى الخارج، لكن نصف القطر الجديد أكبر.",
+        "إذن h,k ثابتان ويزداد الطرف r² فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "يتغير المركز فقط",
+        "ينقص r²"
+      ]
+    },
+    {
+      "id": "L2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "إذا تحرك المركز أفقياً دون تغير نصف القطر، فما أثره في المعادلة؟",
+      "answer": "يتغير h فقط",
+      "steps": [
+        "الصيغة (x−h)²+(y−k)²=r².",
+        "الإزاحة الأفقية تغير إحداثي المركز x من h إلى h+Δ، ولا تغير k.",
+        "نصف القطر ثابت؛ يتغير h فقط في المعادلة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "يتغير r فقط",
+        "يتغير k فقط"
+      ]
+    },
+    {
+      "id": "L3",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "انقل دائرة نصف قطرها 2 ومركزها (−3,4) إلى المراكز (3,4),(3,−4),(−3,−4). اكتب المعادلات.",
+      "answer": "(x−3)²+(y−4)²=4؛ (x−3)²+(y+4)²=4؛ (x+3)²+(y+4)²=4",
+      "steps": [
+        "نصف القطر ثابت 2، فيكون r²=4 في المعادلات كلها.",
+        "للمركز (3,4) نجد (x−3)²+(y−4)²=4، وللمركز (3,−4) نجد (x−3)²+(y+4)²=4.",
+        "للمركز (−3,−4) نجد (x+3)²+(y+4)²=4؛ الإزاحة لا تغير نصف القطر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L4a",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (3,2) ونصف قطرها 4.",
+      "answer": "(x−(3))²+(y−(2))²=16",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=3، k=2، r=4؛ r²=16.",
+        "المعادلة: (x−(3))²+(y−(2))²=16."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(3))²+(y−(2))²=32",
+        "(x−(4))²+(y−(2))²=16"
+      ]
+    },
+    {
+      "id": "L4b",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (-2,1) ونصف قطرها 7.",
+      "answer": "(x−(-2))²+(y−(1))²=49",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=−2، k=1، r=7؛ r²=49.",
+        "المعادلة: (x−(−2))²+(y−(1))²=49."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-2))²+(y−(1))²=98",
+        "(x−(-1))²+(y−(1))²=49"
+      ]
+    },
+    {
+      "id": "L4c",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (-5,-4) ونصف قطرها 5/2.",
+      "answer": "(x−(-5))²+(y−(-4))²=25/4",
+      "steps": [
+        "المركز (h,k)=(-5,-4) ونصف القطر r=5/2.",
+        "من صيغة الدائرة نحسب مربع نصف القطر r²=(5/2)²=25/4.",
+        "بالتعويض في (x−h)²+(y−k)²=r² نحصل على (x−(-5))²+(y−(-4))²=25/4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-5))²+(y−(-4))²=25/2",
+        "(x−(-4))²+(y−(-4))²=25/4"
+      ]
+    },
+    {
+      "id": "L4d",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب صيغة الدائرة ذات المركز (h,k) ونصف القطر r.",
+      "answer": "(x−h)²+(y−k)²=r²",
+      "steps": [
+        "المسافة من (x,y) إلى المركز (h,k) هي √((x−h)²+(y−k)²).",
+        "نقاط الدائرة تحقق أن هذه المسافة تساوي r>0.",
+        "بتربيع الطرفين نحصل على (x−h)²+(y−k)²=r²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x+h)²+(y+k)²=r",
+        "x²+y²=r"
+      ]
+    },
+    {
+      "id": "E1",
+      "physicalPage": 12,
+      "printedPage": 339,
+      "topic": "معادلة الدائرة",
+      "prompt": "مركز خدمة عند (12,30) ومدى التوصيل 7 كم. اكتب معادلة حدود التوصيل.",
+      "answer": "(x−(12))²+(y−(30))²=49",
+      "steps": [
+        "مركز التوصيل (12,30) ونصف قطر حدوده 7 كم.",
+        "الصيغة القياسية (x−h)²+(y−k)²=r²؛ وr²=7²=49.",
+        "معادلة الحدود (x−12)²+(y−30)²=49."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(12))²+(y−(30))²=98",
+        "(x−(13))²+(y−(30))²=49"
+      ]
+    },
+    {
+      "id": "G1",
+      "physicalPage": 12,
+      "printedPage": 339,
+      "topic": "معادلة الدائرة",
+      "prompt": "مرسل يبعد 4 كم غرباً و3 كم جنوباً عن الأصل، ومداه 8 كم. اكتب معادلة حدود المدى.",
+      "answer": "(x−(-4))²+(y−(-3))²=64",
+      "steps": [
+        "الغرب يعني x=−4 والجنوب y=−3، فالمركز (−4,−3).",
+        "المدى نصف القطر r=8 كم، ومنه r²=64.",
+        "المعادلة (x+4)²+(y+3)²=64."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-4))²+(y−(-3))²=128",
+        "(x−(-3))²+(y−(-3))²=64"
+      ]
+    },
+    {
+      "id": "E2",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (-2,1) وتمر بالنقطة (2,4). اكتب معادلتها.",
+      "answer": "(x−(-2))²+(y−(1))²=25",
+      "steps": [
+        "المركز (-2,1) والنقطة (2,4)؛ فرق الإحداثيين 4 و3.",
+        "مربع نصف القطر r²=(4)²+(3)²=25.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(-2))²+(y−(1))²=25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-2))²+(y−(1))²=50",
+        "(x−(-1))²+(y−(1))²=25"
+      ]
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (0,0) وتمر بالنقطة (2,5). اكتب معادلتها.",
+      "answer": "(x−(0))²+(y−(0))²=29",
+      "steps": [
+        "المركز (0,0) والنقطة (2,5)؛ فرق الإحداثيين 2 و5.",
+        "مربع نصف القطر r²=(2)²+(5)²=29.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(0))²+(y−(0))²=29."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(0))²=58",
+        "(x−(1))²+(y−(0))²=29"
+      ]
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (-1,4) وتمر بالنقطة (-5,6). اكتب معادلتها.",
+      "answer": "(x−(-1))²+(y−(4))²=20",
+      "steps": [
+        "المركز (-1,4) والنقطة (-5,6)؛ فرق الإحداثيين -4 و2.",
+        "مربع نصف القطر r²=(-4)²+(2)²=20.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(-1))²+(y−(4))²=20."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-1))²+(y−(4))²=40",
+        "(x−(0))²+(y−(4))²=20"
+      ]
+    },
+    {
+      "id": "E3",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-1,-5) و(5,3). اكتب المعادلة.",
+      "answer": "(x−(2))²+(y−(-1))²=25",
+      "steps": [
+        "المركز منتصف الطرفين (2,-1).",
+        "r²=(3)²+(4)²=25.",
+        "(x−(2))²+(y−(-1))²=25"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(2))²+(y−(-1))²=50",
+        "(x−(3))²+(y−(-1))²=25"
+      ]
+    },
+    {
+      "id": "G3",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-1,-1) و(3,5). اكتب المعادلة.",
+      "answer": "(x−(1))²+(y−(2))²=13",
+      "steps": [
+        "المركز منتصف الطرفين (1,2).",
+        "r²=(2)²+(3)²=13.",
+        "(x−(1))²+(y−(2))²=13"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(1))²+(y−(2))²=26",
+        "(x−(2))²+(y−(2))²=13"
+      ]
+    },
+    {
+      "id": "E4",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(0))²=64 ثم مثلها بيانياً.",
+      "answer": "(0,0)؛ 8",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(0))²=64.",
+        "المركز (0,0)؛ نصف القطر 8.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(0))²=49 ثم مثلها بيانياً.",
+      "answer": "(0,0)؛ 7",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(0))²=49.",
+        "المركز (0,0)؛ نصف القطر 7.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(-6)x+(8)y+(-11)=0 ثم مثلها بيانياً.",
+      "answer": "(3,-4)؛ 6",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(3))²+(y−(-4))²=36.",
+        "المركز (3,-4)؛ نصف القطر 6.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(6)x+(-10)y+(-15)=0 ثم مثلها بيانياً.",
+      "answer": "(-3,5)؛ 7",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-3))²+(y−(5))²=49.",
+        "المركز (-3,5)؛ نصف القطر 7.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "عين عاصفة قطرها 60 م ومركزها (30,20) على خريطة بوحدة المتر. اكتب معادلة الحدود.",
+      "answer": "(x−(30))²+(y−(20))²=900",
+      "steps": [
+        "المركز (30,20) والقطر 60 م؛ نصف القطر 30 م.",
+        "r²=30²=900.",
+        "المعادلة (x−30)²+(y−20)²=900."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(30))²+(y−(20))²=1800",
+        "(x−(31))²+(y−(20))²=900"
+      ]
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (-3,-5) ونصف قطرها 6.",
+      "answer": "(x−(-3))²+(y−(-5))²=36",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=−3، k=−5، r=6؛ r²=36.",
+        "المعادلة: (x−(−3))²+(y−(−5))²=36."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-3))²+(y−(-5))²=72",
+        "(x−(-2))²+(y−(-5))²=36"
+      ]
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (2,-4) ونصف قطرها 2.",
+      "answer": "(x−(2))²+(y−(-4))²=4",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=2، k=−4، r=2؛ r²=4.",
+        "المعادلة: (x−(2))²+(y−(−4))²=4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(2))²+(y−(-4))²=8",
+        "(x−(3))²+(y−(-4))²=4"
+      ]
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (2,-3) وتمر بالنقطة (2,-7). اكتب معادلتها.",
+      "answer": "(x−(2))²+(y−(-3))²=16",
+      "steps": [
+        "المركز (2,-3) والنقطة (2,-7)؛ فرق الإحداثيين 0 و-4.",
+        "مربع نصف القطر r²=(0)²+(-4)²=16.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(2))²+(y−(-3))²=16."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(2))²+(y−(-3))²=32",
+        "(x−(3))²+(y−(-3))²=16"
+      ]
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (-4,-2) وتمر بالنقطة (2,1). اكتب معادلتها.",
+      "answer": "(x−(-4))²+(y−(-2))²=45",
+      "steps": [
+        "المركز (-4,-2) والنقطة (2,1)؛ فرق الإحداثيين 6 و3.",
+        "مربع نصف القطر r²=(6)²+(3)²=45.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(-4))²+(y−(-2))²=45."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-4))²+(y−(-2))²=90",
+        "(x−(-3))²+(y−(-2))²=45"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-1,-5) و(0,0). اكتب المعادلة.",
+      "answer": "(x−(-1/2))²+(y−(-5/2))²=13/2",
+      "steps": [
+        "المركز منتصف الطرفين (-1/2,-5/2).",
+        "r²=(1/2)²+(5/2)²=13/2.",
+        "(x−(-1/2))²+(y−(-5/2))²=13/2"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-1/2))²+(y−(-5/2))²=13",
+        "(x−(1/2))²+(y−(-5/2))²=13/2"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-3,-5) و(3,-1). اكتب المعادلة.",
+      "answer": "(x−(0))²+(y−(-3))²=13",
+      "steps": [
+        "المركز منتصف الطرفين (0,-3).",
+        "r²=(3)²+(2)²=13.",
+        "(x−(0))²+(y−(-3))²=13"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(-3))²=26",
+        "(x−(1))²+(y−(-3))²=13"
+      ]
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(0))²=25 ثم مثلها بيانياً.",
+      "answer": "(0,0)؛ 5",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(0))²=25.",
+        "المركز (0,0)؛ نصف القطر 5.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(6))²=16 ثم مثلها بيانياً.",
+      "answer": "(0,6)؛ 4",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(6))²=16.",
+        "المركز (0,6)؛ نصف القطر 4.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(3))²+(y−(3))²=36 ثم مثلها بيانياً.",
+      "answer": "(3,3)؛ 6",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(3))²+(y−(3))²=36.",
+        "المركز (3,3)؛ نصف القطر 6.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(-6)x+(4)y+(-12)=0 ثم مثلها بيانياً.",
+      "answer": "(3,-2)؛ 5",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(3))²+(y−(-2))²=25.",
+        "المركز (3,-2)؛ نصف القطر 5.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (5,8) ونصف قطرها 7.",
+      "answer": "(x−(5))²+(y−(8))²=49",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=5، k=8، r=7؛ r²=49.",
+        "المعادلة: (x−(5))²+(y−(8))²=49."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(5))²+(y−(8))²=98",
+        "(x−(6))²+(y−(8))²=49"
+      ]
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (-4,2) ونصف قطرها 5.",
+      "answer": "(x−(-4))²+(y−(2))²=25",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=−4، k=2، r=5؛ r²=25.",
+        "المعادلة: (x−(−4))²+(y−(2))²=25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-4))²+(y−(2))²=50",
+        "(x−(-3))²+(y−(2))²=25"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (-6,-2) ونصف قطرها 10.",
+      "answer": "(x−(-6))²+(y−(-2))²=100",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=−6، k=−2، r=10؛ r²=100.",
+        "المعادلة: (x−(−6))²+(y−(−2))²=100."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-6))²+(y−(-2))²=200",
+        "(x−(-5))²+(y−(-2))²=100"
+      ]
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (-3,-2) ونصف قطرها 8.",
+      "answer": "(x−(-3))²+(y−(-2))²=64",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=−3، k=−2، r=8؛ r²=64.",
+        "المعادلة: (x−(−3))²+(y−(−2))²=64."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-3))²+(y−(-2))²=128",
+        "(x−(-2))²+(y−(-2))²=64"
+      ]
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (2,0) ونصف قطرها √(21).",
+      "answer": "(x−(2))²+(y−(0))²=21",
+      "steps": [
+        "المركز (h,k)=(2,0) ونصف القطر r=√(21).",
+        "من صيغة الدائرة نحسب مربع نصف القطر r²=(√(21))²=21.",
+        "بالتعويض في (x−h)²+(y−k)²=r² نحصل على (x−(2))²+(y−(0))²=21."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(2))²+(y−(0))²=42",
+        "(x−(3))²+(y−(0))²=21"
+      ]
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (0,-5) ونصف قطرها √(48).",
+      "answer": "(x−(0))²+(y−(-5))²=48",
+      "steps": [
+        "المركز (h,k)=(0,-5) ونصف القطر r=√(48).",
+        "من صيغة الدائرة نحسب مربع نصف القطر r²=(√(48))²=48.",
+        "بالتعويض في (x−h)²+(y−k)²=r² نحصل على (x−(0))²+(y−(-5))²=48."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(-5))²=96",
+        "(x−(1))²+(y−(-5))²=48"
+      ]
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "رادار مركزه (6,12) ومداه 15 كم. اكتب معادلة الحد الخارجي لمنطقة الكشف.",
+      "answer": "(x−(6))²+(y−(12))²=225",
+      "steps": [
+        "المركز (6,12) ومدى الكشف r=15 كم.",
+        "r²=15²=225.",
+        "معادلة الحد الخارجي (x−6)²+(y−12)²=225."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(6))²+(y−(12))²=450",
+        "(x−(7))²+(y−(12))²=225"
+      ]
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (2,2) وتمر بالنقطة (5,2). اكتب معادلتها.",
+      "answer": "(x−(2))²+(y−(2))²=9",
+      "steps": [
+        "المركز (2,2) والنقطة (5,2)؛ فرق الإحداثيين 3 و0.",
+        "مربع نصف القطر r²=(3)²+(0)²=9.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(2))²+(y−(2))²=9."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(2))²+(y−(2))²=18",
+        "(x−(3))²+(y−(2))²=9"
+      ]
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (5,-2) وتمر بالنقطة (2,2). اكتب معادلتها.",
+      "answer": "(x−(5))²+(y−(-2))²=25",
+      "steps": [
+        "المركز (5,-2) والنقطة (2,2)؛ فرق الإحداثيين -3 و4.",
+        "مربع نصف القطر r²=(-3)²+(4)²=25.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(5))²+(y−(-2))²=25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(5))²+(y−(-2))²=50",
+        "(x−(6))²+(y−(-2))²=25"
+      ]
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (0,-5) وتمر بالنقطة (-3,1). اكتب معادلتها.",
+      "answer": "(x−(0))²+(y−(-5))²=45",
+      "steps": [
+        "المركز (0,-5) والنقطة (-3,1)؛ فرق الإحداثيين -3 و6.",
+        "مربع نصف القطر r²=(-3)²+(6)²=45.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(0))²+(y−(-5))²=45."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(-5))²=90",
+        "(x−(1))²+(y−(-5))²=45"
+      ]
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (3,-4) وتمر بالنقطة (-5,4). اكتب معادلتها.",
+      "answer": "(x−(3))²+(y−(-4))²=128",
+      "steps": [
+        "المركز (3,-4) والنقطة (-5,4)؛ فرق الإحداثيين -8 و8.",
+        "مربع نصف القطر r²=(-8)²+(8)²=128.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(3))²+(y−(-4))²=128."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(3))²+(y−(-4))²=256",
+        "(x−(4))²+(y−(-4))²=128"
+      ]
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (2,-4) و(2,3). اكتب المعادلة.",
+      "answer": "(x−(2))²+(y−(-1/2))²=49/4",
+      "steps": [
+        "المركز منتصف الطرفين (2,-1/2).",
+        "r²=(0)²+(7/2)²=49/4.",
+        "(x−(2))²+(y−(-1/2))²=49/4"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(2))²+(y−(-1/2))²=49/2",
+        "(x−(3))²+(y−(-1/2))²=49/4"
+      ]
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-3,-8) و(3,-8). اكتب المعادلة.",
+      "answer": "(x−(0))²+(y−(-8))²=9",
+      "steps": [
+        "المركز منتصف الطرفين (0,-8).",
+        "r²=(3)²+(0)²=9.",
+        "(x−(0))²+(y−(-8))²=9"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(-8))²=18",
+        "(x−(1))²+(y−(-8))²=9"
+      ]
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-2,-8) و(3,-6). اكتب المعادلة.",
+      "answer": "(x−(1/2))²+(y−(-7))²=29/4",
+      "steps": [
+        "المركز منتصف الطرفين (1/2,-7).",
+        "r²=(5/2)²+(1)²=29/4.",
+        "(x−(1/2))²+(y−(-7))²=29/4"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(1/2))²+(y−(-7))²=29/2",
+        "(x−(3/2))²+(y−(-7))²=29/4"
+      ]
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-4,4) و(4,8). اكتب المعادلة.",
+      "answer": "(x−(0))²+(y−(6))²=20",
+      "steps": [
+        "المركز منتصف الطرفين (0,6).",
+        "r²=(4)²+(2)²=20.",
+        "(x−(0))²+(y−(6))²=20"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(6))²=40",
+        "(x−(1))²+(y−(6))²=20"
+      ]
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (1,-3) و(5,3). اكتب المعادلة.",
+      "answer": "(x−(3))²+(y−(0))²=13",
+      "steps": [
+        "المركز منتصف الطرفين (3,0).",
+        "r²=(2)²+(3)²=13.",
+        "(x−(3))²+(y−(0))²=13"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(3))²+(y−(0))²=26",
+        "(x−(4))²+(y−(0))²=13"
+      ]
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-13,-10) و(12,6). اكتب المعادلة.",
+      "answer": "(x−(-1/2))²+(y−(-2))²=881/4",
+      "steps": [
+        "المركز منتصف الطرفين (-1/2,-2).",
+        "r²=(25/2)²+(8)²=881/4.",
+        "(x−(-1/2))²+(y−(-2))²=881/4"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-1/2))²+(y−(-2))²=881/2",
+        "(x−(1/2))²+(y−(-2))²=881/4"
+      ]
+    },
+    {
+      "id": "Q29a",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-6,8) و(6,-8). اكتب المعادلة.",
+      "answer": "(x−(0))²+(y−(0))²=100",
+      "steps": [
+        "المركز منتصف الطرفين (0,0).",
+        "r²=(6)²+(-8)²=100.",
+        "(x−(0))²+(y−(0))²=100"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(0))²=200",
+        "(x−(1))²+(y−(0))²=100"
+      ]
+    },
+    {
+      "id": "Q29b",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "مرش يروي قرصاً دائرياً نصف قطره 10 م. ما المساحة؟",
+      "answer": "100π م²",
+      "steps": [
+        "مساحة القرص A=πr².",
+        "r=10 م؛ r²=100 م².",
+        "A=100π م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "20π م²",
+        "10π م²"
+      ]
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "مركز جرم عند الأصل ونصف قطره 1500 كم؛ مدار دائري على ارتفاع 100 كم عن سطحه. اكتب معادلة المدار.",
+      "answer": "(x−(0))²+(y−(0))²=2560000",
+      "steps": [
+        "المركز عند الأصل، ونصف قطر المدار يساوي نصف قطر الجرم زائد الارتفاع.",
+        "r=1500+100=1600 كم؛ r²=2560000.",
+        "المعادلة x²+y²=2560000."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(0))²=5120000",
+        "(x−(1))²+(y−(0))²=2560000"
+      ]
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(0))²=48 ثم مثلها بيانياً.",
+      "answer": "(0,0)؛ √(48)",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(0))²=48.",
+        "المركز (0,0)؛ نصف القطر √(48).",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(2))²+(y−(0))²=9 ثم مثلها بيانياً.",
+      "answer": "(2,0)؛ 3",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(2))²+(y−(0))²=9.",
+        "المركز (2,0)؛ نصف القطر 3.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(2))²+(y−(3))²=26 ثم مثلها بيانياً.",
+      "answer": "(2,3)؛ √(26)",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(2))²+(y−(3))²=26.",
+        "المركز (2,3)؛ نصف القطر √(26).",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(10))²=81 ثم مثلها بيانياً.",
+      "answer": "(0,10)؛ 9",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(10))²=81.",
+        "المركز (0,10)؛ نصف القطر 9.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(4))²+(y−(-3))²=25 ثم مثلها بيانياً.",
+      "answer": "(4,-3)؛ 5",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(4))²+(y−(-3))²=25.",
+        "المركز (4,-3)؛ نصف القطر 5.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(0))²=196 ثم مثلها بيانياً.",
+      "answer": "(0,0)؛ 14",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(0))²=196.",
+        "المركز (0,0)؛ نصف القطر 14.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(3))²+(y−(0))²=5/9 ثم مثلها بيانياً.",
+      "answer": "(3,0)؛ √(5/9)",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(3))²+(y−(0))²=5/9.",
+        "المركز (3,0)؛ نصف القطر √(5/9).",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(-2/3))²+(y−(1/4))²=9/16 ثم مثلها بيانياً.",
+      "answer": "(-2/3,1/4)؛ 3/4",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-2/3))²+(y−(1/4))²=9/16.",
+        "المركز (-2/3,1/4)؛ نصف القطر 3/4.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(6)x+(0)y+(-7)=0 ثم مثلها بيانياً.",
+      "answer": "(-3,0)؛ 4",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-3))²+(y−(0))²=16.",
+        "المركز (-3,0)؛ نصف القطر 4.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(8)x+(-6)y+(0)=0 ثم مثلها بيانياً.",
+      "answer": "(-4,3)؛ 5",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-4))²+(y−(3))²=25.",
+        "المركز (-4,3)؛ نصف القطر 5.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(4)x+(6)y+(-16)=0 ثم مثلها بيانياً.",
+      "answer": "(-2,-3)؛ √(29)",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-2))²+(y−(-3))²=29.",
+        "المركز (-2,-3)؛ نصف القطر √(29).",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(-3)x+(8)y+(-71/4)=0 ثم مثلها بيانياً.",
+      "answer": "(3/2,-4)؛ 6",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(3/2))²+(y−(-4))²=36.",
+        "المركز (3/2,-4)؛ نصف القطر 6.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(10)x+(6)y+(-15)=0 ثم مثلها بيانياً.",
+      "answer": "(-5,-3)؛ 7",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-5))²+(y−(-3))²=49.",
+        "المركز (-5,-3)؛ نصف القطر 7.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(-14)x+(-16)y+(49)=0 ثم مثلها بيانياً.",
+      "answer": "(7,8)؛ 8",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(7))²+(y−(8))²=64.",
+        "المركز (7,8)؛ نصف القطر 8.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 2x²+2y²+(-8)x+(12)y+(-24)=0 ثم مثلها بيانياً.",
+      "answer": "(2,-3)؛ 5",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(2))²+(y−(-3))²=25.",
+        "المركز (2,-3)؛ نصف القطر 5.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 3x²+3y²+(18)x+(-12)y+(-69)=0 ثم مثلها بيانياً.",
+      "answer": "(-3,2)؛ 6",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-3))²+(y−(2))²=36.",
+        "المركز (-3,2)؛ نصف القطر 6.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47a",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "قمر صناعي على ارتفاع 9000 كم فوق سطح كوكب قطره 6000 كم؛ المركز عند الأصل. اكتب معادلة المدار.",
+      "answer": "(x−(0))²+(y−(0))²=144000000",
+      "steps": [
+        "نصف قطر الكوكب 6000/2=3000 كم.",
+        "نصف قطر المدار 3000+9000=12000 كم؛ r²=144000000.",
+        "المركز الأصل؛ المعادلة x²+y²=144000000."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(0))²=288000000",
+        "(x−(1))²+(y−(0))²=144000000"
+      ]
+    },
+    {
+      "id": "Q47b",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "ارسم الكوكب والمدار السابقين إذا كان نصف قطر الكوكب 3000 كم ونصف قطر المدار 12000 كم. استعمل مقياس كل وحدة رسم=3000 كم.",
+      "answer": "دائرتان متحدتا المركز بنصفي قطر 1 و4 وحدات رسم.",
+      "steps": [
+        "اختر الأصل مركزاً مشتركاً وحدد كل وحدة رسم=3000 كم.",
+        "نصف قطر دائرة الكوكب 3000/3000=1 وحدة رسم.",
+        "نصف قطر دائرة المدار 12000/3000=4 وحدات؛ ارسم دائرتين متحدتي المركز بهذين البعدين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48a",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "محطة بث في الأصل بمدى 100 كم. اكتب معادلة الحدود.",
+      "answer": "(x−(0))²+(y−(0))²=10000",
+      "steps": [
+        "المركز الأصل (0,0) والمدى r=100 كم.",
+        "r²=100²=10000.",
+        "معادلة الحدود x²+y²=10000."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(0))²=20000",
+        "(x−(1))²+(y−(0))²=10000"
+      ]
+    },
+    {
+      "id": "Q48b",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "برج جديد يقع 30 كم شرقاً و20 كم جنوباً من الأصل، ومدى البرج نفسه 60 كم. اكتب معادلة حدوده.",
+      "answer": "(x−(30))²+(y−(-20))²=3600",
+      "steps": [
+        "شرق الأصل 30 وجنوبه20 يعطيان المركز (30,−20).",
+        "المدى 60 كم، فيكون r²=3600.",
+        "معادلة الحدود (x−30)²+(y+20)²=3600."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(30))²+(y−(-20))²=7200",
+        "(x−(31))²+(y−(-20))²=3600"
+      ]
+    },
+    {
+      "id": "Q49a",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرة مركزها (−1,3) ونصف قطرها 4. اكتب معادلة دائرة متحدة المركز نصف قطرها أكبر بثلاث وحدات.",
+      "answer": "(x−(-1))²+(y−(3))²=49",
+      "steps": [
+        "المركز المشترك (−1,3) ثابت.",
+        "نصف القطر الجديد 4+3=7؛ مربعه49.",
+        "المعادلة (x+1)²+(y−3)²=49."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-1))²+(y−(3))²=98",
+        "(x−(0))²+(y−(3))²=49"
+      ]
+    },
+    {
+      "id": "Q49b",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرة مركزها (−1,3) ونصف قطرها 4. اكتب معادلة دائرة متحدة المركز نصف قطرها أصغر بوحدتين.",
+      "answer": "(x−(-1))²+(y−(3))²=4",
+      "steps": [
+        "المركز المشترك (−1,3) ثابت.",
+        "نصف القطر الجديد 4−2=2؛ مربعه4.",
+        "المعادلة (x+1)²+(y−3)²=4."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-1))²+(y−(3))²=8",
+        "(x−(0))²+(y−(3))²=4"
+      ]
+    },
+    {
+      "id": "Q49c",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "ارسم دائرتين مركزهما (−1,3)، ونصفا قطريهما 7 و2.",
+      "answer": "دائرتان متحدتا المركز.",
+      "steps": [
+        "ارسم المركز المشترك (−1,3).",
+        "للدائرة ذات r=7 ضع النقاط (6,3),(−8,3),(−1,10),(−1,−4).",
+        "للأخرى r=2 ضع النقاط (1,3),(−3,3),(−1,5),(−1,1)؛ ارسم الدائرتين حول المركز."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "topic": "معادلة الدائرة",
+      "prompt": "محطة رصد عند (−20,30)، ومركز هزة على بعد 40 كم منها. اكتب معادلة المحل الهندسي المحتمل.",
+      "answer": "(x−(-20))²+(y−(30))²=1600",
+      "steps": [
+        "كل نقطة محتملة لمركز الهزة تبعد 40 كم عن محطة الرصد (−20,30).",
+        "هذا محل دائرة مركزها المحطة ونصف قطرها 40، فـr²=1600.",
+        "المعادلة (x+20)²+(y−30)²=1600."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-20))²+(y−(30))²=3200",
+        "(x−(-19))²+(y−(30))²=1600"
+      ]
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "يمثل الرسم دائرة مركزها (8,-7) وتمر بالنقطة (13,3). اكتب معادلتها.",
+      "answer": "(x−(8))²+(y−(-7))²=125",
+      "steps": [
+        "المركز (8,-7) والنقطة (13,3)؛ فرق الإحداثيين 5 و10.",
+        "مربع نصف القطر r²=(5)²+(10)²=125.",
+        "نعوض في (x−h)²+(y−k)²=r² فنحصل على (x−(8))²+(y−(-7))²=125."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u13.l08.radius_squared_from_point",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(8))²+(y−(-7))²=250",
+        "(x−(9))²+(y−(-7))²=125"
+      ]
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرة مركزها (−√7,5) تمر بالأصل. اكتب المعادلة.",
+      "answer": "(x+√7)²+(y−5)²=32",
+      "steps": [
+        "المركز (−√7,5) والنقطة (0,0).",
+        "r²=(0+√7)²+(0−5)²=7+25=32.",
+        "المعادلة (x+√7)²+(y−5)²=32."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−√7)²+(y−5)²=32",
+        "(x+√7)²+(y−5)²=12"
+      ]
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرة مركزها (6,−5) تمس محور y. اكتب معادلتها.",
+      "answer": "(x−(6))²+(y−(-5))²=36",
+      "steps": [
+        "المركز (6,−5)، والمسافة العمودية إلى محور y هي 6.",
+        "عند التماس يكون نصف القطر r=6، ومربعه36.",
+        "المعادلة (x−6)²+(y+5)²=36."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(6))²+(y−(-5))²=72",
+        "(x−(7))²+(y−(-5))²=36"
+      ]
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرة مركزها (3,5) تمس محور x. اكتب معادلتها.",
+      "answer": "(x−(3))²+(y−(5))²=25",
+      "steps": [
+        "المركز (3,5)، والمسافة إلى محور x هي 5.",
+        "التماس يعطي r=5 ومربعه25.",
+        "المعادلة (x−3)²+(y−5)²=25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(3))²+(y−(5))²=50",
+        "(x−(4))²+(y−(5))²=25"
+      ]
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرة مركزها في الربع الأول وتمس المحورين والمستقيم x=6. اكتب معادلتها.",
+      "answer": "(x−(3))²+(y−(3))²=9",
+      "steps": [
+        "المركز في الربع الأول؛ التماس مع المحورين يعطي h=k=r>0.",
+        "التماس أيضاً مع x=6 يعطي بعد المركز 6−r=r، ومنه r=3.",
+        "المركز (3,3) والمعادلة (x−3)²+(y−3)²=9."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(3))²+(y−(3))²=18",
+        "(x−(4))²+(y−(3))²=9"
+      ]
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرة مركزها في الربع الأول تمس y=1 وy=7 ومحور y. اكتب معادلتها.",
+      "answer": "(x−(3))²+(y−(4))²=9",
+      "steps": [
+        "التماس مع المستقيمين الأفقيين y=1 وy=7 يجعل المركز في منتصفهما عند k=4.",
+        "نصف القطر نصف المسافة بينهما: (7−1)/2=3؛ وبالتماس مع محور y في الربع الأول h=3.",
+        "المعادلة (x−3)²+(y−4)²=9."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(3))²+(y−(4))²=18",
+        "(x−(4))²+(y−(4))²=9"
+      ]
+    },
+    {
+      "id": "Q57a",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "مثل y=√(16−x²) وy=−√(16−x²) على الشبكة نفسها. صف المنحنى.",
+      "answer": "دائرة كاملة مركزها الأصل ونصف قطرها 4",
+      "steps": [
+        "الفرع الموجب y=√(16−x²) يرسم النصف العلوي لمجال −4≤x≤4.",
+        "الفرع السالب ينعكس حول محور x فيرسم النصف السفلي للمجال نفسه.",
+        "اتحادهما يحقق x²+y²=16، دائرة مركزها الأصل ونصف قطرها 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57b",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "اجمع الفرعين y=±√(16−x²) في معادلة واحدة.",
+      "answer": "x²+y²=16",
+      "steps": [
+        "لدينا y=±√(16−x²) ضمن المجال −4≤x≤4.",
+        "بتربيع الطرفين نحصل على y²=16−x².",
+        "ننقل x² إلى الطرف الأيسر فنجد x²+y²=16؛ اتحاد الفرعين يحقق الدائرة كاملة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "x²−y²=16",
+        "x+y=4"
+      ]
+    },
+    {
+      "id": "Q57c",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "كيف ترسم x²+y²=36 باستعمال دالتين على حاسبة رسم؟",
+      "answer": "y=±√(36−x²)، −6≤x≤6",
+      "steps": [
+        "اعزل y²: y²=36−x².",
+        "نأخذ الجذرين: y=√(36−x²) أو y=−√(36−x²).",
+        "يتطلب المقدار تحت الجذر 36−x²≥0، أي −6≤x≤6؛ ارسم الفرعين على المجال."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57d",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "اعزل y في (x−1)²+(y+2)²=9 وفسر سبب وجود فرعين.",
+      "answer": "y=−2±√(9−(x−1)²)، −2≤x≤4",
+      "steps": [
+        "اعزل (y+2)²=9−(x−1)².",
+        "إذن y=−2±√(9−(x−1)²).",
+        "المجال يحقق (x−1)²≤9، أي −2≤x≤4؛ داخل المجال قيمتان مختلفتان لـy، وعند الطرفين تتساويان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57e",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "قارن الرسم اليدوي والرسم بدالتين على الحاسبة.",
+      "answer": "الرسم اليدوي يستعمل المركز والأبعاد؛ الحاسبة تستعمل الفرعين والمجال. كلاهما ممكن.",
+      "steps": [
+        "في الرسم اليدوي نستخرج (h,k) وr ثم نحدد النقاط المحورية (h±r,k) و(h,k±r).",
+        "في حاسبة الرسم نعزل y=k±√(r²−(x−h)²)، ونحدد h−r≤x≤h+r.",
+        "الطريقتان تمثلان جميع نقاط الدائرة نفسها، لكن الحاسبة ترسمها بدالتين بسبب الفرعين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(-8)x+(-12)y+(36)=0 ثم مثلها بيانياً.",
+      "answer": "(4,6)؛ 4",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(4))²+(y−(6))²=16.",
+        "المركز (4,6)؛ نصف القطر 4.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 4x²+4y²+(0)x+(20)y+(4)=0 ثم مثلها بيانياً.",
+      "answer": "(0,-5/2)؛ √(21/4)",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(-5/2))²=21/4.",
+        "المركز (0,-5/2)؛ نصف القطر √(21/4).",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد مركز ونصف قطر (x+√3)²+y²−6y=7 ثم ارسم.",
+      "answer": "(−√3,3)؛ 4",
+      "steps": [
+        "أكمل مربع y²−6y بإضافة (6/2)²=9 للطرفين.",
+        "نحصل على (x+√3)²+(y−3)²=16.",
+        "المركز (−√3,3) ونصف القطر4؛ ارسم حول المركز دائرة تبعد نقاطها 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد مركز ونصف قطر x²+2√5x+5+(y−√7)²=13.",
+      "answer": "(−√5,√7)؛ √13",
+      "steps": [
+        "x²+2√5x+5=(x+√5)².",
+        "المعادلة تصبح (x+√5)²+(y−√7)²=13.",
+        "المركز (−√5,√7) ونصف القطر √13."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "هل (x−1)²+(y+2)²=25 تكافئ (x−1)+(y+2)=5؟",
+      "answer": "لا؛ الأولى دائرة والثانية مستقيم",
+      "steps": [
+        "المعادلة الأولى تتضمن مجموع مربعين ثابتاً 25؛ هي دائرة مركزها (1,−2) ونصف قطرها5.",
+        "المعادلة الثانية من الدرجة الأولى x+y=4، فتمثل مستقيماً.",
+        "النقطة (1,−7) تحقق الأولى لأن 0²+(−5)²=25، ولا تحقق الثانية؛ لا تكافؤ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم بأخذ الجذر",
+        "نعم عند كل x"
+      ]
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "ارسم (x−2)²+(y−a)²=16 لثلاث قيم a. صف العلاقة.",
+      "answer": "مراكز على x=2 وأنصاف أقطار 4؛ إزاحات رأسية.",
+      "steps": [
+        "لكل قيمة a، المركز (2,a) ونصف القطر √16=4.",
+        "اختر a=−3,0,3، فتكون المراكز (2,−3),(2,0),(2,3).",
+        "ارسم دوائر نصف قطر كل منها4؛ المراكز على x=2 والاختلاف إزاحات رأسية فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "لماذا يشترط تعريف الدائرة أن تكون النقاط في مستوى؟",
+      "answer": "في الفراغ المحل الهندسي لنقاط على بعد ثابت من نقطة هو سطح كرة.",
+      "steps": [
+        "في مستوى ثنائي الأبعاد، النقاط على بعد r من مركز تحقق (x−h)²+(y−k)²=r².",
+        "في ثلاثة أبعاد يظهر أيضاً الحد (z−l)²، فتكون المعادلة مجموع ثلاثة مربعات يساوي r².",
+        "المحل في الفراغ سطح كرة لا دائرة؛ قيد المستوى ضروري لتعريف الدائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "لأن الدائرة لا مركز لها",
+        "لأن المسافات لا تعرف في الفراغ"
+      ]
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلتي دائرتين متحدتي المركز (2,−1) بنصفي قطر مختلفين.",
+      "answer": "مثلاً (x−2)²+(y+1)²=4 و=25.",
+      "steps": [
+        "نثبت المركز (2,−1)، فتكون الصيغة (x−2)²+(y+1)²=r².",
+        "اختر نصف قطر موجباً 2، فتكون المعادلة (x−2)²+(y+1)²=4.",
+        "اختر نصف قطر مختلفاً 5، فتكون المعادلة (x−2)²+(y+1)²=25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "اشتق معادلة دائرة مركزها (h,k) ونصف قطرها r باستخدام صيغة المسافة.",
+      "answer": "(x−h)²+(y−k)²=r²",
+      "steps": [
+        "لتكن P=(x,y) نقطة على الدائرة ومركزها (h,k).",
+        "صيغة المسافة تعطي √((x−h)²+(y−k)²)=r>0.",
+        "نربع الطرفين، فنحصل على (x−h)²+(y−k)²=r²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "topic": "معادلة الدائرة",
+      "prompt": "صف مراكز دوائر نصف قطرها r>0 تمس المحورين وتقع في كل ربع.",
+      "answer": "(r,r), (−r,r), (−r,−r), (r,−r)",
+      "steps": [
+        "لمركز (h,k) بعده عن محور y هو القيمة المطلقة لـh، وبعده عن محور x القيمة المطلقة لـk.",
+        "التماس مع المحورين يفرض أن كلا البعدين يساوي r>0؛ لذا h=±r وk=±r.",
+        "المراكز الممكنة في الأرباع الأربعة (r,r),(−r,r),(−r,−r),(r,−r)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "دائرتان نصف قطر كل منهما 4 ومتلامستان خارجياً. ما أكبر مسافة بين نقطة من الأولى وأخرى من الثانية؟",
+      "answer": "16",
+      "steps": [
+        "التماس الخارجي لدائرتين نصف قطر كل منهما4 يجعل بعد المركزين 4+4=8.",
+        "بمتباينة المثلث، المسافة بين أي نقطتين منهما لا تزيد على 4+8+4.",
+        "يتحقق الحد باختيار النقطتين المتطرفتين على خط المركزين؛ أكبر مسافة 16."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "8",
+        "12"
+      ]
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "عدد البنات 150 ويزيد على الأولاد 25%. ما الفرق؟",
+      "answer": "30",
+      "steps": [
+        "ليكن عدد الأولاد b؛ عدد البنات يزيد 25%، أي 1.25b=150.",
+        "b=150/1.25=120.",
+        "الفرق 150−120=30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "رصيد 2000 بفائدة سنوية مركبة 3% شهرياً لمدة سنتين. أوجد الرصيد لأقرب جزء من مئة.",
+      "answer": "2123.51",
+      "steps": [
+        "عدد فترات التركيب شهرياً خلال سنتين n=12×2=24، ومعدل الفترة 0.03/12=0.0025.",
+        "الرصيد A=2000(1+0.0025)²⁴.",
+        "A≈2123.51 لأقرب جزء من مئة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "متوسط ستة أعداد 18. بعد حذف عدد يصبح متوسط الخمسة 14. ما العدد؟",
+      "answer": "38",
+      "steps": [
+        "مجموع الأعداد الستة 6×18=108.",
+        "مجموع الأعداد الخمسة بعد الحذف 5×14=70.",
+        "العدد المحذوف 108−70=38."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "حدد رأس y=−(x−2)²+3 وارسم.",
+      "answer": "(2,3)، للأسفل",
+      "steps": [
+        "صيغة الرأس y=a(x−h)²+k؛ هنا h=2 وk=3.",
+        "a=−1<0 فيفتح القطع للأسفل.",
+        "الرأس (2,3)، وارسم نقطتين متناظرتين مثل (1,2),(3,2) حول x=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "حدد رأس y²=8(x−1) وارسم.",
+      "answer": "(1,0)، لليمين",
+      "steps": [
+        "قارن y²=8(x−1) مع (y−k)²=4p(x−h).",
+        "h=1,k=0,p=2>0؛ القطع يفتح لليمين.",
+        "الرأس (1,0) والمحور y=0؛ ارسم مثلاً النقطتين (3,4),(3,−4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "حدد رأس (y−2)²=−12(x+1) وارسم.",
+      "answer": "(−1,2)، لليسار",
+      "steps": [
+        "قارن (y−2)²=−12(x+1) مع (y−k)²=4p(x−h).",
+        "h=−1,k=2,p=−3<0؛ يفتح لليسار.",
+        "الرأس (−1,2) والمحور y=2؛ ارسم نقطتين مثل (−4,8),(−4,−4)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد منتصف ومسافة (−2,0),(4,8).",
+      "answer": "(1,4)؛ 10",
+      "steps": [
+        "المنتصف ((−2+4)/2,(0+8)/2)=(1,4).",
+        "فرق الإحداثيين 4−(−2)=6 و8−0=8.",
+        "المسافة √(6²+8²)=√100=10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد منتصف ومسافة (−√3,2),(√3,6).",
+      "answer": "(0,4)؛ 2√7",
+      "steps": [
+        "المنتصف ((−√3+√3)/2,(2+6)/2)=(0,4).",
+        "فرق الإحداثيين 2√3 و4.",
+        "المسافة √((2√3)²+4²)=√28=2√7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد منتصف ومسافة (2.5,1),(−2.5,1).",
+      "answer": "(0,1)؛ 5",
+      "steps": [
+        "المنتصف ((2.5−2.5)/2,(1+1)/2)=(0,1).",
+        "فرق الإحداثيين −2.5−2.5=−5 و1−1=0.",
+        "المسافة √((−5)²+0²)=5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "y يتناسب طردياً مع x؛ y=12 عند x=4. جد y عند x=9.",
+      "answer": "27",
+      "steps": [
+        "التناسب الطردي y=kx.",
+        "من 12=k×4 نجد k=3.",
+        "عند x=9 يكون y=3×9=27."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "y يتناسب مشتركاً مع x,z؛ y=36 عند x=3,z=4. جد y عند x=5,z=2.",
+      "answer": "30",
+      "steps": [
+        "التناسب المشترك y=kxz.",
+        "من 36=k×3×4 نحصل على k=3.",
+        "عند x=5,z=2 نجد y=3×5×2=30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "y عكسي مع x؛ y=12 عند x=4. جد y عند x=16.",
+      "answer": "3",
+      "steps": [
+        "التناسب العكسي y=k/x مع x≠0.",
+        "من 12=k/4 نحصل على k=48.",
+        "عند x=16 نجد y=48/16=3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد log₄64.",
+      "answer": "3",
+      "steps": [
+        "ليكن t=log₄64؛ بالتعريف 4ᵗ=64.",
+        "64=4×4×4=4³.",
+        "لأن الأساس4>1 فإن الأس وحيد، t=3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد log₂(1/16).",
+      "answer": "−4",
+      "steps": [
+        "ليكن t=log₂(1/16)؛ بالتعريف 2ᵗ=1/16.",
+        "16=2⁴، ومنه 1/16=2⁻⁴.",
+        "بمساواة الأسس t=−4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q83",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد log₃(1/27).",
+      "answer": "−3",
+      "steps": [
+        "ليكن t=log₃(1/27)؛ 3ᵗ=1/27.",
+        "27=3³، إذن 1/27=3⁻³.",
+        "بمساواة الأسس t=−3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q84",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد log₁₀0.01.",
+      "answer": "−2",
+      "steps": [
+        "ليكن t=log₁₀0.01؛ 10ᵗ=0.01.",
+        "0.01=1/100=10⁻².",
+        "بمساواة الأسس t=−2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q85a",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "هل √(v²−64h)=v−8√h عموماً؟",
+      "answer": "لا",
+      "steps": [
+        "الجذر التربيعي لا يتوزع على الطرح؛ يمكن اختبار قيمة ضمن مجال الطرفين.",
+        "خذ v=10 وh=1؛ الطرف الأيسر √(100−64)=6.",
+        "الطرف الأيمن 10−8×1=2، وهما مختلفان؛ لا تصح المساواة عموماً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q85b",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "إذا v=40 وh=20، جد √(v²−64h).",
+      "answer": "8√5",
+      "steps": [
+        "نعوض v=40 وh=20: المقدار تحت الجذر 40²−64×20.",
+        "1600−1280=320=64×5.",
+        "الجذر √320=√64×√5=8√5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q86",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "حل x²+2x−8=0 بإكمال المربع.",
+      "answer": "2 أو −4",
+      "steps": [
+        "انقل الحد الثابت: x²+2x=8.",
+        "أضف (2/2)²=1 للطرفين: (x+1)²=9.",
+        "x+1=±3، إذن x=2 أو x=−4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q87",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "حل 2x²−4x−6=0 بإكمال المربع.",
+      "answer": "3 أو −1",
+      "steps": [
+        "اقسم على2: x²−2x−3=0، ثم x²−2x=3.",
+        "أضف 1 للطرفين: (x−1)²=4.",
+        "x−1=±2، إذن x=3 أو x=−1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q88",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "topic": "معادلة الدائرة",
+      "prompt": "حل x²+4x+8=0 في الأعداد المركبة.",
+      "answer": "−2±2i",
+      "steps": [
+        "انقل الثابت: x²+4x=−8.",
+        "أضف (4/2)²=4 للطرفين: (x+2)²=−4.",
+        "في الأعداد المركبة x+2=±2i، إذن x=−2±2i."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "RV1",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "topic": "معادلة الدائرة",
+      "prompt": "ما اسم النقطة التي تبعد جميع نقاط الدائرة عنها مسافة واحدة؟",
+      "answer": "المركز",
+      "steps": [
+        "تعرف الدائرة بأنها نقاط في مستوى تبعد مسافة ثابتة عن نقطة ثابتة.",
+        "هذه النقطة ليست بالضرورة على المحيط؛ تحدد موضع الدائرة.",
+        "اسمها المركز."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "البؤرة الثانية",
+        "الدليل"
+      ]
+    },
+    {
+      "id": "RV4",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "topic": "معادلة الدائرة",
+      "prompt": "ما اسم المسافة من المركز إلى نقطة على المحيط؟",
+      "answer": "نصف القطر",
+      "steps": [
+        "اختر أي نقطة P على المحيط ومركز الدائرة O.",
+        "المسافة OP ثابتة لجميع نقاط المحيط وتساوي نصف طول القطر.",
+        "تسمى نصف القطر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "القطر",
+        "المحيط"
+      ]
+    },
+    {
+      "id": "RE2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(-4)x+(6)y+(-3)=0 ثم مثلها بيانياً.",
+      "answer": "(2,-3)؛ 4",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(2))²+(y−(-3))²=16.",
+        "المركز (2,-3)؛ نصف القطر 4.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R22",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (-2,5) ونصف قطرها 4.",
+      "answer": "(x−(-2))²+(y−(5))²=16",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=−2، k=5، r=4؛ r²=16.",
+        "المعادلة: (x−(−2))²+(y−(5))²=16."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(-2))²+(y−(5))²=32",
+        "(x−(-1))²+(y−(5))²=16"
+      ]
+    },
+    {
+      "id": "R23",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (0,0) و(2,4). اكتب المعادلة.",
+      "answer": "(x−(1))²+(y−(2))²=5",
+      "steps": [
+        "المركز منتصف الطرفين (1,2).",
+        "r²=(1)²+(2)²=5.",
+        "(x−(1))²+(y−(2))²=5"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(1))²+(y−(2))²=10",
+        "(x−(2))²+(y−(2))²=5"
+      ]
+    },
+    {
+      "id": "R24",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-3,-8) و(3,0). اكتب المعادلة.",
+      "answer": "(x−(0))²+(y−(-4))²=25",
+      "steps": [
+        "المركز منتصف الطرفين (0,-4).",
+        "r²=(3)²+(4)²=25.",
+        "(x−(0))²+(y−(-4))²=25"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(0))²+(y−(-4))²=50",
+        "(x−(1))²+(y−(-4))²=25"
+      ]
+    },
+    {
+      "id": "R25",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(-4))²+(y−(0))²=16 ثم مثلها بيانياً.",
+      "answer": "(-4,0)؛ 4",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-4))²+(y−(0))²=16.",
+        "المركز (-4,0)؛ نصف القطر 4.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R26",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(2))²+(y−(-2))²=36 ثم مثلها بيانياً.",
+      "answer": "(2,-2)؛ 6",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(2))²+(y−(-2))²=36.",
+        "المركز (2,-2)؛ نصف القطر 6.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R27",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(-3))²+(y−(6))²=4 ثم مثلها بيانياً.",
+      "answer": "(-3,6)؛ 2",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-3))²+(y−(6))²=4.",
+        "المركز (-3,6)؛ نصف القطر 2.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R28",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(4)x+(-2)y+(-20)=0 ثم مثلها بيانياً.",
+      "answer": "(-2,1)؛ 5",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-2))²+(y−(1))²=25.",
+        "المركز (-2,1)؛ نصف القطر 5.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R29",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "topic": "معادلة الدائرة",
+      "prompt": "مكبر صوت عند (40,25)، وحدود مدى السماع على بعد 20 م. اكتب المعادلة.",
+      "answer": "(x−(40))²+(y−(25))²=400",
+      "steps": [
+        "المركز (40,25) والحد الخارجي يبعد 20 م عنه.",
+        "نصف القطر r=20 ومربعه400.",
+        "المعادلة (x−40)²+(y−25)²=400."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "(x−(40))²+(y−(25))²=800",
+        "(x−(41))²+(y−(25))²=400"
+      ]
+    },
+    {
+      "id": "T7",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة (x−(0))²+(y−(0))²=49 ثم مثلها بيانياً.",
+      "answer": "(0,0)؛ 7",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(0))²+(y−(0))²=49.",
+        "المركز (0,0)؛ نصف القطر 7.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_standard"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T13",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(4)x+(0)y+(-12)=0 ثم مثلها بيانياً.",
+      "answer": "(-2,0)؛ 4",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-2))²+(y−(0))²=16.",
+        "المركز (-2,0)؛ نصف القطر 4.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 12,
+      "printedPage": 339,
+      "topic": "معادلة الدائرة",
+      "prompt": "اكتب معادلة دائرة مركزها (3,-2) ونصف قطرها 5.",
+      "answer": "(x−(3))²+(y−(-2))²=25",
+      "steps": [
+        "معادلة الدائرة ذات المركز (h،k) هي (x−h)²+(y−k)²=r².",
+        "نعوّض h=3، k=−2، r=5؛ r²=25.",
+        "المعادلة: (x−(3))²+(y−(−2))²=25."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u03.l09.circle_standard",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "(x−(3))²+(y−(-2))²=50",
+        "(x−(4))²+(y−(-2))²=25"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "topic": "معادلة الدائرة",
+      "prompt": "طرفا قطر دائرة (-1,-1) و(3,5). اكتب المعادلة.",
+      "answer": "(x−(1))²+(y−(2))²=13",
+      "steps": [
+        "المركز منتصف الطرفين (1,2).",
+        "r²=(2)²+(3)²=13.",
+        "(x−(1))²+(y−(2))²=13"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u09.l02.review_circle_diameter",
+        "uae.g10.general.u13.l08.diameter_midpoint_x",
+        "uae.g11.unified.u13.l02.circle_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "(x−(1))²+(y−(2))²=26",
+        "(x−(2))²+(y−(2))²=13"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "topic": "معادلة الدائرة",
+      "prompt": "جد المركز ونصف القطر للمعادلة 1x²+1y²+(6)x+(-8)y+(-11)=0 ثم مثلها بيانياً.",
+      "answer": "(-3,4)؛ 6",
+      "steps": [
+        "وحّد معاملي المربعين إلى 1 ثم أكمل المربعين: (x−(-3))²+(y−(4))²=36.",
+        "المركز (-3,4)؛ نصف القطر 6.",
+        "ارسم أربع نقاط على بعد r من المركز في الاتجاهات المحورية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u08.l07.review_conic_standard",
+        "uae.g10.general.u13.l08.center_x_from_general",
+        "uae.g10.general.u13.l08.center_y_from_general",
+        "uae.g10.general.u13.l08.radius_from_general"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "LAB",
+      "group": "LAB",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "L1",
+      "group": "L1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "L2",
+      "group": "L2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "L3",
+      "group": "L3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "L4a",
+      "group": "L4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "L4b",
+      "group": "L4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "L4c",
+      "group": "L4c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 11,
+      "printedPage": 338,
+      "item": "L4d",
+      "group": "L4d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 12,
+      "printedPage": 339,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 12,
+      "printedPage": 339,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 13,
+      "printedPage": 340,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 14,
+      "printedPage": 341,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 15,
+      "printedPage": 342,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q29a",
+      "group": "Q29a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q29b",
+      "group": "Q29b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q47a",
+      "group": "Q47a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q47b",
+      "group": "Q47b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q48a",
+      "group": "Q48a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q48b",
+      "group": "Q48b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q49a",
+      "group": "Q49a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q49b",
+      "group": "Q49b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q49c",
+      "group": "Q49c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 16,
+      "printedPage": 343,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q57a",
+      "group": "Q57a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q57b",
+      "group": "Q57b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q57c",
+      "group": "Q57c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q57d",
+      "group": "Q57d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q57e",
+      "group": "Q57e",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 17,
+      "printedPage": 344,
+      "item": "Q67",
+      "group": "Q67",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q77",
+      "group": "Q77",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q83",
+      "group": "Q83",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q84",
+      "group": "Q84",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q85a",
+      "group": "Q85a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q85b",
+      "group": "Q85b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q86",
+      "group": "Q86",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q87",
+      "group": "Q87",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 18,
+      "printedPage": 345,
+      "item": "Q88",
+      "group": "Q88",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "item": "RV1",
+      "group": "RV1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 70,
+      "printedPage": 397,
+      "item": "RV4",
+      "group": "RV4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "RE2",
+      "group": "RE2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R22",
+      "group": "R22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R23",
+      "group": "R23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R24",
+      "group": "R24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R25",
+      "group": "R25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R26",
+      "group": "R26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R27",
+      "group": "R27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R28",
+      "group": "R28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 71,
+      "printedPage": 398,
+      "item": "R29",
+      "group": "R29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T7",
+      "group": "T7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T13",
+      "group": "T13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 12,
+      "printedPage": 339,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 13,
+      "printedPage": 340,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 14,
+      "printedPage": 341,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E2 — دائرة",
+      "expected": "المركز (-2,1)؛ مربع نصف القطر 25.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "G2A — دائرة",
+      "expected": "المركز (0,0)؛ مربع نصف القطر 29.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "G2B — دائرة",
+      "expected": "المركز (-1,4)؛ مربع نصف القطر 20.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "E3 — دائرة",
+      "expected": "المركز (2,-1)؛ مربع نصف القطر 25.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "E4 — دائرة",
+      "expected": "المركز (0,0)؛ مربع نصف القطر 64.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "E5 — دائرة",
+      "expected": "المركز (3,-4)؛ مربع نصف القطر 36.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q4 — دائرة",
+      "expected": "المركز (2,-3)؛ مربع نصف القطر 16.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q5 — دائرة",
+      "expected": "المركز (-4,-2)؛ مربع نصف القطر 45.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q11 — دائرة",
+      "expected": "المركز (3,-2)؛ مربع نصف القطر 25.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q19 — دائرة",
+      "expected": "المركز (2,2)؛ مربع نصف القطر 9.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q20 — دائرة",
+      "expected": "المركز (5,-2)؛ مربع نصف القطر 25.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q21 — دائرة",
+      "expected": "المركز (0,-5)؛ مربع نصف القطر 45.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q22 — دائرة",
+      "expected": "المركز (3,-4)؛ مربع نصف القطر 128.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q31 — دائرة",
+      "expected": "المركز (0,0)؛ مربع نصف القطر 48.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q38 — دائرة",
+      "expected": "المركز (-0.666667,0.25)؛ مربع نصف القطر 9/16.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q44 — دائرة",
+      "expected": "المركز (7,8)؛ مربع نصف القطر 64.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q47b — مدار",
+      "expected": "كل وحدة رسم تمثل 3000 كم؛ المركز مشترك.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q49c — اتحاد المركز",
+      "expected": "r=7 وr=2 عند (−1,3).",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-083-M2-12-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 12,
+        "printedPage": 339
+      },
+      "expectedMathematics": "تعريف الدائرة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-083-M2-13-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 13,
+        "printedPage": 340
+      },
+      "expectedMathematics": "المركز ونقطة على المحيط",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-083-M2-13-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 13,
+        "printedPage": 340
+      },
+      "expectedMathematics": "طرفا القطر",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-083-M2-14-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 14,
+        "printedPage": 341
+      },
+      "expectedMathematics": "إكمال المربعين",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-083-M2-14-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 14,
+        "printedPage": 341
+      },
+      "expectedMathematics": "التمثيل البياني",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-083-M2-17-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 17,
+        "printedPage": 344
+      },
+      "expectedMathematics": "المماسات واتحاد المركز",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-083-M2-17-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 17,
+        "printedPage": 344
+      },
+      "expectedMathematics": "الرسم بدالتين",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-083-M2-16-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 16,
+        "printedPage": 343
+      },
+      "expectedMathematics": "النمذجة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:6-2 (ص PDF 12)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF11, direct visual review PDF11–18."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l02-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "8e792b075d91d37939b9998d5ff792458b6bfbe032a3efaface20c308b9b64d7",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 83,
+    "parent": "3681267ad957e4e94b2a220a6b68de8e883c4f73",
+    "patchSha": "1083e2b6625947020fb067d85a76e301929a876e",
+    "applied": [
+      "L1",
+      "L2",
+      "L3",
+      "L4c",
+      "L4d",
+      "E1",
+      "G1",
+      "E2",
+      "G2A",
+      "G2B",
+      "Q1",
+      "Q4",
+      "Q5",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q29b",
+      "Q30",
+      "Q47a",
+      "Q47b",
+      "Q48a",
+      "Q48b",
+      "Q49a",
+      "Q49b",
+      "Q49c",
+      "Q50",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54",
+      "Q55",
+      "Q56",
+      "Q57a",
+      "Q57b",
+      "Q57c",
+      "Q57d",
+      "Q57e",
+      "Q60",
+      "Q61",
+      "Q62",
+      "Q63",
+      "Q64",
+      "Q65",
+      "Q66",
+      "Q67",
+      "Q68",
+      "Q69",
+      "Q70",
+      "Q71",
+      "Q72",
+      "Q73",
+      "Q74",
+      "Q75",
+      "Q76",
+      "Q77",
+      "Q78",
+      "Q79",
+      "Q80",
+      "Q81",
+      "Q82",
+      "Q83",
+      "Q84",
+      "Q85a",
+      "Q85b",
+      "Q86",
+      "Q87",
+      "Q88",
+      "RV1",
+      "RV4",
+      "R29"
+    ],
+    "beforeResultMarkers": 0,
+    "beforeShortExamples": 74,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "abac96d4c0af8183057a39c44017133cdac152f71c6b34bf13a62014c6c6f8b2",
+    "newCanonicalBodySha256": "8e792b075d91d37939b9998d5ff792458b6bfbe032a3efaface20c308b9b64d7",
+    "hashDefinition": "nativeBytes",
+    "runtime": "NOT_RUN"
+  }
+}

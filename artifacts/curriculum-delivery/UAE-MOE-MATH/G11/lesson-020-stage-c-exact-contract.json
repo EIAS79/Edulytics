@@ -1,0 +1,453 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:04",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "physical": "175–181",
+      "printed": "153–159"
+    },
+    {
+      "book": "T2",
+      "file": "02.pdf",
+      "physical": "166–172",
+      "printed": "365–371"
+    },
+    {
+      "book": "M1",
+      "file": "01.pdf",
+      "physical": "291–301",
+      "printed": "272–282"
+    },
+    {
+      "book": "M4",
+      "file": "01-1.pdf",
+      "physical": "291–301",
+      "printed": "272–282",
+      "reviewStatus": "VISUALLY_REVIEWED_291_301"
+    }
+  ],
+  "newFamilies": [
+    "uae.g11.unified.u03.l04.three_variable_solution",
+    "uae.g11.unified.u03.l04.three_variable_classification",
+    "uae.g11.unified.u03.l04.augmented_matrix",
+    "uae.g11.unified.u03.l04.row_operation",
+    "uae.g11.unified.u03.l04.echelon_form",
+    "uae.g11.unified.u03.l04.free_parameter_solution",
+    "uae.g11.unified.u03.l04.echelon_matrix",
+    "uae.g11.unified.u03.l04.reduced_matrix",
+    "uae.g11.unified.u03.l04.four_variable_free_parameter",
+    "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.row_operation_identification",
+    "uae.g11.unified.u03.l04.context_three_variable_solution",
+    "uae.g11.unified.u03.l04.quadratic_coefficients_from_points",
+    "uae.g11.unified.u03.l04.parameter_consistency"
+  ],
+  "reusedCandidateFamilies": [
+    "uae.g10.general.u03.l04.three_var_x",
+    "uae.g10.general.u03.l04.three_var_y",
+    "uae.g10.general.u03.l04.three_var_z",
+    "uae.g10.general.u03.l09.row_operation_entry",
+    "uae.g10.general.u03.l09.rref_solution_x",
+    "uae.g10.general.u03.l09.rref_solution_y"
+  ],
+  "verification": {
+    "three_variable_solution": "Exact substitution in original equations and rank 3",
+    "three_variable_classification": "Coefficient and augmented matrix rank via independent exact minors",
+    "augmented_matrix": "Exact ordered coefficients and constants",
+    "row_operation": "Independent column-wise elementary operation",
+    "echelon_form": "Pivot ordering, zero rows, pivot normalization and pivot column conditions",
+    "free_parameter_solution": "Exact constant and parameter coefficients in original equations and rank 2",
+    "echelon_matrix": "Exact normalized echelon basis with independent rank via integer minors for 2–4 rows and membership in submitted row span; alternate valid REF accepted",
+    "reduced_matrix": "Exact normalized reduced pivot columns, independent rank via minors for 2–4 rows, row-span membership",
+    "four_variable_free_parameter": "Rank 3 of first three columns and substitution of constant and parameter coefficients in original 3×5 system",
+    "four_variable_augmented_matrix": "Exact ordered scaled coefficients/constants in 4×5 matrix",
+    "two_variable_augmented_matrix": "Exact ordered scaled coefficients/constants in 2×3",
+    "row_operation_identification": "Apply submitted elementary operation to original rows and compare every resulting entry with target matrix; accept reversed equivalent swap",
+    "context_three_variable_solution": "Exact independent substitution of positive unit prices into every original revenue row",
+    "quadratic_coefficients_from_points": "Exact substitution in all three points at distinct x",
+    "parameter_consistency": "Distinct rational candidates checked by exact substitution and nonzero elimination coefficient; radical pairs checked by exact sum/product of roots of the independently eliminated quadratic, with positive radicand, nonzero denominator and excluded k=1."
+  },
+  "remaining": [],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l04-ar.rich-lesson-v2.json",
+  "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-source-elements.json",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRowOperationsTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-targeted-test-fixtures.json"
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-teacher-rubric.json",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u03.l04.three_variable_solution",
+    "uae.g11.unified.u03.l04.three_variable_classification",
+    "uae.g11.unified.u03.l04.augmented_matrix",
+    "uae.g11.unified.u03.l04.row_operation",
+    "uae.g11.unified.u03.l04.echelon_form",
+    "uae.g11.unified.u03.l04.free_parameter_solution",
+    "uae.g10.general.u03.l04.three_var_x",
+    "uae.g10.general.u03.l04.three_var_y",
+    "uae.g10.general.u03.l04.three_var_z",
+    "uae.g10.general.u03.l09.row_operation_entry",
+    "uae.g10.general.u03.l09.rref_solution_x",
+    "uae.g10.general.u03.l09.rref_solution_y",
+    "uae.g11.unified.u03.l04.echelon_matrix",
+    "uae.g11.unified.u03.l04.reduced_matrix",
+    "uae.g11.unified.u03.l04.four_variable_free_parameter",
+    "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+    "uae.g11.unified.u03.l04.row_operation_identification",
+    "uae.g11.unified.u03.l04.context_three_variable_solution",
+    "uae.g11.unified.u03.l04.quadratic_coefficients_from_points",
+    "uae.g11.unified.u03.l04.parameter_consistency"
+  ],
+  "teacherReviewRequiredFor": [
+    "صياغة النموذج من النص والجداول وقراءة الرسوم والتحقق من الوحدات والمجال",
+    "البرهان والإنشاءات المفتوحة وتبرير نوع التقاطع الهندسي",
+    "تتبع خطوات الحذف واستخدام الحاسبة والتفسير الرمزي",
+    "المراجعات التراكمية خارج أهداف الدرس الجديدة"
+  ],
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l04.three_variable_solution",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact substitution in original equations and rank 3",
+      "sourceItems": [
+        "GT-EX1",
+        "GT-EX3",
+        "M1-REF",
+        "M1-EX1",
+        "M1-EX5",
+        "M12-EX4",
+        "M12-G1A",
+        "M12-G1B",
+        "M12-G4",
+        "M12-G5A",
+        "M12-G5B",
+        "GT-G1A",
+        "GT-G1B",
+        "GT-G3",
+        "M12-INTRO",
+        "GT-Q1",
+        "GT-Q2",
+        "GT-Q3",
+        "GT-Q4",
+        "GT-Q5",
+        "GT-Q6",
+        "GT-Q8",
+        "GT-Q9",
+        "GT-Q10",
+        "GT-Q11",
+        "GT-Q14",
+        "GT-Q15",
+        "GT-Q16",
+        "GT-Q18",
+        "M12-Q5",
+        "M12-Q6",
+        "M12-Q7",
+        "M12-Q8",
+        "M12-Q15",
+        "M12-Q26",
+        "M12-Q27",
+        "M12-Q28",
+        "M12-Q29",
+        "M12-Q30",
+        "M12-Q31",
+        "M12-Q32",
+        "M12-Q44",
+        "GT-Q7",
+        "GT-Q20",
+        "GT-Q21",
+        "GT-Q22",
+        "GT-Q23",
+        "GT-Q24",
+        "GT-Q30",
+        "COOLDOWN"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.three_variable_classification",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Coefficient and augmented matrix rank via independent exact minors",
+      "sourceItems": [
+        "GT-INTRO",
+        "GT-EX2A",
+        "GT-EX2B",
+        "M1-EX6A",
+        "M1-EX6B",
+        "M12-G6A",
+        "M12-G6B",
+        "GT-G2A",
+        "GT-G2B",
+        "GT-Q12",
+        "GT-Q13",
+        "GT-Q17",
+        "GT-Q19",
+        "M12-Q33",
+        "M12-Q34",
+        "M12-Q35",
+        "M12-Q36",
+        "M12-Q37",
+        "COOLDOWN"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.augmented_matrix",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact ordered coefficients and constants",
+      "sourceItems": [
+        "M12-Q11",
+        "M12-Q12"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.row_operation",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent column-wise elementary operation",
+      "sourceItems": [],
+      "registryStatus": "StageCAuthoredPendingD",
+      "instructionalSourceActions": [
+        "M1/M4 PDF291,293: swap, nonzero scale, and add multiple of a row"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.echelon_form",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Pivot ordering, zero rows, pivot normalization and pivot column conditions",
+      "sourceItems": [
+        "M1-EX3",
+        "M12-G3A",
+        "M12-G3B",
+        "M12-G3C",
+        "M12-EX3B",
+        "M12-EX3C",
+        "M12-Q16",
+        "M12-Q17",
+        "M12-Q18",
+        "M12-Q19",
+        "M12-Q20",
+        "M12-Q21"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.free_parameter_solution",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact constant and parameter coefficients in original equations and rank 2",
+      "sourceItems": [
+        "GT-EX2A",
+        "M1-EX6B",
+        "M12-G6A",
+        "GT-G2B",
+        "GT-Q13",
+        "GT-Q19",
+        "M12-Q33",
+        "M12-Q34",
+        "M12-Q35",
+        "M12-Q36",
+        "M12-Q37"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.echelon_matrix",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact normalized echelon basis with independent rank via integer minors for 2–4 rows and membership in submitted row span; alternate valid REF accepted",
+      "sourceItems": [
+        "M1-EX1",
+        "M12-G1A",
+        "M12-G1B",
+        "M12-Q1",
+        "M12-Q2",
+        "M12-Q3",
+        "M12-Q4",
+        "M12-Q5",
+        "M12-Q6",
+        "M12-Q7",
+        "M12-Q8",
+        "M12-Q22",
+        "M12-Q23",
+        "M12-Q24",
+        "M12-Q25",
+        "M12-Q27",
+        "M12-Q29",
+        "M12-Q40",
+        "M12-Q41",
+        "M12-Q42",
+        "M12-Q43"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.reduced_matrix",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact normalized reduced pivot columns, independent rank via minors for 2–4 rows, row-span membership",
+      "sourceItems": [
+        "M1-EX7",
+        "M12-G5A",
+        "M12-G5B",
+        "M12-G7A",
+        "M12-G7B",
+        "M12-Q22",
+        "M12-Q23",
+        "M12-Q24",
+        "M12-Q25",
+        "M12-Q26",
+        "M12-Q28",
+        "M12-Q32",
+        "M12-Q37",
+        "M12-Q38",
+        "M12-Q39",
+        "M12-Q40",
+        "M12-Q41",
+        "M12-Q42",
+        "M12-Q43"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.four_variable_free_parameter",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Rank 3 of first three columns and substitution of constant and parameter coefficients in original 3×5 system",
+      "sourceItems": [
+        "M1-EX7",
+        "M12-G7A",
+        "M12-G7B",
+        "M12-Q38",
+        "M12-Q39"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.four_variable_augmented_matrix",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact ordered scaled coefficients/constants in 4×5 matrix",
+      "sourceItems": [
+        "M1-EX2",
+        "M12-G2A",
+        "M12-G2B",
+        "M12-Q13",
+        "M12-Q14"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.two_variable_augmented_matrix",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact ordered scaled coefficients/constants in 2×3",
+      "sourceItems": [
+        "M12-Q9",
+        "M12-Q10"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.row_operation_identification",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Apply submitted elementary operation to original rows and compare every resulting entry with target matrix; accept reversed equivalent swap",
+      "sourceItems": [
+        "M12-Q45",
+        "M12-Q46",
+        "M12-Q47",
+        "M12-Q48"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.context_three_variable_solution",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact independent substitution of positive unit prices into every original revenue row",
+      "sourceItems": [
+        "M12-Q15",
+        "M12-Q30",
+        "M12-Q31",
+        "GT-Q22"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.quadratic_coefficients_from_points",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact substitution in all three points at distinct x",
+      "sourceItems": [
+        "GT-Q25",
+        "M12-Q54"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u03.l04.parameter_consistency",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Distinct rational candidates checked by exact substitution and nonzero elimination coefficient; radical pairs checked by exact sum/product of roots of the independently eliminated quadratic, with positive radicand, nonzero denominator and excluded k=1.",
+      "sourceItems": [
+        "M12-Q51"
+      ],
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "reusedFamilies": [
+    {
+      "family": "uae.g10.general.u03.l04.three_var_x",
+      "reason": "Existing matching numeric companion; not a substitute for complete solution or open-ended source action."
+    },
+    {
+      "family": "uae.g10.general.u03.l04.three_var_y",
+      "reason": "Existing matching numeric companion; not a substitute for complete solution or open-ended source action."
+    },
+    {
+      "family": "uae.g10.general.u03.l04.three_var_z",
+      "reason": "Existing matching numeric companion; not a substitute for complete solution or open-ended source action."
+    },
+    {
+      "family": "uae.g10.general.u03.l09.row_operation_entry",
+      "reason": "Existing matching numeric companion; not a substitute for complete solution or open-ended source action."
+    },
+    {
+      "family": "uae.g10.general.u03.l09.rref_solution_x",
+      "reason": "Existing matching numeric companion; not a substitute for complete solution or open-ended source action."
+    },
+    {
+      "family": "uae.g10.general.u03.l09.rref_solution_y",
+      "reason": "Existing matching numeric companion; not a substitute for complete solution or open-ended source action."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-024",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:08",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "NINETEEN_EXACT_SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 25,
+  "nextEligibleLessonOrdinal": 25,
+  "sourceCounts": {
+    "numberedBodyLocations": 126,
+    "labNumberedLocations": 18,
+    "midunitNumberedLocations": 10,
+    "instructionalLocations": 92,
+    "sharedGroups": 35,
+    "nativeVisualEntries": 25,
+    "sourceLearningActions": 406,
+    "printedMultipartChildren": 12,
+    "visualFunctions": 46
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "39290ce8c3db78179ebdf76b12b35985f791055f",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l08-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "658003507a25754992bcfc56f301de9ec0946bf25ff04bf2676817b0f936e04f",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.Cramer.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCramerInverseTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-024-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [],
+  "stageDOutstanding": [
+    "Independent measured source coverage",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-01T07:20:38.923936+00:00",
+    "endUtc": "2026-12-01T07:31:07.441064+00:00",
+    "timingNote": "Local authoring script file timestamp to static checkpoint generation only; prior interrupted source review not included; full lesson elapsed time not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedCramerInverseTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  }
+}

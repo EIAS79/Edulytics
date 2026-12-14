@@ -1,0 +1,1199 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:01",
+  "status": "STATIC_AUTHORED",
+  "criteria": [
+    "صحة اختيار النموذج وقيود المجال",
+    "صحة الرسم والرتابة والتقاطعات والتقارب",
+    "صحة حساب المعدل والزمن والتقريب",
+    "سلامة تفسير النتائج والافتراضات وعدم التقريب الوسيط"
+  ],
+  "items": [
+    {
+      "groupId": "OBJECTIVES",
+      "expected": "الأولى والثالثة أسيتان وفق b>0 وb≠1؛ الثانية قوة؛ الرابعة ثابتة؛ الخامسة لا تعرف لكل حقيقي؛ القيم 3 و1/9.",
+      "steps": [
+        "تحقق من ثبات الأساس وتغير الأس وقيود الأساس.",
+        "استخدم قوانين الأسس النسبية والسالبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX1a",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متزايدة ومتصلة على ℝ؛ عند x→−∞ تقترب من 0 وعند x→∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX1b",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 0 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G1a",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 0 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G1b",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متزايدة ومتصلة على ℝ؛ عند x→−∞ تقترب من 0 وعند x→∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G1c",
+      "expected": "المجال ℝ؛ المدى (2,∞)؛ تقارب y=2؛ المقطع الرأسي (0,3)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 2 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX2a",
+      "expected": "إزاحة 2 يسارًا؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX2b",
+      "expected": "بلا إزاحة أفقية؛ انعكاس حول محور y قبل الإزاحة؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX2c",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ انعكاس حول محور x؛ تحجيم رأسي بمعامل 2؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2a",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ إزاحة 3 أسفل؛ تقارب y=-3.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2b",
+      "expected": "إزاحة 1 يسارًا؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ انعكاس حول محور x؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G2c",
+      "expected": "بلا إزاحة أفقية؛ انعكاس حول محور y قبل الإزاحة؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ تحجيم رأسي بمعامل 3؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "NATURAL_BASE",
+      "expected": "2.593742، 2.704814، 2.716924؛ e≈2.718282.",
+      "steps": [
+        "قارن التقريبات المتتالية؛ e عدد غير نسبي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX3a",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ تحجيم أفقي بمعامل 0.3333؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX3b",
+      "expected": "بلا إزاحة أفقية؛ انعكاس حول محور y قبل الإزاحة؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ إزاحة 2 أعلى؛ تقارب y=2.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX3c",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ تحجيم رأسي بمعامل 0.25؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G3a",
+      "expected": "بلا إزاحة أفقية؛ انعكاس حول محور y قبل الإزاحة؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G3b",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ إزاحة 4 أسفل؛ تقارب y=-4.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G3c",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ تحجيم رأسي بمعامل 4؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "EX7",
+      "expected": "r≈-7.3515%؛ N(t)=360(0.92648487)^t؛ t≈19.6978؛ صلاحية التنبؤ مشروطة ببقاء المعدل ثابتًا.",
+      "steps": [
+        "اقسم القيمة الثانية على الأولى وخذ الجذر من الرتبة T.",
+        "استخرج الزمن بالتقاطع البياني أو حساب لوغاريتمي عند توفره؛ للتجاوز في الزمن الصحيح اختبر أول عدد صحيح يحقق الشرط."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "G7",
+      "expected": "r≈4.9241%؛ N(t)=140(1.04924144)^t؛ t≈12.0626؛ صلاحية التنبؤ مشروطة ببقاء المعدل ثابتًا.",
+      "steps": [
+        "اقسم القيمة الثانية على الأولى وخذ الجذر من الرتبة T.",
+        "استخرج الزمن بالتقاطع البياني أو حساب لوغاريتمي عند توفره؛ للتجاوز في الزمن الصحيح اختبر أول عدد صحيح يحقق الشرط."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q1",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 0 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q2",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متزايدة ومتصلة على ℝ؛ عند x→−∞ تقترب من 0 وعند x→∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q3",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,0.3)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 0 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q4",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متزايدة ومتصلة على ℝ؛ عند x→−∞ تقترب من 0 وعند x→∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q5",
+      "expected": "المجال ℝ؛ المدى (−∞,0)؛ تقارب y=0؛ المقطع الرأسي (0,-1)؛ لا مقطع أفقي؛ متزايدة ومتصلة على ℝ؛ عند x→∞ تقترب من 0 وعند x→−∞ تتجه إلى −∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q6",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متزايدة ومتصلة على ℝ؛ عند x→−∞ تقترب من 0 وعند x→∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q7",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 0 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q8",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 0 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q9",
+      "expected": "المجال ℝ؛ المدى (-4,∞)؛ تقارب y=-4؛ المقطع الرأسي (0,-3)؛ المقطع الأفقي (1.2619,0)؛ متزايدة ومتصلة على ℝ؛ عند x→−∞ تقترب من -4 وعند x→∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q10",
+      "expected": "المجال ℝ؛ المدى (3,∞)؛ تقارب y=3؛ المقطع الرأسي (0,4)؛ لا مقطع أفقي؛ متناقصة ومتصلة على ℝ؛ عند x→∞ تقترب من 3 وعند x→−∞ تتجه إلى ∞.",
+      "steps": [
+        "أوجد f(0)؛ حل f(x)=0 إن كان −k/a موجبًا.",
+        "عين خط التقارب الأفقي y=k؛ استخدم جدول القيم لرسم منحنى متصل دون ملامسة التقارب.",
+        "حدد الرتابة من إشارة a وكون الأساس أكبر أو أصغر من 1."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q11",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ إزاحة 2 أسفل؛ تقارب y=-2.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q12",
+      "expected": "إزاحة 3 يسارًا؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q13",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ انعكاس حول محور x؛ تحجيم رأسي بمعامل 3؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q14",
+      "expected": "إزاحة 3 يمينًا؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ إزاحة 4 أعلى؛ تقارب y=4.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q15",
+      "expected": "إزاحة 2 يمينًا؛ انعكاس حول محور y قبل الإزاحة؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q16",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ تحجيم أفقي بمعامل 0.3333؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q17",
+      "expected": "إزاحة 1 يسارًا؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ إزاحة 2 أسفل؛ تقارب y=-2.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q18",
+      "expected": "إزاحة 2 يمينًا؛ انعكاس حول محور y قبل الإزاحة؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ بلا تحجيم رأسي؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q19",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ بلا انعكاس رأسي؛ تحجيم رأسي بمعامل 2؛ بلا إزاحة رأسية؛ تقارب y=0.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q20",
+      "expected": "بلا إزاحة أفقية؛ بلا انعكاس أفقي؛ بلا تحجيم أفقي؛ انعكاس حول محور x؛ بلا تحجيم رأسي؛ إزاحة 5 أعلى؛ تقارب y=5.",
+      "steps": [
+        "طبق التحويلات الداخلية قبل الخارجية.",
+        "احسب نقاطًا من كلا المنحنيين، وحدد خط التقارب الجديد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q33",
+      "expected": "لا؛ يبقى 0.45^4≈4.10% من الأصل؛ النموذج لا يساوي الصفر بعد عدد محدود من المرات.",
+      "steps": [
+        "استخدم عامل البقاء 0.45 لا 0.55.",
+        "قارن بالادعاء وفصل الواقع عن التقريب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q34",
+      "expected": "r≈3.5111%؛ N(t)=52·1.03511124^t؛ 42: 221.54؛ زمن البلوغ≈46.6383 سنة؛ يعتمد على ثبات المعدل.",
+      "steps": [
+        "استنتج عامل الفترة من الجذر من الرتبة T.",
+        "عوّض دون تقريب العامل مبكرًا؛ استعمل تقاطعًا بيانيًا مع المستوى المطلوب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q35",
+      "expected": "r≈5.7041%؛ N(t)=1.4·1.05704135^t؛ 22: 4.74؛ 24: 5.3؛ زمن البلوغ≈26.2338 سنة؛ يعتمد على ثبات المعدل.",
+      "steps": [
+        "استنتج عامل الفترة من الجذر من الرتبة T.",
+        "عوّض دون تقريب العامل مبكرًا؛ استعمل تقاطعًا بيانيًا مع المستوى المطلوب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q36",
+      "expected": "P(h)=14.8e^(−0.00003h)؛ P(18000)≈8.6247؛ h≤24957.23 قدم.",
+      "steps": [
+        "حوّل النسبة إلى عدد عشري؛ حل تقاطع المنحنى مع الضغط الأدنى."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q39",
+      "expected": "m(t)=12(1/2)^(t/6000)؛ 2.1213 غ؛ t≈15509.78 سنة.",
+      "steps": [
+        "حدد عدد فترات النصف ثم استخرج زمن الوصول."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q40",
+      "expected": "N(t)=3·2^(t/12)؛ N(48)=48؛ 96 دقيقة.",
+      "steps": [
+        "استخدم عامل التضاعف؛ 768/3=256=2^8."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q41",
+      "expected": "850؛ 60%؛ سنة 2016؛ 93458.49.",
+      "steps": [
+        "استخرج العامل 1.6، ثم افحص زمن التجاوز الصحيح."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q42",
+      "expected": "6.5949؛ 0.3219.",
+      "steps": [
+        "عوض ثم حل التقاطع مع الخط الأفقي R=20."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q43",
+      "expected": "y≈4.9351·1.999454^t؛ t≈4.3425؛ y(7)≈630.49 ألف.",
+      "steps": [
+        "حوّل كل قيمة موجبة إلى ln(y).",
+        "أوجد خط المربعات الصغرى ln(y)=α+βt ثم A=e^α وB=e^β.",
+        "استعمل المعاملات غير المقربة في التقاطع والتنبؤ."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q44",
+      "expected": "30.1194%؛ 13.0401 فترة.",
+      "steps": [
+        "حوّل النسبة المستهدفة إلى 0.02؛ استخدم التقاطع."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q50",
+      "expected": "مثال f(x)=-2·(2)^x+(0). المجال ℝ؛ المدى (−∞,0)؛ تقارب y=0؛ المقطع الرأسي (0,-2)؛ لا مقطع أفقي؛ متناقصة؛ متصلة على ℝ؛ عندما x→−∞ فإن f→0، وعندما x→∞ فإن f→−∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q51",
+      "expected": "مثال f(x)=2·(0.5)^x+(4). المجال ℝ؛ المدى (4,∞)؛ تقارب y=4؛ المقطع الرأسي (0,6)؛ لا مقطع أفقي؛ متناقصة؛ متصلة على ℝ؛ عندما x→∞ فإن f→4، وعندما x→−∞ فإن f→∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q52",
+      "expected": "مثال f(x)=3·(2)^x+(1). المجال ℝ؛ المدى (1,∞)؛ تقارب y=1؛ المقطع الرأسي (0,4)؛ لا مقطع أفقي؛ متزايدة؛ متصلة على ℝ؛ عندما x→−∞ فإن f→1، وعندما x→∞ فإن f→∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q53",
+      "expected": "g(x)=1·(6)^(x−(-2))+(-5).",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/81",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q54",
+      "expected": "g(x)=4·(0.4)^(x−(-7))+(8).",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/82",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q55",
+      "expected": "g(x)=-1·(5)^(x−(2))+(4).",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/83",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q56",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية -2 (الموجب يمين)، تحجيم رأسي 1، ثم إزاحة رأسية -3؛ التقارب y=-3. g(x)=1·(0.5)^(x−(-2))+(-3).",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q57",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية 1 (الموجب يمين)، تحجيم رأسي 1 وانعكاس حول محور x، ثم إزاحة رأسية 5؛ التقارب y=5. g(x)=-1·(4)^(x−(1))+(5).",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/85",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q58",
+      "expected": "للنمو: 1.5، 4، 17.5؛ للتضاؤل: -0.375، -0.444444، -0.486111؛ النمو يزداد ميله المتوسط والتضاؤل يصبح أكثر سلبية.",
+      "steps": [
+        "طبق (f(2)−f(0))/2؛ قارن المنحنيات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/86",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q59",
+      "expected": "بالتقريب المبكر 890.94؛ الصحيح 894.50 درهم.",
+      "steps": [
+        "لا تقرّب المعدل الدوري قبل رفعه للأس.",
+        "المقارنة مع القيمة الدقيقة تكشف تراكم خطأ التقريب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/87",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q60",
+      "expected": "نعم؛ في الدالة الأسية الأصلية وتحويلاتها الخطية في الأس. أما تركيبها مع تعبير محدود المجال فقد يفرض قيدًا.",
+      "steps": [
+        "افصل الدالة الأساسية عن التركيب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/88",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q61",
+      "expected": "لا؛ (−∞,5).",
+      "steps": [
+        "القوة موجبة دائمًا؛ الضرب بسالب ثم إضافة 5."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/89",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q62",
+      "expected": "لا، لأن الحد الأسي موجب عند كل x حقيقي.",
+      "steps": [
+        "احسب النهاية عندما x→∞؛ لا تساوي النهاية عند نقطة محدودة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/90",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q63",
+      "expected": "مثال 2^x−3؛ f(0)=−2 وتزداد.",
+      "steps": [
+        "ابدأ بدالة متزايدة ثم ازحها إلى أسفل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q64",
+      "expected": "1433.88 درهم.",
+      "steps": [
+        "كرر A_j=A_(j−1)(1+0.05/4)^4−120 أربع مرات؛ لا تعامل السحب كأنه عند البداية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/92",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q65",
+      "expected": "عند (0,1) فقط لأن (2/7)^x=1 يقتضي x=0.",
+      "steps": [
+        "اقسم الطرفين على 7^x."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q66",
+      "expected": "x² مجالها ℝ ومدى [0,∞)، زوجية ولها تقاطع الأصل وتتناقص ثم تتزايد؛ 3^x مجالها ℝ ومدى (0,∞)، ليست زوجية أو فردية، تقطع y عند 1، تزداد وتقترب من 0 يسارًا.",
+      "steps": [
+        "استخدم رسمين وجدول خصائص؛ قارن السلوك يمينًا ويسارًا."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q77",
+      "expected": "العامل 4 في الساعة؛ 81920 عند السادسة.",
+      "steps": [
+        "1280/80=16 خلال ساعتين؛ الجذر 4؛ 80·4^5."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/95",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "LAB-Q13",
+      "expected": "الحالة 1: قسط 701.51؛ مجموع 210452.41 | الحالة 2: قسط 613.82؛ مجموع 199145.86 | الحالة 3: قسط 633.40؛ مجموع 190021.26 | الحالة 4: قسط 843.64؛ مجموع 182226.37 | الحالة 5: قسط 647.49؛ مجموع 210435.52؛ أقل دفعة للحالة 2؛ أقل إجمالي للحالة 4.",
+      "steps": [
+        "قارن التكاليف الكلية بما في ذلك الدفعة المقدمة؛ 13 دفعة سنوية فرضية منتظمة وليس قسطًا شهريًا."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/112",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q67",
+      "expected": "[−1,4]",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/113",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q68",
+      "expected": "(−4,1)",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/114",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q69",
+      "expected": "(−∞,1]∪[3,∞)",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q70",
+      "expected": "ℝ دون ±3؛ x=±3؛ y=0.",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q71",
+      "expected": "المجال ℝ دون −3،2؛ تقاربان x=−3، x=2؛ y=0؛ لا فجوات.",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q72",
+      "expected": "ℝ دون 3؛ فجوة (3,6)، لا تقارب رأسي أو أفقي؛ الرسم يطابق المستقيم y=x+3 باستثناء الفجوة، وهو السلوك الخطي عند اللانهاية.",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q73",
+      "expected": "C⁻¹(u)=(u−15)/2؛ يعيد المدخل الأصلي من قيمة المخرج.",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/119",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q74",
+      "expected": "D(x)=0.75x، S(x)=1.05x؛ S(D(x))=0.7875x؛ 157.50 درهم.",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/120",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q75",
+      "expected": "المجال {100,120}؛ المدى {25,30,40}؛ ليست دالة لأن 100 له مخرجان؛ لا تكفي البيانات لتحديد دالة واحدة.",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/121",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "Q76",
+      "expected": "n=6k/m.",
+      "steps": [
+        "طبق تعريف المهارة السابقة، وتحقق من القيود."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/122",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q45",
+      "expected": "A(t)=50000·1.6^(t/10)؛ A(18)≈116516.11 درهم؛ التنبؤ مشروط بثبات معدل النمو.",
+      "steps": [
+        "استنتج العامل السنوي من الجذر العاشر."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/123",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "VOC-Q2",
+      "expected": "الدالة الأسية.",
+      "steps": [
+        "استعمل التعريف الرياضي المناسب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/124",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "VOC-Q3",
+      "expected": "دوال متسامية.",
+      "steps": [
+        "استعمل التعريف الرياضي المناسب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/125",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "VOC-Q6",
+      "expected": "e≈2.71828.",
+      "steps": [
+        "استعمل التعريف الرياضي المناسب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/126",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "VOC-Q8",
+      "expected": "دوال جبرية.",
+      "steps": [
+        "استعمل التعريف الرياضي المناسب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/127",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "VOC-Q9",
+      "expected": "عند نموذج الإضافة المتصلة دون فاصل زمني.",
+      "steps": [
+        "استعمل التعريف الرياضي المناسب."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/128",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-EX1",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية 3 (الموجب يمين)، تحجيم رأسي 1 وانعكاس حول محور x، ثم إزاحة رأسية 0؛ التقارب y=0.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/129",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-EX2",
+      "expected": "4: 4023.36؛ مستمر: 4036.87",
+      "steps": [
+        "استخدم معدل الفترة r/n وعدد الفترات nt.",
+        "للمستمرة استخدم Pe^(rt)، وقرّب في النهاية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/130",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q11",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متزايدة؛ متصلة على ℝ؛ عندما x→−∞ فإن f→0، وعندما x→∞ فإن f→∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/131",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q12",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متناقصة؛ متصلة على ℝ؛ عندما x→∞ فإن f→0، وعندما x→−∞ فإن f→∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/132",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q13",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متزايدة؛ متصلة على ℝ؛ عندما x→−∞ فإن f→0، وعندما x→∞ فإن f→∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/133",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q14",
+      "expected": "المجال ℝ؛ المدى (0,∞)؛ تقارب y=0؛ المقطع الرأسي (0,1)؛ لا مقطع أفقي؛ متناقصة؛ متصلة على ℝ؛ عندما x→∞ فإن f→0، وعندما x→−∞ فإن f→∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/134",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q15",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية 0 (الموجب يمين)، تحجيم رأسي 1، ثم إزاحة رأسية 3؛ التقارب y=3.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/135",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q16",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية -2 (الموجب يمين)، تحجيم رأسي 1، ثم إزاحة رأسية 0؛ التقارب y=0.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/136",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q17",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية 0 (الموجب يمين)، تحجيم رأسي 2، ثم إزاحة رأسية -6؛ التقارب y=-6.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/137",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q18",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية -3 (الموجب يمين)، تحجيم رأسي 1، ثم إزاحة رأسية 3؛ التقارب y=3.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/138",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q19",
+      "expected": "1: 526.27؛ 4: 531.03؛ 12: 532.13؛ 365: 532.67؛ مستمر: 532.69",
+      "steps": [
+        "استخدم معدل الفترة r/n وعدد الفترات nt.",
+        "للمستمرة استخدم Pe^(rt)، وقرّب في النهاية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/139",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q20",
+      "expected": "1: 1663.91؛ 4: 1666.88؛ 12: 1667.56؛ 365: 1667.89؛ مستمر: 1667.90",
+      "steps": [
+        "استخدم معدل الفترة r/n وعدد الفترات nt.",
+        "للمستمرة استخدم Pe^(rt)، وقرّب في النهاية."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/140",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q47",
+      "expected": "بعد 5: 3.71؛ بعد 15: 4.99؛ زمن≈15.0983.",
+      "steps": [
+        "استخدم النموذج 3.2(1.03)^t؛ اقطع المنحنى عند y=5."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/141",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "REV-Q48",
+      "expected": "15% سنويًا؛ t≈4.265 سنة.",
+      "steps": [
+        "عامل البقاء 0.85؛ حل 0.85^t=0.5."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/142",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "TEST-Q1",
+      "expected": "المجال ℝ؛ المدى (−∞,0)؛ تقارب y=0؛ المقطع الرأسي (0,-20.0855)؛ لا مقطع أفقي؛ متناقصة؛ متصلة على ℝ؛ عندما x→−∞ فإن f→0، وعندما x→∞ فإن f→−∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/143",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "TEST-Q2",
+      "expected": "المجال ℝ؛ المدى (-5,∞)؛ تقارب y=-5؛ المقطع الرأسي (0,-2)؛ المقطع الأفقي (0.5575,0)؛ متزايدة؛ متصلة على ℝ؛ عندما x→−∞ فإن f→-5، وعندما x→∞ فإن f→∞.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/144",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "TEST-Q3",
+      "expected": "تحجيم أفقي 1/1، ثم إزاحة أفقية 2 (الموجب يمين)، تحجيم رأسي 1، ثم إزاحة رأسية 3؛ التقارب y=3.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/145",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "TEST-Q4",
+      "expected": "تحجيم أفقي 1/1 وانعكاس حول محور y، ثم إزاحة أفقية 0 (الموجب يمين)، تحجيم رأسي 1 وانعكاس حول محور x، ثم إزاحة رأسية -4؛ التقارب y=-4.",
+      "steps": [
+        "حدد أثر المعامل والإزاحة على المدى وخط التقارب.",
+        "احسب نقاطًا من الدالة وفسر الرتابة والتقاطعات."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/146",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "TEST-Q5",
+      "expected": "الثانية؛ لأن (1/4)^(−x)=4^x ومعاملها سالب.",
+      "steps": [
+        "افحص اتجاه الأس وإشارة المعامل."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/147",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "TEST-Q12",
+      "expected": "شهري: 3441.93؛ مستمر: 3447.97؛ زمن التضاعف≈10.6648 سنة.",
+      "steps": [
+        "احسب الرصيدين دون تقريب مبكر؛ حل شرط A/P=2."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/148",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-ACT1",
+      "expected": "4.670774، 3.526814، 3.088245؛ يتجه إلى e.",
+      "steps": [
+        "ارسم منحنى e^x والقاطع بين النقطتين؛ احسب خارج قسمة الفرق."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/149",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-Q1",
+      "expected": "إلى e≈2.71828.",
+      "steps": [
+        "قارن القيم لـ h موجبة صغيرة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/150",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-Q2",
+      "expected": "كلما اقتربت النقطتان اقترب ميل القاطع من الميل اللحظي عند النقطة، إذا كان المشتق موجودًا.",
+      "steps": [
+        "ميّز متوسط التغير عن معدل التغير اللحظي."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/151",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-ACT2",
+      "expected": "1: 2.858842، 2.731919، 2.719641، 2.718418؛ 2: 7.771138، 7.426125، 7.392752، 7.389426؛ 3: 21.124144، 20.1863، 20.095583، 20.086541",
+      "steps": [
+        "استعمل قيم h المتناقصة؛ لا تقرّب مبكرًا."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/152",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-Q3",
+      "expected": "2.718282، 7.389056، 20.085537.",
+      "steps": [
+        "حلل خارج قسمة الفرق وقارن الحد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/153",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-Q4",
+      "expected": "e^x.",
+      "steps": [
+        "حلل خارج قسمة الفرق وقارن الحد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/154",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-Q5",
+      "expected": "3e≈8.15485؛ يضرب المعدل في 3.",
+      "steps": [
+        "حلل خارج قسمة الفرق وقارن الحد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/155",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CALC-Q6",
+      "expected": "a·e^x.",
+      "steps": [
+        "حلل خارج قسمة الفرق وقارن الحد."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/156",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "COOL3",
+      "expected": "المعدل المستمر سالب، فتتناقص القيمة مع t.",
+      "steps": [
+        "تحقق من اختيار النموذج والخصائص قبل الإجابة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/159",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "INTRO-IRRATIONAL",
+      "expected": "4.655537، 4.706965، 4.727695، 4.728734؛ القيمة≈4.728804.",
+      "steps": [
+        "استخدم تقريبات الأس المتتالية؛ الدالة متصلة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/160",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "COMPOUND-DERIVATION",
+      "expected": "P، P(1+r)، P(1+r)^2، P(1+r)^3، P(1+r)^4؛ A(t)=P(1+r)^t.",
+      "steps": [
+        "في كل فترة اضرب الرصيد السابق في 1+r."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/161",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "CONTINUOUS-LIMIT",
+      "expected": "1: 1242.38؛ 2: 1248.41؛ 4: 1251.50؛ 12: 1253.59؛ 365: 1254.61؛ 8760: 1254.65؛ مستمر: 1254.65",
+      "steps": [
+        "استخدم معدل الفترة r/n وعدد الفترات nt.",
+        "للمستمرة استخدم Pe^(rt)، وقرّب في النهاية.",
+        "عندما n→∞ يصبح (1+r/n)^(nt)→e^(rt)."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/162",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "LAB-CALCULATOR",
+      "expected": "N=48؛ I%=6؛ PV=0؛ PMT=−500 وفق اتجاه التدفق؛ P/Y=C/Y=4؛ END؛ احسب FV.",
+      "steps": [
+        "وحّد تكرار الدفعات والإضافة؛ استخدم علامة التدفق المناسبة."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/163",
+      "reviewRequired": true
+    },
+    {
+      "groupId": "LAB-LOAN-CALCULATOR",
+      "expected": "N=300؛ I%=4.5؛ PV=145000؛ FV=0؛ P/Y=C/Y=12؛ END؛ احسب PMT ويظهر بإشارة سالبة في convention التدفق.",
+      "steps": [
+        "عدد الدفعات يساوي مدة القرض مضروبة في 12."
+      ],
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/164",
+      "reviewRequired": true
+    }
+  ],
+  "cooldown": {
+    "status": "ORIGINAL_SKILL_ALIGNED_ALTERNATIVE",
+    "originalTeacherOnlyNotInspected": true,
+    "items": [
+      {
+        "prompt": "لدالة f(x)=3·(1/2)^x+2، حدد المقطع الرأسي والتقارب والرتابة.",
+        "answer": "(0,5)، y=2، متناقصة."
+      },
+      {
+        "prompt": "كم يصبح 800 بعد 3 فترات بنمو 5% دوري؟",
+        "answer": "926.1"
+      },
+      {
+        "prompt": "اشرح لماذا e^(−0.04t) يمثل تضاؤلًا لا نموًا.",
+        "answer": "المعدل المستمر سالب، فتتناقص القيمة مع t."
+      }
+    ]
+  },
+  "testsRun": "WRITTEN_NOT_RUN"
+}

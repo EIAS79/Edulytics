@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-030",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:05",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 31,
+  "nextEligibleLessonOrdinal": 31,
+  "sourceCounts": {
+    "numberedBodyLocations": 292,
+    "midpointReviewLocations": 50,
+    "labNumberedLocations": 0,
+    "instructionalLocations": 106,
+    "sharedGroups": 206,
+    "nativeVisualEntries": 241,
+    "sourceLearningActions": 530,
+    "printedMultipartChildren": 90,
+    "visualFunctions": 80
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "2b0ce19f71a88833f0c760dd00a91ca603375e94",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l05-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "cb6e44de7af929add98afdbba8a80de11998e31a267371b8d4995d916965ca86",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.RemainderFactor.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRemainderFactorTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-030-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-030-ADV-65",
+      "reason": "Both advanced editions print 65 twice at PDF51; distinct locations retained.",
+      "status": "VISIBLE_DUPLICATE_NUMBERING_PRESERVED",
+      "alternative": "Q65-first and Q65-second."
+    },
+    {
+      "id": "G11-030-GEN-29",
+      "reason": "First graph before printed Q30 visibly has no number.",
+      "status": "VISIBLE_UNLABELLED_LOCATION_PRESERVED",
+      "alternative": "Q29-graph-unlabelled denotes physical position, not a claimed printed label."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent measured source coverage",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-01T15:13:19.332774+00:00",
+    "endUtc": "2026-12-01T15:13:19.930734+00:00",
+    "timingNote": "Local integration interval only; previous visible PDF review and authoring latency not included, full elapsed time not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRemainderFactorTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "scope": "114 item-specific derivations, factor products and division independently recomputed; native/canonical synchronization",
+    "repairedExamples": 114,
+    "nativeWorkedExamplesChecked": 206,
+    "remainingShortExamples": 0,
+    "canonicalSync": "MATCHED_NATIVE_EXAMPLES_AND_STEPS",
+    "previousRecordedCanonicalBodySha256": "dfda93df569b835f81fc38d4650e9daa5ba8bc0eb6c20fce16506887faa5737c",
+    "previousActualCanonicalBodySha256": "f69f1b6208ca26b210633234fa915672b15a6d744920a2789283e2bd57f09da7",
+    "canonicalBodySha256": "cb6e44de7af929add98afdbba8a80de11998e31a267371b8d4995d916965ca86",
+    "runtimeRetest": "REQUIRED",
+    "sourceVisualReview": "NOT_RUN",
+    "note": "Original questions and answers retained; source review and independent runtime gates remain required."
+  }
+}

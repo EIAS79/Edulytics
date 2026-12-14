@@ -1,0 +1,2276 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:04",
+  "status": "READY_FOR_STAGE_D",
+  "items": [
+    {
+      "groupId": "T1",
+      "expected": "e=PF/dist(P,L)",
+      "steps": [
+        "للنقطة P نحسب المسافة PF إلى البؤرة الثابتة F.",
+        "نحسب المسافة العمودية dist(P,L) إلى الدليل L.",
+        "النسبة الثابتة e=PF/dist(P,L) هي الاختلاف المركزي؛ e بين صفر و1 للناقص، و1 للمكافئ، وأكبر من 1 للزائد."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "sourceSpecificCriteriaAr": [
+        "للنقطة P نحسب المسافة PF إلى البؤرة الثابتة F.",
+        "نحسب المسافة العمودية dist(P,L) إلى الدليل L.",
+        "النسبة الثابتة e=PF/dist(P,L) هي الاختلاف المركزي؛ e بين صفر و1 للناقص، و1 للمكافئ، وأكبر من 1 للزائد.",
+        "النتيجة المطلوبة: e=PF/dist(P,L)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "T2",
+      "expected": "r=ed/(1+e cosθ)",
+      "steps": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل x=d هي القيمة المطلقة لـd−r cosθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d−r cosθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1+e cosθ)=ed، ومنه r=ed/(1+e cosθ)، حيث المقام غير صفر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "sourceSpecificCriteriaAr": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل x=d هي القيمة المطلقة لـd−r cosθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d−r cosθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1+e cosθ)=ed، ومنه r=ed/(1+e cosθ)، حيث المقام غير صفر.",
+        "النتيجة المطلوبة: r=ed/(1+e cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E1a",
+      "expected": "e=3/4؛ قطع ناقص؛ x=10/3.",
+      "steps": [
+        "نقسم البسط والمقام على 4 لتصبح r=5/2/(1+(3/4)cosθ).",
+        "الاختلاف المركزي e=3/4؛ لذا النوع قطع ناقص.",
+        "البسط ed=5/2، إذن d=5/2/3/4=10/3؛ إشارة المعامل تحدد الدليل x=10/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 4 لتصبح r=5/2/(1+(3/4)cosθ).",
+        "الاختلاف المركزي e=3/4؛ لذا النوع قطع ناقص.",
+        "البسط ed=5/2، إذن d=5/2/3/4=10/3؛ إشارة المعامل تحدد الدليل x=10/3.",
+        "النتيجة المطلوبة: e=3/4؛ قطع ناقص؛ x=10/3."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E1b",
+      "expected": "e=2؛ قطع زائد؛ y=-3.",
+      "steps": [
+        "نقسم البسط والمقام على -3 لتصبح r=6/(1+(-2)sinθ).",
+        "الاختلاف المركزي e=2؛ لذا النوع قطع زائد.",
+        "البسط ed=6، إذن d=6/2=3؛ إشارة المعامل تحدد الدليل y=-3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على -3 لتصبح r=6/(1+(-2)sinθ).",
+        "الاختلاف المركزي e=2؛ لذا النوع قطع زائد.",
+        "البسط ed=6، إذن d=6/2=3؛ إشارة المعامل تحدد الدليل y=-3.",
+        "النتيجة المطلوبة: e=2؛ قطع زائد؛ y=-3."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G1A",
+      "expected": "e=3؛ قطع زائد؛ x=-4/3.",
+      "steps": [
+        "نقسم البسط والمقام على -2 لتصبح r=4/(1+(-3)cosθ).",
+        "الاختلاف المركزي e=3؛ لذا النوع قطع زائد.",
+        "البسط ed=4، إذن d=4/3=4/3؛ إشارة المعامل تحدد الدليل x=-4/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على -2 لتصبح r=4/(1+(-3)cosθ).",
+        "الاختلاف المركزي e=3؛ لذا النوع قطع زائد.",
+        "البسط ed=4، إذن d=4/3=4/3؛ إشارة المعامل تحدد الدليل x=-4/3.",
+        "النتيجة المطلوبة: e=3؛ قطع زائد؛ x=-4/3."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G1B",
+      "expected": "e=1؛ قطع مكافئ؛ y=3.",
+      "steps": [
+        "نقسم البسط والمقام على 4 لتصبح r=3/(1+(1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=3، إذن d=3/1=3؛ إشارة المعامل تحدد الدليل y=3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 4 لتصبح r=3/(1+(1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=3، إذن d=3/1=3؛ إشارة المعامل تحدد الدليل y=3.",
+        "النتيجة المطلوبة: e=1؛ قطع مكافئ؛ y=3."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G1C",
+      "expected": "e=1/5؛ قطع ناقص؛ x=2.",
+      "steps": [
+        "نقسم البسط والمقام على 5 لتصبح r=2/5/(1+(1/5)cosθ).",
+        "الاختلاف المركزي e=1/5؛ لذا النوع قطع ناقص.",
+        "البسط ed=2/5، إذن d=2/5/1/5=2؛ إشارة المعامل تحدد الدليل x=2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 5 لتصبح r=2/5/(1+(1/5)cosθ).",
+        "الاختلاف المركزي e=1/5؛ لذا النوع قطع ناقص.",
+        "البسط ed=2/5، إذن d=2/5/1/5=2؛ إشارة المعامل تحدد الدليل x=2.",
+        "النتيجة المطلوبة: e=1/5؛ قطع ناقص؛ x=2."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E2a",
+      "expected": "r=(10)/(1+(2)sinθ)",
+      "steps": [
+        "نحدد e=2 وبعد الدليل d=5؛ y=5 يعني معامل sinθ=2 في المقام.",
+        "البسط ed=2×5=10، لذا المعادلة r=(10)/(1+(2)sinθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=2 وبعد الدليل d=5؛ y=5 يعني معامل sinθ=2 في المقام.",
+        "البسط ed=2×5=10، لذا المعادلة r=(10)/(1+(2)sinθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(10)/(1+(2)sinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E2b",
+      "expected": "r=9/2/(1+(-1/2)cosθ)",
+      "steps": [
+        "إحداثيا الرأسين على محور x هما 9 و-3؛ المركز عند 3 ونصف المحور العرضي a=6.",
+        "البؤرة عند الصفر، لذا c=3، وe=c/a=1/2. الدليل المناظر لهذه البؤرة x=-9 وبعده عن القطب 9.",
+        "نحسب ed=9/2؛ ونختار cos ومعامل الإشارة -1/2، فنحصل على r=9/2/(1+(-1/2)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "sourceSpecificCriteriaAr": [
+        "إحداثيا الرأسين على محور x هما 9 و-3؛ المركز عند 3 ونصف المحور العرضي a=6.",
+        "البؤرة عند الصفر، لذا c=3، وe=c/a=1/2. الدليل المناظر لهذه البؤرة x=-9 وبعده عن القطب 9.",
+        "نحسب ed=9/2؛ ونختار cos ومعامل الإشارة -1/2، فنحصل على r=9/2/(1+(-1/2)cosθ).",
+        "النتيجة المطلوبة: r=9/2/(1+(-1/2)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2A",
+      "expected": "r=(3)/(1+(1)cosθ)",
+      "steps": [
+        "نحدد e=1 وبعد الدليل d=3؛ x=3 يعني معامل cosθ=1 في المقام.",
+        "البسط ed=1×3=3، لذا المعادلة r=(3)/(1+(1)cosθ).",
+        "للرسم النوع قطع مكافئ؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1 وبعد الدليل d=3؛ x=3 يعني معامل cosθ=1 في المقام.",
+        "البسط ed=1×3=3، لذا المعادلة r=(3)/(1+(1)cosθ).",
+        "للرسم النوع قطع مكافئ؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(3)/(1+(1)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2B",
+      "expected": "r=6/(1+(-2)sinθ)",
+      "steps": [
+        "إحداثيا الرأسين على محور y هما -6 و-2؛ المركز عند -4 ونصف المحور العرضي a=2.",
+        "البؤرة عند الصفر، لذا c=4، وe=c/a=2. الدليل المناظر لهذه البؤرة y=-3 وبعده عن القطب 3.",
+        "نحسب ed=6؛ ونختار sin ومعامل الإشارة -2، فنحصل على r=6/(1+(-2)sinθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
+      "sourceSpecificCriteriaAr": [
+        "إحداثيا الرأسين على محور y هما -6 و-2؛ المركز عند -4 ونصف المحور العرضي a=2.",
+        "البؤرة عند الصفر، لذا c=4، وe=c/a=2. الدليل المناظر لهذه البؤرة y=-3 وبعده عن القطب 3.",
+        "نحسب ed=6؛ ونختار sin ومعامل الإشارة -2، فنحصل على r=6/(1+(-2)sinθ).",
+        "النتيجة المطلوبة: r=6/(1+(-2)sinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E3a",
+      "expected": "x²=(12)(y−(-3))",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(6−(-1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(6−(-1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: x²=(12)(y−(-3))"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E3b",
+      "expected": "(x−(15/4))²/(625/16)+y²/(25)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(4−(-3/5)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(4−(-3/5)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (x−(15/4))²/(625/16)+y²/(25)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G3A",
+      "expected": "(x−(-18/5))²/(144/25)−y²/(36/5)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(3−(-3/2)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(3−(-3/2)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (x−(-18/5))²/(144/25)−y²/(36/5)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G3B",
+      "expected": "x²=(-14)(y−(7/2))",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(7−(1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(7−(1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: x²=(-14)(y−(7/2))"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q1",
+      "expected": "e=1؛ قطع مكافئ؛ y=4.",
+      "steps": [
+        "نقسم البسط والمقام على 6 لتصبح r=4/(1+(1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل y=4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 6 لتصبح r=4/(1+(1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل y=4.",
+        "النتيجة المطلوبة: e=1؛ قطع مكافئ؛ y=4."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q2",
+      "expected": "e=4؛ قطع زائد؛ x=-5/2.",
+      "steps": [
+        "نقسم البسط والمقام على 2 لتصبح r=10/(1+(-4)cosθ).",
+        "الاختلاف المركزي e=4؛ لذا النوع قطع زائد.",
+        "البسط ed=10، إذن d=10/4=5/2؛ إشارة المعامل تحدد الدليل x=-5/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 2 لتصبح r=10/(1+(-4)cosθ).",
+        "الاختلاف المركزي e=4؛ لذا النوع قطع زائد.",
+        "البسط ed=10، إذن d=10/4=5/2؛ إشارة المعامل تحدد الدليل x=-5/2.",
+        "النتيجة المطلوبة: e=4؛ قطع زائد؛ x=-5/2."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q3",
+      "expected": "e=4؛ قطع زائد؛ x=9/2.",
+      "steps": [
+        "نقسم البسط والمقام على 1 لتصبح r=18/(1+(4)cosθ).",
+        "الاختلاف المركزي e=4؛ لذا النوع قطع زائد.",
+        "البسط ed=18، إذن d=18/4=9/2؛ إشارة المعامل تحدد الدليل x=9/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 1 لتصبح r=18/(1+(4)cosθ).",
+        "الاختلاف المركزي e=4؛ لذا النوع قطع زائد.",
+        "البسط ed=18، إذن d=18/4=9/2؛ إشارة المعامل تحدد الدليل x=9/2.",
+        "النتيجة المطلوبة: e=4؛ قطع زائد؛ x=9/2."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q4",
+      "expected": "e=1/2؛ قطع ناقص؛ y=6.",
+      "steps": [
+        "نقسم البسط والمقام على 10 لتصبح r=3/(1+(1/2)sinθ).",
+        "الاختلاف المركزي e=1/2؛ لذا النوع قطع ناقص.",
+        "البسط ed=3، إذن d=3/1/2=6؛ إشارة المعامل تحدد الدليل y=6."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 10 لتصبح r=3/(1+(1/2)sinθ).",
+        "الاختلاف المركزي e=1/2؛ لذا النوع قطع ناقص.",
+        "البسط ed=3، إذن d=3/1/2=6؛ إشارة المعامل تحدد الدليل y=6.",
+        "النتيجة المطلوبة: e=1/2؛ قطع ناقص؛ y=6."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q5",
+      "expected": "e=1؛ قطع مكافئ؛ x=-3.",
+      "steps": [
+        "نقسم البسط والمقام على -5 لتصبح r=3/(1+(-1)cosθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=3، إذن d=3/1=3؛ إشارة المعامل تحدد الدليل x=-3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على -5 لتصبح r=3/(1+(-1)cosθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=3، إذن d=3/1=3؛ إشارة المعامل تحدد الدليل x=-3.",
+        "النتيجة المطلوبة: e=1؛ قطع مكافئ؛ x=-3."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q6",
+      "expected": "e=4/5؛ قطع ناقص؛ y=-3.",
+      "steps": [
+        "نقسم البسط والمقام على 5 لتصبح r=12/5/(1+(-4/5)sinθ).",
+        "الاختلاف المركزي e=4/5؛ لذا النوع قطع ناقص.",
+        "البسط ed=12/5، إذن d=12/5/4/5=3؛ إشارة المعامل تحدد الدليل y=-3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 5 لتصبح r=12/5/(1+(-4/5)sinθ).",
+        "الاختلاف المركزي e=4/5؛ لذا النوع قطع ناقص.",
+        "البسط ed=12/5، إذن d=12/5/4/5=3؛ إشارة المعامل تحدد الدليل y=-3.",
+        "النتيجة المطلوبة: e=4/5؛ قطع ناقص؛ y=-3."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q7",
+      "expected": "e=4؛ قطع زائد؛ y=-15/2.",
+      "steps": [
+        "نقسم البسط والمقام على -3/10 لتصبح r=30/(1+(-4)sinθ).",
+        "الاختلاف المركزي e=4؛ لذا النوع قطع زائد.",
+        "البسط ed=30، إذن d=30/4=15/2؛ إشارة المعامل تحدد الدليل y=-15/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على -3/10 لتصبح r=30/(1+(-4)sinθ).",
+        "الاختلاف المركزي e=4؛ لذا النوع قطع زائد.",
+        "البسط ed=30، إذن d=30/4=15/2؛ إشارة المعامل تحدد الدليل y=-15/2.",
+        "النتيجة المطلوبة: e=4؛ قطع زائد؛ y=-15/2."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q8",
+      "expected": "e=1؛ قطع مكافئ؛ x=4.",
+      "steps": [
+        "نقسم البسط والمقام على 3 لتصبح r=4/(1+(1)cosθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل x=4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 3 لتصبح r=4/(1+(1)cosθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل x=4.",
+        "النتيجة المطلوبة: e=1؛ قطع مكافئ؛ x=4."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q9a",
+      "expected": "e=1؛ قطع مكافئ؛ y=4.",
+      "steps": [
+        "نقسم البسط والمقام على 2 لتصبح r=4/(1+(1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل y=4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 2 لتصبح r=4/(1+(1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل y=4.",
+        "النتيجة المطلوبة: e=1؛ قطع مكافئ؛ y=4."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q9b",
+      "expected": "e=12/5؛ قطع زائد؛ x=5/2.",
+      "steps": [
+        "نقسم البسط والمقام على 5 لتصبح r=6/(1+(12/5)cosθ).",
+        "الاختلاف المركزي e=12/5؛ لذا النوع قطع زائد.",
+        "البسط ed=6، إذن d=6/12/5=5/2؛ إشارة المعامل تحدد الدليل x=5/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 5 لتصبح r=6/(1+(12/5)cosθ).",
+        "الاختلاف المركزي e=12/5؛ لذا النوع قطع زائد.",
+        "البسط ed=6، إذن d=6/12/5=5/2؛ إشارة المعامل تحدد الدليل x=5/2.",
+        "النتيجة المطلوبة: e=12/5؛ قطع زائد؛ x=5/2."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q10",
+      "expected": "r=(5)/(1+(1)sinθ)",
+      "steps": [
+        "نحدد e=1 وبعد الدليل d=5؛ y=5 يعني معامل sinθ=1 في المقام.",
+        "البسط ed=1×5=5، لذا المعادلة r=(5)/(1+(1)sinθ).",
+        "للرسم النوع قطع مكافئ؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1 وبعد الدليل d=5؛ y=5 يعني معامل sinθ=1 في المقام.",
+        "البسط ed=1×5=5، لذا المعادلة r=(5)/(1+(1)sinθ).",
+        "للرسم النوع قطع مكافئ؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(5)/(1+(1)sinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q11",
+      "expected": "r=(6)/(1+(-3/5)cosθ)",
+      "steps": [
+        "نحدد e=3/5 وبعد الدليل d=10؛ x=-10 يعني معامل cosθ=-3/5 في المقام.",
+        "البسط ed=3/5×10=6، لذا المعادلة r=(6)/(1+(-3/5)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=3/5 وبعد الدليل d=10؛ x=-10 يعني معامل cosθ=-3/5 في المقام.",
+        "البسط ed=3/5×10=6، لذا المعادلة r=(6)/(1+(-3/5)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها.",
+        "النتيجة المطلوبة: r=(6)/(1+(-3/5)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q12",
+      "expected": "r=(12)/(1+(4)cosθ)",
+      "steps": [
+        "نحدد e=4 وبعد الدليل d=3؛ x=3 يعني معامل cosθ=4 في المقام.",
+        "البسط ed=4×3=12، لذا المعادلة r=(12)/(1+(4)cosθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=4 وبعد الدليل d=3؛ x=3 يعني معامل cosθ=4 في المقام.",
+        "البسط ed=4×3=12، لذا المعادلة r=(12)/(1+(4)cosθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(12)/(1+(4)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q13",
+      "expected": "r=(6/5)/(1+(1/5)sinθ)",
+      "steps": [
+        "نحدد e=1/5 وبعد الدليل d=6؛ y=6 يعني معامل sinθ=1/5 في المقام.",
+        "البسط ed=1/5×6=6/5، لذا المعادلة r=(6/5)/(1+(1/5)sinθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1/5 وبعد الدليل d=6؛ y=6 يعني معامل sinθ=1/5 في المقام.",
+        "البسط ed=1/5×6=6/5، لذا المعادلة r=(6/5)/(1+(1/5)sinθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها.",
+        "النتيجة المطلوبة: r=(6/5)/(1+(1/5)sinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q14",
+      "expected": "r=(24)/(1+(-3)sinθ)",
+      "steps": [
+        "نحدد e=3 وبعد الدليل d=8؛ y=-8 يعني معامل sinθ=-3 في المقام.",
+        "البسط ed=3×8=24، لذا المعادلة r=(24)/(1+(-3)sinθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=3 وبعد الدليل d=8؛ y=-8 يعني معامل sinθ=-3 في المقام.",
+        "البسط ed=3×8=24، لذا المعادلة r=(24)/(1+(-3)sinθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=π/2 و3π/2 لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(24)/(1+(-3)sinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q15",
+      "expected": "r=(2)/(1+(-1)cosθ)",
+      "steps": [
+        "نحدد e=1 وبعد الدليل d=2؛ x=-2 يعني معامل cosθ=-1 في المقام.",
+        "البسط ed=1×2=2، لذا المعادلة r=(2)/(1+(-1)cosθ).",
+        "للرسم النوع قطع مكافئ؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1 وبعد الدليل d=2؛ x=-2 يعني معامل cosθ=-1 في المقام.",
+        "البسط ed=1×2=2، لذا المعادلة r=(2)/(1+(-1)cosθ).",
+        "للرسم النوع قطع مكافئ؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(2)/(1+(-1)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q16",
+      "expected": "r=9/(1+(4/5)cosθ)",
+      "steps": [
+        "إحداثيا الرأسين على محور x هما 5 و-45؛ المركز عند -20 ونصف المحور العرضي a=25.",
+        "البؤرة عند الصفر، لذا c=20، وe=c/a=4/5. الدليل المناظر لهذه البؤرة x=45/4 وبعده عن القطب 45/4.",
+        "نحسب ed=9؛ ونختار cos ومعامل الإشارة 4/5، فنحصل على r=9/(1+(4/5)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "sourceSpecificCriteriaAr": [
+        "إحداثيا الرأسين على محور x هما 5 و-45؛ المركز عند -20 ونصف المحور العرضي a=25.",
+        "البؤرة عند الصفر، لذا c=20، وe=c/a=4/5. الدليل المناظر لهذه البؤرة x=45/4 وبعده عن القطب 45/4.",
+        "نحسب ed=9؛ ونختار cos ومعامل الإشارة 4/5، فنحصل على r=9/(1+(4/5)cosθ).",
+        "النتيجة المطلوبة: r=9/(1+(4/5)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q17",
+      "expected": "r=10/(1+(-3/2)cosθ)",
+      "steps": [
+        "إحداثيا الرأسين على محور x هما -20 و-4؛ المركز عند -12 ونصف المحور العرضي a=8.",
+        "البؤرة عند الصفر، لذا c=12، وe=c/a=3/2. الدليل المناظر لهذه البؤرة x=-20/3 وبعده عن القطب 20/3.",
+        "نحسب ed=10؛ ونختار cos ومعامل الإشارة -3/2، فنحصل على r=10/(1+(-3/2)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "sourceSpecificCriteriaAr": [
+        "إحداثيا الرأسين على محور x هما -20 و-4؛ المركز عند -12 ونصف المحور العرضي a=8.",
+        "البؤرة عند الصفر، لذا c=12، وe=c/a=3/2. الدليل المناظر لهذه البؤرة x=-20/3 وبعده عن القطب 20/3.",
+        "نحسب ed=10؛ ونختار cos ومعامل الإشارة -3/2، فنحصل على r=10/(1+(-3/2)cosθ).",
+        "النتيجة المطلوبة: r=10/(1+(-3/2)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q18",
+      "expected": "x²=(-12)(y−(3))",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(6−(1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(6−(1)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: x²=(-12)(y−(3))"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q19",
+      "expected": "(x−(-8/5))²/(1024/25)+y²/(192/5)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "16(x²+y²)=(24−(1)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "16(x²+y²)=(24−(1)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (x−(-8/5))²/(1024/25)+y²/(192/5)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q20",
+      "expected": "(x−(-36/5))²/(576/25)−y²/(144/5)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(6−(-3/2)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(6−(-3/2)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (x−(-36/5))²/(576/25)−y²/(144/5)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q21",
+      "expected": "(y−(-21/4))²/(1225/16)+x²/(49)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(28/5−(3/5)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(28/5−(3/5)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (y−(-21/4))²/(1225/16)+x²/(49)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q22",
+      "expected": "y²=(20)(x−(-5))",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(10−(-1)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(10−(-1)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: y²=(20)(x−(-5))"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q23",
+      "expected": "(y−(-6))²/(4)−x²/(32)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1/4(x²+y²)=(8−(-3/2)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−By.",
+        "1/4(x²+y²)=(8−(-3/2)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (y−(-6))²/(4)−x²/(32)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q24",
+      "expected": "(y−(100/9))²/(6400/81)−x²/(400/9)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(5−(5/4)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−By.",
+        "1(x²+y²)=(5−(5/4)y)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (y−(100/9))²/(6400/81)−x²/(400/9)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q25",
+      "expected": "(x−(10/3))²/(625/9)+y²/(175/3)=1",
+      "steps": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(7−(-2/5)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
+      "sourceSpecificCriteriaAr": [
+        "اضرب في المقام: Ar=N−Bx.",
+        "1(x²+y²)=(7−(-2/5)x)²؛ أكمل المربع عند الحاجة.",
+        "r موجه؛ المعادلة الهندسية المكافئة تتبع علاقة المسافتين ذات القيمة المطلقة.",
+        "النتيجة المطلوبة: (x−(10/3))²/(625/9)+y²/(175/3)=1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q26",
+      "expected": "قطع ناقص؛ e=1/2؛ دوران للمحور بمقدار -0.333333π.",
+      "steps": [
+        "نقسم على 2 فنجد e=1/2، ونوع المنحنى قطع ناقص.",
+        "نرسم أولاً r=3/2/(1+(1/2)sinθ) مع البؤرة عند القطب؛ المقام موجب دائماً.",
+        "الوسيط θ+(0.333333)π يعني تدوير الرسم الأصلي بمقدار -0.333333π؛ ننقل جميع النقاط والدليل بالزاوية نفسها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "sourceSpecificCriteriaAr": [
+        "نقسم على 2 فنجد e=1/2، ونوع المنحنى قطع ناقص.",
+        "نرسم أولاً r=3/2/(1+(1/2)sinθ) مع البؤرة عند القطب؛ المقام موجب دائماً.",
+        "الوسيط θ+(0.333333)π يعني تدوير الرسم الأصلي بمقدار -0.333333π؛ ننقل جميع النقاط والدليل بالزاوية نفسها.",
+        "النتيجة المطلوبة: قطع ناقص؛ e=1/2؛ دوران للمحور بمقدار -0.333333π."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q27",
+      "expected": "قطع مكافئ؛ e=1؛ دوران للمحور بمقدار 0.25π.",
+      "steps": [
+        "نقسم على 1 فنجد e=1، ونوع المنحنى قطع مكافئ.",
+        "نرسم أولاً r=4/(1+(1)cosθ) مع البؤرة عند القطب؛ نتجنب أصفار المقام.",
+        "الوسيط θ+(-0.25)π يعني تدوير الرسم الأصلي بمقدار 0.25π؛ ننقل جميع النقاط والدليل بالزاوية نفسها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
+      "sourceSpecificCriteriaAr": [
+        "نقسم على 1 فنجد e=1، ونوع المنحنى قطع مكافئ.",
+        "نرسم أولاً r=4/(1+(1)cosθ) مع البؤرة عند القطب؛ نتجنب أصفار المقام.",
+        "الوسيط θ+(-0.25)π يعني تدوير الرسم الأصلي بمقدار 0.25π؛ ننقل جميع النقاط والدليل بالزاوية نفسها.",
+        "النتيجة المطلوبة: قطع مكافئ؛ e=1؛ دوران للمحور بمقدار 0.25π."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q28",
+      "expected": "قطع مكافئ؛ e=1؛ دوران للمحور بمقدار -0.166667π.",
+      "steps": [
+        "نقسم على 1 فنجد e=1، ونوع المنحنى قطع مكافئ.",
+        "نرسم أولاً r=3/(1+(-1)cosθ) مع البؤرة عند القطب؛ نتجنب أصفار المقام.",
+        "الوسيط θ+(0.166667)π يعني تدوير الرسم الأصلي بمقدار -0.166667π؛ ننقل جميع النقاط والدليل بالزاوية نفسها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
+      "sourceSpecificCriteriaAr": [
+        "نقسم على 1 فنجد e=1، ونوع المنحنى قطع مكافئ.",
+        "نرسم أولاً r=3/(1+(-1)cosθ) مع البؤرة عند القطب؛ نتجنب أصفار المقام.",
+        "الوسيط θ+(0.166667)π يعني تدوير الرسم الأصلي بمقدار -0.166667π؛ ننقل جميع النقاط والدليل بالزاوية نفسها.",
+        "النتيجة المطلوبة: قطع مكافئ؛ e=1؛ دوران للمحور بمقدار -0.166667π."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q29",
+      "expected": "قطع زائد؛ e=2؛ دوران للمحور بمقدار -0.75π.",
+      "steps": [
+        "نقسم على 1 فنجد e=2، ونوع المنحنى قطع زائد.",
+        "نرسم أولاً r=5/(1+(2)sinθ) مع البؤرة عند القطب؛ نتجنب أصفار المقام.",
+        "الوسيط θ+(0.75)π يعني تدوير الرسم الأصلي بمقدار -0.75π؛ ننقل جميع النقاط والدليل بالزاوية نفسها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
+      "sourceSpecificCriteriaAr": [
+        "نقسم على 1 فنجد e=2، ونوع المنحنى قطع زائد.",
+        "نرسم أولاً r=5/(1+(2)sinθ) مع البؤرة عند القطب؛ نتجنب أصفار المقام.",
+        "الوسيط θ+(0.75)π يعني تدوير الرسم الأصلي بمقدار -0.75π؛ ننقل جميع النقاط والدليل بالزاوية نفسها.",
+        "النتيجة المطلوبة: قطع زائد؛ e=2؛ دوران للمحور بمقدار -0.75π."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q30",
+      "expected": "r=(8)/(1+(1)cosθ)؛ قطع مكافئ؛ x=8",
+      "steps": [
+        "نحدد من شكل Q30 المحور الأفقي والقطع قطع مكافئ؛ الدليل x=8.",
+        "نقرأ الاختلاف المركزي e=1 وبعد الدليل 8؛ نصف الوتر البؤري ed=8.",
+        "المقام المعياري 1+(1)cosθ؛ معادلة مناسبة r=(8)/(1+(1)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
+      "sourceSpecificCriteriaAr": [
+        "نحدد من شكل Q30 المحور الأفقي والقطع قطع مكافئ؛ الدليل x=8.",
+        "نقرأ الاختلاف المركزي e=1 وبعد الدليل 8؛ نصف الوتر البؤري ed=8.",
+        "المقام المعياري 1+(1)cosθ؛ معادلة مناسبة r=(8)/(1+(1)cosθ).",
+        "النتيجة المطلوبة: r=(8)/(1+(1)cosθ)؛ قطع مكافئ؛ x=8"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q31",
+      "expected": "r=(6)/(1+(-1)sinθ)؛ قطع مكافئ؛ y=-6",
+      "steps": [
+        "نحدد من شكل Q31 المحور الرأسي والقطع قطع مكافئ؛ الدليل y=-6.",
+        "نقرأ الاختلاف المركزي e=1 وبعد الدليل 6؛ نصف الوتر البؤري ed=6.",
+        "المقام المعياري 1+(-1)sinθ؛ معادلة مناسبة r=(6)/(1+(-1)sinθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
+      "sourceSpecificCriteriaAr": [
+        "نحدد من شكل Q31 المحور الرأسي والقطع قطع مكافئ؛ الدليل y=-6.",
+        "نقرأ الاختلاف المركزي e=1 وبعد الدليل 6؛ نصف الوتر البؤري ed=6.",
+        "المقام المعياري 1+(-1)sinθ؛ معادلة مناسبة r=(6)/(1+(-1)sinθ).",
+        "النتيجة المطلوبة: r=(6)/(1+(-1)sinθ)؛ قطع مكافئ؛ y=-6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q32",
+      "expected": "r=(6)/(2+(-1)cosθ)؛ قطع ناقص؛ x=-6",
+      "steps": [
+        "نحدد من شكل Q32 المحور الأفقي والقطع قطع ناقص؛ الدليل x=-6.",
+        "نقرأ الاختلاف المركزي e=1/2 وبعد الدليل 6؛ نصف الوتر البؤري ed=3.",
+        "المقام المعياري 1+(-1/2)cosθ؛ معادلة مناسبة r=(6)/(2+(-1)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
+      "sourceSpecificCriteriaAr": [
+        "نحدد من شكل Q32 المحور الأفقي والقطع قطع ناقص؛ الدليل x=-6.",
+        "نقرأ الاختلاف المركزي e=1/2 وبعد الدليل 6؛ نصف الوتر البؤري ed=3.",
+        "المقام المعياري 1+(-1/2)cosθ؛ معادلة مناسبة r=(6)/(2+(-1)cosθ).",
+        "النتيجة المطلوبة: r=(6)/(2+(-1)cosθ)؛ قطع ناقص؛ x=-6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q33",
+      "expected": "r=(10)/(1+(2)sinθ)؛ قطع زائد؛ y=5",
+      "steps": [
+        "نحدد من شكل Q33 المحور الرأسي والقطع قطع زائد؛ الدليل y=5.",
+        "نقرأ الاختلاف المركزي e=2 وبعد الدليل 5؛ نصف الوتر البؤري ed=10.",
+        "المقام المعياري 1+(2)sinθ؛ معادلة مناسبة r=(10)/(1+(2)sinθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
+      "sourceSpecificCriteriaAr": [
+        "نحدد من شكل Q33 المحور الرأسي والقطع قطع زائد؛ الدليل y=5.",
+        "نقرأ الاختلاف المركزي e=2 وبعد الدليل 5؛ نصف الوتر البؤري ed=10.",
+        "المقام المعياري 1+(2)sinθ؛ معادلة مناسبة r=(10)/(1+(2)sinθ).",
+        "النتيجة المطلوبة: r=(10)/(1+(2)sinθ)؛ قطع زائد؛ y=5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q34",
+      "expected": "e=1/4؛ قطع ناقص؛ x=-20.",
+      "steps": [
+        "نقسم البسط والمقام على 2 لتصبح r=5/(1+(-1/4)cosθ).",
+        "الاختلاف المركزي e=1/4؛ لذا النوع قطع ناقص.",
+        "البسط ed=5، إذن d=5/1/4=20؛ إشارة المعامل تحدد الدليل x=-20."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 2 لتصبح r=5/(1+(-1/4)cosθ).",
+        "الاختلاف المركزي e=1/4؛ لذا النوع قطع ناقص.",
+        "البسط ed=5، إذن d=5/1/4=20؛ إشارة المعامل تحدد الدليل x=-20.",
+        "النتيجة المطلوبة: e=1/4؛ قطع ناقص؛ x=-20."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q35",
+      "expected": "e=1؛ قطع مكافئ؛ y=-4.",
+      "steps": [
+        "نقسم البسط والمقام على 1/4 لتصبح r=4/(1+(-1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل y=-4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 1/4 لتصبح r=4/(1+(-1)sinθ).",
+        "الاختلاف المركزي e=1؛ لذا النوع قطع مكافئ.",
+        "البسط ed=4، إذن d=4/1=4؛ إشارة المعامل تحدد الدليل y=-4.",
+        "النتيجة المطلوبة: e=1؛ قطع مكافئ؛ y=-4."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q36",
+      "expected": "e=3؛ قطع زائد؛ y=20/3.",
+      "steps": [
+        "نقسم البسط والمقام على 2/5 لتصبح r=20/(1+(3)sinθ).",
+        "الاختلاف المركزي e=3؛ لذا النوع قطع زائد.",
+        "البسط ed=20، إذن d=20/3=20/3؛ إشارة المعامل تحدد الدليل y=20/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 2/5 لتصبح r=20/(1+(3)sinθ).",
+        "الاختلاف المركزي e=3؛ لذا النوع قطع زائد.",
+        "البسط ed=20، إذن d=20/3=20/3؛ إشارة المعامل تحدد الدليل y=20/3.",
+        "النتيجة المطلوبة: e=3؛ قطع زائد؛ y=20/3."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q37",
+      "expected": "e=1/4؛ قطع ناقص؛ x=6.",
+      "steps": [
+        "نقسم البسط والمقام على 4 لتصبح r=3/2/(1+(1/4)cosθ).",
+        "الاختلاف المركزي e=1/4؛ لذا النوع قطع ناقص.",
+        "البسط ed=3/2، إذن d=3/2/1/4=6؛ إشارة المعامل تحدد الدليل x=6."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 4 لتصبح r=3/2/(1+(1/4)cosθ).",
+        "الاختلاف المركزي e=1/4؛ لذا النوع قطع ناقص.",
+        "البسط ed=3/2، إذن d=3/2/1/4=6؛ إشارة المعامل تحدد الدليل x=6.",
+        "النتيجة المطلوبة: e=1/4؛ قطع ناقص؛ x=6."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q38a",
+      "expected": "r=3.2/(1−0.6cosθ)",
+      "steps": [
+        "من الحضيض 2 والأوج 8 نحسب a=(2+8)/2=5 وe=(8−2)/(8+2)=0.6.",
+        "نصف الوتر البؤري p=a(1−e²)=5×0.64=3.2.",
+        "الأوج في اتجاه θ=0، لذا r=3.2/(1−0.6cosθ)؛ بالتعويض θ=0 يعطي 8، وعند π يعطي 2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "sourceSpecificCriteriaAr": [
+        "من الحضيض 2 والأوج 8 نحسب a=(2+8)/2=5 وe=(8−2)/(8+2)=0.6.",
+        "نصف الوتر البؤري p=a(1−e²)=5×0.64=3.2.",
+        "الأوج في اتجاه θ=0، لذا r=3.2/(1−0.6cosθ)؛ بالتعويض θ=0 يعطي 8، وعند π يعطي 2.",
+        "النتيجة المطلوبة: r=3.2/(1−0.6cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q38b",
+      "expected": "299.2 مليون km؛ 1196.8 مليون km",
+      "steps": [
+        "الوحدة الفلكية المعطاة تقارب 149.6 مليون km.",
+        "الحضيض 2×149.6=299.2 مليون km.",
+        "الأوج 8×149.6=1196.8 مليون km."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54",
+      "sourceSpecificCriteriaAr": [
+        "الوحدة الفلكية المعطاة تقارب 149.6 مليون km.",
+        "الحضيض 2×149.6=299.2 مليون km.",
+        "الأوج 8×149.6=1196.8 مليون km.",
+        "النتيجة المطلوبة: 299.2 مليون km؛ 1196.8 مليون km"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q39",
+      "expected": "b²=a²−c²=a²(1−e²)",
+      "steps": [
+        "للقطع الناقص a²=b²+c² وe=c/a.",
+        "نعوض c=ae فنجد b²=a²−a²e²=a²(1−e²).",
+        "بأخذ الجذر الموجب: b=a√(1−e²)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55",
+      "sourceSpecificCriteriaAr": [
+        "للقطع الناقص a²=b²+c² وe=c/a.",
+        "نعوض c=ae فنجد b²=a²−a²e²=a²(1−e²).",
+        "بأخذ الجذر الموجب: b=a√(1−e²).",
+        "النتيجة المطلوبة: b²=a²−c²=a²(1−e²)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q40",
+      "expected": "b²=c²−a²=a²(e²−1)",
+      "steps": [
+        "للقطع الزائد c²=a²+b² وe=c/a>1.",
+        "نعوض c=ae فنجد b²=a²e²−a²=a²(e²−1).",
+        "نأخذ الجذر الموجب b=a√(e²−1)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56",
+      "sourceSpecificCriteriaAr": [
+        "للقطع الزائد c²=a²+b² وe=c/a>1.",
+        "نعوض c=ae فنجد b²=a²e²−a²=a²(e²−1).",
+        "نأخذ الجذر الموجب b=a√(e²−1).",
+        "النتيجة المطلوبة: b²=c²−a²=a²(e²−1)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q41",
+      "expected": "c−a/e=ae−a/e=a(e²−1)/e",
+      "steps": [
+        "البعد من المركز إلى البؤرة c=ae، وإلى دليلها a/e.",
+        "بما أن e>1، فالبؤرة أبعد من الدليل عن المركز، والفرق c−a/e.",
+        "بالتعويض ae−a/e=a(e²−1)/e."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57",
+      "sourceSpecificCriteriaAr": [
+        "البعد من المركز إلى البؤرة c=ae، وإلى دليلها a/e.",
+        "بما أن e>1، فالبؤرة أبعد من الدليل عن المركز، والفرق c−a/e.",
+        "بالتعويض ae−a/e=a(e²−1)/e.",
+        "النتيجة المطلوبة: c−a/e=ae−a/e=a(e²−1)/e"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q42",
+      "expected": "بعد إكمال الصورة x²=6(y+1.5): رأس (0,−1.5)، بؤرة (0,0)، دليل y=−3؛ r=3/(1−sinθ).",
+      "steps": [
+        "نكتب x²=6(y+1.5) ونقارن بـx²=4p(y−k)، فنجد k=−1.5 وp=1.5.",
+        "الرأس (0,−1.5)، والبؤرة (0,0)، والدليل y=k−p=−3.",
+        "مع e=1 والدليل أسفل الأصل: r=3/(1−sinθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
+      "sourceSpecificCriteriaAr": [
+        "نكتب x²=6(y+1.5) ونقارن بـx²=4p(y−k)، فنجد k=−1.5 وp=1.5.",
+        "الرأس (0,−1.5)، والبؤرة (0,0)، والدليل y=k−p=−3.",
+        "مع e=1 والدليل أسفل الأصل: r=3/(1−sinθ).",
+        "النتيجة المطلوبة: بعد إكمال الصورة x²=6(y+1.5): رأس (0,−1.5)، بؤرة (0,0)، دليل y=−3؛ r=3/(1−sinθ)."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q43",
+      "expected": "رأس (0,2)، بؤرة (0,0)، دليل y=4؛ r=4/(1+sinθ).",
+      "steps": [
+        "نكتب x²=−8(y−2)، فنجد الرأس (0,2) وp=−2.",
+        "البؤرة (0,2+p)=(0,0)، والدليل y=2−p=4.",
+        "مع e=1 والدليل أعلى القطب: r=4/(1+sinθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59",
+      "sourceSpecificCriteriaAr": [
+        "نكتب x²=−8(y−2)، فنجد الرأس (0,2) وp=−2.",
+        "البؤرة (0,2+p)=(0,0)، والدليل y=2−p=4.",
+        "مع e=1 والدليل أعلى القطب: r=4/(1+sinθ).",
+        "النتيجة المطلوبة: رأس (0,2)، بؤرة (0,0)، دليل y=4؛ r=4/(1+sinθ)."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q44",
+      "expected": "r=(16/5)/(1−(3/5)cosθ)",
+      "steps": [
+        "المركز (3,0)، a=5 وb=4، ومن c²=a²−b² نجد c=3 والبؤرة اليسرى الأصل.",
+        "e=3/5 والدليل x=3−25/3=−16/3.",
+        "p=b²/a=16/5؛ لدليل سالب x يكون r=(16/5)/(1−(3/5)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60",
+      "sourceSpecificCriteriaAr": [
+        "المركز (3,0)، a=5 وb=4، ومن c²=a²−b² نجد c=3 والبؤرة اليسرى الأصل.",
+        "e=3/5 والدليل x=3−25/3=−16/3.",
+        "p=b²/a=16/5؛ لدليل سالب x يكون r=(16/5)/(1−(3/5)cosθ).",
+        "النتيجة المطلوبة: r=(16/5)/(1−(3/5)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q45",
+      "expected": "r=(42/5)/(1+(2/5)cosθ)",
+      "steps": [
+        "المركز (−4,0)، a=10 وb²=84، ومن c²=100−84=16 نجد c=4 والبؤرة اليمنى الأصل.",
+        "e=2/5 والدليل x=−4+100/4=21.",
+        "p=b²/a=42/5، إذن r=(42/5)/(1+(2/5)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
+      "sourceSpecificCriteriaAr": [
+        "المركز (−4,0)، a=10 وb²=84، ومن c²=100−84=16 نجد c=4 والبؤرة اليمنى الأصل.",
+        "e=2/5 والدليل x=−4+100/4=21.",
+        "p=b²/a=42/5، إذن r=(42/5)/(1+(2/5)cosθ).",
+        "النتيجة المطلوبة: r=(42/5)/(1+(2/5)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46a",
+      "expected": "r=a(1−e²)/(1−e cosθ)",
+      "steps": [
+        "للقطع الناقص p=b²/a=a(1−e²) حيث 0≤e<1.",
+        "الأوج عند θ=0 يتطلب أصغر مقام 1−e، فنختار 1−e cosθ.",
+        "إذن r=a(1−e²)/(1−e cosθ)، وعند e=0 دائرة r=a."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
+      "sourceSpecificCriteriaAr": [
+        "للقطع الناقص p=b²/a=a(1−e²) حيث 0≤e<1.",
+        "الأوج عند θ=0 يتطلب أصغر مقام 1−e، فنختار 1−e cosθ.",
+        "إذن r=a(1−e²)/(1−e cosθ)، وعند e=0 دائرة r=a.",
+        "النتيجة المطلوبة: r=a(1−e²)/(1−e cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46b",
+      "expected": "الحضيض a(1−e)، والأوج a(1+e)",
+      "steps": [
+        "الأوج عند θ=0: r=a(1−e²)/(1−e)=a(1+e).",
+        "الحضيض عند θ=π لأن المقام 1+e أكبر ما يمكن.",
+        "بالتبسيط r=a(1−e²)/(1+e)=a(1−e)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
+      "sourceSpecificCriteriaAr": [
+        "الأوج عند θ=0: r=a(1−e²)/(1−e)=a(1+e).",
+        "الحضيض عند θ=π لأن المقام 1+e أكبر ما يمكن.",
+        "بالتبسيط r=a(1−e²)/(1+e)=a(1−e).",
+        "النتيجة المطلوبة: الحضيض a(1−e)، والأوج a(1+e)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c1",
+      "expected": "0.98300 AU؛ 1.01700 AU",
+      "steps": [
+        "للمدار المعطى a=1 AU وe=0.017، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 1×(1−0.017)=0.98300 AU.",
+        "الأوج 1×(1+0.017)=1.01700 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=1 AU وe=0.017، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 1×(1−0.017)=0.98300 AU.",
+        "الأوج 1×(1+0.017)=1.01700 AU.",
+        "النتيجة المطلوبة: 0.98300 AU؛ 1.01700 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c2",
+      "expected": "4.95326 AU؛ 5.45274 AU",
+      "steps": [
+        "للمدار المعطى a=5.203 AU وe=0.048، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 5.203×(1−0.048)=4.95326 AU.",
+        "الأوج 5.203×(1+0.048)=5.45274 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=5.203 AU وe=0.048، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 5.203×(1−0.048)=4.95326 AU.",
+        "الأوج 5.203×(1+0.048)=5.45274 AU.",
+        "النتيجة المطلوبة: 4.95326 AU؛ 5.45274 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c3",
+      "expected": "1.38227 AU؛ 1.66573 AU",
+      "steps": [
+        "للمدار المعطى a=1.524 AU وe=0.093، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 1.524×(1−0.093)=1.38227 AU.",
+        "الأوج 1.524×(1+0.093)=1.66573 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=1.524 AU وe=0.093، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 1.524×(1−0.093)=1.38227 AU.",
+        "الأوج 1.524×(1+0.093)=1.66573 AU.",
+        "النتيجة المطلوبة: 1.38227 AU؛ 1.66573 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c4",
+      "expected": "0.30728 AU؛ 0.46672 AU",
+      "steps": [
+        "للمدار المعطى a=0.387 AU وe=0.206، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 0.387×(1−0.206)=0.30728 AU.",
+        "الأوج 0.387×(1+0.206)=0.46672 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=0.387 AU وe=0.206، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 0.387×(1−0.206)=0.30728 AU.",
+        "الأوج 0.387×(1+0.206)=0.46672 AU.",
+        "النتيجة المطلوبة: 0.30728 AU؛ 0.46672 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c5",
+      "expected": "29.78946 AU؛ 30.33054 AU",
+      "steps": [
+        "للمدار المعطى a=30.06 AU وe=0.009، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 30.06×(1−0.009)=29.78946 AU.",
+        "الأوج 30.06×(1+0.009)=30.33054 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=30.06 AU وe=0.009، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 30.06×(1−0.009)=29.78946 AU.",
+        "الأوج 30.06×(1+0.009)=30.33054 AU.",
+        "النتيجة المطلوبة: 29.78946 AU؛ 30.33054 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c6",
+      "expected": "9.00482 AU؛ 10.07318 AU",
+      "steps": [
+        "للمدار المعطى a=9.539 AU وe=0.056، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 9.539×(1−0.056)=9.00482 AU.",
+        "الأوج 9.539×(1+0.056)=10.07318 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=9.539 AU وe=0.056، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 9.539×(1−0.056)=9.00482 AU.",
+        "الأوج 9.539×(1+0.056)=10.07318 AU.",
+        "النتيجة المطلوبة: 9.00482 AU؛ 10.07318 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c7",
+      "expected": "18.27854 AU؛ 20.08146 AU",
+      "steps": [
+        "للمدار المعطى a=19.18 AU وe=0.047، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 19.18×(1−0.047)=18.27854 AU.",
+        "الأوج 19.18×(1+0.047)=20.08146 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=19.18 AU وe=0.047، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 19.18×(1−0.047)=18.27854 AU.",
+        "الأوج 19.18×(1+0.047)=20.08146 AU.",
+        "النتيجة المطلوبة: 18.27854 AU؛ 20.08146 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46c8",
+      "expected": "0.71794 AU؛ 0.72806 AU",
+      "steps": [
+        "للمدار المعطى a=0.723 AU وe=0.007، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 0.723×(1−0.007)=0.71794 AU.",
+        "الأوج 0.723×(1+0.007)=0.72806 AU."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
+      "sourceSpecificCriteriaAr": [
+        "للمدار المعطى a=0.723 AU وe=0.007، نستخدم الحضيض a(1−e) والأوج a(1+e).",
+        "الحضيض 0.723×(1−0.007)=0.71794 AU.",
+        "الأوج 0.723×(1+0.007)=0.72806 AU.",
+        "النتيجة المطلوبة: 0.71794 AU؛ 0.72806 AU"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q46d",
+      "expected": "الزهرة أصغر وأورانوس أكبر",
+      "steps": [
+        "فرق الأوج والحضيض 2ae.",
+        "من الجدول بالترتيب: الأرض 0.034، المشتري 0.499488، المريخ 0.283464، عطارد 0.159444، نبتون 0.54108، زحل 1.068368، أورانوس 1.80292، الزهرة 0.010122 AU.",
+        "الأصغر للزهرة والأكبر لأورانوس."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
+      "sourceSpecificCriteriaAr": [
+        "فرق الأوج والحضيض 2ae.",
+        "من الجدول بالترتيب: الأرض 0.034، المشتري 0.499488، المريخ 0.283464، عطارد 0.159444، نبتون 0.54108، زحل 1.068368، أورانوس 1.80292، الزهرة 0.010122 AU.",
+        "الأصغر للزهرة والأكبر لأورانوس.",
+        "النتيجة المطلوبة: الزهرة أصغر وأورانوس أكبر"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q47",
+      "expected": "x′=x+4، y′=y؛ r=(9/4)/(1+(5/4)cosθ)",
+      "steps": [
+        "المركز (1,0)، a=4 وb=3، ومن c²=16+9 نجد c=5؛ البؤرة اليسرى (−4,0).",
+        "ننقل الأصل: x′=x+4 وy′=y، فيكون المركز (5,0) والدليل x′=5−16/5=9/5.",
+        "e=5/4 وed=9/4؛ المعادلة r=(9/4)/(1+(5/4)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/73",
+      "sourceSpecificCriteriaAr": [
+        "المركز (1,0)، a=4 وb=3، ومن c²=16+9 نجد c=5؛ البؤرة اليسرى (−4,0).",
+        "ننقل الأصل: x′=x+4 وy′=y، فيكون المركز (5,0) والدليل x′=5−16/5=9/5.",
+        "e=5/4 وed=9/4؛ المعادلة r=(9/4)/(1+(5/4)cosθ).",
+        "النتيجة المطلوبة: x′=x+4، y′=y؛ r=(9/4)/(1+(5/4)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q48",
+      "expected": "x′=x−2، y′=y؛ r=(9/5)/(1+(4/5)cosθ)",
+      "steps": [
+        "المركز (−2,0)، a=5 وb=3، ومن c²=25−9 نجد c=4؛ البؤرة اليمنى (2,0).",
+        "ننقل الأصل: x′=x−2 وy′=y، فيكون المركز (−4,0) والدليل x′=−4+25/4=9/4.",
+        "e=4/5 وed=9/5؛ المعادلة r=(9/5)/(1+(4/5)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/74",
+      "sourceSpecificCriteriaAr": [
+        "المركز (−2,0)، a=5 وb=3، ومن c²=25−9 نجد c=4؛ البؤرة اليمنى (2,0).",
+        "ننقل الأصل: x′=x−2 وy′=y، فيكون المركز (−4,0) والدليل x′=−4+25/4=9/4.",
+        "e=4/5 وed=9/5؛ المعادلة r=(9/5)/(1+(4/5)cosθ).",
+        "النتيجة المطلوبة: x′=x−2، y′=y؛ r=(9/5)/(1+(4/5)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49a1",
+      "expected": "r=(4/3)/(1+(1/3)cosθ)",
+      "steps": [
+        "نحدد e=1/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=1/3 في المقام.",
+        "البسط ed=1/3×4=4/3، لذا المعادلة r=(4/3)/(1+(1/3)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/75",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=1/3 في المقام.",
+        "البسط ed=1/3×4=4/3، لذا المعادلة r=(4/3)/(1+(1/3)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها.",
+        "النتيجة المطلوبة: r=(4/3)/(1+(1/3)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49a2",
+      "expected": "r=(8/3)/(1+(2/3)cosθ)",
+      "steps": [
+        "نحدد e=2/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=2/3 في المقام.",
+        "البسط ed=2/3×4=8/3، لذا المعادلة r=(8/3)/(1+(2/3)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/76",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=2/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=2/3 في المقام.",
+        "البسط ed=2/3×4=8/3، لذا المعادلة r=(8/3)/(1+(2/3)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها.",
+        "النتيجة المطلوبة: r=(8/3)/(1+(2/3)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49a3",
+      "expected": "r=(16/3)/(1+(4/3)cosθ)",
+      "steps": [
+        "نحدد e=4/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=4/3 في المقام.",
+        "البسط ed=4/3×4=16/3، لذا المعادلة r=(16/3)/(1+(4/3)cosθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=4/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=4/3 في المقام.",
+        "البسط ed=4/3×4=16/3، لذا المعادلة r=(16/3)/(1+(4/3)cosθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(16/3)/(1+(4/3)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49a4",
+      "expected": "r=(20/3)/(1+(5/3)cosθ)",
+      "steps": [
+        "نحدد e=5/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=5/3 في المقام.",
+        "البسط ed=5/3×4=20/3، لذا المعادلة r=(20/3)/(1+(5/3)cosθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=5/3 وبعد الدليل d=4؛ x=4 يعني معامل cosθ=5/3 في المقام.",
+        "البسط ed=5/3×4=20/3، لذا المعادلة r=(20/3)/(1+(5/3)cosθ).",
+        "للرسم النوع قطع زائد؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها مع تجنب أصفار المقام وفصل أجزاء الرسم عندها.",
+        "النتيجة المطلوبة: r=(20/3)/(1+(5/3)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49b",
+      "expected": "يتغير النوع من ناقص إلى زائد عند تجاوز e=1؛ وعند e=1 مكافئ.",
+      "steps": [
+        "القيم e=1/3 و2/3 أقل من 1، فتنتج قطعين ناقصين.",
+        "القيم e=4/3 و5/3 أكبر من 1، فتنتج قطعين زائدين.",
+        "الحالة الفاصلة e=1 قطع مكافئ؛ البؤرة والدليل ثابتان."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
+      "sourceSpecificCriteriaAr": [
+        "القيم e=1/3 و2/3 أقل من 1، فتنتج قطعين ناقصين.",
+        "القيم e=4/3 و5/3 أكبر من 1، فتنتج قطعين زائدين.",
+        "الحالة الفاصلة e=1 قطع مكافئ؛ البؤرة والدليل ثابتان.",
+        "النتيجة المطلوبة: يتغير النوع من ناقص إلى زائد عند تجاوز e=1؛ وعند e=1 مكافئ."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49c",
+      "expected": "يمتد القطع الناقص بعيداً في الجهة المقابلة للدليل ويقترب الجزء القريب من القطع المكافئ.",
+      "steps": [
+        "عند d ثابت وe<1 أقرب بعد ed/(1+e)، وأبعد بعد ed/(1−e).",
+        "عندما e→1 من أسفل يقترب الأول من d/2 ويتجه الثاني إلى اللانهاية.",
+        "لأي زاوية لا ينعدم مقامها تؤول المعادلة إلى r=d/(1+cosθ)، وهو قطع مكافئ."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
+      "sourceSpecificCriteriaAr": [
+        "عند d ثابت وe<1 أقرب بعد ed/(1+e)، وأبعد بعد ed/(1−e).",
+        "عندما e→1 من أسفل يقترب الأول من d/2 ويتجه الثاني إلى اللانهاية.",
+        "لأي زاوية لا ينعدم مقامها تؤول المعادلة إلى r=d/(1+cosθ)، وهو قطع مكافئ.",
+        "النتيجة المطلوبة: يمتد القطع الناقص بعيداً في الجهة المقابلة للدليل ويقترب الجزء القريب من القطع المكافئ."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49d1",
+      "expected": "r=(1/4)/(1+(1/2)cosθ)",
+      "steps": [
+        "نحدد e=1/2 وبعد الدليل d=1/2؛ x=1/2 يعني معامل cosθ=1/2 في المقام.",
+        "البسط ed=1/2×1/2=1/4، لذا المعادلة r=(1/4)/(1+(1/2)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/81",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1/2 وبعد الدليل d=1/2؛ x=1/2 يعني معامل cosθ=1/2 في المقام.",
+        "البسط ed=1/2×1/2=1/4، لذا المعادلة r=(1/4)/(1+(1/2)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها.",
+        "النتيجة المطلوبة: r=(1/4)/(1+(1/2)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49d2",
+      "expected": "r=(1/2)/(1+(1/2)cosθ)",
+      "steps": [
+        "نحدد e=1/2 وبعد الدليل d=1؛ x=1 يعني معامل cosθ=1/2 في المقام.",
+        "البسط ed=1/2×1=1/2، لذا المعادلة r=(1/2)/(1+(1/2)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/82",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1/2 وبعد الدليل d=1؛ x=1 يعني معامل cosθ=1/2 في المقام.",
+        "البسط ed=1/2×1=1/2، لذا المعادلة r=(1/2)/(1+(1/2)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها.",
+        "النتيجة المطلوبة: r=(1/2)/(1+(1/2)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49d3",
+      "expected": "r=(3/2)/(1+(1/2)cosθ)",
+      "steps": [
+        "نحدد e=1/2 وبعد الدليل d=3؛ x=3 يعني معامل cosθ=1/2 في المقام.",
+        "البسط ed=1/2×3=3/2، لذا المعادلة r=(3/2)/(1+(1/2)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/83",
+      "sourceSpecificCriteriaAr": [
+        "نحدد e=1/2 وبعد الدليل d=3؛ x=3 يعني معامل cosθ=1/2 في المقام.",
+        "البسط ed=1/2×3=3/2، لذا المعادلة r=(3/2)/(1+(1/2)cosθ).",
+        "للرسم النوع قطع ناقص؛ عوض θ=0 وπ لتحديد الرؤوس عندما المقام غير صفر، وارسم نقاطاً بينها.",
+        "النتيجة المطلوبة: r=(3/2)/(1+(1/2)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49e",
+      "expected": "يتضاعف كل بعد عن القطب؛ الشكل مماثل ومقياسه يتغير.",
+      "steps": [
+        "عند e=1/2 تصبح r=(d/2)/(1+(1/2)cosθ).",
+        "استبدال d بـ2d يضاعف البسط مع ثبات المقام.",
+        "إذن r الجديد=2r؛ يحدث تمدد بمعامل 2 حول القطب مع ثبات النوع."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/84",
+      "sourceSpecificCriteriaAr": [
+        "عند e=1/2 تصبح r=(d/2)/(1+(1/2)cosθ).",
+        "استبدال d بـ2d يضاعف البسط مع ثبات المقام.",
+        "إذن r الجديد=2r؛ يحدث تمدد بمعامل 2 حول القطب مع ثبات النوع.",
+        "النتيجة المطلوبة: يتضاعف كل بعد عن القطب؛ الشكل مماثل ومقياسه يتغير."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q49f",
+      "expected": "a=ed/(1−e²)، b=ed/√(1−e²)؛ كلاهما يتناسب مع d.",
+      "steps": [
+        "للقطع الناقص p=ed=a(1−e²).",
+        "بحلها نجد a=ed/(1−e²).",
+        "من b=a√(1−e²) نحصل على b=ed/√(1−e²)؛ كلاهما يتناسب طردياً مع d عند ثبات e."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/85",
+      "sourceSpecificCriteriaAr": [
+        "للقطع الناقص p=ed=a(1−e²).",
+        "بحلها نجد a=ed/(1−e²).",
+        "من b=a√(1−e²) نحصل على b=ed/√(1−e²)؛ كلاهما يتناسب طردياً مع d عند ثبات e.",
+        "النتيجة المطلوبة: a=ed/(1−e²)، b=ed/√(1−e²)؛ كلاهما يتناسب مع d."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q50",
+      "expected": "r=ed/(1−ecosθ)",
+      "steps": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل x=−d هي القيمة المطلقة لـd+r cosθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d+r cosθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1−e cosθ)=ed، ومنه r=ed/(1−e cosθ)، حيث المقام غير صفر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/86",
+      "sourceSpecificCriteriaAr": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل x=−d هي القيمة المطلقة لـd+r cosθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d+r cosθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1−e cosθ)=ed، ومنه r=ed/(1−e cosθ)، حيث المقام غير صفر.",
+        "النتيجة المطلوبة: r=ed/(1−ecosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q51",
+      "expected": "r=ed/(1+esinθ)",
+      "steps": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل y=d هي القيمة المطلقة لـd−r sinθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d−r sinθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1+e sinθ)=ed، ومنه r=ed/(1+e sinθ)، حيث المقام غير صفر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/87",
+      "sourceSpecificCriteriaAr": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل y=d هي القيمة المطلقة لـd−r sinθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d−r sinθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1+e sinθ)=ed، ومنه r=ed/(1+e sinθ)، حيث المقام غير صفر.",
+        "النتيجة المطلوبة: r=ed/(1+esinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q52",
+      "expected": "r=ed/(1−esinθ)",
+      "steps": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل y=−d هي القيمة المطلقة لـd+r sinθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d+r sinθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1−e sinθ)=ed، ومنه r=ed/(1−e sinθ)، حيث المقام غير صفر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/88",
+      "sourceSpecificCriteriaAr": [
+        "المسافة إلى البؤرة مقدار r الموجه بالقيمة المطلقة، وإلى الدليل y=−d هي القيمة المطلقة لـd+r sinθ.",
+        "شرط القطع يساوي المسافة البؤرية بـe مضروباً في مسافة الدليل. نختار تمثيلاً موجهاً r=e(d+r sinθ)؛ قلب (r,θ) إلى (−r,θ+π) يسمح بالإشارة الأخرى دون تغيير النقطة.",
+        "نرتب r(1−e sinθ)=ed، ومنه r=ed/(1−e sinθ)، حيث المقام غير صفر.",
+        "النتيجة المطلوبة: r=ed/(1−esinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q53",
+      "expected": "تقاطع سطح مخروط مع مستوى؛ أو محل نقاط تحقق نسبة ثابتة بين المسافتين إلى البؤرة والدليل (لغير الدائرة في هذه الصيغة).",
+      "steps": [
+        "تعريف أول: مقطع سطح مخروط دائري بمستوى، وتحدد وضعية المستوى نوع المقطع غير المنحل.",
+        "تعريف ثانٍ لغير الدائرة: محل نقاط تحقق PF=e·dist(P,L).",
+        "0<e<1 يعطي ناقصاً وe=1 مكافئاً وe>1 زائداً؛ الدائرة حالة خاصة لا يمثلها دليل محدود في هذه الصيغة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/89",
+      "sourceSpecificCriteriaAr": [
+        "تعريف أول: مقطع سطح مخروط دائري بمستوى، وتحدد وضعية المستوى نوع المقطع غير المنحل.",
+        "تعريف ثانٍ لغير الدائرة: محل نقاط تحقق PF=e·dist(P,L).",
+        "0<e<1 يعطي ناقصاً وe=1 مكافئاً وe>1 زائداً؛ الدائرة حالة خاصة لا يمثلها دليل محدود في هذه الصيغة.",
+        "النتيجة المطلوبة: تقاطع سطح مخروط مع مستوى؛ أو محل نقاط تحقق نسبة ثابتة بين المسافتين إلى البؤرة والدليل (لغير الدائرة في هذه الصيغة)."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q54",
+      "expected": "الدائرة تتطلب e=0، وعندها يكون البسط ed=0؛ للحصول على دائرة حدية يجب تثبيت البسط وترك d يزداد.",
+      "steps": [
+        "الدائرة غير المنعدمة المتمركزة في البؤرة تحتاج r ثابتاً موجباً لكل θ.",
+        "في r=ed/(1+e sinθ) يصبح المقام ثابتاً فقط عند e=0، ومع d محدود يصبح البسط صفراً.",
+        "للحصول على دائرة حدية نثبت ed=R>0 ونأخذ e→0 وd→∞؛ فتؤول المعادلة إلى r=R."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/90",
+      "sourceSpecificCriteriaAr": [
+        "الدائرة غير المنعدمة المتمركزة في البؤرة تحتاج r ثابتاً موجباً لكل θ.",
+        "في r=ed/(1+e sinθ) يصبح المقام ثابتاً فقط عند e=0، ومع d محدود يصبح البسط صفراً.",
+        "للحصول على دائرة حدية نثبت ed=R>0 ونأخذ e→0 وd→∞؛ فتؤول المعادلة إلى r=R.",
+        "النتيجة المطلوبة: الدائرة تتطلب e=0، وعندها يكون البسط ed=0؛ للحصول على دائرة حدية يجب تثبيت البسط وترك d يزداد."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q55",
+      "expected": "r=9/2/(1+(1/2)cosθ)",
+      "steps": [
+        "إحداثيا الرأسين على محور x هما 3 و-9؛ المركز عند -3 ونصف المحور العرضي a=6.",
+        "البؤرة عند الصفر، لذا c=3، وe=c/a=1/2. الدليل المناظر لهذه البؤرة x=9 وبعده عن القطب 9.",
+        "نحسب ed=9/2؛ ونختار cos ومعامل الإشارة 1/2، فنحصل على r=9/2/(1+(1/2)cosθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/91",
+      "sourceSpecificCriteriaAr": [
+        "إحداثيا الرأسين على محور x هما 3 و-9؛ المركز عند -3 ونصف المحور العرضي a=6.",
+        "البؤرة عند الصفر، لذا c=3، وe=c/a=1/2. الدليل المناظر لهذه البؤرة x=9 وبعده عن القطب 9.",
+        "نحسب ed=9/2؛ ونختار cos ومعامل الإشارة 1/2، فنحصل على r=9/2/(1+(1/2)cosθ).",
+        "النتيجة المطلوبة: r=9/2/(1+(1/2)cosθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q56",
+      "expected": "r=40/7/(1+(-3/7)sinθ)",
+      "steps": [
+        "إحداثيا الرأسين على محور y هما 10 و-4؛ المركز عند 3 ونصف المحور العرضي a=7.",
+        "البؤرة عند الصفر، لذا c=3، وe=c/a=3/7. الدليل المناظر لهذه البؤرة y=-40/3 وبعده عن القطب 40/3.",
+        "نحسب ed=40/7؛ ونختار sin ومعامل الإشارة -3/7، فنحصل على r=40/7/(1+(-3/7)sinθ)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/92",
+      "sourceSpecificCriteriaAr": [
+        "إحداثيا الرأسين على محور y هما 10 و-4؛ المركز عند 3 ونصف المحور العرضي a=7.",
+        "البؤرة عند الصفر، لذا c=3، وe=c/a=3/7. الدليل المناظر لهذه البؤرة y=-40/3 وبعده عن القطب 40/3.",
+        "نحسب ed=40/7؛ ونختار sin ومعامل الإشارة -3/7، فنحصل على r=40/7/(1+(-3/7)sinθ).",
+        "النتيجة المطلوبة: r=40/7/(1+(-3/7)sinθ)"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q57",
+      "expected": "في القطبية |r|؛ وفي الديكارتية √(x²+y²).",
+      "steps": [
+        "البؤرة عند الأصل، والنقطة (r,θ) لها إحداثيات (r cosθ,r sinθ).",
+        "بعدها √(r²cos²θ+r²sin²θ)=√r²، أي القيمة المطلقة لنصف القطر الموجه.",
+        "في الديكارتية البعد √(x²+y²)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/93",
+      "sourceSpecificCriteriaAr": [
+        "البؤرة عند الأصل، والنقطة (r,θ) لها إحداثيات (r cosθ,r sinθ).",
+        "بعدها √(r²cos²θ+r²sin²θ)=√r²، أي القيمة المطلقة لنصف القطر الموجه.",
+        "في الديكارتية البعد √(x²+y²).",
+        "النتيجة المطلوبة: في القطبية |r|؛ وفي الديكارتية √(x²+y²)."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q58",
+      "expected": "(2.449,2.356) و(-2.449,5.498)",
+      "steps": [
+        "نحسب r=√((-1.732)²+(1.732)²)≈2.449.",
+        "نحسب θ=atan2(1.732,-1.732) في دورة [0,2π): θ≈2.356 راديان.",
+        "نعكس نصف القطر ونضيف π بترديد 2π؛ التمثيلان (2.449,2.356) و(-2.449,5.498) بالراديان."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
+      "sourceSpecificCriteriaAr": [
+        "نحسب r=√((-1.732)²+(1.732)²)≈2.449.",
+        "نحسب θ=atan2(1.732,-1.732) في دورة [0,2π): θ≈2.356 راديان.",
+        "نعكس نصف القطر ونضيف π بترديد 2π؛ التمثيلان (2.449,2.356) و(-2.449,5.498) بالراديان.",
+        "النتيجة المطلوبة: (2.449,2.356) و(-2.449,5.498)"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q59",
+      "expected": "(5.831,4.172) و(-5.831,1.030)",
+      "steps": [
+        "نحسب r=√((-3)²+(-5)²)≈5.831.",
+        "نحسب θ=atan2(-5,-3) في دورة [0,2π): θ≈4.172 راديان.",
+        "نعكس نصف القطر ونضيف π بترديد 2π؛ التمثيلان (5.831,4.172) و(-5.831,1.030) بالراديان."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/95",
+      "sourceSpecificCriteriaAr": [
+        "نحسب r=√((-3)²+(-5)²)≈5.831.",
+        "نحسب θ=atan2(-5,-3) في دورة [0,2π): θ≈4.172 راديان.",
+        "نعكس نصف القطر ونضيف π بترديد 2π؛ التمثيلان (5.831,4.172) و(-5.831,1.030) بالراديان.",
+        "النتيجة المطلوبة: (5.831,4.172) و(-5.831,1.030)"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q60",
+      "expected": "(15.000,5.356) و(-15.000,2.214)",
+      "steps": [
+        "نحسب r=√((9)²+(-12)²)≈15.000.",
+        "نحسب θ=atan2(-12,9) في دورة [0,2π): θ≈5.356 راديان.",
+        "نعكس نصف القطر ونضيف π بترديد 2π؛ التمثيلان (15.000,5.356) و(-15.000,2.214) بالراديان."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/96",
+      "sourceSpecificCriteriaAr": [
+        "نحسب r=√((9)²+(-12)²)≈15.000.",
+        "نحسب θ=atan2(-12,9) في دورة [0,2π): θ≈5.356 راديان.",
+        "نعكس نصف القطر ونضيف π بترديد 2π؛ التمثيلان (15.000,5.356) و(-15.000,2.214) بالراديان.",
+        "النتيجة المطلوبة: (15.000,5.356) و(-15.000,2.214)"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q61",
+      "expected": "منحنى قلبي",
+      "steps": [
+        "المعادلة r=4+4cosθ من صورة باسكال a+bcosθ، حيث a=4 وb=4.",
+        "المدى 0≤r≤8؛ يصل الرسم إلى القطب عند cosθ=−1.",
+        "عند تساوي الثابت والسعة ينتج منحنى قلبي متماثل حول المحور القطبي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/97",
+      "sourceSpecificCriteriaAr": [
+        "المعادلة r=4+4cosθ من صورة باسكال a+bcosθ، حيث a=4 وb=4.",
+        "المدى 0≤r≤8؛ يصل الرسم إلى القطب عند cosθ=−1.",
+        "عند تساوي الثابت والسعة ينتج منحنى قلبي متماثل حول المحور القطبي.",
+        "النتيجة المطلوبة: منحنى قلبي"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q62",
+      "expected": "وردة ثلاث بتلات",
+      "steps": [
+        "المعادلة من نوع وردة r=a sin(nθ)، حيث a=−3 وn=3.",
+        "لأن n فردي فعدد البتلات 3، وإشارة a السالبة تغير الاتجاه لا العدد.",
+        "أقصى البعد 3؛ وردة من ثلاث بتلات طول كل منها 3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/98",
+      "sourceSpecificCriteriaAr": [
+        "المعادلة من نوع وردة r=a sin(nθ)، حيث a=−3 وn=3.",
+        "لأن n فردي فعدد البتلات 3، وإشارة a السالبة تغير الاتجاه لا العدد.",
+        "أقصى البعد 3؛ وردة من ثلاث بتلات طول كل منها 3.",
+        "النتيجة المطلوبة: وردة ثلاث بتلات"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q63",
+      "expected": "حلزون أرخميدس",
+      "steps": [
+        "في r=(3/2)θ تكون r خطية في θ وتساوي صفر عند θ=0.",
+        "عند زيادة θ بمقدار 2π يزيد r بمقدار 3π ثابت.",
+        "إذن المسافة الشعاعية تزداد مع اللفات؛ حلزون أرخميدس."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/99",
+      "sourceSpecificCriteriaAr": [
+        "في r=(3/2)θ تكون r خطية في θ وتساوي صفر عند θ=0.",
+        "عند زيادة θ بمقدار 2π يزيد r بمقدار 3π ثابت.",
+        "إذن المسافة الشعاعية تزداد مع اللفات؛ حلزون أرخميدس.",
+        "النتيجة المطلوبة: حلزون أرخميدس"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q64",
+      "expected": "(x−5)²/25+(y−4)²/9=1",
+      "steps": [
+        "المركز (5,4) ونصف المحور الأصغر b=3.",
+        "البؤرتان أفقيتان وتبعد كل منهما c=4 عن المركز؛ a²=9+16=25.",
+        "المعادلة (x−5)²/25+(y−4)²/9=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/100",
+      "sourceSpecificCriteriaAr": [
+        "المركز (5,4) ونصف المحور الأصغر b=3.",
+        "البؤرتان أفقيتان وتبعد كل منهما c=4 عن المركز؛ a²=9+16=25.",
+        "المعادلة (x−5)²/25+(y−4)²/9=1.",
+        "النتيجة المطلوبة: (x−5)²/25+(y−4)²/9=1"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q65",
+      "expected": "(x−3)²/36+(y−4)²/9=1",
+      "steps": [
+        "منتصف نهايتي المحور الأكبر (3,4) وطول نصفه a=6.",
+        "نهايتا المحور الأصغر تبعدان رأسياً 3 عن المركز، لذا b=3.",
+        "المعادلة (x−3)²/36+(y−4)²/9=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/101",
+      "sourceSpecificCriteriaAr": [
+        "منتصف نهايتي المحور الأكبر (3,4) وطول نصفه a=6.",
+        "نهايتا المحور الأصغر تبعدان رأسياً 3 عن المركز، لذا b=3.",
+        "المعادلة (x−3)²/36+(y−4)²/9=1.",
+        "النتيجة المطلوبة: (x−3)²/36+(y−4)²/9=1"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q66",
+      "expected": "(x−4)²/25+(y+1)²/9=1",
+      "steps": [
+        "منتصف البؤرتين (4,−1) والمقدار c=4؛ المحور الأكبر أفقي.",
+        "طول المحور الأصغر 6، أي b=3، وa²=9+16=25.",
+        "المعادلة (x−4)²/25+(y+1)²/9=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/102",
+      "sourceSpecificCriteriaAr": [
+        "منتصف البؤرتين (4,−1) والمقدار c=4؛ المحور الأكبر أفقي.",
+        "طول المحور الأصغر 6، أي b=3، وa²=9+16=25.",
+        "المعادلة (x−4)²/25+(y+1)²/9=1.",
+        "النتيجة المطلوبة: (x−4)²/25+(y+1)²/9=1"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q67",
+      "expected": "الفريق الثاني:215 مقابل 205",
+      "steps": [
+        "نحسب مجموع النقاط بضرب عدد الميداليات في أوزانها.",
+        "الأول 3×40+2×30+25=205.",
+        "الثاني 3×35+2×40+30=215؛ يتفوق الثاني بـ10 نقاط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/103",
+      "sourceSpecificCriteriaAr": [
+        "نحسب مجموع النقاط بضرب عدد الميداليات في أوزانها.",
+        "الأول 3×40+2×30+25=205.",
+        "الثاني 3×35+2×40+30=215؛ يتفوق الثاني بـ10 نقاط.",
+        "النتيجة المطلوبة: الفريق الثاني:215 مقابل 205"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q68",
+      "expected": "7/25،24/25،24/7",
+      "steps": [
+        "في الربع الأول sinθ=3/5، لذا cosθ=4/5.",
+        "cos2θ=16/25−9/25=7/25، وsin2θ=2×3/5×4/5=24/25.",
+        "tan2θ=(24/25)/(7/25)=24/7."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/104",
+      "sourceSpecificCriteriaAr": [
+        "في الربع الأول sinθ=3/5، لذا cosθ=4/5.",
+        "cos2θ=16/25−9/25=7/25، وsin2θ=2×3/5×4/5=24/25.",
+        "tan2θ=(24/25)/(7/25)=24/7.",
+        "النتيجة المطلوبة: 7/25،24/25،24/7"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q69",
+      "expected": "−7/25،−24/25،24/7",
+      "steps": [
+        "في الربع الثاني sinθ موجب وcosθ سالب؛ من tanθ=−4/3 نحصل على sinθ=4/5 وcosθ=−3/5.",
+        "cos2θ=9/25−16/25=−7/25، وsin2θ=2×(−3/5)×4/5=−24/25.",
+        "tan2θ=(−24/25)/(−7/25)=24/7."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/105",
+      "sourceSpecificCriteriaAr": [
+        "في الربع الثاني sinθ موجب وcosθ سالب؛ من tanθ=−4/3 نحصل على sinθ=4/5 وcosθ=−3/5.",
+        "cos2θ=9/25−16/25=−7/25، وsin2θ=2×(−3/5)×4/5=−24/25.",
+        "tan2θ=(−24/25)/(−7/25)=24/7.",
+        "النتيجة المطلوبة: −7/25،−24/25،24/7"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q70",
+      "expected": "7/25،24/25،24/7",
+      "steps": [
+        "في الربع الثالث sinθ=−3/5 وcosθ=−4/5.",
+        "cos2θ=16/25−9/25=7/25، وsin2θ=2×(−3/5)×(−4/5)=24/25.",
+        "tan2θ=(24/25)/(7/25)=24/7."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/106",
+      "sourceSpecificCriteriaAr": [
+        "في الربع الثالث sinθ=−3/5 وcosθ=−4/5.",
+        "cos2θ=16/25−9/25=7/25، وsin2θ=2×(−3/5)×(−4/5)=24/25.",
+        "tan2θ=(24/25)/(7/25)=24/7.",
+        "النتيجة المطلوبة: 7/25،24/25،24/7"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q71",
+      "expected": "x=π/4+kπ",
+      "steps": [
+        "sec(x+π/4)=1/cos(x+π/4)، والتقاربات عند أصفار المقام.",
+        "نحل x+π/4=π/2+kπ.",
+        "إذن x=π/4+kπ، حيث k عدد صحيح."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/107",
+      "sourceSpecificCriteriaAr": [
+        "sec(x+π/4)=1/cos(x+π/4)، والتقاربات عند أصفار المقام.",
+        "نحل x+π/4=π/2+kπ.",
+        "إذن x=π/4+kπ، حيث k عدد صحيح.",
+        "النتيجة المطلوبة: x=π/4+kπ"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q72",
+      "expected": "x=3kπ",
+      "steps": [
+        "cot(x/3)=cos(x/3)/sin(x/3)، والتقاربات عند sin(x/3)=0.",
+        "نحل x/3=kπ؛ المعامل 3 لا يغير الموضع.",
+        "إذن x=3kπ، حيث k عدد صحيح."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/108",
+      "sourceSpecificCriteriaAr": [
+        "cot(x/3)=cos(x/3)/sin(x/3)، والتقاربات عند sin(x/3)=0.",
+        "نحل x/3=kπ؛ المعامل 3 لا يغير الموضع.",
+        "إذن x=3kπ، حيث k عدد صحيح.",
+        "النتيجة المطلوبة: x=3kπ"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q73",
+      "expected": "x=π+2kπ",
+      "steps": [
+        "تقاربات cot تقع عند انعدام جيب وسيطها.",
+        "نحل (x−π)/2=kπ؛ المعامل 2 والإزاحة الرأسية 1 لا يغيران الموضع.",
+        "إذن x=π+2kπ، حيث k عدد صحيح."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/109",
+      "sourceSpecificCriteriaAr": [
+        "تقاربات cot تقع عند انعدام جيب وسيطها.",
+        "نحل (x−π)/2=kπ؛ المعامل 2 والإزاحة الرأسية 1 لا يغيران الموضع.",
+        "إذن x=π+2kπ، حيث k عدد صحيح.",
+        "النتيجة المطلوبة: x=π+2kπ"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q74",
+      "expected": "cos=1/2، sin=√3/2، tan=√3، csc=2√3/3، cot=√3/3",
+      "steps": [
+        "من secθ=2 نجد cosθ=1/2؛ وفي الربع الأول sinθ موجب.",
+        "sinθ=√(1−1/4)=√3/2، ومنه tanθ=√3.",
+        "بالمقلوبات cscθ=2√3/3 وcotθ=√3/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/110",
+      "sourceSpecificCriteriaAr": [
+        "من secθ=2 نجد cosθ=1/2؛ وفي الربع الأول sinθ موجب.",
+        "sinθ=√(1−1/4)=√3/2، ومنه tanθ=√3.",
+        "بالمقلوبات cscθ=2√3/3 وcotθ=√3/3.",
+        "النتيجة المطلوبة: cos=1/2، sin=√3/2، tan=√3، csc=2√3/3، cot=√3/3"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q75",
+      "expected": "sin=1/√5، cos=2/√5، tan=1/2، sec=√5/2، cot=2",
+      "steps": [
+        "من cscθ=√5 نجد sinθ=1/√5، وفي الربع الأول cosθ موجب.",
+        "cosθ=√(1−1/5)=2/√5، وtanθ=1/2.",
+        "بالمقلوبات secθ=√5/2 وcotθ=2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/111",
+      "sourceSpecificCriteriaAr": [
+        "من cscθ=√5 نجد sinθ=1/√5، وفي الربع الأول cosθ موجب.",
+        "cosθ=√(1−1/5)=2/√5، وtanθ=1/2.",
+        "بالمقلوبات secθ=√5/2 وcotθ=2.",
+        "النتيجة المطلوبة: sin=1/√5، cos=2/√5، tan=1/2، sec=√5/2، cot=2"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q76",
+      "expected": "150 rpm",
+      "steps": [
+        "بلا انزلاق تتساوى السرعة الخطية للحزام: πd₁n₁=πd₂n₂.",
+        "بالتعويض 12×100=8n₂.",
+        "إذن n₂=1200/8=150 دورة في الدقيقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/112",
+      "sourceSpecificCriteriaAr": [
+        "بلا انزلاق تتساوى السرعة الخطية للحزام: πd₁n₁=πd₂n₂.",
+        "بالتعويض 12×100=8n₂.",
+        "إذن n₂=1200/8=150 دورة في الدقيقة.",
+        "النتيجة المطلوبة: 150 rpm"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q78",
+      "expected": "(−6,−2,3)،7",
+      "steps": [
+        "المتجه يساوي فرق إحداثيات النهاية والبداية.",
+        "المركبات (−4−2,1−3,2−(−1))=(−6,−2,3).",
+        "المقدار √(36+4+9)=√49=7."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/113",
+      "sourceSpecificCriteriaAr": [
+        "المتجه يساوي فرق إحداثيات النهاية والبداية.",
+        "المركبات (−4−2,1−3,2−(−1))=(−6,−2,3).",
+        "المقدار √(36+4+9)=√49=7.",
+        "النتيجة المطلوبة: (−6,−2,3)،7"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q79",
+      "expected": "2/3",
+      "steps": [
+        "من المعادلة a²=36 وb²=20.",
+        "للقطع الناقص c²=36−20=16، إذن c=4 وa=6.",
+        "الاختلاف المركزي e=4/6=2/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/114",
+      "sourceSpecificCriteriaAr": [
+        "من المعادلة a²=36 وb²=20.",
+        "للقطع الناقص c²=36−20=16، إذن c=4 وa=6.",
+        "الاختلاف المركزي e=4/6=2/3.",
+        "النتيجة المطلوبة: 2/3"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q77",
+      "expected": "e=1/3؛ قطع ناقص؛ x=-4.",
+      "steps": [
+        "نقسم البسط والمقام على 3 لتصبح r=4/3/(1+(-1/3)cosθ).",
+        "الاختلاف المركزي e=1/3؛ لذا النوع قطع ناقص.",
+        "البسط ed=4/3، إذن d=4/3/1/3=4؛ إشارة المعامل تحدد الدليل x=-4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/115",
+      "sourceSpecificCriteriaAr": [
+        "نقسم البسط والمقام على 3 لتصبح r=4/3/(1+(-1/3)cosθ).",
+        "الاختلاف المركزي e=1/3؛ لذا النوع قطع ناقص.",
+        "البسط ed=4/3، إذن d=4/3/1/3=4؛ إشارة المعامل تحدد الدليل x=-4.",
+        "النتيجة المطلوبة: e=1/3؛ قطع ناقص؛ x=-4."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "CD1",
+      "expected": "قطع زائد",
+      "steps": [
+        "المقام في الصورة 1+e cosθ.",
+        "معامل جيب التمام 2، إذن e=2.",
+        "لأن e>1 فالنوع قطع زائد."
+      ],
+      "printedParts": [],
+      "reviewRequired": false,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/116",
+      "sourceSpecificCriteriaAr": [
+        "المقام في الصورة 1+e cosθ.",
+        "معامل جيب التمام 2، إذن e=2.",
+        "لأن e>1 فالنوع قطع زائد.",
+        "النتيجة المطلوبة: قطع زائد"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "groupId": "CD2",
+      "expected": "y=−8",
+      "steps": [
+        "المعادلة r=ed/(1−e sinθ) حيث e=0.5.",
+        "البسط ed=4، إذن d=4/0.5=8.",
+        "إشارة الجيب سالبة فيكون الدليل y=−8."
+      ],
+      "printedParts": [],
+      "reviewRequired": false,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/117",
+      "sourceSpecificCriteriaAr": [
+        "المعادلة r=ed/(1−e sinθ) حيث e=0.5.",
+        "البسط ed=4، إذن d=4/0.5=8.",
+        "إشارة الجيب سالبة فيكون الدليل y=−8.",
+        "النتيجة المطلوبة: y=−8"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "groupId": "CD3",
+      "expected": "12",
+      "steps": [
+        "نعوض θ=0 في r=6/(1−0.5cosθ).",
+        "cos0=1 فيصبح المقام 0.5.",
+        "إذن r=6/0.5=12."
+      ],
+      "printedParts": [],
+      "reviewRequired": false,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l04-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/118",
+      "sourceSpecificCriteriaAr": [
+        "نعوض θ=0 في r=6/(1−0.5cosθ).",
+        "cos0=1 فيصبح المقام 0.5.",
+        "إذن r=6/0.5=12.",
+        "النتيجة المطلوبة: 12"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

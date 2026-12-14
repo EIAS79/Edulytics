@@ -295,6 +295,34 @@ public sealed class StudentPrivatePracticeServiceTests
         Assert.Null(repo.SavedAttempt);
     }
 
+    [Theory]
+    [InlineData("PED:UAE-MOE-MATH:L11:UNIFIED:01:01", StudentPrivatePracticeScope.Lesson)]
+    [InlineData("PED:UAE-MOE-MATH:L11:ADVANCED:01:01", StudentPrivatePracticeScope.Lesson)]
+    [InlineData("PED:UAE-MOE-MATH:L11:UNIFIED:01:01", StudentPrivatePracticeScope.Unit)]
+    [InlineData("PED:UAE-MOE-MATH:L11:UNIFIED:01:01", StudentPrivatePracticeScope.WholeCurriculum)]
+    public async Task UaeG11_unapproved_or_broad_practice_does_not_fall_back(string lessonCode, StudentPrivatePracticeScope scope)
+    {
+        Assert.False(LessonPracticeContractRegistry.TryResolve(lessonCode, out _));
+        var ids = Ids.Create();
+        var lessonId = Guid.NewGuid();
+        var repo = new FakeRepository
+        {
+            Curricula = [new PrivatePracticeCurriculumOption(ids.Adoption, ids.Class, ids.Year, "Grade 11", "11A")],
+            Context = BuildContext(ids, [],
+                [Lesson(ids, lessonId, "U1", "المعادلات والمتباينات", lessonCode, "التعابير والصيغ", 1)])
+        };
+        var service = new StudentPrivatePracticeService(repo);
+        var workspace = await service.GetWorkspaceAsync(ids.User, ids.Adoption);
+        Assert.Empty(Assert.Single(workspace.Lessons).SupportedDifficulties!);
+        var result = await service.GenerateAsync(ids.User,
+            new GenerateStudentPrivatePracticeRequest(ids.Adoption, scope,
+                scope == StudentPrivatePracticeScope.Lesson ? lessonId : null,
+                scope == StudentPrivatePracticeScope.Unit ? "U1" : null,
+                StudentPrivatePracticeDifficulty.MyLevel, 1, 20261214));
+        Assert.Equal(StudentPrivatePracticeError.NoSupportedOutcomes, result.Error);
+        Assert.Null(repo.SavedAttempt);
+    }
+
     [Fact]
     public async Task Lesson_practice_falls_back_to_honest_standard_composition_when_higher_forms_are_not_supported()
     {

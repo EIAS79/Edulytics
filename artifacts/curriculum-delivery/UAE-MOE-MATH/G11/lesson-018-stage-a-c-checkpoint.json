@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-018",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:02",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SEVEN_BOUNDED_FAMILIES_AND_FIVE_EXISTING_MATCHED_FAMILIES; WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 19,
+  "nextEligibleLessonOrdinal": 19,
+  "sourceCounts": {
+    "numberedItems": 154,
+    "bodyNumberedItems": 136,
+    "labNumberedItems": 18,
+    "uniqueNumberedAlternatives": 77,
+    "numberedActions": 536,
+    "instructionalActions": 128,
+    "visualFunctions": 174,
+    "originalCoolDownActions": 7,
+    "nativeWorkedExamples": 91,
+    "nativeVisualEntries": 88,
+    "finiteGraphCoordinates": 1682
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "77d97bb6dda167cea57b96133b65c59497a4611a",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l02-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "c309c81a8bffb0aaee4f3fc8224e0a9e622e112d061d5a289a2f8f356b453c5e",
+    "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-targeted-test-fixtures.json"
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-teacher-rubric.json",
+  "stageDOutstanding": [
+    "Build, targeted/runtime/visual/Arabic-only routing tests and independent measured coverage confirmation; not run during A–B–C."
+  ],
+  "continuationLog": {
+    "StartedUtc": "2026-11-30T11:23:01.993Z",
+    "ClosedUtc": "2026-11-30T11:41:15.161Z",
+    "DurationSeconds": 1093,
+    "DesktopCalls": 0,
+    "GitHubCalls": null,
+    "ModifiedPaths": [
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-content-draft.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l02-ar.rich-lesson-v2.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-teacher-rubric.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-c-exact-contract.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-source-evidence.md",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalitySystemsTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-targeted-test-fixtures.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-stage-a-c-checkpoint.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json",
+      "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.Inequalities.cs",
+      "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.cs",
+      "src/Edulytics.Core/Mathematics/Practice/LessonPracticeInteractionRegistry.cs",
+      "src/Edulytics.Core/Mathematics/Curriculum/lesson-skill-mappings.v1.json",
+      "src/Edulytics.Core/Mathematics/Generation/question-family-registry.v1.json"
+    ],
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedInequalitySystemsTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-018-targeted-test-fixtures.json"
+    ],
+    "TestsRun": "NOT_RUN",
+    "note": "Recorded immediately before atomic closure transfer; commit timestamp confirms persistence. Wall clock spans interruptions and is not active editing time. Exact cumulative historical call count unavailable; not fabricated."
+  }
+}

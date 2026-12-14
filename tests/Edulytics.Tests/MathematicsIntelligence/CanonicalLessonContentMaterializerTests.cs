@@ -56,7 +56,12 @@ public sealed class CanonicalLessonContentMaterializerTests
                 x => (x.Fingerprint, x.Version),
                 StringComparer.Ordinal);
 
-        Assert.Equal(5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123, before.Count);
+        // Preserve the pre-G11 catalogue baseline and independently require the approved 130-lesson addition.
+        const int baseline = 5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123;
+        var unifiedGrade11Count = before.Keys.Count(code => code.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal));
+        Assert.Equal(130, unifiedGrade11Count);
+        Assert.Equal(baseline, before.Count - unifiedGrade11Count);
+        Assert.Equal(baseline + 130, before.Count);
         Assert.Equal(before, after);
     }
 

@@ -1,0 +1,10 @@
+# G11-012 — تحليل التمثيلات البيانية للدوال والعلاقات
+
+- Source identity `PED:UAE-MOE-MATH:L11:UNIFIED:02:06`, UAE Grade 11 unified Arabic RTL; approved V2 index.
+- M3 رياضيات كتاب الطالب متقدم03 .pdf physical pp.103–113 (printed 707–717), SHA-256 `b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717`; 11 source pages visually inspected from attachments.
+- 110 numbered items, 374 atomic numbered actions, 87 teaching/guided actions, 112 mapped visual functions; review/transfer kept out of current mastery. Original Arabic equivalents and original graphs, not source publisher artwork.
+- Native 133 worked examples/checks and 109 visual groups; 5097 finite graph coordinates statically shape-checked. Exact endpoints, curve arrows, separated branches, scatter, window comparison and point transformations.
+- Canonical body SHA-256 `e747da3b07349636d7fc9572fb13f4e0e64b762560f1e77db9aed2511b439b34`.
+- Reuse shared unit engine and exact interval/rational operations; eleven Arabic exact response families, with teacher rubric for actual graph reading, free drawing, approximate/contextual interpretation and proofs. No automatic mastery claim from text-only substitutes. Numerical model extrema independently computed in static authoring.
+- Tests written in `tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedGraphAnalysisTests.cs` and `artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-targeted-test-fixtures.json`, WRITTEN_NOT_RUN. Stage D not started. No measured 100% parity, build/CI or publication claim.
+- Ledger `artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-source-elements.json`; skill contract `artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-c-exact-contract.json`; rubric `artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-teacher-rubric.json`; native Rich V2 `src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l06-ar.rich-lesson-v2.json`; canonical pack `src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json`.

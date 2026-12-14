@@ -112,7 +112,15 @@ public sealed class RichLessonContentV2PilotTests
             .ThenBy(x => x.LessonCode, StringComparer.Ordinal)
             .ToArray();
 
-        Assert.Equal(5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123, dossiers.Length);
+        const int baseline = 5183 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 + 82 - 48 - 52 + 148 - 123;
+        var unifiedGrade11 = dossiers.Where(x => x.LessonCode.StartsWith(
+            "PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal)).ToArray();
+        Assert.Equal(130, unifiedGrade11.Length);
+        Assert.Equal(130, unifiedGrade11.Select(x => x.LessonCode).Distinct(StringComparer.Ordinal).Count());
+        Assert.DoesNotContain(dossiers, x => x.LessonCode.StartsWith("PED:UAE-MOE-MATH:L11:", StringComparison.Ordinal) &&
+            !x.LessonCode.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal));
+        Assert.Equal(baseline, dossiers.Length - unifiedGrade11.Length);
+        Assert.Equal(baseline + 130, dossiers.Length);
         Assert.DoesNotContain(
             dossiers,
             dossier =>

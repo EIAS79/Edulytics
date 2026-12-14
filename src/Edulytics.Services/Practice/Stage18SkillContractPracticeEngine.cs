@@ -75,7 +75,7 @@ public sealed class Stage18SkillContractPracticeEngine
             GenerationFamily = question.Family,
             GenerationParametersJson = JsonSerializer.Serialize(new
             {
-                skillId = contract.SkillId,
+                skillId = contract.ResolveSkillForFamily(question.Family),
                 questionFamily = question.Family,
                 questionVariant = question.VariantId,
                 parameters = question.Parameters
@@ -265,7 +265,7 @@ public sealed class Stage18SkillContractPracticeEngine
                 GenerationFamily = question.Family,
                 GenerationParametersJson = JsonSerializer.Serialize(new
                 {
-                    skillId = contract.SkillId,
+                    skillId = contract.ResolveSkillForFamily(question.Family),
                     questionFamily = question.Family,
                     questionVariant = question.VariantId,
                     parameters = question.Parameters
@@ -512,7 +512,7 @@ public sealed class Stage18SkillContractPracticeEngine
                 GenerationFamily = acceptedQuestion.Family,
                 GenerationParametersJson = JsonSerializer.Serialize(new
                 {
-                    skillId = contract.SkillId,
+                    skillId = contract.ResolveSkillForFamily(acceptedQuestion.Family),
                     questionFamily = acceptedQuestion.Family,
                     questionVariant = acceptedQuestion.VariantId,
                     parameters = acceptedQuestion.Parameters
@@ -591,7 +591,7 @@ public sealed class Stage18SkillContractPracticeEngine
             using var document = JsonDocument.Parse(item.GenerationParametersJson);
             var root = document.RootElement;
 
-            if (!string.Equals(root.GetProperty("skillId").GetString(), contract.SkillId, StringComparison.Ordinal) ||
+            if (!string.Equals(root.GetProperty("skillId").GetString(), contract.ResolveSkillForFamily(item.GenerationFamily), StringComparison.Ordinal) ||
                 !string.Equals(root.GetProperty("questionFamily").GetString(), item.GenerationFamily, StringComparison.Ordinal))
             {
                 return false;

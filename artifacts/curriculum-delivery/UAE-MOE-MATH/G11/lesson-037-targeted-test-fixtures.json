@@ -1,0 +1,52 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:05",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalEquationInequalityTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "three-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRadicalEquationInequalityTests.cs",
+      "detail": "21 modes, correct/wrong values, slot length, malformed responses, invalid parameter and Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "EX1B",
+          "expected": "no real solution"
+        },
+        {
+          "group": "EX4",
+          "expected": "[2,6]"
+        },
+        {
+          "group": "Q25",
+          "expected": "673/144"
+        },
+        {
+          "group": "Q55",
+          "expected": "d>1/4"
+        },
+        {
+          "group": "LABEX1",
+          "expected": "x=1"
+        },
+        {
+          "group": "LABEX2",
+          "expected": "x>((2+√13)/3)^2"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "x=14; no real solution; [2,22/3)"
+        }
+      ]
+    },
+    {
+      "id": "native-visual-and-practice",
+      "detail": "Check graphing lab zero/intersection, number line endpoints, source diagrams, domain and extraneous-root rejection, Arabic RTL; Stage D pending."
+    }
+  ],
+  "remaining": []
+}

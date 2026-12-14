@@ -1,0 +1,9 @@
+# G11-059 source evidence
+
+Reviewed M1/M4 3-4 PDF193–204 and mid-unit 205; preceding parametric graph lab 191–192 (inverse relation tasks assigned to inverse-trig owner). General G3 PDF141–147 and G5 PDF52–58 split sine/cosine into 059 and tan/cot/sec/csc into 060; graph-transform lab PDF148/G5 59 belongs to following transformations lesson. Original graphs, model fitting, equations/inequalities, mixed review, study guide and targeted test items. Existing Grade 10 explanations and exact families retained. No CI/runtime execution.
+
+{"primaryBooksConfirmed": 9, "primaryBodySources": 2, "supplementaryBodySources": 2, "sourceParentLocationsRecorded": 378, "sourceLearningActionsRecorded": 712, "candidateExactCompanionActions": 456, "explicitTeacherReviewActions": 256, "nativeWorkedExamples": 192, "nativeVisualEntries": 148, "instructionalConceptCrosswalkEntries": 30, "originalCooldownItems": 3}. Canonical SHA256 c4d3741508b1a6f6c5c19fe795698b58aa432fea06f37c2bb297f3ac8947c556. Status READY_FOR_STAGE_D. B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow. Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage. Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.
+
+## D.4 consolidated derivation remediation
+
+57 explicit mathematical derivations synchronized across native, canonical and draft content; canonical SHA256 811af24d59451e355befb08dcd9206d0f1199e818e4c0313b96696e0bee9ec28. 9 plotted coordinate-series comparisons. Patch blob 0df0af197a91439a6d78d7e266310066df09b748. Source counts and denominator unchanged; runtime impact retest required. No D acceptance or release.

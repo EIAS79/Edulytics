@@ -1,0 +1,2433 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-024",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:08",
+  "title": "حل الأنظمة الخطية باستخدام قاعدة كرامر ومعكوس المصفوفات",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "status": "READY_FOR_STAGE_D",
+  "sourceBodyPages": [
+    {
+      "book": "M1",
+      "file": "01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/01.pdf",
+      "sha256": "96dfd4721dc0c35c386ccbf31eb827e0d87a7ccd30396d2ec084ec99608a03b9",
+      "edition": "2026–2027",
+      "start": 315,
+      "count": 10,
+      "printedStart": 296,
+      "term": "T1",
+      "pathway": "Advanced",
+      "shaVerification": "Previously locked inventory; no new hash calculation in this turn"
+    },
+    {
+      "book": "M4",
+      "file": "01-1.pdf",
+      "location": "Grade_11/01_Student_Books/01-1.pdf",
+      "sha256": "53016335296b8e9150825cabffca50ceabaf50b307dc85a08b20055a371694cc",
+      "edition": "2025–2026",
+      "start": 315,
+      "count": 10,
+      "printedStart": 296,
+      "term": "T1",
+      "pathway": "Advanced",
+      "shaVerification": "Previously locked inventory; no new hash calculation in this turn"
+    }
+  ],
+  "sourceReview": "Both editions visually inspected pages 315–324; same visible structure and numbered tasks. No byte identity claim.",
+  "sections": [
+    {
+      "title": "الأهداف والتهيئة",
+      "explanation": "حل نظام مربع بالمعكوس وبقاعدة كرامر، والتحقق من الحل وتصنيف حالات المحدد الصفري. راجع المحدد والضرب المصفوفي.",
+      "example": "det([2،1؛1،1])=1."
+    },
+    {
+      "title": "النظام المربع",
+      "explanation": "اكتب AX=B، الصفوف للمعادلات والأعمدة للمجهولات بترتيب ثابت. عندما det A≠0 يوجد حل وحيد X=A⁻¹B.",
+      "example": "3x+y=7، x+2y=4 تصبح [3،1؛1،2][x؛y]=[7؛4]."
+    },
+    {
+      "title": "الحل بالمعكوس",
+      "explanation": "اضرب الطرفين من اليسار في A⁻¹. للرتبة 2 استخدم صيغة المعكوس، وللرتبة 3 استخدم [A|I] أو أداة المصفوفات. تحقق من A A⁻¹=I ثم AX=B.",
+      "example": "A⁻¹=(1/5)[2،−1؛−1،3] في المثال الثنائي."
+    },
+    {
+      "title": "قاعدة كرامر",
+      "explanation": "للنظام ax+by=u، cx+dy=v، بالحذف تحصل على (ad−bc)x=du−bv و(ad−bc)y=av−cu. إذا D=det A≠0 فإن xᵢ=det(Aᵢ)/D، حيث يستبدل العمود i وحده بعمود الثوابت. تسري القاعدة لكل نظام مربع قابل للعكس.",
+      "example": "D=−14؛ Dₓ=−28؛ Dᵧ=−14، فالحل (2،1)."
+    },
+    {
+      "title": "المحدد الصفري",
+      "explanation": "إذا det A=0 فلا معكوس ولا قسمة بكرامر. استخدم الاختزال لتحديد الاتساق: صف [0،…،0|c] مع c≠0 يعني تناقضًا؛ والمتغيرات الحرة في نظام متسق تعني حلولًا غير منتهية.",
+      "example": "x+2y=5 و2x+4y=10 نظام تابع."
+    },
+    {
+      "title": "النمذجة والتحقق",
+      "explanation": "حدد وحدات المتغيرات والقيود الواقعية ثم تحقق بإعادة الضرب والتعويض في جميع المعادلات.",
+      "example": "عدد القطع غير سالب وصحيح."
+    },
+    {
+      "title": "المعادلات المصفوفية",
+      "explanation": "إذا كانت B تحوي عدة أعمدة فحل AX=B بضرب A⁻¹B؛ كل عمود نظام مستقل. عند عزل X رمزيًا لا تبدل ترتيب العوامل.",
+      "example": "(A+B)X=D ⇒ X=(A+B)⁻¹D إذا وجد المعكوس."
+    },
+    {
+      "title": "مختبر التحويل العددي",
+      "explanation": "مثّل الرموز بأعداد في صفوف متساوية الطول واضرب بمصفوفة تحويل قابلة للعكس. استرجعها بضرب الناتج في المعكوس. هذا نموذج رياضي تعليمي وليس وسيلة لحماية البيانات.",
+      "example": "في المفتاح المثلثي ذي قطر كله 1 يكون المحدد 1."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "INV2",
+      "topic": "حل نظام 2×2 بالمعكوس",
+      "prompt": "حل 3x+y=7، x+2y=4 بالمعكوس.\nتدريب أصلي إضافي (المعكوس): \n1- (-5)x + (-2)y = -35؛ (-2)x + (1)y = -5\n2- (5)x + (-4)y = 3؛ (-1)x + (2)y = -3\n3- (-4)x + (2)y = 4؛ (-4)x + (-3)y = 19\n4- (1)x + (5)y = 16؛ (-4)x + (4)y = -16",
+      "answer": "A⁻¹=(1/5)[2،−1؛−1،3]؛ X=(2،1).\n1- A⁻¹=[-1/9، -2/9؛ -2/9، 5/9]؛ الحل (5، 5)\n2- A⁻¹=[1/3، 2/3؛ 1/6، 5/6]؛ الحل (-1، -2)\n3- A⁻¹=[-3/20، -1/10؛ 1/5، -1/5]؛ الحل (-5/2، -3)\n4- A⁻¹=[1/6، -5/24؛ 1/6، 1/24]؛ الحل (6، 2)",
+      "steps": [
+        "اكتب AX=B",
+        "det A=5؛ اضرب A⁻¹B",
+        "تحقق: 3×2+1=7 و2+2×1=4."
+      ],
+      "advancedQuestions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "INV3",
+      "topic": "حل نظام 3×3 بالمعكوس",
+      "prompt": "حل x+y+z=6، x−y+z=2، x+2y−z=2.\nتدريب أصلي إضافي (المعكوس): \n5- (-2)x + (2)y + (2)z = 14؛ (2)x + (-2)y + (3)z = 11؛ (4)x + (-3)y = -6\n6- (1)x + (4)y = 16؛ (-1)x + (3)y + (4)z = 16؛ (1)x + (-4)y + (2)z = -14\n7- (1)x + (1)y + (-1)z = 4؛ (-1)x + (-3)z = 4؛ (1)y + (5)z = -19\n8- (1)x + (-5)y = 29؛ (2)x + (-4)y + (-3)z = 31؛ (4)x + (-5)y + (-4)z = 38\n27- (5)x + (5)y + (4)z = 0؛ (4)x + (1)y + (-2)z = 14؛ (-2)x + (-2)y + (-2)z = 2\n28- (5)y + (3)z = 7/2؛ (4)x + (-4)y + (-3)z = -29/2؛ (-5)x + (-1)y + (-5)z = 33/2\n29- (-4)y = 16؛ (1)x + (-5)y + (-2)z = 25؛ (-5)x + (-2)y + (2)z = -17\n30- (-4)x + (-3)y = 7؛ (-1)x + (-1)y + (-2)z = -9/2؛ (-5)x + (-3)z = 7/2",
+      "answer": "(1،2،3).\n5- A⁻¹=[9/10، -3/5، 1؛ 6/5، -4/5، 1؛ 1/5، 1/5، 0]؛ الحل (0، 2، 5)\n6- A⁻¹=[11/23، -4/23، 8/23؛ 3/23، 1/23، -2/23؛ 1/46، 4/23، 7/46]؛ الحل (0، 4، 1)\n7- A⁻¹=[1/3، -2/3، -1/3؛ 5/9، 5/9، 4/9؛ -1/9، -1/9، 1/9]؛ الحل (5، -4، -3)\n8- A⁻¹=[1/21، -20/21، 5/7؛ -4/21، -4/21، 1/7؛ 2/7، -5/7، 2/7]؛ الحل (-1، -6، -3)\n27- A⁻¹=[-1، 1/3، -7/3؛ 2، -1/3، 13/3؛ -1، 0، -5/2]؛ الحل (0، 4، -5)\n28- A⁻¹=[17/103، 22/103، -3/103؛ 35/103، 15/103، 12/103؛ -24/103، -25/103، -20/103]؛ الحل (-3، 1، -1/2)\n29- A⁻¹=[7/16، -1/4، -1/4؛ -1/4، 0، 0؛ 27/32، -5/8، -1/8]؛ الحل (5، -4، 0)\n30- A⁻¹=[-1/11، 3/11، -2/11؛ -7/33، -4/11، 8/33؛ 5/33، -5/11، -1/33]؛ الحل (-5/2، 1، 3)",
+      "steps": [
+        "اكتب A صفًا لكل معادلة وB عمود الثوابت.",
+        "det A=4؛ اختزال [A|I] يعطي A⁻¹=(1/4)[−1،3،2؛2،−2،0؛3،−1،−2].",
+        "اضرب المعكوس في [6،2،2]ᵀ وتحقق بالتعويض."
+      ],
+      "advancedQuestions": [
+        5,
+        6,
+        7,
+        8,
+        27,
+        28,
+        29,
+        30
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "CR2",
+      "topic": "كرامر 2×2",
+      "prompt": "حل 2x+3y=7، 4x−y=7 بقاعدة كرامر.\nتدريب أصلي إضافي (كرامر): \n11- (-4)x + (3)y = 10؛ (-2)x + (4)y = 20\n12- (2)y = 10؛ (-5)x + (5)y = 65/2\n13- (1)x + (5)y = -29؛ (5)x + (-3)y = 23\n14- (-3)x + (1)y = -6؛ (2)x + (-5/3)y = 10",
+      "answer": "D=−14، Dₓ=−28، Dᵧ=−14؛ (2،1).\n11- D=-10؛ المحددات البديلة -20، -60؛ الحل (2، 6)\n12- D=10؛ المحددات البديلة -15، 50؛ الحل (-3/2، 5)\n13- D=-28؛ المحددات البديلة -28، 168؛ الحل (1، -6)\n14- D=3؛ المحددات البديلة 0، -18؛ الحل (0، -6)",
+      "steps": [
+        "احسب محدد المعاملات.",
+        "استبدل عمود x بالثوابت ثم عمود y؛ لا تستبدل صفًا.",
+        "اقسم كل محدد بديل على D."
+      ],
+      "advancedQuestions": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "CR3",
+      "topic": "كرامر 3×3",
+      "prompt": "حل x+y+z=9، 2x−y+z=5، x+2y−z=4.\nتدريب أصلي إضافي (كرامر): \n15- (3)x + (-2)y + (-2)z = -10؛ (-3)x + (2)y + (3)z = 11؛ (3)x + (4)y + (-4)z = -24\n16- (5)x + (2)z = 22؛ (-2)x + (-1)y + (-2)z = -21؛ (-4)x + (2)y + (-1)z = -4\n17- (3)x + (-5)y = -18؛ (2)x + (-2)y + (1)z = -3؛ (5)x + (5)y + (-2)z = 48\n18- (4)x + (4)y = 24؛ (-2)x + (2)y + (-1)z = -7؛ (2)x + (1)y + (-1)z = 17",
+      "answer": "(2،3،4).\n15- D=-18؛ المحددات البديلة 72، 36، -18؛ الحل (-4، -2، 1)\n16- D=9؛ المحددات البديلة 18، 45، 54؛ الحل (2، 5، 6)\n17- D=-48؛ المحددات البديلة -192، -288، -48؛ الحل (4، 6، 1)\n18- D=-20؛ المحددات البديلة -120، 0، 100؛ الحل (6، 0، -5)",
+      "steps": [
+        "في المثال الأساسي D=7؛ Dₓ=14، Dᵧ=21، D_z=28.",
+        "استبدل العمود المطابق لكل مجهول ثم اقسم على D.",
+        "تحقق من المعادلات الثلاث."
+      ],
+      "advancedQuestions": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "SING",
+      "topic": "المحدد الصفري وتصنيف النظام",
+      "prompt": "صنف x+2y=5 مع 2x+4y=10؛ ثم مع 2x+4y=11. متى لا يكون [n،3؛2،n] قابلًا للعكس؟\nأوجد قيم n التي تمنع استخدام المعكوس للمصفوفات [n،−6؛1،2]؛ [2،n؛n،8]؛ [−3،−7؛n،n]؛ [n،−n؛5،n]. حلل قولين: «المحدد صفر إذن لا حل» و«المحدد صفر لكن الحل وحيد».",
+      "answer": "حلول لا نهائية؛ لا حل؛ n=±√6.\nبالترتيب: n=−3؛ n=±4؛ n=0؛ n=−5 أو 0. القولان غير صحيحين عمومًا؛ النظام المتسق التابع له حلول غير منتهية، والمتناقض بلا حل.",
+      "steps": [
+        "المحدد صفر في النظامين الأولين، فلا يطبق كرامر أو المعكوس.",
+        "قارن المعادلات بعد الاختزال لتحديد الاتساق.",
+        "حل n²−6=0، ولا تستنتج عدم وجود حل من انعدام المحدد فقط.",
+        "المحددات هي 2n+6؛16−n²؛4n؛n(n+5). افحص كل جذر."
+      ],
+      "advancedQuestions": [
+        31,
+        32,
+        33,
+        34,
+        49
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "CONTEXT",
+      "topic": "نمذجة عددية بثلاثة مجاهيل",
+      "prompt": "ثلاث فئات من التذاكر بأسعار 2 و3 و4 دراهم؛ العدد 60، الإيراد 170، وزمن الخدمة 5 و7 و11 دقيقة لكل فئة بإجمالي 420 دقيقة. حدد الأعداد.",
+      "answer": "20،30،10.",
+      "steps": [
+        "عرّف المجهولات بوحداتها.",
+        "كوّن ثلاثة صفوف للعدد والإيراد والزمن.",
+        "حل وتحقق من 60 و170 و420؛ الأعداد غير سالبة."
+      ],
+      "advancedQuestions": [
+        20
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "FUEL",
+      "topic": "نموذج نظام مالي ثنائي",
+      "prompt": "اشترى سائق 30 لترًا من محطتين بسعر 3 و4 دراهم للتر، ودفع 106 دراهم. كم لترًا من كل محطة؟",
+      "answer": "14،16 لترًا.",
+      "steps": [
+        "x+y=30؛ 3x+4y=106.",
+        "D=1؛ استبدل العمودين بكرامر.",
+        "42+64=106."
+      ],
+      "advancedQuestions": [
+        19
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "AXM",
+      "topic": "معادلات مصفوفية متعددة الأعمدة",
+      "prompt": "A=[2،1؛1،1]، B=[7،4؛5،3]. حل AX=B.\n22- A=[2، 3؛ -5، -1]، B=[22، -17؛ -16، 4/3]؛ حل AX=B.\n23- A=[-2، -5؛ 4، 4]، B=[10، 91/3؛ 4، -62/3]؛ حل AX=B.\n24- A=[-1، 3؛ -5، 1]، B=[-21، -23؛ -21، -17]؛ حل AX=B.\n25- A=[-1، -1؛ -5، -3]، B=[-2، 29/6؛ -12، 19/2]؛ حل AX=B.\nللمصفوفة المثلثية A=[3،2؛0،2] وB=[7،8؛4،2]، أوجد X.",
+      "answer": "X=[2،1؛3،2].\n22- X=[2، 1؛ 6، -19/3]\n23- X=[5، 3/2؛ -4، -20/3]\n24- X=[3، 2؛ -6، -7]\n25- X=[3، 5/2؛ -1، -22/3]\nX=[1،2؛2،1].",
+      "steps": [
+        "det A=1 ومعكوسها [1،−1؛−1،2].",
+        "اضرب A⁻¹B من اليسار.",
+        "اضرب A في X للتحقق."
+      ],
+      "advancedQuestions": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "FOUR",
+      "topic": "نظام أربعة مجاهيل من بيانات",
+      "prompt": "أعداد أربع منتجات x,y,z,w، مجموعها32، أسعارها 3،4،5،6 وإيرادها132، كميات المادة 2،3،3،5 وإجماليها94، وy=2z. أوجد الأعداد.",
+      "answer": "10،12،6،4.",
+      "steps": [
+        "اكتب أربعة صفوف للقيود.",
+        "بطرح مجموع العدد من فرق صف السعر والمادة ينتج z=6.",
+        "y=12؛ x+w=14؛ 3x+6w=54؛ w=4 وx=10."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "SYMINV",
+      "topic": "المعكوس الرمزي",
+      "prompt": "أوجد معكوس [eˣ،1؛0،e⁻ˣ]، ثم [t،1؛0،2] مع بيان شرطه، ثم [i،0؛1،1]، ثم [3ˣ،2؛0،3⁻ˣ]، ثم [1/t،2/t؛t،3]. ثم أوجد معكوس [2i،−3؛i²،4i] مستعملًا i²=−1.",
+      "answer": "[e⁻ˣ،−1؛0،eˣ]؛ [1/t،−1/(2t)؛0،1/2] عند t≠0؛ [−i،0؛i،1]؛ [3⁻ˣ،−2؛0،3ˣ]؛ (t/(3−2t))[3،−2/t؛−t،1/t] عند t≠0 وt≠3/2.؛ [−4i/11،−3/11؛−1/11،−2i/11].",
+      "steps": [
+        "استعمل صيغة المتممات للمصفوفة 2×2.",
+        "حدد المجال واستبعد المحدد الصفري.",
+        "تحقق بالضرب بالترتيب الصحيح.",
+        "في المثال المركب D=(2i)(4i)−(−3)(−1)=−11؛ اضرب المتممات في −1/11."
+      ],
+      "advancedQuestions": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "SYMEQ",
+      "topic": "عزل المصفوفة المجهولة",
+      "prompt": "اعزل X في الأنظمة المصفوفية الآتية، بافتراض وجود المعكوسات اللازمة: AX=BX+2C؛ 2D=AX+BX؛ AX+BX=3C−2X؛ X+2C=AX−D؛ 4X−D=C−BX؛ BX=2AD+AX.",
+      "answer": "(A−B)⁻¹2C؛ (A+B)⁻¹2D؛ (A+B+2I)⁻¹3C؛ (A−I)⁻¹(2C+D)؛ (4I+B)⁻¹(C+D)؛ (B−A)⁻¹2AD.",
+      "steps": [
+        "اجمع الحدود ذات X في طرف واحد ثم استخرج العامل من اليسار.",
+        "استبدل العدد المضروب في X بمصفوفة الهوية المناسبة.",
+        "لا تبدل ترتيب العوامل؛ اذكر شرط قابلية المعكوس."
+      ],
+      "advancedQuestions": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "LAGRANGE",
+      "topic": "نظام بمعامل مساعد",
+      "prompt": "أوجد x,y,λ من x+λ=2، 2y+λ=3، x+y=5.",
+      "answer": "x=3، y=2، λ=−1.",
+      "steps": [
+        "اعتبر λ مجهولًا ثالثًا.",
+        "اكتب مصفوفة المعاملات بترتيب x,y,λ.",
+        "عوض للتحقق.",
+        "حل المعادلات: λ=2−x؛ 2y−x=1؛ x+y=5، ومنهما x=3،y=2،λ=−1."
+      ],
+      "advancedQuestions": [
+        48
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "CUBIC",
+      "topic": "استيفاء كثير حدود تكعيبي",
+      "prompt": "أوجد معاملات f(x)=ax³+bx²+cx+d إذا مر بالنقاط (−2,−1)،(−1,4)،(1,2)،(2,7).",
+      "answer": "a=1، b=0، c=−2، d=3.",
+      "steps": [
+        "كل نقطة تولد صفًا [x³,x²,x,1]؛ حل النظام 4×4.",
+        "تحقق بإعادة حساب قيم الدالة عند النقاط الأربع.",
+        "ارسم منحنى أصليًا يمر بالنقاط."
+      ],
+      "advancedQuestions": [
+        50
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "PROOF",
+      "topic": "تبرير وشرح حدود الطرق",
+      "prompt": "برهن (A²)⁻¹=(A⁻¹)² إذا كانت A قابلة للعكس، وقارن الحذف والمعكوس وكرامر لنظام منفرد. أعط نظامًا متناقضًا بمجهولين، واكتب AX=B ثم بيّن استحالة الحل.",
+      "answer": "A²(A⁻¹)²=I وكذلك بالترتيب العكسي؛ الحذف يحدد الاتساق حتى عند انعدام المحدد؛ الطريقتان الأخريان تتطلبان معكوسًا/محددًا غير صفري. مثال: x+y=2 و2x+2y=5؛ الصف الثاني بعد طرح ضعف الأول [0،0|1]، تناقض.",
+      "steps": [
+        "استخدم التجميع دون تبديل العوامل.",
+        "قدم مثالًا لنظام متسق تابع ومثالًا متناقضًا.",
+        "مراجعة معلم للتبرير."
+      ],
+      "advancedQuestions": [
+        51,
+        52,
+        53
+      ],
+      "teacherReview": true
+    },
+    {
+      "id": "REVIEWMAT",
+      "topic": "مراجعة ضرب المصفوفات والصورة السلمية",
+      "prompt": "احسب AB وBA إذا A=[1،2؛0،1] وB=[3،0؛1،2]، وصنف [1،2،0|4؛0،0،1|3] من حيث الصورة السلمية والمختزلة. احسب أيضًا AB وBA للمصفوفتين A=[1،2،0؛0،1،1؛2،0،1] وB=[2،0،1؛1،1،0؛0،2،1]. وصنف [0،1،0؛1،0،1؛0،0،0].",
+      "answer": "AB=[5،4؛1،2]؛ BA=[3،6؛1،4]؛ الصورة سلمية ومختزلة.؛ AB=[4، 2، 1؛ 1، 3، 1؛ 4، 2، 3]؛ BA=[4، 4، 1؛ 1، 3، 1؛ 2، 2، 3]؛ المصفوفة الأخيرة ليست سلمية.",
+      "steps": [
+        "اضرب صفًا في عمود.",
+        "تحقق من الأصفار حول المحاور ومن تقدم مواقعها."
+      ],
+      "advancedQuestions": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "REVIEWTRIG",
+      "topic": "مراجعة الزاوية والقطاع",
+      "prompt": "هل (8،4) داخل قطاع بين 0° و40°؟ أوجد محيط قطاع زاويته 90° ومساحته 4π. هل النقطة (3،5) داخل القطاع نفسه؟",
+      "answer": "نعم لأن arctan(1/2)≈26.565°؛ المحيط 8+2π.؛ لا، زاويتها arctan(5/3)≈59.04°.",
+      "steps": [
+        "احسب زاوية الشعاع من الأصل.",
+        "من المساحة πr²/4=4π تحصل على r=4؛ أضف نصفي القطر وطول القوس."
+      ],
+      "advancedQuestions": [
+        58,
+        60
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "REVIEWLOG",
+      "topic": "مراجعة تطبيق لوغاريتمي",
+      "prompt": "في النموذج M=m+5−5log₁₀d، قارن نجمًا m=2,d=10 وآخر m=5,d=100 من حيث القدر الظاهري والمطلق. ثم قارن نجمين m=−1,d=2.5 وm=0.2,d=8، واحسب M لكل منهما لأقرب جزء من مئة.",
+      "answer": "M₁=2، M₂=0؛ الأول أشد ظاهريًا والثاني أشد مطلقًا.؛ M≈2.01, 0.68؛ الأول أكثر سطوعًا ظاهريًا والثاني أكثر سطوعًا مطلقًا.",
+      "steps": [
+        "احسب اللوغاريتم العشري للمسافة.",
+        "القيمة العددية الأصغر تعني سطوعًا أكبر في المقياس."
+      ],
+      "advancedQuestions": [
+        59
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "REVIEWFRAC",
+      "topic": "مراجعة نظام بكسور",
+      "prompt": "حل x/2+y/3+z/6=3، x/2−y/3=0، z/2=1.",
+      "answer": "x=8/3، y=4، z=2.",
+      "steps": [
+        "اضرب المعادلات في المضاعف المشترك للمقامات.",
+        "من z=2 وx/2=y/3 نحصل على x/2+y/3=8/3، إذن x=8/3 وy=4.",
+        "تحقق: 4/3+4/3+1/3=3."
+      ],
+      "advancedQuestions": [
+        63
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "LAB",
+      "topic": "نشاط رياضي على تحويل رموز بمصفوفات",
+      "prompt": "حوّل الزوجين العدديين [2،3] و[4،1] بالمصفوفة K=[2،1؛1،1]، ثم استعدهما بالمعكوس. اشرح شرط قابلية الاسترجاع.\nA=1 إلى Z=26 والمسافة=0. أكمل الصف الأخير بالأصفار. حوّل MATH CLUB بالمفتاح [1، 1؛ 0، 1]؛ حوّل READ BOOK بالمفتاح [1، 1؛ 0، 1]؛ حوّل GOOD DAY بالمفتاح [1، 1؛ 0، 1]؛ استرجع [12، 17؛ 1، 19؛ 14، 14؛ 14، 29؛ 23، 23] بالمفتاح [1، 1؛ 0، 1]؛ استرجع [20، 38؛ 25، 25؛ 1، 8؛ 1، 10؛ 14، 14] بالمفتاح [1، 1؛ 0، 1]؛ استرجع [3، 15؛ 1، 20؛ 19، 19؛ 20، 29؛ 13، 18] بالمفتاح [1، 1؛ 0، 1]؛ استرجع [19، 34؛ 12، 34؛ 5، 5؛ 9، 29] بالمفتاح [1، 1؛ 0، 1]",
+      "answer": "[7،5] و[9،5]؛ المعكوس [1،−1؛−1،2] يعيد الزوجين.\n[13، 14؛ 20، 28؛ 0، 3؛ 12، 33؛ 2، 2]؛ [18، 23؛ 1، 5؛ 0، 2؛ 15، 30؛ 11، 11]؛ [7، 22؛ 15، 19؛ 0، 4؛ 1، 26]؛ LEARN NOW؛ [12، 5؛ 1، 18؛ 14، 0؛ 14، 15؛ 23، 0]؛ TRY AGAIN؛ [20، 18؛ 25، 0؛ 1، 7؛ 1، 9؛ 14، 0]؛ CLASS TIME؛ [3، 12؛ 1، 19؛ 19، 0؛ 20، 9؛ 13، 5]؛ SOLVE IT؛ [19، 15؛ 12، 22؛ 5، 0؛ 9، 20]",
+      "steps": [
+        "حدد اتجاه الضرب بالصفوف.",
+        "اضرب في K ثم K⁻¹؛ استعمل أعدادًا أصلية.",
+        "تحقق من توافق الأبعاد، وناقش شرط det K≠0. نشاط رياضي وليس نظام تشفير آمن."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
+    },
+    {
+      "id": "STORAGE",
+      "topic": "نموذج قيود الذاكرة",
+      "prompt": "ملفات تعليمية من ثلاثة أنواع بحجم 1 و2 و4 جيجابايت. العدد الكلي 10 والحجم 23 جيجابايت وعدد النوع الأول يزيد على الثالث بملف واحد. أوجد عدد كل نوع.",
+      "answer": "5،1،4.",
+      "steps": [
+        "x+y+z=10؛ x+2y+4z=23؛ x−z=1.",
+        "بالتعويض x=z+1 وy=9−2z؛ الحجم=19+z، إذن z=4، x=5، y=1.",
+        "تحقق: 5+1+4=10 و5+2+16=23."
+      ],
+      "advancedQuestions": [
+        9
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "SPORT",
+      "topic": "نظام درجات رياضية",
+      "prompt": "أحرز فريق 20 رمية ناجحة مجموع نقاطها 40؛ الرمية الحرة نقطة والرمية الثنائية نقطتان والثلاثية ثلاث. عدد الثلاثيات يساوي عدد الرميات الحرة. هل القيود تعطي حلًا وحيدًا؟ ثم أضف أن عدد الثنائيات 8. ثم حل نموذجًا مستقلًا: عدد الرميات 25 والنقاط 48 وعدد الثنائيات يزيد على الثلاثيات بمقدار 5.",
+      "answer": "القيود الأولى تابعة ولها حلول متعددة؛ مع 8 ثنائيات تصبح 6،8،6. في النموذج المستقل: 8،11،6.",
+      "steps": [
+        "x+y+z=20، x+2y+3z=40، x=z؛ المحدد صفر.",
+        "أضف y=8 فتحصل على x+z=12.",
+        "تحقق من النقاط 6+16+18=40.",
+        "x+y+z=25؛ x+2y+3z=48؛ y−z=5، ومنه y+2z=23 ثم z=6."
+      ],
+      "advancedQuestions": [
+        10
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "PHONE",
+      "topic": "تحديد أسعار ثلاث خدمات",
+      "prompt": "تكلفة الباقات: دقيقتان مكالمات و3 رسائل و1 وحدة بيانات تكلف 11 درهمًا؛ 1 و1 و2 تكلف 9؛ 3 و1 و1 تكلف 8. أوجد سعر كل وحدة.",
+      "answer": "1،2،3.",
+      "steps": [
+        "كوّن النظام 2x+3y+z=11، x+y+2z=9، 3x+y+z=8.",
+        "حل بالمعكوس أو كرامر.",
+        "تحقق من جميع الفواتير."
+      ],
+      "advancedQuestions": [
+        21
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "NUTRITION",
+      "topic": "نمذجة من جدول غذائي",
+      "prompt": "ثلاث وجبات صغيرة بسعرات 100،200،50 وكربوهيدرات 20،35،10 جرامًا؛ العدد 9 والسعرات 1000 والكربوهيدرات 185. أوجد الأعداد.",
+      "answer": "2،3،4.",
+      "steps": [
+        "اكتب صف العدد ثم صف السعرات ثم الكربوهيدرات.",
+        "حل النظام وتحقق: 2+3+4=9؛ 200+600+200=1000؛ 40+105+40=185."
+      ],
+      "advancedQuestions": [
+        26
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "MIX",
+      "topic": "خلط مواد بنسب مختلفة",
+      "prompt": "خلط ثلاث مواد تركيزها 20%،40%،60%، الكتلة الكلية 6 كجم، وكتلة المكوّن المطلوب 2.8 كجم؛ كتلة الثالثة تزيد على الثانية بمقدار 1 كجم. أوجد الكتل.",
+      "answer": "1،2،3.",
+      "steps": [
+        "حوّل النسب إلى كسور عشرية.",
+        "x+y+z=6؛ 0.2x+0.4y+0.6z=2.8؛ z−y=1.",
+        "تحقق من الكتلة والتركيز."
+      ],
+      "advancedQuestions": [
+        35
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "TRIANGLE",
+      "topic": "أطوال مثلث",
+      "prompt": "محيط مثلث 90 سم، الضلع الثاني يزيد على الأول 5 سم، والثالث ينقص عن الأول 5 سم. أوجد الأطوال وتحقق من متباينة المثلث. ثم أوجد أطوال مثلث محيطه 84 سم إذا كان BC=AB/2+8 وAC=AB−4.",
+      "answer": "30،35،25 سم.؛ في الحالة الثانية AB=32، BC=24، AC=28 سم.",
+      "steps": [
+        "x+y+z=90؛ y−x=5؛ x−z=5.",
+        "عوض في المحيط أو حل النظام.",
+        "25+30>35.",
+        "AB+AB/2+8+AB−4=84، أي 5AB/2=80. تحقق من متباينة المثلث."
+      ],
+      "advancedQuestions": [
+        37
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "PERCENT",
+      "topic": "نظام نسب تصويت",
+      "prompt": "عدد الطلاب في مجموعتين 300، صوّت 40% من الأولى و75% من الثانية لخيار واحد بإجمالي 190 صوتًا. أوجد العدد في كل مجموعة.",
+      "answer": "100،200.",
+      "steps": [
+        "x+y=300؛ 0.4x+0.75y=190.",
+        "حل المعادلتين.",
+        "40+150=190."
+      ],
+      "advancedQuestions": [
+        62
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "LAB3",
+      "topic": "التمثيل العددي متعدد الأبعاد",
+      "prompt": "استخدم صف الأعداد [2،3،4] مع مصفوفة التحويل [1،1،0؛0،1،1؛0،0،1]. احسب ناتج التحويل ثم استعد الصف الأصلي باستخدام المعكوس.\nA=1 إلى Z=26 والمسافة=0. أكمل الصف الأخير بالأصفار. حوّل PLAN AHEAD بالمفتاح [1، 1، 0؛ 0، 1، 1؛ 0، 0، 1]؛ استرجع [19، 39، 41؛ 4، 29، 25؛ 23، 28، 17؛ 12، 12، 0] بالمفتاح [1، 1، 0؛ 0، 1، 1؛ 0، 0، 1]",
+      "answer": "[2،5،7]؛ المعكوس [1،−1،1؛0،1،−1؛0،0،1] يعيد [2،3،4].\n[16، 28، 13؛ 14، 14، 1؛ 8، 13، 6؛ 4، 4، 0]؛ STUDY WELL؛ [19، 20، 21؛ 4، 25، 0؛ 23، 5، 12؛ 12، 0، 0]",
+      "steps": [
+        "تحقق أن المحدد 1.",
+        "اضرب من اليمين بالترتيب الصحيح.",
+        "اضرب الناتج في المعكوس."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
+    },
+    {
+      "id": "LAB4",
+      "topic": "الاسترجاع في أربعة أبعاد",
+      "prompt": "مصفوفة تحويل مثلثية علوية قطرها 1، وفوق القطر مباشرة 1 وباقي العناصر صفر. حوّل الصف [1،2،3،4] ثم استعده.\nA=1 إلى Z=26 والمسافة=0. أكمل الصف الأخير بالأصفار. استرجع [3، 11، 13، 8؛ 11، 11، 23، 38؛ 18، 29، 11، 0] بالمفتاح [1، 1، 0، 0؛ 0، 1، 1، 0؛ 0، 0، 1، 1؛ 0، 0، 0، 1]",
+      "answer": "[1،3،5،7]؛ باسترجاع تتابعي تحصل على [1،2،3،4].\nCHECK WORK؛ [3، 8، 5، 3؛ 11، 0، 23، 15؛ 18، 11، 0، 0]",
+      "steps": [
+        "المحدد 1، لذا المعكوس موجود.",
+        "احسب المدخل الأول ثم مجموع كل مدخل والمدخل السابق.",
+        "استعد القيم تباعًا من اليسار: 1،3−1،5−2،7−3."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
+    },
+    {
+      "id": "BUNDLE",
+      "topic": "تكلفة الوحدات في باقتين",
+      "prompt": "ثمن عبوتين عاديتين وثلاث مميزة 16 درهمًا، وثمن ثلاث عادية وواحدة مميزة 10 دراهم. أوجد سعر كل عبوة.",
+      "answer": "العادية 2، المميزة 4 دراهم.",
+      "steps": [
+        "2x+3y=16؛ 3x+y=10.",
+        "D=−7؛ حل بكرامر وتحقق: 4+12=16 و6+4=10."
+      ],
+      "advancedQuestions": [
+        61
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "MENU",
+      "topic": "نمذجة قائمة طعام من ثلاث فئات",
+      "prompt": "يبيع مقصف ثلاث وجبات، سعرها 3 و5 و7 دراهم وتحتاج 2 و3 و6 وحدات مادة. بيعت 30 وجبة بقيمة 140 درهمًا، واستهلكت 103 وحدات مادة. أوجد الأعداد.",
+      "answer": "14،7،9.",
+      "steps": [
+        "x+y+z=30؛3x+5y+7z=140؛2x+3y+6z=103.",
+        "بطرح ثلاثة أمثال العدد من الإيراد تحصل على y+2z=25، وبطرح ضعفي العدد من المادة تحصل على y+4z=43.",
+        "2z=18؛ z=9، y=7، x=14. تحقق: 42+35+63=140، 28+21+54=103."
+      ],
+      "advancedQuestions": [
+        36
+      ],
+      "teacherReview": false
+    },
+    {
+      "id": "GUIDE",
+      "topic": "تدريب موجه بالمعكوس وكرامر",
+      "prompt": "حل بالمعكوس: 4x+y=11، 2x−y=1. ثم استخدم كرامر: x+y=6،2x+2y=12؛ x+y=6،2x+2y=13. ثم حل x+y+z=6،2x−y+z=3،x−2z=−5. ثم صنف x+y+z=6، x−y+z=2، 2x+2y+2z=12؛ وغيّر الثابت الأخير إلى 13.",
+      "answer": "(2،3)؛ حلول غير منتهية؛ لا حل؛ (1،2،3).؛ النظام الثلاثي الأول تابع متسق، والثاني متناقض.",
+      "steps": [
+        "افحص المحدد قبل كل طريقة.",
+        "صنف الحالتين المنفردتين بالاختزال؛ تحقق من النظام الثلاثي.",
+        "في النظام الثلاثي التابع الصف الثالث ضعف الأول، فالمحدد صفر؛ الاختزال يبين متغيرًا حرًا. في الثاني ينتج صف تناقض."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "PRODUCTION",
+      "topic": "نموذج تغير الإنتاج عبر ثلاث فترات",
+      "prompt": "مصنع أنتج 260 ألف وحدة خلال ثلاث سنوات. إنتاج الثانية أكثر من الأولى بعشرين ألفًا، والثالثة أكثر من الثانية بأربعين ألفًا. احسب الإنتاج بالآلاف.",
+      "answer": "60،80،120 ألف وحدة.",
+      "steps": [
+        "x+y+z=260؛ y−x=20؛ z−y=40.",
+        "3x+80=260؛ x=60، y=80، z=120.",
+        "تحقق من المجموع والفروق."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "FINANCE",
+      "topic": "نموذج عائد ثلاث مدخرات",
+      "prompt": "وزعت جهة 10000 درهم على ثلاث أدوات تعليمية افتراضية بعوائد 4% و6% و8%. العائد السنوي 640 درهمًا، والثالثة ضعف الأولى. أوجد المبالغ.",
+      "answer": "2000،4000،4000 درهم.",
+      "steps": [
+        "x+y+z=10000؛ .04x+.06y+.08z=640؛ z=2x.",
+        "بالتعويض: .04x+.06(10000−3x)+.16x=600+.02x=640؛ x=2000.",
+        "تحقق من المجموع والعائد."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "MID",
+      "topic": "تقييم منتصف الوحدة",
+      "prompt": "حل بالمعكوس: x+2y=8،3x−y=3. حل كرامر: 2x+y=5،4x+2y=10. اكتب المصفوفة الموسعة المختزلة للأول. حل كذلك بالمعكوس x+y+z=6،x−y+z=2،x+2y−z=2؛ وبكرامر x+y+z=9،2x−y+z=5،x+2y−z=4.",
+      "answer": "(2،3)؛ لا حل وحيد (حلول غير منتهية)؛ [1،0|2؛0،1|3].؛ (1،2،3)؛ (2،3،4).",
+      "steps": [
+        "D=−7 في الأول.",
+        "في الثاني D=0 والصفان متناسبان بما فيه الثابت.",
+        "اختزل الأول إلى [I|X]."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": false
+    },
+    {
+      "id": "DERIVE",
+      "topic": "اشتقاق قاعدة كرامر",
+      "prompt": "للنظام ax+by=u، cx+dy=v، اشتق صيغ x وy بالحذف، واشرح تعميم استبدال الأعمدة ومتى لا تجوز القسمة.",
+      "answer": "(ad−bc)x=du−bv؛ (ad−bc)y=av−cu. إذا D=ad−bc≠0 فإن x=Dₓ/D وy=Dᵧ/D. إذا D=0 فلا تطبق القاعدة.",
+      "steps": [
+        "اضرب الأولى في d والثانية في b واطرح لإلغاء y.",
+        "اضرب الثانية في a والأولى في c واطرح لإلغاء x.",
+        "استبدل عمود المجهول في مصفوفة المعاملات بعمود الثوابت."
+      ],
+      "advancedQuestions": [],
+      "teacherReview": true
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "id": "G11-024-M1-Q1",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q2",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q3",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q4",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q5",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q6",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q7",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q8",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q9",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "STORAGE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q10",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "SPORT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q11",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q12",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q13",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q14",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q15",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q16",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q17",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q18",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q19",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q20",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q21",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "PHONE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q22",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q23",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q24",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q25",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q26",
+      "book": "M1",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "NUTRITION"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q27",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q28",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q29",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q30",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q31",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q32",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q33",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q34",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q35",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "MIX"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q36",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "MENU"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q37",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "TRIANGLE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q38",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q39",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q40",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q41",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q42",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q43",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q44",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q45",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q46",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q47",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q48",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "LAGRANGE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q49",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q50",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CUBIC"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q51",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q52",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q53",
+      "book": "M1",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q54",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q55",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q56",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q57",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q58",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q59",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWLOG"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q60",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q61",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "BUNDLE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q62",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "PERCENT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-Q63",
+      "book": "M1",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWFRAC"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q1",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q2",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q3",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q4",
+      "book": "M1",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q5",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q6",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q7",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q8",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-LAB-Q9",
+      "book": "M1",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB4"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-MID-Q16",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-MID-Q17",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-MID-Q18",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-MID-Q19",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M1-MID-Q20",
+      "book": "M1",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q1",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q2",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q3",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q4",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q5",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q6",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q7",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q8",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q9",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "STORAGE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q10",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "SPORT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q11",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q12",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q13",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q14",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR2"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q15",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q16",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q17",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q18",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CR3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q19",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "FUEL"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q20",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "CONTEXT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q21",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "PHONE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q22",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q23",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q24",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q25",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "AXM"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q26",
+      "book": "M4",
+      "physicalPage": 319,
+      "printedPage": 300,
+      "category": "exercise",
+      "candidateGroups": [
+        "NUTRITION"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q27",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q28",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q29",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q30",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "INV3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q31",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q32",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q33",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q34",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q35",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "MIX"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q36",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "MENU"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q37",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "TRIANGLE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q38",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q39",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q40",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q41",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMINV"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q42",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q43",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q44",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q45",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q46",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q47",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SYMEQ"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q48",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "LAGRANGE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q49",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "SING"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q50",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "CUBIC"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q51",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q52",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q53",
+      "book": "M4",
+      "physicalPage": 320,
+      "printedPage": 301,
+      "category": "exercise",
+      "candidateGroups": [
+        "PROOF"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q54",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q55",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q56",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q57",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWMAT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q58",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q59",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWLOG"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q60",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWTRIG"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q61",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "BUNDLE"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q62",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "PERCENT"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-Q63",
+      "book": "M4",
+      "physicalPage": 321,
+      "printedPage": 302,
+      "category": "review",
+      "candidateGroups": [
+        "REVIEWFRAC"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q1",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q2",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q3",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q4",
+      "book": "M4",
+      "physicalPage": 322,
+      "printedPage": 303,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB3"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q5",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q6",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q7",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q8",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-LAB-Q9",
+      "book": "M4",
+      "physicalPage": 323,
+      "printedPage": 304,
+      "category": "lab",
+      "candidateGroups": [
+        "LAB4"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-MID-Q16",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-MID-Q17",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-MID-Q18",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-MID-Q19",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    },
+    {
+      "id": "G11-024-M4-MID-Q20",
+      "book": "M4",
+      "physicalPage": 324,
+      "printedPage": 305,
+      "category": "midunit-assessment",
+      "candidateGroups": [
+        "MID"
+      ],
+      "status": "STATIC_SOURCE_ACTION_LEDGER_AUTHORED"
+    }
+  ],
+  "instructionalPages": [
+    {
+      "page": 315,
+      "functions": [
+        "prerequisite determinants and inverses",
+        "two goals",
+        "square system",
+        "AX=B",
+        "2×2 inverse",
+        "guided 1A/1B",
+        "storage motivation"
+      ]
+    },
+    {
+      "page": 316,
+      "functions": [
+        "3×3 inverse",
+        "financial model",
+        "calculator display",
+        "substitution check",
+        "guided 2",
+        "financial context"
+      ]
+    },
+    {
+      "page": 317,
+      "functions": [
+        "Cramer derivation by elimination",
+        "column replacement",
+        "general n×n rule",
+        "2×2 Cramer example",
+        "zero denominator warning"
+      ]
+    },
+    {
+      "page": 318,
+      "functions": [
+        "guided 3A–C",
+        "3×3 Cramer example",
+        "cofactor expansion",
+        "column replacement",
+        "check by substitution",
+        "guided 4A–B"
+      ]
+    },
+    {
+      "page": 319,
+      "functions": [
+        "Q1–26",
+        "food price illustration",
+        "fuel price illustration",
+        "nutrition table"
+      ]
+    },
+    {
+      "page": 320,
+      "functions": [
+        "Q27–53",
+        "menu table",
+        "triangle diagram",
+        "cubic graph",
+        "error analysis dialogue",
+        "symbolic inverse and matrix identities"
+      ]
+    },
+    {
+      "page": 321,
+      "functions": [
+        "Q54–63",
+        "angle sector graphic",
+        "stellar magnitude table",
+        "circular sector graphic",
+        "standardized review"
+      ]
+    },
+    {
+      "page": 322,
+      "functions": [
+        "matrix key activity",
+        "numeric character table",
+        "row blocks",
+        "calculator multiplication",
+        "lab Q1–4"
+      ]
+    },
+    {
+      "page": 323,
+      "functions": [
+        "inverse key activity",
+        "calculator inverse and recovered rows",
+        "lab Q5–9 including 4×4 challenge"
+      ]
+    },
+    {
+      "page": 324,
+      "functions": [
+        "midunit items 16–20 explicitly referencing lesson 5-3"
+      ]
+    }
+  ],
+  "cooldown": {
+    "prompt": "حل 2x+y=8، x−y=1 بكرامر، ثم تحقق. اشرح لماذا لا تصلح القاعدة مع صفين متناسبين.",
+    "answer": "D=−3، Dₓ=−9، Dᵧ=−6؛ x=3,y=2. عند تناسب الصفوف D=0؛ استخدم الاختزال لتحديد الاتساق.",
+    "status": "ORIGINAL_TEACHER_COOLDOWN_NOT_SOURCE_REPRODUCTION"
+  },
+  "remainingGaps": [],
+  "testsRun": "NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l08-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "658003507a25754992bcfc56f301de9ec0946bf25ff04bf2676817b0f936e04f"
+}

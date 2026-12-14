@@ -72,6 +72,27 @@ public sealed class Phase29PedagogicalSourceLicensePolicyTests
                 if (blueprint.SchemaVersion == 1)
                 {
                     if (blueprint.PackCode == MathematicsCurriculumPackRegistry.UaeCode &&
+                        blueprint.LogicalLevel == 11 &&
+                        string.Equals(blueprint.Pathway, "Unified", StringComparison.Ordinal))
+                    {
+                        // This tests the existing exact runtime first-party exception.
+                        // It is not a license to reproduce any third-party source.
+                        Assert.Equal("UAE-G11-UNIFIED-AR-V2:FIRST-PARTY", blueprint.BlueprintCode);
+                        Assert.Equal("Reference-only local copyrighted student text; original Edulytics content, no reuse license presumed", blueprint.SourceLicense);
+                        Assert.False(PedagogicalSourceLicensePolicy.IsApproved(blueprint.SourceLicense));
+                        Assert.Equal(19, blueprint.Units.Count);
+                        Assert.Equal(130, blueprint.Lessons.Count);
+                        Assert.Equal(130, blueprint.Lessons.Select(x => x.LessonCode).Distinct(StringComparer.Ordinal).Count());
+                        Assert.All(blueprint.Lessons, lesson =>
+                        {
+                            Assert.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", lesson.LessonCode, StringComparison.Ordinal);
+                            Assert.Empty(lesson.OutcomeCodes);
+                            Assert.Empty(lesson.Alignments);
+                            Assert.Null(lesson.OfficialReferenceCode);
+                        });
+                        PedagogicalLessonBlueprintContract.Validate(blueprint);
+                    }
+                    else if (blueprint.PackCode == MathematicsCurriculumPackRegistry.UaeCode &&
                         (blueprint.LogicalLevel == 7 || blueprint.LogicalLevel == 8 || blueprint.LogicalLevel == 9 || blueprint.LogicalLevel == 10) &&
                         string.Equals(blueprint.Pathway, "General", StringComparison.Ordinal))
                     {

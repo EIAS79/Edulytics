@@ -1,0 +1,1552 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:07",
+  "status": "READY_FOR_STAGE_D",
+  "items": [
+    {
+      "groupId": "E1a",
+      "expected": "منفصلان",
+      "steps": [
+        "الحدث A اختيار طالب في الصف الأول، والحدث B اختيار طالب في الصف الثاني.",
+        "بما أن كل طالب في صف واحد فلا طالب ينتمي إلى A وB معاً.",
+        "A∩B=∅، فالحدثان منفصلان."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "sourceSpecificCriteriaAr": [
+        "الحدث A اختيار طالب في الصف الأول، والحدث B اختيار طالب في الصف الثاني.",
+        "بما أن كل طالب في صف واحد فلا طالب ينتمي إلى A وB معاً.",
+        "A∩B=∅، فالحدثان منفصلان.",
+        "النتيجة المطلوبة: منفصلان"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E1b",
+      "expected": "غير منفصلين بالضرورة",
+      "steps": [
+        "الحدث A اختيار طالب من الصف الأول، وB اختيار عضو في نادي الرسم.",
+        "قد يكون طالب من الصف الأول عضواً في النادي فيقع الحدثان معاً.",
+        "لا يمكن افتراض A∩B=∅؛ ليسا منفصلين بالضرورة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "sourceSpecificCriteriaAr": [
+        "الحدث A اختيار طالب من الصف الأول، وB اختيار عضو في نادي الرسم.",
+        "قد يكون طالب من الصف الأول عضواً في النادي فيقع الحدثان معاً.",
+        "لا يمكن افتراض A∩B=∅؛ ليسا منفصلين بالضرورة.",
+        "النتيجة المطلوبة: غير منفصلين بالضرورة"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E1c",
+      "expected": "غير منفصلين",
+      "steps": [
+        "الحدث A سحب ملك، وB سحب بطاقة حمراء.",
+        "ملك القلوب وملك الماس يحققان الوصفين؛ التقاطع يحوي بطاقتين.",
+        "التقاطع غير خالٍ، فالحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "sourceSpecificCriteriaAr": [
+        "الحدث A سحب ملك، وB سحب بطاقة حمراء.",
+        "ملك القلوب وملك الماس يحققان الوصفين؛ التقاطع يحوي بطاقتين.",
+        "التقاطع غير خالٍ، فالحدثان غير منفصلين.",
+        "النتيجة المطلوبة: غير منفصلين"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G1a",
+      "expected": "غير منفصلين",
+      "steps": [
+        "A مضاعفات 3 وB مضاعفات 6 بين 1 و60.",
+        "كل مضاعف 6 هو مضاعف 3 أيضاً؛ مثلاً 6 يقع في الحدثين.",
+        "B⊆A وB غير فارغ؛ إذن الحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "sourceSpecificCriteriaAr": [
+        "A مضاعفات 3 وB مضاعفات 6 بين 1 و60.",
+        "كل مضاعف 6 هو مضاعف 3 أيضاً؛ مثلاً 6 يقع في الحدثين.",
+        "B⊆A وB غير فارغ؛ إذن الحدثان غير منفصلين.",
+        "النتيجة المطلوبة: غير منفصلين"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G1b",
+      "expected": "غير منفصلين",
+      "steps": [
+        "A البطاقات ذات الرقم 7 وB بطاقات القلوب.",
+        "بطاقة 7 القلوب تنتمي إلى المجموعتين.",
+        "A∩B يحوي نتيجة، فالحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "sourceSpecificCriteriaAr": [
+        "A البطاقات ذات الرقم 7 وB بطاقات القلوب.",
+        "بطاقة 7 القلوب تنتمي إلى المجموعتين.",
+        "A∩B يحوي نتيجة، فالحدثان غير منفصلين.",
+        "النتيجة المطلوبة: غير منفصلين"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G1c",
+      "expected": "منفصلان",
+      "steps": [
+        "نعرّف A مجموع الرقمين 4 وB مجموعهما 10.",
+        "لكل زوج من نتيجتي المكعبين مجموع واحد محدد، فلا يمكن أن يساوي 4 و10 معاً.",
+        "التقاطع خالٍ، والحدثان منفصلان."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "sourceSpecificCriteriaAr": [
+        "نعرّف A مجموع الرقمين 4 وB مجموعهما 10.",
+        "لكل زوج من نتيجتي المكعبين مجموع واحد محدد، فلا يمكن أن يساوي 4 و10 معاً.",
+        "التقاطع خالٍ، والحدثان منفصلان.",
+        "النتيجة المطلوبة: منفصلان"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E2",
+      "expected": "5/8",
+      "steps": [
+        "المشترك 0؛ الحدثان منفصلان.",
+        "P=( 15+10−0)/40=5/8."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "sourceSpecificCriteriaAr": [
+        "المشترك 0؛ الحدثان منفصلان.",
+        "P=( 15+10−0)/40=5/8.",
+        "النتيجة المطلوبة: 5/8"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2a",
+      "expected": "1/3",
+      "steps": [
+        "التطابق يتحقق في ستة أزواج (1،1) إلى (6،6)؛ المجموع 7 في ستة أزواج أخرى؛ مجموع الرقمين المتطابقين زوجي، فلا تقاطع.",
+        "قاعدة العد دون تكرار: |A∪B|=6+6−0=12.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=12/36=1/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "sourceSpecificCriteriaAr": [
+        "التطابق يتحقق في ستة أزواج (1،1) إلى (6،6)؛ المجموع 7 في ستة أزواج أخرى؛ مجموع الرقمين المتطابقين زوجي، فلا تقاطع.",
+        "قاعدة العد دون تكرار: |A∪B|=6+6−0=12.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=12/36=1/3.",
+        "النتيجة المطلوبة: 1/3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G2b",
+      "expected": "5/8",
+      "steps": [
+        "الكتب والأقلام والحقائب فئات منفصلة؛ الكتب أو الأقلام 8+12=20، والحقائب 5.",
+        "قاعدة العد دون تكرار: |A∪B|=20+5−0=25.",
+        "من 40 نتيجة متساوية الاحتمال نحصل على P=25/40=5/8."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "sourceSpecificCriteriaAr": [
+        "الكتب والأقلام والحقائب فئات منفصلة؛ الكتب أو الأقلام 8+12=20، والحقائب 5.",
+        "قاعدة العد دون تكرار: |A∪B|=20+5−0=25.",
+        "من 40 نتيجة متساوية الاحتمال نحصل على P=25/40=5/8.",
+        "النتيجة المطلوبة: 5/8"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E3",
+      "expected": "27/40",
+      "steps": [
+        "الزيتية 18، وصور الأشخاص 16؛ اللوحات السبع المشتركة محسوبة في العددين.",
+        "قاعدة العد دون تكرار: |A∪B|=18+16−7=27.",
+        "من 40 نتيجة متساوية الاحتمال نحصل على P=27/40=27/40."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9",
+      "sourceSpecificCriteriaAr": [
+        "الزيتية 18، وصور الأشخاص 16؛ اللوحات السبع المشتركة محسوبة في العددين.",
+        "قاعدة العد دون تكرار: |A∪B|=18+16−7=27.",
+        "من 40 نتيجة متساوية الاحتمال نحصل على P=27/40=27/40.",
+        "النتيجة المطلوبة: 27/40"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G3",
+      "expected": "4/13",
+      "steps": [
+        "في المجموعة أربعة ملوك و13 ماسة، وملك الماس واحد مشترك.",
+        "قاعدة العد دون تكرار: |A∪B|=4+13−1=16.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=16/52=4/13."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10",
+      "sourceSpecificCriteriaAr": [
+        "في المجموعة أربعة ملوك و13 ماسة، وملك الماس واحد مشترك.",
+        "قاعدة العد دون تكرار: |A∪B|=4+13−1=16.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=16/52=4/13.",
+        "النتيجة المطلوبة: 4/13"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E4",
+      "expected": "37/40",
+      "steps": [
+        "بالتناظر تكون البطاقة المميزة في واحد من 200 موضع متساوي الاحتمال؛ 15 منها مختارة.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−15/200.",
+        "بتوحيد المقام: (200−15)/200=185/200=37/40."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11",
+      "sourceSpecificCriteriaAr": [
+        "بالتناظر تكون البطاقة المميزة في واحد من 200 موضع متساوي الاحتمال؛ 15 منها مختارة.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−15/200.",
+        "بتوحيد المقام: (200−15)/200=185/200=37/40.",
+        "النتيجة المطلوبة: 37/40"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G4",
+      "expected": "7/20",
+      "steps": [
+        "احتمال وقوع الحدث 0.65=65/100.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−65/100.",
+        "بتوحيد المقام: (100−65)/100=35/100=7/20."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "sourceSpecificCriteriaAr": [
+        "احتمال وقوع الحدث 0.65=65/100.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−65/100.",
+        "بتوحيد المقام: (100−65)/100=35/100=7/20.",
+        "النتيجة المطلوبة: 7/20"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "E5",
+      "expected": "179/495",
+      "steps": [
+        "نريد أن واحداً على الأقل لا يحقق A؛ يتحقق ذلك باختيار صفر أو واحد من A. عدد غير A هو 20، وعدد المجموعات الكلي C(100,2)=4950.",
+        "عند 0 من A: C(80,0)×C(20,2)=1×190=190؛ عند 1 من A: C(80,1)×C(20,1)=80×20=1600.",
+        "نجمع الحالات المطلوبة: (190+1600)/4950=1790/4950=179/495."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
+      "sourceSpecificCriteriaAr": [
+        "نريد أن واحداً على الأقل لا يحقق A؛ يتحقق ذلك باختيار صفر أو واحد من A. عدد غير A هو 20، وعدد المجموعات الكلي C(100,2)=4950.",
+        "عند 0 من A: C(80,0)×C(20,2)=1×190=190؛ عند 1 من A: C(80,1)×C(20,1)=80×20=1600.",
+        "نجمع الحالات المطلوبة: (190+1600)/4950=1790/4950=179/495.",
+        "النتيجة المطلوبة: 179/495"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G5a",
+      "expected": "2834/8085",
+      "steps": [
+        "نريد اثنين أو ثلاثة من A؛ الحالتان متنافيتان. عدد غير A هو 60، وعدد المجموعات الكلي C(100,3)=161700.",
+        "عند 2 من A: C(40,2)×C(60,1)=780×60=46800؛ عند 3 من A: C(40,3)×C(60,0)=9880×1=9880.",
+        "نجمع الحالات المطلوبة: (46800+9880)/161700=56680/161700=2834/8085."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14",
+      "sourceSpecificCriteriaAr": [
+        "نريد اثنين أو ثلاثة من A؛ الحالتان متنافيتان. عدد غير A هو 60، وعدد المجموعات الكلي C(100,3)=161700.",
+        "عند 2 من A: C(40,2)×C(60,1)=780×60=46800؛ عند 3 من A: C(40,3)×C(60,0)=9880×1=9880.",
+        "نجمع الحالات المطلوبة: (46800+9880)/161700=56680/161700=2834/8085.",
+        "النتيجة المطلوبة: 2834/8085"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "G5b",
+      "expected": "5251/8085",
+      "steps": [
+        "نريد صفراً أو واحداً من A؛ الحالتان متنافيتان. عدد غير A هو 60، وعدد المجموعات الكلي C(100,3)=161700.",
+        "عند 0 من A: C(40,0)×C(60,3)=1×34220=34220؛ عند 1 من A: C(40,1)×C(60,2)=40×1770=70800.",
+        "نجمع الحالات المطلوبة: (34220+70800)/161700=105020/161700=5251/8085."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
+      "sourceSpecificCriteriaAr": [
+        "نريد صفراً أو واحداً من A؛ الحالتان متنافيتان. عدد غير A هو 60، وعدد المجموعات الكلي C(100,3)=161700.",
+        "عند 0 من A: C(40,0)×C(60,3)=1×34220=34220؛ عند 1 من A: C(40,1)×C(60,2)=40×1770=70800.",
+        "نجمع الحالات المطلوبة: (34220+70800)/161700=105020/161700=5251/8085.",
+        "النتيجة المطلوبة: 5251/8085"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q1",
+      "expected": "غير منفصلين",
+      "steps": [
+        "A البطاقات التي تحمل بنتاً، وB بطاقات البستوني.",
+        "بنت البستوني تحقق الوصفين في سحب واحد.",
+        "التقاطع غير خالٍ؛ الحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
+      "sourceSpecificCriteriaAr": [
+        "A البطاقات التي تحمل بنتاً، وB بطاقات البستوني.",
+        "بنت البستوني تحقق الوصفين في سحب واحد.",
+        "التقاطع غير خالٍ؛ الحدثان غير منفصلين.",
+        "النتيجة المطلوبة: غير منفصلين"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q2",
+      "expected": "لا",
+      "steps": [
+        "A الاعتناء بقط وB الاعتناء بحصان.",
+        "لا يوجد في المعطيات قيد يمنع الشخص من الاعتناء بكليهما.",
+        "إمكان التقاطع يعني أننا لا نستطيع اعتبار الحدثين منفصلين بالضرورة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
+      "sourceSpecificCriteriaAr": [
+        "A الاعتناء بقط وB الاعتناء بحصان.",
+        "لا يوجد في المعطيات قيد يمنع الشخص من الاعتناء بكليهما.",
+        "إمكان التقاطع يعني أننا لا نستطيع اعتبار الحدثين منفصلين بالضرورة.",
+        "النتيجة المطلوبة: لا"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q3",
+      "expected": "2/3",
+      "steps": [
+        "المجموع 5+7+8+10=30؛ الكتب والأكواب 5+7=12، والبطاقات 8؛ الفئات منفصلة.",
+        "قاعدة العد دون تكرار: |A∪B|=12+8−0=20.",
+        "من 30 نتيجة متساوية الاحتمال نحصل على P=20/30=2/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "sourceSpecificCriteriaAr": [
+        "المجموع 5+7+8+10=30؛ الكتب والأكواب 5+7=12، والبطاقات 8؛ الفئات منفصلة.",
+        "قاعدة العد دون تكرار: |A∪B|=12+8−0=20.",
+        "من 30 نتيجة متساوية الاحتمال نحصل على P=20/30=2/3.",
+        "النتيجة المطلوبة: 2/3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q4",
+      "expected": "23/45",
+      "steps": [
+        "في A عدد 34 وفي المناظرة 20، والمشترك 8.",
+        "قاعدة العد دون تكرار: |A∪B|=34+20−8=46.",
+        "من 90 نتيجة متساوية الاحتمال نحصل على P=46/90=23/45."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19",
+      "sourceSpecificCriteriaAr": [
+        "في A عدد 34 وفي المناظرة 20، والمشترك 8.",
+        "قاعدة العد دون تكرار: |A∪B|=34+20−8=46.",
+        "من 90 نتيجة متساوية الاحتمال نحصل على P=46/90=23/45.",
+        "النتيجة المطلوبة: 23/45"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q5",
+      "expected": "7/10",
+      "steps": [
+        "احتمال الإصابة المعطى 3/10.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−3/10.",
+        "بتوحيد المقام: (10−3)/10=7/10=7/10."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20",
+      "sourceSpecificCriteriaAr": [
+        "احتمال الإصابة المعطى 3/10.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−3/10.",
+        "بتوحيد المقام: (10−3)/10=7/10=7/10.",
+        "النتيجة المطلوبة: 7/10"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q6",
+      "expected": "1/5",
+      "steps": [
+        "احتمال السكن A يساوي 80/100؛ السكن الآخر متمم A.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−80/100.",
+        "بتوحيد المقام: (100−80)/100=20/100=1/5."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
+      "sourceSpecificCriteriaAr": [
+        "احتمال السكن A يساوي 80/100؛ السكن الآخر متمم A.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−80/100.",
+        "بتوحيد المقام: (100−80)/100=20/100=1/5.",
+        "النتيجة المطلوبة: 1/5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q7",
+      "expected": "107/295",
+      "steps": [
+        "وجود غائب واحد على الأقل يعني حضور صفر أو واحد من الطالبين. عدد غير A هو 12، وعدد المجموعات الكلي C(60,2)=1770.",
+        "عند 0 من A: C(48,0)×C(12,2)=1×66=66؛ عند 1 من A: C(48,1)×C(12,1)=48×12=576.",
+        "نجمع الحالات المطلوبة: (66+576)/1770=642/1770=107/295."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22",
+      "sourceSpecificCriteriaAr": [
+        "وجود غائب واحد على الأقل يعني حضور صفر أو واحد من الطالبين. عدد غير A هو 12، وعدد المجموعات الكلي C(60,2)=1770.",
+        "عند 0 من A: C(48,0)×C(12,2)=1×66=66؛ عند 1 من A: C(48,1)×C(12,1)=48×12=576.",
+        "نجمع الحالات المطلوبة: (66+576)/1770=642/1770=107/295.",
+        "النتيجة المطلوبة: 107/295"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q8",
+      "expected": "2/13",
+      "steps": [
+        "أربع بنات وأربع بطاقات تحمل 8؛ لا بطاقة تحمل الرتبتين.",
+        "قاعدة العد دون تكرار: |A∪B|=4+4−0=8.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=8/52=2/13."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23",
+      "sourceSpecificCriteriaAr": [
+        "أربع بنات وأربع بطاقات تحمل 8؛ لا بطاقة تحمل الرتبتين.",
+        "قاعدة العد دون تكرار: |A∪B|=4+4−0=8.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=8/52=2/13.",
+        "النتيجة المطلوبة: 2/13"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q9",
+      "expected": "2/9",
+      "steps": [
+        "التطابق ستة أزواج؛ المجموع 10 في (4،6)،(5،5)،(6،4)؛ المشترك (5،5) وحده.",
+        "قاعدة العد دون تكرار: |A∪B|=6+3−1=8.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=8/36=2/9."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24",
+      "sourceSpecificCriteriaAr": [
+        "التطابق ستة أزواج؛ المجموع 10 في (4،6)،(5،5)،(6،4)؛ المشترك (5،5) وحده.",
+        "قاعدة العد دون تكرار: |A∪B|=6+3−1=8.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=8/36=2/9.",
+        "النتيجة المطلوبة: 2/9"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q10",
+      "expected": "3/5",
+      "steps": [
+        "الأعداد الزوجية 15، ومضاعفات 5 عددها 6؛ المشتركة مضاعفات 10 وهي 10،20،30.",
+        "قاعدة العد دون تكرار: |A∪B|=15+6−3=18.",
+        "من 30 نتيجة متساوية الاحتمال نحصل على P=18/30=3/5."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
+      "sourceSpecificCriteriaAr": [
+        "الأعداد الزوجية 15، ومضاعفات 5 عددها 6؛ المشتركة مضاعفات 10 وهي 10،20،30.",
+        "قاعدة العد دون تكرار: |A∪B|=15+6−3=18.",
+        "من 30 نتيجة متساوية الاحتمال نحصل على P=18/30=3/5.",
+        "النتيجة المطلوبة: 3/5"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q11",
+      "expected": "1",
+      "steps": [
+        "القطعة العادلة نتيجتاها صورة وكتابة؛ لا يمكن أن تتحققا في رمية واحدة.",
+        "قاعدة العد دون تكرار: |A∪B|=1+1−0=2.",
+        "من 2 نتيجة متساوية الاحتمال نحصل على P=2/2=1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
+      "sourceSpecificCriteriaAr": [
+        "القطعة العادلة نتيجتاها صورة وكتابة؛ لا يمكن أن تتحققا في رمية واحدة.",
+        "قاعدة العد دون تكرار: |A∪B|=1+1−0=2.",
+        "من 2 نتيجة متساوية الاحتمال نحصل على P=2/2=1.",
+        "النتيجة المطلوبة: 1"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q12",
+      "expected": "4/13",
+      "steps": [
+        "عدد الآسات 4، والقلوب 13؛ آس القلوب هو المشترك الوحيد.",
+        "قاعدة العد دون تكرار: |A∪B|=4+13−1=16.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=16/52=4/13."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
+      "sourceSpecificCriteriaAr": [
+        "عدد الآسات 4، والقلوب 13؛ آس القلوب هو المشترك الوحيد.",
+        "قاعدة العد دون تكرار: |A∪B|=4+13−1=16.",
+        "من 52 نتيجة متساوية الاحتمال نحصل على P=16/52=4/13.",
+        "النتيجة المطلوبة: 4/13"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q13",
+      "expected": "2/9",
+      "steps": [
+        "المجموع 5 له الأزواج (1،4)،(2،3)،(3،2)،(4،1)؛ والمجموع 9 له (3،6)،(4،5)،(5،4)،(6،3)؛ لا تقاطع.",
+        "قاعدة العد دون تكرار: |A∪B|=4+4−0=8.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=8/36=2/9."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
+      "sourceSpecificCriteriaAr": [
+        "المجموع 5 له الأزواج (1،4)،(2،3)،(3،2)،(4،1)؛ والمجموع 9 له (3،6)،(4،5)،(5،4)،(6،3)؛ لا تقاطع.",
+        "قاعدة العد دون تكرار: |A∪B|=4+4−0=8.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=8/36=2/9.",
+        "النتيجة المطلوبة: 2/9"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q14",
+      "expected": "37/60",
+      "steps": [
+        "عدد ذوي عمر 14 هو 40، ولاعبي السلة 50؛ المشتركون 16.",
+        "قاعدة العد دون تكرار: |A∪B|=40+50−16=74.",
+        "من 120 نتيجة متساوية الاحتمال نحصل على P=74/120=37/60."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
+      "sourceSpecificCriteriaAr": [
+        "عدد ذوي عمر 14 هو 40، ولاعبي السلة 50؛ المشتركون 16.",
+        "قاعدة العد دون تكرار: |A∪B|=40+50−16=74.",
+        "من 120 نتيجة متساوية الاحتمال نحصل على P=74/120=37/60.",
+        "النتيجة المطلوبة: 37/60"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q15",
+      "expected": "1/2",
+      "steps": [
+        "البطاقات 11 والأساور 7 من 36؛ الفئتان منفصلتان.",
+        "قاعدة العد دون تكرار: |A∪B|=11+7−0=18.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=18/36=1/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "sourceSpecificCriteriaAr": [
+        "البطاقات 11 والأساور 7 من 36؛ الفئتان منفصلتان.",
+        "قاعدة العد دون تكرار: |A∪B|=11+7−0=18.",
+        "من 36 نتيجة متساوية الاحتمال نحصل على P=18/36=1/2.",
+        "النتيجة المطلوبة: 1/2"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q16",
+      "expected": "11/12",
+      "steps": [
+        "المجموع 4 يتحقق في (1،3)،(2،2)،(3،1) من 36 زوجاً.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−3/36.",
+        "بتوحيد المقام: (36−3)/36=33/36=11/12."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "sourceSpecificCriteriaAr": [
+        "المجموع 4 يتحقق في (1،3)،(2،2)،(3،1) من 36 زوجاً.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−3/36.",
+        "بتوحيد المقام: (36−3)/36=33/36=11/12.",
+        "النتيجة المطلوبة: 11/12"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q17",
+      "expected": "3/4",
+      "steps": [
+        "عدد بطاقات الماس 13 من 52.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−13/52.",
+        "بتوحيد المقام: (52−13)/52=39/52=3/4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "sourceSpecificCriteriaAr": [
+        "عدد بطاقات الماس 13 من 52.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−13/52.",
+        "بتوحيد المقام: (52−13)/52=39/52=3/4.",
+        "النتيجة المطلوبة: 3/4"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q18",
+      "expected": "1/2",
+      "steps": [
+        "للعملة وجهان متساويا الاحتمال؛ الصورة أحدهما.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−1/2.",
+        "بتوحيد المقام: (2−1)/2=1/2=1/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "sourceSpecificCriteriaAr": [
+        "للعملة وجهان متساويا الاحتمال؛ الصورة أحدهما.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−1/2.",
+        "بتوحيد المقام: (2−1)/2=1/2=1/2.",
+        "النتيجة المطلوبة: 1/2"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q19",
+      "expected": "9/10",
+      "steps": [
+        "الرقم 7 قطاع واحد من عشرة قطاعات متساوية.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−1/10.",
+        "بتوحيد المقام: (10−1)/10=9/10=9/10."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "sourceSpecificCriteriaAr": [
+        "الرقم 7 قطاع واحد من عشرة قطاعات متساوية.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−1/10.",
+        "بتوحيد المقام: (10−1)/10=9/10=9/10.",
+        "النتيجة المطلوبة: 9/10"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q20",
+      "expected": "3/100",
+      "steps": [
+        "بالتناظر يمكن أن يشغل الكتاب التالف أي موضع من 400؛ نختار 12 موضعاً.",
+        "نقسم عدد النتائج المفضلة 12 على العدد الكلي 400.",
+        "P=12/400=3/100."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "sourceSpecificCriteriaAr": [
+        "بالتناظر يمكن أن يشغل الكتاب التالف أي موضع من 400؛ نختار 12 موضعاً.",
+        "نقسم عدد النتائج المفضلة 12 على العدد الكلي 400.",
+        "P=12/400=3/100.",
+        "النتيجة المطلوبة: 3/100"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q21",
+      "expected": "16/33",
+      "steps": [
+        "نختار واحداً من A وواحداً من غير A. عدد غير A هو 40، وعدد المجموعات الكلي C(100,2)=4950.",
+        "عند 1 من A: C(60,1)×C(40,1)=60×40=2400.",
+        "نجمع الحالات المطلوبة: (2400)/4950=2400/4950=16/33."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
+      "sourceSpecificCriteriaAr": [
+        "نختار واحداً من A وواحداً من غير A. عدد غير A هو 40، وعدد المجموعات الكلي C(100,2)=4950.",
+        "عند 1 من A: C(60,1)×C(40,1)=60×40=2400.",
+        "نجمع الحالات المطلوبة: (2400)/4950=2400/4950=16/33.",
+        "النتيجة المطلوبة: 16/33"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q22",
+      "expected": "207/245",
+      "steps": [
+        "نختار صفراً أو واحداً من A؛ الحالتان متنافيتان. عدد غير A هو 30، وعدد المجموعات الكلي C(50,2)=1225.",
+        "عند 0 من A: C(20,0)×C(30,2)=1×435=435؛ عند 1 من A: C(20,1)×C(30,1)=20×30=600.",
+        "نجمع الحالات المطلوبة: (435+600)/1225=1035/1225=207/245."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
+      "sourceSpecificCriteriaAr": [
+        "نختار صفراً أو واحداً من A؛ الحالتان متنافيتان. عدد غير A هو 30، وعدد المجموعات الكلي C(50,2)=1225.",
+        "عند 0 من A: C(20,0)×C(30,2)=1×435=435؛ عند 1 من A: C(20,1)×C(30,1)=20×30=600.",
+        "نجمع الحالات المطلوبة: (435+600)/1225=1035/1225=207/245.",
+        "النتيجة المطلوبة: 207/245"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q23",
+      "expected": "1/13",
+      "steps": [
+        "لكل فئة بطاقة تحمل 6؛ في أربع فئات توجد أربع بطاقات تحمل 6.",
+        "نقسم عدد النتائج المفضلة 4 على العدد الكلي 52.",
+        "P=4/52=1/13."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
+      "sourceSpecificCriteriaAr": [
+        "لكل فئة بطاقة تحمل 6؛ في أربع فئات توجد أربع بطاقات تحمل 6.",
+        "نقسم عدد النتائج المفضلة 4 على العدد الكلي 52.",
+        "P=4/52=1/13.",
+        "النتيجة المطلوبة: 1/13"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q24",
+      "expected": "1/2",
+      "steps": [
+        "الفئتان الحمراوان كل منهما 13 بطاقة، أي 26.",
+        "نقسم عدد النتائج المفضلة 26 على العدد الكلي 52.",
+        "P=26/52=1/2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
+      "sourceSpecificCriteriaAr": [
+        "الفئتان الحمراوان كل منهما 13 بطاقة، أي 26.",
+        "نقسم عدد النتائج المفضلة 26 على العدد الكلي 52.",
+        "P=26/52=1/2.",
+        "النتيجة المطلوبة: 1/2"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q25",
+      "expected": "3/13",
+      "steps": [
+        "في كل فئة ثلاث صور J وQ وK؛ العدد 4×3=12.",
+        "نقسم عدد النتائج المفضلة 12 على العدد الكلي 52.",
+        "P=12/52=3/13."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
+      "sourceSpecificCriteriaAr": [
+        "في كل فئة ثلاث صور J وQ وK؛ العدد 4×3=12.",
+        "نقسم عدد النتائج المفضلة 12 على العدد الكلي 52.",
+        "P=12/52=3/13.",
+        "النتيجة المطلوبة: 3/13"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q26",
+      "expected": "10/13",
+      "steps": [
+        "عدد الصور 4×3=12؛ غير الصور 52−12=40.",
+        "نقسم عدد النتائج المفضلة 40 على العدد الكلي 52.",
+        "P=40/52=10/13."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "sourceSpecificCriteriaAr": [
+        "عدد الصور 4×3=12؛ غير الصور 52−12=40.",
+        "نقسم عدد النتائج المفضلة 40 على العدد الكلي 52.",
+        "P=40/52=10/13.",
+        "النتيجة المطلوبة: 10/13"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q27a",
+      "expected": "2/3",
+      "steps": [
+        "المناطق داخل A أو C دون تكرار: A فقط 30،C فقط 20،AB فقط 10،AC فقط 8،BC فقط 7،ABC 5؛ مجموعها 80.",
+        "نقسم عدد النتائج المفضلة 80 على العدد الكلي 120.",
+        "P=80/120=2/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
+      "sourceSpecificCriteriaAr": [
+        "المناطق داخل A أو C دون تكرار: A فقط 30،C فقط 20،AB فقط 10،AC فقط 8،BC فقط 7،ABC 5؛ مجموعها 80.",
+        "نقسم عدد النتائج المفضلة 80 على العدد الكلي 120.",
+        "P=80/120=2/3.",
+        "النتيجة المطلوبة: 2/3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q27b",
+      "expected": "11/60",
+      "steps": [
+        "مناطق (A∩B)∪(B∩C) هي AB فقط 10 وBC فقط 7 وABC 5؛ مجموعها 22.",
+        "نقسم عدد النتائج المفضلة 22 على العدد الكلي 120.",
+        "P=22/120=11/60."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
+      "sourceSpecificCriteriaAr": [
+        "مناطق (A∩B)∪(B∩C) هي AB فقط 10 وBC فقط 7 وABC 5؛ مجموعها 22.",
+        "نقسم عدد النتائج المفضلة 22 على العدد الكلي 120.",
+        "P=22/120=11/60.",
+        "النتيجة المطلوبة: 11/60"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q27c",
+      "expected": "7/30",
+      "steps": [
+        "داخل C وخارج B توجد C فقط 20 وAC فقط 8؛ المجموع 28.",
+        "نقسم عدد النتائج المفضلة 28 على العدد الكلي 120.",
+        "P=28/120=7/30."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
+      "sourceSpecificCriteriaAr": [
+        "داخل C وخارج B توجد C فقط 20 وAC فقط 8؛ المجموع 28.",
+        "نقسم عدد النتائج المفضلة 28 على العدد الكلي 120.",
+        "P=28/120=7/30.",
+        "النتيجة المطلوبة: 7/30"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q27d",
+      "expected": "1/24",
+      "steps": [
+        "التقاطع الثلاثي منطقة ABC وعددها 5؛ لا تدخل أي منطقة أخرى.",
+        "نقسم عدد النتائج المفضلة 5 على العدد الكلي 120.",
+        "P=5/120=1/24."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
+      "sourceSpecificCriteriaAr": [
+        "التقاطع الثلاثي منطقة ABC وعددها 5؛ لا تدخل أي منطقة أخرى.",
+        "نقسم عدد النتائج المفضلة 5 على العدد الكلي 120.",
+        "P=5/120=1/24.",
+        "النتيجة المطلوبة: 1/24"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q28",
+      "expected": "P(R)=1/3",
+      "steps": [
+        "المجموع 5+8+2=15، وعدد الحمراء 5.",
+        "احتمال الحمراء P(R)=5/15=1/3.",
+        "أما 1−5/15=2/3 فهو احتمال غير الحمراء؛ خلط الطالب الحدث بمتممه."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
+      "sourceSpecificCriteriaAr": [
+        "المجموع 5+8+2=15، وعدد الحمراء 5.",
+        "احتمال الحمراء P(R)=5/15=1/3.",
+        "أما 1−5/15=2/3 فهو احتمال غير الحمراء؛ خلط الطالب الحدث بمتممه.",
+        "النتيجة المطلوبة: P(R)=1/3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q29",
+      "expected": "20/27",
+      "steps": [
+        "نجاح كل مكعب هو ظهور أحد الأعداد 1،2،3،4، فيكون p=4/6=2/3.",
+        "احتمال نجاح اثنين بالضبط C(3,2)(2/3)²(1/3)=4/9، واحتمال نجاح الثلاثة (2/3)³=8/27.",
+        "الحالتان متنافيتان؛ المجموع 4/9+8/27=12/27+8/27=20/27."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
+      "sourceSpecificCriteriaAr": [
+        "نجاح كل مكعب هو ظهور أحد الأعداد 1،2،3،4، فيكون p=4/6=2/3.",
+        "احتمال نجاح اثنين بالضبط C(3,2)(2/3)²(1/3)=4/9، واحتمال نجاح الثلاثة (2/3)³=8/27.",
+        "الحالتان متنافيتان؛ المجموع 4/9+8/27=12/27+8/27=20/27.",
+        "النتيجة المطلوبة: 20/27"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q30",
+      "expected": "غير منفصلين",
+      "steps": [
+        "A الأشكال المربعة وB المستطيلات.",
+        "المربع له أربع زوايا قائمة، لذا يحقق تعريف المستطيل.",
+        "A⊆B والتقاطع غير فارغ؛ الحدثان غير منفصلين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
+      "sourceSpecificCriteriaAr": [
+        "A الأشكال المربعة وB المستطيلات.",
+        "المربع له أربع زوايا قائمة، لذا يحقق تعريف المستطيل.",
+        "A⊆B والتقاطع غير فارغ؛ الحدثان غير منفصلين.",
+        "النتيجة المطلوبة: غير منفصلين"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q31",
+      "expected": "غير منفصلين",
+      "steps": [
+        "في المثلث الإقليدي تساوي الأضلاع يستلزم تساوي الزوايا.",
+        "وتساوي الزوايا يستلزم تساوي الأضلاع المقابلة لها.",
+        "الوصفان يحددان المجموعة نفسها، فلا يكونان حدثين منفصلين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49",
+      "sourceSpecificCriteriaAr": [
+        "في المثلث الإقليدي تساوي الأضلاع يستلزم تساوي الزوايا.",
+        "وتساوي الزوايا يستلزم تساوي الأضلاع المقابلة لها.",
+        "الوصفان يحددان المجموعة نفسها، فلا يكونان حدثين منفصلين.",
+        "النتيجة المطلوبة: غير منفصلين"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q32",
+      "expected": "غير منفصلين",
+      "steps": [
+        "الأعداد الصحيحة الموجبة المركبة مجموعة جزئية من الأعداد الطبيعية.",
+        "مثلاً 4 عدد طبيعي موجب ومركب لأنه 2×2.",
+        "وجود 4 في التقاطع يكفي لإثبات عدم الانفصال."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50",
+      "sourceSpecificCriteriaAr": [
+        "الأعداد الصحيحة الموجبة المركبة مجموعة جزئية من الأعداد الطبيعية.",
+        "مثلاً 4 عدد طبيعي موجب ومركب لأنه 2×2.",
+        "وجود 4 في التقاطع يكفي لإثبات عدم الانفصال.",
+        "النتيجة المطلوبة: غير منفصلين"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q33",
+      "expected": "في رمية: 1 أو 2 منفصلان؛ زوجي أو أكبر من 3 غير منفصلين.",
+      "steps": [
+        "في رمية مكعب نأخذ A={1} وB={2}؛ لا نتيجة مشتركة، فهما منفصلان.",
+        "نأخذ C={2،4،6} للأعداد الزوجية وD={4،5،6} للأعداد فوق 3.",
+        "C∩D={4،6}؛ لذلك المثال الثاني لحدثين غير منفصلين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51",
+      "sourceSpecificCriteriaAr": [
+        "في رمية مكعب نأخذ A={1} وB={2}؛ لا نتيجة مشتركة، فهما منفصلان.",
+        "نأخذ C={2،4،6} للأعداد الزوجية وD={4،5،6} للأعداد فوق 3.",
+        "C∩D={4،6}؛ لذلك المثال الثاني لحدثين غير منفصلين.",
+        "النتيجة المطلوبة: في رمية: 1 أو 2 منفصلان؛ زوجي أو أكبر من 3 غير منفصلين."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q34",
+      "expected": "قد لا يغطي اتحادهما الفضاء كله.",
+      "steps": [
+        "إذا A وB منفصلان فإن P(A∪B)=P(A)+P(B).",
+        "لكن الاتحاد قد لا يغطي كل الفضاء؛ في المكعب A={1} وB={2}.",
+        "P(A)+P(B)=1/6+1/6=1/3≠1؛ المجموع يساوي 1 فقط عند تغطية الفضاء باحتمال 1."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52",
+      "sourceSpecificCriteriaAr": [
+        "إذا A وB منفصلان فإن P(A∪B)=P(A)+P(B).",
+        "لكن الاتحاد قد لا يغطي كل الفضاء؛ في المكعب A={1} وB={2}.",
+        "P(A)+P(B)=1/6+1/6=1/3≠1؛ المجموع يساوي 1 فقط عند تغطية الفضاء باحتمال 1.",
+        "النتيجة المطلوبة: قد لا يغطي اتحادهما الفضاء كله."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q35",
+      "expected": "13/20",
+      "steps": [
+        "الكتب 8 والأدوات 5 من 20؛ الفئتان منفصلتان.",
+        "قاعدة العد دون تكرار: |A∪B|=8+5−0=13.",
+        "من 20 نتيجة متساوية الاحتمال نحصل على P=13/20=13/20."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "sourceSpecificCriteriaAr": [
+        "الكتب 8 والأدوات 5 من 20؛ الفئتان منفصلتان.",
+        "قاعدة العد دون تكرار: |A∪B|=8+5−0=13.",
+        "من 20 نتيجة متساوية الاحتمال نحصل على P=13/20=13/20.",
+        "النتيجة المطلوبة: 13/20"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q36",
+      "expected": "2/3",
+      "steps": [
+        "الأعداد دون 4 هي {1،2،3}، والفردية {1،3،5}؛ التقاطع {1،3} وعدده 2.",
+        "قاعدة العد دون تكرار: |A∪B|=3+3−2=4.",
+        "من 6 نتيجة متساوية الاحتمال نحصل على P=4/6=2/3."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54",
+      "sourceSpecificCriteriaAr": [
+        "الأعداد دون 4 هي {1،2،3}، والفردية {1،3،5}؛ التقاطع {1،3} وعدده 2.",
+        "قاعدة العد دون تكرار: |A∪B|=3+3−2=4.",
+        "من 6 نتيجة متساوية الاحتمال نحصل على P=4/6=2/3.",
+        "النتيجة المطلوبة: 2/3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q37",
+      "expected": "يزيد من 2 إلى 4.",
+      "steps": [
+        "نقطتا التقاطع الأصلية (−2،0) و(0،4)؛ الميل (4−0)/(0−(−2))=2.",
+        "بعد التغيير النقطتان (−1،0) و(0،4)؛ الميل (4−0)/(0−(−1))=4.",
+        "يتضاعف الميل من 2 إلى 4 مع ثبات المقطع الصادي."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55",
+      "sourceSpecificCriteriaAr": [
+        "نقطتا التقاطع الأصلية (−2،0) و(0،4)؛ الميل (4−0)/(0−(−2))=2.",
+        "بعد التغيير النقطتان (−1،0) و(0،4)؛ الميل (4−0)/(0−(−1))=4.",
+        "يتضاعف الميل من 2 إلى 4 مع ثبات المقطع الصادي.",
+        "النتيجة المطلوبة: يزيد من 2 إلى 4."
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q38",
+      "expected": "36",
+      "steps": [
+        "الفئات الثلاث منفصلة وتغطي جميع القطع، فمجموع نسبها 1.",
+        "نسبة الثالثة 1−0.2−0.35=0.45.",
+        "عدد قطع الفئة الثالثة 80×0.45=36."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56",
+      "sourceSpecificCriteriaAr": [
+        "الفئات الثلاث منفصلة وتغطي جميع القطع، فمجموع نسبها 1.",
+        "نسبة الثالثة 1−0.2−0.35=0.45.",
+        "عدد قطع الفئة الثالثة 80×0.45=36.",
+        "النتيجة المطلوبة: 36"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "Q39",
+      "expected": "1/221",
+      "steps": [
+        "قبل السحب الأول يوجد 4 ملوك من 52؛ احتمال الأول 4/52.",
+        "بعد سحب ملك دون إعادة تبقى 3 ملوك من 51.",
+        "احتمال المسار (4/52)(3/51)=12/2652=1/221."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57",
+      "sourceSpecificCriteriaAr": [
+        "قبل السحب الأول يوجد 4 ملوك من 52؛ احتمال الأول 4/52.",
+        "بعد سحب ملك دون إعادة تبقى 3 ملوك من 51.",
+        "احتمال المسار (4/52)(3/51)=12/2652=1/221.",
+        "النتيجة المطلوبة: 1/221"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q40",
+      "expected": "1/36",
+      "steps": [
+        "احتمال ظهور 3 على الأول 1/6، وظهور 5 على الثاني 1/6.",
+        "المكعبان مستقلان؛ نضرب الاحتمالين.",
+        "P=(1/6)(1/6)=1/36."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
+      "sourceSpecificCriteriaAr": [
+        "احتمال ظهور 3 على الأول 1/6، وظهور 5 على الثاني 1/6.",
+        "المكعبان مستقلان؛ نضرب الاحتمالين.",
+        "P=(1/6)(1/6)=1/36.",
+        "النتيجة المطلوبة: 1/36"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q41",
+      "expected": "1–20؛21–45؛46–75؛76–100.",
+      "steps": [
+        "نستخدم مولداً منتظماً للأعداد 1–100 لتكون لكل عدد فرصة 1%.",
+        "نخصص للفئات على الترتيب 20،25،30،25 عدداً: 1–20؛21–45؛46–75؛76–100، دون تداخل.",
+        "نكرر السحب مع الإعادة ونعد كل فئة؛ نقسم التكرارات على عدد المحاولات ونقارن بالنسب النظرية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59",
+      "sourceSpecificCriteriaAr": [
+        "نستخدم مولداً منتظماً للأعداد 1–100 لتكون لكل عدد فرصة 1%.",
+        "نخصص للفئات على الترتيب 20،25،30،25 عدداً: 1–20؛21–45؛46–75؛76–100، دون تداخل.",
+        "نكرر السحب مع الإعادة ونعد كل فئة؛ نقسم التكرارات على عدد المحاولات ونقارن بالنسب النظرية.",
+        "النتيجة المطلوبة: 1–20؛21–45؛46–75؛76–100."
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q42",
+      "expected": "[('0', '0'), ('2', '0'), ('3', '1'), ('1', '1')]",
+      "steps": [
+        "التمدد حول الأصل بمعامل 1/2 يحول (x,y) إلى (1/2x،1/2y).",
+        "(0،0)↦(0،0)؛ (4،0)↦(2،0)؛ (6،2)↦(3،1)؛ (2،2)↦(1،1).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 1/2 وتبقى الزوايا. الصورة: (0،0)، (2،0)، (3،1)، (1،1)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60",
+      "sourceSpecificCriteriaAr": [
+        "التمدد حول الأصل بمعامل 1/2 يحول (x,y) إلى (1/2x،1/2y).",
+        "(0،0)↦(0،0)؛ (4،0)↦(2،0)؛ (6،2)↦(3،1)؛ (2،2)↦(1،1).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 1/2 وتبقى الزوايا. الصورة: (0،0)، (2،0)، (3،1)، (1،1).",
+        "النتيجة المطلوبة: [('0', '0'), ('2', '0'), ('3', '1'), ('1', '1')]"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q43",
+      "expected": "[('0', '0'), ('6', '0'), ('0', '6')]",
+      "steps": [
+        "التمدد حول الأصل بمعامل 3 يحول (x,y) إلى (3x،3y).",
+        "(0،0)↦(0،0)؛ (2،0)↦(6،0)؛ (0،2)↦(0،6).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 3 وتبقى الزوايا. الصورة: (0،0)، (6،0)، (0،6)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
+      "sourceSpecificCriteriaAr": [
+        "التمدد حول الأصل بمعامل 3 يحول (x,y) إلى (3x،3y).",
+        "(0،0)↦(0،0)؛ (2،0)↦(6،0)؛ (0،2)↦(0،6).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 3 وتبقى الزوايا. الصورة: (0،0)، (6،0)، (0،6).",
+        "النتيجة المطلوبة: [('0', '0'), ('6', '0'), ('0', '6')]"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "Q44",
+      "expected": "[('1', '0'), ('3/5', '4/5'), ('-3/5', '4/5'), ('-1', '0'), ('-3/5', '-4/5'), ('3/5', '-4/5')]",
+      "steps": [
+        "التمدد حول الأصل بمعامل 1/5 يحول (x,y) إلى (1/5x،1/5y).",
+        "(5،0)↦(1،0)؛ (3،4)↦(3/5،4/5)؛ (-3،4)↦(-3/5،4/5)؛ (-5،0)↦(-1،0)؛ (-3،-4)↦(-3/5،-4/5)؛ (3،-4)↦(3/5،-4/5).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 1/5 وتبقى الزوايا. الصورة: (1،0)، (3/5،4/5)، (-3/5،4/5)، (-1،0)، (-3/5،-4/5)، (3/5،-4/5)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
+      "sourceSpecificCriteriaAr": [
+        "التمدد حول الأصل بمعامل 1/5 يحول (x,y) إلى (1/5x،1/5y).",
+        "(5،0)↦(1،0)؛ (3،4)↦(3/5،4/5)؛ (-3،4)↦(-3/5،4/5)؛ (-5،0)↦(-1،0)؛ (-3،-4)↦(-3/5،-4/5)؛ (3،-4)↦(3/5،-4/5).",
+        "نصل الرؤوس الناتجة بالترتيب نفسه؛ أطوال الأضلاع تضرب في 1/5 وتبقى الزوايا. الصورة: (1،0)، (3/5،4/5)، (-3/5،4/5)، (-1،0)، (-3/5،-4/5)، (3/5،-4/5).",
+        "النتيجة المطلوبة: [('1', '0'), ('3/5', '4/5'), ('-3/5', '4/5'), ('-1', '0'), ('-3/5', '-4/5'), ('3/5', '-4/5')]"
+      ],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "groupId": "LAB1",
+      "expected": "نعم؛ 8 مسارات. مثال ABCADEA.",
+      "steps": [
+        "درجات A أربع، وB وC وD وE درجتان؛ الشبكة متصلة وكل الدرجات زوجية.",
+        "بدءاً من A يمكن إتمام أي مثلث أولاً بطريقتين للاتجاه، ثم المثلث الثاني بطريقتين.",
+        "ترتيب المثلثين بطريقتين، فيكون العدد 2×2×2=8 مسارات موجهة، مثل A-B-C-A-D-E-A."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
+      "sourceSpecificCriteriaAr": [
+        "درجات A أربع، وB وC وD وE درجتان؛ الشبكة متصلة وكل الدرجات زوجية.",
+        "بدءاً من A يمكن إتمام أي مثلث أولاً بطريقتين للاتجاه، ثم المثلث الثاني بطريقتين.",
+        "ترتيب المثلثين بطريقتين، فيكون العدد 2×2×2=8 مسارات موجهة، مثل A-B-C-A-D-E-A.",
+        "النتيجة المطلوبة: نعم؛ 8 مسارات. مثال ABCADEA."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB2",
+      "expected": "24",
+      "steps": [
+        "عند البدء من A يوجد اختيار ترتيب المثلثين واتجاه كل منهما؛ 2×2×2=8.",
+        "عند البدء من رأس آخر، نختار أحد اتجاهين حول مثلثه، ثم أحد اتجاهين للمثلث الآخر عند الوصول إلى A؛ 4 لكل رأس.",
+        "هناك أربعة رؤوس غير A؛ العدد الكلي 8+4×4=24 تسجيلاً، مع تمييز نقطة البدء والاتجاه."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
+      "sourceSpecificCriteriaAr": [
+        "عند البدء من A يوجد اختيار ترتيب المثلثين واتجاه كل منهما؛ 2×2×2=8.",
+        "عند البدء من رأس آخر، نختار أحد اتجاهين حول مثلثه، ثم أحد اتجاهين للمثلث الآخر عند الوصول إلى A؛ 4 لكل رأس.",
+        "هناك أربعة رؤوس غير A؛ العدد الكلي 8+4×4=24 تسجيلاً، مع تمييز نقطة البدء والاتجاه.",
+        "النتيجة المطلوبة: 24"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB3",
+      "expected": "نعم",
+      "steps": [
+        "نحسب درجات الرؤوس من الحواف: A=2، B=2، C=2، D=2.",
+        "الرؤوس فردية الدرجة: لا يوجد؛ عددها 0.",
+        "الشبكة متصلة؛ شرط أويلر متحقق لدورة مغلقة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
+      "sourceSpecificCriteriaAr": [
+        "نحسب درجات الرؤوس من الحواف: A=2، B=2، C=2، D=2.",
+        "الرؤوس فردية الدرجة: لا يوجد؛ عددها 0.",
+        "الشبكة متصلة؛ شرط أويلر متحقق لدورة مغلقة.",
+        "النتيجة المطلوبة: نعم"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB4",
+      "expected": "لا",
+      "steps": [
+        "نحسب درجات الرؤوس من الحواف: A=3، B=3، C=3، D=3.",
+        "الرؤوس فردية الدرجة: A، B، C، D؛ عددها 4.",
+        "الشبكة متصلة؛ شرط أويلر غير متحقق لأن أكثر من رأسين فرديا الدرجة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66",
+      "sourceSpecificCriteriaAr": [
+        "نحسب درجات الرؤوس من الحواف: A=3، B=3، C=3، D=3.",
+        "الرؤوس فردية الدرجة: A، B، C، D؛ عددها 4.",
+        "الشبكة متصلة؛ شرط أويلر غير متحقق لأن أكثر من رأسين فرديا الدرجة.",
+        "النتيجة المطلوبة: لا"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB5",
+      "expected": "نعم",
+      "steps": [
+        "نحسب درجات الرؤوس من الحواف: A=2، B=2، C=3، D=2، E=1.",
+        "الرؤوس فردية الدرجة: C، E؛ عددها 2.",
+        "الشبكة متصلة؛ شرط أويلر متحقق لمسار مفتوح يبدأ بأحد C أو E وينتهي بالآخر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67",
+      "sourceSpecificCriteriaAr": [
+        "نحسب درجات الرؤوس من الحواف: A=2، B=2، C=3، D=2، E=1.",
+        "الرؤوس فردية الدرجة: C، E؛ عددها 2.",
+        "الشبكة متصلة؛ شرط أويلر متحقق لمسار مفتوح يبدأ بأحد C أو E وينتهي بالآخر.",
+        "النتيجة المطلوبة: نعم"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB6",
+      "expected": "نعم في النموذجين؛ درجات الرؤوس 4 في K₅ و2 في الدورة.",
+      "steps": [
+        "في K₅ كل رأس متصل بالأربعة الأخرى؛ درجته 4 والشبكة متصلة.",
+        "في دورة من خمسة رؤوس لكل رأس جاران فقط؛ درجته 2 والشبكة متصلة.",
+        "كل الدرجات زوجية في النموذجين، فتوجد دورة أويلرية تمر بكل حافة مرة واحدة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
+      "sourceSpecificCriteriaAr": [
+        "في K₅ كل رأس متصل بالأربعة الأخرى؛ درجته 4 والشبكة متصلة.",
+        "في دورة من خمسة رؤوس لكل رأس جاران فقط؛ درجته 2 والشبكة متصلة.",
+        "كل الدرجات زوجية في النموذجين، فتوجد دورة أويلرية تمر بكل حافة مرة واحدة.",
+        "النتيجة المطلوبة: نعم في النموذجين؛ درجات الرؤوس 4 في K₅ و2 في الدورة."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB7",
+      "expected": "صفر أو رأسان فقط بدرجة فردية؛ صفر لدورة مغلقة.",
+      "steps": [
+        "عند كل رأس داخلي في مسار يستخدم كل حافة مرة واحدة يقترن الدخول بالخروج، فتكون درجته زوجية.",
+        "إذا كان المسار مفتوحاً يمكن أن تكون نقطتا البدء والنهاية فرديتي الدرجة، ولا توجد رؤوس فردية أخرى.",
+        "لشبكة متصلة ذات حواف: توجد دورة أويلرية عند صفر رؤوس فردية، ومسار مفتوح عند رأسين فرديين بالضبط."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
+      "sourceSpecificCriteriaAr": [
+        "عند كل رأس داخلي في مسار يستخدم كل حافة مرة واحدة يقترن الدخول بالخروج، فتكون درجته زوجية.",
+        "إذا كان المسار مفتوحاً يمكن أن تكون نقطتا البدء والنهاية فرديتي الدرجة، ولا توجد رؤوس فردية أخرى.",
+        "لشبكة متصلة ذات حواف: توجد دورة أويلرية عند صفر رؤوس فردية، ومسار مفتوح عند رأسين فرديين بالضبط.",
+        "النتيجة المطلوبة: صفر أو رأسان فقط بدرجة فردية؛ صفر لدورة مغلقة."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB8",
+      "expected": "ADCB؛ 19",
+      "steps": [
+        "حواف الشبكة AC=4،CB=9،AD=8،DB=3،CD=2.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=4+9=13، ADB=8+3=11، ACDB=4+2+3=9، ADCB=8+2+9=19.",
+        "أطول مسار هو ADCB ووزنه 19؛ في هذه الشبكة لا يمكن إضافة دورة إلى مسار A–B دون إعادة استعمال حافة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
+      "sourceSpecificCriteriaAr": [
+        "حواف الشبكة AC=4،CB=9،AD=8،DB=3،CD=2.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=4+9=13، ADB=8+3=11، ACDB=4+2+3=9، ADCB=8+2+9=19.",
+        "أطول مسار هو ADCB ووزنه 19؛ في هذه الشبكة لا يمكن إضافة دورة إلى مسار A–B دون إعادة استعمال حافة.",
+        "النتيجة المطلوبة: ADCB؛ 19"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB9",
+      "expected": "ACDB؛ 6",
+      "steps": [
+        "حواف الشبكة AC=3،CB=8،AD=6،DB=2،CD=1.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=3+8=11، ADB=6+2=8، ACDB=3+1+2=6، ADCB=6+1+8=15.",
+        "أقصر مسار هو ACDB ووزنه 6؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
+      "sourceSpecificCriteriaAr": [
+        "حواف الشبكة AC=3،CB=8،AD=6،DB=2،CD=1.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=3+8=11، ADB=6+2=8، ACDB=3+1+2=6، ADCB=6+1+8=15.",
+        "أقصر مسار هو ACDB ووزنه 6؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر.",
+        "النتيجة المطلوبة: ACDB؛ 6"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB10",
+      "expected": "ADCB؛ 8",
+      "steps": [
+        "حواف الشبكة AC=7،CB=4،AD=2،DB=8،CD=2.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=7+4=11، ADB=2+8=10، ACDB=7+2+8=17، ADCB=2+2+4=8.",
+        "أقصر مسار هو ADCB ووزنه 8؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/72",
+      "sourceSpecificCriteriaAr": [
+        "حواف الشبكة AC=7،CB=4،AD=2،DB=8،CD=2.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=7+4=11، ADB=2+8=10، ACDB=7+2+8=17، ADCB=2+2+4=8.",
+        "أقصر مسار هو ADCB ووزنه 8؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر.",
+        "النتيجة المطلوبة: ADCB؛ 8"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB11",
+      "expected": "ADCB؛ 9",
+      "steps": [
+        "حواف الشبكة AC=9،CB=2،AD=3،DB=12،CD=4.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=9+2=11، ADB=3+12=15، ACDB=9+4+12=25، ADCB=3+4+2=9.",
+        "أقصر مسار هو ADCB ووزنه 9؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/73",
+      "sourceSpecificCriteriaAr": [
+        "حواف الشبكة AC=9،CB=2،AD=3،DB=12،CD=4.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=9+2=11، ADB=3+12=15، ACDB=9+4+12=25، ADCB=3+4+2=9.",
+        "أقصر مسار هو ADCB ووزنه 9؛ الأوزان موجبة فلا تحسن الدورات المسار الأقصر.",
+        "النتيجة المطلوبة: ADCB؛ 9"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB12",
+      "expected": "سلسلة A–H بحواف أوزانها 3،3،3،4،4،4،4.",
+      "steps": [
+        "نختار ثمانية رؤوس A إلى H ونربط المتتالية فقط: AB،BC،CD،DE،EF،FG،GH.",
+        "نعطي الحواف بالتتابع الأوزان 3،3،3،4،4،4،4؛ جميعها موجبة.",
+        "المسار الوحيد البسيط من A إلى H هو السلسلة الكاملة؛ وزنه 3+3+3+4+4+4+4=25، فهو الأقصر."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/74",
+      "sourceSpecificCriteriaAr": [
+        "نختار ثمانية رؤوس A إلى H ونربط المتتالية فقط: AB،BC،CD،DE،EF،FG،GH.",
+        "نعطي الحواف بالتتابع الأوزان 3،3،3،4،4،4،4؛ جميعها موجبة.",
+        "المسار الوحيد البسيط من A إلى H هو السلسلة الكاملة؛ وزنه 3+3+3+4+4+4+4=25، فهو الأقصر.",
+        "النتيجة المطلوبة: سلسلة A–H بحواف أوزانها 3،3،3،4،4،4،4."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB13",
+      "expected": "لشبكة صغيرة احصر المسارات البسيطة وقارن الأوزان؛ للأوزان غير السالبة يمكن استخدام خوارزمية ديكسترا.",
+      "steps": [
+        "نحدد رأس البداية والنهاية وأوزان الحواف؛ لا نخلط وزن المسار بعدد حوافه.",
+        "في شبكة صغيرة ذات أوزان غير سالبة نحصر المسارات البسيطة الممكنة ونجمع أوزان كل منها.",
+        "نختار أصغر مجموع؛ في الشبكات الأكبر يمكن استخدام ديكسترا للأوزان غير السالبة، مع تسجيل المسار عند التعادل."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/75",
+      "sourceSpecificCriteriaAr": [
+        "نحدد رأس البداية والنهاية وأوزان الحواف؛ لا نخلط وزن المسار بعدد حوافه.",
+        "في شبكة صغيرة ذات أوزان غير سالبة نحصر المسارات البسيطة الممكنة ونجمع أوزان كل منها.",
+        "نختار أصغر مجموع؛ في الشبكات الأكبر يمكن استخدام ديكسترا للأوزان غير السالبة، مع تسجيل المسار عند التعادل.",
+        "النتيجة المطلوبة: لشبكة صغيرة احصر المسارات البسيطة وقارن الأوزان؛ للأوزان غير السالبة يمكن استخدام خوارزمية ديكسترا."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB14",
+      "expected": "A-C-B أو A-D-C-B، كلاهما 12؛ D-C-B وزنه 8.",
+      "steps": [
+        "حواف الشبكة AC=5،CB=7،AD=4،DB=9،CD=1.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=5+7=12، ADB=4+9=13، ACDB=5+1+9=15، ADCB=4+1+7=12.",
+        "الأقصر من A إلى B وزنه 12 (ACB أو ADCB)؛ من D إلى B نقارن DB=9 وDCB=8 وDACB=16، فالأقصر DCB وزنه 8."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/76",
+      "sourceSpecificCriteriaAr": [
+        "حواف الشبكة AC=5،CB=7،AD=4،DB=9،CD=1.",
+        "المسارات البسيطة من A إلى B وأوزانها: ACB=5+7=12، ADB=4+9=13، ACDB=5+1+9=15، ADCB=4+1+7=12.",
+        "الأقصر من A إلى B وزنه 12 (ACB أو ADCB)؛ من D إلى B نقارن DB=9 وDCB=8 وDACB=16، فالأقصر DCB وزنه 8.",
+        "النتيجة المطلوبة: A-C-B أو A-D-C-B، كلاهما 12؛ D-C-B وزنه 8."
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "LAB15",
+      "expected": "3",
+      "steps": [
+        "من A يمكن الانتقال إلى B أو E فقط في الشبكة المعطاة.",
+        "للوصول إلى D يجب المرور عبر C، والوصول إلى C من A يكون عبر B.",
+        "المسار A-B-C-D فيه ثلاث حواف، ولا يوجد طريق أقصر في هذه الشبكة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/77",
+      "sourceSpecificCriteriaAr": [
+        "من A يمكن الانتقال إلى B أو E فقط في الشبكة المعطاة.",
+        "للوصول إلى D يجب المرور عبر C، والوصول إلى C من A يكون عبر B.",
+        "المسار A-B-C-D فيه ثلاث حواف، ولا يوجد طريق أقصر في هذه الشبكة.",
+        "النتيجة المطلوبة: 3"
+      ],
+      "scope": "LESSON"
+    },
+    {
+      "groupId": "CD1",
+      "expected": "3/5",
+      "steps": [
+        "الحدثان منفصلان، لذا P(A∩B)=0.",
+        "P(A∪B)=P(A)+P(B)=1/5+2/5.",
+        "بجمع البسطين مع المقام نفسه نحصل على 3/5."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/78",
+      "sourceSpecificCriteriaAr": [
+        "الحدثان منفصلان، لذا P(A∩B)=0.",
+        "P(A∪B)=P(A)+P(B)=1/5+2/5.",
+        "بجمع البسطين مع المقام نفسه نحصل على 3/5.",
+        "النتيجة المطلوبة: 3/5"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "groupId": "CD2",
+      "expected": "0.7",
+      "steps": [
+        "مجموع احتمالَي A وB يساوي 0.4+0.5=0.9 لكنه يحسب التقاطع مرتين.",
+        "نطرح احتمال التقاطع مرة واحدة: P(A∪B)=0.4+0.5−0.2.",
+        "الناتج 0.7، وهو ضمن [0,1]."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/79",
+      "sourceSpecificCriteriaAr": [
+        "مجموع احتمالَي A وB يساوي 0.4+0.5=0.9 لكنه يحسب التقاطع مرتين.",
+        "نطرح احتمال التقاطع مرة واحدة: P(A∪B)=0.4+0.5−0.2.",
+        "الناتج 0.7، وهو ضمن [0,1].",
+        "النتيجة المطلوبة: 0.7"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "groupId": "CD3",
+      "expected": "1/8",
+      "steps": [
+        "احتمال الحدث المعطى 7/8.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−7/8.",
+        "بتوحيد المقام: (8−7)/8=1/8=1/8."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l07-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/80",
+      "sourceSpecificCriteriaAr": [
+        "احتمال الحدث المعطى 7/8.",
+        "المتمم يتكون من النتائج الأخرى؛ P(Eᶜ)=1−7/8.",
+        "بتوحيد المقام: (8−7)/8=1/8=1/8.",
+        "النتيجة المطلوبة: 1/8"
+      ],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

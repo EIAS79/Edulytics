@@ -1,0 +1,218 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u16.l01.sequence_classification"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u16.l01.sequence_classification",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-101-M2-217-E6a-ACTION-1",
+        "G11-101-M2-217-E6b-ACTION-1",
+        "G11-101-M2-217-E6c-ACTION-1",
+        "G11-101-M2-217-G6A-ACTION-1",
+        "G11-101-M2-217-G6B-ACTION-1",
+        "G11-101-M2-217-G6C-ACTION-1",
+        "G11-101-M2-218-Q18-ACTION-1",
+        "G11-101-M2-218-Q19-ACTION-1",
+        "G11-101-M2-218-Q20-ACTION-1",
+        "G11-101-M2-219-Q45-ACTION-1",
+        "G11-101-M2-219-Q46-ACTION-1",
+        "G11-101-M2-219-Q47-ACTION-1",
+        "G11-101-M2-219-Q48-ACTION-1",
+        "G11-101-M2-219-Q49-ACTION-1",
+        "G11-101-M2-219-Q50-ACTION-1",
+        "G11-101-G2-134-E6a-ACTION-1",
+        "G11-101-G2-134-E6b-ACTION-1",
+        "G11-101-G2-134-E6c-ACTION-1",
+        "G11-101-G2-134-G6A-ACTION-1",
+        "G11-101-G2-134-G6B-ACTION-1",
+        "G11-101-G2-134-G6C-ACTION-1",
+        "G11-101-G2-135-Q18-ACTION-1",
+        "G11-101-G2-135-Q19-ACTION-1",
+        "G11-101-G2-135-Q20-ACTION-1",
+        "G11-101-G2-136-Q45-ACTION-1",
+        "G11-101-G2-136-Q46-ACTION-1",
+        "G11-101-G2-136-Q47-ACTION-1",
+        "G11-101-G2-136-Q48-ACTION-1",
+        "G11-101-G2-136-Q49-ACTION-1",
+        "G11-101-G2-136-Q50-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u17.l01.sequence_common_difference",
+    "uae.g10.general.u17.l01.sequence_function_term",
+    "uae.g10.general.u17.l02.arithmetic_nth_term",
+    "uae.g10.general.u17.l03.geometric_nth_term"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u17.l01.sequence_common_difference",
+      "sourceActionIds": [
+        "G11-101-M2-214-E1a-ACTION-1",
+        "G11-101-M2-214-G1B-ACTION-1",
+        "G11-101-M2-215-E2-ACTION-1",
+        "G11-101-M2-215-G2-ACTION-1",
+        "G11-101-M2-218-Q1-ACTION-1",
+        "G11-101-M2-218-Q2-ACTION-1",
+        "G11-101-M2-218-Q5-ACTION-1",
+        "G11-101-M2-218-Q6-ACTION-1",
+        "G11-101-M2-218-Q7-ACTION-1",
+        "G11-101-M2-218-Q8-ACTION-1",
+        "G11-101-M2-218-Q24-ACTION-1",
+        "G11-101-M2-218-Q25-ACTION-1",
+        "G11-101-M2-218-Q26-ACTION-1",
+        "G11-101-M2-218-Q27-ACTION-1",
+        "G11-101-M2-218-Q28-ACTION-1",
+        "G11-101-M2-218-Q29-ACTION-1",
+        "G11-101-M2-218-Q30-ACTION-1",
+        "G11-101-G2-131-E1a-ACTION-1",
+        "G11-101-G2-131-G1B-ACTION-1",
+        "G11-101-G2-132-E2-ACTION-1",
+        "G11-101-G2-132-G2-ACTION-1",
+        "G11-101-G2-135-Q1-ACTION-1",
+        "G11-101-G2-135-Q2-ACTION-1",
+        "G11-101-G2-135-Q5-ACTION-1",
+        "G11-101-G2-135-Q6-ACTION-1",
+        "G11-101-G2-135-Q7-ACTION-1",
+        "G11-101-G2-135-Q8-ACTION-1",
+        "G11-101-G2-135-Q24-ACTION-1",
+        "G11-101-G2-135-Q25-ACTION-1",
+        "G11-101-G2-135-Q26-ACTION-1",
+        "G11-101-G2-135-Q27-ACTION-1",
+        "G11-101-G2-135-Q28-ACTION-1",
+        "G11-101-G2-135-Q29-ACTION-1",
+        "G11-101-G2-135-Q30-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u17.l01.sequence_function_term",
+      "sourceActionIds": [
+        "G11-101-M2-215-E3-ACTION-1",
+        "G11-101-M2-220-Q62-ACTION-1",
+        "G11-101-G2-132-E3-ACTION-1",
+        "G11-101-G2-137-Q62-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u17.l02.arithmetic_nth_term",
+      "sourceActionIds": [
+        "G11-101-M2-215-E2-ACTION-1",
+        "G11-101-M2-215-G2-ACTION-1",
+        "G11-101-M2-215-E3-ACTION-1",
+        "G11-101-M2-218-Q5-ACTION-1",
+        "G11-101-M2-218-Q6-ACTION-1",
+        "G11-101-M2-218-Q7-ACTION-1",
+        "G11-101-M2-218-Q8-ACTION-1",
+        "G11-101-M2-218-Q9a-ACTION-1",
+        "G11-101-M2-218-Q25-ACTION-1",
+        "G11-101-M2-218-Q26-ACTION-1",
+        "G11-101-M2-218-Q27-ACTION-1",
+        "G11-101-M2-218-Q28-ACTION-1",
+        "G11-101-M2-218-Q29-ACTION-1",
+        "G11-101-M2-218-Q30-ACTION-1",
+        "G11-101-M2-218-Q31-ACTION-1",
+        "G11-101-G2-132-E2-ACTION-1",
+        "G11-101-G2-132-G2-ACTION-1",
+        "G11-101-G2-132-E3-ACTION-1",
+        "G11-101-G2-135-Q5-ACTION-1",
+        "G11-101-G2-135-Q6-ACTION-1",
+        "G11-101-G2-135-Q7-ACTION-1",
+        "G11-101-G2-135-Q8-ACTION-1",
+        "G11-101-G2-135-Q9a-ACTION-1",
+        "G11-101-G2-135-Q25-ACTION-1",
+        "G11-101-G2-135-Q26-ACTION-1",
+        "G11-101-G2-135-Q27-ACTION-1",
+        "G11-101-G2-135-Q28-ACTION-1",
+        "G11-101-G2-135-Q29-ACTION-1",
+        "G11-101-G2-135-Q30-ACTION-1",
+        "G11-101-G2-135-Q31-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u17.l03.geometric_nth_term",
+      "sourceActionIds": [
+        "G11-101-M2-216-E5-ACTION-1",
+        "G11-101-M2-216-G5-ACTION-1",
+        "G11-101-M2-218-Q14-ACTION-1",
+        "G11-101-M2-218-Q15-ACTION-1",
+        "G11-101-M2-218-Q16-ACTION-1",
+        "G11-101-M2-218-Q17-ACTION-1",
+        "G11-101-M2-219-Q39-ACTION-1",
+        "G11-101-M2-219-Q40-ACTION-1",
+        "G11-101-M2-219-Q41-ACTION-1",
+        "G11-101-M2-219-Q42-ACTION-1",
+        "G11-101-M2-219-Q43-ACTION-1",
+        "G11-101-M2-219-Q44-ACTION-1",
+        "G11-101-M2-220-Q64-ACTION-1",
+        "G11-101-G2-133-E5-ACTION-1",
+        "G11-101-G2-133-G5-ACTION-1",
+        "G11-101-G2-135-Q14-ACTION-1",
+        "G11-101-G2-135-Q15-ACTION-1",
+        "G11-101-G2-135-Q16-ACTION-1",
+        "G11-101-G2-135-Q17-ACTION-1",
+        "G11-101-G2-136-Q39-ACTION-1",
+        "G11-101-G2-136-Q40-ACTION-1",
+        "G11-101-G2-136-Q41-ACTION-1",
+        "G11-101-G2-136-Q42-ACTION-1",
+        "G11-101-G2-136-Q43-ACTION-1",
+        "G11-101-G2-136-Q44-ACTION-1",
+        "G11-101-G2-137-Q64-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u17.l01.sequence_common_difference",
+    "uae.g10.general.u17.l01.sequence_function_term",
+    "uae.g10.general.u17.l02.arithmetic_nth_term",
+    "uae.g10.general.u17.l03.geometric_nth_term",
+    "uae.g11.unified.u16.l01.sequence_classification"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson101SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-101-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l01-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}
