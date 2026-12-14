@@ -12,7 +12,7 @@
   "sourceElementCount": 112,
   "verifiedEquivalentCount": 112,
   "semanticParity": 100.0,
-  "candidateSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
+  "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
   "sourceDenominatorRecordedVerified": true,
   "unitTests": "NOT_RUN",
   "mathVerifier": "NOT_RUN",
@@ -25,8 +25,7 @@
   "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
   "humanReviewStatus": "NOT_VERIFIED",
   "openDefects": [
-    "POSITIVE_D3_RUNTIME_NOT_RUN",
-    "CURRENT_TARGETED_SOURCE_REPAIR_CI_PENDING"
+    "POSITIVE_D3_RUNTIME_NOT_RUN"
   ],
   "actionsRunIds": [
     49097471732,
@@ -34,7 +33,8 @@
     49330429570,
     49333858921,
     49370121628,
-    49385711483
+    49385711483,
+    49389957066
   ],
   "evidencePaths": [
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
@@ -45,7 +45,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-14T20:51:18.870007+00:00",
+  "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -69,16 +69,16 @@
   },
   "stageDTechnicalEvidence": {
     "scope": "previous tested SHA, aggregate not per-lesson final result",
-    "runId": 49385711483,
-    "candidateSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
-    "compiledGrade11Passed": 1984,
-    "compiledGrade11Total": 1984,
-    "sharedRegressionPassed": 15211,
-    "sharedRegressionTotal": 15211,
+    "runId": 49389957066,
+    "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+    "compiledGrade11Passed": 1985,
+    "compiledGrade11Total": 1985,
+    "sharedRegressionPassed": 15212,
+    "sharedRegressionTotal": 15212,
     "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
     "sourceGate": "FAIL"
   },
-  "timestampNote": "Previous tested SHA recorded; current targeted source repairs and source audit awaiting CI.",
+  "timestampNote": "Prior source corrections compiled successfully; positive runtime still pending.",
   "stageDSubstantiveDerivationRepair": {
     "lessonOrdinal": 1,
     "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01",
@@ -96,13 +96,15 @@
     "verifiedByRunId": 49385711483,
     "verifiedOnSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259"
   },
-  "semanticParityBasis": "Independent static source-to-original-counterpart review for 112 registered obligations; current targeted content corrections not yet compiled; runtime and human/rights verification remain open.",
+  "semanticParityBasis": "Independent static source review 112/112; candidate source repair compiled shards passed on exact SHA. Positive D.3 and remaining acceptance checks not run.",
   "stageDIndependentSourceReview": {
     "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
     "staticEquivalentCount": 112,
     "sourceElementCount": 112,
     "staticSemanticParityPercent": 100.0,
     "runtime": "NOT_RUN",
-    "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579"
+    "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
+    "verifiedByRunId": 49389957066,
+    "verifiedOnSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d"
   }
 }

@@ -1723,9 +1723,8 @@
       "prompt": "هل رمي عملة عادلة ومكعب مستقل حدثان مستقلان؟",
       "answer": "نعم",
       "steps": [
-        "نرمز لنتيجة العملة بحدث A ولنتيجة المكعب بحدث B.",
-        "في تجربة مستقلة، معرفة A لا تغير احتمال B؛ مثلاً P(B)=1/6=P(B",
-        "A).",
+        "نرمز لنتيجة محددة للعملة بحدث A ولنتيجة وجه محدد للمكعب بحدث B.",
+        "في تجربة مستقلة، معرفة A لا تغير احتمال B؛ مثلاً P(B|A)=P(B)=1/6.",
         "إذن P(A∩B)=P(A)P(B)، والحدثان مستقلان."
       ],
       "printedParts": [],
@@ -3294,7 +3293,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "5c826395bfa2a8760eecc06c4b132195b2d4912cc71d0f7a789f2421c0ee6960",
+  "canonicalBodySha256": "3c92e4461b85f0273330d5bbbde15788dae1a8c7483eaa0b313fefb4a7180773",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [

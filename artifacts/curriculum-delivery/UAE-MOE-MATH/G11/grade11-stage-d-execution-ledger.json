@@ -8,13 +8,13 @@
     "lessons": 130,
     "units": 19
   },
-  "candidateSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
+  "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
   "testedRefKind": "branch",
   "mainSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-14T20:51:18.870007+00:00",
+  "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -213,7 +213,8 @@
     49335483918,
     49369443828,
     49370121628,
-    49385711483
+    49385711483,
+    49389957066
   ],
   "lessons": [
     {
@@ -230,7 +231,7 @@
       "sourceElementCount": 112,
       "verifiedEquivalentCount": 112,
       "semanticParity": 100.0,
-      "candidateSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
+      "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
       "sourceDenominatorRecordedVerified": true,
       "unitTests": "NOT_RUN",
       "mathVerifier": "NOT_RUN",
@@ -243,8 +244,7 @@
       "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
-        "POSITIVE_D3_RUNTIME_NOT_RUN",
-        "CURRENT_TARGETED_SOURCE_REPAIR_CI_PENDING"
+        "POSITIVE_D3_RUNTIME_NOT_RUN"
       ],
       "actionsRunIds": [
         49097471732,
@@ -252,7 +252,8 @@
         49330429570,
         49333858921,
         49370121628,
-        49385711483
+        49385711483,
+        49389957066
       ],
       "evidencePaths": [
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
@@ -261,20 +262,22 @@
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
       ],
       "dStatus": "D_RUNNING",
-      "updatedAtUtc": "2026-12-14T20:51:18.870007+00:00",
+      "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
       "stageDSubstantiveDerivationRepair": {
         "status": "STATIC_REPAIR_VERIFIED_CI_PENDING",
         "changedExampleCount": 34,
         "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
       },
-      "semanticParityBasis": "Independent static source-to-original-counterpart review for 112 registered obligations; current targeted content corrections not yet compiled; runtime and human/rights verification remain open.",
+      "semanticParityBasis": "Independent static source review 112/112; candidate source repair compiled shards passed on exact SHA. Positive D.3 and remaining acceptance checks not run.",
       "stageDIndependentSourceReview": {
         "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
         "staticEquivalentCount": 112,
         "sourceElementCount": 112,
         "staticSemanticParityPercent": 100.0,
         "runtime": "NOT_RUN",
-        "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579"
+        "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
+        "verifiedByRunId": 49389957066,
+        "verifiedOnSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d"
       }
     },
     {
@@ -2046,14 +2049,23 @@
       "humanReviewStatus": "NOT_VERIFIED",
       "openDefects": [
         "SOURCE_HANDOFF: denominator not verified",
-        "RICH_V2: 9 worked examples have fewer than 3 explicit steps"
+        "RICH_V2: 9 worked examples have fewer than 3 explicit steps",
+        "RICH_V2: mathematical delimiter fragmentation repaired; targeted test pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-050-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-050-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
       ],
       "dStatus": "D_PENDING_A_C_EVIDENCE",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
+      "stageDNotationFragmentRepair": {
+        "baselineSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+        "changedExamples": 1,
+        "newCanonicalBodySha256": "18e0f586b4fb466974cab049a8de8748c4b3275a80574e98ffd6ded9e227f88a",
+        "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:03",
@@ -3230,14 +3242,23 @@
       "openDefects": [
         "SOURCE_HANDOFF: denominator not verified",
         "SOURCE_HANDOFF: edition unknown",
-        "RICH_V2: 37 explicit conic geometry derivations synchronized; runtime impact retest required"
+        "RICH_V2: 37 explicit conic geometry derivations synchronized; runtime impact retest required",
+        "RICH_V2: mathematical delimiter fragmentation repaired; targeted test pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-082-stage-a-c-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-082-stage-a-c-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
       ],
       "dStatus": "D_PENDING_A_C_EVIDENCE",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
+      "stageDNotationFragmentRepair": {
+        "baselineSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+        "changedExamples": 1,
+        "newCanonicalBodySha256": "34675ccbded8857ff6eff87a814db555cc8cc64baf0d158ae316f43102a17cc0",
+        "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:02",
@@ -4038,15 +4059,24 @@
       "openDefects": [
         "SOURCE_HANDOFF: denominator not verified",
         "SOURCE_HANDOFF: edition unknown",
-        "RICH_V2: 121 explicit mathematical derivations synchronized; runtime impact retest required"
+        "RICH_V2: 121 explicit mathematical derivations synchronized; runtime impact retest required",
+        "RICH_V2: mathematical delimiter fragmentation repaired; targeted test pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-103-stage-a-c-checkpoint.json",
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-103-stage-d-substantive-derivation-repair.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-103-stage-d-substantive-derivation-repair.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
       ],
       "dStatus": "D_PENDING_A_C_EVIDENCE",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
+      "stageDNotationFragmentRepair": {
+        "baselineSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+        "changedExamples": 1,
+        "newCanonicalBodySha256": "7a938cabaf8112cef265d593bb3b9a4254d478052ec7b9b3132a97b0b303b283",
+        "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:04",
@@ -4116,15 +4146,24 @@
       "openDefects": [
         "SOURCE_HANDOFF: denominator not verified",
         "SOURCE_HANDOFF: edition unknown",
-        "RICH_V2: 65 explicit mathematical derivations synchronized; runtime impact retest required"
+        "RICH_V2: 65 explicit mathematical derivations synchronized; runtime impact retest required",
+        "RICH_V2: mathematical delimiter fragmentation repaired; targeted test pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-105-stage-a-c-checkpoint.json",
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-105-stage-d-substantive-derivation-repair.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-105-stage-d-substantive-derivation-repair.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
       ],
       "dStatus": "D_PENDING_A_C_EVIDENCE",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
+      "stageDNotationFragmentRepair": {
+        "baselineSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+        "changedExamples": 14,
+        "newCanonicalBodySha256": "7f0f03dc9186ccb9529fbc1a1949b88f797454cd44e5ca40d4551bd85a8274d2",
+        "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:06",
@@ -4155,15 +4194,24 @@
       "openDefects": [
         "SOURCE_HANDOFF: denominator not verified",
         "SOURCE_HANDOFF: edition unknown",
-        "RICH_V2: 99 explicit mathematical derivations synchronized; runtime impact retest required"
+        "RICH_V2: 99 explicit mathematical derivations synchronized; runtime impact retest required",
+        "RICH_V2: mathematical delimiter fragmentation repaired; targeted test pending"
       ],
       "actionsRunIds": [],
       "evidencePaths": [
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-106-stage-a-c-checkpoint.json",
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-106-stage-d-substantive-derivation-repair.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-106-stage-d-substantive-derivation-repair.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
       ],
       "dStatus": "D_PENDING_A_C_EVIDENCE",
-      "updatedAtUtc": "2026-12-06T16:18:46.529Z"
+      "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
+      "stageDNotationFragmentRepair": {
+        "baselineSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+        "changedExamples": 1,
+        "newCanonicalBodySha256": "3c92e4461b85f0273330d5bbbde15788dae1a8c7483eaa0b313fefb4a7180773",
+        "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:07",
@@ -5700,6 +5748,30 @@
         151996073247,
         151996073305
       ]
+    },
+    {
+      "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+      "runId": 49389957066,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1985,
+        "failed": 0,
+        "total": 1985
+      },
+      "relatedRegressions": {
+        "passed": 15212,
+        "failed": 0,
+        "total": 15212
+      },
+      "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        152011158270,
+        152011158416,
+        152011158502
+      ]
     }
   ],
   "latestRepair": {
@@ -5915,8 +5987,25 @@
     "staticEquivalentCount": 112,
     "sourceElementCount": 112,
     "staticSemanticParityPercent": 100.0,
-    "status": "STATIC_SOURCE_REVIEW_COMPLETE_CURRENT_PATCH_CI_PENDING",
+    "status": "COMPILED_SHARDS_PASS_ON_PREVIOUS_REPAIR_SHA",
     "runtime": "NOT_RUN",
-    "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579"
+    "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
+    "verifiedByRunId": 49389957066,
+    "verifiedOnSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d"
+  },
+  "latestBatchNotationRepair": {
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json",
+    "affectedContentLessons": [
+      50,
+      82,
+      103,
+      105,
+      106
+    ],
+    "changedExamples": 18,
+    "sourceEditionMetadataLessons": 19,
+    "correctedEditionFields": 4651,
+    "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
+    "previousTestedSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d"
   }
 }

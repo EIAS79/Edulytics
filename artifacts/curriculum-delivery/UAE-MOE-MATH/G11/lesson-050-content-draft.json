@@ -2720,11 +2720,9 @@
       "prompt": "اشتق قانون المسافة بين نقطتين في الفضاء من فيثاغورس.",
       "answer": "d²=(Δx)²+(Δy)²+(Δz)².",
       "steps": [
-        "إسقاط القطعة على المستوى xy يعطي مثلثًا قائمًا ساقاه Δx وΔy؛ مربع طول الإسقاط (Δx)²+(Δy)².",
-        "القطعة الأصلية وتر مثلث قائم ساقاه طول الإسقاط و",
-        "Δz",
-        ".",
-        "بتطبيق فيثاغورس مرة ثانية نحصل على d²=(Δx)²+(Δy)²+(Δz)²."
+        "أسقط القطعة على المستوى xy؛ طول ساقي المثلث القائم هما |Δx| و|Δy|، ومنه d₁²=(Δx)²+(Δy)².",
+        "القطعة الأصلية وتر مثلث قائم ساقاه d₁ و|Δz|؛ بتطبيق فيثاغورس نحصل على d²=d₁²+(Δz)².",
+        "بالتعويض عن d₁²: d²=(Δx)²+(Δy)²+(Δz)²."
       ],
       "printedParts": [],
       "teacherReview": true,
@@ -5029,7 +5027,7 @@
     "No CI, production routing, publication, deployment or merge performed."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l02-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "ab24b5cc694cae4d219c5be6e7a6bb93bc72e3d9afc996685f69b8d55b9a14d9",
+  "canonicalBodySha256": "18e0f586b4fb466974cab049a8de8748c4b3275a80574e98ffd6ded9e227f88a",
   "targetedBatchTestResult": {
     "status": "TARGETED_TESTS_PASSED",
     "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
