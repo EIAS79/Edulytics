@@ -134,7 +134,7 @@ jobs:
           set -euo pipefail
           python3 -m py_compile tools/curriculum/uae_g11_stage_d_runtime.py
           dotnet publish src/Edulytics.Web/Edulytics.Web.csproj -c Release --no-build --no-restore -o /tmp/g11-web-publish
-          dotnet ef database update --project src/Edulytics.Data/Edulytics.Data.csproj --startup-project src/Edulytics.Web/Edulytics.Web.csproj --context EdulyticsDbContext -c Release --no-build
+          dotnet ef database update --project src/Edulytics.Data/Edulytics.Data.csproj --startup-project src/Edulytics.Web/Edulytics.Web.csproj --context EdulyticsDbContext --configuration Release --no-build
           dotnet run --project tools/Edulytics.CleanSeed/Edulytics.CleanSeed.csproj -c Release --no-build --no-restore
           export Edulytics__MeetingDemo__Password="$(openssl rand -hex 24)Aa1!"
           echo "::add-mask::$Edulytics__MeetingDemo__Password"

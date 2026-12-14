@@ -110,3 +110,11 @@ Pinned authoring baseline: d9868e843edf805c0d061e42d41b385bf36b8949
 - D.4 recovery continuation: 214 explicit mathematical derivations synchronized for G11 ordinals 127, 128. Patches 739929bc6d3525037b550e65aaa8e7d709165473, a39093267a1b96c3d27fa1769ab8b2a10363c183; source counts unchanged; runtime NOT_RUN; no acceptance or release.
 
 - D.4 recovery continuation: 87 explicit mathematical derivations synchronized for G11 ordinals 129, 130. Patches 815d97dd67ca671f80d16e2520bccdfebe0e8015, 9c87f9006baf2db61e892452a6e87bfd1a952458; source counts unchanged; runtime NOT_RUN; no acceptance or release.
+
+
+## Stage D continuation — 2026-12-14
+
+- Actual CI 49097471732 on e91768587d612ab0f7b4c9c9c4fda0b3ed8dd478: structural/build PASS; 1,975/1,975 G11 and 15,202/15,202 regression PASS, zero failures/skips; source gate FAIL.
+- Actual CI 49329354175 on eaa75d7cb1a1f9355cbe1b59e1e25877dcc57b01: same math/regression pass counts; D.3 diagnostic stopped before DB migration with EF Debug deps.json missing (exit 129). Corrected EF CLI configuration option to --configuration Release, reusing Release build. No source gate or release condition changed.
+- G11-001: primary T2 PDF18–23 directly reopened; SHA matched inventory, 67 numbered questions and 77 numbered/subpart obligations confirmed. 12 original source expression mode mappings clarified, with native worked examples supporting rather than falsely represented as exact task-shaped counterparts. Q42a–d primary pointers corrected to the existing multi-representation activity and teacher rubric. No new or duplicated content, denominator change, independent 100% source claim, or D_VERIFIED. G1 preview is unreadable in the returned rendered images; no new full independent G1 content verification claimed.
+- First D acceptance cursor remains G11-001; 0 D_VERIFIED. Owner academic approval unchanged. D.3 positive runtime, Practice, assessment, teacher-led and all remaining plan requirements remain open. No production writes, merge or deployment.
