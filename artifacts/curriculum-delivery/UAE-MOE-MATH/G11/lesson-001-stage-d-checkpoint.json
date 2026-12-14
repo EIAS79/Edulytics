@@ -12,7 +12,7 @@
   "sourceElementCount": 112,
   "verifiedEquivalentCount": null,
   "semanticParity": "UNKNOWN",
-  "candidateSha": "633ee64c33c459142bb75d60fe21bb44a038117a",
+  "candidateSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
   "sourceDenominatorRecordedVerified": true,
   "unitTests": "NOT_RUN",
   "mathVerifier": "NOT_RUN",
@@ -32,16 +32,18 @@
     49097471732,
     49329354175,
     49330429570,
-    49333858921
+    49333858921,
+    49370121628
   ],
   "evidencePaths": [
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-source-elements.json",
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-source-evidence.md",
-    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-evidence-index.md"
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-evidence-index.md",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-14T16:26:08Z",
+  "updatedAtUtc": "2026-12-14T20:30:24.346953+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -65,14 +67,29 @@
   },
   "stageDTechnicalEvidence": {
     "scope": "previous tested SHA, aggregate not per-lesson final result",
-    "runId": 49333858921,
-    "compiledGrade11Passed": 1980,
-    "compiledGrade11Total": 1980,
-    "sharedRegressionPassed": 15207,
-    "sharedRegressionTotal": 15207,
+    "runId": 49370121628,
+    "candidateSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
+    "compiledGrade11Passed": 1984,
+    "compiledGrade11Total": 1984,
+    "sharedRegressionPassed": 15211,
+    "sharedRegressionTotal": 15211,
     "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
-    "sourceGate": "FAIL",
-    "visualAlignmentAndPracticeFallbackTests": "PASS"
+    "sourceGate": "FAIL"
   },
-  "timestampNote": "Latest completed CI evidence time; current patch is untested."
+  "timestampNote": "Previous tested SHA recorded; current G11-001 derivation repair not yet executed in CI.",
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 1,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01",
+    "baselineSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
+    "status": "STATIC_REPAIR_VERIFIED_CI_PENDING",
+    "capturedAtUtc": "2026-12-14T20:30:24.346953+00:00",
+    "changedExampleCount": 34,
+    "arithmeticOrSymbolicChecks": 34,
+    "sourceDenominatorChanged": false,
+    "previousCanonicalBodySha256": "2ad43f6fea265a06b83d44039e336b848156c05adb7ffa3f13084361dae52eb1",
+    "newCanonicalBodySha256": "7f52993be8eda805dd06390cc55d6679488fea6a3e88931f8c7953be986fda0d",
+    "otherCanonicalLessonsUnchanged": 129,
+    "promptsAnswersAndChecksUnchanged": true,
+    "scope": "Expand actual derivations in 34 original two-step examples; do not use repeated check statements as solution steps. No source parity, runtime, or release claim."
+  }
 }

@@ -8,13 +8,13 @@
     "lessons": 130,
     "units": 19
   },
-  "candidateSha": "633ee64c33c459142bb75d60fe21bb44a038117a",
+  "candidateSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
   "testedRefKind": "branch",
   "mainSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-14T19:13:18.1562002Z",
+  "updatedAtUtc": "2026-12-14T20:30:24.346953+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -211,7 +211,8 @@
     49330429570,
     49333858921,
     49335483918,
-    49369443828
+    49369443828,
+    49370121628
   ],
   "lessons": [
     {
@@ -228,7 +229,7 @@
       "sourceElementCount": 112,
       "verifiedEquivalentCount": null,
       "semanticParity": "UNKNOWN",
-      "candidateSha": "633ee64c33c459142bb75d60fe21bb44a038117a",
+      "candidateSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
       "sourceDenominatorRecordedVerified": true,
       "unitTests": "NOT_RUN",
       "mathVerifier": "NOT_RUN",
@@ -248,14 +249,21 @@
         49097471732,
         49329354175,
         49330429570,
-        49333858921
+        49333858921,
+        49370121628
       ],
       "evidencePaths": [
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
-        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-checkpoint.json"
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-checkpoint.json",
+        "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
       ],
       "dStatus": "D_RUNNING",
-      "updatedAtUtc": "2026-12-14T16:26:08Z"
+      "updatedAtUtc": "2026-12-14T20:30:24.346953+00:00",
+      "stageDSubstantiveDerivationRepair": {
+        "status": "STATIC_REPAIR_VERIFIED_CI_PENDING",
+        "changedExampleCount": 34,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
@@ -5632,6 +5640,30 @@
         151937971323,
         151937971563
       ]
+    },
+    {
+      "candidateSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
+      "runId": 49370121628,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1984,
+        "failed": 0,
+        "total": 1984
+      },
+      "relatedRegressions": {
+        "passed": 15211,
+        "failed": 0,
+        "total": 15211
+      },
+      "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        151940372327,
+        151940373026,
+        151940373490
+      ]
     }
   ],
   "latestRepair": {
@@ -5818,8 +5850,26 @@
     "familyReferences": 1705,
     "unmappedFamilyReferences": 0,
     "staticRegistryCheck": "PASS",
-    "compiled": "NOT_RUN_BUILD_FAILED",
+    "compiled": "PASS",
     "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-family-binding-reconciliation.json",
-    "next": "Retest after xUnit2031 correction; no primary, readiness, source denominator or release status changed."
+    "next": "Positive D.3 and source gate remain open; no production readiness changed.",
+    "verifiedByRunId": 49370121628,
+    "verifiedOnSha": "231c6e56e3e6f114ba562e833c3610f5ff044171"
+  },
+  "g11_001SubstantiveDerivationRepair": {
+    "lessonOrdinal": 1,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01",
+    "baselineSha": "231c6e56e3e6f114ba562e833c3610f5ff044171",
+    "status": "STATIC_REPAIR_VERIFIED_CI_PENDING",
+    "capturedAtUtc": "2026-12-14T20:30:24.346953+00:00",
+    "changedExampleCount": 34,
+    "arithmeticOrSymbolicChecks": 34,
+    "sourceDenominatorChanged": false,
+    "previousCanonicalBodySha256": "2ad43f6fea265a06b83d44039e336b848156c05adb7ffa3f13084361dae52eb1",
+    "newCanonicalBodySha256": "7f52993be8eda805dd06390cc55d6679488fea6a3e88931f8c7953be986fda0d",
+    "otherCanonicalLessonsUnchanged": 129,
+    "promptsAnswersAndChecksUnchanged": true,
+    "scope": "Expand actual derivations in 34 original two-step examples; do not use repeated check statements as solution steps. No source parity, runtime, or release claim.",
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json"
   }
 }
