@@ -40,7 +40,7 @@ def digest(data):
         separators=(",",":")).encode("utf-8")).hexdigest()
 
 
-def transform(data, books):
+def transform(data, books, link_missing=True):
     out = copy.deepcopy(data)
     counts, unresolved = Counter(), Counter()
 
@@ -51,8 +51,35 @@ def transform(data, books):
         return (b in TERMS and b in books and h == books[b]["sha256"]
                 and type(pg) is int and 1 <= pg <= books[b]["pdfPages"])
 
+    known = set()
+    def collect(obj):
+        if isinstance(obj, dict):
+            if exact(obj):
+                known.add((obj["book"],obj["physicalPage"]))
+            for value in obj.values():
+                collect(value)
+        elif isinstance(obj, list):
+            for value in obj:
+                collect(value)
+    collect(data)
+    spans = data.get("sourceBodyPages",[])
+    if isinstance(spans,list):
+        for span in spans:
+            b=span.get("book")
+            if b not in TERMS or span.get("sha256") != books[b]["sha256"]:
+                continue
+            start,count=span.get("start"),span.get("count")
+            pages=list(range(start,start+count)) if type(start) is int and type(count) is int else []
+            pages+=span.get("related",[])+span.get("relatedUnitReviewPagesInspected",[])
+            known.update((b,pg) for pg in pages if type(pg) is int and 1<=pg<=books[b]["pdfPages"])
+
     def walk(obj):
         if isinstance(obj, dict):
+            if link_missing and obj.get("book") in TERMS and (obj["book"],obj.get("physicalPage")) in known:
+                if not obj.get("sourcePdfSha256") and not obj.get("sha256"):
+                    b=obj["book"]
+                    obj["sourcePdfSha256"]=books[b]["sha256"]
+                    counts["hash:"+b]+=1
             if obj.get("sourceTerm") == "NOT_STATED_IN_INVENTORY":
                 loc = obj.get("sourceLocation")
                 if isinstance(loc, dict) and exact(loc):
@@ -106,8 +133,9 @@ def main():
         total.update(counts)
         unresolved.update(remains)
         if args.apply:
-            assert read_current(path) == old, "Unexpected input changes: "+str(path)
-            if new != old:
+            current=read_current(path)
+            assert current == old or current == transform(old,books,link_missing=False)[0] or current == new, "Unexpected input changes: "+str(path)
+            if new != current:
                 write(path,new)
         else:
             assert read_current(path) == new, "Metadata scope or values drift: "+str(path)
@@ -116,8 +144,9 @@ def main():
                 "oldSemanticJsonSha256":digest(old),"newSemanticJsonSha256":digest(new),
                 "changes":dict(sorted(counts.items()))})
     if args.apply:
-        assert read_current(INVENTORY) == old_inventory
-        write(INVENTORY,inventory)
+        assert read_current(INVENTORY) in (old_inventory,inventory)
+        if read_current(INVENTORY) != inventory:
+            write(INVENTORY,inventory)
     else:
         assert read_current(INVENTORY) == inventory
     evidence = {"schemaVersion":1,"baseSha":BASE,"scope":"D1_D4_SOURCE_TERM_METADATA_ONLY",
@@ -125,6 +154,7 @@ def main():
         "termByBook":TERMS,"inventoryOldSemanticJsonSha256":digest(old_inventory),
         "inventoryNewSemanticJsonSha256":digest(inventory),
         "sourceSnapshotId":inventory["sourceSnapshotId"],"affectedLessons":len(docs),
+        "linkedMissingHashes":sum(v for k,v in total.items() if k.startswith("hash:")),
         "changedRowTerms":sum(v for k,v in total.items() if k.startswith("row:")),
         "addedLocatorTerms":sum(v for k,v in total.items() if k.startswith("locator:")),
         "changeCounts":dict(sorted(total.items())),
@@ -133,6 +163,8 @@ def main():
         "unverifiedSupplementaryPhysicalTerms":["G4","G5","G6"],
         "sourceDenominatorChanged":False,"semanticParityChanged":False,
         "runtimeOrReleaseAcceptance":False,"lessons":docs}
+    assert evidence["linkedMissingHashes"] == 51, evidence["changeCounts"]
+    assert not any(k.startswith("unproven_locator:") for k in unresolved), unresolved
     if args.apply:
         write(REPORT,evidence)
     else:

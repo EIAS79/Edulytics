@@ -18,19 +18,24 @@
   "inventoryOldSemanticJsonSha256": "c8563607b240b295d933498a05133272d37c187157e6004b7cdf923efea2cad3",
   "inventoryNewSemanticJsonSha256": "d208397275f47afb7e0e60337ac97023b4bdf0fcdcd9d88d86cb84905086c40f",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
-  "affectedLessons": 87,
+  "affectedLessons": 88,
+  "linkedMissingHashes": 51,
   "changedRowTerms": 25548,
-  "addedLocatorTerms": 29668,
+  "addedLocatorTerms": 29719,
   "changeCounts": {
+    "hash:M1": 8,
+    "hash:M4": 8,
+    "hash:T1": 26,
+    "hash:T2": 9,
     "locator:G1": 339,
     "locator:G2": 2143,
     "locator:G3": 4341,
-    "locator:M1": 4443,
+    "locator:M1": 4451,
     "locator:M2": 6986,
     "locator:M3": 2903,
-    "locator:M4": 4443,
-    "locator:T1": 3731,
-    "locator:T2": 339,
+    "locator:M4": 4451,
+    "locator:T1": 3757,
+    "locator:T2": 348,
     "row:G2": 1664,
     "row:G3": 4203,
     "row:M1": 3584,
@@ -42,11 +47,7 @@
   "unresolved": {
     "row:G4": 1205,
     "row:G5": 1995,
-    "row:G6": 965,
-    "unproven_locator:M1": 8,
-    "unproven_locator:M4": 8,
-    "unproven_locator:T1": 26,
-    "unproven_locator:T2": 9
+    "row:G6": 965
   },
   "unchangedSourceEditionUnknown": "M2",
   "unverifiedSupplementaryPhysicalTerms": [
@@ -58,6 +59,16 @@
   "semanticParityChanged": false,
   "runtimeOrReleaseAcceptance": false,
   "lessons": [
+    {
+      "lessonOrdinal": 1,
+      "path": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-source-elements.json",
+      "oldSemanticJsonSha256": "03fa49685e5290673752129544ea5b048523dde332b58570d0c93e1c6a877f72",
+      "newSemanticJsonSha256": "bed0d6d53c993ee1c8592a78f390f7da359d7988f016272cd4ce11dd8ea97d63",
+      "changes": {
+        "hash:T2": 9,
+        "locator:T2": 9
+      }
+    },
     {
       "lessonOrdinal": 8,
       "path": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-008-source-elements.json",
@@ -102,37 +113,42 @@
       "lessonOrdinal": 48,
       "path": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-048-source-elements.json",
       "oldSemanticJsonSha256": "aea0d5be2d38d0921265cceaf56c924bf1877f8eae2cf901f0e14863b1ff84c8",
-      "newSemanticJsonSha256": "2933e8b7fcba89306bc42d8f2e77fcb005f04a8289cf7c472b91e4c462eb3a52",
+      "newSemanticJsonSha256": "4f1b56e7c774247c4c1510dc7716501f01f7c8f67bdc6f23879f392cda5d0868",
       "changes": {
-        "locator:M1": 220,
-        "locator:M4": 220
+        "hash:M1": 8,
+        "hash:M4": 8,
+        "locator:M1": 228,
+        "locator:M4": 228
       }
     },
     {
       "lessonOrdinal": 49,
       "path": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-049-source-elements.json",
       "oldSemanticJsonSha256": "da537d55141cbab7075d6bc38c52d36485802daa5e1244628c533c40a16b3fd8",
-      "newSemanticJsonSha256": "85af6b40e5208cb53c14c7a1a29c284e3da2350980fe31fcafdbc419ffa0e9c7",
+      "newSemanticJsonSha256": "0391658d8e4ef4092a23306babac5f28a729daa0f1eb9c8e9bb1bb858903c445",
       "changes": {
-        "locator:T1": 201
+        "hash:T1": 5,
+        "locator:T1": 206
       }
     },
     {
       "lessonOrdinal": 50,
       "path": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-050-source-elements.json",
       "oldSemanticJsonSha256": "34910bdc41be91d455c62756752c6fb1e51781017631936b1f8a1f7ed94f6007",
-      "newSemanticJsonSha256": "2f66021579e742ea801c1f302f8395df3a6ce186f2c87c56fb24f4d00429e58b",
+      "newSemanticJsonSha256": "2618dee45340f489e06eef5bae891fa269ded9b035060884cf01c2c121498452",
       "changes": {
-        "locator:T1": 289
+        "hash:T1": 9,
+        "locator:T1": 298
       }
     },
     {
       "lessonOrdinal": 51,
       "path": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-051-source-elements.json",
       "oldSemanticJsonSha256": "31dc930552191fa52ed3502b4c8e22b451680c338c0c4937d57ab2a83b158f2d",
-      "newSemanticJsonSha256": "7302ad26d1659ccf78bc3ce98ea8c332efeaa9c4d91943bf7aebc5b9bc491320",
+      "newSemanticJsonSha256": "f5ec488807a122c81705e6e46181bd0ebfcad756bd09ede87a20effc69d3d782",
       "changes": {
-        "locator:T1": 178
+        "hash:T1": 12,
+        "locator:T1": 190
       }
     },
     {
