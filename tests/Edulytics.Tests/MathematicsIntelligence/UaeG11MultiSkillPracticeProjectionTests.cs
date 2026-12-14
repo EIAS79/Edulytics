@@ -69,4 +69,46 @@ public sealed class UaeG11MultiSkillPracticeProjectionTests
         item.GenerationParametersJson = metadata.ToJsonString();
         Assert.False(Stage18SkillContractPracticeEngine.VerifyPersistedItem(contract, item));
     }
+
+    [Fact]
+    public void AllG11AllowedFamilySkillsAreExplicitlyDeclaredWithoutPublishing()
+    {
+        var assembly = typeof(LessonPracticeContract).Assembly;
+        static JsonDocument Read(Assembly assembly, string suffix)
+        {
+            var name = Assert.Single(assembly.GetManifestResourceNames().Where(n =>
+                n.EndsWith(suffix, StringComparison.Ordinal)));
+            using var stream = assembly.GetManifestResourceStream(name)!;
+            return JsonDocument.Parse(stream);
+        }
+        using var mappings = Read(assembly, "lesson-skill-mappings.v1.json");
+        using var families = Read(assembly, "question-family-registry.v1.json");
+        using var skills = Read(assembly, "skill-registry.v1.json");
+        var byFamily = families.RootElement.GetProperty("families").EnumerateArray()
+            .ToDictionary(f => f.GetProperty("id").GetString()!, StringComparer.Ordinal);
+        var registeredSkills = skills.RootElement.GetProperty("skills").EnumerateArray()
+            .Select(s => s.GetProperty("id").GetString()!).ToHashSet(StringComparer.Ordinal);
+        var rows = mappings.RootElement.GetProperty("mappings").EnumerateArray()
+            .Where(m => m.GetProperty("lessonCode").GetString()!
+                .StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal)).ToArray();
+        Assert.Equal(130, rows.Length);
+        foreach (var row in rows)
+        {
+            var code = row.GetProperty("lessonCode").GetString()!;
+            var declared = row.GetProperty("primarySkills").EnumerateArray()
+                .Select(s => s.GetString()!).ToHashSet(StringComparer.Ordinal);
+            if (row.TryGetProperty("secondarySkills", out var secondary))
+                foreach (var skill in secondary.EnumerateArray())
+                    declared.Add(skill.GetString()!);
+            foreach (var family in row.GetProperty("allowedQuestionFamilies").EnumerateArray())
+            {
+                var id = family.GetString()!;
+                Assert.True(byFamily.TryGetValue(id, out var definition), $"{code}: {id}");
+                var skill = definition.GetProperty("skillId").GetString()!;
+                Assert.Contains(skill, registeredSkills);
+                Assert.True(declared.Contains(skill), $"{code}: {id} -> {skill}");
+                Assert.True(definition.GetProperty("lessonPracticeRouting").GetBoolean());
+            }
+        }
+    }
 }
