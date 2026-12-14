@@ -12,7 +12,7 @@
   "sourceElementCount": 112,
   "verifiedEquivalentCount": null,
   "semanticParity": "UNKNOWN",
-  "candidateSha": "65366f9ba6f27209dc0e285d21ec49aeca716174",
+  "candidateSha": "633ee64c33c459142bb75d60fe21bb44a038117a",
   "sourceDenominatorRecordedVerified": true,
   "unitTests": "NOT_RUN",
   "mathVerifier": "NOT_RUN",
@@ -26,14 +26,13 @@
   "humanReviewStatus": "NOT_VERIFIED",
   "openDefects": [
     "POSITIVE_D3_RUNTIME_NOT_RUN",
-    "INDEPENDENT_SOURCE_SEMANTIC_PARITY_NOT_COMPLETE",
-    "Q42_VISUAL_PATCH_PENDING_CI",
-    "G11_PRACTICE_SCOPE_GUARD_PATCH_PENDING_CI"
+    "INDEPENDENT_SOURCE_SEMANTIC_PARITY_NOT_COMPLETE"
   ],
   "actionsRunIds": [
     49097471732,
     49329354175,
-    49330429570
+    49330429570,
+    49333858921
   ],
   "evidencePaths": [
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
@@ -42,7 +41,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-evidence-index.md"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-14T16:12:48Z",
+  "updatedAtUtc": "2026-12-14T16:26:08Z",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -65,14 +64,15 @@
     "visualDefect": "Q42 activity versus prior E22 equal-volume diagram mismatch corrected; new test pending"
   },
   "stageDTechnicalEvidence": {
-    "scope": "previous tested SHA; aggregate not per-lesson result",
-    "runId": 49330429570,
-    "compiledGrade11Passed": 1975,
-    "compiledGrade11Total": 1975,
-    "sharedRegressionPassed": 15202,
-    "sharedRegressionTotal": 15202,
+    "scope": "previous tested SHA, aggregate not per-lesson final result",
+    "runId": 49333858921,
+    "compiledGrade11Passed": 1980,
+    "compiledGrade11Total": 1980,
+    "sharedRegressionPassed": 15207,
+    "sharedRegressionTotal": 15207,
     "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
-    "sourceGate": "FAIL"
+    "sourceGate": "FAIL",
+    "visualAlignmentAndPracticeFallbackTests": "PASS"
   },
   "timestampNote": "Latest completed CI evidence time; current patch is untested."
 }
