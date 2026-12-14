@@ -45,7 +45,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-14T21:18:18.963267+00:00",
+  "updatedAtUtc": "2026-12-14T22:56:42.062604+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -106,5 +106,107 @@
     "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
     "verifiedByRunId": 49389957066,
     "verifiedOnSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d"
+  },
+  "latestTargetedDiagnosticEvidence": {
+    "recordedAtUtc": "2026-12-14T22:56:42.062604+00:00",
+    "targetedBranch": "feat/uae-g11-stage-d-targeted",
+    "latestTestedTargetedSha": "89bc66450857542f7ddbf5d9e2590f8f2908d37c",
+    "releaseCandidateShaUnchanged": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+    "runs": [
+      {
+        "runId": 49411151644,
+        "jobId": 152086484020,
+        "sha": "65f765097c73c27769f12a6bf8d4db3b79fdd5e8",
+        "mode": "DERIVED_TEST_FIXTURE_ONLY",
+        "status": "FAIL",
+        "artifactId": 16819250931,
+        "httpsPagesPassed": 130,
+        "browserPassed": 0,
+        "browserTotal": 260,
+        "practiceCorrectPassed": 130,
+        "practiceWrongPassed": 128,
+        "practiceInvalidPassed": 130,
+        "practiceDeclaredCandidateLessons": 130,
+        "fullEligibilityCertified": false,
+        "assessment": "NOT_RUN",
+        "rolesLoginPassed": 4,
+        "foreignStudentDenied": true,
+        "failureNotes": [
+          "G11-002 and G11-022 wrong-answer probe schema unsupported; not proven grader defects",
+          "Browser assertions initially lacked individual failure details; code review identified missing G11 academic RTL routing"
+        ]
+      },
+      {
+        "runId": 49411716635,
+        "jobId": 152088520141,
+        "sha": "cc1137f0ab8d4c1af253ca015531c10e6b4b3cea",
+        "mode": "METADATA_ONLY",
+        "status": "PASS"
+      },
+      {
+        "runId": 49413098782,
+        "jobId": 152093411416,
+        "sha": "971d6c8b22e70da1ee19a369e4d168abbca600e9",
+        "mode": "EXACT_CANDIDATE_AFFECTED_REGRESSION",
+        "status": "PASS",
+        "compiledTestsPassed": 40,
+        "compiledTestsTotal": 40,
+        "probeUnitTestsPassed": 19
+      },
+      {
+        "runId": 49413098782,
+        "jobId": 152093410977,
+        "sha": "971d6c8b22e70da1ee19a369e4d168abbca600e9",
+        "mode": "DERIVED_TEST_FIXTURE_ONLY",
+        "status": "IN_PROGRESS_AT_CHECKPOINT"
+      },
+      {
+        "runId": 49413838705,
+        "jobId": 152096024753,
+        "sha": "89bc66450857542f7ddbf5d9e2590f8f2908d37c",
+        "mode": "METADATA_ONLY",
+        "status": "PASS",
+        "affectedLessons": 88,
+        "linkedMissingHashes": 51,
+        "changedRowTerms": 25548,
+        "addedLocatorTerms": 29719
+      }
+    ],
+    "sourceEvidenceStillMissing": [
+      {
+        "lessonOrdinal": 21,
+        "book": "T2",
+        "physicalPdfPage": 178,
+        "issue": "Q7/Q8 absent or unidentifiable in selected local source; obtain readable source evidence"
+      },
+      {
+        "lessonOrdinal": 50,
+        "book": "T1",
+        "physicalPdfPage": 33,
+        "issue": "Q15-Q18 labels absent/unidentifiable; one unnumbered diagram present; obtain readable source evidence"
+      },
+      {
+        "lessonOrdinal": 82,
+        "book": "M2",
+        "physicalPdfPage": 8,
+        "issue": "Equation bodies absent in exercise groups between Q13 and Q26; obtain readable source evidence"
+      },
+      {
+        "book": "M2",
+        "issue": "Edition not shown in supplied source; do not infer from PDF creation date"
+      },
+      {
+        "books": [
+          "G4",
+          "G5",
+          "G6"
+        ],
+        "issue": "Supplementary chapter-only files have no edition/term cover in inspected initial/final pages. 4165 sourceTerm fields remain unresolved. Do not infer academic year from metadata or copyright."
+      }
+    ],
+    "sourceDenominatorChanged": false,
+    "sourceParityChanged": false,
+    "releaseAcceptance": false,
+    "remaining": "Positive runtime fixture results pending; exact release-candidate final CI, complete independent source denominator/semantic parity, human review and rights evidence remain required. Owner academic approval and publication permission already recorded."
   }
 }
