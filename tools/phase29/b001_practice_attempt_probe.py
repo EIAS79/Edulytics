@@ -224,6 +224,27 @@ def grade8_syntactically_valid_wrong_answer(correct, family=None):
     return grade7_syntactically_valid_wrong_answer(correct, family)
 
 
+def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
+    """Use only the declared answer schema for the G11 negative control."""
+    if family == "uae.g11.unified.u01.l02.number_sets":
+        fields = correct.strip().upper().split(",")
+        if not fields or len(fields) != len(set(fields)) or not set(fields) <= set("NWZQIR") or "R" not in fields:
+            raise ValueError("Invalid G11 set-membership response schema")
+        # A mathematically false, but syntactically permitted membership list.
+        return "I,R" if "I" not in fields else "Q,R"
+    if family == "uae.g11.unified.u03.l06.matrix_linear_combination":
+        payload = json.loads(parameter_json)
+        params = payload.get("parameters", payload)
+        rows, cols, other = (params[k] for k in ("rows", "cols", "other"))
+        if any(type(x) is not int or not 1 <= x <= 4 for x in (rows, cols, other)):
+            raise ValueError("Invalid G11 matrix dimensions")
+        # Both forms are expressly allowed by the actual question prompt.
+        if cols != other:
+            return ",".join(["0"] * (rows * cols))
+        return "\u063a\u064a\u0631 \u0645\u0639\u0631\u0641\u0629"
+    return grade8_syntactically_valid_wrong_answer(correct, family)
+
+
 def syntactically_valid_wrong_answer(correct, family=None):
     """Create a real incorrect Grade 1 submission, preserving its answer
     field/schema; unlike a malformed sentinel, this exercises math grading.
@@ -441,7 +462,9 @@ def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answ
                 return {"status":"SURVEY_REQUIRES_HUMAN_NOT_VALID_WRONG_FIXTURE","family":family}
             # G2 reuses many first-party/shared numeric and category families.
             # Opt-in only: never change existing US or G1 negative controls.
-            if wrong_answer_profile == "uae-g7":
+            if wrong_answer_profile == "uae-g11":
+                answer=grade11_syntactically_valid_wrong_answer(answer,family,parameter_json)
+            elif wrong_answer_profile == "uae-g7":
                 answer=grade7_syntactically_valid_wrong_answer(answer,family)
             elif wrong_answer_profile in ("uae-g8", "uae-g9"):
                 # UAE G9 uses the same mathematically valid categorical
@@ -536,6 +559,16 @@ def summarize(rows):
 if __name__=="__main__":
     import unittest
     class ProbeTests(unittest.TestCase):
+        def test_g11_negative_controls_use_declared_response_domain(self):
+            sets="uae.g11.unified.u01.l02.number_sets"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("N,W,Z,Q,R", sets, "{}"), "I,R")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("I,R", sets, "{}"), "Q,R")
+            matrix="uae.g11.unified.u03.l06.matrix_linear_combination"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("undefined", matrix,
+                '{"parameters":{"rows":2,"cols":2,"other":3}}'), "0,0,0,0")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("1,2,3,4", matrix,
+                '{"parameters":{"rows":2,"cols":2,"other":2}}'), "\u063a\u064a\u0631 \u0645\u0639\u0631\u0641\u0629")
+
         def test_g6_well_formed_wrong_is_numeric_and_g1_does_not_change(self):
             self.assertEqual(grade6_syntactically_valid_wrong_answer("-4"),"7")
             self.assertEqual(syntactically_valid_wrong_answer("7","uae.g2.u01.l01.commutative_add"),"18")

@@ -7,6 +7,13 @@ on:
       - '.github/workflows/uae-g11-stage-d-rehearsal.yml'
       - 'tools/curriculum/uae_g11_stage_d_rehearsal_fixture.py'
       - 'tools/curriculum/uae_g11_stage_d_runtime.py'
+      - 'tools/phase29/b001_practice_attempt_probe.py'
+      - 'src/Edulytics.Services/Assessments/AssessmentBuilderService.cs'
+      - 'tests/Edulytics.Tests/MathematicsIntelligence/UaeG11MultiSkillPracticeProjectionTests.cs'
+      - 'src/Edulytics.Web/Views/Shared/_RichLessonContentV2.cshtml'
+      - 'src/Edulytics.Web/Views/Shared/_StudentLayout.cshtml'
+      - 'src/Edulytics.Web/Views/StudentPortal/Lesson.cshtml'
+      - 'src/Edulytics.Web/wwwroot/css/arabic-rtl.css'
 
 permissions:
   contents: read
@@ -16,6 +23,43 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  exact-candidate-affected-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CI: 'true'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.200'
+      - name: Shared restore and build of exact candidate
+        run: |
+          dotnet restore tests/Edulytics.Tests/Edulytics.Tests.csproj
+          dotnet build tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-restore
+      - name: Affected assessment, lesson scope and shared renderer regressions
+        run: |
+          python3 tools/phase29/b001_practice_attempt_probe.py
+          dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11MultiSkillPracticeProjectionTests|FullyQualifiedName~AssessmentBuilderAcceptanceCorrectiveTests|FullyQualifiedName~AssessmentBuilderGenerationPlannerTests|FullyQualifiedName~Stage19AssessmentBuilderMigrationTests|FullyQualifiedName~ExactLessonPracticeAlignmentTests|FullyQualifiedName~RehearsalLessonGenerationTests" --logger "trx;LogFileName=g11-runtime-d4-regression.trx" --results-directory "${{ runner.temp }}/g11-runtime-d4"
+      - name: Verify tests actually executed
+        run: |
+          python3 - <<'PY'
+          import os,pathlib,xml.etree.ElementTree as ET
+          path=pathlib.Path(os.environ['RUNNER_TEMP'])/'g11-runtime-d4'/'g11-runtime-d4-regression.trx'
+          counters=ET.parse(path).getroot().find('.//{*}Counters').attrib
+          print(counters)
+          assert int(counters['executed'])>0
+          assert int(counters['failed'])==0 and int(counters['passed'])==int(counters['executed'])==int(counters['total'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g11-runtime-d4-regression-${{ github.sha }}
+          path: ${{ runner.temp }}/g11-runtime-d4/*.trx
+          if-no-files-found: warn
   positive-runtime-rehearsal:
     runs-on: ubuntu-24.04
     timeout-minutes: 100

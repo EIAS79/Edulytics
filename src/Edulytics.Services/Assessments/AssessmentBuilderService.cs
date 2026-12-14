@@ -699,6 +699,7 @@ public sealed class AssessmentBuilderService(
                         return null;
                     }
 
+                    var familySkill = ResolveLessonAssessmentSkill(contract, generatedQuestion.Family);
                     var item = new AssessmentItem
                     {
                         Id = Guid.NewGuid(),
@@ -720,7 +721,7 @@ public sealed class AssessmentBuilderService(
                         {
                             lessonId = lesson.Id,
                             lessonCode = lesson.Code,
-                            skillId = contract.SkillId,
+                            skillId = familySkill,
                             skillIds = contract.SkillIds,
                             questionFamily = generatedQuestion.Family,
                             questionVariant = generatedQuestion.VariantId,
@@ -733,7 +734,7 @@ public sealed class AssessmentBuilderService(
                             lessonId = lesson.Id,
                             lessonCode = lesson.Code,
                             unitKey = lesson.UnitKey,
-                            skillContract = contract.SkillId,
+                            skillContract = familySkill,
                             questionVariant = generatedQuestion.VariantId,
                             officialOutcomeCount = outcomeIds.Length,
                             supportingLesson = outcomeIds.Length == 0,
@@ -760,6 +761,14 @@ public sealed class AssessmentBuilderService(
         }
 
         return generated.Count == count ? generated : null;
+    }
+
+    // Assessment and Practice must resolve identical authoritative family-to-skill bindings.
+    internal static string ResolveLessonAssessmentSkill(LessonPracticeContract contract, string family)
+    {
+        if (!contract.AllowedQuestionFamilies.Contains(family, StringComparer.Ordinal))
+            throw new InvalidOperationException("Assessment question family is outside the lesson contract.");
+        return contract.ToLegacyStage18Contract().ResolveSkillForFamily(family);
     }
 
     private static ExactSkillQuestionDifficulty ResolveExactDifficulty(

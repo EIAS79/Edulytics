@@ -4,6 +4,7 @@ using System.Text.Json.Nodes;
 using Edulytics.Core.Enums;
 using Edulytics.Core.Mathematics.Practice;
 using Edulytics.Services.Practice;
+using Edulytics.Services.Assessments;
 
 namespace Edulytics.Tests.MathematicsIntelligence;
 
@@ -68,6 +69,30 @@ public sealed class UaeG11MultiSkillPracticeProjectionTests
         metadata["skillId"] = expectedSkill == Classify ? Inverses : Classify;
         item.GenerationParametersJson = metadata.ToJsonString();
         Assert.False(Stage18SkillContractPracticeEngine.VerifyPersistedItem(contract, item));
+    }
+
+    [Theory]
+    [InlineData(Family1, Classify)]
+    [InlineData(Family2, Inverses)]
+    public void AssessmentResolvesTheGeneratedFamilySkillInsteadOfAlwaysThePrimary(string family, string expected)
+    {
+        var contract = new LessonPracticeContract(Code, Classify, "REAL_NUMBERS", [Family1, Family2],
+            "UAEGrade11UnifiedLocalArabicFirstParty", "READY_VERIFIED", "synthetic-test")
+        {
+            SkillIds = [Classify, Inverses],
+            FamilySkillIds = new Dictionary<string, string> { [Family1] = Classify, [Family2] = Inverses }
+        };
+        Assert.Equal(expected, AssessmentBuilderService.ResolveLessonAssessmentSkill(contract, family));
+        Assert.Throws<InvalidOperationException>(() =>
+            AssessmentBuilderService.ResolveLessonAssessmentSkill(contract, "outside.lesson.contract"));
+    }
+
+    [Fact]
+    public void AssessmentPreservesLegacySingleSkillBinding()
+    {
+        var contract = new LessonPracticeContract(Code, Classify, "REAL_NUMBERS", [Family1],
+            "legacy", "READY_VERIFIED", "synthetic-test");
+        Assert.Equal(Classify, AssessmentBuilderService.ResolveLessonAssessmentSkill(contract, Family1));
     }
 
     [Fact]
