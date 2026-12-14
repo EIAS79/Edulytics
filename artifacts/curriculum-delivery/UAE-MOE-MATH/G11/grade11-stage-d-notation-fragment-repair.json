@@ -12,7 +12,7 @@
     106
   ],
   "otherCanonicalLessonsUnchanged": 125,
-  "digestSerialization": "SHA256 UTF-8 compact JSON of complete Arabic translation object, preserving field order; existing G11 serialization. Historical variants not standardized or overwritten outside changed lessons.",
+  "digestSerialization": "Preserve per-lesson recorded definition: lesson 050 compact UTF-8 translation JSON; lessons 082/103/105/106 exact native RichV2 UTF-8 LF bytes. Original digest independently reproduced for every affected lesson.",
   "repairs": [
     {
       "lessonOrdinal": 50,
@@ -40,13 +40,14 @@
             "بالتعويض عن d₁²: d²=(Δx)²+(Δy)²+(Δz)²."
           ]
         }
-      ]
+      ],
+      "digestDefinition": "compact UTF-8 translation JSON"
     },
     {
       "lessonOrdinal": 82,
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:01",
       "oldBodySha256": "209471a6f7caf982f8f4f1e0a8b34ea318a51e91f1e201b16087ddcb5f038d7e",
-      "newBodySha256": "34675ccbded8857ff6eff87a814db555cc8cc64baf0d158ae316f43102a17cc0",
+      "newBodySha256": "c469f302a75a758b6b0d676593094ab484ffbb80d0de48b31b8cb93f0a003800",
       "oldDigestReproducedWithCompactTranslationJson": false,
       "repairs": [
         {
@@ -68,13 +69,15 @@
             "إذن −⁶√(x⁶)=−|x|؛ وهو غير موجب لكل x حقيقي."
           ]
         }
-      ]
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
     },
     {
       "lessonOrdinal": 103,
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:03",
       "oldBodySha256": "d3bf63c0a02004b79c4028a4768218be94c1142530729ba89df8ae6655330e6c",
-      "newBodySha256": "7a938cabaf8112cef265d593bb3b9a4254d478052ec7b9b3132a97b0b303b283",
+      "newBodySha256": "cc7b220e3d73211a865796edca6fd096e022ad8ddcdb349ea5f7db64a8021db6",
       "oldDigestReproducedWithCompactTranslationJson": false,
       "repairs": [
         {
@@ -96,13 +99,15 @@
             "الحل تقاطع نصف المستوى مع فرعي المنطقة الخارجية للقطع الزائد، شاملاً الحدين."
           ]
         }
-      ]
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
     },
     {
       "lessonOrdinal": 105,
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
       "oldBodySha256": "8e4bc22904095c8a52f5a37376ba1f35cf13219a4aff90075fa70f51fd757eb7",
-      "newBodySha256": "7f0f03dc9186ccb9529fbc1a1949b88f797454cd44e5ca40d4551bd85a8274d2",
+      "newBodySha256": "af5a605d55c993c1288a3b6aa0661871519538d99ac38c2bdd452e567065ff39",
       "oldDigestReproducedWithCompactTranslationJson": false,
       "repairs": [
         {
@@ -387,13 +392,15 @@
             "S∞=9/(4/3)=27/4."
           ]
         }
-      ]
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
     },
     {
       "lessonOrdinal": 106,
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:06",
       "oldBodySha256": "5c826395bfa2a8760eecc06c4b132195b2d4912cc71d0f7a789f2421c0ee6960",
-      "newBodySha256": "3c92e4461b85f0273330d5bbbde15788dae1a8c7483eaa0b313fefb4a7180773",
+      "newBodySha256": "6352e22399b8eb00aad2d58cc03357dab4a8a17ede5eb9d5bfb9021315df864f",
       "oldDigestReproducedWithCompactTranslationJson": false,
       "repairs": [
         {
@@ -414,7 +421,9 @@
             "إذن P(A∩B)=P(A)P(B)، والحدثان مستقلان."
           ]
         }
-      ]
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
     }
   ],
   "sourceEditionMetadataReconciliation": {
@@ -572,5 +581,16 @@
   },
   "sourceParity": "UNKNOWN",
   "runtimeVerified": false,
-  "releaseAccepted": false
+  "releaseAccepted": false,
+  "digestCorrection": {
+    "supersedesCommit": "eb5249c48637780a722034221be3229deebda99b",
+    "priorTargetedRunId": 49395798599,
+    "reason": "Initial grouped repair used compact translation serialization for four lessons whose recorded definition was native file bytes. Corrected metadata only; pedagogical changes unchanged.",
+    "correctedLessonOrdinals": [
+      82,
+      103,
+      105,
+      106
+    ]
+  }
 }

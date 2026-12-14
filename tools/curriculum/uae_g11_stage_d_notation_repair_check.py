@@ -29,7 +29,13 @@ for row in report['repairs']:
     old=previous['Lessons'][n-1]; c=current['Lessons'][n-1]; t=c['Translations'][0]
     assert all(c[k]==old[k] for k in c if k not in ('CanonicalBodySha256','Translations'))
     assert all(t[k]==old['Translations'][0][k] for k in t if k!='StepByStepSolutions')
-    assert digest(t)==c['CanonicalBodySha256']==d['canonicalBodySha256']==row['newBodySha256']
+    if n==50:
+        assert digest(old['Translations'][0])==row['oldBodySha256']
+        actual=digest(t)
+    else:
+        assert hashlib.sha256(subprocess.check_output(['git','show',report['baselineSha']+':'+native.as_posix()])).hexdigest()==row['oldBodySha256']
+        actual=hashlib.sha256(native.read_bytes()).hexdigest()
+    assert actual==c['CanonicalBodySha256']==d['canonicalBodySha256']==row['newBodySha256']
     for e in row['repairs']:
         j=e['nativeIndex']; x=r[j]
         assert x['Question']==e['unchangedQuestion'] and x['Answer']==e['unchangedAnswer']
