@@ -1,0 +1,135 @@
+{
+  "recordedAtUtc": "2026-12-14T23:57:35.991080+00:00",
+  "decisionScope": "Approved source exceptions only; independent full lesson denominator/semantic verification and all release gates remain unchanged.",
+  "planSha256": "b1fabe3b2e1404a62511fef1c78f6d49f6f5bda215022f84bbece704d36a71d6",
+  "authoringPlanSha256": "c92f662ad556f45a33c8e995b61b9b88698ee4be036ee6eea0b9d142d4ee77dc",
+  "yearPolicy": {
+    "ownerDecision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717106119",
+    "status": "IMPLEMENTED_IN_PREFLIGHT",
+    "unknownYearRemainsUnknown": true,
+    "standaloneEditionYearBlocker": false,
+    "sourceIdentityAndEvidenceRequired": true
+  },
+  "staticCheck": "tools/curriculum/uae_g11_stage_d_owner_decision_check.py",
+  "staticCheckResult": "PASS",
+  "cases": [
+    {
+      "lessonOrdinal": 21,
+      "ownerDecision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717474433",
+      "book": "T2",
+      "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+      "physicalPages": [
+        175,
+        176,
+        178,
+        179
+      ],
+      "printedPages": [
+        374,
+        375,
+        377,
+        378
+      ],
+      "sourceIssue": "Q7/Q8 bodies unavailable; homework table refers to example 1",
+      "originalEquivalents": [
+        "Q13",
+        "Q16"
+      ],
+      "nativeWorkedExamples": [
+        19,
+        22
+      ],
+      "verifiedSkills": [
+        "matrix organization",
+        "dimensions",
+        "descending sort and entry identification"
+      ],
+      "disposition": "Existing original exercises retained; no inferred source bodies or duplicate exercises."
+    },
+    {
+      "lessonOrdinal": 50,
+      "ownerDecision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717717372",
+      "book": "T1",
+      "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "physicalPages": [
+        33
+      ],
+      "printedPages": [
+        20
+      ],
+      "sourceIssue": "One visible unnumbered Pythagorean triple exercise; labels 15-18 absent",
+      "originalEquivalents": [
+        "Q-UNNUMBERED-P33"
+      ],
+      "nativeWorkedExamples": [
+        115
+      ],
+      "nativeVisuals": [
+        59
+      ],
+      "verifiedSkills": [
+        "find missing right-triangle leg using triple"
+      ],
+      "disposition": "One actual source exercise; source x=30; original equivalent x=25. Repaired stale visual reference 65 to 59. No invented questions."
+    },
+    {
+      "lessonOrdinal": 82,
+      "ownerDecision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717840474",
+      "book": "M2",
+      "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "physicalPages": [
+        8
+      ],
+      "printedPages": [
+        335
+      ],
+      "sourceIssue": "Two visible practice directions; equation bodies between Q13 and Q26 absent",
+      "originalEquivalents": [
+        "SUP1",
+        "SUP2",
+        "SUP3",
+        "SUP4",
+        "SUP5",
+        "SUP6",
+        "SUP7",
+        "SUP8",
+        "SUP9",
+        "SUP10",
+        "SUP11",
+        "SUP12"
+      ],
+      "nativeWorkedExamples": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "representativeVisuals": [
+        "Q5",
+        "Q8"
+      ],
+      "verifiedSkills": [
+        "standard form",
+        "vertex",
+        "axis",
+        "opening",
+        "focus",
+        "directrix",
+        "latus rectum",
+        "representative horizontal and vertical graph geometry"
+      ],
+      "disposition": "Retain twelve pre-existing original supplemental exercises and existing representative graph instruction; no inferred source equations or additional artificial quota.",
+      "limitation": "Individual supplemental graph rendering and full lesson semantic parity remain to be verified in Stage D."
+    }
+  ],
+  "releaseAcceptance": false,
+  "sourceParity": "UNKNOWN"
+}

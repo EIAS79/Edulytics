@@ -45,7 +45,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-14T22:56:42.062604+00:00",
+  "updatedAtUtc": "2026-12-14T23:57:35.991080+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -158,7 +158,22 @@
         "jobId": 152093410977,
         "sha": "971d6c8b22e70da1ee19a369e4d168abbca600e9",
         "mode": "DERIVED_TEST_FIXTURE_ONLY",
-        "status": "IN_PROGRESS_AT_CHECKPOINT"
+        "status": "FAIL",
+        "artifactId": 16820950165,
+        "httpsPagesPassed": 130,
+        "browserPassed": 260,
+        "browserTotal": 260,
+        "practiceCorrectPassed": 130,
+        "practiceWrongPassed": 128,
+        "practiceInvalidPassed": 130,
+        "practiceDeclaredCandidateLessons": 130,
+        "fullEligibilityCertified": false,
+        "assessment": "PASS_SYNTHETIC_REHEARSAL",
+        "rolesLoginPassed": 4,
+        "foreignStudentDenied": true,
+        "failureNotes": [
+          "G11-013 parent_classify and G11-060 compound_interval wrong-answer fixture schemas unsupported; fixed in current targeted work; new runtime retest required"
+        ]
       },
       {
         "runId": 49413838705,
@@ -174,28 +189,6 @@
     ],
     "sourceEvidenceStillMissing": [
       {
-        "lessonOrdinal": 21,
-        "book": "T2",
-        "physicalPdfPage": 178,
-        "issue": "Q7/Q8 absent or unidentifiable in selected local source; obtain readable source evidence"
-      },
-      {
-        "lessonOrdinal": 50,
-        "book": "T1",
-        "physicalPdfPage": 33,
-        "issue": "Q15-Q18 labels absent/unidentifiable; one unnumbered diagram present; obtain readable source evidence"
-      },
-      {
-        "lessonOrdinal": 82,
-        "book": "M2",
-        "physicalPdfPage": 8,
-        "issue": "Equation bodies absent in exercise groups between Q13 and Q26; obtain readable source evidence"
-      },
-      {
-        "book": "M2",
-        "issue": "Edition not shown in supplied source; do not infer from PDF creation date"
-      },
-      {
         "books": [
           "G4",
           "G5",
@@ -207,6 +200,8 @@
     "sourceDenominatorChanged": false,
     "sourceParityChanged": false,
     "releaseAcceptance": false,
-    "remaining": "Positive runtime fixture results pending; exact release-candidate final CI, complete independent source denominator/semantic parity, human review and rights evidence remain required. Owner academic approval and publication permission already recorded."
-  }
+    "remaining": "Full independent source denominator and semantic parity, exact release candidate tests and final CI, and all release requirements remain. Approved omissions and unknown edition year no longer require owner intervention. Runtime diagnostic retest required.",
+    "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json"
+  },
+  "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json"
 }

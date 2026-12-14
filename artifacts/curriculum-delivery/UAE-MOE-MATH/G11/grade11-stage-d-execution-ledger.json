@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-14T22:56:42.062604+00:00",
+  "updatedAtUtc": "2026-12-14T23:57:35.991080+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -1013,7 +1013,18 @@
         "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-stage-d-worked-example-repair.json"
       ],
       "dStatus": "D_PENDING_A_C_EVIDENCE",
-      "updatedAtUtc": "2026-12-07T02:28:26.599201+00:00"
+      "updatedAtUtc": "2026-12-07T02:28:26.599201+00:00",
+      "ownerSourceDecision": {
+        "status": "APPROVED_CASE_STATIC_COVERAGE_VERIFIED",
+        "decision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717474433",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json",
+        "originalEquivalents": [
+          "Q13",
+          "Q16"
+        ],
+        "fullLessonDenominatorReview": "PENDING",
+        "releaseAcceptance": false
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:06",
@@ -2071,6 +2082,16 @@
         "newCanonicalBodySha256": "18e0f586b4fb466974cab049a8de8748c4b3275a80574e98ffd6ded9e227f88a",
         "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
         "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
+      },
+      "ownerSourceDecision": {
+        "status": "APPROVED_CASE_STATIC_COVERAGE_VERIFIED",
+        "decision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717717372",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json",
+        "originalEquivalents": [
+          "Q-UNNUMBERED-P33"
+        ],
+        "fullLessonDenominatorReview": "PENDING",
+        "releaseAcceptance": false
       }
     },
     {
@@ -3264,6 +3285,27 @@
         "newCanonicalBodySha256": "c469f302a75a758b6b0d676593094ab484ffbb80d0de48b31b8cb93f0a003800",
         "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
         "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-notation-fragment-repair.json"
+      },
+      "ownerSourceDecision": {
+        "status": "APPROVED_CASE_STATIC_COVERAGE_VERIFIED",
+        "decision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717840474",
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json",
+        "originalEquivalents": [
+          "SUP1",
+          "SUP2",
+          "SUP3",
+          "SUP4",
+          "SUP5",
+          "SUP6",
+          "SUP7",
+          "SUP8",
+          "SUP9",
+          "SUP10",
+          "SUP11",
+          "SUP12"
+        ],
+        "fullLessonDenominatorReview": "PENDING",
+        "releaseAcceptance": false
       }
     },
     {
@@ -6065,7 +6107,22 @@
         "jobId": 152093410977,
         "sha": "971d6c8b22e70da1ee19a369e4d168abbca600e9",
         "mode": "DERIVED_TEST_FIXTURE_ONLY",
-        "status": "IN_PROGRESS_AT_CHECKPOINT"
+        "status": "FAIL",
+        "artifactId": 16820950165,
+        "httpsPagesPassed": 130,
+        "browserPassed": 260,
+        "browserTotal": 260,
+        "practiceCorrectPassed": 130,
+        "practiceWrongPassed": 128,
+        "practiceInvalidPassed": 130,
+        "practiceDeclaredCandidateLessons": 130,
+        "fullEligibilityCertified": false,
+        "assessment": "PASS_SYNTHETIC_REHEARSAL",
+        "rolesLoginPassed": 4,
+        "foreignStudentDenied": true,
+        "failureNotes": [
+          "G11-013 parent_classify and G11-060 compound_interval wrong-answer fixture schemas unsupported; fixed in current targeted work; new runtime retest required"
+        ]
       },
       {
         "runId": 49413838705,
@@ -6081,28 +6138,6 @@
     ],
     "sourceEvidenceStillMissing": [
       {
-        "lessonOrdinal": 21,
-        "book": "T2",
-        "physicalPdfPage": 178,
-        "issue": "Q7/Q8 absent or unidentifiable in selected local source; obtain readable source evidence"
-      },
-      {
-        "lessonOrdinal": 50,
-        "book": "T1",
-        "physicalPdfPage": 33,
-        "issue": "Q15-Q18 labels absent/unidentifiable; one unnumbered diagram present; obtain readable source evidence"
-      },
-      {
-        "lessonOrdinal": 82,
-        "book": "M2",
-        "physicalPdfPage": 8,
-        "issue": "Equation bodies absent in exercise groups between Q13 and Q26; obtain readable source evidence"
-      },
-      {
-        "book": "M2",
-        "issue": "Edition not shown in supplied source; do not infer from PDF creation date"
-      },
-      {
         "books": [
           "G4",
           "G5",
@@ -6114,6 +6149,8 @@
     "sourceDenominatorChanged": false,
     "sourceParityChanged": false,
     "releaseAcceptance": false,
-    "remaining": "Positive runtime fixture results pending; exact release-candidate final CI, complete independent source denominator/semantic parity, human review and rights evidence remain required. Owner academic approval and publication permission already recorded."
-  }
+    "remaining": "Full independent source denominator and semantic parity, exact release candidate tests and final CI, and all release requirements remain. Approved omissions and unknown edition year no longer require owner intervention. Runtime diagnostic retest required.",
+    "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json"
+  },
+  "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json"
 }

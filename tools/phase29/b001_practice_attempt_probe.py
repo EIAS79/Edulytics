@@ -226,6 +226,21 @@ def grade8_syntactically_valid_wrong_answer(correct, family=None):
 
 def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
     """Use only the declared answer schema for the G11 negative control."""
+    if family == "uae.g11.unified.u02.l07.parent_classify":
+        choices = ("\u062b\u0627\u0628\u062a\u0629", "\u062e\u0637\u064a\u0629", "\u062a\u0631\u0628\u064a\u0639\u064a\u0629", "\u062a\u0643\u0639\u064a\u0628\u064a\u0629", "\u062c\u0630\u0631\u064a\u0629", "\u0645\u0642\u0644\u0648\u0628", "\u0642\u064a\u0645\u0629 \u0645\u0637\u0644\u0642\u0629", "\u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0635\u062d\u064a\u062d")
+        value = correct.strip()
+        if value not in choices:
+            raise ValueError("Unknown G11 parent function category")
+        return choices[(choices.index(value) + 1) % len(choices)]
+    if family == "uae.g11.unified.u01.l06.compound_interval":
+        value = correct.strip()
+        # The exact engine accepts empty and all-real solution sets.
+        # Either is a distinct, well-formed negative control for its opposite.
+        if value == "\u2205":
+            return "\u211d"
+        if value == "\u211d" or re.fullmatch(r"[\[(][^,]+,[^\])]+[\])](?:\u222a[\[(][^,]+,[^\])]+[\])])*", value):
+            return "\u2205"
+        raise ValueError("Unknown G11 compound interval schema")
     if family == "uae.g11.unified.u01.l02.number_sets":
         fields = correct.strip().upper().split(",")
         if not fields or len(fields) != len(set(fields)) or not set(fields) <= set("NWZQIR") or "R" not in fields:
@@ -560,6 +575,16 @@ if __name__=="__main__":
     import unittest
     class ProbeTests(unittest.TestCase):
         def test_g11_negative_controls_use_declared_response_domain(self):
+            parent="uae.g11.unified.u02.l07.parent_classify"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u062b\u0627\u0628\u062a\u0629",parent,"{}"),"\u062e\u0637\u064a\u0629")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0635\u062d\u064a\u062d",parent,"{}"),"\u062b\u0627\u0628\u062a\u0629")
+            interval="uae.g11.unified.u01.l06.compound_interval"
+            for value in ("(-1/2,7)", "(-\u221e,-7)\u222a(11/2,\u221e)", "[2,4)", "\u211d"):
+                self.assertEqual(grade11_syntactically_valid_wrong_answer(value,interval,"{}"),"\u2205")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u2205",interval,"{}"),"\u211d")
+            with self.assertRaises(ValueError):
+                grade11_syntactically_valid_wrong_answer("invalid",interval,"{}")
+
             sets="uae.g11.unified.u01.l02.number_sets"
             self.assertEqual(grade11_syntactically_valid_wrong_answer("N,W,Z,Q,R", sets, "{}"), "I,R")
             self.assertEqual(grade11_syntactically_valid_wrong_answer("I,R", sets, "{}"), "Q,R")

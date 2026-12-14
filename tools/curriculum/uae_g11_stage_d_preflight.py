@@ -6,7 +6,7 @@ idx=read(b/'source-index.json'); progress=read(b/'full-grade-progress.json')
 bp=read(root/'src/Edulytics.Core/Curriculum/LessonBlueprints/Packs/uae-g11-unified-ar-v2.lesson-blueprint.json')
 cp=read(root/'src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json')
 inv=read(b/'source-inventory.json'); rich=root/'src/Edulytics.Core/Curriculum/LessonContent/RichV2'
-errors=[]; gaps=[]; rows=[]
+errors=[]; gaps=[]; notices=[]; rows=[]
 def check(ok,msg):
  if not ok: errors.append(msg)
 source=idx['lessons']; ps=progress['lessons']; expected=[x['lessonCode'] for x in source]
@@ -34,10 +34,11 @@ for x in source:
   rr=read(loc); ls=rr['Lessons']; check(len(ls)==1 and ls[0].get('LessonCode')==code and ls[0].get('CultureCode')=='ar' and ls[0].get('Title')==x['titleAr'] and bool(ls[0].get('ExplanationParagraphs')),prefix+' native Rich V2 identity/body')
  except (OSError,ValueError,KeyError) as e: errors.append(prefix+' missing/invalid native Rich V2')
  if pr.get('sourceDenominatorVerified') is not True: gaps.append(prefix+' DENOMINATOR_INCOMPLETE')
- if not c.get('SourceEdition') or 'UNKNOWN' in c['SourceEdition'].upper(): gaps.append(prefix+' SOURCE_EDITION_UNKNOWN')
+ # Owner decision PR #657 comment 7717106119: edition year is provenance, not a standalone gate.
+ if not c.get('SourceEdition') or 'UNKNOWN' in c['SourceEdition'].upper(): notices.append(prefix+' SOURCE_EDITION_YEAR_UNCONFIRMED')
  if c.get('SourceSha256') not in {y.get('sha256') for y in inv['books']}: gaps.append(prefix+' SOURCE_HASH_NOT_IN_INVENTORY')
  rows.append({'lesson':prefix,'code':code,'sourceDenominatorRecordedVerified':pr.get('sourceDenominatorVerified',False),'semanticParity':'UNKNOWN','runtime':'NOT_RUN'})
-report={'candidateSha':os.environ.get('GITHUB_SHA'),'scope':{'lessons':len(source),'units':len(bp['Units'])},'structuralErrors':errors,'sourceGaps':gaps,'semanticParity':'UNKNOWN','runtimeVerified':False,'rows':rows}
+report={'candidateSha':os.environ.get('GITHUB_SHA'),'scope':{'lessons':len(source),'units':len(bp['Units'])},'structuralErrors':errors,'sourceGaps':gaps,'sourceProvenanceNotices':notices,'semanticParity':'UNKNOWN','runtimeVerified':False,'rows':rows}
 out=root/'artifacts/g11-stage-d-ci';out.mkdir(parents=True,exist_ok=True);(out/'preflight.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 print(json.dumps({k:v for k,v in report.items() if k!='rows'},ensure_ascii=False,indent=2))
 if errors: sys.exit(1)
