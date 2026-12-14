@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-11T01:26:50.210Z",
+  "updatedAtUtc": "2026-12-14T19:13:18.1562002Z",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -209,7 +209,9 @@
     49097471732,
     49329354175,
     49330429570,
-    49333858921
+    49333858921,
+    49335483918,
+    49369443828
   ],
   "lessons": [
     {
@@ -5589,6 +5591,47 @@
         151810128072,
         151810128877
       ]
+    },
+    {
+      "candidateSha": "700cdad85bb90dc1e94fe0a323eb27b60cba7055",
+      "runId": 49335483918,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 1983,
+        "failed": 0,
+        "total": 1983
+      },
+      "relatedRegressions": {
+        "passed": 15210,
+        "failed": 0,
+        "total": 15210
+      },
+      "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
+      "authenticatedE2E": "NOT_RUN",
+      "jobs": [
+        151934878425,
+        151934882440,
+        151934975736
+      ],
+      "note": "Initial compiled job 151816049980 failed downloading postgres:18; targeted rerun completed successfully."
+    },
+    {
+      "candidateSha": "9bf94f1d38d0d2bfb636406ce58ca4266468015f",
+      "runId": 49369443828,
+      "structural": "PASS",
+      "sourceGate": "FAIL",
+      "build": "FAIL",
+      "grade11Contracts": "NOT_RUN",
+      "relatedRegressions": "NOT_RUN",
+      "authenticatedE2E": "NOT_RUN",
+      "failure": "xUnit2031 in newly written G11 family binding metadata regression assertion; use predicate overload of Assert.Single without changing assertion",
+      "jobs": [
+        151937970940,
+        151937971323,
+        151937971563
+      ]
     }
   ],
   "latestRepair": {
@@ -5768,5 +5811,15 @@
     "sourceEditionM2": "UNKNOWN; approved index explicitly records no cover proving year",
     "acceptance": "unchanged; sequential ledger closure; no D_VERIFIED or release without source/runtime gates"
   },
-  "latestCompletedTechnicalRunAtUtc": "2026-12-14T16:26:08Z"
+  "latestCompletedTechnicalRunAtUtc": "2026-12-14T19:13:18.1562002Z",
+  "latestFamilyBindingRepair": {
+    "candidateSha": "9bf94f1d38d0d2bfb636406ce58ca4266468015f",
+    "scope": "G11 only; 23 source-linked mappings, 38 formerly undeclared family references",
+    "familyReferences": 1705,
+    "unmappedFamilyReferences": 0,
+    "staticRegistryCheck": "PASS",
+    "compiled": "NOT_RUN_BUILD_FAILED",
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-family-binding-reconciliation.json",
+    "next": "Retest after xUnit2031 correction; no primary, readiness, source denominator or release status changed."
+  }
 }

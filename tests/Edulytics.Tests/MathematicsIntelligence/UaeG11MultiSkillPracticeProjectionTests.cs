@@ -76,8 +76,8 @@ public sealed class UaeG11MultiSkillPracticeProjectionTests
         var assembly = typeof(LessonPracticeContract).Assembly;
         static JsonDocument Read(Assembly assembly, string suffix)
         {
-            var name = Assert.Single(assembly.GetManifestResourceNames().Where(n =>
-                n.EndsWith(suffix, StringComparison.Ordinal)));
+            var name = Assert.Single(assembly.GetManifestResourceNames(), n =>
+                n.EndsWith(suffix, StringComparison.Ordinal));
             using var stream = assembly.GetManifestResourceStream(name)!;
             return JsonDocument.Parse(stream);
         }
