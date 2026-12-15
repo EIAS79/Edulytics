@@ -69,9 +69,54 @@
     "probeUnitTests": "19/19 PASS",
     "runtimeRoutingChanged": false,
     "sourceDenominatorChanged": false,
-    "affectedRetest": "PENDING_CI",
-    "positiveFixtureScope": "G11-037 and G11-060 exact failed families only; no full D.3 release claim"
+    "affectedRetest": "PASS_TARGETED_RETEST_ONLY",
+    "positiveFixtureScope": "G11-037 and G11-060 exact failed families only; no full D.3 release claim",
+    "verifiedOnSha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+    "verifiedByRunId": 49426511133
   },
   "sourceParity": "UNKNOWN",
-  "releaseAcceptance": false
+  "releaseAcceptance": false,
+  "retestRuns": [
+    {
+      "runId": 49426511133,
+      "jobId": 152140167472,
+      "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+      "mode": "EXACT_TARGETED_SHA_AFFECTED_REGRESSION",
+      "status": "PASS",
+      "executed": 108,
+      "passed": 108,
+      "probeTests": 19,
+      "artifactId": 16826887666
+    },
+    {
+      "runId": 49426511133,
+      "jobId": 152140167531,
+      "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+      "mode": "DERIVED_TARGETED_PRACTICE_ONLY",
+      "status": "PASS",
+      "artifactId": 16827212430,
+      "fullEligibilityCertified": false,
+      "targetedLessons": [
+        37,
+        60
+      ],
+      "correctPassed": 2,
+      "wrongPassed": 2,
+      "invalidPassed": 2,
+      "rolesLoginPassed": 4,
+      "fullRuntime": "NOT_RUN",
+      "assessment": "NOT_RUN",
+      "releaseAcceptance": false
+    },
+    {
+      "runId": 49426511040,
+      "jobId": 152140166667,
+      "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+      "mode": "AFFECTED_CONTENT_REGRESSION",
+      "status": "PASS",
+      "executed": 73,
+      "passed": 73
+    }
+  ],
+  "retestRecordedAtUtc": "2026-12-15T00:15:09.254690+00:00"
 }

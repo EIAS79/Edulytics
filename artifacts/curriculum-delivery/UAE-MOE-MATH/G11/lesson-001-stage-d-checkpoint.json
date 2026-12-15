@@ -7,7 +7,7 @@
   "pathway": "Unified",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
-  "sourceEdition": "2023–2024 cover; 2022–2023 interior",
+  "sourceEdition": "2023\u20132024 cover; 2022\u20132023 interior",
   "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
   "sourceElementCount": 112,
   "verifiedEquivalentCount": 112,
@@ -45,15 +45,15 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-15T00:10:06.894396+00:00",
+  "updatedAtUtc": "2026-12-15T00:15:09.254690+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
   "term": "T2 primary; T1 supplementary",
   "stageDSourceReview": {
-    "primarySource": "T2 PDF18–23",
+    "primarySource": "T2 PDF18\u201323",
     "primarySourceSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
-    "supplementarySource": "G1 physical PDF27–32 directly rendered with PyMuPDF at 1.7x, all six pages readable; same 67 numbered questions and source action sequence as T2; distinct printed page numbering and cover/edition retained.",
+    "supplementarySource": "G1 physical PDF27\u201332 directly rendered with PyMuPDF at 1.7x, all six pages readable; same 67 numbered questions and source action sequence as T2; distinct printed page numbering and cover/edition retained.",
     "numberedItemsVisuallyConfirmed": 67,
     "numberedSubpartActions": 77,
     "registeredInstructionalActions": 26,
@@ -110,7 +110,7 @@
   "latestTargetedDiagnosticEvidence": {
     "recordedAtUtc": "2026-12-14T22:56:42.062604+00:00",
     "targetedBranch": "feat/uae-g11-stage-d-targeted",
-    "latestTestedTargetedSha": "ee080053742015afa783cc78aa0df3222d823062",
+    "latestTestedTargetedSha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
     "releaseCandidateShaUnchanged": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
     "runs": [
       {
@@ -241,6 +241,46 @@
           }
         ],
         "sha": "ee080053742015afa783cc78aa0df3222d823062"
+      },
+      {
+        "runId": 49426511133,
+        "jobId": 152140167472,
+        "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+        "mode": "EXACT_TARGETED_SHA_AFFECTED_REGRESSION",
+        "status": "PASS",
+        "executed": 108,
+        "passed": 108,
+        "probeTests": 19,
+        "artifactId": 16826887666
+      },
+      {
+        "runId": 49426511133,
+        "jobId": 152140167531,
+        "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+        "mode": "DERIVED_TARGETED_PRACTICE_ONLY",
+        "status": "PASS",
+        "artifactId": 16827212430,
+        "fullEligibilityCertified": false,
+        "targetedLessons": [
+          37,
+          60
+        ],
+        "correctPassed": 2,
+        "wrongPassed": 2,
+        "invalidPassed": 2,
+        "rolesLoginPassed": 4,
+        "fullRuntime": "NOT_RUN",
+        "assessment": "NOT_RUN",
+        "releaseAcceptance": false
+      },
+      {
+        "runId": 49426511040,
+        "jobId": 152140166667,
+        "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+        "mode": "AFFECTED_CONTENT_REGRESSION",
+        "status": "PASS",
+        "executed": 73,
+        "passed": 73
       }
     ],
     "sourceEvidenceStillMissing": [
@@ -256,7 +296,7 @@
     "sourceDenominatorChanged": false,
     "sourceParityChanged": false,
     "releaseAcceptance": false,
-    "remaining": "Targeted D.4 retest of two probe failures pending; G11-020 source-family references corrected with original numeric solutions and existing teacher review intact. Full independent source denominator/semantic verification, exact release candidate tests/final CI, and all release requirements still required.",
+    "remaining": "Targeted D.4 corrections pass. Earlier full rehearsal was a derived fixture, not final candidate. Independent source review and exact final-candidate D.3/Final CI, rights and human review remain mandatory. No release acceptance.",
     "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json"
   },
   "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json",

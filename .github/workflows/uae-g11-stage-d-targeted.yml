@@ -26,7 +26,9 @@ on:
       - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/source-inventory.json"
       - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-source-term-reconciliation.json"
       - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-execution-ledger.json"
-      - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-checkpoint.json"
+      - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-*-stage-d-checkpoint.json"
+      - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-*-stage-d-independent-source-review.json"
+      - "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d4-companion-retest.json"
 
 permissions:
   contents: read
