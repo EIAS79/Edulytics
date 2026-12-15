@@ -58,9 +58,9 @@ jobs:
         run: |
           dotnet restore tests/Edulytics.Tests/Edulytics.Tests.csproj
           dotnet build tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-restore
-      - name: Test the affected five lessons and new notation contracts
+      - name: Targeted shared metadata regression and D.2 declared-family verification
         run: |
-          dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11NotationFragmentRepairTests|FullyQualifiedName~UaeG11Batch046To050ContentTests|FullyQualifiedName~UaeG11Batch046To050ExactPracticeTests|FullyQualifiedName~UaeG11Lesson050GeometryRepairTests|FullyQualifiedName~UaeG11Lesson082SourceContractsTests|FullyQualifiedName~UaeG11Lesson103SourceContractsTests|FullyQualifiedName~UaeG11Lesson105SourceContractsTests|FullyQualifiedName~UaeG11Lesson106SourceContractsTests" --logger "trx;LogFileName=g11-d4-targeted.trx" --results-directory "${{ runner.temp }}/g11-d4-targeted"
+          dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11NotationFragmentRepairTests|FullyQualifiedName~UaeG11Batch046To050ContentTests|FullyQualifiedName~UaeG11Batch046To050ExactPracticeTests|FullyQualifiedName~UaeG11Lesson050GeometryRepairTests|FullyQualifiedName~UaeG11Lesson082SourceContractsTests|FullyQualifiedName~UaeG11Lesson103SourceContractsTests|FullyQualifiedName~UaeG11Lesson105SourceContractsTests|FullyQualifiedName~UaeG11Lesson106SourceContractsTests|FullyQualifiedName~UaeG11DeclaredFamilyCoverageTests|FullyQualifiedName~UaeG11Lesson046PracticeRoutingTests|FullyQualifiedName~UaeG11Lesson046ClosureEvidenceTests" --logger "trx;LogFileName=g11-d4-targeted.trx" --results-directory "${{ runner.temp }}/g11-d4-targeted"
       - name: Require actual targeted test execution
         run: |
           python3 - <<'PY'
