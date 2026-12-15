@@ -7,7 +7,7 @@
   "pathway": "Unified",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
-  "sourceEdition": "2023\u20132024 cover; 2022\u20132023 interior",
+  "sourceEdition": "2023–2024 cover; 2022–2023 interior",
   "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
   "sourceElementCount": 112,
   "verifiedEquivalentCount": 112,
@@ -45,15 +45,15 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-15T06:03:53.723175+00:00",
+  "updatedAtUtc": "2026-12-15T06:06:39.665824+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
   "term": "T2 primary; T1 supplementary",
   "stageDSourceReview": {
-    "primarySource": "T2 PDF18\u201323",
+    "primarySource": "T2 PDF18–23",
     "primarySourceSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
-    "supplementarySource": "G1 physical PDF27\u201332 directly rendered with PyMuPDF at 1.7x, all six pages readable; same 67 numbered questions and source action sequence as T2; distinct printed page numbering and cover/edition retained.",
+    "supplementarySource": "G1 physical PDF27–32 directly rendered with PyMuPDF at 1.7x, all six pages readable; same 67 numbered questions and source action sequence as T2; distinct printed page numbering and cover/edition retained.",
     "numberedItemsVisuallyConfirmed": 67,
     "numberedSubpartActions": 77,
     "registeredInstructionalActions": 26,
@@ -307,5 +307,18 @@
     "runId": 49475449016,
     "sha": "77c41517272078add93bb1a2b3cea96fcf64e0e1",
     "result": "PASS_TARGETED_ONLY"
+  },
+  "latestD4Q84ConfirmedRun": {
+    "lessonOrdinal": 128,
+    "repairCommit": "e6e2b0d6e0a3bb1af542d57523dad056b7c0da49",
+    "runId": 49476113866,
+    "jobId": 152307987632,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "Q84 original equivalent and source/teacher/canonical alignment; other 129 canonical lessons unchanged",
+    "sourceDenominatorVerified": false,
+    "releaseAcceptance": false,
+    "verifiedAtUtc": "2026-12-15T06:06:39.665824+00:00"
   }
 }
