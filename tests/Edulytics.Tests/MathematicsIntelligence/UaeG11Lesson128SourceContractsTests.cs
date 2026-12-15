@@ -36,4 +36,15 @@ public sealed class UaeG11Lesson128SourceContractsTests
         Assert.Contains(rich!.WorkedExamples,v=>v.Title.StartsWith("COOLDOWN-3",StringComparison.Ordinal));
     }
 
+    [Fact]
+    public void OriginalQ84TangentSlopeIsPresentAndCorrect()
+    {
+        var rich = RichLessonContentV2Registry.Find(Lesson, "ar");
+        Assert.NotNull(rich);
+        var q = Assert.Single(rich!.WorkedExamples, x => x.Title.StartsWith("Q84 ", StringComparison.Ordinal));
+        Assert.Contains("3x\u00b2", q.Question);
+        Assert.Contains("(2,12)", q.Question);
+        Assert.Equal((6 * 2).ToString(System.Globalization.CultureInfo.InvariantCulture), q.Answer);
+        Assert.Equal(3, q.Steps.Count);
+    }
 }

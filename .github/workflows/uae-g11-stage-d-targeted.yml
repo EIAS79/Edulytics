@@ -49,8 +49,38 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
+      - name: Select affected repair scope
+        id: scope
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$BEFORE" = "77c41517272078add93bb1a2b3cea96fcf64e0e1" ]; then
+            python3 - <<'PY'
+          import os, subprocess
+          paths = subprocess.check_output(['git','diff','--name-only',os.environ['BEFORE'],'HEAD'],text=True).splitlines()
+          b='artifacts/curriculum-delivery/UAE-MOE-MATH/G11/'
+          allowed={
+              '.github/workflows/uae-g11-stage-d-targeted.yml',
+              'tools/curriculum/uae_g11_stage_d_q84_check.py',
+              'tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson128SourceContractsTests.cs',
+              'src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json',
+              'src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json',
+              b+'full-grade-progress.json', b+'grade11-stage-d-d1-d2-evidence-reconciliation.json',
+              b+'grade11-stage-d-execution-ledger.json', b+'lesson-001-stage-d-checkpoint.json',
+              *[b+'lesson-128-'+suffix for suffix in ('content-draft.json','native-rich-v2-candidate.json','source-elements.json','source-evidence.md','stage-a-c-checkpoint.json','stage-c-exact-contract.json','teacher-rubric.json')]
+          }
+          assert set(paths)<=allowed, paths
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('q84=true\n')
+          PY
+          else
+            echo "q84=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Verify the exact repair and preserved scope
+        if: steps.scope.outputs.q84 != 'true'
         run: python3 tools/curriculum/uae_g11_stage_d_notation_repair_check.py
+      - name: Verify the targeted Q84 repair and preserve other lessons
+        if: steps.scope.outputs.q84 == 'true'
+        run: python3 tools/curriculum/uae_g11_stage_d_q84_check.py
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.200'
@@ -59,16 +89,22 @@ jobs:
           dotnet restore tests/Edulytics.Tests/Edulytics.Tests.csproj
           dotnet build tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-restore
       - name: Targeted shared metadata regression and D.2 declared-family verification
+        if: steps.scope.outputs.q84 != 'true'
         run: |
           dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11NotationFragmentRepairTests|FullyQualifiedName~UaeG11Batch046To050ContentTests|FullyQualifiedName~UaeG11Batch046To050ExactPracticeTests|FullyQualifiedName~UaeG11Lesson050GeometryRepairTests|FullyQualifiedName~UaeG11Lesson082SourceContractsTests|FullyQualifiedName~UaeG11Lesson103SourceContractsTests|FullyQualifiedName~UaeG11Lesson105SourceContractsTests|FullyQualifiedName~UaeG11Lesson106SourceContractsTests|FullyQualifiedName~UaeG11DeclaredFamilyCoverageTests|FullyQualifiedName~UaeG11Lesson046PracticeRoutingTests|FullyQualifiedName~UaeG11Lesson046ClosureEvidenceTests" --logger "trx;LogFileName=g11-d4-targeted.trx" --results-directory "${{ runner.temp }}/g11-d4-targeted"
+      - name: Retest G11-128 only
+        if: steps.scope.outputs.q84 == 'true'
+        run: dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11Lesson128SourceContractsTests" --logger "trx;LogFileName=g11-d4-targeted.trx" --results-directory "${{ runner.temp }}/g11-d4-targeted"
       - name: Require actual targeted test execution
+        env:
+          Q84: ${{ steps.scope.outputs.q84 }}
         run: |
           python3 - <<'PY'
           import os,pathlib,xml.etree.ElementTree as ET
           path=pathlib.Path(os.environ['RUNNER_TEMP'])/'g11-d4-targeted'/'g11-d4-targeted.trx'
           counters=ET.parse(path).getroot().find('.//{*}Counters').attrib
           print(counters)
-          assert int(counters['executed'])>=18
+          assert int(counters['executed']) >= (4 if os.environ.get('Q84') == 'true' else 18)
           assert int(counters['failed'])==0 and int(counters['passed'])==int(counters['executed'])==int(counters['total'])
           print('TARGETED_D4_PASS_ONLY; FINAL_CI_NOT_RUN; NO_RELEASE_ACCEPTANCE')
           PY

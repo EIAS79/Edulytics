@@ -2372,6 +2372,26 @@
       "options": null
     },
     {
+      "id": "Q84",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "topic": "المشتقات",
+      "prompt": "أوجد ميل المماس لمنحنى y=3x² عند النقطة (2,12).",
+      "answer": "12",
+      "steps": [
+        "تقع النقطة على المنحنى لأن 3×2²=12.",
+        "بقاعدة القوة، y′=6x.",
+        "ميل المماس عند x=2 هو 6×2=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "supporting.calculus.derivative_value"
+      ],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
       "id": "Q85",
       "physicalPage": 214,
       "printedPage": 818,
@@ -3560,6 +3580,15 @@
       "book": "M3",
       "physicalPage": 214,
       "printedPage": 818,
+      "item": "Q84",
+      "group": "Q84",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M3",
+      "physicalPage": 214,
+      "printedPage": 818,
       "item": "Q85",
       "group": "Q85",
       "printedParts": [],
@@ -3989,7 +4018,7 @@
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l06-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "1456546f88c53ab6f9981bb17e0de24397a9b43654b2eed64b7de527ddbcae22",
+  "canonicalBodySha256": "d73ca757639edf9b483be0ca9eccddfb8f63073908d7cae68e73a2778bd925a7",
   "cooldown": {
     "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
     "items": [
@@ -3997,5 +4026,23 @@
       "CD2",
       "CD3"
     ]
+  },
+  "stageDVerifiedGapRepair": {
+    "sourceElementId": "G11-128-M3-214-Q84",
+    "sourceLocation": {
+      "book": "M3",
+      "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+      "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+      "selectedSourceEdition": "2019–2020",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "term": "T3"
+    },
+    "originalEquivalentGroup": "Q84",
+    "reason": "Visible source Q84 tangent slope absent from prior source mapping and native examples; original equivalent added, same learning skill, cumulative review only.",
+    "oldNativeSha256": "1456546f88c53ab6f9981bb17e0de24397a9b43654b2eed64b7de527ddbcae22",
+    "newNativeSha256": "d73ca757639edf9b483be0ca9eccddfb8f63073908d7cae68e73a2778bd925a7",
+    "sourceDenominatorVerified": false,
+    "targetedTests": "PENDING_CI"
   }
 }

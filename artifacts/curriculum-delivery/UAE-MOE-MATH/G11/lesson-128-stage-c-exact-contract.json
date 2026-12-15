@@ -55,7 +55,8 @@
         "G11-128-M3-213-Q66a-ACTION-1",
         "G11-128-M3-214-Q69-ACTION-1",
         "G11-128-M3-214-Q70-ACTION-1",
-        "G11-128-M3-214-Q71-ACTION-1"
+        "G11-128-M3-214-Q71-ACTION-1",
+        "G11-128-M3-214-Q84-ACTION-1"
       ],
       "scope": "Supporting exact source skill and source-specific rubric."
     }
@@ -79,5 +80,23 @@
     "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
     "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
     "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
-  ]
+  ],
+  "stageDVerifiedGapRepair": {
+    "sourceElementId": "G11-128-M3-214-Q84",
+    "sourceLocation": {
+      "book": "M3",
+      "sourcePdfSha256": "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717",
+      "sourcePdfPath": "Grade_11/01_Student_Books/New folder/رياضيات كتاب الطالب متقدم03 .pdf",
+      "selectedSourceEdition": "2019–2020",
+      "physicalPage": 214,
+      "printedPage": 818,
+      "term": "T3"
+    },
+    "originalEquivalentGroup": "Q84",
+    "reason": "Visible source Q84 tangent slope absent from prior source mapping and native examples; original equivalent added, same learning skill, cumulative review only.",
+    "oldNativeSha256": "1456546f88c53ab6f9981bb17e0de24397a9b43654b2eed64b7de527ddbcae22",
+    "newNativeSha256": "d73ca757639edf9b483be0ca9eccddfb8f63073908d7cae68e73a2778bd925a7",
+    "sourceDenominatorVerified": false,
+    "targetedTests": "PENDING_CI"
+  }
 }
