@@ -255,6 +255,44 @@ def probe_practice(student, rows, adoption, report, rehearsal):
         report["practiceInvalidCount"] == total else "FAIL")
 
 
+def probe_targeted_practice(student, rows, adoption, report, rehearsal):
+    # D.4 repair-only retest; the full D.3 path remains unchanged.
+    assert rehearsal
+    targets = {37:"uae.g11.unified.u05.l05.affine_nth_root_equation",
+               60:"uae.g11.unified.u01.l06.compound_interval"}
+    mappings = load_declared_practice(rows, rehearsal)
+    report["mode"] = "DERIVED_TARGETED_PRACTICE_ONLY"
+    report["fullDigitalEligibilityDenominator"] = "NOT_CERTIFIED"
+    report["declaredDigitalCandidateLessons"] = sum(bool(x.get("allowedQuestionFamilies")) for x in mappings.values())
+    report["targetedPractice"] = []
+    for ordinal, family in targets.items():
+        row = rows[ordinal-1]
+        assert family in mappings[row["code"]]["allowedQuestionFamilies"]
+        record = {"ordinal":ordinal,"lessonCode":row["code"],"family":family,"status":"RUNNING"}
+        for label,mode,required in (
+            ("correct","correct","SELF_CONSISTENT_GRADE_PERSISTED"),
+            ("wrong","well_formed_wrong","WELL_FORMED_WRONG_ANSWER_REJECTED_AND_PERSISTED"),
+            ("invalid","malformed","MALFORMED_ANSWER_REJECTED_AND_PERSISTED")):
+            outcome = {"status":"TARGET_FAMILY_NOT_SELECTED"}
+            for selection in range(120):
+                form = get_page(student, "/student/practice")
+                adopt,csrf,nonce = extract_adoption(form),extract_csrf(form),extract_idempotency_key(form)
+                assert adopt and adopt.lower()==adoption.lower() and csrf and nonce
+                outcome=probe_lesson(student,BASE,row["id"],adopt,csrf,nonce,sql,
+                    answer_mode=mode,wrong_answer_profile="uae-g11" if mode=="well_formed_wrong" else None,
+                    expected_family=family)
+                if outcome["status"]!="TARGET_FAMILY_NOT_SELECTED": break
+            record[label]=outcome
+            record[label+"Selections"]=selection+1
+            record[label+"Passed"]=outcome.get("status")==required and outcome.get("family")==family
+        record["status"]="PASS" if all(record[x+"Passed"] for x in ("correct","wrong","invalid")) else "FAIL"
+        report["targetedPractice"].append(record)
+        write_report(report)
+        print("G11_TARGETED_PRACTICE",ordinal,family,record["status"],flush=True)
+    report["practice"]="PASS_TARGETED_RETEST_ONLY" if len(report["targetedPractice"])==2 and all(r["status"]=="PASS" for r in report["targetedPractice"]) else "FAIL"
+    assert report["practice"]=="PASS_TARGETED_RETEST_ONLY"
+
+
 def probe_assessment(sessions, rows, adoption, report):
     """Actual teacher-to-student assessment in the disposable rehearsal only."""
     required_environment()
@@ -427,6 +465,9 @@ def run():
                 for row in report["pages"]) else "FAIL")
             assert report["draftIsolation"] == "PASS"
             print("G11_DRAFT_ISOLATION_PASS; POSITIVE_D3_NOT_RUN", flush=True)
+            return
+        if os.environ.get("EDULYTICS_G11_D4_PRACTICE_RETEST") == "37,60":
+            probe_targeted_practice(student, rows, adoption, report, rehearsal)
             return
         try:
             assert "assessments" in get_page(sessions["Teacher"], "/school/assessments").lower()

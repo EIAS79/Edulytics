@@ -45,7 +45,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-14T23:57:35.991080+00:00",
+  "updatedAtUtc": "2026-12-15T00:10:06.894396+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -110,7 +110,7 @@
   "latestTargetedDiagnosticEvidence": {
     "recordedAtUtc": "2026-12-14T22:56:42.062604+00:00",
     "targetedBranch": "feat/uae-g11-stage-d-targeted",
-    "latestTestedTargetedSha": "89bc66450857542f7ddbf5d9e2590f8f2908d37c",
+    "latestTestedTargetedSha": "ee080053742015afa783cc78aa0df3222d823062",
     "releaseCandidateShaUnchanged": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
     "runs": [
       {
@@ -185,6 +185,62 @@
         "linkedMissingHashes": 51,
         "changedRowTerms": 25548,
         "addedLocatorTerms": 29719
+      },
+      {
+        "runId": 49424514537,
+        "jobId": 152133253794,
+        "mode": "AFFECTED_CONTENT_REGRESSION",
+        "status": "PASS",
+        "executed": 73,
+        "passed": 73,
+        "sha": "ee080053742015afa783cc78aa0df3222d823062"
+      },
+      {
+        "runId": 49424514454,
+        "jobId": 152133253483,
+        "mode": "EXACT_TARGETED_SHA_AFFECTED_REGRESSION",
+        "status": "PASS",
+        "executed": 40,
+        "passed": 40,
+        "probeTests": 19,
+        "sha": "ee080053742015afa783cc78aa0df3222d823062"
+      },
+      {
+        "runId": 49424514454,
+        "jobId": 152133253109,
+        "artifactId": 16825612014,
+        "mode": "DERIVED_TEST_FIXTURE_ONLY",
+        "status": "FAIL",
+        "httpsPagesPassed": 130,
+        "browserPassed": 260,
+        "browserTotal": 260,
+        "practiceCorrectPassed": 130,
+        "practiceWrongPassed": 128,
+        "practiceInvalidPassed": 130,
+        "practiceDeclaredCandidateLessons": 130,
+        "fullEligibilityCertified": false,
+        "assessment": "PASS_SYNTHETIC_REHEARSAL",
+        "rolesLoginPassed": 4,
+        "foreignStudentDenied": true,
+        "crossSchoolTeacherDenied": true,
+        "crossSchoolStudentDenied": true,
+        "failures": [
+          {
+            "lessonOrdinal": 37,
+            "family": "uae.g11.unified.u05.l05.affine_nth_root_equation",
+            "classification": "TEST_BUG",
+            "status": "PROBE_ASSERTION_OR_PARSE_ERROR",
+            "errorType": "ValueError"
+          },
+          {
+            "lessonOrdinal": 60,
+            "family": "uae.g11.unified.u01.l06.compound_interval",
+            "classification": "TEST_BUG",
+            "status": "PROBE_ASSERTION_OR_PARSE_ERROR",
+            "errorType": "ValueError"
+          }
+        ],
+        "sha": "ee080053742015afa783cc78aa0df3222d823062"
       }
     ],
     "sourceEvidenceStillMissing": [
@@ -200,8 +256,9 @@
     "sourceDenominatorChanged": false,
     "sourceParityChanged": false,
     "releaseAcceptance": false,
-    "remaining": "Full independent source denominator and semantic parity, exact release candidate tests and final CI, and all release requirements remain. Approved omissions and unknown edition year no longer require owner intervention. Runtime diagnostic retest required.",
+    "remaining": "Targeted D.4 retest of two probe failures pending; G11-020 source-family references corrected with original numeric solutions and existing teacher review intact. Full independent source denominator/semantic verification, exact release candidate tests/final CI, and all release requirements still required.",
     "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json"
   },
-  "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json"
+  "ownerSourceDecisionsEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-owner-source-decisions.json",
+  "latestD4CompanionRetestEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d4-companion-retest.json"
 }

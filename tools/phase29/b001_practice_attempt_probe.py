@@ -233,7 +233,7 @@ def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
             raise ValueError("Unknown G11 parent function category")
         return choices[(choices.index(value) + 1) % len(choices)]
     if family == "uae.g11.unified.u01.l06.compound_interval":
-        value = correct.strip()
+        value = re.sub(r"\s+", "", correct)
         # The exact engine accepts empty and all-real solution sets.
         # Either is a distinct, well-formed negative control for its opposite.
         if value == "\u2205":
@@ -241,6 +241,13 @@ def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
         if value == "\u211d" or re.fullmatch(r"[\[(][^,]+,[^\])]+[\])](?:\u222a[\[(][^,]+,[^\])]+[\])])*", value):
             return "\u2205"
         raise ValueError("Unknown G11 compound interval schema")
+    if family == "uae.g11.unified.u05.l05.affine_nth_root_equation":
+        value = correct.strip()
+        if value in ("\u0644\u0627 \u064a\u0648\u062c\u062f", "\u0644\u0627 \u062a\u0648\u062c\u062f", "none"):
+            return "0"
+        if re.fullmatch(r"[+-]?\d+(?:/[1-9]\d*)?", value):
+            return "\u0644\u0627 \u064a\u0648\u062c\u062f"
+        raise ValueError("Unknown G11 affine root response")
     if family == "uae.g11.unified.u01.l02.number_sets":
         fields = correct.strip().upper().split(",")
         if not fields or len(fields) != len(set(fields)) or not set(fields) <= set("NWZQIR") or "R" not in fields:
@@ -372,7 +379,7 @@ def syntactically_valid_wrong_answer(correct, family=None):
         raise ValueError("Valid-wrong fixture not distinct from expected")
     return wrong
 
-def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answer_mode="correct",wrong_answer_profile=None):
+def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answer_mode="correct",wrong_answer_profile=None,expected_family=None):
     """Generate, submit and check one real scoped Practice question."""
     if answer_mode not in ("correct","malformed","well_formed_wrong"):
         return {"status":"INVALID_PROBE_ANSWER_MODE"}
@@ -431,6 +438,9 @@ def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answ
         if len(row)!=5 or row[0].lower()!=lesson_id.lower() or not row[2] or not row[3].strip():
             return {"status":"QUESTION_FAMILY_OR_ANSWER_MISSING"}
         _,item_id,family,answer,parameter_json=row
+        if expected_family is not None and family != expected_family:
+            return {"status":"TARGET_FAMILY_NOT_SELECTED","family":family}
+
         # Original 2021 G1 U03 L14 Stage 2: only a genuinely generated
         # two-card mode must show the first-party two-blank SVG in the
         # authenticated student's real Practice page. This is a targeted
@@ -547,7 +557,8 @@ def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answ
     except urllib.error.HTTPError as exc:
         return {"status":"HTTP_ERROR","httpStatus":exc.code}
     except (ValueError,TypeError,IndexError,AssertionError) as exc:
-        return {"status":"PROBE_ASSERTION_OR_PARSE_ERROR","errorType":type(exc).__name__}
+        return {"status":"PROBE_ASSERTION_OR_PARSE_ERROR","errorType":type(exc).__name__,
+                "family":locals().get("family")}
     except (urllib.error.URLError,TimeoutError,ConnectionError,OSError,
             subprocess.CalledProcessError) as exc:
         return {"status":"NETWORK_OR_DB_ERROR","errorType":type(exc).__name__}
@@ -584,6 +595,14 @@ if __name__=="__main__":
             self.assertEqual(grade11_syntactically_valid_wrong_answer("\u2205",interval,"{}"),"\u211d")
             with self.assertRaises(ValueError):
                 grade11_syntactically_valid_wrong_answer("invalid",interval,"{}")
+
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("(-\u221e,-7) \u222a (11/2,\u221e)",interval,"{}"),"\u2205")
+            root="uae.g11.unified.u05.l05.affine_nth_root_equation"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u0644\u0627 \u064a\u0648\u062c\u062f",root,"{}"),"0")
+            for value in ("0","-3/7","17"):
+                self.assertEqual(grade11_syntactically_valid_wrong_answer(value,root,"{}"),"\u0644\u0627 \u064a\u0648\u062c\u062f")
+            with self.assertRaises(ValueError):
+                grade11_syntactically_valid_wrong_answer("invalid",root,"{}")
 
             sets="uae.g11.unified.u01.l02.number_sets"
             self.assertEqual(grade11_syntactically_valid_wrong_answer("N,W,Z,Q,R", sets, "{}"), "I,R")

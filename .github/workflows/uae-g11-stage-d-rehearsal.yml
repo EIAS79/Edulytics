@@ -8,6 +8,8 @@ on:
       - 'tools/curriculum/uae_g11_stage_d_rehearsal_fixture.py'
       - 'tools/curriculum/uae_g11_stage_d_runtime.py'
       - 'tools/phase29/b001_practice_attempt_probe.py'
+      - 'tools/curriculum/uae_g11_stage_d_companion_check.py'
+      - 'artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-*.json'
       - 'src/Edulytics.Services/Assessments/AssessmentBuilderService.cs'
       - 'tests/Edulytics.Tests/MathematicsIntelligence/UaeG11MultiSkillPracticeProjectionTests.cs'
       - 'src/Edulytics.Web/Views/Shared/_RichLessonContentV2.cshtml'
@@ -40,10 +42,11 @@ jobs:
         run: |
           dotnet restore tests/Edulytics.Tests/Edulytics.Tests.csproj
           dotnet build tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-restore
-      - name: Affected assessment, lesson scope and shared renderer regressions
+      - name: D.4 affected row reduction and exact response regression
         run: |
+          python3 tools/curriculum/uae_g11_stage_d_companion_check.py
           python3 tools/phase29/b001_practice_attempt_probe.py
-          dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11MultiSkillPracticeProjectionTests|FullyQualifiedName~AssessmentBuilderAcceptanceCorrectiveTests|FullyQualifiedName~AssessmentBuilderGenerationPlannerTests|FullyQualifiedName~Stage19AssessmentBuilderMigrationTests|FullyQualifiedName~ExactLessonPracticeAlignmentTests|FullyQualifiedName~RehearsalLessonGenerationTests" --logger "trx;LogFileName=g11-runtime-d4-regression.trx" --results-directory "${{ runner.temp }}/g11-runtime-d4"
+          dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11UnifiedRowOperationsTests|FullyQualifiedName~UaeG10GeneralAugmentedMatricesTests|FullyQualifiedName~UaeG11UnifiedRadicalEquationInequalityTests|FullyQualifiedName~UaeG11UnifiedCompoundInequalityTests|FullyQualifiedName~UaeG11MultiSkillPracticeProjectionTests" --logger "trx;LogFileName=g11-runtime-d4-regression.trx" --results-directory "${{ runner.temp }}/g11-runtime-d4"
       - name: Verify tests actually executed
         run: |
           python3 - <<'PY'
@@ -80,6 +83,7 @@ jobs:
       EDULYTICS_CI_REHEARSAL: 'true'
       EDULYTICS_CI_REHEARSAL_PROGRAMME: UAE-G11
       EDULYTICS_G11_CI_RELEASE_REHEARSAL: DERIVED_TEST_FIXTURE_ONLY
+      EDULYTICS_G11_D4_PRACTICE_RETEST: "37,60"
       EDULYTICS_CLEAN_DATABASE_NAME: edulytics_clean_ci
       EDULYTICS_CLEAN_SEED_CONFIRM: I_CONFIRM_NEW_EMPTY_DATABASE
       ConnectionStrings__DefaultConnection: 'Host=127.0.0.1;Port=5432;Database=edulytics_clean_ci;Username=postgres;Password=postgres;SSL Mode=Disable'
@@ -112,7 +116,7 @@ jobs:
           dotnet build src/Edulytics.Web/Edulytics.Web.csproj -c Release --no-restore
           dotnet build tools/Edulytics.CleanSeed/Edulytics.CleanSeed.csproj -c Release --no-restore -p:BuildProjectReferences=false
           dotnet build tools/Edulytics.CiFixtures/Edulytics.CiFixtures.csproj -c Release --no-restore -p:BuildProjectReferences=false
-      - name: D.3 disposable derived-fixture catalogue and Practice diagnostic
+      - name: D.4 disposable exact-family Practice retest (not final D.3)
         if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           set -euo pipefail
@@ -128,7 +132,7 @@ jobs:
             exit 1
           fi
           grep -q 'MEETING_DEMO_SEED_COMPLETED' /tmp/g11-fixture.log
-          if python3 -c 'import json; from pathlib import Path; exit(0 if json.loads(Path("src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json").read_text(encoding="utf-8-sig"))["Status"]=="Published" else 1)'; then
+          if [ -z "$EDULYTICS_G11_D4_PRACTICE_RETEST" ] && python3 -c 'import json; from pathlib import Path; exit(0 if json.loads(Path("src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json").read_text(encoding="utf-8-sig"))["Status"]=="Published" else 1)'; then
             python3 -m pip install --disable-pip-version-check 'playwright==1.56.0'
             python3 -m playwright install --with-deps chromium
           fi
