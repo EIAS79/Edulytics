@@ -45,7 +45,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-17T21:30:38.106030+00:00",
+  "updatedAtUtc": "2026-12-17T21:57:26.580975+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -383,5 +383,40 @@
     "sourceDenominatorVerifiedCount": 49,
     "sourceDenominatorUnverifiedCount": 81,
     "releaseAcceptance": false
+  },
+  "latestD1PageSpanAndGraphLabRepair": {
+    "testedSha": "8f157080a33a075d8f38b71358526ac212c76225",
+    "runId": 50166638218,
+    "jobId": 154703474513,
+    "artifactId": 17167557754,
+    "result": "PASS_TARGETED_G11_067_ONLY",
+    "testsPassed": 14,
+    "testsFailed": 0,
+    "testsSkipped": 0,
+    "priorRepair": {
+      "testedSha": "dd7b94e30309959da1fdcb9acaad9a17796364f4",
+      "runId": 50165507316,
+      "jobId": 154699509648,
+      "testsPassed": 6,
+      "testsFailed": 0,
+      "testsSkipped": 0
+    },
+    "evidencePaths": [
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-page-span-reconciliation.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-graph-lab-repair.json"
+    ],
+    "correctedLocatorRows": 457,
+    "sourceParentIdsMigrated": 80,
+    "duplicateLabelOriginalVariants": 2,
+    "originalGraphLabGroups": 8,
+    "originalGraphLabVisuals": 8,
+    "addedSourceParentRows": 16,
+    "addedSourceLearningActions": 20,
+    "sourceDenominatorVerifiedCount": 49,
+    "sourceDenominatorUnverifiedCount": 81,
+    "d1Status": "D_PENDING_A_C_EVIDENCE",
+    "releaseAcceptance": false,
+    "recordedAtUtc": "2026-12-17T21:57:26.580975+00:00",
+    "remainingSpecificGap": "G3 p124 and G5 p36 mixed review cross-lesson equivalences; 36 question locations not individually cross-linked. Whole grade independent source denominator remains unverified."
   }
 }
