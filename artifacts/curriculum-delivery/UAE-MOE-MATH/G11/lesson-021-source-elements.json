@@ -11151,24 +11151,7 @@
   "sourceElementDenominatorVerified": false,
   "sourceInventoryStatus": "DENOMINATOR_INCOMPLETE",
   "sourceParityPercent": null,
-  "unresolved": [
-    {
-      "sourceElementId": "G11-021-T2-Q7-UNAVAILABLE",
-      "status": "SOURCE_UNAVAILABLE",
-      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
-      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
-      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
-      "nonBlockingForVisibleContentAuthoring": true
-    },
-    {
-      "sourceElementId": "G11-021-T2-Q8-UNAVAILABLE",
-      "status": "SOURCE_UNAVAILABLE",
-      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
-      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
-      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
-      "nonBlockingForVisibleContentAuthoring": true
-    }
-  ],
+  "unresolved": [],
   "staticReview": "Visually reviewed T2 PDF175–181. 23 numbered printed items/activities and their subitems are mapped. Two Q7–8 references have no bodies in PDF178; separate Q24 review and Q24 activity retained. No inferred tasks and no measured 100% parity. Supplementary General 2025–2026 PDF486–487 reproduces the same absent Q7–8 bodies and Example 1 reference. Existing Example 1 skill contracts cover evidenced objectives; exact bodies remain unavailable.",
   "contentVersion": "uae-g11-unified-u03-l05-authored-v1-20261130",
   "branch": "feat/uae-g11-unified-arabic-abc-v2",
@@ -11177,7 +11160,7 @@
   "stageD": "NOT_STARTED",
   "sourceOmissionDisposition": {
     "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
-    "status": "SOURCE_UNAVAILABLE",
+    "status": "OWNER_APPROVED_EDITORIAL_OMISSION",
     "supplementarySource": {
       "file": "UAE_G11_General_StudentBook_Vol1_2025-2026.pdf",
       "pathway": "General",
@@ -11200,7 +11183,7 @@
       "Both Arabic editions visibly omit exercise bodies 7 and 8 between identical Q3–6 and Q9; both homework tables still refer to example 1.",
       "Example 1 is matrix data organization; existing source-scoped matrix_data_order, matrix_dimensions and matrix_entry contracts already cover the demonstrated skills. No additional distinct skill was established."
     ],
-    "disposition": "Authoring can continue for visible source and evidenced skills; retain both unavailable references in denominator and defer exact source reconciliation. Do not claim recovered question bodies or 100% parity.",
+    "disposition": "Owner-approved editorial omission. Existing original Q13/Q16 skill equivalents verified by recorded static check. No source body recovery required for this case. Full lesson denominator and semantic parity remain pending.",
     "ownerInstruction": "كمل",
     "interpretation": "Continuation requested in direct response to the stated source-omission decision; interpreted as permission to proceed with documented omission, not as explicit confirmation of exact source parity or official deletion.",
     "officialDeletionVerified": false,
@@ -11208,7 +11191,8 @@
     "sourceParityPercent": null,
     "nonBlockingForVisibleContentAuthoring": true,
     "stageDReviewRequired": true,
-    "approvedSourceSnapshotUnchanged": true
+    "approvedSourceSnapshotUnchanged": true,
+    "originalBodiesRecovered": false
   },
   "ownerSourceDecision": {
     "status": "APPROVED_CASE_STATIC_COVERAGE_VERIFIED",
@@ -11218,6 +11202,17 @@
       "Q13",
       "Q16"
     ],
+    "fullLessonDenominatorReview": "PENDING",
+    "releaseAcceptance": false,
+    "caseDisposition": "OWNER_APPROVED_EDITORIAL_OMISSION",
+    "standaloneCaseBlocker": false,
+    "originalSourceRecovered": false
+  },
+  "ownerResolvedSourceCase": {
+    "disposition": "OWNER_APPROVED_EDITORIAL_OMISSION",
+    "ownerDecision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717474433",
+    "existingStaticCheck": "PASS",
+    "historicEvidencePreservedIn": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-owner-case-reconciliation.json",
     "fullLessonDenominatorReview": "PENDING",
     "releaseAcceptance": false
   }

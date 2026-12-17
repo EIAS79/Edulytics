@@ -26,24 +26,7 @@
   "testsRun": "WRITTEN_NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
-  "remainingGaps": [
-    {
-      "sourceElementId": "G11-021-T2-Q7-UNAVAILABLE",
-      "status": "SOURCE_UNAVAILABLE",
-      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
-      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
-      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
-      "nonBlockingForVisibleContentAuthoring": true
-    },
-    {
-      "sourceElementId": "G11-021-T2-Q8-UNAVAILABLE",
-      "status": "SOURCE_UNAVAILABLE",
-      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
-      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
-      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
-      "nonBlockingForVisibleContentAuthoring": true
-    }
-  ],
+  "remainingGaps": [],
   "authoringEvidence": {
     "parentCommit": "943826bb6434a9a1a50f8fee5af5a2b56eafd4c7",
     "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l05-ar.rich-lesson-v2.json",
@@ -92,11 +75,11 @@
     "externalContentAdopted": false,
     "testsRun": "NOT_RUN",
     "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-evidence.md",
-    "nextAction": "Obtain complete matching source page or documented owner resolution of source omission."
+    "nextAction": "Owner resolution recorded; no additional recovery required for the two omitted labels. Full lesson coverage verification remains."
   },
   "sourceOmissionDisposition": {
     "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
-    "status": "SOURCE_UNAVAILABLE",
+    "status": "OWNER_APPROVED_EDITORIAL_OMISSION",
     "supplementarySource": {
       "file": "UAE_G11_General_StudentBook_Vol1_2025-2026.pdf",
       "pathway": "General",
@@ -119,7 +102,7 @@
       "Both Arabic editions visibly omit exercise bodies 7 and 8 between identical Q3–6 and Q9; both homework tables still refer to example 1.",
       "Example 1 is matrix data organization; existing source-scoped matrix_data_order, matrix_dimensions and matrix_entry contracts already cover the demonstrated skills. No additional distinct skill was established."
     ],
-    "disposition": "Authoring can continue for visible source and evidenced skills; retain both unavailable references in denominator and defer exact source reconciliation. Do not claim recovered question bodies or 100% parity.",
+    "disposition": "Owner-approved editorial omission. Existing original Q13/Q16 skill equivalents verified by recorded static check. No source body recovery required for this case. Full lesson denominator and semantic parity remain pending.",
     "ownerInstruction": "كمل",
     "interpretation": "Continuation requested in direct response to the stated source-omission decision; interpreted as permission to proceed with documented omission, not as explicit confirmation of exact source parity or official deletion.",
     "officialDeletionVerified": false,
@@ -127,11 +110,12 @@
     "sourceParityPercent": null,
     "nonBlockingForVisibleContentAuthoring": true,
     "stageDReviewRequired": true,
-    "approvedSourceSnapshotUnchanged": true
+    "approvedSourceSnapshotUnchanged": true,
+    "originalBodiesRecovered": false
   },
   "stageDOutstanding": [
     "Independent runtime/build/visual and Arabic-only routing tests; not executed.",
-    "Source denominator remains incomplete for two unprinted exercise references; no claim of exact 100% parity. Reconcile if complete bodies become available."
+    "Owner-approved specific source case resolved in existing original equivalents; independent full visible-source denominator/semantic verification remains pending; no release acceptance."
   ],
   "ownerSourceDecision": {
     "status": "APPROVED_CASE_STATIC_COVERAGE_VERIFIED",
@@ -141,6 +125,17 @@
       "Q13",
       "Q16"
     ],
+    "fullLessonDenominatorReview": "PENDING",
+    "releaseAcceptance": false,
+    "caseDisposition": "OWNER_APPROVED_EDITORIAL_OMISSION",
+    "standaloneCaseBlocker": false,
+    "originalSourceRecovered": false
+  },
+  "ownerResolvedSourceCase": {
+    "disposition": "OWNER_APPROVED_EDITORIAL_OMISSION",
+    "ownerDecision": "https://github.com/EIAS79/Edulytics/pull/657#issuecomment-7717474433",
+    "existingStaticCheck": "PASS",
+    "historicEvidencePreservedIn": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-owner-case-reconciliation.json",
     "fullLessonDenominatorReview": "PENDING",
     "releaseAcceptance": false
   }

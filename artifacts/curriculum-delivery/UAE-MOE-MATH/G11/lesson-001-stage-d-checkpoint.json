@@ -45,7 +45,7 @@
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
   ],
   "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-15T07:29:52.409622+00:00",
+  "updatedAtUtc": "2026-12-17T21:29:40.033302+00:00",
   "ciRefKind": "branch",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
@@ -329,6 +329,40 @@
     "sourceDenominatorUnverifiedCount": 81,
     "correctedCurrentEvidenceReferences": 40,
     "d1Status": "D_PENDING_A_C_EVIDENCE",
+    "releaseAcceptance": false
+  },
+  "latestD1GuardDiagnostics": {
+    "failedRun": 50159491039,
+    "failedSha": "21eee7b35d1014830bcbc013aeacbf704b778224",
+    "secondRun": 50160603060,
+    "secondSha": "b5de41a0db47d2a0d5798904f3ad40ad264675f0",
+    "secondArtifactId": 17163879181,
+    "negativeHtml404": 4,
+    "negativeApi404": 4,
+    "positiveStudentPassed": 6,
+    "positiveTeacherFailedHttp500": 6,
+    "repairSha": "9b517d86e4f6b798ecd03541e00c7919b1f0fe24",
+    "repair": "Optional Head section rendered by shared staff layout",
+    "retestRun": 50161594315,
+    "retestStatus": "IN_PROGRESS_AT_CAPTURE",
+    "derivedFixtureOnly": true,
+    "releaseAcceptance": false
+  },
+  "latestD1SourceCaseReconciliation": {
+    "ownerCases": [
+      21,
+      50,
+      82
+    ],
+    "ownerEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-owner-case-reconciliation.json",
+    "printedAliasLessons": [
+      119,
+      121
+    ],
+    "printedAliasSourceRows": 28,
+    "aliasEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-printed-alias-reconciliation.json",
+    "sourceDenominatorVerifiedCount": 49,
+    "sourceDenominatorUnverifiedCount": 81,
     "releaseAcceptance": false
   }
 }
