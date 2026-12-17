@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-17T21:29:40.033302+00:00",
+  "updatedAtUtc": "2026-12-17T21:30:38.106030+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -6316,9 +6316,28 @@
     "repairSha": "9b517d86e4f6b798ecd03541e00c7919b1f0fe24",
     "repair": "Optional Head section rendered by shared staff layout",
     "retestRun": 50161594315,
-    "retestStatus": "IN_PROGRESS_AT_CAPTURE",
+    "retestStatus": "PASS_DERIVED_D1_GUARD",
     "derivedFixtureOnly": true,
-    "releaseAcceptance": false
+    "releaseAcceptance": false,
+    "confirmedRetest": {
+      "runId": 50161594315,
+      "jobId": 154685742211,
+      "artifactId": 17166168959,
+      "testedSha": "9b517d86e4f6b798ecd03541e00c7919b1f0fe24",
+      "result": "PASS_DERIVED_D1_GUARD",
+      "build": "PASS",
+      "migrationAndFixture": "PASS",
+      "catalogueIdentities": 130,
+      "units": 19,
+      "positiveArabicControlsPassed": 12,
+      "negativeHtml404Passed": 4,
+      "negativeApi404Passed": 4,
+      "teacherHttp500ResolvedInRetest": true,
+      "mode": "DERIVED_TEST_FIXTURE_DB_READER",
+      "exactProductionJsonNegativeE2E": false,
+      "releaseAcceptance": false,
+      "recordedAtUtc": "2026-12-17T21:30:38.106030+00:00"
+    }
   },
   "latestD1SourceCaseReconciliation": {
     "ownerCases": [

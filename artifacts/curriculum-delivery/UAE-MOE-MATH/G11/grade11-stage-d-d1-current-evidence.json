@@ -517,7 +517,9 @@
     ],
     "approvedOmissionDecisionsRetained": true,
     "semanticParity": "UNKNOWN",
-    "sourceYearNotStandaloneBlocker": true
+    "sourceYearNotStandaloneBlocker": true,
+    "ownerCaseReconciliationEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-owner-case-reconciliation.json",
+    "printedAliasReconciliationEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-printed-alias-reconciliation.json"
   },
   "ciEvidence": [
     {
@@ -2363,5 +2365,24 @@
       "recordedCanonicalBodySha256": "1f6cbb729f620c9da2d4aa8fdc0d6daa9da4eefa30ee55252515b7adb8d90615",
       "matchedDefinition": "nativeFileBytes"
     }
-  ]
+  ],
+  "latestArabicPathwayGuard": {
+    "runId": 50161594315,
+    "jobId": 154685742211,
+    "artifactId": 17166168959,
+    "testedSha": "9b517d86e4f6b798ecd03541e00c7919b1f0fe24",
+    "result": "PASS_DERIVED_D1_GUARD",
+    "build": "PASS",
+    "migrationAndFixture": "PASS",
+    "catalogueIdentities": 130,
+    "units": 19,
+    "positiveArabicControlsPassed": 12,
+    "negativeHtml404Passed": 4,
+    "negativeApi404Passed": 4,
+    "teacherHttp500ResolvedInRetest": true,
+    "mode": "DERIVED_TEST_FIXTURE_DB_READER",
+    "exactProductionJsonNegativeE2E": false,
+    "releaseAcceptance": false,
+    "recordedAtUtc": "2026-12-17T21:30:38.106030+00:00"
+  }
 }
