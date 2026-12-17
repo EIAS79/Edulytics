@@ -107,7 +107,24 @@ jobs:
             tail -n 80 /tmp/g11-web.log | grep -Eiv 'password|credential|secret|connection' || true
             exit 1
           fi
-          python3 tools/curriculum/uae_g11_stage_d_d1_guard.py
+          if ! python3 tools/curriculum/uae_g11_stage_d_d1_guard.py; then
+            # Emit only exception types and application stack frames. Never
+            # upload raw server logs or auth/session/request data.
+            python3 - <<'PY'
+          import pathlib,re
+          src=pathlib.Path('/tmp/g11-web.log').read_text(encoding='utf-8',errors='replace')
+          lines=[]
+          for line in src.splitlines():
+              m=re.search(r'\b([\w.]+(?:Exception|Error)):',line)
+              if m: lines.append(m.group(1))
+              elif re.match(r'^\s*at (?:Edulytics\.|AspNetCoreGeneratedDocument\.)',line):
+                  lines.append(line.strip().split(' in /')[0][:400])
+          dst=pathlib.Path('/tmp/uae-g11-stage-d-runtime/d1-exception-types-and-frames.txt')
+          dst.write_text('\n'.join(lines[-100:])+'\n',encoding='utf-8')
+          print(dst.read_text(encoding='utf-8'))
+          PY
+            exit 1
+          fi
       - name: Preserve D.1 guard evidence
         if: always()
         uses: actions/upload-artifact@v4

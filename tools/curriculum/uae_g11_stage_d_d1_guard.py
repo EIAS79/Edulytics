@@ -76,14 +76,29 @@ def main():
         def paths(row):
             return ((student,"/student/learning/lesson/"+row["id"]),
                     (teacher,"/lesson-content/"+row["id"]))
+        failures=[]
+        def attempt(label, row, path, culture, operation):
+            try:
+                status=operation()
+                record(label,lessonCode=row["code"],path=path,culture=culture,status=status)
+            except Exception as error:
+                item={"check":label,"lessonCode":row["code"],"path":path,"culture":culture,
+                      "errorType":type(error).__name__}
+                if isinstance(error, urllib.error.HTTPError):
+                    item["httpStatus"]=error.code
+                failures.append(item)
+                record(label+"_FAIL",**{k:v for k,v in item.items() if k!="check"})
+                print("G11_D1_PROBE_FAILURE",json.dumps(item),flush=True)
         def positive(row):
             for session,path in paths(row):
                 for culture in ("ar","en"):
-                    page=html.unescape(get_page(session,path+"?culture="+culture))
-                    assert row["title"] in page and MARKER not in page, path
-                    if session is student:
-                        assert_arabic_sections(page,row["title"])
-                    record("ARABIC_POSITIVE",lessonCode=row["code"],path=path,culture=culture,status=200)
+                    def read_positive():
+                        page=html.unescape(get_page(session,path+"?culture="+culture))
+                        assert row["title"] in page and MARKER not in page, path
+                        if session is student:
+                            assert_arabic_sections(page,row["title"])
+                        return 200
+                    attempt("ARABIC_POSITIVE",row,path,culture,read_positive)
         positive(target)
         positive(control)
         rid=inserted[target["code"],"ar"]
@@ -92,14 +107,22 @@ def main():
         assert sql('SELECT "Title" FROM "CurriculumLessonContentTranslations" WHERE "Id"='+quote(enid)+'::uuid;')==MARKER
         for session,path in paths(target):
             for culture in ("ar","en"):
-                record("MISSING_ARABIC_DENIED",lessonCode=target["code"],path=path,culture=culture,status=denied(session,path+"?culture="+culture))
+                attempt("MISSING_ARABIC_DENIED",target,path,culture,
+                        lambda:denied(session,path+"?culture="+culture))
                 # Real JSON endpoint must fail before invoking video discovery.
-                record("MISSING_ARABIC_API_DENIED",lessonCode=target["code"],path=path+"/youtube",culture=culture,status=denied(session,path+"/youtube?culture="+culture))
+                attempt("MISSING_ARABIC_API_DENIED",target,path+"/youtube",culture,
+                        lambda:denied(session,path+"/youtube?culture="+culture))
         positive(control)
         assert len([r for r in report["checks"] if r["check"]=="MISSING_ARABIC_DENIED"])==4
         assert len([r for r in report["checks"] if r["check"]=="MISSING_ARABIC_API_DENIED"])==4
+        assert len([r for r in report["checks"] if r["check"]=="ARABIC_POSITIVE"])==12
+        assert not failures, failures
         report["guard"]="PASS"
         print("G11_D1_ARABIC_GUARD_PASS 4 HTML denials, 4 API denials, 12 positive controls; DB reader fixture only",flush=True)
+    except Exception as error:
+        report["guard"]="FAIL"
+        report["failureType"]=type(error).__name__
+        raise
     finally:
         (OUT / "d1-arabic-guard.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
 
