@@ -95,8 +95,9 @@ def main():
                     def read_positive():
                         page=html.unescape(get_page(session,path+"?culture="+culture))
                         assert row["title"] in page and MARKER not in page, path
-                        if session is student:
-                            assert_arabic_sections(page,row["title"])
+                        assert_arabic_sections(page,row["title"])
+                        if session is teacher:
+                            assert "/css/lesson-youtube-studio.css" in page
                         return 200
                     attempt("ARABIC_POSITIVE",row,path,culture,read_positive)
         positive(target)

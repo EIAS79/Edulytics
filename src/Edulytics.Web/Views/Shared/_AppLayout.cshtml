@@ -34,6 +34,7 @@
     <link rel="stylesheet"
           href="~/css/arabic-rtl.css"
           asp-append-version="true" />
+    @await RenderSectionAsync("Head", required: false)
 </head>
 <body class="ed-app-body ed-v3-body">
     <div class="ed-v3-shell">
