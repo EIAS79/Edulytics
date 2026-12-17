@@ -45,4 +45,20 @@ public sealed class UaeG11Lesson067TrigEquationTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"bounded_root_set_degrees",p,"30,30"));
         Assert.False(ExactSkillContractQuestionEngine.Verify(Prefix+"bounded_root_set_degrees",p,"30,210"));
     }
+    [Theory]
+    [InlineData("GEN-G6-Q5-REPEAT", "120\u00b0\u060c 240\u00b0", 1, false)]
+    [InlineData("GEN-G6-Q6-REPEAT", "105\u00b0\u060c 165\u00b0\u060c 285\u00b0\u060c 345\u00b0", 2, true)]
+    public void RepeatedPrintedLabelsHaveDistinctOriginalRootSets(string id, string answer, int multiplier, bool sine)
+    {
+        var rich = RichLessonContentV2Registry.Find(Lesson, "ar");
+        Assert.NotNull(rich);
+        var item = Assert.Single(rich!.WorkedExamples, x => x.Title.StartsWith(id + " ", StringComparison.Ordinal));
+        Assert.Contains(sine ? "sin 2x=\u22121/2" : "cos x=\u22121/2", item.Question);
+        var independentlySolved = Enumerable.Range(0, 361)
+            .Where(x => Math.Abs((sine ? Math.Sin(multiplier*x*Math.PI/180) : Math.Cos(multiplier*x*Math.PI/180)) + 0.5) < 1e-10)
+            .Select(x => x.ToString(System.Globalization.CultureInfo.InvariantCulture) + "\u00b0");
+        Assert.Equal(answer, string.Join("\u060c ", independentlySolved));
+        Assert.Equal(answer, item.Answer);
+        Assert.Equal(4, item.Steps.Count);
+    }
 }
