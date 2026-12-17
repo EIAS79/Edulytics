@@ -61,4 +61,24 @@ public sealed class UaeG11Lesson067TrigEquationTests
         Assert.Equal(answer, item.Answer);
         Assert.Equal(4, item.Steps.Count);
     }
+
+    [Theory]
+    [InlineData("ACT1")]
+    [InlineData("ACT2")]
+    [InlineData("Q1")]
+    [InlineData("Q2")]
+    [InlineData("Q3")]
+    [InlineData("Q4")]
+    [InlineData("Q5")]
+    [InlineData("Q6")]
+    public void OriginalGraphLabHasWorkedSolutionAndGraph(string id)
+    {
+        var rich = RichLessonContentV2Registry.Find(Lesson, "ar");
+        Assert.NotNull(rich);
+        var prefix = "GEN-GRAPH-LAB-" + id + " ";
+        var item = Assert.Single(rich!.WorkedExamples, x => x.Title.StartsWith(prefix, StringComparison.Ordinal));
+        Assert.False(string.IsNullOrWhiteSpace(item.Answer));
+        Assert.True(item.Steps.Count >= 3);
+        Assert.Single(rich.Visuals, x => x.Title.StartsWith(prefix, StringComparison.Ordinal));
+    }
 }

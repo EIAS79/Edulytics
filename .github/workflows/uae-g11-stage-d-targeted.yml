@@ -59,7 +59,24 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
         run: |
-          if [ "$BEFORE" = "da14e28e515b0471b52a88e66459fae58743b511" ]; then
+          if [ "$BEFORE" = "dd7b94e30309959da1fdcb9acaad9a17796364f4" ]; then
+            python3 - <<'PY'
+          import os,subprocess
+          paths = subprocess.check_output(['git','diff','--name-only',os.environ['BEFORE'],'HEAD'],text=True).splitlines()
+          b='artifacts/curriculum-delivery/UAE-MOE-MATH/G11/'
+          allowed={
+              '.github/workflows/uae-g11-stage-d-targeted.yml',
+              'tools/curriculum/uae_g11_stage_d_067_graph_check.py',
+              'tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson067TrigEquationTests.cs',
+              'src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json',
+              'src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json',
+              b+'full-grade-progress.json', b+'grade11-stage-d-d1-graph-lab-repair.json',
+              *[b+'lesson-067-'+suffix for suffix in ('content-draft.json','native-rich-v2-candidate.json','source-elements.json','source-evidence.md','stage-a-c-checkpoint.json','stage-c-exact-contract.json','teacher-rubric.json')]
+          }
+          assert set(paths)<=allowed, paths
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('source067=true\ngraph067=true\nq84=false\n')
+          PY
+          elif [ "$BEFORE" = "da14e28e515b0471b52a88e66459fae58743b511" ]; then
             python3 - <<'PY'
           import os,subprocess
           paths = subprocess.check_output(['git','diff','--name-only',os.environ['BEFORE'],'HEAD'],text=True).splitlines()
@@ -104,8 +121,11 @@ jobs:
         if: steps.scope.outputs.q84 == 'true'
         run: python3 tools/curriculum/uae_g11_stage_d_q84_check.py
       - name: Verify G11-067 repaired source locations and original equivalents
-        if: steps.scope.outputs.source067 == 'true'
+        if: steps.scope.outputs.source067 == 'true' && steps.scope.outputs.graph067 != 'true'
         run: python3 tools/curriculum/uae_g11_stage_d_067_source_check.py
+      - name: Verify G11-067 graph lab and preserved scope
+        if: steps.scope.outputs.graph067 == 'true'
+        run: python3 tools/curriculum/uae_g11_stage_d_067_graph_check.py
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.200'
@@ -126,6 +146,7 @@ jobs:
       - name: Require actual targeted test execution
         env:
           Q84: ${{ steps.scope.outputs.q84 }}
+          GRAPH067: ${{ steps.scope.outputs.graph067 }}
           SOURCE067: ${{ steps.scope.outputs.source067 }}
         run: |
           python3 - <<'PY'
@@ -133,7 +154,7 @@ jobs:
           path=pathlib.Path(os.environ['RUNNER_TEMP'])/'g11-d4-targeted'/'g11-d4-targeted.trx'
           counters=ET.parse(path).getroot().find('.//{*}Counters').attrib
           print(counters)
-          assert int(counters['executed']) >= (6 if os.environ.get('SOURCE067') == 'true' else 4 if os.environ.get('Q84') == 'true' else 18)
+          assert int(counters['executed']) >= (14 if os.environ.get('GRAPH067') == 'true' else 6 if os.environ.get('SOURCE067') == 'true' else 4 if os.environ.get('Q84') == 'true' else 18)
           assert int(counters['failed'])==0 and int(counters['passed'])==int(counters['executed'])==int(counters['total'])
           print('TARGETED_D4_PASS_ONLY; FINAL_CI_NOT_RUN; NO_RELEASE_ACCEPTANCE')
           PY

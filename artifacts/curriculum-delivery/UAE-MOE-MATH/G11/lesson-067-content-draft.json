@@ -59,7 +59,7 @@
     "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
     "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.",
-    "G3 PDF204 / G6 PDF31: separate graphing demonstrations and six exercise actions need independent source-action reconciliation; concept alone is not denominator completion."
+    "G3 PDF204 / G6 PDF31 graphing-lab source mapping repaired with eight original task groups and 20 source learning actions; independent targeted tests pending."
   ],
   "indexCode": "G11-067",
   "title": "حل المعادلات المثلثية",
@@ -4362,6 +4362,140 @@
       "families": [
         "uae.g11.unified.u10.l05.proof_step_choice"
       ]
+    },
+    {
+      "id": "GEN-GRAPH-LAB-ACT1",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "استخدم الرسم البياني لحل sin x=0.6 عندما 0°≤x<360°.",
+      "answer": "x≈36.87°، 143.13°",
+      "steps": [
+        "ارسم y=sin x وy=0.6 على الآلة الحاسبة في وضع الدرجات، ضمن الفترة المعطاة.",
+        "اقرأ نقطتي التقاطع، ثم استعمل sin⁻¹(0.6)≈36.87° و180°−36.87°≈143.13° للتحقق.",
+        "كلا التقاطعين داخل الفترة؛ لا توجد نقاط تقاطع أخرى في دورة واحدة."
+      ],
+      "printedParts": [
+        "step1",
+        "step2"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "GEN-GRAPH-LAB-ACT2",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "مثّل طرفي (tan²x+2)cos x=0 في [0°,360°)، وفسّر عدم وجود حلول.",
+      "answer": "لا حلول حقيقية.",
+      "steps": [
+        "ارسم y=(tan²x+2)cos x وy=0 في وضع الدرجات، وافصل الرسم عند 90° و270° لأن tan غير معرفة.",
+        "عندما cos x≠0 فإن tan²x+2≥2، ولذلك لا يمكن أن يكون حاصل الضرب صفراً.",
+        "عند 90° و270° التعبير غير معرّف؛ لا تعدهما حلولاً. لا يوجد تقاطع حقيقي مع محور x."
+      ],
+      "printedParts": [
+        "step1",
+        "step2"
+      ],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "GEN-GRAPH-LAB-Q1",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "حل sin x=0.8 بيانياً في [0°,360°).",
+      "answer": "x≈53.13°، 126.87°",
+      "steps": [
+        "ارسم منحنى الجيب والمستقيم الأفقي y=0.8.",
+        "توجد نقطتا تقاطع في الربعين الأول والثاني؛ sin⁻¹(0.8)≈53.13°.",
+        "الحل الثاني 180°−53.13°≈126.87°. تحقق من الفترة ومن التقاطعين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "GEN-GRAPH-LAB-Q2",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "حل tan x=2cos x بيانياً في [0°,360°).",
+      "answer": "x≈51.33°، 128.67°",
+      "steps": [
+        "ارسم y=tan x وy=2cos x مع استبعاد 90° و270°. اقرأ تقاطع المنحنيين.",
+        "للتحقق، اضرب في cos x≠0: sin x=2cos²x، ثم 2sin²x+sin x−2=0.",
+        "الجذر المقبول sin x=(√17−1)/4≈0.7808؛ الجذر الآخر أصغر من −1. ينتج x≈51.33° و128.67°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "GEN-GRAPH-LAB-Q3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "حل 4cos x+5=0.5 بيانياً في [0°,360°).",
+      "answer": "لا حلول حقيقية.",
+      "steps": [
+        "ارسم y=4cos x+5 وy=0.5.",
+        "مدى المنحنى [1,9]؛ المستقيم أدنى من أصغر قيمة.",
+        "إذن لا تقاطع؛ جبرياً cos x=−9/8 خارج المدى [−1,1]."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "GEN-GRAPH-LAB-Q4",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "حل 0.4cos x=2 بيانياً عندما −720°≤x<720°.",
+      "answer": "لا حلول حقيقية.",
+      "steps": [
+        "اضبط نافذة الرسم من −720° إلى 720° وارسم y=0.4cos x وy=2.",
+        "المدى [−0.4,0.4] في جميع الدورات، فلا يصل المنحنى إلى المستقيم.",
+        "لا حلول في الفترة؛ cos x=5 غير ممكنة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "GEN-GRAPH-LAB-Q5",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "حل sin 3x=sin x بيانياً في [0°,360°).",
+      "answer": "0°، 45°، 135°، 180°، 225°، 315°",
+      "steps": [
+        "ارسم منحنيي y=sin 3x وy=sin x وحدد التقاطعات في الدورة.",
+        "استعمل sin 3x−sin x=2cos 2x sin x. الحلول تنتج من sin x=0 أو cos 2x=0.",
+        "داخل الفترة نصف المفتوحة: 0°،180° ومن الفرع الثاني 45°،135°،225°،315°. لا تضم 360° إلى الحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
+    },
+    {
+      "id": "GEN-GRAPH-LAB-Q6",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "topic": "حل المعادلات المثلثية بالتمثيل البياني",
+      "prompt": "حل sin 2x−4sin x=0 بيانياً في [−360°,360°).",
+      "answer": "−360°، −180°، 0°، 180°",
+      "steps": [
+        "ارسم y=sin 2x−4sin x ومحور x في الفترة المعطاة.",
+        "بالتحليل sin x(2cos x−4)=0؛ المعادلة cos x=2 ليس لها حل.",
+        "حل sin x=0 داخل الفترة هو −360°،−180°،0°،180°. استبعد 360° وفق حد الفترة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": []
     }
   ],
   "sourceLocationDraft": [
@@ -8012,6 +8146,146 @@
       "item": "TEST-Q30",
       "group": "GEN-TEST-Q30",
       "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-ACT1",
+      "group": "GEN-GRAPH-LAB-ACT1",
+      "printedParts": [
+        "step1",
+        "step2"
+      ]
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-ACT1",
+      "group": "GEN-GRAPH-LAB-ACT1",
+      "printedParts": [
+        "step1",
+        "step2"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-ACT2",
+      "group": "GEN-GRAPH-LAB-ACT2",
+      "printedParts": [
+        "step1",
+        "step2"
+      ]
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-ACT2",
+      "group": "GEN-GRAPH-LAB-ACT2",
+      "printedParts": [
+        "step1",
+        "step2"
+      ]
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-Q1",
+      "group": "GEN-GRAPH-LAB-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-Q1",
+      "group": "GEN-GRAPH-LAB-Q1",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-Q2",
+      "group": "GEN-GRAPH-LAB-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-Q2",
+      "group": "GEN-GRAPH-LAB-Q2",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-Q3",
+      "group": "GEN-GRAPH-LAB-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-Q3",
+      "group": "GEN-GRAPH-LAB-Q3",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-Q4",
+      "group": "GEN-GRAPH-LAB-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-Q4",
+      "group": "GEN-GRAPH-LAB-Q4",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-Q5",
+      "group": "GEN-GRAPH-LAB-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-Q5",
+      "group": "GEN-GRAPH-LAB-Q5",
+      "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 204,
+      "printedPage": 760,
+      "item": "GRAPH-LAB-Q6",
+      "group": "GEN-GRAPH-LAB-Q6",
+      "printedParts": []
+    },
+    {
+      "book": "G6",
+      "physicalPage": 31,
+      "printedPage": 808,
+      "item": "GRAPH-LAB-Q6",
+      "group": "GEN-GRAPH-LAB-Q6",
+      "printedParts": []
     }
   ],
   "sourceVisualDraft": [
@@ -8118,6 +8392,62 @@
       "expected": "Original mathematical visualization",
       "supportingVisualArtifacts": [
         "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-ACT1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-ACT2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-Q1",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-Q2",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-Q3",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-Q4",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-Q5",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "GEN-GRAPH-LAB-Q6",
+      "expected": "Original mathematical visualization",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
       ]
     }
   ],
@@ -8724,7 +9054,7 @@
     "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u10-l05-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "5194c359fbfaf32c5c2fe31b4a1b1e1885f26dfed7e0a41ea38012d37325468d",
+  "canonicalBodySha256": "887486ff1f9e54b2546e783943808d9b5e0f0186af0ed18584573ebe3d08488e",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [
