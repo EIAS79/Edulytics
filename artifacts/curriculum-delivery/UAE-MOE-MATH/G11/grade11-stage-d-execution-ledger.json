@@ -14,7 +14,7 @@
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-17T21:57:26.580975+00:00",
+  "updatedAtUtc": "2026-12-18T22:05:30.388584+00:00",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [
@@ -6390,5 +6390,31 @@
     "releaseAcceptance": false,
     "recordedAtUtc": "2026-12-17T21:57:26.580975+00:00",
     "remainingSpecificGap": "G3 p124 and G5 p36 mixed review cross-lesson equivalences; 36 question locations not individually cross-linked. Whole grade independent source denominator remains unverified."
+  },
+  "latestD1MixedReviewReconciliation": {
+    "testedSha": "b95227561fc5d997e3287beb1fbab83ea0249fdc",
+    "runId": 50397559669,
+    "jobId": 155491348967,
+    "artifactId": 17270654881,
+    "result": "PASS_TARGETED_G11_054_ONLY",
+    "testsPassed": 12,
+    "testsFailed": 0,
+    "testsSkipped": 0,
+    "evidencePaths": [
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-d1-mixed-review-reconciliation.json"
+    ],
+    "previousSpecificGapDisposition": "36 previously unlinked G3 p124 and G5 p36 cumulative review question locations individually reconciled; six existing locations preserved",
+    "reconciledQuestionLocations": 36,
+    "preservedQuestionLocations": 6,
+    "addedSourceLearningActions": 37,
+    "existingOriginalGroupsReused": 14,
+    "newOriginalGroups": 8,
+    "staleCandidateStepBlocksSynchronized": 77,
+    "sourceDenominatorVerifiedCount": 49,
+    "sourceDenominatorUnverifiedCount": 81,
+    "d1Status": "D_PENDING_A_C_EVIDENCE",
+    "releaseAcceptance": false,
+    "recordedAtUtc": "2026-12-18T22:05:30.388584+00:00",
+    "remainingSpecificGap": "Independent source denominator and mathematical equivalence verification for the remaining lessons; source parity UNKNOWN; full D.1 guard/runtime requirements and D.2-D.4 final acceptance remain open. No new gate or source denominator promotion."
   }
 }
