@@ -42,4 +42,24 @@ public sealed class UaeG11Lesson054SineRuleTests
         Assert.Contains(rich!.Visuals,v=>v.Title.StartsWith("LAB1",StringComparison.Ordinal));
         Assert.Contains(rich.WorkedExamples,v=>v.Title.StartsWith("COOLDOWN-3",StringComparison.Ordinal));
     }
+
+    [Theory]
+    [InlineData("Q50", "m")]
+    [InlineData("Q52", "21000 \u062f\u0631\u0647\u0645")]
+    [InlineData("G3-Q59", "I(x)=480+0.08x\u061b x=9000 \u062f\u0631\u0647\u0645")]
+    [InlineData("G3-Q62", "t=\u2212121/5")]
+    [InlineData("Q64", "|x+7|")]
+    [InlineData("Q67", "1")]
+    [InlineData("Q68", "97/4")]
+    [InlineData("Q69", "\u221217")]
+    public void SourceAlignedCumulativeReviewHasOriginalWorkedSolution(string id, string answer)
+    {
+        var rich = RichLessonContentV2Registry.Find(Lesson, "ar");
+        Assert.NotNull(rich);
+        var item = Assert.Single(rich!.WorkedExamples,
+            x => x.Title.StartsWith("CUM-054-" + id + " ", StringComparison.Ordinal));
+        Assert.Equal(answer, item.Answer);
+        Assert.Equal(4, item.Steps.Count);
+        Assert.False(string.IsNullOrWhiteSpace(item.Question));
+    }
 }

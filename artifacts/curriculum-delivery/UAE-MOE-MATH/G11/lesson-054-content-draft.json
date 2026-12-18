@@ -36,7 +36,8 @@
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run written Stage D tests for Arabic/native canonical parity, exact grading, visuals, fallback and learner flows.",
     "Independent Stage D source-level verification; no independently certified source parity percentage.",
-    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
+    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment.",
+    "G3 PDF124 and G5 PDF36: cross-lesson cumulative review locations Q49–55, Q59–69 reconciled; targeted CI pending; full independent source denominator remains unverified."
   ],
   "indexCode": "G11-054",
   "title": "قانون الجيب (Sine)",
@@ -1472,6 +1473,162 @@
         "uae.g11.unified.u08.l06.ssa_complete",
         "uae.g10.general.u14.l04.ssa_triangle_count"
       ]
+    },
+    {
+      "id": "CUM-054-Q50",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: الوسط الحسابي والوسيط",
+      "prompt": "تسعة أعداد فردية متتالية متوسطها m. حدد وسيطها، وبرّر النتيجة باستعمال التناظر.",
+      "answer": "m",
+      "steps": [
+        "سمِّ العدد الأوسط a؛ الأعداد المرتبة هي a−8، a−6، a−4، a−2، a، a+2، a+4، a+6، a+8.",
+        "تتلاشى الإزاحات في أربعة أزواج متناظرة؛ مجموع الأعداد 9a، ومن ثم متوسطها a.",
+        "بما أن المتوسط المعطى m، فإن a=m. العدد الخامس هو a، ولذلك الوسيط m."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:02"
+    },
+    {
+      "id": "CUM-054-Q52",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: التقسيم التناسبي",
+      "prompt": "وزعت جمعية 36000 درهم بين ثلاثة مشاريع بنسبة 2:3:7. احسب أكبر حصة وفسّر طريقة الحساب.",
+      "answer": "21000 درهم",
+      "steps": [
+        "مجموع أجزاء النسبة 2+3+7=12.",
+        "قيمة الجزء الواحد 36000÷12=3000 درهم.",
+        "أكبر حصة 7×3000=21000 درهم؛ والحصص 6000 و9000 و21000 ومجموعها 36000."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:03"
+    },
+    {
+      "id": "CUM-054-G3-Q59",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: النموذج الخطي وحل المعادلة",
+      "prompt": "يتقاضى عامل 15 درهماً في الساعة وعمولة 8% من المبيعات. اكتب دالة دخله في أسبوع يعمل فيه 32 ساعة، ثم أوجد المبيعات اللازمة ليبلغ دخله 1200 درهم.",
+      "answer": "I(x)=480+0.08x؛ x=9000 درهم",
+      "steps": [
+        "الأجر الثابت في الأسبوع 15×32=480 درهمًا.",
+        "إذا كان x إجمالي المبيعات، فالدخل I(x)=480+0.08x.",
+        "حل 480+0.08x=1200: 0.08x=720، ومنه x=9000؛ تحقق 480+720=1200."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u02.l04.line_context"
+      ],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:04"
+    },
+    {
+      "id": "CUM-054-G3-Q62",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: حل معادلة جذر تكعيبي مزاحة",
+      "prompt": "حل في الأعداد الحقيقية: ∛(5t−4)+4=−1، وتحقق من الحل.",
+      "answer": "t=−121/5",
+      "steps": [
+        "اعزل الجذر: ∛(5t−4)=−5.",
+        "نكعب الطرفين: 5t−4=−125، ومنه 5t=−121 ثم t=−121/5.",
+        "بالتعويض: ∛(−125)+4=−5+4=−1؛ التكعيب يحفظ التكافؤ في الأعداد الحقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u05.l05.affine_nth_root_equation"
+      ],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:05"
+    },
+    {
+      "id": "CUM-054-Q64",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: الجذر الرئيسي والقيمة المطلقة",
+      "prompt": "بسّط √((x+7)²) لكل x حقيقي، مع توضيح حالتي الإشارة.",
+      "answer": "|x+7|",
+      "steps": [
+        "الجذر التربيعي الرئيسي غير سالب؛ إذا x≥−7 فإن x+7≥0.",
+        "في هذه الحالة الناتج x+7؛ وإذا x<−7 فإن الناتج −(x+7).",
+        "إذن √((x+7)²)=|x+7| لجميع الأعداد الحقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:02"
+    },
+    {
+      "id": "CUM-054-Q67",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: التعويض في تعبير جبري",
+      "prompt": "إذا كان w=−3، x=2، y=−2، z=3/2، أوجد قيمة w²+y²−4xz.",
+      "answer": "1",
+      "steps": [
+        "عوض بالقيم مع الأقواس: (−3)²+(−2)²−4(2)(3/2).",
+        "احسب القوى والضرب أولًا: 9+4−12.",
+        "اجمع واطرح: 13−12=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u01.l01.source_expression"
+      ],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01"
+    },
+    {
+      "id": "CUM-054-Q68",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: التعويض في تعبير جبري",
+      "prompt": "إذا كان w=−3، x=2، y=−2، z=3/2، أوجد قيمة x²+z²+3wy.",
+      "answer": "97/4",
+      "steps": [
+        "عوض: 2²+(3/2)²+3(−3)(−2).",
+        "احسب الحدود: 4+9/4+18.",
+        "وحّد المقامات: 88/4+9/4=97/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u01.l01.source_expression"
+      ],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01"
+    },
+    {
+      "id": "CUM-054-Q69",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "topic": "مراجعة تراكمية: التعويض في تعبير جبري",
+      "prompt": "إذا كان w=−3، x=2، y=−2، z=3/2، أوجد قيمة wx+yz−2x².",
+      "answer": "−17",
+      "steps": [
+        "عوض: (−3)(2)+(−2)(3/2)−2(2²).",
+        "الحدود على الترتيب −6 و−3 و−8.",
+        "اجمع الحدود: −6−3−8=−17."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u01.l01.source_expression"
+      ],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01"
     }
   ],
   "sourceLocationDraft": [
@@ -2672,6 +2829,330 @@
       "item": "STD-Q7",
       "group": "STD-Q7",
       "printedParts": []
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q49",
+      "group": "CUM-054-Q49",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q50",
+      "group": "CUM-054-Q50",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q51",
+      "group": "CUM-054-Q51",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q52",
+      "group": "CUM-054-Q52",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q53",
+      "group": "CUM-054-Q53",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q54",
+      "group": "CUM-054-Q54",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q55",
+      "group": "CUM-054-Q55",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q59",
+      "group": "CUM-054-G3-Q59",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q60",
+      "group": "CUM-054-G3-Q60",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q61",
+      "group": "CUM-054-G3-Q61",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q62",
+      "group": "CUM-054-G3-Q62",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q63",
+      "group": "CUM-054-Q63",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q64",
+      "group": "CUM-054-Q64",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q65",
+      "group": "CUM-054-Q65",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q66",
+      "group": "CUM-054-Q66",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q67",
+      "group": "CUM-054-Q67",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q68",
+      "group": "CUM-054-Q68",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G3",
+      "physicalPage": 124,
+      "printedPage": 681,
+      "item": "CUM-Q69",
+      "group": "CUM-054-Q69",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q49",
+      "group": "CUM-054-Q49",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q50",
+      "group": "CUM-054-Q50",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q51",
+      "group": "CUM-054-Q51",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q52",
+      "group": "CUM-054-Q52",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q53",
+      "group": "CUM-054-Q53",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q54",
+      "group": "CUM-054-Q54",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q55",
+      "group": "CUM-054-Q55",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q59",
+      "group": "CUM-054-G5-Q59",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q60",
+      "group": "CUM-054-G5-Q60",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q61",
+      "group": "CUM-054-G5-Q61",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q62",
+      "group": "CUM-054-G5-Q62",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q63",
+      "group": "CUM-054-Q63",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q64",
+      "group": "CUM-054-Q64",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q65",
+      "group": "CUM-054-Q65",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q66",
+      "group": "CUM-054-Q66",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q67",
+      "group": "CUM-054-Q67",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q68",
+      "group": "CUM-054-Q68",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
+    },
+    {
+      "book": "G5",
+      "physicalPage": 36,
+      "printedPage": 729,
+      "item": "CUM-Q69",
+      "group": "CUM-054-Q69",
+      "printedParts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW"
     }
   ],
   "sourceVisualDraft": [
@@ -3222,7 +3703,308 @@
       ]
     }
   ],
-  "externalEquivalentGroups": {},
+  "externalEquivalentGroups": {
+    "CUM-054-Q49": {
+      "groupId": "CUM-054-Q49",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l08-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/181",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-014-teacher-rubric.json#GRAPH",
+      "expected": "−1",
+      "families": [
+        "uae.g11.unified.u02.l08.composition_evaluation"
+      ],
+      "ownerLessonOrdinal": 14,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:08",
+      "sourceActionIds": [
+        "G11-014-M3-P152-M3-Q65-A1",
+        "G11-014-M3-P152-M3-Q65-A2",
+        "G11-014-M3-P152-M3-Q65-A3"
+      ],
+      "sourceSkill": "قراءة قيمتين متتاليتين من رسم دالتين وإيجاد تركيب الدوال",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "g(−4)=−3؛ من القطعة المستقيمة بين (−4,1) و(−2,−3) نحصل على f(−3)=−1."
+      ]
+    },
+    "CUM-054-Q51": {
+      "groupId": "CUM-054-Q51",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u04-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-030-teacher-rubric.json",
+      "expected": "الخارج x^2+x−6؛ التحليل (x−4)(x−2)(x+3).",
+      "families": [
+        "uae.g11.unified.u04.l02.quotient_remainder",
+        "uae.g11.unified.u04.l04.combined_factor",
+        "uae.g11.unified.u04.l05.candidate_factorization"
+      ],
+      "ownerLessonOrdinal": 30,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:05",
+      "sourceActionIds": [
+        "G11-030-T3-EX3-ACTION-1",
+        "G11-030-G1-EX3-ACTION-1"
+      ],
+      "sourceSkill": "استعمال صفر معلوم لتحديد عامل خطي وقسمة كثير الحدود التكعيبي وتحليله كاملاً",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "بالقسمة على x−4 نحصل على x²+x−6؛ تحليله (x−2)(x+3). إعادة الضرب تعطي x³−3x²−10x+24."
+      ]
+    },
+    "CUM-054-Q53": {
+      "groupId": "CUM-054-Q53",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/281",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "expected": "−1/2",
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ],
+      "ownerLessonOrdinal": 57,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceActionIds": [
+        "G11-057-G3-172-STD-Q5-ACTION-1",
+        "G11-057-G5-83-STD-Q5-ACTION-1"
+      ],
+      "sourceSkill": "إيجاد قيمة جيب زاوية عامة بدقة من دائرة الوحدة",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "210°=180°+30°؛ sin سالب في الربع الثالث، فيساوي −1/2."
+      ]
+    },
+    "CUM-054-Q54": {
+      "groupId": "CUM-054-Q54",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/94",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "expected": "−√2/2",
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ],
+      "ownerLessonOrdinal": 57,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceActionIds": [
+        "G11-057-M1-188-Q56-ACTION-1",
+        "G11-057-M4-188-Q56-ACTION-1"
+      ],
+      "sourceSkill": "إيجاد قيمة جيب تمام زاوية بالراديان بدقة مع الزاوية المرجعية",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "5π/4 في الربع الثالث وزاويته المرجعية π/4؛ cos=−√2/2."
+      ]
+    },
+    "CUM-054-Q55": {
+      "groupId": "CUM-054-Q55",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u09-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-057-teacher-rubric.json",
+      "expected": "√3/3",
+      "families": [
+        "uae.g11.unified.u09.l02.exact_general_special_ratio"
+      ],
+      "ownerLessonOrdinal": 57,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
+      "sourceActionIds": [
+        "G11-057-M1-186-G7c-ACTION-1",
+        "G11-057-M4-186-G7c-ACTION-1"
+      ],
+      "sourceSkill": "إيجاد ظل تمام زاوية خاصة بدقة بقسمة جيب التمام على الجيب",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "cos240°=−1/2 وsin240°=−√3/2؛ cot240°=1/√3=√3/3."
+      ]
+    },
+    "CUM-054-G3-Q60": {
+      "groupId": "CUM-054-G3-Q60",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-teacher-rubric.json",
+      "expected": "لا حل؛ عند التربيع 10=16+8√x وهو مستحيل.",
+      "families": [
+        "uae.g11.unified.u05.l01.radical_equation_set",
+        "uae.g11.unified.u05.l05.multiple_radical_equation"
+      ],
+      "ownerLessonOrdinal": 37,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:05",
+      "sourceActionIds": [
+        "G11-037-T3-G1B-ACTION-1",
+        "G11-037-G1-G1B-ACTION-1"
+      ],
+      "sourceSkill": "حل معادلة تحتوي جذرين تربيعيين وفحص استحالة الجذر الناتج",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "المجال x≥0، وتربيع √(x+10)=4+√x يعطي 10=16+8√x؛ مستحيل."
+      ]
+    },
+    "CUM-054-G3-Q61": {
+      "groupId": "CUM-054-G3-Q61",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-037-teacher-rubric.json",
+      "expected": "x=13/4",
+      "families": [
+        "uae.g11.unified.u05.l01.radical_equation_set",
+        "uae.g11.unified.u05.l05.affine_nth_root_equation"
+      ],
+      "ownerLessonOrdinal": 37,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:05",
+      "sourceActionIds": [
+        "G11-037-T3-Q36-ACTION-1",
+        "G11-037-G1-Q36-ACTION-1"
+      ],
+      "sourceSkill": "عزل جذر تكعيبي لمقدار خطي وحل المعادلة",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "∛(4x−5)=2 ⇒ 4x−5=8 ⇒ x=13/4؛ بالتعويض الجذر ∛8=2."
+      ]
+    },
+    "CUM-054-G5-Q59": {
+      "groupId": "CUM-054-G5-Q59",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-105-teacher-rubric.json",
+      "expected": "15 m",
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "ownerLessonOrdinal": 105,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
+      "sourceActionIds": [
+        "G11-105-M2-253-Q28-ACTION-1"
+      ],
+      "sourceSkill": "نمذجة مجموع مسافات حركة متناقصة هندسياً حتى السكون النظري",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "المسافة الأولى 3 m والنسبة 4/5؛ S=3/(1−4/5)=15 m."
+      ]
+    },
+    "CUM-054-G5-Q60": {
+      "groupId": "CUM-054-G5-Q60",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-105-teacher-rubric.json",
+      "expected": "720",
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_sum"
+      ],
+      "ownerLessonOrdinal": 105,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
+      "sourceActionIds": [
+        "G11-105-M2-253-Q5-ACTION-1"
+      ],
+      "sourceSkill": "إيجاد مجموع متسلسلة هندسية لا نهائية متقاربة من حدودها",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "الحد الأول 360 والنسبة 1/2؛ S=360/(1−1/2)=720."
+      ]
+    },
+    "CUM-054-G5-Q61": {
+      "groupId": "CUM-054-G5-Q61",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-105-teacher-rubric.json",
+      "expected": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "ownerLessonOrdinal": 105,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
+      "sourceActionIds": [
+        "G11-105-M2-253-Q7-ACTION-1"
+      ],
+      "sourceSkill": "تحديد تباعد متسلسلة هندسية عندما مقدار النسبة أكبر من الواحد",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "النسبة (3/5)/(2/5)=3/2>1 والحدود لا تؤول إلى صفر؛ لا مجموع منتهياً."
+      ]
+    },
+    "CUM-054-G5-Q62": {
+      "groupId": "CUM-054-G5-Q62",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l05-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-105-teacher-rubric.json",
+      "expected": "متباعدة؛ لا يوجد مجموع منتهٍ",
+      "families": [
+        "uae.g10.general.u17.l04.geometric_infinite_convergence"
+      ],
+      "ownerLessonOrdinal": 105,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
+      "sourceActionIds": [
+        "G11-105-M2-253-Q10-ACTION-1"
+      ],
+      "sourceSkill": "اختبار تباعد متسلسلة هندسية لا نهائية مكتوبة بالرمز سيجما",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "a₁=6 وr=4؛ الحد العام لا يؤول إلى صفر؛ المتسلسلة متباعدة."
+      ]
+    },
+    "CUM-054-Q63": {
+      "groupId": "CUM-054-Q63",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l03-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-084-teacher-rubric.json",
+      "expected": "(x−(0))²/(36)+(y−(0))²/(32)=1",
+      "families": [
+        "uae.g11.unified.u13.l03.ellipse_context"
+      ],
+      "ownerLessonOrdinal": 84,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:03",
+      "sourceActionIds": [
+        "G11-084-M2-23-G3-ACTION-1"
+      ],
+      "sourceSkill": "اشتقاق معادلة مدار إهليلجي أفقي من المسافتين الأدنى والأقصى عن البؤرة",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "a=(4+8)/2=6، c=(8−4)/2=2، b²=36−4=32؛ x²/36+y²/32=1."
+      ]
+    },
+    "CUM-054-Q65": {
+      "groupId": "CUM-054-Q65",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-034-teacher-rubric.json",
+      "expected": "1(x+12)^2",
+      "families": [
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_real_count",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "ownerLessonOrdinal": 34,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:02",
+      "sourceActionIds": [
+        "G11-034-T3-Q18-ACTION-1",
+        "G11-034-G1-Q18-ACTION-1"
+      ],
+      "sourceSkill": "تبسيط الجذر التربيعي الرئيسي للقوة الرابعة لمقدار خطي",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "√((x+12)^4)=|(x+12)^2|=(x+12)^2 لأن المربع غير سالب."
+      ]
+    },
+    "CUM-054-Q66": {
+      "groupId": "CUM-054-Q66",
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l02-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/128",
+      "rubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-034-teacher-rubric.json",
+      "expected": "3(x+5)^2",
+      "families": [
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_real_count",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "ownerLessonOrdinal": 34,
+      "digitalDeliveryLessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:02",
+      "sourceActionIds": [
+        "G11-034-T3-MID-Q28-ACTION-1",
+        "G11-034-G1-MID-Q28-ACTION-1"
+      ],
+      "sourceSkill": "تبسيط الجذر التكعيبي للقوة السادسة لمقدار خطي",
+      "supportingVisualArtifacts": [],
+      "assessmentScope": "CUMULATIVE_CROSS_LESSON_REVIEW",
+      "sourceSpecificCriteriaAr": [
+        "∛(27(x+5)^6)=3(x+5)^2، وإعادة التكعيب تعطي المقدار الأصلي."
+      ]
+    }
+  },
   "instructionalConceptCrosswalk": [
     {
       "sourceElementId": "G11-054-G3-117-CONCEPT-0",
@@ -3602,7 +4384,7 @@
     "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
   ],
   "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l06-ar.rich-lesson-v2.json",
-  "canonicalBodySha256": "deeadc63b00478f1cd774a48384b8b50f8de2c2118dd36057a15d2704efa368a",
+  "canonicalBodySha256": "87d5ee83f10189a7d76b2eef3f821b0b352019fc212a63aa238ebc4f25321c5e",
   "cooldown": {
     "status": "ORIGINAL_SKILL_ALIGNED_VISIBLE",
     "items": [
@@ -3637,5 +4419,38 @@
         ]
       }
     ]
+  },
+  "stageDVerifiedMixedReviewRepair": {
+    "sourcePages": {
+      "G3": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 124,
+        "printedPage": 681,
+        "term": "T3"
+      },
+      "G5": {
+        "book": "G5",
+        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 36,
+        "printedPage": 729
+      }
+    },
+    "sourceLocationsAdded": 36,
+    "sourceActionsAdded": 37,
+    "existingOriginalGroupsReused": 14,
+    "existingOriginalLocationsLinked": 22,
+    "newOriginalGroups": 8,
+    "newOriginalLocations": 14,
+    "existingQ56To58LocationsPreserved": 6,
+    "staleNativeCandidateStepsSynchronized": 77,
+    "originalContentUnchangedOutside054": true,
+    "routingScope": "CUMULATIVE_CROSS_LESSON_REVIEW; no change to allowedQuestionFamilies or engine",
+    "wholeLessonDenominatorVerified": false,
+    "releaseAcceptance": false
   }
 }

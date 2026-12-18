@@ -36,7 +36,8 @@
   "stageDOutstanding": [
     "B_RUNTIME_UNVERIFIED: run written Stage D tests for Arabic/native canonical parity, exact grading, visuals, fallback and learner flows.",
     "Independent Stage D source-level verification; no independently certified source parity percentage.",
-    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment."
+    "Teacher-only cooldown inaccessible; three original skill-aligned items authored. No CI, merge, production routing or deployment.",
+    "G3 PDF124 and G5 PDF36: cross-lesson cumulative review locations Q49–55, Q59–69 reconciled; targeted CI pending; full independent source denominator remains unverified."
   ],
   "indexCode": "G11-054",
   "stageA": "DIRECT_G3_G5_BODY_AND_RELATED_REVIEW_LOCATORS_RECONCILED",
@@ -46,13 +47,13 @@
     "primaryBooksConfirmed": 9,
     "primaryBodySources": 1,
     "supplementaryBodySources": 1,
-    "sourceParentLocationsRecorded": 148,
-    "sourceLearningActionsRecorded": 154,
-    "candidateExactCompanionActions": 140,
-    "explicitTeacherReviewActions": 14,
-    "nativeWorkedExamples": 77,
+    "sourceParentLocationsRecorded": 184,
+    "sourceLearningActionsRecorded": 191,
+    "candidateExactCompanionActions": 173,
+    "explicitTeacherReviewActions": 18,
+    "nativeWorkedExamples": 85,
     "nativeVisualEntries": 78,
-    "reusedExternalGroups": 0,
+    "reusedExternalGroups": 14,
     "instructionalConceptCrosswalkEntries": 14,
     "originalCooldownItems": 3
   },
@@ -69,7 +70,7 @@
     "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-teacher-rubric.json",
     "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-stage-c-exact-contract.json",
     "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-054-source-evidence.md",
-    "canonicalBodySha256": "deeadc63b00478f1cd774a48384b8b50f8de2c2118dd36057a15d2704efa368a",
+    "canonicalBodySha256": "87d5ee83f10189a7d76b2eef3f821b0b352019fc212a63aa238ebc4f25321c5e",
     "tests": [
       "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson054SineRuleTests.cs"
     ]
@@ -183,5 +184,38 @@
     "oldCanonicalBodySha256": "e214a3824df1859b3ab175bf2eeb38c5baee1e28ad2f6b8c96472be7d01cc6a5",
     "newCanonicalBodySha256": "deeadc63b00478f1cd774a48384b8b50f8de2c2118dd36057a15d2704efa368a",
     "runtime": "NOT_RUN"
+  },
+  "stageDVerifiedMixedReviewRepair": {
+    "sourcePages": {
+      "G3": {
+        "book": "G3",
+        "sourcePdfSha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "physicalPage": 124,
+        "printedPage": 681,
+        "term": "T3"
+      },
+      "G5": {
+        "book": "G5",
+        "sourcePdfSha256": "8cab622113e50c41a2f00c1a3a73778b636ac69b022596d4db0f3d32a0ca6b3b",
+        "sourcePdfPath": "Grade_11/01_Student_Books/الوحده 10 عام.pdf",
+        "selectedSourceEdition": "edition pending cover review",
+        "physicalPage": 36,
+        "printedPage": 729
+      }
+    },
+    "sourceLocationsAdded": 36,
+    "sourceActionsAdded": 37,
+    "existingOriginalGroupsReused": 14,
+    "existingOriginalLocationsLinked": 22,
+    "newOriginalGroups": 8,
+    "newOriginalLocations": 14,
+    "existingQ56To58LocationsPreserved": 6,
+    "staleNativeCandidateStepsSynchronized": 77,
+    "originalContentUnchangedOutside054": true,
+    "routingScope": "CUMULATIVE_CROSS_LESSON_REVIEW; no change to allowedQuestionFamilies or engine",
+    "wholeLessonDenominatorVerified": false,
+    "releaseAcceptance": false
   }
 }

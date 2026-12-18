@@ -59,7 +59,24 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
         run: |
-          if [ "$BEFORE" = "dd7b94e30309959da1fdcb9acaad9a17796364f4" ]; then
+          if [ "$BEFORE" = "4972244bb9c8845de76ac8bc6e967ded541b07c0" ]; then
+            python3 - <<'PY'
+          import os,subprocess
+          paths = subprocess.check_output(['git','diff','--name-only',os.environ['BEFORE'],'HEAD'],text=True).splitlines()
+          b='artifacts/curriculum-delivery/UAE-MOE-MATH/G11/'
+          allowed={
+              '.github/workflows/uae-g11-stage-d-targeted.yml',
+              'tools/curriculum/uae_g11_stage_d_054_mixed_review_check.py',
+              'tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson054SineRuleTests.cs',
+              'src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json',
+              'src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u08-l06-ar.rich-lesson-v2.json',
+              b+'full-grade-progress.json', b+'grade11-stage-d-d1-mixed-review-reconciliation.json',
+              *[b+'lesson-054-'+suffix for suffix in ('content-draft.json','native-rich-v2-candidate.json','source-elements.json','source-evidence.md','stage-a-c-checkpoint.json','stage-c-exact-contract.json','teacher-rubric.json')]
+          }
+          assert set(paths)<=allowed, paths
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('mixed054=true\nq84=false\n')
+          PY
+          elif [ "$BEFORE" = "dd7b94e30309959da1fdcb9acaad9a17796364f4" ]; then
             python3 - <<'PY'
           import os,subprocess
           paths = subprocess.check_output(['git','diff','--name-only',os.environ['BEFORE'],'HEAD'],text=True).splitlines()
@@ -115,7 +132,7 @@ jobs:
             echo "q84=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Verify the exact repair and preserved scope
-        if: steps.scope.outputs.q84 != 'true' && steps.scope.outputs.source067 != 'true'
+        if: steps.scope.outputs.q84 != 'true' && steps.scope.outputs.source067 != 'true' && steps.scope.outputs.mixed054 != 'true'
         run: python3 tools/curriculum/uae_g11_stage_d_notation_repair_check.py
       - name: Verify the targeted Q84 repair and preserve other lessons
         if: steps.scope.outputs.q84 == 'true'
@@ -126,6 +143,9 @@ jobs:
       - name: Verify G11-067 graph lab and preserved scope
         if: steps.scope.outputs.graph067 == 'true'
         run: python3 tools/curriculum/uae_g11_stage_d_067_graph_check.py
+      - name: Verify G11-054 source-aligned cumulative review
+        if: steps.scope.outputs.mixed054 == 'true'
+        run: python3 tools/curriculum/uae_g11_stage_d_054_mixed_review_check.py
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.200'
@@ -134,7 +154,7 @@ jobs:
           dotnet restore tests/Edulytics.Tests/Edulytics.Tests.csproj
           dotnet build tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-restore
       - name: Targeted shared metadata regression and D.2 declared-family verification
-        if: steps.scope.outputs.q84 != 'true' && steps.scope.outputs.source067 != 'true'
+        if: steps.scope.outputs.q84 != 'true' && steps.scope.outputs.source067 != 'true' && steps.scope.outputs.mixed054 != 'true'
         run: |
           dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11NotationFragmentRepairTests|FullyQualifiedName~UaeG11Batch046To050ContentTests|FullyQualifiedName~UaeG11Batch046To050ExactPracticeTests|FullyQualifiedName~UaeG11Lesson050GeometryRepairTests|FullyQualifiedName~UaeG11Lesson082SourceContractsTests|FullyQualifiedName~UaeG11Lesson103SourceContractsTests|FullyQualifiedName~UaeG11Lesson105SourceContractsTests|FullyQualifiedName~UaeG11Lesson106SourceContractsTests|FullyQualifiedName~UaeG11DeclaredFamilyCoverageTests|FullyQualifiedName~UaeG11Lesson046PracticeRoutingTests|FullyQualifiedName~UaeG11Lesson046ClosureEvidenceTests" --logger "trx;LogFileName=g11-d4-targeted.trx" --results-directory "${{ runner.temp }}/g11-d4-targeted"
       - name: Retest G11-128 only
@@ -143,9 +163,13 @@ jobs:
       - name: Retest G11-067 only
         if: steps.scope.outputs.source067 == 'true'
         run: dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11Lesson067TrigEquationTests" --logger "trx;LogFileName=g11-d4-targeted.trx" --results-directory "${{ runner.temp }}/g11-d4-targeted"
+      - name: Retest G11-054 only
+        if: steps.scope.outputs.mixed054 == 'true'
+        run: dotnet test tests/Edulytics.Tests/Edulytics.Tests.csproj -c Release --no-build --no-restore --filter "FullyQualifiedName~UaeG11Lesson054SineRuleTests" --logger "trx;LogFileName=g11-d4-targeted.trx" --results-directory "${{ runner.temp }}/g11-d4-targeted"
       - name: Require actual targeted test execution
         env:
           Q84: ${{ steps.scope.outputs.q84 }}
+          MIXED054: ${{ steps.scope.outputs.mixed054 }}
           GRAPH067: ${{ steps.scope.outputs.graph067 }}
           SOURCE067: ${{ steps.scope.outputs.source067 }}
         run: |
@@ -154,7 +178,7 @@ jobs:
           path=pathlib.Path(os.environ['RUNNER_TEMP'])/'g11-d4-targeted'/'g11-d4-targeted.trx'
           counters=ET.parse(path).getroot().find('.//{*}Counters').attrib
           print(counters)
-          assert int(counters['executed']) >= (14 if os.environ.get('GRAPH067') == 'true' else 6 if os.environ.get('SOURCE067') == 'true' else 4 if os.environ.get('Q84') == 'true' else 18)
+          assert int(counters['executed']) >= (12 if os.environ.get('MIXED054') == 'true' else 14 if os.environ.get('GRAPH067') == 'true' else 6 if os.environ.get('SOURCE067') == 'true' else 4 if os.environ.get('Q84') == 'true' else 18)
           assert int(counters['failed'])==0 and int(counters['passed'])==int(counters['executed'])==int(counters['total'])
           print('TARGETED_D4_PASS_ONLY; FINAL_CI_NOT_RUN; NO_RELEASE_ACCEPTANCE')
           PY
