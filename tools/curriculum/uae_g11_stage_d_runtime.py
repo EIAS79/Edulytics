@@ -317,7 +317,7 @@ def probe_assessment(sessions, rows, adoption, report):
         assert found, "ASSESSMENT_ROW_VERSION_MISSING"
         return found.group(1)
 
-    fields = sql(f"""SELECT c."Id"::text,a."SubjectId"::text,t."Id"::text
+    fields = sql(f"""SELECT c."Id"::text,a."SubjectId"::text,t."Id"::text,t."StartsOn"::text
         FROM "ClassGroups" c
         JOIN "SchoolCurriculumAdoptions" a ON a."Id"=c."CurriculumAdoptionId"
         JOIN "Terms" t ON t."AcademicYearId"=c."AcademicYearId"
@@ -329,14 +329,14 @@ def probe_assessment(sessions, rows, adoption, report):
         AND u."Email"='uae-secondary.student.primary@edulytiks.com'
         AND s."SchoolCode"='REHEARSAL-AE-SECONDARY'
         ORDER BY t."Id" LIMIT 1;""").split("|")
-    assert len(fields) == 3 and all(re.fullmatch(UUID, x) for x in fields), "ASSESSMENT_CLASS_FIXTURE_MISSING"
+    assert len(fields) == 4 and all(re.fullmatch(UUID, x) for x in fields[:3]) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", fields[3]), "ASSESSMENT_CLASS_FIXTURE_MISSING"
     title = "G11 Stage D CI " + uuid.uuid4().hex[:12]
     page = get_page(teacher, "/school/assessments")
     token = extract_csrf(page)
     assert token, "ASSESSMENT_CREATE_TOKEN_MISSING"
     post(teacher, "/school/assessments", {
         "classGroupId": fields[0], "subjectId": fields[1], "termId": fields[2],
-        "title": title, "assessmentDate": datetime.date.today().isoformat(),
+        "title": title, "assessmentDate": fields[3],
         "maxScore": "100", "assessmentType": "Exam", "deliveryMode": "Online",
         "__RequestVerificationToken": token})
     saved = sql(f"""SELECT a."Id"::text FROM "Assessments" a
