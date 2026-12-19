@@ -1,8 +1,8 @@
 name: UAE Grade 11 Unified Arabic Stage D - baseline verification
 
 on:
-  push:
-    branches: [feat/uae-g11-unified-arabic-abc-v2]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -35,8 +35,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Fail closed on recorded source gaps
-        run: python3 tools/curriculum/uae_g11_stage_d_preflight.py --require-source-gate
+      - name: Enforce owner-approved first-party source scope without certifying unknown publisher parity
+        run: python3 tools/curriculum/uae_g11_stage_d_preflight.py --owner-first-party-source-gate
       - uses: actions/upload-artifact@v4
         if: always()
         with:

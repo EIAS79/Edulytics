@@ -43,3 +43,18 @@ out=root/'artifacts/g11-stage-d-ci';out.mkdir(parents=True,exist_ok=True);(out/'
 print(json.dumps({k:v for k,v in report.items() if k!='rows'},ensure_ascii=False,indent=2))
 if errors: sys.exit(1)
 if '--require-source-gate' in sys.argv and gaps: sys.exit(2)
+if '--owner-first-party-source-gate' in sys.argv:
+ approval=read(b/'grade11-stage-d-owner-academic-approval.json')
+ owner_approved=(approval.get('status')=='OWNER_ACADEMIC_APPROVAL_DECLARED'
+                 and 'Grade 11 unified Arabic original mathematics content' in approval.get('scope','')
+                 and 'approves academic adoption and publication' in approval.get('statement',''))
+ # First-party authorization does not certify third-party source-element parity.
+ # Only already-recorded denominator gaps may remain under this scoped decision.
+ unexpected=[g for g in gaps if not g.endswith(' DENOMINATOR_INCOMPLETE')]
+ report['sourceApprovalBasis']='OWNER_APPROVED_FIRST_PARTY_WITH_DISCLOSED_SOURCE_LIMITATIONS' if owner_approved else 'NOT_APPROVED'
+ report['sourceParityCertified']=False
+ report['sourceGateMode']='FIRST_PARTY_LIMITED_SCOPE_NOT_SOURCE_100'
+ report['unexpectedSourceGaps']=unexpected
+ (out/'preflight.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+ print(json.dumps({'ownerApproved':owner_approved,'sourceParity':'UNKNOWN','denominatorGaps':len(gaps),'unexpectedSourceGaps':unexpected,'limitedSourceGatePass':owner_approved and not unexpected and not errors},ensure_ascii=False))
+ if not owner_approved or unexpected: sys.exit(3)
