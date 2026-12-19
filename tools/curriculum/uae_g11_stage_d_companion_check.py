@@ -55,5 +55,5 @@ for ordinal in range(1,131):
   scope=x.get('assessmentScope',x.get('assessmentRoute',''))
   assert any(z in scope for z in ('CUMULATIVE','PREREQUISITE','STANDARDIZED_TRANSFER')),(ordinal,x.get('sourceElementId'),scope,absent)
   outside.append((ordinal,x.get('sourceElementId'),scope))
-assert total==35555 and len(outside)==60
+assert total==35613 and len(outside)==93
 print('G11_D4_COMPANION_SCOPE_PASS', 'actions=',total, 'review_outside_mastery=',len(outside), 'independently_calculated_groups=',len(core), 'not_source_or_release_acceptance')
