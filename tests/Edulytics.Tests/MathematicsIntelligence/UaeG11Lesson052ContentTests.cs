@@ -31,6 +31,7 @@ public sealed class UaeG11Lesson052ContentTests
         Assert.Contains(rich.WorkedExamples,x=>x.Title.StartsWith("COOLDOWN-3",StringComparison.Ordinal));
         Assert.Contains(rich.Visuals,x=>x.Title.StartsWith("T1-Q59",StringComparison.Ordinal));
         Assert.Contains(rich.Visuals,x=>x.Title.StartsWith("CONCEPT-SPECIAL",StringComparison.Ordinal));
-        Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+        Assert.Equal(Edulytics.Core.Enums.CanonicalLessonContentStatus.Published, pack.Status);
+        Assert.True(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
     }
 }

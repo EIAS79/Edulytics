@@ -295,11 +295,19 @@ public sealed class StudentPrivatePracticeServiceTests
         Assert.Null(repo.SavedAttempt);
     }
 
+    [Fact]
+    public void ReleasedG11UnifiedLessonHasExactScopedPracticeCapability()
+    {
+        Assert.True(LessonPracticeCapabilityResolver.TryResolve("PED:UAE-MOE-MATH:L11:UNIFIED:01:01", out var contract));
+        Assert.NotNull(contract);
+        Assert.NotEmpty(contract!.AllowedQuestionFamilies);
+        Assert.False(LessonPracticeCapabilityResolver.TryResolve("PED:UAE-MOE-MATH:L11:ADVANCED:01:01", out _));
+    }
+
     [Theory]
-    [InlineData("PED:UAE-MOE-MATH:L11:UNIFIED:01:01", StudentPrivatePracticeScope.Lesson)]
     [InlineData("PED:UAE-MOE-MATH:L11:ADVANCED:01:01", StudentPrivatePracticeScope.Lesson)]
-    [InlineData("PED:UAE-MOE-MATH:L11:UNIFIED:01:01", StudentPrivatePracticeScope.Unit)]
-    [InlineData("PED:UAE-MOE-MATH:L11:UNIFIED:01:01", StudentPrivatePracticeScope.WholeCurriculum)]
+    [InlineData("PED:UAE-MOE-MATH:L11:ADVANCED:01:01", StudentPrivatePracticeScope.Unit)]
+    [InlineData("PED:UAE-MOE-MATH:L11:ADVANCED:01:01", StudentPrivatePracticeScope.WholeCurriculum)]
     public async Task UaeG11_unapproved_or_broad_practice_does_not_fall_back(string lessonCode, StudentPrivatePracticeScope scope)
     {
         Assert.False(LessonPracticeContractRegistry.TryResolve(lessonCode, out _));

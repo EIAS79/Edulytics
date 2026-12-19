@@ -217,7 +217,8 @@ public sealed class UaeG11UnifiedFunctionTests
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH","PED:UAE-MOE-MATH:L11:ADVANCED:02:01"));
         var pack=Assert.Single(MathematicsCanonicalLessonContentSeeder.LoadEmbeddedDocuments(),x=>x.Lessons.Any(y=>y.LessonCode==Code));
         Assert.Equal("ar",Assert.Single(Assert.Single(pack.Lessons,x=>x.LessonCode==Code).Translations).CultureCode);
-        Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+        Assert.Equal(Edulytics.Core.Enums.CanonicalLessonContentStatus.Published, pack.Status);
+        Assert.True(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
         var rich=RichLessonContentV2Registry.Find(Code,"ar")!;
         Assert.Equal("العلاقات والدوال",rich.Title);
         Assert.Null(RichLessonContentV2Registry.Find(Code,"en"));

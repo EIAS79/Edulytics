@@ -51,7 +51,8 @@ public sealed class UaeG11Unit3SystemsTests
         Assert.Equal("ar",Assert.Single(Assert.Single(pack.Lessons,x=>x.LessonCode==lesson).Translations).CultureCode);
         Assert.NotNull(RichLessonContentV2Registry.Find(lesson,"ar"));
         Assert.Null(RichLessonContentV2Registry.Find(lesson,"en"));
-        Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+        Assert.Equal(Edulytics.Core.Enums.CanonicalLessonContentStatus.Published, pack.Status);
+        Assert.True(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
     }
 
     [Fact]

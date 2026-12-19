@@ -95,7 +95,8 @@ public sealed class UaeG11UnifiedOptimizationTests
         Assert.Null(RichLessonContentV2Registry.Find(Code,"en"));
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH","PED:UAE-MOE-MATH:L11:ADVANCED:03:03"));
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("US-CCSS-MATH",Code));
-        Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+        Assert.Equal(Edulytics.Core.Enums.CanonicalLessonContentStatus.Published, pack.Status);
+        Assert.True(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
         static JsonElement Prop(JsonElement e,string name)=>e.EnumerateObject().Single(p=>string.Equals(p.Name,name,StringComparison.OrdinalIgnoreCase)).Value;
         var visuals=Prop(JsonSerializer.SerializeToElement(rich),"Visuals").EnumerateArray().ToArray();
         var level=Assert.Single(visuals,v=>Prop(v,"Title").GetString()=="خطوط مستوى الربح المتوازية");

@@ -45,7 +45,12 @@ public sealed class UaeG11MultiSkillPracticeProjectionTests
         Assert.Equal(Classify, contract.FamilySkillIds[Family1]);
         Assert.Equal(Inverses, contract.FamilySkillIds[Family2]);
         Assert.Equal(2, contract.SkillIds.Count);
-        Assert.False(LessonPracticeContractRegistry.TryResolve(Code, out _));
+        Assert.True(LessonPracticeContractRegistry.TryResolve(Code, out var released));
+        Assert.NotNull(released);
+        Assert.Contains(Classify, released!.SkillIds);
+        Assert.Contains(Inverses, released.SkillIds);
+        Assert.Contains(Family1, released.AllowedQuestionFamilies);
+        Assert.Contains(Family2, released.AllowedQuestionFamilies);
     }
 
     [Theory]

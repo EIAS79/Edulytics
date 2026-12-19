@@ -17,7 +17,8 @@ public sealed class UaeG11UnifiedRealNumberScopeTests
         var pack=Assert.Single(MathematicsCanonicalLessonContentSeeder.LoadEmbeddedDocuments(),x=>x.Lessons.Any(y=>y.LessonCode==Code));
         var body=Assert.Single(pack.Lessons,x=>x.LessonCode==Code);
         Assert.Equal("ar",Assert.Single(body.Translations).CultureCode);
-        Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+        Assert.Equal(Edulytics.Core.Enums.CanonicalLessonContentStatus.Published, pack.Status);
+        Assert.True(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
         var rich=RichLessonContentV2Registry.Find(Code,"ar");
         Assert.NotNull(rich);
         Assert.Equal("خواص الأعداد الحقيقية",rich!.Title);

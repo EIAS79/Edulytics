@@ -80,7 +80,8 @@ public sealed class UaeG11UnifiedInequalitySystemsTests
         Assert.Null(RichLessonContentV2Registry.Find(Code,"en"));
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH","PED:UAE-MOE-MATH:L11:ADVANCED:03:02"));
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("US-CCSS-MATH",Code));
-        Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+        Assert.Equal(Edulytics.Core.Enums.CanonicalLessonContentStatus.Published, pack.Status);
+        Assert.True(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
     }
     [Theory]
     [InlineData("linear_membership")]

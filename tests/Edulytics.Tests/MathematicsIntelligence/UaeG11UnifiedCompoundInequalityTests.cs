@@ -134,7 +134,8 @@ public sealed class UaeG11UnifiedCompoundInequalityTests
         Assert.False(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH","PED:UAE-MOE-MATH:L11:ADVANCED:01:06"));
         var pack=Assert.Single(MathematicsCanonicalLessonContentSeeder.LoadEmbeddedDocuments(),x=>x.Lessons.Any(y=>y.LessonCode==Code));
         Assert.Equal("ar",Assert.Single(Assert.Single(pack.Lessons,x=>x.LessonCode==Code).Translations).CultureCode);
-        Assert.False(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
+        Assert.Equal(Edulytics.Core.Enums.CanonicalLessonContentStatus.Published, pack.Status);
+        Assert.True(LessonContentPolicy.CanExposeCanonicalBody(pack.Status));
         var rich=RichLessonContentV2Registry.Find(Code,"ar")!;
         Assert.Equal("حل المتباينات المركبة ومتباينات القيمة المطلقة",rich.Title);
         Assert.Null(RichLessonContentV2Registry.Find(Code,"en"));
