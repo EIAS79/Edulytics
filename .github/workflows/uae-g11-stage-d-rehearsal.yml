@@ -83,7 +83,7 @@ jobs:
       EDULYTICS_CI_REHEARSAL: 'true'
       EDULYTICS_CI_REHEARSAL_PROGRAMME: UAE-G11
       EDULYTICS_G11_CI_RELEASE_REHEARSAL: DERIVED_TEST_FIXTURE_ONLY
-      EDULYTICS_G11_D4_PRACTICE_RETEST: "37,60"
+      # Full D.3 rehearsal: 130 HTTPS lessons, 260 browser views and all declared Practice routes.
       EDULYTICS_CLEAN_DATABASE_NAME: edulytics_clean_ci
       EDULYTICS_CLEAN_SEED_CONFIRM: I_CONFIRM_NEW_EMPTY_DATABASE
       ConnectionStrings__DefaultConnection: 'Host=127.0.0.1;Port=5432;Database=edulytics_clean_ci;Username=postgres;Password=postgres;SSL Mode=Disable'
